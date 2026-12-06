@@ -1,0 +1,294 @@
+{
+  "source_geometry_modified": false,
+  "regions": [
+    {
+      "region": "left_front_hair_tip",
+      "part_id": "P11",
+      "source": {
+        "path_from_project_root": "mechanical/H6-body/skin/output/parts/H6_front_bang_leftlock_final.stl",
+        "sha256": "f6c3f87c6f051ca496e0f2fcaee43d2b68be3b0347d07ac8934638c3763050a1"
+      },
+      "worst_sample": {
+        "source_triangle": 9707,
+        "point_world_mm": [
+          -33.89999008178711,
+          -13.515559514363607,
+          171.73853047688803
+        ],
+        "inward_direction": [
+          -0.301572534242024,
+          0.3727739280470643,
+          -0.8775497736078596
+        ],
+        "exit_triangle": 1236,
+        "exit_point_world_mm": [
+          -33.90800654452351,
+          -13.505650361625937,
+          171.7152032694646
+        ],
+        "normal_chord_mm": 0.026582204366038902,
+        "opposite_normal_dot": -0.8699474296236891,
+        "opposing_wall_like": true,
+        "below_0p8_review_trigger": true,
+        "below_0p3_challenge_range": true
+      },
+      "review_trigger_sample_count_below0p8": 142,
+      "disposition": "KEEP_GEOMETRY_UNCHANGED_PENDING_SUPPLIER_FEATURE_AND_COUPON_REVIEW",
+      "possible_future_action_not_applied": "Only after inspecting local section and chosen process: consider hidden-side thickening or limited terminal rounding, preserving visible silhouette and all service/air paths. Any changed actual part requires a new candidate and local audit.",
+      "qualification": "A short normal chord on a curved terminal edge is a risk flag, not the minimum structural wall of the entire part."
+    },
+    {
+      "region": "right_front_hair_tip",
+      "part_id": "P12",
+      "source": {
+        "path_from_project_root": "mechanical/H6-body/skin/output/parts/H6_right_frontlock_final.stl",
+        "sha256": "2a25c342b3c619e87375f193a4131a7e9022abe20f9a9dbed56de41c289909b6"
+      },
+      "worst_sample": {
+        "source_triangle": 17984,
+        "point_world_mm": [
+          33.01852035522461,
+          -14.645393053690592,
+          170.9194590250651
+        ],
+        "inward_direction": [
+          0.19067029697783708,
+          0.3305176632155594,
+          -0.9243391759267316
+        ],
+        "exit_triangle": 17978,
+        "exit_point_world_mm": [
+          33.02048774320417,
+          -14.641982682552813,
+          170.90992144206143
+        ],
+        "normal_chord_mm": 0.010318271963428835,
+        "opposite_normal_dot": -0.7889411312510045,
+        "opposing_wall_like": true,
+        "below_0p8_review_trigger": true,
+        "below_0p3_challenge_range": true
+      },
+      "review_trigger_sample_count_below0p8": 137,
+      "disposition": "KEEP_GEOMETRY_UNCHANGED_PENDING_SUPPLIER_FEATURE_AND_COUPON_REVIEW",
+      "possible_future_action_not_applied": "Only after inspecting local section and chosen process: consider hidden-side thickening or limited terminal rounding, preserving visible silhouette and all service/air paths. Any changed actual part requires a new candidate and local audit.",
+      "qualification": "A short normal chord on a curved terminal edge is a risk flag, not the minimum structural wall of the entire part."
+    },
+    {
+      "region": "rear_hair_low_tips",
+      "part_id": "P13",
+      "source": {
+        "path_from_project_root": "mechanical/H6-body/skin/output/parts/H6_rear_hair_final.stl",
+        "sha256": "bc05db57b5e1f2de7f4e05b4e7f7fa798feb476819fab5ac9a39a2b078f2087c"
+      },
+      "worst_sample": {
+        "source_triangle": 39813,
+        "point_world_mm": [
+          32.982809702555336,
+          13.68006674448649,
+          145.9399159749349
+        ],
+        "inward_direction": [
+          -0.48826490835921454,
+          -0.8485976337111241,
+          -0.20366500761016496
+        ],
+        "exit_triangle": 39812,
+        "exit_point_world_mm": [
+          32.97671146902995,
+          13.669468099261604,
+          145.9373722804033
+        ],
+        "normal_chord_mm": 0.012489600257943418,
+        "opposite_normal_dot": -0.6478250172675567,
+        "opposing_wall_like": true,
+        "below_0p8_review_trigger": true,
+        "below_0p3_challenge_range": true
+      },
+      "review_trigger_sample_count_below0p8": 81,
+      "disposition": "KEEP_GEOMETRY_UNCHANGED_PENDING_SUPPLIER_FEATURE_AND_COUPON_REVIEW",
+      "possible_future_action_not_applied": "Only after inspecting local section and chosen process: consider hidden-side thickening or limited terminal rounding, preserving visible silhouette and all service/air paths. Any changed actual part requires a new candidate and local audit.",
+      "qualification": "A short normal chord on a curved terminal edge is a risk flag, not the minimum structural wall of the entire part."
+    },
+    {
+      "region": "accepted_enlarged_tail_distal",
+      "part_id": "P04",
+      "source": {
+        "path_from_project_root": "mechanical/H6T-tail/output/H6T_P04_tail_enlarged_R4.stl",
+        "sha256": "f4593dfa64da7642cf94018b377c9024fcd2ecc273470383999d1e817eea25f7"
+      },
+      "worst_sample": {
+        "source_triangle": 153951,
+        "point_world_mm": [
+          64.22060280161678,
+          61.332546648196875,
+          138.0310833632946
+        ],
+        "inward_direction": [
+          -0.7585229633575356,
+          -0.6495340087583087,
+          -0.05242600047365967
+        ],
+        "exit_triangle": 153663,
+        "exit_point_world_mm": [
+          63.516295884525185,
+          60.72943861145432,
+          137.9824045538811
+        ],
+        "normal_chord_mm": 0.9285241859706393,
+        "opposite_normal_dot": -0.6102057313562983,
+        "opposing_wall_like": true,
+        "below_0p8_review_trigger": false,
+        "below_0p3_challenge_range": false
+      },
+      "review_trigger_sample_count_below0p8": 0,
+      "disposition": "KEEP_GEOMETRY_UNCHANGED_PENDING_SUPPLIER_FEATURE_AND_COUPON_REVIEW",
+      "possible_future_action_not_applied": "No sampled value below generic0.8mm trigger; this does not prove unprobed minimum thickness, toughness or handling strength.",
+      "qualification": "A short normal chord on a curved terminal edge is a risk flag, not the minimum structural wall of the entire part."
+    },
+    {
+      "region": "upper_thermal_relief_edges",
+      "part_id": "P04",
+      "source": {
+        "path_from_project_root": "mechanical/H6T-tail/output/H6T_P04_tail_enlarged_R4.stl",
+        "sha256": "f4593dfa64da7642cf94018b377c9024fcd2ecc273470383999d1e817eea25f7"
+      },
+      "worst_sample": {
+        "source_triangle": 127525,
+        "point_world_mm": [
+          7.8157868944172515,
+          15.345382358231952,
+          155.25
+        ],
+        "inward_direction": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "exit_triangle": 127662,
+        "exit_point_world_mm": [
+          7.8157868944172515,
+          15.345382358231952,
+          155.25857444975904
+        ],
+        "normal_chord_mm": 0.008574449759038316,
+        "opposite_normal_dot": -0.5953663596531473,
+        "opposing_wall_like": true,
+        "below_0p8_review_trigger": true,
+        "below_0p3_challenge_range": true
+      },
+      "review_trigger_sample_count_below0p8": 68,
+      "disposition": "KEEP_GEOMETRY_UNCHANGED_PENDING_SUPPLIER_FEATURE_AND_COUPON_REVIEW",
+      "possible_future_action_not_applied": "Only after inspecting local section and chosen process: consider hidden-side thickening or limited terminal rounding, preserving visible silhouette and all service/air paths. Any changed actual part requires a new candidate and local audit.",
+      "qualification": "A short normal chord on a curved terminal edge is a risk flag, not the minimum structural wall of the entire part."
+    },
+    {
+      "region": "speaker_rim_outer_wall",
+      "part_id": "E01",
+      "source": {
+        "path_from_project_root": "mechanical/H6-body/internals/H6_01_carrier_with_leg_keys.stl",
+        "sha256": "97750ad19d61ff6e7acfbf18854f3f32b64ccf0b67efcc1d94319df484b63fc5"
+      },
+      "worst_sample": {
+        "source_triangle": 19881,
+        "point_world_mm": [
+          19.739016850789387,
+          4.666666666666667,
+          140.6890106201172
+        ],
+        "inward_direction": [
+          -0.8898709472208337,
+          0.0020185234808352335,
+          -0.45620787241700844
+        ],
+        "exit_triangle": 19874,
+        "exit_point_world_mm": [
+          18.41150987206464,
+          4.669677894323776,
+          140.00844099788807
+        ],
+        "normal_chord_mm": 1.49179719022258,
+        "opposite_normal_dot": -0.9999979627429118,
+        "opposing_wall_like": true,
+        "below_0p8_review_trigger": false,
+        "below_0p3_challenge_range": false
+      },
+      "review_trigger_sample_count_below0p8": 0,
+      "disposition": "KEEP_GEOMETRY_UNCHANGED_PENDING_SUPPLIER_FEATURE_AND_COUPON_REVIEW",
+      "possible_future_action_not_applied": "No sampled value below generic0.8mm trigger; this does not prove unprobed minimum thickness, toughness or handling strength.",
+      "qualification": "A short normal chord on a curved terminal edge is a risk flag, not the minimum structural wall of the entire part."
+    },
+    {
+      "region": "upper_torso_load_post",
+      "part_id": "E01",
+      "source": {
+        "path_from_project_root": "mechanical/H6-body/internals/H6_01_carrier_with_leg_keys.stl",
+        "sha256": "97750ad19d61ff6e7acfbf18854f3f32b64ccf0b67efcc1d94319df484b63fc5"
+      },
+      "worst_sample": {
+        "source_triangle": 17509,
+        "point_world_mm": [
+          5.5114396413167315,
+          -3.5401318073272705,
+          164.0
+        ],
+        "inward_direction": [
+          0.7167274064355064,
+          -0.6973534432869982,
+          -0.0
+        ],
+        "exit_triangle": 16145,
+        "exit_point_world_mm": [
+          5.550000190734863,
+          -3.5776500209051574,
+          164.0
+        ],
+        "normal_chord_mm": 0.0538008579997022,
+        "opposite_normal_dot": -0.7167274064355064,
+        "opposing_wall_like": true,
+        "below_0p8_review_trigger": true,
+        "below_0p3_challenge_range": true
+      },
+      "review_trigger_sample_count_below0p8": 6,
+      "disposition": "KEEP_GEOMETRY_UNCHANGED_PENDING_SUPPLIER_FEATURE_AND_COUPON_REVIEW",
+      "possible_future_action_not_applied": "Only after inspecting local section and chosen process: consider hidden-side thickening or limited terminal rounding, preserving visible silhouette and all service/air paths. Any changed actual part requires a new candidate and local audit.",
+      "qualification": "A short normal chord on a curved terminal edge is a risk flag, not the minimum structural wall of the entire part."
+    },
+    {
+      "region": "base_roof_top",
+      "part_id": "E05",
+      "source": {
+        "path_from_project_root": "mechanical/H6-body/support/output/S6_01_upper_case.stl",
+        "sha256": "e0d0ca19ecfcaed2f8e025be132fd549ea421bde5ebdbcc969b43feb733572f5"
+      },
+      "worst_sample": {
+        "source_triangle": 9810,
+        "point_world_mm": [
+          -34.0,
+          50.199999491373696,
+          0.0
+        ],
+        "inward_direction": [
+          -0.0,
+          -0.0,
+          -1.0
+        ],
+        "exit_triangle": 897,
+        "exit_point_world_mm": [
+          -34.0,
+          50.199999491373696,
+          -2.0
+        ],
+        "normal_chord_mm": 2.0,
+        "opposite_normal_dot": -1.0,
+        "opposing_wall_like": true,
+        "below_0p8_review_trigger": false,
+        "below_0p3_challenge_range": false
+      },
+      "review_trigger_sample_count_below0p8": 0,
+      "disposition": "KEEP_GEOMETRY_UNCHANGED_PENDING_SUPPLIER_FEATURE_AND_COUPON_REVIEW",
+      "possible_future_action_not_applied": "No sampled value below generic0.8mm trigger; this does not prove unprobed minimum thickness, toughness or handling strength.",
+      "qualification": "A short normal chord on a curved terminal edge is a risk flag, not the minimum structural wall of the entire part."
+    }
+  ],
+  "production_release": false
+}

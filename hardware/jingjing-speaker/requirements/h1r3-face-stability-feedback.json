@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "recorded_at_utc": "2026-12-05T14:39:39.056281+00:00",
+  "revision": "H1R3 face correction and stability/support evaluation",
+  "status": "face_pending_redesign_and_review_stability_analysis_in_progress",
+  "user_text": "这个脸部建模太诡异了，给我看出恐怖谷效应了， 还有你要分析一下力学结构，这样音箱能不能站稳？如果不能的话，我们要不要配套设计一个支架",
+  "quote_provenance": "Exact current user message supplied by root agent in this conversation.",
+  "interpretation": [
+    "用户明确否决当前脸部观感，认为有恐怖谷效应；脸部仍待改进及用户核对。",
+    "用户要求分析能否站稳，并明确允许根据稳定性需要评估配套机械支架。",
+    "此次反馈没有认可H1R2/A2身材或整体外观，不以用户未重提身材视为通过。"
+  ],
+  "visual_acceptance": "pending",
+  "body_proportions_approved": false,
+  "face_approved": false,
+  "stability_status": "analysis_in_progress_not_verified_stable",
+  "support_permission": {
+    "allowed": true,
+    "basis": "User explicitly raises a matching support structure if stability is insufficient. No further permission is needed to analyze or design it.",
+    "scope": "Evaluate and design a mechanically supporting stand/brace and ballast if justified by stability; keep loudspeaker and voice electronics in character body.",
+    "prior_constraint_interpretation": "Historical no independent speaker pedestal does not prohibit a mechanical support stand. It prevents silently moving the loudspeaker/acoustic enclosure into a separate base.",
+    "design_frozen": false,
+    "fabrication_authorized": false
+  },
+  "retained_history": [
+    {
+      "path": "requirements/h1-appearance-approval.json",
+      "sha256": "840298d2436d5b22d04530b22061388eb8e44be3a1aaf811b8ef79faa6dbe838"
+    },
+    {
+      "path": "requirements/h1r2-appearance-feedback.json",
+      "sha256": "5c36e01b0641b203cc381964c70255eb3ba57f2c4f2dc25c3a993b82b2115b17"
+    }
+  ],
+  "preservation": "Keep all previous candidates, feedback, approvals, reports and delivered ZIPs unchanged. Existing electrical acceptance is not revoked by this visual/mechanical feedback.",
+  "analysis_requirements": [
+    "Use uncertain masses and component/shell centres of mass; do not treat non-watertight decorative mesh volume as measured mass.",
+    "Use actual shoe/stand contact polygons and weakest tipping edge, not a model bounding box or sole outline assumed fully in contact.",
+    "Check gravity projection, slope and push/cable force at explicit application heights, with conservative uncertainty.",
+    "Check sliding using friction bounds, and bending/strength/buckling/joints of the continuous body-to-leg/shoe/stand load path.",
+    "Compare unsupported and supported options; separate computed estimates, CAD geometry and physical tests."
+  ],
+  "next_action": "Produce facial close-up alternatives and an independent stability review; evaluate a matching mechanical support when justified. No new appearance or physical stability pass is claimed."
+}

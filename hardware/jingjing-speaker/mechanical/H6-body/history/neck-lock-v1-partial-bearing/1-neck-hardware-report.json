@@ -1,0 +1,75 @@
+{
+  "revision": "H6-removable-neck-lock-01",
+  "parts": [
+    {
+      "name": "H6_neck_M2_captive_nut",
+      "kind": "steel",
+      "role": "physical",
+      "density_g_cm3": 7.9,
+      "volume_mm3": 17.143702091137943,
+      "mass_estimate_g": 0.13543524651998975,
+      "com_mm": [
+        -4.2943854209011704e-16,
+        11.600000000000003,
+        223.99999999999997
+      ],
+      "bounds_mm": [
+        [
+          -2.3094011767585316,
+          10.799802229770046,
+          221.99999989999998
+        ],
+        [
+          2.3094011767585316,
+          12.400197770229962,
+          226.00000010000002
+        ]
+      ],
+      "color": [
+        0.02,
+        0.025,
+        0.035
+      ],
+      "note": "NominalM2 DIN934 AF4 x1.6, loaded from rear before head fitting. Thread envelope, not helical geometry.",
+      "sha256": "70bbb4d686c869942bd0bbdb2c0416f4bc4eab2c1404dca4d1f97dce43474b66"
+    },
+    {
+      "name": "H6_neck_M2x12_socket_screw",
+      "kind": "steel",
+      "role": "physical",
+      "density_g_cm3": 7.9,
+      "volume_mm3": 58.432853643480925,
+      "mass_estimate_g": 0.46161954378349934,
+      "com_mm": [
+        -3.0399967289607633e-17,
+        5.032861993988044,
+        223.99999999999997
+      ],
+      "bounds_mm": [
+        [
+          -1.9003756734369053,
+          -0.5003756734369054,
+          222.09999989999997
+        ],
+        [
+          1.9003756734369053,
+          13.500197770229956,
+          225.90000010000003
+        ]
+      ],
+      "color": [
+        0.02,
+        0.025,
+        0.035
+      ],
+      "note": "NominalDIN912 M2x12, headOD3.8/high2, AF1.5/depth1. Black catalog candidate Accu SSCF-M2-12-A2-BL; underhead bearing atY1.5. Actual tolerance and torque to be qualified.",
+      "sha256": "a4543c690e1e3a43f5ca72ac93cfa32e4e978a722686436a07c631c4dfa6d302"
+    }
+  ],
+  "source_front_STL_sha256": "4db4da99fe9a4fca5078f49495fe46f5d85128ccbc36ddda1a267c49aa4ab1bd",
+  "limits": [
+    "M2 torque/preload, resin bearing strength and screw loosening/reuse require samples.",
+    "Do not glue head to locating keys or rear torso.",
+    "Use actual1.5mm hex tool; swept clearance is checked separately from hand access."
+  ]
+}

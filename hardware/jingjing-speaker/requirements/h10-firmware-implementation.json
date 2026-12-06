@@ -1,0 +1,218 @@
+{
+  "schema": "H10-board-implementation-v1",
+  "status": "LOCALLY_COMPILED_DIAGNOSTIC_DEVICE_PENDING",
+  "hardware_observation_boundary": {
+    "cc_status_to_mcu": false,
+    "vin_adc_to_mcu": false,
+    "efuse_pg_to_mcu": false,
+    "efuse_ilm_to_mcu": false,
+    "buck_enable_owned_by_mcu": false,
+    "mic_hardware_run_mcu_override": false,
+    "gpio5_and_gpio7_installed_leds": false,
+    "power_loss_is_not_a_guaranteed_software_callback": true
+  },
+  "hardware_gate": {
+    "U4_mode": "ADDR pin5 NC, PORT pin3 GND: GPIO sink",
+    "OUT1_OUT2": {
+      "11": "unattached, Buck off",
+      "10": "attached default, Buck off",
+      "01": "1.5A, Buck off",
+      "00": "3A, Buck permitted"
+    },
+    "pa_5v_supply": "direct 5V_SYS; not downstream of Buck",
+    "pa_hardware_default": "R35 10k to GND; GPIO48 via R34 1k",
+    "fault_part": "TPS259474A circuit-breaker auto-retry, not a steady current clamp"
+  },
+  "gpio": {
+    "mclk": {
+      "gpio": 16,
+      "module_pad": "9",
+      "net": "MCU_MCLK"
+    },
+    "i2c_sda": {
+      "gpio": 17,
+      "module_pad": "10",
+      "net": "I2C_SDA"
+    },
+    "i2c_scl": {
+      "gpio": 18,
+      "module_pad": "11",
+      "net": "I2C_SCL"
+    },
+    "adc_bclk": {
+      "gpio": 11,
+      "module_pad": "19",
+      "net": "MCU_ADC_BCLK"
+    },
+    "adc_lrck": {
+      "gpio": 12,
+      "module_pad": "20",
+      "net": "MCU_ADC_LRCK"
+    },
+    "adc_din": {
+      "gpio": 10,
+      "module_pad": "18",
+      "net": "ADC_SDOUT"
+    },
+    "dac_bclk": {
+      "gpio": 9,
+      "module_pad": "17",
+      "net": "MCU_DAC_BCLK"
+    },
+    "dac_lrck": {
+      "gpio": 14,
+      "module_pad": "22",
+      "net": "MCU_DAC_LRCK"
+    },
+    "dac_dout": {
+      "gpio": 8,
+      "module_pad": "12",
+      "net": "MCU_DAC_SDIN"
+    },
+    "pa_enable": {
+      "gpio": 48,
+      "module_pad": "25",
+      "net": "MCU_PA_ENABLE"
+    },
+    "mic_run_sense": {
+      "gpio": 6,
+      "module_pad": "6",
+      "net": "MIC_MUTE_SENSE"
+    },
+    "user_key_n": {
+      "gpio": 4,
+      "module_pad": "4",
+      "net": "USER_KEY_N"
+    },
+    "usb_dm": {
+      "gpio": 19,
+      "module_pad": "13",
+      "net": "USB_DM_MCU"
+    },
+    "usb_dp": {
+      "gpio": 20,
+      "module_pad": "14",
+      "net": "USB_DP_MCU"
+    }
+  },
+  "implementation": {
+    "PA_first_application_action": "GPIO48 preloaded LOW, output configured LOW; bootloader/ROM relies on physical pulldown",
+    "vendor_pa_pin": -1,
+    "hard_mute_gpio": {
+      "gpio": 6,
+      "direction": "input only",
+      "transition": "erase raw; 100ms settling; no override"
+    },
+    "i2c_7bit": {
+      "ES7210": 64,
+      "ES8311": 24,
+      "frequency_hz": 100000
+    },
+    "RX": {
+      "controller": 0,
+      "rate_hz": 16000,
+      "slot_count": 4,
+      "bits_per_slot": 16,
+      "ws_width_bit_clocks": 32,
+      "MCLK_multiple": 256,
+      "candidate_MCLK_hz": 4096000,
+      "candidate_BCLK_hz": 1024000,
+      "raw_frames": 1600,
+      "raw_bytes": 12800,
+      "order_candidate": [
+        "ADC1",
+        "ADC3",
+        "ADC2",
+        "ADC4"
+      ],
+      "order_verified_on_device": false
+    },
+    "TX": {
+      "controller": 1,
+      "rate_hz": 16000,
+      "slots": 2,
+      "bits_per_slot": 16,
+      "candidate_BCLK_hz": 512000,
+      "MCLK_pin": "unused; shared physical MCLK driven by RX",
+      "boot_default": "silence and PA off",
+      "only_playback": "explicit current-boot bench arm then <=2s 1kHz sine approx -30dBFS",
+      "DMA_cancel": "disable, preload six complete zero buffers, enable; fail closed on failure"
+    },
+    "ADC_gain_db": {
+      "channels_1_2": 30,
+      "channels_3_4_reference": 0
+    },
+    "readback": "ES7210 registers 02/06/07/08/11/12; ES8311 00/01/02/05/07/08/09; errors prevent initialized state",
+    "persistent_resume": false,
+    "PSRAM_enabled": false
+  },
+  "implemented_but_device_pending": [
+    "earliest application PA low",
+    "codec initialization/readback",
+    "dual I2S raw capture",
+    "physical mute status and raw erase",
+    "bounded explicitly armed test tone",
+    "DMA cancel/zero and fault latch"
+  ],
+  "not_implemented": [
+    "AEC algorithm",
+    "wake word",
+    "production audio playback",
+    "network and reconnect",
+    "ASR",
+    "TTS",
+    "workstation protocol transport",
+    "GPIO4 user interaction",
+    "flash/OTA deployment"
+  ],
+  "physical_tests_executed": 0,
+  "host_c_assertions_passed": 27,
+  "offline_checks_passed": 17,
+  "original_34_ids_preserved": [
+    "H0-TOOL-01",
+    "H0-SRC-01",
+    "H0-PART-01",
+    "H0-MECH-01",
+    "H0-IF-01",
+    "H1-SCH-01",
+    "H1-PIN-01",
+    "H1-PWR-01",
+    "H1-AUD-01",
+    "H1-ERC-01",
+    "H2-LAY-01",
+    "H2-DRC-01",
+    "H2-MECH-01",
+    "H3-ENG-01",
+    "H3-LIC-01",
+    "H3-MESH-01",
+    "H3-VIS-01",
+    "HW-DES-01",
+    "HW-DES-02",
+    "HW-DES-03",
+    "HW-DES-04",
+    "HW-DES-05",
+    "HW-DES-06",
+    "H4-PKG-01",
+    "H4-JLC-01",
+    "F1-FW-01",
+    "F1-NET-01",
+    "HW-PWR-01",
+    "HW-THM-01",
+    "HW-AUD-01",
+    "HW-WAKE-01",
+    "HW-LAT-01",
+    "HW-MECH-01",
+    "HW-SYS-01"
+  ],
+  "original_manual_ids_preserved": [
+    "MAN-AI-03",
+    "MAN-AI-06",
+    "MAN-AI-07",
+    "MAN-AI-09",
+    "MAN-OPS-01",
+    "MAN-OPS-02",
+    "MAN-OPS-05",
+    "MAN-VIS-04"
+  ],
+  "next_batch": "Authorized supervised board power/clock/raw-slot/mute/fault tests using H9 blank records; no bench test auto-approved by compilation"
+}

@@ -1,0 +1,20 @@
+import json,math,statistics,hashlib
+from pathlib import Path
+root=Path(__file__).resolve().parents[1]
+def read(p):return json.loads((root/p).read_text(encoding='utf-8-sig'))
+def lines(p):return [json.loads(s) for s in (root/p).read_text(encoding='utf-8-sig').splitlines() if s.strip()]
+def stats(values):
+ a=sorted(values)
+ return {'n':len(a),'p50_ms':statistics.median(a),'p95_ms':a[math.ceil(.95*len(a))-1],'max_ms':max(a)} if a else None
+base='apps/android/evidence/0.8C2A/';win='apps/windows/evidence/0.8C2A/'
+profile=lines(base+'profile-all.jsonl');android=lines(base+'scale-baseline-metrics.jsonl');native=read(win+'native-scale.json');cache={k:read(win+'cache-'+k+'.json') for k in ['baseline','optimized','final']}
+report={'phase':'0.8C2A','date':'2026-12-05','candidate':'0.8.1-alpha.2','performance_fully_passed':False,'scale_android_ui_blocked':True,'physical_s23_tested':False,'environment':read(win+'environment.json'),'dataset':read('foundation/evidence/0.8C2A/dataset.json'),'rich':{},'windows_cache':{},'android_pages':{},'windows_ui':{},'android_ui':{'monthly_report_ms':next(r['elapsed_ms'] for r in android if r['stage']=='monthly_report' and 'elapsed_ms' in r),'anr_focus_wait_ms':60009,'ui_trial_completed':False},'notes':['All cold/slow/failed attempts retained. Cold emulator and warm runtime differ; do not infer a controlled speedup ratio.','Cache elapsed time includes logging and verification; Android totals include per-page PSS sampling. Native Windows first attempt finished interactions but failed at an unsupported measurement API, then reran.','Window UI timings are native script plus IPC/render/observed frames, not network latency; only 3 snapshot/editor observations, not a stable tail estimate.','100 tiny synthetic PNGs model attachment identities, not camera-photo decode performance; mixed-data note previews did not pre-download all 100 images.','10-second Windows and 60-second Android frame samples are not 8-hour or 30-day endurance.']}
+for key,rows in [('baseline',profile[:20]),('optimized',profile[20:])]:report['rich'][key]={**{k:stats([r[k] for r in rows]) for k in ['render_ms','prepare_input_ms','dispatch_ms','commit_ms','callback_ms','total_ms']},'over_1000ms':sum(r['total_ms']>1000 for r in rows),'raw_samples':rows}
+for key,r in cache.items():report['windows_cache'][key]={'completed':r['completed'],'cursor':r['record_cursor'],'verified_records':r['verified_records'],'elapsed_ms':r['elapsed_ms'],'network_parse':stats([x['network_parse_ms'] for x in r['pages']]),'apply':stats([x['apply_ms'] for x in r['pages']]),'max_rss_bytes':max(x['rss'] for x in r['pages'])}
+pages=[r for r in android if r['stage']=='page'];report['android_pages']={'records':51001,'pages':len(pages),'network_parse':stats([r['network_parse_ms'] for r in pages]),'apply':stats([r['apply_ms'] for r in pages]),'elapsed_ms':next(r['elapsed_ms'] for r in android if r['stage']=='loaded'),'max_observed_pss_kb':max(r['pss_kb'] for r in android),'full_integrity_checks':[r for r in android if r['stage']=='full_payload_integrity' and r.get('passed')]}
+for stage in sorted({r['stage'] for r in native['samples']}):
+ values=[r['elapsed_ms'] for r in native['samples'] if r['stage']==stage and 'elapsed_ms' in r]
+ if values:report['windows_ui'][stage]=stats(values)
+report['windows_frame_sample']=next(r for r in native['samples'] if r['stage']=='map_frames');report['android_frame_sample']=read(base+'life-performance.json')
+report['windows_all_pages_unique_records']=native['all_bill_pages_verified'];report['scale_restore']=read('foundation/evidence/0.8C2A/scale-recovery.json')
+(root/win/'performance.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8');print(json.dumps({'rich_max_ms':{k:r['total_ms']['max_ms'] for k,r in report['rich'].items()},'android_frame_p95_ms':report['android_frame_sample']['frame_p95_ms'],'android_same_screen_nodes':report['android_frame_sample']['same_screen_nodes'],'windows_ui':report['windows_ui'],'scale_ui_blocked':True},indent=2))

@@ -1,0 +1,88 @@
+{
+  "revision": "H6-fixed-front-neck-double-key-01",
+  "status": "LOCAL_FIXED_NECK_INTERFACE_GEOMETRY_PASS",
+  "parts": [
+    {
+      "name": "H6_torso_front_with_neck_keys",
+      "path": "mechanical/H6-body/joints/output/H6_torso_front_with_neck_keys.stl",
+      "sha256": "f90304cffa21569bc29d9cec8ba0117ce5672f0faa0e8ccfe4ab2e4448863d63",
+      "volume_mm3": 17241.874438217776,
+      "com_mm": [
+        -0.028921967101994763,
+        -8.270423392383433,
+        193.66200037588223
+      ],
+      "bounds_mm": [
+        [
+          -27.26161003112793,
+          -27.68178367614746,
+          164.0
+        ],
+        [
+          28.356164932250977,
+          12.544926643371582,
+          227.8000030517578
+        ]
+      ],
+      "single_watertight_component": true
+    },
+    {
+      "name": "H6_torso_rear_service_slot",
+      "path": "mechanical/H6-body/joints/output/H6_torso_rear_service_slot.stl",
+      "sha256": "56349b96c3f6590afe922369af6562836e5d536f45b7c7820d9f7df6ff768334",
+      "volume_mm3": 9096.796190849398,
+      "com_mm": [
+        0.5287010096906481,
+        14.388100062164808,
+        201.89810034993766
+      ],
+      "bounds_mm": [
+        [
+          -28.419445037841797,
+          5.25,
+          164.0
+        ],
+        [
+          29.49684715270996,
+          23.358327865600586,
+          220.0
+        ]
+      ],
+      "single_watertight_component": true
+    }
+  ],
+  "pins": [
+    {
+      "x_mm": -4.0,
+      "y_mm": 10,
+      "diameter_mm": 3,
+      "tip_z_mm": 227.8,
+      "seat_z_mm": 219.8,
+      "head_hole_diameter_mm": 3.3,
+      "head_hole_z_range_mm": [
+        220,
+        228
+      ],
+      "radial_gap_mm": 0.15,
+      "axial_tip_gap_mm": 0.2,
+      "seat_glue_gap_mm": 0.2
+    },
+    {
+      "x_mm": 4.0,
+      "y_mm": 10,
+      "diameter_mm": 3,
+      "tip_z_mm": 227.8,
+      "seat_z_mm": 219.8,
+      "head_hole_diameter_mm": 3.3,
+      "head_hole_z_range_mm": [
+        220,
+        228
+      ],
+      "radial_gap_mm": 0.15,
+      "axial_tip_gap_mm": 0.2,
+      "seat_glue_gap_mm": 0.2
+    }
+  ],
+  "assembly": "Assemble front hair/cap to head off the device. Lower entire head vertically onto the fixed FRONT neck keys. Apply adhesive only to fixed-front seat and pin walls. Keep rear torso free for +Y service withdrawal.",
+  "local_evidence": "mechanical/H6-body/evidence/neck-interface-static-screen.json"
+}

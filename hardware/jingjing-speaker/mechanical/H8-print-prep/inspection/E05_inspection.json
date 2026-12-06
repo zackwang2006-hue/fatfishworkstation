@@ -1,0 +1,495 @@
+{
+  "id": "E05",
+  "name_zh": "底座上壳",
+  "source": {
+    "path_from_project_root": "mechanical/H6-body/support/output/S6_01_upper_case.stl",
+    "sha256": "e0d0ca19ecfcaed2f8e025be132fd549ea421bde5ebdbcc969b43feb733572f5"
+  },
+  "datum_scheme": {
+    "type": "three non-collinear actual source-surface registration witness patches; not a fabricated plane or full ISO datum fixture",
+    "witnesses": [
+      {
+        "planned_target_world_mm": [
+          -62,
+          -53,
+          -17
+        ],
+        "actual_surface_point_world_mm": [
+          -61.8334000717588,
+          -54.38977142211571,
+          -17.0
+        ],
+        "source_triangle_index": 8647,
+        "source_triangle_vertices_world_mm": [
+          [
+            -61.80577087402344,
+            -54.38645935058594,
+            -17.0
+          ],
+          [
+            -61.861045837402344,
+            -54.39308547973633,
+            -17.0
+          ],
+          [
+            -61.80577087402344,
+            -54.38645935058594,
+            -15.600000381469727
+          ]
+        ],
+        "normal": [
+          -0.11902363006681031,
+          0.9928914218008529,
+          0.0
+        ],
+        "distance_to_planned_target_mm": 1.3997214515107954,
+        "method": "point on closest among64 centroid-neighbour triangles; actual point, not a global proximity certificate"
+      },
+      {
+        "planned_target_world_mm": [
+          62,
+          -53,
+          -17
+        ],
+        "actual_surface_point_world_mm": [
+          62.1665999282412,
+          -51.61022857788429,
+          -17.0
+        ],
+        "source_triangle_index": 6502,
+        "source_triangle_vertices_world_mm": [
+          [
+            62.138954162597656,
+            -51.60691452026367,
+            -17.0
+          ],
+          [
+            62.19422912597656,
+            -51.61354064941406,
+            -17.0
+          ],
+          [
+            62.19422912597656,
+            -51.61354064941406,
+            -15.600000381469727
+          ]
+        ],
+        "normal": [
+          -0.11902363006681031,
+          -0.9928914218008529,
+          0.0
+        ],
+        "distance_to_planned_target_mm": 1.3997214515107954,
+        "method": "point on closest among64 centroid-neighbour triangles; actual point, not a global proximity certificate"
+      },
+      {
+        "planned_target_world_mm": [
+          -62,
+          73,
+          -17
+        ],
+        "actual_surface_point_world_mm": [
+          -62.786268633089584,
+          74.15801506171306,
+          -17.0
+        ],
+        "source_triangle_index": 4568,
+        "source_triangle_vertices_world_mm": [
+          [
+            -62.809329986572266,
+            74.1423568725586,
+            -17.0
+          ],
+          [
+            -62.76327133178711,
+            74.17362976074219,
+            -17.0
+          ],
+          [
+            -62.76327133178711,
+            74.17362976074219,
+            -15.600000381469727
+          ]
+        ],
+        "normal": [
+          0.5617326313069257,
+          -0.8273188326908784,
+          0.0
+        ],
+        "distance_to_planned_target_mm": 1.3997204172744147,
+        "method": "point on closest among64 centroid-neighbour triangles; actual point, not a global proximity certificate"
+      }
+    ],
+    "rank": 2,
+    "fixture_or_scan_registration_validation": null
+  },
+  "features": [
+    {
+      "id": "E05-M01",
+      "name": "cover four-pocket pattern",
+      "design_reference_coordinates_mm": [
+        [
+          -62,
+          -53,
+          -14.45
+        ],
+        [
+          62,
+          -53,
+          -14.45
+        ],
+        [
+          -62,
+          73,
+          -14.45
+        ],
+        [
+          62,
+          73,
+          -14.45
+        ]
+      ],
+      "actual_local_surface_witnesses": [
+        {
+          "planned_target_world_mm": [
+            -62,
+            -53,
+            -14.45
+          ],
+          "actual_surface_point_world_mm": [
+            -61.8334000717588,
+            -54.38977142211571,
+            -13.300000190734863
+          ],
+          "source_triangle_index": 7545,
+          "source_triangle_vertices_world_mm": [
+            [
+              -61.80577087402344,
+              -54.38645935058594,
+              -13.300000190734863
+            ],
+            [
+              -62.5,
+              -55.599998474121094,
+              -13.300000190734863
+            ],
+            [
+              -61.861045837402344,
+              -54.39308547973633,
+              -13.300000190734863
+            ]
+          ],
+          "normal": [
+            -0.0,
+            0.0,
+            -0.9999999999999999
+          ],
+          "distance_to_planned_target_mm": 1.8115517390152942,
+          "method": "point on closest among64 centroid-neighbour triangles; actual point, not a global proximity certificate"
+        },
+        {
+          "planned_target_world_mm": [
+            62,
+            -53,
+            -14.45
+          ],
+          "actual_surface_point_world_mm": [
+            61.8334000717588,
+            -54.38977142211571,
+            -13.300000190734863
+          ],
+          "source_triangle_index": 5569,
+          "source_triangle_vertices_world_mm": [
+            [
+              61.861045837402344,
+              -54.39308547973633,
+              -13.300000190734863
+            ],
+            [
+              62.5,
+              -55.599998474121094,
+              -13.300000190734863
+            ],
+            [
+              61.80577087402344,
+              -54.38645935058594,
+              -13.300000190734863
+            ]
+          ],
+          "normal": [
+            -0.0,
+            -0.0,
+            -0.9999999999999999
+          ],
+          "distance_to_planned_target_mm": 1.8115517390152942,
+          "method": "point on closest among64 centroid-neighbour triangles; actual point, not a global proximity certificate"
+        },
+        {
+          "planned_target_world_mm": [
+            -62,
+            73,
+            -14.45
+          ],
+          "actual_surface_point_world_mm": [
+            -61.778258948193084,
+            74.38204522341593,
+            -13.300000190734863
+          ],
+          "source_triangle_index": 3685,
+          "source_triangle_vertices_world_mm": [
+            [
+              -62.5,
+              75.5999984741211,
+              -13.300000190734863
+            ],
+            [
+              -61.75080108642578,
+              74.37763977050781,
+              -13.300000190734863
+            ],
+            [
+              -61.80577087402344,
+              74.38645935058594,
+              -13.300000190734863
+            ]
+          ],
+          "normal": [
+            -0.0,
+            -0.0,
+            -0.9999999999999999
+          ],
+          "distance_to_planned_target_mm": 1.8115511736997858,
+          "method": "point on closest among64 centroid-neighbour triangles; actual point, not a global proximity certificate"
+        },
+        {
+          "planned_target_world_mm": [
+            62,
+            73,
+            -14.45
+          ],
+          "actual_surface_point_world_mm": [
+            61.778258948193084,
+            74.38204522341593,
+            -13.300000190734863
+          ],
+          "source_triangle_index": 1739,
+          "source_triangle_vertices_world_mm": [
+            [
+              62.5,
+              75.5999984741211,
+              -13.300000190734863
+            ],
+            [
+              61.80577087402344,
+              74.38645935058594,
+              -13.300000190734863
+            ],
+            [
+              61.75080108642578,
+              74.37763977050781,
+              -13.300000190734863
+            ]
+          ],
+          "normal": [
+            0.0,
+            0.0,
+            -0.9999999999999999
+          ],
+          "distance_to_planned_target_mm": 1.8115511736997858,
+          "method": "point on closest among64 centroid-neighbour triangles; actual point, not a global proximity certificate"
+        }
+      ],
+      "inspection_method": "Register on declared datum surface patches; fit actual bore/pin/seat/section. Coordinates identify the specific interface, not overall bbox. Do not interpret a point at a hole axis as a material point.",
+      "nominal_and_function": "124x126 pattern; AF5.2×2.3 pocket, shankØ2.8. C16 supplies actual section, not full pattern.",
+      "measured_values": null,
+      "production_acceptance": null
+    },
+    {
+      "id": "E05-M02",
+      "name": "metal ballast envelope interface",
+      "design_reference_coordinates_mm": [
+        [
+          0,
+          10,
+          -2
+        ]
+      ],
+      "actual_local_surface_witnesses": [
+        {
+          "planned_target_world_mm": [
+            0,
+            10,
+            -2
+          ],
+          "actual_surface_point_world_mm": [
+            -1.7763568394002505e-15,
+            10.0,
+            -2.0
+          ],
+          "source_triangle_index": 865,
+          "source_triangle_vertices_world_mm": [
+            [
+              11.0,
+              29.799999237060547,
+              -2.0
+            ],
+            [
+              58.48566436767578,
+              -51.8426513671875,
+              -2.0
+            ],
+            [
+              -58.48566436767578,
+              -51.8426513671875,
+              -2.0
+            ]
+          ],
+          "normal": [
+            -0.0,
+            -0.0,
+            -1.0
+          ],
+          "distance_to_planned_target_mm": 1.7763568394002505e-15,
+          "method": "point on closest among64 centroid-neighbour triangles; actual point, not a global proximity certificate"
+        }
+      ],
+      "inspection_method": "Register on declared datum surface patches; fit actual bore/pin/seat/section. Coordinates identify the specific interface, not overall bbox. Do not interpret a point at a hole axis as a material point.",
+      "nominal_and_function": "150x140 interior nominal, steel146x136; inspect roof/side support without substituting resin for metal load path.",
+      "measured_values": null,
+      "production_acceptance": null
+    }
+  ],
+  "sections": [
+    {
+      "axis": "Z",
+      "coordinate_mm": -14.45,
+      "purpose": "M2.5 pocket side entry",
+      "segment_count": 1584,
+      "file": "inspection/E05_section_01.npz",
+      "sha256": "1a728b0669146732d9619850a4eeb42095fc830eb431b72f2fda4e1af5cc9f4d",
+      "meaning": "Exact plane/triangle intersection of source STL; not a slicer layer or proof of global wall thickness."
+    },
+    {
+      "axis": "Z",
+      "coordinate_mm": -1,
+      "purpose": "roof and load insert clearance",
+      "segment_count": 336,
+      "file": "inspection/E05_section_02.npz",
+      "sha256": "86297c7acb232182c878e84a21c8301911e76ea1ef2c5da7a27bdc4e337a11d0",
+      "meaning": "Exact plane/triangle intersection of source STL; not a slicer layer or proof of global wall thickness."
+    }
+  ],
+  "section_image": {
+    "path": "inspection/E05_actual_sections.png",
+    "sha256": "78c5e611556cbf2680f9b49abd19d5cc079441d244dabf4751a73412eae269c2"
+  },
+  "cleaning_entries": [
+    {
+      "name": "open underside",
+      "planned_coordinate_mm": [
+        0,
+        10,
+        -17
+      ],
+      "direction": [
+        0,
+        0,
+        1
+      ],
+      "current_status": "identified design access; connected drain/vent under final build orientation NOT yet slicer-proven"
+    },
+    {
+      "name": "first nut side entry",
+      "planned_coordinate_mm": [
+        -55.5,
+        -53,
+        -14.45
+      ],
+      "direction": [
+        -1,
+        0,
+        0
+      ],
+      "current_status": "identified design access; connected drain/vent under final build orientation NOT yet slicer-proven"
+    }
+  ],
+  "source_boundary_mesh": {
+    "watertight": true,
+    "winding_consistent": true,
+    "surface_connected_components": 1
+  },
+  "candidate_limits": {
+    "supplier_size_reference": "JLC generic +/-0.2mm below100mm, +/-0.3% above100mm; holes separately +/-0.3mm. These are supplier references, NOT functional fit approval.",
+    "CAD_variant_clearance_mm": [
+      0.15,
+      0.2,
+      0.25,
+      0.3,
+      0.4
+    ],
+    "CAD_variant_definition": "Nominal radial or per-side CAD allowance; actual baseline variants are separately identified in each coupon manifest. This is NOT measured or required operating clearance.",
+    "selected_CAD_variant_clearance_mm": null,
+    "measured_trial_clearance_mm": null,
+    "required_min_operating_gap_mm": null,
+    "allowed_max_operating_gap_mm": null,
+    "functional_limit_rule": "Measure same-process male/female specimens and actual purchased metal parts. For a circular pair report measured radial gap=(female_min_diameter-male_max_diameter)/2, separately from selected CAD variant. Approve operating min/max only after insertion/retention/bearing/seal/adhesive tests, aging and coating. A passing nominal variant does not numerically define production minimum clearance.",
+    "multi_pin_budget": "For paired pins/holes also measure both centre patterns and axis direction/straightness over full engagement. After best permissible rigid alignment, the residual centre/axis offset at EACH pin and depth consumes its measured radial gap. Pitch mismatch, angular error, profile and coating allowances must be budgeted without double counting; simultaneous paired insertion is required. Diameter subtraction alone is insufficient.",
+    "additional_required_test_limits": [
+      "insertion and removal force",
+      "retention or anti-rotation under intended load",
+      "remaining wall and bearing area",
+      "seal or adhesive gap where applicable",
+      "paint/cure/time dimensional change"
+    ],
+    "current_nominal_interface_is_not_a_production_pass": true,
+    "profile_trial_review_trigger_mm": 0.2,
+    "profile_limit_basis": "Generic JLC small-feature dimensional reference used only to trigger supplier discussion at local surface targets; it is not a specified form tolerance or production acceptance band.",
+    "final_profile_limit_supplier_confirmation": null,
+    "test_material_SKU_and_process": null,
+    "final_production_numeric_limits": null
+  },
+  "coupon_refs": [
+    "C05",
+    "C07",
+    "C08",
+    "C09",
+    "C10",
+    "C11",
+    "C16",
+    "C17",
+    "C18",
+    "C19",
+    "C20"
+  ],
+  "paint_mask": "金属接面、脚套座、紧固孔、上下壳接缝禁漆，外表蓝黑色。",
+  "orientation_candidate": {
+    "assembled_world_to_build_rotation_deg_extrinsic_XYZ": [
+      35,
+      15,
+      0
+    ],
+    "rotation_matrix": [
+      [
+        0.9659258262890683,
+        0.1484525055496845,
+        0.21201214989665462
+      ],
+      [
+        0.0,
+        0.8191520442889918,
+        -0.573576436351046
+      ],
+      [
+        -0.25881904510252074,
+        0.5540322932223234,
+        0.7912401152362238
+      ]
+    ],
+    "translation": null,
+    "meaning": "Rz*Ry*Rx applies to frozen world coordinates, then slicer lifts above platform. Proposal only; no supports generated, no slicer collision/peel simulation."
+  },
+  "support_candidate": "大平面倾斜并布均匀隐藏内侧支撑；不在三脚座/金属承压台阶。",
+  "new_drains_authorized": false,
+  "speaker_chamber_drain_prohibition": false,
+  "actual_inspection_results": null
+}

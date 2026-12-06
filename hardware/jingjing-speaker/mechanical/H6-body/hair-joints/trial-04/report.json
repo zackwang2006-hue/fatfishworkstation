@@ -1,0 +1,82 @@
+{
+  "sources": [
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_face_neck_pair_ready.stl",
+      "sha256": "9b1f094398bb18838e2214f9891fb934a16010aa7587052edb39204ea4ac28cc"
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_rear_hair_service_candidate.stl",
+      "sha256": "d9fd69835e22a114345e494da0e6bd8aa2d97898f0601167c842b854a5d60895"
+    },
+    {
+      "path": "mechanical/H6-body/joints/construction/H6_head_neck_lock_negative.stl",
+      "sha256": "9178c644f2186d665c8e1ba6a38edce04add465a60e3b82d67621189c071b651"
+    }
+  ],
+  "parts": [
+    {
+      "name": "H6_face_core_with_rear_hair_lock",
+      "path": "mechanical/H6-body/hair-joints/trial-04/output/H6_face_core_with_rear_hair_lock.stl",
+      "sha256": "28b69365e49a93be0279ed18bea054d0e34a57289453ef96f0c2b22e22c19970",
+      "volume_mm3": 29790.291775524587,
+      "bounds_mm": [
+        [
+          -45.94186782836914,
+          -19.75,
+          219.4499969482422
+        ],
+        [
+          45.86362838745117,
+          34.29999923706055,
+          267.36541748046875
+        ]
+      ],
+      "com_mm": [
+        -0.0008064075875103918,
+        4.496339313648027,
+        244.68421399988605
+      ],
+      "manifold_parts": 1,
+      "STL_watertight": true,
+      "STL_parts": 1
+    },
+    {
+      "name": "H6_rear_hair_keyed_M2",
+      "path": "mechanical/H6-body/hair-joints/trial-04/output/H6_rear_hair_keyed_M2.stl",
+      "sha256": "95782f3f33f076988387e2b62d95368da6858d828035262b4d9439351f6394db",
+      "volume_mm3": 26955.480021267183,
+      "bounds_mm": [
+        [
+          -62.782833099365234,
+          -3.1322314739227295,
+          142.95004272460938
+        ],
+        [
+          62.78289031982422,
+          89.12427520751953,
+          283.5039367675781
+        ]
+      ],
+      "com_mm": [
+        0.20217686415823508,
+        35.773248185579384,
+        222.85731073438495
+      ],
+      "manifold_parts": 1,
+      "STL_watertight": true,
+      "STL_parts": 1
+    }
+  ],
+  "static_collisions": [],
+  "core_block_anchor_intersection_mm3": 852.5077813690077,
+  "receiver_source_hair_intersection_mm3": 7.6605276254556856,
+  "hardware_files": [
+    "hair_M2_nut",
+    "hair_M2x10_screw"
+  ],
+  "limits": [
+    "Nominal geometric trial, not printable/physical qualification until true STL readback and full scene review.",
+    "Authorized functional4.3mm recessed rear screw/tool opening; outside hair silhouette otherwise unchanged.",
+    "Root neck v3 negative applied; any disconnected machining chip must be explicitly reviewed."
+  ]
+}

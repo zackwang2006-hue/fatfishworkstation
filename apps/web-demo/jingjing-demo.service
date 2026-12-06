@@ -1,0 +1,26 @@
+[Unit]
+Description=Jingjing isolated web demonstration
+After=network-online.target
+Wants=network-online.target
+StartLimitIntervalSec=300
+StartLimitBurst=3
+
+[Service]
+Type=simple
+User=jingjing-demo
+Group=jingjing-demo
+WorkingDirectory=/opt/jingjing-demo/current
+EnvironmentFile=/etc/jingjing-demo/demo.env
+ExecStart=/usr/bin/node /opt/jingjing-demo/current/apps/web-demo/server.mjs
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=30
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/jingjing-demo
+
+[Install]
+WantedBy=multi-user.target

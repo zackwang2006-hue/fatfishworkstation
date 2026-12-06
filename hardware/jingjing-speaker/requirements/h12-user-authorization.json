@@ -1,0 +1,17 @@
+{
+  "client_date": "2026-12-07",
+  "user_request_verbatim": "好，按照下一批方案继续推进，优先完成 AFE 到工作台的本地模拟语音链路，验证分帧、取消和重连，完善试片工艺清单和夹具装配资料，保持现在的外观和尾巴。完成后汇报验收结果和下一步计划。",
+  "baseline_sha256": "632e8e1ecf7147c6d0b14baf54287298f00a0882ad6edaf15c3fdb06453aaa5d",
+  "plan": "requirements/h11-next-batch-plan.md",
+  "authorized": [
+    "New H12 synthetic-only loopback voice gateway/real contract test integration.",
+    "Offline explicit-capture diagnostic analyzer.",
+    "C01-C22 process plans and six current04 fixture assembly documentation."
+  ],
+  "constraints": [
+    "Headless only; no foreground apps, installers, hardware connection or flashing.",
+    "No real ASR/TTS, production credentials/config, business writes or factory contact/orders.",
+    "No geometry, tail, PCB or historical evidence changes.",
+    "Preserve34 original and8 MAN IDs; physical tests remain pending."
+  ]
+}

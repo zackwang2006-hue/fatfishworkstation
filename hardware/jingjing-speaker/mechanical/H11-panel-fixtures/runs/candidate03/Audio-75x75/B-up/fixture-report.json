@@ -1,0 +1,2343 @@
+{
+  "status": "GEOMETRY_CANDIDATE_NOT_PROCESS_QUALIFIED",
+  "panel": "Audio-75x75",
+  "orientation": "B-up",
+  "source_bindings": [
+    {
+      "path": "verification/h10/manufacturing/panels/Audio-75x75/review/panel-validation.json",
+      "sha256": "9435aec7eac97d8536e21695b682eb063b46631bddd7185e6f8b93a3e428f5b8",
+      "bytes": 18046
+    },
+    {
+      "path": "verification/h10/manufacturing/panels/Audio-75x75/fabrication/Gerber_BoardOutlineLayer.GKO",
+      "sha256": "1006e4dd68e90740f2c4aa75fece5c8a1ac46d9b934bd1812833505197c2862c",
+      "bytes": 919
+    },
+    {
+      "path": "requirements/h1g-mechanical-interface.json",
+      "sha256": "b4b4cd369443c22ac06a8cc59d5e23fa81644263b57ce9c917cbbbe499e90f3d",
+      "bytes": 163028
+    }
+  ],
+  "panel_size_mm": [
+    75,
+    75,
+    1.6
+  ],
+  "population": {
+    "registered": 66,
+    "dnp": [],
+    "copper_only": [],
+    "physical": 66
+  },
+  "component_envelopes": [
+    {
+      "ref": "AudioFrontEnd:U101",
+      "bbox_mm": [
+        39.20000574,
+        33.70000546,
+        -2.5500000000000003,
+        43.79999654,
+        38.29999626,
+        -1.6
+      ],
+      "side_native": "A",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:U102",
+      "bbox_mm": [
+        29.30000268,
+        34.100004659999996,
+        -2.35,
+        33.09999508,
+        37.899997060000004,
+        -1.6
+      ],
+      "side_native": "A",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:U103",
+      "bbox_mm": [
+        44.25004136,
+        29.8000769,
+        -2.85,
+        46.74996016,
+        32.2000769,
+        -1.6
+      ],
+      "side_native": "A",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:U104",
+      "bbox_mm": [
+        34.95000098,
+        28.080016699999998,
+        -2.85,
+        38.05000098000001,
+        33.9199847,
+        -1.6
+      ],
+      "side_native": "A",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:J101",
+      "bbox_mm": [
+        29.949975980000005,
+        42.249267,
+        -3.95,
+        45.04992038,
+        49.4779989,
+        -1.6
+      ],
+      "side_native": "A",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:J102",
+      "bbox_mm": [
+        46.68697578,
+        33.59990406,
+        -4.95,
+        52.238018780000004,
+        40.400093659999996,
+        -1.6
+      ],
+      "side_native": "A",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:J103",
+      "bbox_mm": [
+        22.76198172,
+        33.59990406,
+        -4.95,
+        28.31302472,
+        40.400093659999996,
+        -1.6
+      ],
+      "side_native": "A",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:R101",
+      "bbox_mm": [
+        45.9433984,
+        32.05000024,
+        0.0,
+        48.2566018,
+        32.95000024,
+        0.7000000000000002
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:R102",
+      "bbox_mm": [
+        45.9433984,
+        33.54999978,
+        0.0,
+        48.2566018,
+        34.44999978,
+        0.7000000000000002
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:R103",
+      "bbox_mm": [
+        30.050000280000006,
+        34.843399160000004,
+        0.0,
+        30.950000279999998,
+        37.156602559999996,
+        0.7000000000000002
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:R104",
+      "bbox_mm": [
+        36.343397280000005,
+        34.94999952,
+        -2.3000000000000003,
+        38.65660068,
+        35.84999952,
+        -1.6
+      ],
+      "side_native": "A",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:R105",
+      "bbox_mm": [
+        35.34339928,
+        30.5500007,
+        0.0,
+        37.656602680000006,
+        31.4500007,
+        0.7000000000000002
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:R109",
+      "bbox_mm": [
+        42.34339798,
+        29.55000016,
+        0.0,
+        44.65660138,
+        30.450000160000002,
+        0.7000000000000002
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:R110",
+      "bbox_mm": [
+        29.34339858,
+        31.55000124,
+        0.0,
+        31.656601980000005,
+        32.45000124,
+        0.7000000000000002
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:R111",
+      "bbox_mm": [
+        35.34339928,
+        38.54999994,
+        0.0,
+        37.656602680000006,
+        39.44999994,
+        0.7000000000000002
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:R112",
+      "bbox_mm": [
+        35.34339928,
+        37.0500004,
+        0.0,
+        37.656602680000006,
+        37.9500004,
+        0.7000000000000002
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:R113",
+      "bbox_mm": [
+        35.34339928,
+        40.049999480000004,
+        0.0,
+        37.656602680000006,
+        40.94999948,
+        0.7000000000000002
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:R114",
+      "bbox_mm": [
+        38.04999952,
+        37.84339824,
+        0.0,
+        38.94999952,
+        40.15660164,
+        0.7000000000000002
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:R115",
+      "bbox_mm": [
+        34.0499999,
+        37.84339824,
+        0.0,
+        34.949999899999995,
+        40.15660164,
+        0.7000000000000002
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:R116",
+      "bbox_mm": [
+        28.74339724,
+        37.549999400000004,
+        0.0,
+        31.05660064,
+        38.449999399999996,
+        0.7000000000000002
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:R117",
+      "bbox_mm": [
+        35.34339928,
+        35.55000086,
+        0.0,
+        37.656602680000006,
+        36.45000086,
+        0.7000000000000002
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:R118",
+      "bbox_mm": [
+        35.34339928,
+        41.54999902,
+        0.0,
+        37.656602680000006,
+        42.44999901999999,
+        0.7000000000000002
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:R119",
+      "bbox_mm": [
+        43.55,
+        42.343398300000004,
+        0.0,
+        44.45,
+        44.6566017,
+        0.7000000000000002
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:R120",
+      "bbox_mm": [
+        32.55000036,
+        37.84339824,
+        0.0,
+        33.450000360000004,
+        40.15660164,
+        0.7000000000000002
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:R121",
+      "bbox_mm": [
+        45.343398300000004,
+        40.55,
+        0.0,
+        47.656601699999996,
+        41.45,
+        0.7000000000000002
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:R122",
+      "bbox_mm": [
+        38.34339836,
+        40.550001019999996,
+        0.0,
+        40.65660176,
+        41.45000102,
+        0.7000000000000002
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:R106",
+      "bbox_mm": [
+        42.34339798,
+        28.05000062,
+        0.0,
+        44.65660138,
+        28.95000062,
+        0.7000000000000002
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:R107",
+      "bbox_mm": [
+        42.34339798,
+        31.0499997,
+        0.0,
+        44.65660138,
+        31.9499997,
+        0.7000000000000002
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:R108",
+      "bbox_mm": [
+        45.05000076,
+        28.84339846,
+        0.0,
+        45.95000076,
+        31.15660186,
+        0.7000000000000002
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:C101",
+      "bbox_mm": [
+        39.850001000000006,
+        31.39997704,
+        0.0,
+        40.750001000000005,
+        33.60002344,
+        1.0500000000000003
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:C102",
+      "bbox_mm": [
+        39.549999060000005,
+        33.89997712,
+        0.0,
+        40.44999906,
+        36.10002352,
+        1.0500000000000003
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:C103",
+      "bbox_mm": [
+        45.8999771,
+        38.54999994,
+        0.0,
+        48.1000235,
+        39.44999994,
+        1.0500000000000003
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:C104",
+      "bbox_mm": [
+        43.39997702,
+        39.049998939999995,
+        0.0,
+        45.60002342,
+        39.94999894,
+        1.0500000000000003
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:C105",
+      "bbox_mm": [
+        30.09997568,
+        39.049998939999995,
+        -2.6500000000000004,
+        32.30002208,
+        39.94999894,
+        -1.6
+      ],
+      "side_native": "A",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:C106",
+      "bbox_mm": [
+        31.099976220000002,
+        32.05000024,
+        -2.6500000000000004,
+        33.30002262,
+        32.95000024,
+        -1.6
+      ],
+      "side_native": "A",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:C107",
+      "bbox_mm": [
+        26.399978000000004,
+        40.049999480000004,
+        0.0,
+        28.600024399999995,
+        40.94999948,
+        1.0500000000000003
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:C108",
+      "bbox_mm": [
+        35.39997778,
+        29.05000116,
+        0.0,
+        37.600024180000005,
+        29.95000116,
+        1.0500000000000003
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:C109",
+      "bbox_mm": [
+        35.39997778,
+        32.05000024,
+        0.0,
+        37.600024180000005,
+        32.95000024,
+        1.0500000000000003
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:C110",
+      "bbox_mm": [
+        38.04999952,
+        29.8999775,
+        0.0,
+        38.94999952,
+        32.1000239,
+        1.0500000000000003
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:C115",
+      "bbox_mm": [
+        41.05000114,
+        28.89997696,
+        0.0,
+        41.95000114,
+        31.10002336,
+        1.0500000000000003
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:C116",
+      "bbox_mm": [
+        42.39997648,
+        26.55000108,
+        0.0,
+        44.60002288,
+        27.45000108,
+        1.0500000000000003
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:C117",
+      "bbox_mm": [
+        42.39997648,
+        40.550001019999996,
+        0.0,
+        44.60002288,
+        41.45000102,
+        1.0500000000000003
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:C118",
+      "bbox_mm": [
+        41.399975940000004,
+        31.0499997,
+        -2.6500000000000004,
+        43.600022339999995,
+        31.9499997,
+        -1.6
+      ],
+      "side_native": "A",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:C119",
+      "bbox_mm": [
+        42.39997648,
+        35.55000086,
+        0.0,
+        44.60002288,
+        36.45000086,
+        1.0500000000000003
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:C120",
+      "bbox_mm": [
+        39.8999764,
+        40.049999480000004,
+        -2.6500000000000004,
+        42.1000228,
+        40.94999948,
+        -1.6
+      ],
+      "side_native": "A",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:C121",
+      "bbox_mm": [
+        42.39997648,
+        34.049998779999996,
+        0.0,
+        44.60002288,
+        34.94999878,
+        1.0500000000000003
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:C122",
+      "bbox_mm": [
+        42.39997648,
+        37.0500004,
+        0.0,
+        44.60002288,
+        37.9500004,
+        1.0500000000000003
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:C123",
+      "bbox_mm": [
+        45.05000076,
+        34.899977660000005,
+        0.0,
+        45.95000076,
+        37.100024059999996,
+        1.0500000000000003
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:C124",
+      "bbox_mm": [
+        46.25,
+        36.1999768,
+        0.0,
+        47.15,
+        38.4000232,
+        1.0500000000000003
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:C125",
+      "bbox_mm": [
+        40.050000600000004,
+        41.89997636,
+        0.0,
+        40.950000599999996,
+        44.10002276,
+        1.0500000000000003
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:C126",
+      "bbox_mm": [
+        27.050001199999997,
+        30.89997804,
+        0.0,
+        27.950001200000003,
+        33.10002444,
+        1.0500000000000003
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:C127",
+      "bbox_mm": [
+        27.050001199999997,
+        33.39997558,
+        0.0,
+        27.950001200000003,
+        35.600021979999994,
+        1.0500000000000003
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:C128",
+      "bbox_mm": [
+        27.050001199999997,
+        36.3999772,
+        0.0,
+        27.950001200000003,
+        38.6000236,
+        1.0500000000000003
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:C129",
+      "bbox_mm": [
+        29.39997708,
+        33.05000078,
+        0.0,
+        31.600023480000004,
+        33.950000779999996,
+        1.0500000000000003
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:C130",
+      "bbox_mm": [
+        34.0499999,
+        34.899977660000005,
+        0.0,
+        34.949999899999995,
+        37.100024059999996,
+        1.0500000000000003
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:C131",
+      "bbox_mm": [
+        34.0499999,
+        40.899975819999995,
+        0.0,
+        34.949999899999995,
+        43.10002222,
+        1.0500000000000003
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:C132",
+      "bbox_mm": [
+        38.04999952,
+        33.89997712,
+        0.0,
+        38.94999952,
+        36.10002352,
+        1.0500000000000003
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:C133",
+      "bbox_mm": [
+        29.39997708,
+        39.049998939999995,
+        0.0,
+        31.600023480000004,
+        39.94999894,
+        1.0500000000000003
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:C134",
+      "bbox_mm": [
+        38.04999952,
+        41.89997636,
+        0.0,
+        38.94999952,
+        44.10002276,
+        1.0500000000000003
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:C135",
+      "bbox_mm": [
+        31.399975620000006,
+        36.54999886,
+        0.0,
+        33.60002202,
+        37.44999886,
+        1.0500000000000003
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:C136",
+      "bbox_mm": [
+        31.399975620000006,
+        40.550001019999996,
+        0.0,
+        33.60002202,
+        41.45000102,
+        1.0500000000000003
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:C137",
+      "bbox_mm": [
+        35.39997778,
+        34.049998779999996,
+        0.0,
+        37.600024180000005,
+        34.94999878,
+        1.0500000000000003
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:C138",
+      "bbox_mm": [
+        35.39997778,
+        43.0500011,
+        0.0,
+        37.600024180000005,
+        43.950001099999994,
+        1.0500000000000003
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:C139",
+      "bbox_mm": [
+        48.3,
+        40.399976800000005,
+        0.0,
+        49.2,
+        42.600023199999995,
+        1.0500000000000003
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:C112",
+      "bbox_mm": [
+        42.39997648,
+        32.54999924,
+        0.0,
+        44.60002288,
+        33.44999924,
+        1.0500000000000003
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "AudioFrontEnd:C113",
+      "bbox_mm": [
+        41.05000114,
+        26.39997688,
+        0.0,
+        41.95000114,
+        28.60002328,
+        1.0500000000000003
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    }
+  ],
+  "contacts": [
+    {
+      "board": "panel_frame",
+      "patch_panel_xy_mm": [
+        13.0,
+        1.5,
+        17.0,
+        5
+      ],
+      "upper_plane_z_mm": 0,
+      "lower_plane_z_mm": -1.6,
+      "area_mm2": 14,
+      "paired_support": true
+    },
+    {
+      "board": "panel_frame",
+      "patch_panel_xy_mm": [
+        58.0,
+        1.5,
+        62.0,
+        5
+      ],
+      "upper_plane_z_mm": 0,
+      "lower_plane_z_mm": -1.6,
+      "area_mm2": 14,
+      "paired_support": true
+    },
+    {
+      "board": "AudioFrontEnd",
+      "patch_panel_xy_mm": [
+        50.9,
+        29.8,
+        52.1,
+        32.8
+      ],
+      "upper_plane_z_mm": 0,
+      "lower_plane_z_mm": -1.6,
+      "area_mm2": 3.600000000000004,
+      "paired_support": true
+    },
+    {
+      "board": "AudioFrontEnd",
+      "patch_panel_xy_mm": [
+        50.9,
+        41.3,
+        52.1,
+        44.3
+      ],
+      "upper_plane_z_mm": 0,
+      "lower_plane_z_mm": -1.6,
+      "area_mm2": 3.6000000000000085,
+      "paired_support": true
+    },
+    {
+      "board": "AudioFrontEnd",
+      "patch_panel_xy_mm": [
+        22.9,
+        29.8,
+        24.1,
+        32.8
+      ],
+      "upper_plane_z_mm": 0,
+      "lower_plane_z_mm": -1.6,
+      "area_mm2": 3.600000000000004,
+      "paired_support": true
+    },
+    {
+      "board": "AudioFrontEnd",
+      "patch_panel_xy_mm": [
+        22.9,
+        41.3,
+        24.1,
+        44.3
+      ],
+      "upper_plane_z_mm": 0,
+      "lower_plane_z_mm": -1.6,
+      "area_mm2": 3.6000000000000085,
+      "paired_support": true
+    }
+  ],
+  "keepouts": [],
+  "checks": [
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "AudioFrontEnd:R101",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "AudioFrontEnd:R102",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "AudioFrontEnd:R103",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "AudioFrontEnd:R105",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "AudioFrontEnd:R109",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "AudioFrontEnd:R110",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "AudioFrontEnd:R111",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "AudioFrontEnd:R112",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "AudioFrontEnd:R113",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "AudioFrontEnd:R114",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "AudioFrontEnd:R115",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "AudioFrontEnd:R116",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "AudioFrontEnd:R117",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "AudioFrontEnd:R118",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "AudioFrontEnd:R119",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "AudioFrontEnd:R120",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "AudioFrontEnd:R121",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "AudioFrontEnd:R122",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "AudioFrontEnd:R106",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "AudioFrontEnd:R107",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "AudioFrontEnd:R108",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "AudioFrontEnd:C101",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "AudioFrontEnd:C102",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "AudioFrontEnd:C103",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "AudioFrontEnd:C104",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "AudioFrontEnd:C107",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "AudioFrontEnd:C108",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "AudioFrontEnd:C109",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "AudioFrontEnd:C110",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "AudioFrontEnd:C115",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "AudioFrontEnd:C116",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "AudioFrontEnd:C117",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "AudioFrontEnd:C119",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "AudioFrontEnd:C121",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "AudioFrontEnd:C122",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "AudioFrontEnd:C123",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "AudioFrontEnd:C124",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "AudioFrontEnd:C125",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "AudioFrontEnd:C126",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "AudioFrontEnd:C127",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "AudioFrontEnd:C128",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "AudioFrontEnd:C129",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "AudioFrontEnd:C130",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "AudioFrontEnd:C131",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "AudioFrontEnd:C132",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "AudioFrontEnd:C133",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "AudioFrontEnd:C134",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "AudioFrontEnd:C135",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "AudioFrontEnd:C136",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "AudioFrontEnd:C137",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "AudioFrontEnd:C138",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "AudioFrontEnd:C139",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "AudioFrontEnd:C112",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "AudioFrontEnd:C113",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:U101",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:U102",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:U103",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:U104",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:J101",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:J102",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:J103",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:R101",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:R102",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:R103",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:R104",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:R105",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:R109",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:R110",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:R111",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:R112",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:R113",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:R114",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:R115",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:R116",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:R117",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:R118",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:R119",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:R120",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:R121",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:R122",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:R106",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:R107",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:R108",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:C101",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:C102",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:C103",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:C104",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:C105",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:C106",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:C107",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:C108",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:C109",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:C110",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:C115",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:C116",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:C117",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:C118",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:C119",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:C120",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:C121",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:C122",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:C123",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:C124",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:C125",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:C126",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:C127",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:C128",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:C129",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:C130",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:C131",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:C132",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:C133",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:C134",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:C135",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:C136",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:C137",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:C138",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:C139",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:C112",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "AudioFrontEnd:C113",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "tool_fixture",
+      "tool": "tab0_cutting_bit",
+      "fixture": "removable_upper_comb",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "tool_fixture",
+      "tool": "tab0_cutting_bit",
+      "fixture": "monolithic_lower_nest",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "tool_fixture",
+      "tool": "tab0_shaft",
+      "fixture": "removable_upper_comb",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "tool_fixture",
+      "tool": "tab0_shaft",
+      "fixture": "monolithic_lower_nest",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "tool_fixture",
+      "tool": "tab1_cutting_bit",
+      "fixture": "removable_upper_comb",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "tool_fixture",
+      "tool": "tab1_cutting_bit",
+      "fixture": "monolithic_lower_nest",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "tool_fixture",
+      "tool": "tab1_shaft",
+      "fixture": "removable_upper_comb",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "tool_fixture",
+      "tool": "tab1_shaft",
+      "fixture": "monolithic_lower_nest",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "tool_fixture",
+      "tool": "tab2_cutting_bit",
+      "fixture": "removable_upper_comb",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "tool_fixture",
+      "tool": "tab2_cutting_bit",
+      "fixture": "monolithic_lower_nest",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "tool_fixture",
+      "tool": "tab2_shaft",
+      "fixture": "removable_upper_comb",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "tool_fixture",
+      "tool": "tab2_shaft",
+      "fixture": "monolithic_lower_nest",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "tool_fixture",
+      "tool": "tab3_cutting_bit",
+      "fixture": "removable_upper_comb",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "tool_fixture",
+      "tool": "tab3_cutting_bit",
+      "fixture": "monolithic_lower_nest",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "tool_fixture",
+      "tool": "tab3_shaft",
+      "fixture": "removable_upper_comb",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "tool_fixture",
+      "tool": "tab3_shaft",
+      "fixture": "monolithic_lower_nest",
+      "overlap_mm3": 0.0,
+      "pass": true
+    }
+  ],
+  "contact_checks": [
+    {
+      "board": "panel_frame",
+      "patch": [
+        13.0,
+        1.5,
+        17.0,
+        5
+      ],
+      "outside_laminate_mm2": 0.0,
+      "pass": true
+    },
+    {
+      "board": "panel_frame",
+      "patch": [
+        58.0,
+        1.5,
+        62.0,
+        5
+      ],
+      "outside_laminate_mm2": 0.0,
+      "pass": true
+    },
+    {
+      "board": "AudioFrontEnd",
+      "patch": [
+        50.9,
+        29.8,
+        52.1,
+        32.8
+      ],
+      "outside_laminate_mm2": 0.0,
+      "pass": true
+    },
+    {
+      "board": "AudioFrontEnd",
+      "patch": [
+        50.9,
+        41.3,
+        52.1,
+        44.3
+      ],
+      "outside_laminate_mm2": 0.0,
+      "pass": true
+    },
+    {
+      "board": "AudioFrontEnd",
+      "patch": [
+        22.9,
+        29.8,
+        24.1,
+        32.8
+      ],
+      "outside_laminate_mm2": 0.0,
+      "pass": true
+    },
+    {
+      "board": "AudioFrontEnd",
+      "patch": [
+        22.9,
+        41.3,
+        24.1,
+        44.3
+      ],
+      "outside_laminate_mm2": 0.0,
+      "pass": true
+    }
+  ],
+  "failures": [],
+  "geometry_checks_pass": true,
+  "exports": [
+    {
+      "step": {
+        "path": "mechanical/H11-panel-fixtures/runs/candidate03/Audio-75x75/B-up/locating_pin_0.step",
+        "sha256": "c930be70c22132d21292016b572bc4ce7822f1398e3ebc635130509854da474f",
+        "bytes": 5708
+      },
+      "stl": {
+        "path": "mechanical/H11-panel-fixtures/runs/candidate03/Audio-75x75/B-up/locating_pin_0.stl",
+        "sha256": "5ee11ac398acb54af0a4e43b7fa5ef5dbd3092573c3ff7a33d4f597a7a01263e",
+        "bytes": 25084
+      },
+      "valid_STEP": true,
+      "solid_count": 1,
+      "volume_mm3": 6.720063035569402,
+      "bounds_mm": [
+        64.075,
+        2.925,
+        -2.1,
+        65.925,
+        4.775,
+        0.4
+      ],
+      "STL_is_volume": true,
+      "name": "locating_pin_0",
+      "role": "locator",
+      "note": "Nominal 1.85 mm round / 1.4 x 1.85 relieved pin in H10 2 mm tooling hole. Actual fits require metrology."
+    },
+    {
+      "step": {
+        "path": "mechanical/H11-panel-fixtures/runs/candidate03/Audio-75x75/B-up/locating_pin_1.step",
+        "sha256": "8c4c2378467ed8e0812ceda10b841dd57861866c834bbeb9eee9140daf275421",
+        "bytes": 17881
+      },
+      "stl": {
+        "path": "mechanical/H11-panel-fixtures/runs/candidate03/Audio-75x75/B-up/locating_pin_1.stl",
+        "sha256": "aac24cb694d6bd7a4087431446a60a3559abd1b988bc569335631a226a81905f",
+        "bytes": 14284
+      },
+      "valid_STEP": true,
+      "solid_count": 1,
+      "volume_mm3": 5.78841723917159,
+      "bounds_mm": [
+        9.299999999999807,
+        2.925,
+        -2.1,
+        10.700000000000193,
+        4.775,
+        0.4
+      ],
+      "STL_is_volume": true,
+      "name": "locating_pin_1",
+      "role": "locator",
+      "note": "Nominal 1.85 mm round / 1.4 x 1.85 relieved pin in H10 2 mm tooling hole. Actual fits require metrology."
+    },
+    {
+      "step": {
+        "path": "mechanical/H11-panel-fixtures/runs/candidate03/Audio-75x75/B-up/comb_M3_reference_15.0.step",
+        "sha256": "269f9d157e315e8a7fe8f34d652976dfdafefa5318e969dcd6aa14df60a7aaa4",
+        "bytes": 9480
+      },
+      "stl": {
+        "path": "mechanical/H11-panel-fixtures/runs/candidate03/Audio-75x75/B-up/comb_M3_reference_15.0.stl",
+        "sha256": "e73beba22ca3f908524e0add7edc29055417e8c51df4e91818a13438a1b94425",
+        "bytes": 50284
+      },
+      "valid_STEP": true,
+      "solid_count": 1,
+      "volume_mm3": 240.33183799961574,
+      "bounds_mm": [
+        12.0,
+        -8.0,
+        -21.0,
+        18.0,
+        -2.0,
+        7.0
+      ],
+      "STL_is_volume": true,
+      "name": "comb_M3_reference_15.0",
+      "role": "hardware",
+      "note": "Non-threaded allocated fastener; actual thread, washer, preload and torque pending."
+    },
+    {
+      "step": {
+        "path": "mechanical/H11-panel-fixtures/runs/candidate03/Audio-75x75/B-up/comb_M3_reference_60.0.step",
+        "sha256": "889786418350bd7576c74b6f96e888a9b006ea849e27417e56dc1547ee09478c",
+        "bytes": 9480
+      },
+      "stl": {
+        "path": "mechanical/H11-panel-fixtures/runs/candidate03/Audio-75x75/B-up/comb_M3_reference_60.0.stl",
+        "sha256": "8e66cc0ce98a69b83b2f987168ca3a7af2682706d3ea78f087faa4a0b02321e1",
+        "bytes": 50284
+      },
+      "valid_STEP": true,
+      "solid_count": 1,
+      "volume_mm3": 240.33183799961574,
+      "bounds_mm": [
+        57.0,
+        -8.0,
+        -21.0,
+        63.0,
+        -2.0,
+        7.0
+      ],
+      "STL_is_volume": true,
+      "name": "comb_M3_reference_60.0",
+      "role": "hardware",
+      "note": "Non-threaded allocated fastener; actual thread, washer, preload and torque pending."
+    },
+    {
+      "step": {
+        "path": "mechanical/H11-panel-fixtures/runs/candidate03/Audio-75x75/B-up/removable_upper_comb.step",
+        "sha256": "d0ddd1ed0ac6b4d29cf12962e377ba8cfdf84e0e212b445187e59783ed95a538",
+        "bytes": 157298
+      },
+      "stl": {
+        "path": "mechanical/H11-panel-fixtures/runs/candidate03/Audio-75x75/B-up/removable_upper_comb.stl",
+        "sha256": "9b35160968b262762e9863b196046aa93cc15a47becd4a6a0c1a86351b2df46e",
+        "bytes": 51484
+      },
+      "valid_STEP": true,
+      "solid_count": 1,
+      "volume_mm3": 1102.4579492070363,
+      "bounds_mm": [
+        12.0,
+        -8.0,
+        0.0,
+        63.0,
+        44.3,
+        5.6
+      ],
+      "STL_is_volume": true,
+      "name": "removable_upper_comb",
+      "role": "fixture",
+      "note": "Explicit allocated comb; stiffness/preload is not qualified. Lift fully before loading/flipping."
+    },
+    {
+      "step": {
+        "path": "mechanical/H11-panel-fixtures/runs/candidate03/Audio-75x75/B-up/monolithic_lower_nest.step",
+        "sha256": "93831365f622c9cef4be322ccfcd053144ec11449dd51e50589f066fd01e9525",
+        "bytes": 300659
+      },
+      "stl": {
+        "path": "mechanical/H11-panel-fixtures/runs/candidate03/Audio-75x75/B-up/monolithic_lower_nest.stl",
+        "sha256": "5d29df03a52eedd57bb1ac1d7cc42b0bd43727e3c9f1eadf294263fc58c01cc1",
+        "bytes": 273084
+      },
+      "valid_STEP": true,
+      "solid_count": 1,
+      "volume_mm3": 50981.63361650189,
+      "bounds_mm": [
+        -12.0,
+        -12.0,
+        -22.0,
+        87.0,
+        87.0,
+        3.0
+      ],
+      "STL_is_volume": true,
+      "name": "monolithic_lower_nest",
+      "role": "fixture",
+      "note": "All support roots, edge stops, frame rails and comb mounts are connected to the base; machining/material/ESD grade pending."
+    },
+    {
+      "step": {
+        "path": "mechanical/H11-panel-fixtures/runs/candidate03/Audio-75x75/B-up/H10_panel_reference.step",
+        "sha256": "9aa719f0ea3d3c490d1befb4ba02b9872fde01c7b1513fac80ac315cf24fe70c",
+        "bytes": 120825
+      },
+      "stl": {
+        "path": "mechanical/H11-panel-fixtures/runs/candidate03/Audio-75x75/B-up/H10_panel_reference.stl",
+        "sha256": "009b7ce59ba11daf8add9020d5b674db80f8b4fe1fe903fe7ee2f4b451c7981b",
+        "bytes": 82484
+      },
+      "valid_STEP": true,
+      "solid_count": 1,
+      "volume_mm3": 8645.720355262765,
+      "bounds_mm": [
+        0.0,
+        0.0,
+        -1.6,
+        75.0,
+        75.0,
+        0.0
+      ],
+      "STL_is_volume": true,
+      "name": "H10_panel_reference",
+      "role": "reference",
+      "note": "Exact H10 GKO and three tooling holes; component PTH/NPTH holes omitted from laminate solid except tooling. Not new fabrication CAM."
+    },
+    {
+      "step": {
+        "path": "mechanical/H11-panel-fixtures/runs/candidate03/Audio-75x75/B-up/assembled_component_clearance_envelopes.step",
+        "sha256": "448f2d4078c33873a6c3d4a06d73b8c60585a659fd0b6270b5ddcd7d8641a57e",
+        "bytes": 1134178
+      },
+      "stl": {
+        "path": "mechanical/H11-panel-fixtures/runs/candidate03/Audio-75x75/B-up/assembled_component_clearance_envelopes.stl",
+        "sha256": "5aa3bbf5c5e93fa3231c832d71222b2ae9dc1084926f111926cb2852aa8d5ed5",
+        "bytes": 39684
+      },
+      "valid_STEP": true,
+      "solid_count": 66,
+      "volume_mm3": 679.4703078184575,
+      "bounds_mm": [
+        22.76198172,
+        26.39997688,
+        -4.95,
+        52.23801878,
+        49.4779989,
+        1.05
+      ],
+      "STL_is_volume": true,
+      "name": "assembled_component_clearance_envelopes",
+      "role": "reference",
+      "note": "Conservative occupied XY with allocated Z; not vendor component STEP."
+    },
+    {
+      "name": "continuous_tool_sweeps",
+      "role": "check_only",
+      "step": {
+        "path": "mechanical/H11-panel-fixtures/runs/candidate03/Audio-75x75/B-up/continuous_tool_sweeps.step",
+        "sha256": "8a4b7a2264804b1f9ebed0089621a056a47514459a876a54a3be281ef3aebce6",
+        "bytes": 6353426
+      },
+      "stl": {
+        "path": "mechanical/H11-panel-fixtures/runs/candidate03/Audio-75x75/B-up/continuous_tool_sweeps.stl",
+        "sha256": "ca0a1edc63ba9a906e63f81282be2a1c9ccb551a8d071b07f8b1274c9c79e627",
+        "bytes": 310484
+      },
+      "valid_STEP": true,
+      "solid_count": 16,
+      "volume_mm3": 20031.72588622977,
+      "bounds_mm": [
+        14.99999999999961,
+        22.89999999999961,
+        -2.2,
+        60.00000000000039,
+        51.600000000000385,
+        45.0
+      ],
+      "STL_is_volume": true
+    }
+  ],
+  "tool_allocation": {
+    "cutter_diameter_mm": 1,
+    "cutter_z_mm": [
+      -2.2,
+      2.3
+    ],
+    "flute_length_mm": 4.5,
+    "shaft_diameter_mm": 3.175,
+    "shaft_z_mm": [
+      2.3,
+      25
+    ],
+    "coaxial_extractor_outer_diameter_mm": 8,
+    "extractor_z_mm": [
+      8,
+      18
+    ],
+    "collet_diameter_mm": 12,
+    "collet_z_mm": [
+      25,
+      45
+    ],
+    "dimensional_reference": "UNION TOOL RCM FT 1.0 X 4.5, product code 1555100, total length38.1mm, shank3.175; official shop snapshot shows stock x, not procurement availability. Cutter tolerance/transition/chucking/extractor unapproved.",
+    "selected_tool_purchase": null,
+    "spindle_feed_runout_vacuum": null,
+    "continuous_sweep": true,
+    "nominal_cut_paths": [
+      {
+        "tab": 0,
+        "points_mm": [
+          [
+            54.0,
+            28.9
+          ],
+          [
+            54.0,
+            34.1
+          ]
+        ]
+      },
+      {
+        "tab": 1,
+        "points_mm": [
+          [
+            21.0,
+            28.9
+          ],
+          [
+            21.0,
+            34.1
+          ]
+        ]
+      },
+      {
+        "tab": 2,
+        "points_mm": [
+          [
+            54.0,
+            40.4
+          ],
+          [
+            54.0,
+            45.6
+          ]
+        ]
+      },
+      {
+        "tab": 3,
+        "points_mm": [
+          [
+            21.0,
+            40.4
+          ],
+          [
+            21.0,
+            45.6
+          ]
+        ]
+      }
+    ]
+  },
+  "flip_contract": {
+    "operation": "Physical 180 degree rotation about Y through (W/2,0,-t/2), after unclamping and removing tooling pins. Do not flip the clamped fixture.",
+    "point_map": [
+      "W-x",
+      "y",
+      "-t-z"
+    ],
+    "CPL_rewrite": false,
+    "A_up": "depanel candidate",
+    "B_up": "clamped visual/second-side geometry review only; not approved reflow/printing carrier"
+  },
+  "limitations": [
+    "Contact force, flatness, dynamic deflection and MLCC strain untested.",
+    "Nonsealed no-contact microphone shield is not validated against fine particles.",
+    "Thread/spring/shim details, machining tolerance and actual router assembly not selected.",
+    "Panel frame contact supports are not proof of stencil/reflow/placement carrier qualification.",
+    "All external USB/FFC/PH/SH mates and microphone wires absent while depaneling.",
+    "DNP lands and copper test points remain excluded from contact despite zero body height.",
+    "No machine coordinates, pick-up center, zero angle or clamp preload approved."
+  ]
+}

@@ -1,0 +1,17 @@
+import {Store} from '../../../foundation/store.mjs';
+import {createServer} from '../../../foundation/server.mjs';
+import {Attachments} from '../../../foundation/attachments.mjs';
+import {mkdirSync,writeFileSync} from 'node:fs';
+import {fileURLToPath} from 'node:url';
+import {resolve,dirname} from 'node:path';
+const root=resolve(dirname(fileURLToPath(import.meta.url)),'..');
+mkdirSync(resolve(root,'evidence/private'),{recursive:true});
+const runId=crypto.randomUUID();
+const store=new Store(resolve(root,`evidence/private/network-test-03c-${runId}.sqlite`));
+const device=store.issueDevice('Android isolated integration test');
+writeFileSync(resolve(root,'evidence/private/network.credentials.local.json'),JSON.stringify({token:device.token,url:'http://127.0.0.1:4181'}),{mode:0o600});
+const attachments=new Attachments(store,{directory:resolve(root,`evidence/private/attachments-03c-${runId}`)});
+const server=createServer(store,{logger:()=>{},attachments});
+server.listen(4181,'127.0.0.1',()=>console.log('Isolated Android test fixture http://127.0.0.1:4181 (credential saved privately)'));
+const stop=()=>server.close(()=>{store.revoke(device,device.id);store.close();process.exit(0);});
+process.once('SIGINT',stop);process.once('SIGTERM',stop);

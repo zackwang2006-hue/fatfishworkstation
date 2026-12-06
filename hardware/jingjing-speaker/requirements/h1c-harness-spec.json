@@ -1,0 +1,217 @@
+{
+  "revision": "H1C-compact-harness-1",
+  "status": "ENGINEERING_DRAWING_REQUIREMENTS_NOT_ORDERED_OR_TESTED",
+  "board_link": {
+    "connectors": {
+      "mpn": "FH12-20S-0.5SH(55)",
+      "code": "C596730",
+      "quantity": 2,
+      "source_url": "https://www.hirose.com/en/product/p/CL0586-0524-9-55",
+      "current_rating_per_pin_A": 0.5,
+      "contact": "bottom",
+      "closed_height_max_mm": 2.2,
+      "open_latch_reference_mm": 4.8
+    },
+    "cable": {
+      "procurement": "custom FFC candidate; no stock Ccode claimed",
+      "code": null,
+      "quantity": 1,
+      "length_mm": 50,
+      "length_tolerance_mm": 1,
+      "length_freeze_requires_actual_route": true,
+      "positions": 20,
+      "pitch_mm": 0.5,
+      "width_mm": 10.5,
+      "width_tolerance_mm": 0.05,
+      "end_thickness_mm": 0.3,
+      "end_thickness_tolerance_mm": 0.03,
+      "exposed_copper_each_end_mm": 4.0,
+      "exposed_copper_tolerance_mm": 0.05,
+      "stiffener_each_end_mm": 8.0,
+      "stiffener_tolerance_mm": 0.5,
+      "flat_end_contacts": "opposite faces when cable is laid flat",
+      "installed_contacts": "both ends face -worldZ on A-side bottom-contact sockets",
+      "minimum_static_radius_mm": 5,
+      "radius_basis": "engineering allocated space only, supplier bend/life guarantee outstanding",
+      "conductor_thickness_target_mm": 0.035,
+      "conductor_width_target_mm": 0.3,
+      "cable_ampacity_guarantee": null,
+      "minimum_ampacity_procurement_requirement_A": 0.5,
+      "total_bulk_thickness_mm": null,
+      "bulk_thickness_allocation_mm": 0.33,
+      "bulk_thickness_allocation_basis": "Conservatively sweep custom end-thickness maximum0.33mm along the full CAD ribbon; actual vendor bulk thickness unknown.0.35mm is the FH12 allowed end-thickness upper bound, not this sweep.",
+      "connector_allowed_end_thickness_mm": [
+        0.25,
+        0.35
+      ],
+      "cad_centerline_bend_radius_mm": 5.165,
+      "cad_inner_bend_radius_mm": 5.0,
+      "cad_insertion_depth_assumption_mm": 3.5,
+      "insertion_latch_access_and_ampacity_validated": false,
+      "cad_sweep_source": {
+        "path": "mechanical/H4-slim/harness/H4_FFC_20way_50mm_fold_envelope.step",
+        "sha256": "ce059bac651a50aa2a35b556bf00b73f6da89e55a2211ada63cec9ced3342e1a",
+        "status": "Engineering envelope, not qualified manufactured FFC; independent STEP binding avoids report-interface hash cycle."
+      }
+    },
+    "pin_mapping": [
+      {
+        "main_J2": "1",
+        "audio_J101": "1",
+        "net": "GND"
+      },
+      {
+        "main_J2": "2",
+        "audio_J101": "2",
+        "net": "3V3_AUDIO"
+      },
+      {
+        "main_J2": "3",
+        "audio_J101": "3",
+        "net": "GND"
+      },
+      {
+        "main_J2": "4",
+        "audio_J101": "4",
+        "net": "AUDIO_MCLK"
+      },
+      {
+        "main_J2": "5",
+        "audio_J101": "5",
+        "net": "GND"
+      },
+      {
+        "main_J2": "6",
+        "audio_J101": "6",
+        "net": "ADC_BCLK"
+      },
+      {
+        "main_J2": "7",
+        "audio_J101": "7",
+        "net": "ADC_LRCK"
+      },
+      {
+        "main_J2": "8",
+        "audio_J101": "8",
+        "net": "ADC_SDOUT"
+      },
+      {
+        "main_J2": "9",
+        "audio_J101": "9",
+        "net": "GND"
+      },
+      {
+        "main_J2": "10",
+        "audio_J101": "10",
+        "net": "DAC_BCLK"
+      },
+      {
+        "main_J2": "11",
+        "audio_J101": "11",
+        "net": "DAC_LRCK"
+      },
+      {
+        "main_J2": "12",
+        "audio_J101": "12",
+        "net": "DAC_SDIN"
+      },
+      {
+        "main_J2": "13",
+        "audio_J101": "13",
+        "net": "GND"
+      },
+      {
+        "main_J2": "14",
+        "audio_J101": "14",
+        "net": "I2C_SDA"
+      },
+      {
+        "main_J2": "15",
+        "audio_J101": "15",
+        "net": "I2C_SCL"
+      },
+      {
+        "main_J2": "16",
+        "audio_J101": "16",
+        "net": "MIC_HW_RUN"
+      },
+      {
+        "main_J2": "17",
+        "audio_J101": "17",
+        "net": "GND"
+      },
+      {
+        "main_J2": "18",
+        "audio_J101": "18",
+        "net": "DAC_OUTP"
+      },
+      {
+        "main_J2": "19",
+        "audio_J101": "19",
+        "net": "DAC_OUTN"
+      },
+      {
+        "main_J2": "20",
+        "audio_J101": "20",
+        "net": "GND"
+      }
+    ],
+    "ground_pins": [
+      1,
+      3,
+      5,
+      9,
+      13,
+      17,
+      20
+    ],
+    "orientation_conditions": [
+      "Both port mouths face world +Y",
+      "Both native pin1 positions lie world +X",
+      "U-fold without axial twist; verify purchased cable pin1->1 electrically before power"
+    ],
+    "signal_integrity": [
+      "Retain Main R26-R31 51ohm source series resistors and Audio R104 51ohm ADC_SDOUT source termination",
+      "Shared MCLK4.096MHz and original I2S0 TDM / I2S1 stereo contracts unchanged",
+      "I2C initial100kHz; 2.2k pullups maintained; enable400k only after far-end rise-time measurement",
+      "No cable impedance/crosstalk measurement or capacitance acceptance is claimed"
+    ],
+    "rejected_catalog": [
+      {
+        "code": "C42434295",
+        "mpn": "FFC-0.5-20P-100mm-B",
+        "source": "sources/h1c/SHOUHAN-FFC-C42434295.pdf",
+        "reason": "3mm exposed copper and4mm stiffener below Hirose3.5/4.5min; width max10.58 exceeds10.57",
+        "sha256": "1cd679649c064c59f723cb17a4712ce2332c0a9762344883960a87de62ee80c6"
+      }
+    ],
+    "unselected_catalog_backup": [
+      {
+        "code": "C20615846",
+        "mpn": "FFC-0.5-20-100-B-4-8",
+        "url": "https://www.lcsc.com/product-detail/C20615846.html",
+        "stock_snapshot": 920,
+        "stock_query_date_local": "2026-12-06",
+        "stock_not_reserved": true,
+        "drawing_download_result": "timeout retained; tolerances not accepted;100mm not selected"
+      }
+    ]
+  },
+  "microphone_links": {
+    "count": 2,
+    "board_connectors": "C160404 JST SM04B-SRSS-TB(LF)(SN),4 pieces included in PCB BOM",
+    "harness_housing": "JST SH mating family; exact complete crimped assembly and dimensions not released",
+    "wires_per_link": 4,
+    "pinmap": {
+      "1": "GND",
+      "2": "MIC_VDD",
+      "3": "GND",
+      "4": "MICn_OUT"
+    },
+    "length": "matched, actual route from audio104.5 to skin210 still to measure",
+    "routing": "pair MIC_OUT with its adjacent GND, pair MIC_VDD with other GND; retain away from PA/Buck/FFC digital edges",
+    "electrical_caution": "MIC_VDD remains gated by U103; U104 analog hardmute stays on audio core; do not substitute3V3_AUDIO at pod",
+    "verification": "remote cable pickup/ESD/capacitance/phase response not measured"
+  },
+  "safety": "Not a Qwiic or generic4pin accessory interface"
+}

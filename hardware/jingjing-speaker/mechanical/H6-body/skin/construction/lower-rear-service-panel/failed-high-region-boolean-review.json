@@ -1,0 +1,256 @@
+{
+  "status": "PAIRED_REAR_SERVICE_PARTS_AUTHOR_CANDIDATE_REQUIRES_INDEPENDENT_STATIC_AND_MOTION_REVIEW",
+  "parts": [
+    {
+      "logical_id": "skirt",
+      "path": "output\\parts\\H6_skirt_lower_panel_service.stl",
+      "sha256": "1eb462d05f2e6a2523254d7fd5c7ea726360ef728685f3e94d03041e192e306a",
+      "volume_mm3": 68545.72124561199,
+      "center_mass_mm": [
+        0.037973054760037414,
+        -6.701569576852611,
+        105.77175574900879
+      ],
+      "closed": true,
+      "connected_components": 1,
+      "bounds_mm": [
+        [
+          -55.66114044189453,
+          -35.61122131347656,
+          67.98629760742188
+        ],
+        [
+          55.662330627441406,
+          38.38425064086914,
+          164.3693389892578
+        ]
+      ]
+    },
+    {
+      "logical_id": "rear_cover",
+      "path": "output\\parts\\H6_curved_cover_lower_panel_service.stl",
+      "sha256": "c5bfeca4404abdbf187cd4eb52c498ea9664f0e2c5c2c748016d67e387f0279c",
+      "volume_mm3": 24602.63567298176,
+      "center_mass_mm": [
+        2.5151302610669073,
+        27.964152976434374,
+        118.89408233093087
+      ],
+      "closed": true,
+      "connected_components": 1,
+      "bounds_mm": [
+        [
+          -45.47844696044922,
+          -0.5183601975440979,
+          72.2
+        ],
+        [
+          54.75328826904297,
+          74.71043395996094,
+          163.85000610351562
+        ]
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "path": "C:\\FatFishWorkstation\\hardware\\jingjing-speaker\\mechanical\\H6-body\\skin\\construction\\lower-rear-service-panel\\fixed_skirt_before_part_cleanup.stl",
+      "sha256": "772b9103dc60bb00af3ef32c606b8e495bbb0624ebef9cfbf5420d02b24643ba"
+    },
+    {
+      "path": "C:\\FatFishWorkstation\\hardware\\jingjing-speaker\\mechanical\\H6-body\\joints\\construction\\bezel-service\\actual_bezel_plusY50_negative.npz",
+      "sha256": "8ee4b53d858604109093655f3736a6d8409a39551fe584f5e6d9d79e9f04c065"
+    },
+    {
+      "path": "C:\\FatFishWorkstation\\hardware\\jingjing-speaker\\mechanical\\H6-body\\joints\\output\\H6_curved_cover_thermal_side_relief.stl",
+      "sha256": "98ceab8d7460ce3ed6f74b899af9e70a3ac252472660eecfd4bea032dfe95364"
+    }
+  ],
+  "fixed_seam_edge_finishing_trims": [
+    {
+      "path": "construction\\lower-rear-service-panel\\fixed_skirt_seam_trim_001.stl",
+      "sha256": "ef228b9e0895800d8c992c7e32a4b3ecf5aab7b45679692205a01cf2f8473704",
+      "volume_mm3": 2.501874865269979,
+      "bounds_mm": [
+        [
+          -17.27276581043159,
+          24.357517776229454,
+          71.25701904296875
+        ],
+        [
+          -10.334509343611188,
+          27.78209791096422,
+          71.9
+        ]
+      ],
+      "disposition": "Sub0.7mm seam-edge return/finish candidate; explicitly archived, not a separate loose print component."
+    },
+    {
+      "path": "construction\\lower-rear-service-panel\\fixed_skirt_seam_trim_002.stl",
+      "sha256": "f8a151e5018468de961421be02cf5a618f8187f7f849cb5d484655cdea23d4b7",
+      "volume_mm3": 0.004003115557332219,
+      "bounds_mm": [
+        [
+          -35.433563232421875,
+          36.018479468882255,
+          89.49778747558594
+        ],
+        [
+          -33.3,
+          38.04233169555664,
+          90.0
+        ]
+      ],
+      "disposition": "Sub0.7mm seam-edge return/finish candidate; explicitly archived, not a separate loose print component."
+    },
+    {
+      "path": "construction\\lower-rear-service-panel\\fixed_skirt_seam_trim_003.stl",
+      "sha256": "8bbbc124fce7bcc2353691b2218051d2cdc2a55edb395a7d714235c6398ee67a",
+      "volume_mm3": 0.0005910859670727834,
+      "bounds_mm": [
+        [
+          -19.498888418325453,
+          22.535900115966797,
+          81.08000183105469
+        ],
+        [
+          -19.0,
+          23.4,
+          81.0999984741211
+        ]
+      ],
+      "disposition": "Sub0.7mm seam-edge return/finish candidate; explicitly archived, not a separate loose print component."
+    },
+    {
+      "path": "construction\\lower-rear-service-panel\\fixed_skirt_seam_trim_004.stl",
+      "sha256": "3aea645054c9cd7ea8320bc247a6c3df0f810cf57bfaf31908a32729e12b6b9c",
+      "volume_mm3": 1.0484019671805547e-07,
+      "bounds_mm": [
+        [
+          -33.90690612792969,
+          37.23481090393257,
+          88.9926717659937
+        ],
+        [
+          -33.3,
+          37.74311828613281,
+          88.99933857462985
+        ]
+      ],
+      "disposition": "Sub0.7mm seam-edge return/finish candidate; explicitly archived, not a separate loose print component."
+    },
+    {
+      "path": "construction\\lower-rear-service-panel\\fixed_skirt_seam_trim_005.stl",
+      "sha256": "adf9d6ea07f201454d0ad5bf03e030b86f083375e393b12eeb3a92fbc45cd9b9",
+      "volume_mm3": 5.729648752730391e-08,
+      "bounds_mm": [
+        [
+          33.3,
+          28.415638995473337,
+          89.0
+        ],
+        [
+          33.843482971191406,
+          28.69746208190918,
+          89.59924860137203
+        ]
+      ],
+      "disposition": "Sub0.7mm seam-edge return/finish candidate; explicitly archived, not a separate loose print component."
+    },
+    {
+      "path": "construction\\lower-rear-service-panel\\fixed_skirt_seam_trim_006.stl",
+      "sha256": "6f5da22bc36e4cc45412bf469e19696140e2a8c211ce407aa636bd089f6d00a1",
+      "volume_mm3": 3.794584292615699e-08,
+      "bounds_mm": [
+        [
+          33.3,
+          30.1855525970459,
+          87.0
+        ],
+        [
+          33.819156646728516,
+          30.484561920166016,
+          87.50294494628906
+        ]
+      ],
+      "disposition": "Sub0.7mm seam-edge return/finish candidate; explicitly archived, not a separate loose print component."
+    },
+    {
+      "path": "construction\\lower-rear-service-panel\\fixed_skirt_seam_trim_007.stl",
+      "sha256": "fa97cb0a77b07cfd4e48dabb1eb14d1840fb7fcafc7e0b40e94aef5242ad0f73",
+      "volume_mm3": 2.5676357868020574e-09,
+      "bounds_mm": [
+        [
+          -33.4458122253418,
+          30.18004711532548,
+          87.50042992878932
+        ],
+        [
+          -33.3,
+          30.219463022815138,
+          87.55606426668228
+        ]
+      ],
+      "disposition": "Sub0.7mm seam-edge return/finish candidate; explicitly archived, not a separate loose print component."
+    },
+    {
+      "path": "construction\\lower-rear-service-panel\\fixed_skirt_seam_trim_008.stl",
+      "sha256": "17c861862fc5b1e8e50cb6b4d6b9cdc6d97b95dcf69030667b0b0be7815568d4",
+      "volume_mm3": 2.2591607802459974e-09,
+      "bounds_mm": [
+        [
+          -33.478431701660156,
+          37.18402608143871,
+          88.49694524289949
+        ],
+        [
+          -33.3,
+          37.3291130065918,
+          88.49986590101459
+        ]
+      ],
+      "disposition": "Sub0.7mm seam-edge return/finish candidate; explicitly archived, not a separate loose print component."
+    }
+  ],
+  "bezel_cut_numerical_residues": [
+    {
+      "path": "construction\\lower-rear-service-panel\\bezel_difference_residue_001.stl",
+      "sha256": "663b7dbe4b1ad5425facb0aa50e58c67f1e7096f82705f20ad092d5848297996",
+      "volume_mm3": 0.0032246482715767577,
+      "faces": 16,
+      "closed": true
+    },
+    {
+      "path": "construction\\lower-rear-service-panel\\bezel_difference_residue_002.stl",
+      "sha256": "a28071fe8a6742cc864a1d28c5c8e5e89406513a15122c8af2c55a8e3edcf463",
+      "volume_mm3": 9.365132189357676e-05,
+      "faces": 8,
+      "closed": true
+    },
+    {
+      "path": "construction\\lower-rear-service-panel\\bezel_difference_residue_003.stl",
+      "sha256": "f4704ffadcec85767fb5617f88d515806966d9ad88d5b924db878d96680805e0",
+      "volume_mm3": 6.102950165208415e-05,
+      "faces": 28,
+      "closed": true
+    },
+    {
+      "path": "construction\\lower-rear-service-panel\\bezel_difference_residue_004.stl",
+      "sha256": "5561887591da702435713a0fc9d450fc27412597b599489d08c6df92bddee351",
+      "volume_mm3": 4.22947216574973e-07,
+      "faces": 4,
+      "closed": true
+    }
+  ],
+  "bezel_continuous_passage_removed_mm3": 32.693118207505904,
+  "fixed_skirt_vs_actual_stand_plusY60_clearance_negative_mm3": 0.0,
+  "fixed_skirt_vs_actual_bezel_plusY50_clearance_negative_mm3": 1.1585538410308834e-15,
+  "paired_static_overlap_mm3": 0.00017303140104334283,
+  "cover_above_Z90p5_symmetric_difference_mm3": -609.8570584642711,
+  "closure": "Original lower rear skirt becomes a continuation of the removable curved cover with0.30mm seam to the fixed skirt; two real hidden ribs join the extension. The369mm3 isolated center return remains in the transferred physical panel.",
+  "service_order": "Remove cover4 screws \u2192 cover+Y50 while fork/bezel remain \u2192 bezel+Y50 \u2192 upper fork4M3 release \u2192 wholeS6 assembly+Y180. Actual independent sweep still required.",
+  "limits": [
+    "Thin seam-edge finishing includes explicitly archived sub0.7mm return fragments, not a claim every art point is preserved.",
+    "Rib strength, molding/printing shrinkage, support cleanup and thermal/acoustic performance remain unqualified."
+  ]
+}

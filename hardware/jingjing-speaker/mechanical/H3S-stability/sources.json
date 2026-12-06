@@ -1,0 +1,98 @@
+{
+  "access_date": "2026-12-05",
+  "formula_scope": "Static force and moment balance; friction threshold. No product safety standard compliance asserted.",
+  "sources": [
+    {
+      "id": "static_equilibrium",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium",
+      "publisher": "OpenStax / Rice University",
+      "status": "Browser opened primary publisher page",
+      "used_for": "sum F=0 and sum torque=0; tipping equations derived in project"
+    },
+    {
+      "id": "friction",
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/6-2-friction",
+      "publisher": "OpenStax / Rice University",
+      "status": "Browser opened primary publisher page",
+      "used_for": "fs <= mu_s N; mu actual value requires test"
+    },
+    {
+      "id": "stability",
+      "url": "https://openstax.org/books/college-physics-2e/pages/9-3-stability",
+      "publisher": "OpenStax / Rice University",
+      "status": "Browser opened earlier in this study",
+      "used_for": "Support and COM relationship, no measured product conclusion"
+    },
+    {
+      "id": "core304",
+      "url": "https://www.outokumpu.com/-/media/files/products/core/outokumpu-core-range-datasheet.pdf",
+      "publisher": "Outokumpu",
+      "status": "Root independently checked original datasheet p10 Table7; this subagent browser open returned access error twice, not claimed locally downloaded",
+      "provided_by": "root during this task",
+      "reference_values": {
+        "density_g_cm3": 7.9,
+        "E_GPa": 200
+      },
+      "used_for": "Root CAD steel density; not selected purchased steel specification or strength release"
+    },
+    {
+      "id": "petg_reference",
+      "url": "https://prusament.com/wp-content/uploads/2022/10/PETG_Prusament_TDS_2021_10_EN.pdf",
+      "publisher": "Prusa Research",
+      "status": "Opened earlier in this study",
+      "reference_values": {
+        "density_g_cm3": 1.27
+      },
+      "used_for": "Material-density reference only; NOT the CAD polymer density1.15 and NOT source of character mass budget"
+    },
+    {
+      "id": "steel_early_reference",
+      "url": "https://www.ssab.com/-/media/files/en/support/certificates/885en-epd-hot-rolled-steel-plates.pdf?m=20250313111825",
+      "publisher": "SSAB",
+      "status": "Opened earlier in study",
+      "reference_values": {
+        "density_g_cm3": 7.85
+      },
+      "used_for": "Initial dimensional estimate only, superseded by root Core3047.9 CAD assumption"
+    }
+  ],
+  "geometry_sources": [
+    {
+      "path": "mechanical/H1R2/evidence/A_iteration1_meshes.npz",
+      "sha256": "244475c3c95e3ebc46b991be983f0d53efea2ca204b74d4a4dc4c53f8905d3fd"
+    },
+    {
+      "path": "mechanical/H1R2/evidence/A_iteration1_meshes.json",
+      "sha256": "741c1ae875a946bde0454bf3ca56a4103e2344f48d059a70cd371edd3b8d42d1"
+    },
+    {
+      "path": "mechanical/H1R2/evidence/final-independent-readback.json",
+      "used_for": "A2 Body/Head/Skirt vertex delta0 applicability, not mass/strength"
+    },
+    {
+      "path": "mechanical/H1R3-face/evidence/R3e-saved-file-readback.json",
+      "sha256": "4956dcc5bcc2dd8f6b4ba3d9e894082c386e61ee1bb30be427a4c599fe5b7e6a",
+      "used_for": "Models reports65 nonHead meshes unchanged fromA2; shoe/body contact applicability only. Headmass and COM remain unbuilt-budget assumptions, not recomputed from surface geometry."
+    }
+  ],
+  "cad_snapshots": [
+    {
+      "path": "history/S1-180g-CAD/support-cad-report.json",
+      "sha256": "b3024957dae8b5a76e5db1f617c447b69f247c0523b9636a1c720e457329ddb5",
+      "stand_mass_g_nominal": 306.13810686248246
+    },
+    {
+      "path": "history/S2-before-cover-fasteners/support-cad-report.json",
+      "sha256": "ead5a6b578d961beeb220f4fa7b9aad4417e926c6f00d17cf77f4544089efb28",
+      "stand_mass_g_nominal": 373.91763913579257,
+      "status": "Superseded: cover retention changed"
+    },
+    {
+      "path": "input-snapshots/9c69665d232805529db35c8f0314ac583b2d8878a6c44955ea7e1d670e21339c.json",
+      "sha256": "9c69665d232805529db35c8f0314ac583b2d8878a6c44955ea7e1d670e21339c",
+      "stand_mass_g_nominal": 374.61261459743747,
+      "status": "Current S2 root-frozen source; primary evaluation usesR0 and ground-13"
+    }
+  ],
+  "character_mass_budget": "Engineering allocation only; not derived from source surface volume or reference density"
+}

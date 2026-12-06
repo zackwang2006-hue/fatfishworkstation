@@ -1,0 +1,31 @@
+import {createHash} from 'node:crypto';
+import {Fault,canonical} from './store.mjs';
+import {VOICE_LIMITS,VOICE_TERMINAL,validateVoiceMutation,validateVoiceTask,voiceId,voiceInteger} from './contracts/voice.mjs';
+export const VOICE_SCHEMA=`CREATE TABLE IF NOT EXISTS voice_tasks(id TEXT PRIMARY KEY,device_id TEXT NOT NULL,epoch TEXT NOT NULL,json TEXT NOT NULL);
+CREATE INDEX IF NOT EXISTS voice_tasks_owner ON voice_tasks(device_id,epoch);
+CREATE INDEX IF NOT EXISTS voice_tasks_status ON voice_tasks(json_extract(json,'$.status'));
+CREATE TABLE IF NOT EXISTS voice_requests(id TEXT PRIMARY KEY,fingerprint TEXT NOT NULL,result TEXT NOT NULL);`;
+const fail=(code,status=409)=>{throw new Fault(code,status);};
+export class VoiceStore{
+ constructor(store){this.store=store;this.db=store.db;}
+ owner(actor,epoch){this.store.owner(actor);this.store.requireEpoch(epoch);}
+ raw(id){const row=this.db.prepare('SELECT json FROM voice_tasks WHERE id=?').get(id);return row?JSON.parse(row.json):null;}
+ required(actor,id,epoch){this.owner(actor,epoch);if(!voiceId(id))fail('INVALID_VOICE_INPUT',400);const task=this.raw(id);if(!task)fail('NOT_FOUND',404);if(task.device_id!==actor.id)fail('VOICE_DEVICE_CHANGED',403);if(task.epoch!==epoch)fail('SYNC_RESET_REQUIRED',409);return task;}
+ all(){return this.db.prepare('SELECT json FROM voice_tasks ORDER BY rowid').all().map(r=>JSON.parse(r.json));}
+ active(){return this.db.prepare("SELECT json FROM voice_tasks WHERE json_extract(json,'$.status') IN ('awaiting_upload','ready','queued','running') ORDER BY rowid").all().map(r=>JSON.parse(r.json));}
+ save(task){validateVoiceTask(task);this.db.prepare('INSERT INTO voice_tasks VALUES(?,?,?,?) ON CONFLICT(id) DO UPDATE SET json=excluded.json').run(task.id,task.device_id,task.epoch,JSON.stringify(task));return task;}
+ change(task){task.version++;task.updated_at=Math.max(task.updated_at,this.store.clock());return this.save(task);}
+ fingerprint(actor,operation,id,input,extra={}){return createHash('sha256').update(canonical({device_id:actor.id,operation,id,input,extra})).digest('hex');}
+ replay(actor,operation,id,input,extra={}){this.owner(actor,input.epoch);validateVoiceMutation(operation,input);const fp=this.fingerprint(actor,operation,id,input,extra),row=this.db.prepare('SELECT * FROM voice_requests WHERE id=?').get(input.request_id);if(!row)return null;if(row.fingerprint!==fp)fail('IDEMPOTENCY_CONFLICT');return JSON.parse(row.result);}
+ remember(actor,operation,id,input,extra={}){const receipt={epoch:this.store.epoch,device_id:actor.id,request_id:input.request_id,task_id:id,operation,accepted:true};this.db.prepare('INSERT INTO voice_requests VALUES(?,?,?)').run(input.request_id,this.fingerprint(actor,operation,id,input,extra),JSON.stringify(receipt));return receipt;}
+ create(actor,input){const replay=this.replay(actor,'create',input.task_id,input);if(replay)return replay;return this.store.tx(()=>{if(this.raw(input.task_id))fail('IDEMPOTENCY_CONFLICT');const active=this.active();if(active.length>=32||active.some(t=>t.device_id===actor.id&&t.epoch===this.store.epoch))fail('VOICE_BUSY');const now=this.store.clock();this.save({id:input.task_id,version:1,created_at:now,updated_at:now,device_id:actor.id,epoch:this.store.epoch,provider_id:input.provider_id,language:input.language,audio:{format:'wav_pcm_s16le_16000_mono',sha256:input.audio_sha256,bytes:input.audio_bytes,sample_count:null,duration_ms:null},status:'awaiting_upload',text:null,error:null,usage:null,started_at:null,finished_at:null,audio_state:'not_uploaded',audio_deleted_at:null});return this.remember(actor,'create',input.task_id,input);});}
+ uploaded(actor,id,input,{sha256,bytes,sample_count}){const extra={sha256,bytes},old=this.replay(actor,'upload',id,input,extra);if(old)return old;return this.store.tx(()=>{const t=this.required(actor,id,input.epoch);if(t.status!=='awaiting_upload')fail('VOICE_INVALID_STATE');if(t.audio.sha256!==sha256||t.audio.bytes!==bytes)fail('VOICE_AUDIO_HASH_MISMATCH',400);t.audio.sample_count=sample_count;t.audio.duration_ms=Math.ceil(sample_count/16);t.audio_state='temporary';t.status='ready';this.change(t);return this.remember(actor,'upload',id,input,extra);});}
+ start(actor,id,input){const old=this.replay(actor,'start',id,input);if(old)return old;return this.store.tx(()=>{const t=this.required(actor,id,input.epoch);if(t.status!=='ready')fail('VOICE_INVALID_STATE');t.status='queued';this.change(t);return this.remember(actor,'start',id,input);});}
+ running(actor,id){return this.store.tx(()=>{const t=this.required(actor,id,this.store.epoch);if(t.status!=='queued')return null;t.status='running';t.started_at=this.store.clock();return this.change(t);});}
+ terminal(id,status,error=null,result={}){return this.store.tx(()=>this.terminalInside(id,status,error,result));}
+ terminalInside(id,status,error=null,{text=null,usage=null}={}){const t=this.raw(id);if(!t||VOICE_TERMINAL.includes(t.status))return t;t.status=status;t.text=text;t.usage=usage;t.error=error;t.finished_at=this.store.clock();t.audio_state='deleted';t.audio_deleted_at=t.finished_at;return this.change(t);}
+ cancelled(actor,id,input){const old=this.replay(actor,'cancel',id,input);if(old)return old;return this.store.tx(()=>{this.required(actor,id,input.epoch);this.terminalInside(id,'cancelled',{code:'VOICE_CANCELLED',retryable:false});return this.remember(actor,'cancel',id,input);});}
+ get(actor,id,epoch){return {epoch:this.store.epoch,device_id:actor.id,task:this.required(actor,id,epoch)};}
+ list(actor,{epoch,cursor=0,limit=50}){this.owner(actor,epoch);if(!voiceInteger(cursor)||!voiceInteger(limit,1)||limit>50)fail('INVALID_VOICE_QUERY',400);const candidates=this.db.prepare('SELECT rowid,json FROM voice_tasks WHERE device_id=? AND epoch=? AND rowid>? ORDER BY rowid LIMIT ?').all(actor.id,epoch,cursor,limit+1),tasks=[];let next=cursor;for(const r of candidates.slice(0,limit)){const task=JSON.parse(r.json);if(Buffer.byteLength(JSON.stringify({epoch,device_id:actor.id,cursor:r.rowid,has_more:true,tasks:[...tasks,task]}))>512*1024)break;tasks.push(task);next=r.rowid;}return {epoch,device_id:actor.id,cursor:next,has_more:candidates.length>tasks.length,tasks};}
+ recover(code='VOICE_SERVER_RESTARTED'){for(const t of this.active())this.terminal(t.id,'interrupted',{code,retryable:false});}
+}

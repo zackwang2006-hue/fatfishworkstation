@@ -1,0 +1,18 @@
+{
+  "client_date": "2026-12-07",
+  "user_request_verbatim": "好，按照下一批方案继续推进，优先接入语音前端 AFE、制作热槽工艺试片，并完善拼板装夹方案，保持现在的外观和尾巴。完成后汇报验收结果和下一步计划。",
+  "baseline_sha256": "f5a440794ac8782e09b977ea691f2c451d3a6c147436ebbf27b7bf5dae8b1a57",
+  "plan": "requirements/h10-next-batch-plan.md",
+  "authorized": [
+    "New H11 ESP-SR AFE project with actual headless build and offline RAW4/WAV tools.",
+    "Source-bound thermal-process coupon from accepted P04; no visible source replacement.",
+    "Actual fixture candidates and bounded tool/component-clearance evidence for frozen H10 panels.",
+    "Device/workstation interface boundary design and synthetic offline checks; no services deployed."
+  ],
+  "constraints": [
+    "No GUI/focus theft/installers/global environment changes.",
+    "No flashing,serial connection or physical validation.",
+    "No accounts/paid speech calls/backend business writes/factory contact/orders.",
+    "Keep prior data,failures,34 original and8 MAN IDs; new work separate H11 directories."
+  ]
+}

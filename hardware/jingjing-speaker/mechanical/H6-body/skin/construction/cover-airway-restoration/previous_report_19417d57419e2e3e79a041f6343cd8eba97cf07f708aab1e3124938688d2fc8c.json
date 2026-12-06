@@ -1,0 +1,646 @@
+{
+  "status": "AUTHOR_AIRWAY_RESTORATION_REQUIRES_INDEPENDENT_COMPLETE_AIR_REVIEW",
+  "source_path": "output\\parts\\H6_curved_cover_actual_fastener_clearance.stl",
+  "source_sha256": "e645105c11dd3f459b444fe4a276394641482594a18926c44d28f8f96120269a",
+  "output_path": "output\\parts\\H6_curved_cover_restored_airways.stl",
+  "sha256": "8988d5ddc7d619398840c47d2d4b731a19b1950e04c3fa3f89b41e52562957be",
+  "closed": true,
+  "components": 1,
+  "volume_mm3": 19621.193359458102,
+  "removed_volume_mm3": 364.09510557616886,
+  "negative_path": "construction\\cover-airway-restoration\\actual_airway_negative.stl",
+  "negative_sha256": "9e88c2d64df8434499d02cad149848c3793e735259a0691a8bfc0068ec0a7783",
+  "speaker_holes": 81,
+  "speaker_diameter_mm": 2.4,
+  "vents": [
+    {
+      "zone": "lower",
+      "x": -16,
+      "z": 101.5,
+      "width": 5,
+      "height": 1.8
+    },
+    {
+      "zone": "lower",
+      "x": -8,
+      "z": 101.5,
+      "width": 5,
+      "height": 1.8
+    },
+    {
+      "zone": "lower",
+      "x": 0,
+      "z": 101.5,
+      "width": 5,
+      "height": 1.8
+    },
+    {
+      "zone": "lower",
+      "x": 8,
+      "z": 101.5,
+      "width": 5,
+      "height": 1.8
+    },
+    {
+      "zone": "lower",
+      "x": 16,
+      "z": 101.5,
+      "width": 5,
+      "height": 1.8
+    },
+    {
+      "zone": "lower",
+      "x": -16,
+      "z": 105,
+      "width": 5,
+      "height": 1.8
+    },
+    {
+      "zone": "lower",
+      "x": -8,
+      "z": 105,
+      "width": 5,
+      "height": 1.8
+    },
+    {
+      "zone": "lower",
+      "x": 0,
+      "z": 105,
+      "width": 5,
+      "height": 1.8
+    },
+    {
+      "zone": "lower",
+      "x": 8,
+      "z": 105,
+      "width": 5,
+      "height": 1.8
+    },
+    {
+      "zone": "lower",
+      "x": 16,
+      "z": 105,
+      "width": 5,
+      "height": 1.8
+    },
+    {
+      "zone": "upper",
+      "x": -7,
+      "z": 151.8,
+      "width": 5,
+      "height": 1.5
+    },
+    {
+      "zone": "upper",
+      "x": 0,
+      "z": 151.8,
+      "width": 5,
+      "height": 1.5
+    },
+    {
+      "zone": "upper",
+      "x": 7,
+      "z": 151.8,
+      "width": 5,
+      "height": 1.5
+    },
+    {
+      "zone": "upper",
+      "x": -7,
+      "z": 154.5,
+      "width": 5,
+      "height": 1.5
+    },
+    {
+      "zone": "upper",
+      "x": 0,
+      "z": 154.5,
+      "width": 5,
+      "height": 1.5
+    },
+    {
+      "zone": "upper",
+      "x": 7,
+      "z": 154.5,
+      "width": 5,
+      "height": 1.5
+    }
+  ],
+  "method": "Subtract original exact hole axes and thermal rectangles through their entire inside passage, clipped at the original curved outer surface translated rearward0.10mm. This clears internal infill without drilling distant original ribbons/tails.",
+  "limits": [
+    "Near-field material beyond the clipped exterior remains subject to independent area-ray review.",
+    "No acoustic SPL/response or convective heat performance is inferred.",
+    "Old e645 input and all blockage evidence remain unchanged."
+  ],
+  "raw_before_export_residual_cleanup": {
+    "path": "construction\\cover-airway-restoration\\airway_difference_raw_before_STL_residual_cleanup.stl",
+    "sha256": "10a572cb33a0a0b0667881057ce67b966169ccfc2e9fe89b92fc58cfe23521a5"
+  },
+  "zero_volume_STL_residuals_retained": [
+    {
+      "path": "construction\\cover-airway-restoration\\zero_volume_export_facet_001.stl",
+      "sha256": "7768aa19f24c5a38b01a021ddfbc5c1727fbeedea3559d8199c00b3ec705907d",
+      "signed_volume_mm3": 0.0,
+      "faces": 2,
+      "bounds_mm": [
+        [
+          -7.602497431867809,
+          26.49391765035693,
+          120.0
+        ],
+        [
+          -7.39393949508667,
+          28.47066001026485,
+          120.84111571716267
+        ]
+      ]
+    },
+    {
+      "path": "construction\\cover-airway-restoration\\zero_volume_export_facet_002.stl",
+      "sha256": "b91100c5d607106c09cad6ef646b170d3bbe4cd386a488ee9db7e0a946522b6f",
+      "signed_volume_mm3": 0.0,
+      "faces": 2,
+      "bounds_mm": [
+        [
+          -1.9393939971923828,
+          28.572154723180123,
+          114.0
+        ],
+        [
+          -1.8556831465826114,
+          29.86733055114746,
+          114.8349902627651
+        ]
+      ]
+    },
+    {
+      "path": "construction\\cover-airway-restoration\\zero_volume_export_facet_003.stl",
+      "sha256": "1f25640ebe50834c284417140cb1f108e556a1be90895fbae90f70502f4040ea",
+      "signed_volume_mm3": 0.0,
+      "faces": 2,
+      "bounds_mm": [
+        [
+          -7.602497431867809,
+          26.49391765035693,
+          120.0
+        ],
+        [
+          -7.39393949508667,
+          28.76323890686035,
+          120.81049287506097
+        ]
+      ]
+    },
+    {
+      "path": "construction\\cover-airway-restoration\\zero_volume_export_facet_004.stl",
+      "sha256": "41a94b8fa81bad9088c8e81181c596cc336cf6be828fac8f13bbc1103efcebe7",
+      "signed_volume_mm3": 0.0,
+      "faces": 2,
+      "bounds_mm": [
+        [
+          -15.663849830627441,
+          17.033061981201172,
+          132.00000005049714
+        ],
+        [
+          -15.502291794843885,
+          17.554523439903242,
+          132.93661499023438
+        ]
+      ]
+    },
+    {
+      "path": "construction\\cover-airway-restoration\\zero_volume_export_facet_005.stl",
+      "sha256": "c8c2a64474b56a14e7231d77649d997858f791e1c9c8fd9b5098bee70ec54bc4",
+      "signed_volume_mm3": 0.0,
+      "faces": 1,
+      "bounds_mm": [
+        [
+          2.569895041687303,
+          22.620508376832664,
+          128.0000000299572
+        ],
+        [
+          2.8848768923308983,
+          22.725046154977694,
+          129.05332762523784
+        ]
+      ]
+    },
+    {
+      "path": "construction\\cover-airway-restoration\\zero_volume_export_facet_006.stl",
+      "sha256": "05626db0dbf43e0aee77a881108d712031b0cbd74ad05f3aa176bd0c1eccef74",
+      "signed_volume_mm3": 0.0,
+      "faces": 1,
+      "bounds_mm": [
+        [
+          2.5698950285267492,
+          22.586362838745117,
+          128.0000000344246
+        ],
+        [
+          2.8037991523742676,
+          22.725046154133835,
+          129.3559112548828
+        ]
+      ]
+    },
+    {
+      "path": "construction\\cover-airway-restoration\\zero_volume_export_facet_007.stl",
+      "sha256": "aa86e9f73144a0e8177123427dfc4997a0aa90c98f4b220853a094ac72f6f444",
+      "signed_volume_mm3": 0.0,
+      "faces": 1,
+      "bounds_mm": [
+        [
+          2.5698950285267492,
+          22.56953239440918,
+          128.0000000344246
+        ],
+        [
+          2.7935328483581543,
+          22.725046154133835,
+          129.51254272460938
+        ]
+      ]
+    },
+    {
+      "path": "construction\\cover-airway-restoration\\zero_volume_export_facet_008.stl",
+      "sha256": "e9656759698c450dc8b82039c7c34516257106856ace1cb1cb21cec9ac3f9cff",
+      "signed_volume_mm3": 0.0,
+      "faces": 1,
+      "bounds_mm": [
+        [
+          2.569895041687303,
+          22.637949304495976,
+          128.0000000299572
+        ],
+        [
+          2.954301160737273,
+          22.725046154977694,
+          128.91254858340133
+        ]
+      ]
+    },
+    {
+      "path": "construction\\cover-airway-restoration\\zero_volume_export_facet_009.stl",
+      "sha256": "5744a01f0a55e0d2c431fdaeeecea588ae55e846f815f69ba1112bc0605c5e7b",
+      "signed_volume_mm3": 0.0,
+      "faces": 2,
+      "bounds_mm": [
+        [
+          2.663335760181891,
+          23.066097518618896,
+          125.09214020515148
+        ],
+        [
+          3.1476831922307245,
+          25.18498038915029,
+          125.75097030208588
+        ]
+      ]
+    },
+    {
+      "path": "construction\\cover-airway-restoration\\zero_volume_export_facet_010.stl",
+      "sha256": "9cff7c2e2b2f17295aac8d93c27a5ce43bf09702126bc249eac7ff18c9006555",
+      "signed_volume_mm3": 0.0,
+      "faces": 2,
+      "bounds_mm": [
+        [
+          -7.5714287757873535,
+          21.87099522950155,
+          139.74652124125686
+        ],
+        [
+          -6.90982284809226,
+          23.876630736768593,
+          140.0
+        ]
+      ]
+    },
+    {
+      "path": "construction\\cover-airway-restoration\\zero_volume_export_facet_011.stl",
+      "sha256": "c6664d086f43fb9a0cc27cd83c331a8b8c008cd6467739eba4b18044788009f0",
+      "signed_volume_mm3": 0.0,
+      "faces": 1,
+      "bounds_mm": [
+        [
+          3.0518927574157715,
+          21.54143338925294,
+          139.9990234375
+        ],
+        [
+          3.6581361097650142,
+          21.586898803710938,
+          140.1114500605203
+        ]
+      ]
+    },
+    {
+      "path": "construction\\cover-airway-restoration\\zero_volume_export_facet_012.stl",
+      "sha256": "c64e7875fb13a1f079b16566466394350e1683a68559dae1c675b9e6fe69561b",
+      "signed_volume_mm3": 0.0,
+      "faces": 1,
+      "bounds_mm": [
+        [
+          3.0505244731903076,
+          21.54143338925294,
+          140.0
+        ],
+        [
+          3.6581361097650142,
+          21.586828231811523,
+          140.1114500605203
+        ]
+      ]
+    },
+    {
+      "path": "construction\\cover-airway-restoration\\zero_volume_export_facet_013.stl",
+      "sha256": "0ea0651c19d1b42ad0c869a7c3367017580bfea843371e6f84b14e2adb8e2570",
+      "signed_volume_mm3": 0.0,
+      "faces": 2,
+      "bounds_mm": [
+        [
+          3.0462992191314697,
+          21.51849939702879,
+          140.00314331054688
+        ],
+        [
+          3.607681085245724,
+          23.447904251274316,
+          140.28627823311075
+        ]
+      ]
+    },
+    {
+      "path": "construction\\cover-airway-restoration\\zero_volume_export_facet_014.stl",
+      "sha256": "a423e4e2fc4d4f68a5d47cc8cdfd736ecb3f924c20a024664d7d16dd26ca55d9",
+      "signed_volume_mm3": 0.0,
+      "faces": 2,
+      "bounds_mm": [
+        [
+          -3.248174173409247,
+          19.78257561045086,
+          146.8567538003614
+        ],
+        [
+          -2.3900991166155583,
+          20.5969876663611,
+          146.99999999714328
+        ]
+      ]
+    },
+    {
+      "path": "construction\\cover-airway-restoration\\zero_volume_export_facet_015.stl",
+      "sha256": "85a5e37ee571ffed03461c1f5f3d91a83a05f8b7bcfbff0f5e7f0a57582380c1",
+      "signed_volume_mm3": 0.0,
+      "faces": 2,
+      "bounds_mm": [
+        [
+          -3.248174173409247,
+          19.78257561045086,
+          146.99999999714328
+        ],
+        [
+          -2.341473584082241,
+          21.954063414970353,
+          147.0
+        ]
+      ]
+    },
+    {
+      "path": "construction\\cover-airway-restoration\\zero_volume_export_facet_016.stl",
+      "sha256": "2159ae0f326c29dabf88637c05afee807af52ceec4c5d39fe822568ae2e3780d",
+      "signed_volume_mm3": 0.0,
+      "faces": 2,
+      "bounds_mm": [
+        [
+          -3.248174173409247,
+          20.5969876663611,
+          146.8567538003614
+        ],
+        [
+          -2.3900991166155583,
+          21.99783209791296,
+          146.99999999714328
+        ]
+      ]
+    },
+    {
+      "path": "construction\\cover-airway-restoration\\zero_volume_export_facet_017.stl",
+      "sha256": "3461c250947ad95286bd0c38a078910d6584873e2a55e8f9c966df358fcceb03",
+      "signed_volume_mm3": 0.0,
+      "faces": 2,
+      "bounds_mm": [
+        [
+          -3.248174173409247,
+          19.890300750176927,
+          146.99999999714328
+        ],
+        [
+          -2.341473584082241,
+          21.954063414970353,
+          147.0
+        ]
+      ]
+    },
+    {
+      "path": "construction\\cover-airway-restoration\\zero_volume_export_facet_018.stl",
+      "sha256": "a287d57d03a82fc4490e4d689b9a6f335a66df18bba87dfef7ae6ee5d88e5bb4",
+      "signed_volume_mm3": 0.0,
+      "faces": 2,
+      "bounds_mm": [
+        [
+          -0.12050266700939354,
+          20.0760440826416,
+          147.0
+        ],
+        [
+          0.0,
+          20.07929801940918,
+          147.00000000281122
+        ]
+      ]
+    },
+    {
+      "path": "construction\\cover-airway-restoration\\zero_volume_export_facet_019.stl",
+      "sha256": "df8729def5ed47aca535651eb0f7e5497d84b66fe5527f85ac964300bf6da6f6",
+      "signed_volume_mm3": 0.0,
+      "faces": 2,
+      "bounds_mm": [
+        [
+          6.551921367645264,
+          24.905780792236328,
+          120.97322082519531
+        ],
+        [
+          7.009490913023726,
+          27.02038573081681,
+          121.0
+        ]
+      ]
+    },
+    {
+      "path": "construction\\cover-airway-restoration\\zero_volume_export_facet_020.stl",
+      "sha256": "536720004a60e238dd61f59dbfb3b5e5d74040ceaf0f73976f565ee9abac9aee",
+      "signed_volume_mm3": 0.0,
+      "faces": 2,
+      "bounds_mm": [
+        [
+          4.886363506317139,
+          27.07927247565048,
+          113.0
+        ],
+        [
+          4.933644213535562,
+          29.86579132080078,
+          114.4191716729044
+        ]
+      ]
+    },
+    {
+      "path": "construction\\cover-airway-restoration\\zero_volume_export_facet_021.stl",
+      "sha256": "6774e2800a8fc2cc88014750d34d91a7f3921690408c20ad649af85f02558681",
+      "signed_volume_mm3": 0.0,
+      "faces": 2,
+      "bounds_mm": [
+        [
+          10.47044024328485,
+          17.307430267333984,
+          137.93052678864208
+        ],
+        [
+          10.866666793823242,
+          19.530885433630623,
+          138.0
+        ]
+      ]
+    },
+    {
+      "path": "construction\\cover-airway-restoration\\zero_volume_export_facet_022.stl",
+      "sha256": "516aea1c51a8ad5d5415288feb2eebd24bbff9a5acf618e57e68198130635fe6",
+      "signed_volume_mm3": 0.0,
+      "faces": 2,
+      "bounds_mm": [
+        [
+          10.47044024328485,
+          17.402492443445286,
+          137.93052678864208
+        ],
+        [
+          10.866666793823242,
+          19.530885433630623,
+          138.0
+        ]
+      ]
+    },
+    {
+      "path": "construction\\cover-airway-restoration\\zero_volume_export_facet_023.stl",
+      "sha256": "424bd25849e0f45236d2d50144125c71b4c6912f906be2c4151ef478cb5e661a",
+      "signed_volume_mm3": 0.0,
+      "faces": 1,
+      "bounds_mm": [
+        [
+          2.5698950285267492,
+          22.725046154133835,
+          127.99968745997757
+        ],
+        [
+          2.570815843154565,
+          24.610797717068408,
+          128.0000000344246
+        ]
+      ]
+    },
+    {
+      "path": "construction\\cover-airway-restoration\\zero_volume_export_facet_024.stl",
+      "sha256": "0788720c45e746a970187aaa4c1e985df6f51d8e99fb316249425cb274f7c666",
+      "signed_volume_mm3": 0.0,
+      "faces": 1,
+      "bounds_mm": [
+        [
+          2.5698950285267492,
+          22.725046154133835,
+          127.99968745997757
+        ],
+        [
+          2.570815843154565,
+          24.610797717068408,
+          128.0000000344246
+        ]
+      ]
+    },
+    {
+      "path": "construction\\cover-airway-restoration\\zero_volume_export_facet_025.stl",
+      "sha256": "95907907e4ec60c450d07c86c4514c2caed9aff25fd5f0fc8e4e8d3bbf00fb6d",
+      "signed_volume_mm3": 0.0,
+      "faces": 1,
+      "bounds_mm": [
+        [
+          2.569895041687303,
+          22.725046154977694,
+          127.99968745997757
+        ],
+        [
+          2.570815843154565,
+          24.610797717068408,
+          128.0000000299572
+        ]
+      ]
+    },
+    {
+      "path": "construction\\cover-airway-restoration\\zero_volume_export_facet_026.stl",
+      "sha256": "95907907e4ec60c450d07c86c4514c2caed9aff25fd5f0fc8e4e8d3bbf00fb6d",
+      "signed_volume_mm3": 0.0,
+      "faces": 1,
+      "bounds_mm": [
+        [
+          2.569895041687303,
+          22.725046154977694,
+          127.99968745997757
+        ],
+        [
+          2.570815843154565,
+          24.610797717068408,
+          128.0000000299572
+        ]
+      ]
+    },
+    {
+      "path": "construction\\cover-airway-restoration\\zero_volume_export_facet_027.stl",
+      "sha256": "31ef8234762e310fc1a1cd7dffc840d218e292cd0d78b756005a0cd63f745ffa",
+      "signed_volume_mm3": 0.0,
+      "faces": 1,
+      "bounds_mm": [
+        [
+          3.6581354207605097,
+          21.54143338925294,
+          140.1114500605203
+        ],
+        [
+          3.6581361097650142,
+          23.47225166997459,
+          140.1114520902621
+        ]
+      ]
+    },
+    {
+      "path": "construction\\cover-airway-restoration\\zero_volume_export_facet_028.stl",
+      "sha256": "31ef8234762e310fc1a1cd7dffc840d218e292cd0d78b756005a0cd63f745ffa",
+      "signed_volume_mm3": 0.0,
+      "faces": 1,
+      "bounds_mm": [
+        [
+          3.6581354207605097,
+          21.54143338925294,
+          140.1114500605203
+        ],
+        [
+          3.6581361097650142,
+          23.47225166997459,
+          140.1114520902621
+        ]
+      ]
+    }
+  ],
+  "cleanup": "Keep the already-closed full-volume surface; archive only1/2-face exact-zero-volume export residuals. No smoothing, remesh or positive-volume fragment deletion."
+}

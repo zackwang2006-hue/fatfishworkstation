@@ -1,0 +1,2452 @@
+{
+  "schema_version": 1,
+  "content_version": 1,
+  "attachment": {
+    "filename": "rich-fixture.png",
+    "mime": "image/png",
+    "base64": "iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR4nGOQ6jjzHwAEnAJufjl99wAAAABJRU5ErkJggg==",
+    "sha256": "e78edebd627bd99eb6c2c8b50f56da0a4d6598b09d4a90f992819faefb93e925"
+  },
+  "cases": [
+    {
+      "id": "rich-01",
+      "payload": {
+        "title": "富文本验收 01 🐳",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "heading",
+              "type": "heading",
+              "level": 1,
+              "runs": [
+                {
+                  "text": "课程与灵感",
+                  "marks": {
+                    "bold": true,
+                    "color": "#1A88CC",
+                    "font_size": 14,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "paragraph",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "第 1 篇：鲸鲸 🐳 中文/English ",
+                  "marks": {
+                    "bold": true,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                },
+                {
+                  "text": "<script>alert(\"文字\")</script> & 保留换行\n第二行",
+                  "marks": {
+                    "bold": false,
+                    "color": "#1A88CC",
+                    "font_size": 12,
+                    "href": "https://example.org/notes?q=%E9%B2%B8%E9%B2%B8"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "quote",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "保持原意，不丢格式。",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": 16,
+                    "href": "https://example.org/notes?q=%E9%B2%B8%E9%B2%B8"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "bullet",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 0,
+              "runs": [
+                {
+                  "text": "复习知识点",
+                  "marks": {
+                    "bold": true,
+                    "color": "#1A88CC",
+                    "font_size": 18,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ordered",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 1,
+              "runs": [
+                {
+                  "text": "记录已完成",
+                  "marks": {
+                    "bold": false,
+                    "color": "#1A88CC",
+                    "font_size": 20,
+                    "href": "https://example.org/notes?q=%E9%B2%B8%E9%B2%B8"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "empty",
+              "type": "paragraph",
+              "runs": []
+            },
+            {
+              "id": "photo",
+              "type": "image",
+              "attachment_id": "e78edebd627bd99eb6c2c8b50f56da0a4d6598b09d4a90f992819faefb93e925",
+              "alt": "图片说明 1 中文 🐳"
+            },
+            {
+              "id": "shared-photo",
+              "type": "image",
+              "attachment_id": "e78edebd627bd99eb6c2c8b50f56da0a4d6598b09d4a90f992819faefb93e925",
+              "alt": "同一文件的另一处引用"
+            }
+          ]
+        }
+      },
+      "search_text": "课程与灵感\n第 1 篇：鲸鲸 🐳 中文/English <script>alert(\"文字\")</script> & 保留换行\n第二行\n保持原意，不丢格式。\n复习知识点\n记录已完成\n\n图片说明 1 中文 🐳\n同一文件的另一处引用",
+      "image_dependencies": [
+        "e78edebd627bd99eb6c2c8b50f56da0a4d6598b09d4a90f992819faefb93e925"
+      ]
+    },
+    {
+      "id": "rich-02",
+      "payload": {
+        "title": "富文本验收 02 🐳",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "heading",
+              "type": "heading",
+              "level": 2,
+              "runs": [
+                {
+                  "text": "课程与灵感",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": 16,
+                    "href": "https://example.org/notes?q=%E9%B2%B8%E9%B2%B8"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "paragraph",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "第 2 篇：鲸鲸 🐳 中文/English ",
+                  "marks": {
+                    "bold": false,
+                    "color": "#1A88CC",
+                    "font_size": 12,
+                    "href": "https://example.org/notes?q=%E9%B2%B8%E9%B2%B8"
+                  }
+                },
+                {
+                  "text": "<script>alert(\"文字\")</script> & 保留换行\n第二行",
+                  "marks": {
+                    "bold": true,
+                    "color": "#1A88CC",
+                    "font_size": 14,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "quote",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "保持原意，不丢格式。",
+                  "marks": {
+                    "bold": true,
+                    "color": "#1A88CC",
+                    "font_size": 18,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "bullet",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 1,
+              "runs": [
+                {
+                  "text": "复习知识点",
+                  "marks": {
+                    "bold": false,
+                    "color": "#1A88CC",
+                    "font_size": 20,
+                    "href": "https://example.org/notes?q=%E9%B2%B8%E9%B2%B8"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ordered",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 2,
+              "runs": [
+                {
+                  "text": "记录已完成",
+                  "marks": {
+                    "bold": true,
+                    "color": null,
+                    "font_size": 24,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "empty",
+              "type": "paragraph",
+              "runs": []
+            },
+            {
+              "id": "photo",
+              "type": "image",
+              "attachment_id": "e78edebd627bd99eb6c2c8b50f56da0a4d6598b09d4a90f992819faefb93e925",
+              "alt": "图片说明 2 中文 🐳"
+            },
+            {
+              "id": "shared-photo",
+              "type": "image",
+              "attachment_id": "e78edebd627bd99eb6c2c8b50f56da0a4d6598b09d4a90f992819faefb93e925",
+              "alt": "同一文件的另一处引用"
+            }
+          ]
+        }
+      },
+      "search_text": "课程与灵感\n第 2 篇：鲸鲸 🐳 中文/English <script>alert(\"文字\")</script> & 保留换行\n第二行\n保持原意，不丢格式。\n复习知识点\n记录已完成\n\n图片说明 2 中文 🐳\n同一文件的另一处引用",
+      "image_dependencies": [
+        "e78edebd627bd99eb6c2c8b50f56da0a4d6598b09d4a90f992819faefb93e925"
+      ]
+    },
+    {
+      "id": "rich-03",
+      "payload": {
+        "title": "富文本验收 03 🐳",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "heading",
+              "type": "heading",
+              "level": 3,
+              "runs": [
+                {
+                  "text": "课程与灵感",
+                  "marks": {
+                    "bold": true,
+                    "color": "#1A88CC",
+                    "font_size": 18,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "paragraph",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "第 3 篇：鲸鲸 🐳 中文/English ",
+                  "marks": {
+                    "bold": true,
+                    "color": "#1A88CC",
+                    "font_size": 14,
+                    "href": null
+                  }
+                },
+                {
+                  "text": "<script>alert(\"文字\")</script> & 保留换行\n第二行",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": 16,
+                    "href": "https://example.org/notes?q=%E9%B2%B8%E9%B2%B8"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "quote",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "保持原意，不丢格式。",
+                  "marks": {
+                    "bold": false,
+                    "color": "#1A88CC",
+                    "font_size": 20,
+                    "href": "https://example.org/notes?q=%E9%B2%B8%E9%B2%B8"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "bullet",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 2,
+              "runs": [
+                {
+                  "text": "复习知识点",
+                  "marks": {
+                    "bold": true,
+                    "color": null,
+                    "font_size": 24,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ordered",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 3,
+              "runs": [
+                {
+                  "text": "记录已完成",
+                  "marks": {
+                    "bold": false,
+                    "color": "#1A88CC",
+                    "font_size": 32,
+                    "href": "https://example.org/notes?q=%E9%B2%B8%E9%B2%B8"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "empty",
+              "type": "paragraph",
+              "runs": []
+            },
+            {
+              "id": "photo",
+              "type": "image",
+              "attachment_id": "e78edebd627bd99eb6c2c8b50f56da0a4d6598b09d4a90f992819faefb93e925",
+              "alt": "图片说明 3 中文 🐳"
+            },
+            {
+              "id": "shared-photo",
+              "type": "image",
+              "attachment_id": "e78edebd627bd99eb6c2c8b50f56da0a4d6598b09d4a90f992819faefb93e925",
+              "alt": "同一文件的另一处引用"
+            }
+          ]
+        }
+      },
+      "search_text": "课程与灵感\n第 3 篇：鲸鲸 🐳 中文/English <script>alert(\"文字\")</script> & 保留换行\n第二行\n保持原意，不丢格式。\n复习知识点\n记录已完成\n\n图片说明 3 中文 🐳\n同一文件的另一处引用",
+      "image_dependencies": [
+        "e78edebd627bd99eb6c2c8b50f56da0a4d6598b09d4a90f992819faefb93e925"
+      ]
+    },
+    {
+      "id": "rich-04",
+      "payload": {
+        "title": "富文本验收 04 🐳",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "heading",
+              "type": "heading",
+              "level": 1,
+              "runs": [
+                {
+                  "text": "课程与灵感",
+                  "marks": {
+                    "bold": false,
+                    "color": "#1A88CC",
+                    "font_size": 20,
+                    "href": "https://example.org/notes?q=%E9%B2%B8%E9%B2%B8"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "paragraph",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "第 4 篇：鲸鲸 🐳 中文/English ",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": 16,
+                    "href": "https://example.org/notes?q=%E9%B2%B8%E9%B2%B8"
+                  }
+                },
+                {
+                  "text": "<script>alert(\"文字\")</script> & 保留换行\n第二行",
+                  "marks": {
+                    "bold": true,
+                    "color": "#1A88CC",
+                    "font_size": 18,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "quote",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "保持原意，不丢格式。",
+                  "marks": {
+                    "bold": true,
+                    "color": null,
+                    "font_size": 24,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "bullet",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 3,
+              "runs": [
+                {
+                  "text": "复习知识点",
+                  "marks": {
+                    "bold": false,
+                    "color": "#1A88CC",
+                    "font_size": 32,
+                    "href": "https://example.org/notes?q=%E9%B2%B8%E9%B2%B8"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ordered",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 4,
+              "runs": [
+                {
+                  "text": "记录已完成",
+                  "marks": {
+                    "bold": true,
+                    "color": "#1A88CC",
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "empty",
+              "type": "paragraph",
+              "runs": []
+            },
+            {
+              "id": "photo",
+              "type": "image",
+              "attachment_id": "e78edebd627bd99eb6c2c8b50f56da0a4d6598b09d4a90f992819faefb93e925",
+              "alt": "图片说明 4 中文 🐳"
+            },
+            {
+              "id": "shared-photo",
+              "type": "image",
+              "attachment_id": "e78edebd627bd99eb6c2c8b50f56da0a4d6598b09d4a90f992819faefb93e925",
+              "alt": "同一文件的另一处引用"
+            }
+          ]
+        }
+      },
+      "search_text": "课程与灵感\n第 4 篇：鲸鲸 🐳 中文/English <script>alert(\"文字\")</script> & 保留换行\n第二行\n保持原意，不丢格式。\n复习知识点\n记录已完成\n\n图片说明 4 中文 🐳\n同一文件的另一处引用",
+      "image_dependencies": [
+        "e78edebd627bd99eb6c2c8b50f56da0a4d6598b09d4a90f992819faefb93e925"
+      ]
+    },
+    {
+      "id": "rich-05",
+      "payload": {
+        "title": "富文本验收 05 🐳",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "heading",
+              "type": "heading",
+              "level": 2,
+              "runs": [
+                {
+                  "text": "课程与灵感",
+                  "marks": {
+                    "bold": true,
+                    "color": null,
+                    "font_size": 24,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "paragraph",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "第 5 篇：鲸鲸 🐳 中文/English ",
+                  "marks": {
+                    "bold": true,
+                    "color": "#1A88CC",
+                    "font_size": 18,
+                    "href": null
+                  }
+                },
+                {
+                  "text": "<script>alert(\"文字\")</script> & 保留换行\n第二行",
+                  "marks": {
+                    "bold": false,
+                    "color": "#1A88CC",
+                    "font_size": 20,
+                    "href": "https://example.org/notes?q=%E9%B2%B8%E9%B2%B8"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "quote",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "保持原意，不丢格式。",
+                  "marks": {
+                    "bold": false,
+                    "color": "#1A88CC",
+                    "font_size": 32,
+                    "href": "https://example.org/notes?q=%E9%B2%B8%E9%B2%B8"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "bullet",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 4,
+              "runs": [
+                {
+                  "text": "复习知识点",
+                  "marks": {
+                    "bold": true,
+                    "color": "#1A88CC",
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ordered",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 5,
+              "runs": [
+                {
+                  "text": "记录已完成",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": 12,
+                    "href": "https://example.org/notes?q=%E9%B2%B8%E9%B2%B8"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "empty",
+              "type": "paragraph",
+              "runs": []
+            },
+            {
+              "id": "photo",
+              "type": "image",
+              "attachment_id": "e78edebd627bd99eb6c2c8b50f56da0a4d6598b09d4a90f992819faefb93e925",
+              "alt": "图片说明 5 中文 🐳"
+            },
+            {
+              "id": "shared-photo",
+              "type": "image",
+              "attachment_id": "e78edebd627bd99eb6c2c8b50f56da0a4d6598b09d4a90f992819faefb93e925",
+              "alt": "同一文件的另一处引用"
+            }
+          ]
+        }
+      },
+      "search_text": "课程与灵感\n第 5 篇：鲸鲸 🐳 中文/English <script>alert(\"文字\")</script> & 保留换行\n第二行\n保持原意，不丢格式。\n复习知识点\n记录已完成\n\n图片说明 5 中文 🐳\n同一文件的另一处引用",
+      "image_dependencies": [
+        "e78edebd627bd99eb6c2c8b50f56da0a4d6598b09d4a90f992819faefb93e925"
+      ]
+    },
+    {
+      "id": "rich-06",
+      "payload": {
+        "title": "富文本验收 06 🐳",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "heading",
+              "type": "heading",
+              "level": 3,
+              "runs": [
+                {
+                  "text": "课程与灵感",
+                  "marks": {
+                    "bold": false,
+                    "color": "#1A88CC",
+                    "font_size": 32,
+                    "href": "https://example.org/notes?q=%E9%B2%B8%E9%B2%B8"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "paragraph",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "第 6 篇：鲸鲸 🐳 中文/English ",
+                  "marks": {
+                    "bold": false,
+                    "color": "#1A88CC",
+                    "font_size": 20,
+                    "href": "https://example.org/notes?q=%E9%B2%B8%E9%B2%B8"
+                  }
+                },
+                {
+                  "text": "<script>alert(\"文字\")</script> & 保留换行\n第二行",
+                  "marks": {
+                    "bold": true,
+                    "color": null,
+                    "font_size": 24,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "quote",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "保持原意，不丢格式。",
+                  "marks": {
+                    "bold": true,
+                    "color": "#1A88CC",
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "bullet",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 5,
+              "runs": [
+                {
+                  "text": "复习知识点",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": 12,
+                    "href": "https://example.org/notes?q=%E9%B2%B8%E9%B2%B8"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ordered",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 6,
+              "runs": [
+                {
+                  "text": "记录已完成",
+                  "marks": {
+                    "bold": true,
+                    "color": "#1A88CC",
+                    "font_size": 14,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "empty",
+              "type": "paragraph",
+              "runs": []
+            },
+            {
+              "id": "photo",
+              "type": "image",
+              "attachment_id": "e78edebd627bd99eb6c2c8b50f56da0a4d6598b09d4a90f992819faefb93e925",
+              "alt": "图片说明 6 中文 🐳"
+            },
+            {
+              "id": "shared-photo",
+              "type": "image",
+              "attachment_id": "e78edebd627bd99eb6c2c8b50f56da0a4d6598b09d4a90f992819faefb93e925",
+              "alt": "同一文件的另一处引用"
+            }
+          ]
+        }
+      },
+      "search_text": "课程与灵感\n第 6 篇：鲸鲸 🐳 中文/English <script>alert(\"文字\")</script> & 保留换行\n第二行\n保持原意，不丢格式。\n复习知识点\n记录已完成\n\n图片说明 6 中文 🐳\n同一文件的另一处引用",
+      "image_dependencies": [
+        "e78edebd627bd99eb6c2c8b50f56da0a4d6598b09d4a90f992819faefb93e925"
+      ]
+    },
+    {
+      "id": "rich-07",
+      "payload": {
+        "title": "富文本验收 07 🐳",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "heading",
+              "type": "heading",
+              "level": 1,
+              "runs": [
+                {
+                  "text": "课程与灵感",
+                  "marks": {
+                    "bold": true,
+                    "color": "#1A88CC",
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "paragraph",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "第 7 篇：鲸鲸 🐳 中文/English ",
+                  "marks": {
+                    "bold": true,
+                    "color": null,
+                    "font_size": 24,
+                    "href": null
+                  }
+                },
+                {
+                  "text": "<script>alert(\"文字\")</script> & 保留换行\n第二行",
+                  "marks": {
+                    "bold": false,
+                    "color": "#1A88CC",
+                    "font_size": 32,
+                    "href": "https://example.org/notes?q=%E9%B2%B8%E9%B2%B8"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "quote",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "保持原意，不丢格式。",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": 12,
+                    "href": "https://example.org/notes?q=%E9%B2%B8%E9%B2%B8"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "bullet",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 6,
+              "runs": [
+                {
+                  "text": "复习知识点",
+                  "marks": {
+                    "bold": true,
+                    "color": "#1A88CC",
+                    "font_size": 14,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ordered",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 0,
+              "runs": [
+                {
+                  "text": "记录已完成",
+                  "marks": {
+                    "bold": false,
+                    "color": "#1A88CC",
+                    "font_size": 16,
+                    "href": "https://example.org/notes?q=%E9%B2%B8%E9%B2%B8"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "empty",
+              "type": "paragraph",
+              "runs": []
+            },
+            {
+              "id": "photo",
+              "type": "image",
+              "attachment_id": "e78edebd627bd99eb6c2c8b50f56da0a4d6598b09d4a90f992819faefb93e925",
+              "alt": "图片说明 7 中文 🐳"
+            },
+            {
+              "id": "shared-photo",
+              "type": "image",
+              "attachment_id": "e78edebd627bd99eb6c2c8b50f56da0a4d6598b09d4a90f992819faefb93e925",
+              "alt": "同一文件的另一处引用"
+            }
+          ]
+        }
+      },
+      "search_text": "课程与灵感\n第 7 篇：鲸鲸 🐳 中文/English <script>alert(\"文字\")</script> & 保留换行\n第二行\n保持原意，不丢格式。\n复习知识点\n记录已完成\n\n图片说明 7 中文 🐳\n同一文件的另一处引用",
+      "image_dependencies": [
+        "e78edebd627bd99eb6c2c8b50f56da0a4d6598b09d4a90f992819faefb93e925"
+      ]
+    },
+    {
+      "id": "rich-08",
+      "payload": {
+        "title": "富文本验收 08 🐳",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "heading",
+              "type": "heading",
+              "level": 2,
+              "runs": [
+                {
+                  "text": "课程与灵感",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": 12,
+                    "href": "https://example.org/notes?q=%E9%B2%B8%E9%B2%B8"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "paragraph",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "第 8 篇：鲸鲸 🐳 中文/English ",
+                  "marks": {
+                    "bold": false,
+                    "color": "#1A88CC",
+                    "font_size": 32,
+                    "href": "https://example.org/notes?q=%E9%B2%B8%E9%B2%B8"
+                  }
+                },
+                {
+                  "text": "<script>alert(\"文字\")</script> & 保留换行\n第二行",
+                  "marks": {
+                    "bold": true,
+                    "color": "#1A88CC",
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "quote",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "保持原意，不丢格式。",
+                  "marks": {
+                    "bold": true,
+                    "color": "#1A88CC",
+                    "font_size": 14,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "bullet",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 0,
+              "runs": [
+                {
+                  "text": "复习知识点",
+                  "marks": {
+                    "bold": false,
+                    "color": "#1A88CC",
+                    "font_size": 16,
+                    "href": "https://example.org/notes?q=%E9%B2%B8%E9%B2%B8"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ordered",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 1,
+              "runs": [
+                {
+                  "text": "记录已完成",
+                  "marks": {
+                    "bold": true,
+                    "color": null,
+                    "font_size": 18,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "empty",
+              "type": "paragraph",
+              "runs": []
+            },
+            {
+              "id": "photo",
+              "type": "image",
+              "attachment_id": "e78edebd627bd99eb6c2c8b50f56da0a4d6598b09d4a90f992819faefb93e925",
+              "alt": "图片说明 8 中文 🐳"
+            },
+            {
+              "id": "shared-photo",
+              "type": "image",
+              "attachment_id": "e78edebd627bd99eb6c2c8b50f56da0a4d6598b09d4a90f992819faefb93e925",
+              "alt": "同一文件的另一处引用"
+            }
+          ]
+        }
+      },
+      "search_text": "课程与灵感\n第 8 篇：鲸鲸 🐳 中文/English <script>alert(\"文字\")</script> & 保留换行\n第二行\n保持原意，不丢格式。\n复习知识点\n记录已完成\n\n图片说明 8 中文 🐳\n同一文件的另一处引用",
+      "image_dependencies": [
+        "e78edebd627bd99eb6c2c8b50f56da0a4d6598b09d4a90f992819faefb93e925"
+      ]
+    },
+    {
+      "id": "rich-09",
+      "payload": {
+        "title": "富文本验收 09 🐳",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "heading",
+              "type": "heading",
+              "level": 3,
+              "runs": [
+                {
+                  "text": "课程与灵感",
+                  "marks": {
+                    "bold": true,
+                    "color": "#1A88CC",
+                    "font_size": 14,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "paragraph",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "第 9 篇：鲸鲸 🐳 中文/English ",
+                  "marks": {
+                    "bold": true,
+                    "color": "#1A88CC",
+                    "font_size": null,
+                    "href": null
+                  }
+                },
+                {
+                  "text": "<script>alert(\"文字\")</script> & 保留换行\n第二行",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": 12,
+                    "href": "https://example.org/notes?q=%E9%B2%B8%E9%B2%B8"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "quote",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "保持原意，不丢格式。",
+                  "marks": {
+                    "bold": false,
+                    "color": "#1A88CC",
+                    "font_size": 16,
+                    "href": "https://example.org/notes?q=%E9%B2%B8%E9%B2%B8"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "bullet",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 1,
+              "runs": [
+                {
+                  "text": "复习知识点",
+                  "marks": {
+                    "bold": true,
+                    "color": null,
+                    "font_size": 18,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ordered",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 2,
+              "runs": [
+                {
+                  "text": "记录已完成",
+                  "marks": {
+                    "bold": false,
+                    "color": "#1A88CC",
+                    "font_size": 20,
+                    "href": "https://example.org/notes?q=%E9%B2%B8%E9%B2%B8"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "empty",
+              "type": "paragraph",
+              "runs": []
+            },
+            {
+              "id": "photo",
+              "type": "image",
+              "attachment_id": "e78edebd627bd99eb6c2c8b50f56da0a4d6598b09d4a90f992819faefb93e925",
+              "alt": "图片说明 9 中文 🐳"
+            },
+            {
+              "id": "shared-photo",
+              "type": "image",
+              "attachment_id": "e78edebd627bd99eb6c2c8b50f56da0a4d6598b09d4a90f992819faefb93e925",
+              "alt": "同一文件的另一处引用"
+            }
+          ]
+        }
+      },
+      "search_text": "课程与灵感\n第 9 篇：鲸鲸 🐳 中文/English <script>alert(\"文字\")</script> & 保留换行\n第二行\n保持原意，不丢格式。\n复习知识点\n记录已完成\n\n图片说明 9 中文 🐳\n同一文件的另一处引用",
+      "image_dependencies": [
+        "e78edebd627bd99eb6c2c8b50f56da0a4d6598b09d4a90f992819faefb93e925"
+      ]
+    },
+    {
+      "id": "rich-10",
+      "payload": {
+        "title": "富文本验收 10 🐳",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "heading",
+              "type": "heading",
+              "level": 1,
+              "runs": [
+                {
+                  "text": "课程与灵感",
+                  "marks": {
+                    "bold": false,
+                    "color": "#1A88CC",
+                    "font_size": 16,
+                    "href": "https://example.org/notes?q=%E9%B2%B8%E9%B2%B8"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "paragraph",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "第 10 篇：鲸鲸 🐳 中文/English ",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": 12,
+                    "href": "https://example.org/notes?q=%E9%B2%B8%E9%B2%B8"
+                  }
+                },
+                {
+                  "text": "<script>alert(\"文字\")</script> & 保留换行\n第二行",
+                  "marks": {
+                    "bold": true,
+                    "color": "#1A88CC",
+                    "font_size": 14,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "quote",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "保持原意，不丢格式。",
+                  "marks": {
+                    "bold": true,
+                    "color": null,
+                    "font_size": 18,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "bullet",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 2,
+              "runs": [
+                {
+                  "text": "复习知识点",
+                  "marks": {
+                    "bold": false,
+                    "color": "#1A88CC",
+                    "font_size": 20,
+                    "href": "https://example.org/notes?q=%E9%B2%B8%E9%B2%B8"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ordered",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 3,
+              "runs": [
+                {
+                  "text": "记录已完成",
+                  "marks": {
+                    "bold": true,
+                    "color": "#1A88CC",
+                    "font_size": 24,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "empty",
+              "type": "paragraph",
+              "runs": []
+            },
+            {
+              "id": "photo",
+              "type": "image",
+              "attachment_id": "e78edebd627bd99eb6c2c8b50f56da0a4d6598b09d4a90f992819faefb93e925",
+              "alt": "图片说明 10 中文 🐳"
+            },
+            {
+              "id": "shared-photo",
+              "type": "image",
+              "attachment_id": "e78edebd627bd99eb6c2c8b50f56da0a4d6598b09d4a90f992819faefb93e925",
+              "alt": "同一文件的另一处引用"
+            }
+          ]
+        }
+      },
+      "search_text": "课程与灵感\n第 10 篇：鲸鲸 🐳 中文/English <script>alert(\"文字\")</script> & 保留换行\n第二行\n保持原意，不丢格式。\n复习知识点\n记录已完成\n\n图片说明 10 中文 🐳\n同一文件的另一处引用",
+      "image_dependencies": [
+        "e78edebd627bd99eb6c2c8b50f56da0a4d6598b09d4a90f992819faefb93e925"
+      ]
+    },
+    {
+      "id": "rich-11",
+      "payload": {
+        "title": "富文本验收 11 🐳",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "heading",
+              "type": "heading",
+              "level": 2,
+              "runs": [
+                {
+                  "text": "课程与灵感",
+                  "marks": {
+                    "bold": true,
+                    "color": null,
+                    "font_size": 18,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "paragraph",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "第 11 篇：鲸鲸 🐳 中文/English ",
+                  "marks": {
+                    "bold": true,
+                    "color": "#1A88CC",
+                    "font_size": 14,
+                    "href": null
+                  }
+                },
+                {
+                  "text": "<script>alert(\"文字\")</script> & 保留换行\n第二行",
+                  "marks": {
+                    "bold": false,
+                    "color": "#1A88CC",
+                    "font_size": 16,
+                    "href": "https://example.org/notes?q=%E9%B2%B8%E9%B2%B8"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "quote",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "保持原意，不丢格式。",
+                  "marks": {
+                    "bold": false,
+                    "color": "#1A88CC",
+                    "font_size": 20,
+                    "href": "https://example.org/notes?q=%E9%B2%B8%E9%B2%B8"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "bullet",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 3,
+              "runs": [
+                {
+                  "text": "复习知识点",
+                  "marks": {
+                    "bold": true,
+                    "color": "#1A88CC",
+                    "font_size": 24,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ordered",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 4,
+              "runs": [
+                {
+                  "text": "记录已完成",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": 32,
+                    "href": "https://example.org/notes?q=%E9%B2%B8%E9%B2%B8"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "empty",
+              "type": "paragraph",
+              "runs": []
+            },
+            {
+              "id": "photo",
+              "type": "image",
+              "attachment_id": "e78edebd627bd99eb6c2c8b50f56da0a4d6598b09d4a90f992819faefb93e925",
+              "alt": "图片说明 11 中文 🐳"
+            },
+            {
+              "id": "shared-photo",
+              "type": "image",
+              "attachment_id": "e78edebd627bd99eb6c2c8b50f56da0a4d6598b09d4a90f992819faefb93e925",
+              "alt": "同一文件的另一处引用"
+            }
+          ]
+        }
+      },
+      "search_text": "课程与灵感\n第 11 篇：鲸鲸 🐳 中文/English <script>alert(\"文字\")</script> & 保留换行\n第二行\n保持原意，不丢格式。\n复习知识点\n记录已完成\n\n图片说明 11 中文 🐳\n同一文件的另一处引用",
+      "image_dependencies": [
+        "e78edebd627bd99eb6c2c8b50f56da0a4d6598b09d4a90f992819faefb93e925"
+      ]
+    },
+    {
+      "id": "rich-12",
+      "payload": {
+        "title": "富文本验收 12 🐳",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "heading",
+              "type": "heading",
+              "level": 3,
+              "runs": [
+                {
+                  "text": "课程与灵感",
+                  "marks": {
+                    "bold": false,
+                    "color": "#1A88CC",
+                    "font_size": 20,
+                    "href": "https://example.org/notes?q=%E9%B2%B8%E9%B2%B8"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "paragraph",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "第 12 篇：鲸鲸 🐳 中文/English ",
+                  "marks": {
+                    "bold": false,
+                    "color": "#1A88CC",
+                    "font_size": 16,
+                    "href": "https://example.org/notes?q=%E9%B2%B8%E9%B2%B8"
+                  }
+                },
+                {
+                  "text": "<script>alert(\"文字\")</script> & 保留换行\n第二行",
+                  "marks": {
+                    "bold": true,
+                    "color": null,
+                    "font_size": 18,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "quote",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "保持原意，不丢格式。",
+                  "marks": {
+                    "bold": true,
+                    "color": "#1A88CC",
+                    "font_size": 24,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "bullet",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 4,
+              "runs": [
+                {
+                  "text": "复习知识点",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": 32,
+                    "href": "https://example.org/notes?q=%E9%B2%B8%E9%B2%B8"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ordered",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 5,
+              "runs": [
+                {
+                  "text": "记录已完成",
+                  "marks": {
+                    "bold": true,
+                    "color": "#1A88CC",
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "empty",
+              "type": "paragraph",
+              "runs": []
+            },
+            {
+              "id": "photo",
+              "type": "image",
+              "attachment_id": "e78edebd627bd99eb6c2c8b50f56da0a4d6598b09d4a90f992819faefb93e925",
+              "alt": "图片说明 12 中文 🐳"
+            },
+            {
+              "id": "shared-photo",
+              "type": "image",
+              "attachment_id": "e78edebd627bd99eb6c2c8b50f56da0a4d6598b09d4a90f992819faefb93e925",
+              "alt": "同一文件的另一处引用"
+            }
+          ]
+        }
+      },
+      "search_text": "课程与灵感\n第 12 篇：鲸鲸 🐳 中文/English <script>alert(\"文字\")</script> & 保留换行\n第二行\n保持原意，不丢格式。\n复习知识点\n记录已完成\n\n图片说明 12 中文 🐳\n同一文件的另一处引用",
+      "image_dependencies": [
+        "e78edebd627bd99eb6c2c8b50f56da0a4d6598b09d4a90f992819faefb93e925"
+      ]
+    },
+    {
+      "id": "rich-13",
+      "payload": {
+        "title": "富文本验收 13 🐳",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "heading",
+              "type": "heading",
+              "level": 1,
+              "runs": [
+                {
+                  "text": "课程与灵感",
+                  "marks": {
+                    "bold": true,
+                    "color": "#1A88CC",
+                    "font_size": 24,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "paragraph",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "第 13 篇：鲸鲸 🐳 中文/English ",
+                  "marks": {
+                    "bold": true,
+                    "color": null,
+                    "font_size": 18,
+                    "href": null
+                  }
+                },
+                {
+                  "text": "<script>alert(\"文字\")</script> & 保留换行\n第二行",
+                  "marks": {
+                    "bold": false,
+                    "color": "#1A88CC",
+                    "font_size": 20,
+                    "href": "https://example.org/notes?q=%E9%B2%B8%E9%B2%B8"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "quote",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "保持原意，不丢格式。",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": 32,
+                    "href": "https://example.org/notes?q=%E9%B2%B8%E9%B2%B8"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "bullet",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 5,
+              "runs": [
+                {
+                  "text": "复习知识点",
+                  "marks": {
+                    "bold": true,
+                    "color": "#1A88CC",
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ordered",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 6,
+              "runs": [
+                {
+                  "text": "记录已完成",
+                  "marks": {
+                    "bold": false,
+                    "color": "#1A88CC",
+                    "font_size": 12,
+                    "href": "https://example.org/notes?q=%E9%B2%B8%E9%B2%B8"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "empty",
+              "type": "paragraph",
+              "runs": []
+            },
+            {
+              "id": "photo",
+              "type": "image",
+              "attachment_id": "e78edebd627bd99eb6c2c8b50f56da0a4d6598b09d4a90f992819faefb93e925",
+              "alt": "图片说明 13 中文 🐳"
+            },
+            {
+              "id": "shared-photo",
+              "type": "image",
+              "attachment_id": "e78edebd627bd99eb6c2c8b50f56da0a4d6598b09d4a90f992819faefb93e925",
+              "alt": "同一文件的另一处引用"
+            }
+          ]
+        }
+      },
+      "search_text": "课程与灵感\n第 13 篇：鲸鲸 🐳 中文/English <script>alert(\"文字\")</script> & 保留换行\n第二行\n保持原意，不丢格式。\n复习知识点\n记录已完成\n\n图片说明 13 中文 🐳\n同一文件的另一处引用",
+      "image_dependencies": [
+        "e78edebd627bd99eb6c2c8b50f56da0a4d6598b09d4a90f992819faefb93e925"
+      ]
+    },
+    {
+      "id": "rich-14",
+      "payload": {
+        "title": "富文本验收 14 🐳",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "heading",
+              "type": "heading",
+              "level": 2,
+              "runs": [
+                {
+                  "text": "课程与灵感",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": 32,
+                    "href": "https://example.org/notes?q=%E9%B2%B8%E9%B2%B8"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "paragraph",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "第 14 篇：鲸鲸 🐳 中文/English ",
+                  "marks": {
+                    "bold": false,
+                    "color": "#1A88CC",
+                    "font_size": 20,
+                    "href": "https://example.org/notes?q=%E9%B2%B8%E9%B2%B8"
+                  }
+                },
+                {
+                  "text": "<script>alert(\"文字\")</script> & 保留换行\n第二行",
+                  "marks": {
+                    "bold": true,
+                    "color": "#1A88CC",
+                    "font_size": 24,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "quote",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "保持原意，不丢格式。",
+                  "marks": {
+                    "bold": true,
+                    "color": "#1A88CC",
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "bullet",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 6,
+              "runs": [
+                {
+                  "text": "复习知识点",
+                  "marks": {
+                    "bold": false,
+                    "color": "#1A88CC",
+                    "font_size": 12,
+                    "href": "https://example.org/notes?q=%E9%B2%B8%E9%B2%B8"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ordered",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 0,
+              "runs": [
+                {
+                  "text": "记录已完成",
+                  "marks": {
+                    "bold": true,
+                    "color": null,
+                    "font_size": 14,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "empty",
+              "type": "paragraph",
+              "runs": []
+            },
+            {
+              "id": "photo",
+              "type": "image",
+              "attachment_id": "e78edebd627bd99eb6c2c8b50f56da0a4d6598b09d4a90f992819faefb93e925",
+              "alt": "图片说明 14 中文 🐳"
+            },
+            {
+              "id": "shared-photo",
+              "type": "image",
+              "attachment_id": "e78edebd627bd99eb6c2c8b50f56da0a4d6598b09d4a90f992819faefb93e925",
+              "alt": "同一文件的另一处引用"
+            }
+          ]
+        }
+      },
+      "search_text": "课程与灵感\n第 14 篇：鲸鲸 🐳 中文/English <script>alert(\"文字\")</script> & 保留换行\n第二行\n保持原意，不丢格式。\n复习知识点\n记录已完成\n\n图片说明 14 中文 🐳\n同一文件的另一处引用",
+      "image_dependencies": [
+        "e78edebd627bd99eb6c2c8b50f56da0a4d6598b09d4a90f992819faefb93e925"
+      ]
+    },
+    {
+      "id": "rich-15",
+      "payload": {
+        "title": "富文本验收 15 🐳",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "heading",
+              "type": "heading",
+              "level": 3,
+              "runs": [
+                {
+                  "text": "课程与灵感",
+                  "marks": {
+                    "bold": true,
+                    "color": "#1A88CC",
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "paragraph",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "第 15 篇：鲸鲸 🐳 中文/English ",
+                  "marks": {
+                    "bold": true,
+                    "color": "#1A88CC",
+                    "font_size": 24,
+                    "href": null
+                  }
+                },
+                {
+                  "text": "<script>alert(\"文字\")</script> & 保留换行\n第二行",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": 32,
+                    "href": "https://example.org/notes?q=%E9%B2%B8%E9%B2%B8"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "quote",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "保持原意，不丢格式。",
+                  "marks": {
+                    "bold": false,
+                    "color": "#1A88CC",
+                    "font_size": 12,
+                    "href": "https://example.org/notes?q=%E9%B2%B8%E9%B2%B8"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "bullet",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 0,
+              "runs": [
+                {
+                  "text": "复习知识点",
+                  "marks": {
+                    "bold": true,
+                    "color": null,
+                    "font_size": 14,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ordered",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 1,
+              "runs": [
+                {
+                  "text": "记录已完成",
+                  "marks": {
+                    "bold": false,
+                    "color": "#1A88CC",
+                    "font_size": 16,
+                    "href": "https://example.org/notes?q=%E9%B2%B8%E9%B2%B8"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "empty",
+              "type": "paragraph",
+              "runs": []
+            },
+            {
+              "id": "photo",
+              "type": "image",
+              "attachment_id": "e78edebd627bd99eb6c2c8b50f56da0a4d6598b09d4a90f992819faefb93e925",
+              "alt": "图片说明 15 中文 🐳"
+            },
+            {
+              "id": "shared-photo",
+              "type": "image",
+              "attachment_id": "e78edebd627bd99eb6c2c8b50f56da0a4d6598b09d4a90f992819faefb93e925",
+              "alt": "同一文件的另一处引用"
+            }
+          ]
+        }
+      },
+      "search_text": "课程与灵感\n第 15 篇：鲸鲸 🐳 中文/English <script>alert(\"文字\")</script> & 保留换行\n第二行\n保持原意，不丢格式。\n复习知识点\n记录已完成\n\n图片说明 15 中文 🐳\n同一文件的另一处引用",
+      "image_dependencies": [
+        "e78edebd627bd99eb6c2c8b50f56da0a4d6598b09d4a90f992819faefb93e925"
+      ]
+    },
+    {
+      "id": "rich-16",
+      "payload": {
+        "title": "富文本验收 16 🐳",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "heading",
+              "type": "heading",
+              "level": 1,
+              "runs": [
+                {
+                  "text": "课程与灵感",
+                  "marks": {
+                    "bold": false,
+                    "color": "#1A88CC",
+                    "font_size": 12,
+                    "href": "https://example.org/notes?q=%E9%B2%B8%E9%B2%B8"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "paragraph",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "第 16 篇：鲸鲸 🐳 中文/English ",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": 32,
+                    "href": "https://example.org/notes?q=%E9%B2%B8%E9%B2%B8"
+                  }
+                },
+                {
+                  "text": "<script>alert(\"文字\")</script> & 保留换行\n第二行",
+                  "marks": {
+                    "bold": true,
+                    "color": "#1A88CC",
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "quote",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "保持原意，不丢格式。",
+                  "marks": {
+                    "bold": true,
+                    "color": null,
+                    "font_size": 14,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "bullet",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 1,
+              "runs": [
+                {
+                  "text": "复习知识点",
+                  "marks": {
+                    "bold": false,
+                    "color": "#1A88CC",
+                    "font_size": 16,
+                    "href": "https://example.org/notes?q=%E9%B2%B8%E9%B2%B8"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ordered",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 2,
+              "runs": [
+                {
+                  "text": "记录已完成",
+                  "marks": {
+                    "bold": true,
+                    "color": "#1A88CC",
+                    "font_size": 18,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "empty",
+              "type": "paragraph",
+              "runs": []
+            },
+            {
+              "id": "photo",
+              "type": "image",
+              "attachment_id": "e78edebd627bd99eb6c2c8b50f56da0a4d6598b09d4a90f992819faefb93e925",
+              "alt": "图片说明 16 中文 🐳"
+            },
+            {
+              "id": "shared-photo",
+              "type": "image",
+              "attachment_id": "e78edebd627bd99eb6c2c8b50f56da0a4d6598b09d4a90f992819faefb93e925",
+              "alt": "同一文件的另一处引用"
+            }
+          ]
+        }
+      },
+      "search_text": "课程与灵感\n第 16 篇：鲸鲸 🐳 中文/English <script>alert(\"文字\")</script> & 保留换行\n第二行\n保持原意，不丢格式。\n复习知识点\n记录已完成\n\n图片说明 16 中文 🐳\n同一文件的另一处引用",
+      "image_dependencies": [
+        "e78edebd627bd99eb6c2c8b50f56da0a4d6598b09d4a90f992819faefb93e925"
+      ]
+    },
+    {
+      "id": "rich-17",
+      "payload": {
+        "title": "富文本验收 17 🐳",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "heading",
+              "type": "heading",
+              "level": 2,
+              "runs": [
+                {
+                  "text": "课程与灵感",
+                  "marks": {
+                    "bold": true,
+                    "color": null,
+                    "font_size": 14,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "paragraph",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "第 17 篇：鲸鲸 🐳 中文/English ",
+                  "marks": {
+                    "bold": true,
+                    "color": "#1A88CC",
+                    "font_size": null,
+                    "href": null
+                  }
+                },
+                {
+                  "text": "<script>alert(\"文字\")</script> & 保留换行\n第二行",
+                  "marks": {
+                    "bold": false,
+                    "color": "#1A88CC",
+                    "font_size": 12,
+                    "href": "https://example.org/notes?q=%E9%B2%B8%E9%B2%B8"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "quote",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "保持原意，不丢格式。",
+                  "marks": {
+                    "bold": false,
+                    "color": "#1A88CC",
+                    "font_size": 16,
+                    "href": "https://example.org/notes?q=%E9%B2%B8%E9%B2%B8"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "bullet",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 2,
+              "runs": [
+                {
+                  "text": "复习知识点",
+                  "marks": {
+                    "bold": true,
+                    "color": "#1A88CC",
+                    "font_size": 18,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ordered",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 3,
+              "runs": [
+                {
+                  "text": "记录已完成",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": 20,
+                    "href": "https://example.org/notes?q=%E9%B2%B8%E9%B2%B8"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "empty",
+              "type": "paragraph",
+              "runs": []
+            },
+            {
+              "id": "photo",
+              "type": "image",
+              "attachment_id": "e78edebd627bd99eb6c2c8b50f56da0a4d6598b09d4a90f992819faefb93e925",
+              "alt": "图片说明 17 中文 🐳"
+            },
+            {
+              "id": "shared-photo",
+              "type": "image",
+              "attachment_id": "e78edebd627bd99eb6c2c8b50f56da0a4d6598b09d4a90f992819faefb93e925",
+              "alt": "同一文件的另一处引用"
+            }
+          ]
+        }
+      },
+      "search_text": "课程与灵感\n第 17 篇：鲸鲸 🐳 中文/English <script>alert(\"文字\")</script> & 保留换行\n第二行\n保持原意，不丢格式。\n复习知识点\n记录已完成\n\n图片说明 17 中文 🐳\n同一文件的另一处引用",
+      "image_dependencies": [
+        "e78edebd627bd99eb6c2c8b50f56da0a4d6598b09d4a90f992819faefb93e925"
+      ]
+    },
+    {
+      "id": "rich-18",
+      "payload": {
+        "title": "富文本验收 18 🐳",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "heading",
+              "type": "heading",
+              "level": 3,
+              "runs": [
+                {
+                  "text": "课程与灵感",
+                  "marks": {
+                    "bold": false,
+                    "color": "#1A88CC",
+                    "font_size": 16,
+                    "href": "https://example.org/notes?q=%E9%B2%B8%E9%B2%B8"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "paragraph",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "第 18 篇：鲸鲸 🐳 中文/English ",
+                  "marks": {
+                    "bold": false,
+                    "color": "#1A88CC",
+                    "font_size": 12,
+                    "href": "https://example.org/notes?q=%E9%B2%B8%E9%B2%B8"
+                  }
+                },
+                {
+                  "text": "<script>alert(\"文字\")</script> & 保留换行\n第二行",
+                  "marks": {
+                    "bold": true,
+                    "color": null,
+                    "font_size": 14,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "quote",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "保持原意，不丢格式。",
+                  "marks": {
+                    "bold": true,
+                    "color": "#1A88CC",
+                    "font_size": 18,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "bullet",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 3,
+              "runs": [
+                {
+                  "text": "复习知识点",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": 20,
+                    "href": "https://example.org/notes?q=%E9%B2%B8%E9%B2%B8"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ordered",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 4,
+              "runs": [
+                {
+                  "text": "记录已完成",
+                  "marks": {
+                    "bold": true,
+                    "color": "#1A88CC",
+                    "font_size": 24,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "empty",
+              "type": "paragraph",
+              "runs": []
+            },
+            {
+              "id": "photo",
+              "type": "image",
+              "attachment_id": "e78edebd627bd99eb6c2c8b50f56da0a4d6598b09d4a90f992819faefb93e925",
+              "alt": "图片说明 18 中文 🐳"
+            },
+            {
+              "id": "shared-photo",
+              "type": "image",
+              "attachment_id": "e78edebd627bd99eb6c2c8b50f56da0a4d6598b09d4a90f992819faefb93e925",
+              "alt": "同一文件的另一处引用"
+            }
+          ]
+        }
+      },
+      "search_text": "课程与灵感\n第 18 篇：鲸鲸 🐳 中文/English <script>alert(\"文字\")</script> & 保留换行\n第二行\n保持原意，不丢格式。\n复习知识点\n记录已完成\n\n图片说明 18 中文 🐳\n同一文件的另一处引用",
+      "image_dependencies": [
+        "e78edebd627bd99eb6c2c8b50f56da0a4d6598b09d4a90f992819faefb93e925"
+      ]
+    },
+    {
+      "id": "rich-19",
+      "payload": {
+        "title": "富文本验收 19 🐳",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "heading",
+              "type": "heading",
+              "level": 1,
+              "runs": [
+                {
+                  "text": "课程与灵感",
+                  "marks": {
+                    "bold": true,
+                    "color": "#1A88CC",
+                    "font_size": 18,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "paragraph",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "第 19 篇：鲸鲸 🐳 中文/English ",
+                  "marks": {
+                    "bold": true,
+                    "color": null,
+                    "font_size": 14,
+                    "href": null
+                  }
+                },
+                {
+                  "text": "<script>alert(\"文字\")</script> & 保留换行\n第二行",
+                  "marks": {
+                    "bold": false,
+                    "color": "#1A88CC",
+                    "font_size": 16,
+                    "href": "https://example.org/notes?q=%E9%B2%B8%E9%B2%B8"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "quote",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "保持原意，不丢格式。",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": 20,
+                    "href": "https://example.org/notes?q=%E9%B2%B8%E9%B2%B8"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "bullet",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 4,
+              "runs": [
+                {
+                  "text": "复习知识点",
+                  "marks": {
+                    "bold": true,
+                    "color": "#1A88CC",
+                    "font_size": 24,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ordered",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 5,
+              "runs": [
+                {
+                  "text": "记录已完成",
+                  "marks": {
+                    "bold": false,
+                    "color": "#1A88CC",
+                    "font_size": 32,
+                    "href": "https://example.org/notes?q=%E9%B2%B8%E9%B2%B8"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "empty",
+              "type": "paragraph",
+              "runs": []
+            },
+            {
+              "id": "photo",
+              "type": "image",
+              "attachment_id": "e78edebd627bd99eb6c2c8b50f56da0a4d6598b09d4a90f992819faefb93e925",
+              "alt": "图片说明 19 中文 🐳"
+            },
+            {
+              "id": "shared-photo",
+              "type": "image",
+              "attachment_id": "e78edebd627bd99eb6c2c8b50f56da0a4d6598b09d4a90f992819faefb93e925",
+              "alt": "同一文件的另一处引用"
+            }
+          ]
+        }
+      },
+      "search_text": "课程与灵感\n第 19 篇：鲸鲸 🐳 中文/English <script>alert(\"文字\")</script> & 保留换行\n第二行\n保持原意，不丢格式。\n复习知识点\n记录已完成\n\n图片说明 19 中文 🐳\n同一文件的另一处引用",
+      "image_dependencies": [
+        "e78edebd627bd99eb6c2c8b50f56da0a4d6598b09d4a90f992819faefb93e925"
+      ]
+    },
+    {
+      "id": "rich-20",
+      "payload": {
+        "title": "富文本验收 20 🐳",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "heading",
+              "type": "heading",
+              "level": 2,
+              "runs": [
+                {
+                  "text": "课程与灵感",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": 20,
+                    "href": "https://example.org/notes?q=%E9%B2%B8%E9%B2%B8"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "paragraph",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "第 20 篇：鲸鲸 🐳 中文/English ",
+                  "marks": {
+                    "bold": false,
+                    "color": "#1A88CC",
+                    "font_size": 16,
+                    "href": "https://example.org/notes?q=%E9%B2%B8%E9%B2%B8"
+                  }
+                },
+                {
+                  "text": "<script>alert(\"文字\")</script> & 保留换行\n第二行",
+                  "marks": {
+                    "bold": true,
+                    "color": "#1A88CC",
+                    "font_size": 18,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "quote",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "保持原意，不丢格式。",
+                  "marks": {
+                    "bold": true,
+                    "color": "#1A88CC",
+                    "font_size": 24,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "bullet",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 5,
+              "runs": [
+                {
+                  "text": "复习知识点",
+                  "marks": {
+                    "bold": false,
+                    "color": "#1A88CC",
+                    "font_size": 32,
+                    "href": "https://example.org/notes?q=%E9%B2%B8%E9%B2%B8"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "ordered",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 6,
+              "runs": [
+                {
+                  "text": "记录已完成",
+                  "marks": {
+                    "bold": true,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "empty",
+              "type": "paragraph",
+              "runs": []
+            },
+            {
+              "id": "photo",
+              "type": "image",
+              "attachment_id": "e78edebd627bd99eb6c2c8b50f56da0a4d6598b09d4a90f992819faefb93e925",
+              "alt": "图片说明 20 中文 🐳"
+            },
+            {
+              "id": "shared-photo",
+              "type": "image",
+              "attachment_id": "e78edebd627bd99eb6c2c8b50f56da0a4d6598b09d4a90f992819faefb93e925",
+              "alt": "同一文件的另一处引用"
+            }
+          ]
+        }
+      },
+      "search_text": "课程与灵感\n第 20 篇：鲸鲸 🐳 中文/English <script>alert(\"文字\")</script> & 保留换行\n第二行\n保持原意，不丢格式。\n复习知识点\n记录已完成\n\n图片说明 20 中文 🐳\n同一文件的另一处引用",
+      "image_dependencies": [
+        "e78edebd627bd99eb6c2c8b50f56da0a4d6598b09d4a90f992819faefb93e925"
+      ]
+    }
+  ]
+}

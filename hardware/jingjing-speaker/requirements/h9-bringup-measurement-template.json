@@ -1,0 +1,418 @@
+{
+  "schema": "H9-blank-bench-record-v1",
+  "status": "UNEXECUTED_TEMPLATE",
+  "physical_tests_performed": 0,
+  "instructions": "Copy to a new run file. Never overwrite this blank template. Fill measured values only; host results do not populate readings.",
+  "run": {
+    "board_serial": null,
+    "PCB_revision": null,
+    "assembly_revision": null,
+    "firmware_sha256": null,
+    "operator": null,
+    "timestamp_utc": null,
+    "instruments_and_calibration": null,
+    "adapter_cable_load": null,
+    "ambient_C": null
+  },
+  "cases": [
+    {
+      "id": "H9-B01",
+      "inherited_reference_id": "HW-PWR-01",
+      "title": "断电制造与贴装检查",
+      "status": "pending_device",
+      "pass_condition": "确认极性/焊桥/接口/下拉及制造缺口；未知项先阻断上电",
+      "readings": {
+        "rail_resistance_ohm": null,
+        "polarity_inspection": null,
+        "assembly_gate_record": null
+      },
+      "raw_evidence": [],
+      "failure_or_blocker": null
+    },
+    {
+      "id": "H9-B02",
+      "inherited_reference_id": "HW-PWR-01",
+      "title": "CC 两插向默认/1.5A/3A门控",
+      "status": "pending_device",
+      "pass_condition": "默认/1.5A不启动Buck；3A允许；读取OUT1/OUT2实际状态和启动波形",
+      "readings": {
+        "orientation": null,
+        "advertisement_A": null,
+        "OUT1_V": null,
+        "OUT2_V": null,
+        "SYS_ENABLE_V": null,
+        "buck_output_V": null
+      },
+      "raw_evidence": [],
+      "failure_or_blocker": null
+    },
+    {
+      "id": "H9-B03",
+      "inherited_reference_id": "HW-PWR-01",
+      "title": "PA早启动/掉电默认低",
+      "status": "pending_device",
+      "pass_condition": "全过程未许可播放时PA关闭；包括MCU复位、失电、CC降档",
+      "readings": {
+        "PA_SD_N_waveform": null,
+        "reset_reason": null,
+        "power_sequence_ms": null,
+        "pop_transient_V": null
+      },
+      "raw_evidence": [],
+      "failure_or_blocker": null
+    },
+    {
+      "id": "H9-B04",
+      "inherited_reference_id": "HW-PWR-01",
+      "title": "供电斜率/纹波/过冲",
+      "status": "pending_device",
+      "pass_condition": "3.3V目标±5%；输入/芯片限制按资料及仪器确认，不用绝对最大值当目标",
+      "readings": {
+        "VBUS_minmax_V": null,
+        "5V_SYS_minmax_V": null,
+        "3V3_DIG_minmax_V": null,
+        "3V3_AUDIO_minmax_V": null,
+        "ripple_mVpp": null,
+        "startup_ms": null
+      },
+      "raw_evidence": [],
+      "failure_or_blocker": null
+    },
+    {
+      "id": "H9-B05",
+      "inherited_reference_id": "F1-FW-01",
+      "title": "可编译板级固件",
+      "status": "pending_device",
+      "pass_condition": "固定IDF/codec依赖并后台构建；GPIO/I2S/codec初始化真实存在，无模拟替代",
+      "readings": {
+        "firmware_git_commit": null,
+        "toolchain_version": null,
+        "build_log": null,
+        "image_sha256": null
+      },
+      "raw_evidence": [],
+      "failure_or_blocker": null
+    },
+    {
+      "id": "H9-B06",
+      "inherited_reference_id": "HW-AUD-01",
+      "title": "I2C与codec写读",
+      "status": "pending_device",
+      "pass_condition": "仅目标0x40/0x18；读回初始化寄存器符合锁定驱动，失败PA低",
+      "readings": {
+        "bus_hz": null,
+        "rise_time_ns": null,
+        "addresses": null,
+        "register_dump": null,
+        "ACK_failures": null
+      },
+      "raw_evidence": [],
+      "failure_or_blocker": null
+    },
+    {
+      "id": "H9-B07",
+      "inherited_reference_id": "HW-AUD-01",
+      "title": "两个I2S与共用MCLK",
+      "status": "pending_device",
+      "pass_condition": "实测4.096MHz/1.024MHz/512kHz和16kHz；记录ppm/相位/长期漂移，阈值需器件与AFE确认",
+      "readings": {
+        "MCLK_Hz": null,
+        "ADC_BCLK_Hz": null,
+        "DAC_BCLK_Hz": null,
+        "ADC_WS_Hz": null,
+        "DAC_WS_Hz": null,
+        "drift_ppm": null,
+        "slot_analyzer_trace": null
+      },
+      "raw_evidence": [],
+      "failure_or_blocker": null
+    },
+    {
+      "id": "H9-B08",
+      "inherited_reference_id": "HW-AUD-01",
+      "title": "四槽物理身份",
+      "status": "pending_device",
+      "pass_condition": "分开激励麦1/麦2/DAC，确认1,3,2,4次序再重排MMR；终止通道不可误当参考",
+      "readings": {
+        "isolated_input_WAVs": null,
+        "channel_map": null,
+        "sample_alignment": null,
+        "clip_count": null,
+        "dma_overrun_count": null
+      },
+      "raw_evidence": [],
+      "failure_or_blocker": null
+    },
+    {
+      "id": "H9-B09",
+      "inherited_reference_id": "HW-AUD-01",
+      "title": "DAC与PA低幅分档",
+      "status": "pending_device",
+      "pass_condition": "从-30dBFS起至经批准-3dBFS；记录差分输出/失真/削顶，实测后锁额定功率与HPF",
+      "readings": {
+        "gain_dbfs": null,
+        "load_ohm": null,
+        "audio_Vrms": null,
+        "THDN_percent": null,
+        "dc_differential_mV": null,
+        "clip_count": null,
+        "approved_limit_record": null
+      },
+      "raw_evidence": [],
+      "failure_or_blocker": null
+    },
+    {
+      "id": "H9-B10",
+      "inherited_reference_id": "HW-AUD-01",
+      "title": "硬静音和缓存",
+      "status": "pending_device",
+      "pass_condition": "断供电/输入钳位实证，静音无旧录音上传，解除无缓存回放，数字本底可非0",
+      "readings": {
+        "MIC_VDD_muted_V": null,
+        "clamp_voltage_V": null,
+        "GPIO6_V": null,
+        "muted_WAV": null,
+        "leakage_measurement": null,
+        "upload_audit": null,
+        "settle_ms": null
+      },
+      "raw_evidence": [],
+      "failure_or_blocker": null
+    },
+    {
+      "id": "H9-B11",
+      "inherited_reference_id": "HW-AUD-01",
+      "title": "AEC参考/双讲",
+      "status": "pending_device",
+      "pass_condition": "实际MMR输入、参考时延和振幅可用；声学合格阈值先锁再判",
+      "readings": {
+        "reference_delay_samples": null,
+        "reference_gain_db": null,
+        "ERLE_db": null,
+        "double_talk_record": null,
+        "acoustic_threshold_approval": null
+      },
+      "raw_evidence": [],
+      "failure_or_blocker": null
+    },
+    {
+      "id": "H9-B12",
+      "inherited_reference_id": "HW-WAKE-01",
+      "title": "唤醒/近场远场",
+      "status": "pending_device",
+      "pass_condition": "实际模型/环境/说话样本和误唤醒率，不采用host占位结果",
+      "readings": {
+        "model_hash": null,
+        "distance_m": null,
+        "wake_success_trials": null,
+        "false_wakes_per_hour": null,
+        "noise_dBA": null
+      },
+      "raw_evidence": [],
+      "failure_or_blocker": null
+    },
+    {
+      "id": "H9-B13",
+      "inherited_reference_id": "F1-NET-01",
+      "title": "设备配对/TLS/真实ASR/TTS",
+      "status": "pending_device",
+      "pass_condition": "必须有新网关/TTS实现和授权测试配置，禁止将工作台owner凭证写入设备",
+      "readings": {
+        "gateway_build": null,
+        "TLS_verification": null,
+        "provider_configured_without_secret": null,
+        "ASR_request_id": null,
+        "TTS_request_id": null,
+        "recording_and_playback_evidence": null
+      },
+      "raw_evidence": [],
+      "failure_or_blocker": null
+    },
+    {
+      "id": "H9-B14",
+      "inherited_reference_id": "F1-NET-01",
+      "title": "断网/换IP/手动离线",
+      "status": "pending_device",
+      "pass_condition": "旧socket失效；GOT_IP后新认证；不得重播旧任务，手动离线不自动重连",
+      "readings": {
+        "failure_stage": null,
+        "retry_delays_s": null,
+        "old_request_rejected": null,
+        "new_session_id": null,
+        "replayed_old_frames": null
+      },
+      "raw_evidence": [],
+      "failure_or_blocker": null
+    },
+    {
+      "id": "H9-B15",
+      "inherited_reference_id": "HW-LAT-01",
+      "title": "播放采音并发/取消",
+      "status": "pending_device",
+      "pass_condition": "并发无DMA溢出；本地取消及时；云延时与端到端分别统计且先锁目标",
+      "readings": {
+        "cancel_to_PA_off_ms": null,
+        "capture_drop_count": null,
+        "play_underrun_count": null,
+        "p50_ms": null,
+        "p95_ms": null,
+        "latency_target_approval": null
+      },
+      "raw_evidence": [],
+      "failure_or_blocker": null
+    },
+    {
+      "id": "H9-B16",
+      "inherited_reference_id": "HW-PWR-01",
+      "title": "Wi-Fi/音频并发电流突发",
+      "status": "pending_device",
+      "pass_condition": "实际最大批准负载不引起意外复位或削顶；峰值、稳态和eFuse动作分别记录",
+      "readings": {
+        "I_peak_A": null,
+        "pulse_width_us": null,
+        "I_mean_A": null,
+        "VIN_min_V": null,
+        "3V3_min_V": null,
+        "reset_count": null,
+        "scope_trace": null
+      },
+      "raw_evidence": [],
+      "failure_or_blocker": null
+    },
+    {
+      "id": "H9-B17",
+      "inherited_reference_id": "HW-PWR-01",
+      "title": "低压/CC降档与恢复",
+      "status": "pending_device",
+      "pass_condition": "测硬件断路/自动重试；新boot PA低，不重播旧会话；无软件电压遥测声明",
+      "readings": {
+        "UVLO_falling_V": null,
+        "UVLO_rising_V": null,
+        "retry_period_ms": null,
+        "boot_ids": null,
+        "reset_reasons": null,
+        "old_frames_replayed": null,
+        "PA_boot_trace": null
+      },
+      "raw_evidence": [],
+      "failure_or_blocker": null
+    },
+    {
+      "id": "H9-B18",
+      "inherited_reference_id": "HW-THM-01",
+      "title": "闭壳热与声杯",
+      "status": "pending_device",
+      "pass_condition": "整机输入功率含负载/音圈；器件/材料温度限值先确认，铜损不是总热源",
+      "readings": {
+        "ambient_C": null,
+        "input_power_W": null,
+        "PA_C": null,
+        "buck_C": null,
+        "eFuse_C": null,
+        "MCU_C": null,
+        "voice_coil_or_cup_C": null,
+        "duration_min": null,
+        "temperature_limits_approval": null
+      },
+      "raw_evidence": [],
+      "failure_or_blocker": null
+    },
+    {
+      "id": "H9-B19",
+      "inherited_reference_id": "HW-SYS-01",
+      "title": "持续运行与恢复",
+      "status": "pending_device",
+      "pass_condition": "真实播放/录音/重连/静音/断电组合，无旧任务复活；保留全部失败",
+      "readings": {
+        "duration_h": null,
+        "cycles": null,
+        "reset_count": null,
+        "faults": null,
+        "replayed_actions": null,
+        "raw_log": null
+      },
+      "raw_evidence": [],
+      "failure_or_blocker": null
+    },
+    {
+      "id": "H9-B20",
+      "inherited_reference_id": "MAN-AI-03",
+      "title": "日程笔记真实确认闭环",
+      "status": "pending_device",
+      "pass_condition": "ASR/chat与业务操作分离；预览后明确确认，过期/旧epoch不得写入；音箱补充不关闭原双端人工项",
+      "readings": {
+        "preview_id": null,
+        "confirmation_evidence": null,
+        "expected_result": null,
+        "observed_result": null,
+        "cancelled_or_stale_rejection": null
+      },
+      "raw_evidence": [],
+      "failure_or_blocker": null
+    },
+    {
+      "id": "H9-B21",
+      "inherited_reference_id": "MAN-AI-06",
+      "title": "真实普通话ASR质量",
+      "status": "pending_device",
+      "pass_condition": "保留50段提示/参考转写/全部差异，CER目标<=10%，日期金额人名需人工纠正；此补充不替代原两端验收",
+      "readings": {
+        "prompt_set_hash": null,
+        "reference_transcripts": null,
+        "real_audio_evidence": null,
+        "provider_model_version": null,
+        "character_error_rate": null,
+        "date_amount_review": null,
+        "permission_and_silence_cases": null
+      },
+      "raw_evidence": [],
+      "failure_or_blocker": null
+    }
+  ],
+  "original_34_ids_preserved": [
+    "H0-TOOL-01",
+    "H0-SRC-01",
+    "H0-PART-01",
+    "H0-MECH-01",
+    "H0-IF-01",
+    "H1-SCH-01",
+    "H1-PIN-01",
+    "H1-PWR-01",
+    "H1-AUD-01",
+    "H1-ERC-01",
+    "H2-LAY-01",
+    "H2-DRC-01",
+    "H2-MECH-01",
+    "H3-ENG-01",
+    "H3-LIC-01",
+    "H3-MESH-01",
+    "H3-VIS-01",
+    "HW-DES-01",
+    "HW-DES-02",
+    "HW-DES-03",
+    "HW-DES-04",
+    "HW-DES-05",
+    "HW-DES-06",
+    "H4-PKG-01",
+    "H4-JLC-01",
+    "F1-FW-01",
+    "F1-NET-01",
+    "HW-PWR-01",
+    "HW-THM-01",
+    "HW-AUD-01",
+    "HW-WAKE-01",
+    "HW-LAT-01",
+    "HW-MECH-01",
+    "HW-SYS-01"
+  ],
+  "original_manual_ids_preserved": [
+    "MAN-AI-03",
+    "MAN-AI-06",
+    "MAN-AI-07",
+    "MAN-AI-09",
+    "MAN-OPS-01",
+    "MAN-OPS-02",
+    "MAN-OPS-05",
+    "MAN-VIS-04"
+  ]
+}

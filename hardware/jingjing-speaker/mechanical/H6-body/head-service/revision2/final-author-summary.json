@@ -1,0 +1,167 @@
+{
+  "status": "FROZEN_HEAD_SERVICE_AUTHOR_GEOMETRY_PENDING_INDEPENDENT_FULL_ENGINEERING_RELEASE",
+  "parts": [
+    {
+      "logical_id": "head_core",
+      "path": "mechanical/H6-body/head-service/revision2/H6_head_core_hidden_service.stl",
+      "sha256": "f91ec86062be9b2294d7f27806aee70ada5869bb0e645364647470f8c8e2affc",
+      "source": {
+        "path": "mechanical/H6-body/hair-joints/output/H6_face_core_with_rear_hair_lock.stl",
+        "sha256": "28b69365e49a93be0279ed18bea054d0e34a57289453ef96f0c2b22e22c19970"
+      },
+      "faces": 113534,
+      "vertices": 56731,
+      "volume_mm3": 29738.93772580879,
+      "center_mass_mm": [
+        -0.005301215869600017,
+        4.499928967718547,
+        244.66797433398983
+      ],
+      "bounds_mm": [
+        [
+          -45.94186782836914,
+          -19.75,
+          219.4499969482422
+        ],
+        [
+          45.86362838745117,
+          34.29999923706055,
+          267.36541748046875
+        ]
+      ],
+      "net_volume_decrease_from_actual_saved_source_mm3": 51.354049715795554,
+      "single_watertight_positive_volume": true,
+      "edges_not_two": 0
+    },
+    {
+      "logical_id": "front_bang_leftlock",
+      "path": "mechanical/H6-body/head-service/revision2/H6_front_bang_hidden_service.stl",
+      "sha256": "f6c3f87c6f051ca496e0f2fcaee43d2b68be3b0347d07ac8934638c3763050a1",
+      "source": {
+        "path": "mechanical/H6-body/skin/output/parts/H6_bang_leftlock_pair_ready.stl",
+        "sha256": "9543cfffb1e5fc660a04ca0fa214a48a79840f6f740563c4c10690e9cef9f867"
+      },
+      "faces": 49086,
+      "vertices": 24451,
+      "volume_mm3": 6484.728268516209,
+      "center_mass_mm": [
+        -6.894562747475601,
+        -9.531738092563435,
+        250.85389772927135
+      ],
+      "bounds_mm": [
+        [
+          -46.88547134399414,
+          -36.34686279296875,
+          169.48846435546875
+        ],
+        [
+          29.337419509887695,
+          8.954042434692383,
+          299.9547119140625
+        ]
+      ],
+      "net_volume_decrease_from_actual_saved_source_mm3": 23.75428901354644,
+      "single_watertight_positive_volume": true,
+      "edges_not_two": 0
+    },
+    {
+      "logical_id": "right_frontlock",
+      "path": "mechanical/H6-body/head-service/revision2/H6_right_frontlock_hidden_service.stl",
+      "sha256": "2a25c342b3c619e87375f193a4131a7e9022abe20f9a9dbed56de41c289909b6",
+      "source": {
+        "path": "mechanical/H6-body/skin/output/parts/H6_right_frontlock_pair_ready.stl",
+        "sha256": "a9d5fa510a3dc5338cb495b6d0f3437341ce9c7efe0ab40ffcbcf1aa9a218868"
+      },
+      "faces": 18440,
+      "vertices": 9178,
+      "volume_mm3": 1960.955578911912,
+      "center_mass_mm": [
+        20.923242933750462,
+        -16.147810908450463,
+        216.65009428621167
+      ],
+      "bounds_mm": [
+        [
+          5.611763954162598,
+          -36.34685134887695,
+          169.4891357421875
+        ],
+        [
+          47.75053024291992,
+          5.476032733917236,
+          259.9615783691406
+        ]
+      ],
+      "net_volume_decrease_from_actual_saved_source_mm3": 0.15753482822333353,
+      "single_watertight_positive_volume": true,
+      "edges_not_two": 0
+    },
+    {
+      "logical_id": "rear_hair",
+      "path": "mechanical/H6-body/head-service/revision2/H6_rear_hair_hidden_service_complete.stl",
+      "sha256": "bc05db57b5e1f2de7f4e05b4e7f7fa798feb476819fab5ac9a39a2b078f2087c",
+      "source": {
+        "path": "mechanical/H6-body/hair-joints/output/H6_rear_hair_keyed_M2.stl",
+        "sha256": "e8a6b0eab4bf5102ef0865e531332e148ed67b76672ed0292267d40196f3eb01"
+      },
+      "faces": 74044,
+      "vertices": 36876,
+      "volume_mm3": 26944.56611042601,
+      "center_mass_mm": [
+        0.2050511423164971,
+        35.78213338172524,
+        222.85630921693732
+      ],
+      "bounds_mm": [
+        [
+          -62.782833099365234,
+          -3.1322314739227295,
+          142.95004272460938
+        ],
+        [
+          62.78289031982422,
+          89.12427520751953,
+          283.5039367675781
+        ]
+      ],
+      "net_volume_decrease_from_actual_saved_source_mm3": 0.9296789206964604,
+      "single_watertight_positive_volume": true,
+      "edges_not_two": 0
+    }
+  ],
+  "sequence": [
+    "Release left magnetic front module toward-Y35mm including its attached magnet.",
+    "Release right magnetic front module toward-Y35mm including its attached magnet.",
+    "Withdraw rear M2 fastener along+Y, then rear hair along+Y45mm without lifting.",
+    "The neck fastener removal and core+Z motion retain their original interfaces and require full assembly review."
+  ],
+  "evidence": {
+    "author_print_and_magnet_path": {
+      "path": "mechanical/H6-body/head-service/revision2/complete-path-review.json",
+      "sha256": "4c170d54740d95254894e931b59a749a6f881054228f69cc96544735d60bf522"
+    },
+    "protected_surface_and_backing": {
+      "path": "mechanical/H6-body/head-service/revision2/protected-surfaces-author.json",
+      "sha256": "8b766724f6b88478a9edc9331dc9bb68fa75893f6a22f17d068623af7e370771"
+    },
+    "complete_rear_channel": {
+      "path": "mechanical/H6-body/head-service/revision2/complete-rear-channel-author.json",
+      "sha256": "2cf7655c37b4a53b3635c8a216f3cce5b27b63f8f65d7b4defe23accd76a8ba5"
+    }
+  },
+  "retained_failures": [
+    "36 near-axis initial translations failed, recorded ininitial-direction-search.json.",
+    "First Y-2.5-bounded core opening and right-first sequence failed; staged rear Z-lift hit arms/core. Those candidate files and complete failure records remain.",
+    "Global 3D coincident-solid differences were numerically inconsistent; protected-interfaces-author.json is diagnostic failure, superseded only for protection conclusions by exact triangle/planar coverage and actual backing sections.",
+    "The true0.0002082203mm3 inner-rear remnant was explicitly archived and parent-authorized as finishing trim, never called zero-area. Other zero-area numeric scraps are individually archived."
+  ],
+  "limits": [
+    "No P01/P02/P04, PCB, microphone, arm or purchased hardware geometry changed.",
+    "Whole artistic Head surface identity is not claimed: high concealed mounting regions were relieved. The front/lower face and neck/rear fastener surface regions are separately verified.",
+    "Actual close-view exterior inspection is separately bound by models; user aesthetic acceptance remains their review.",
+    "Author path uses actual13 print parts and4 magnets at<=0.25mm steps; independent330-object engineering service/static checks remain separate.",
+    "No print tolerances, resin strength, magnet bonding force, hand access, driver SKU, repeated assembly, thermal or acoustic physical qualification is claimed."
+  ],
+  "created_utc": "2026-12-06T00:14:06.077875+00:00"
+}

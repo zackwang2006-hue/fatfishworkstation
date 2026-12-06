@@ -1,0 +1,143 @@
+{
+  "status": "COMPLETE_CANDIDATE_WITH_OPEN_MANUFACTURING_ISSUES",
+  "native_or_CAM_modified": false,
+  "factory_contacted": false,
+  "ordered": false,
+  "current_index": {
+    "path": "mechanical/H11-panel-fixtures/current-index.json",
+    "sha256": "eb7f710b193e890a4996d44be858f6770716a8cbdc9adf30a0e0f098583e7472",
+    "bytes": 77825
+  },
+  "limited_author_checks": {
+    "path": "verification/h11/manufacturing/fixture-geometry-verification.json",
+    "sha256": "1dd7267ccddcc02371caf741b793e214ba6b5af464db96943062e0711a451e66",
+    "bytes": 148201
+  },
+  "scope": {
+    "panels": 3,
+    "orientations": 2,
+    "registered_instances": 164,
+    "physical_populated_component_envelopes": 156,
+    "DNP": 2,
+    "copper_TP": 4,
+    "nonprocured_wirepad_components": 2,
+    "tool_reference": "UNION TOOL RCM FT1.0x4.5 code1555100, dimensional reference only; official stock snapshot x",
+    "room_temperature_only": true
+  },
+  "open_items": [
+    "Actual tool transition/tolerances, machine collet/extractor and mounting approval",
+    "Preload, force distribution, friction, stiffness, strain/warpage and MLCC qualification",
+    "Mic chip hood is nonsealed; ZTS dust/temporary protection/cleaning qualification absent",
+    "Transient tooling enters conservative Main RF working envelope; only unpowered process candidate",
+    "CPL pickup centers/zero angles and Bottom machine conventions still unapproved",
+    "Reflow/stencil/second-side assembly carrier approval not supplied by this room-temperature nest",
+    "Fixture material/ESD grade, contact layer, shims and real fastener/tool access pending",
+    "Original factory DFM/POFV/impedance/stencil/quote pending remain"
+  ],
+  "original_34_ids_unchanged": [
+    "H0-TOOL-01",
+    "H0-SRC-01",
+    "H0-PART-01",
+    "H0-MECH-01",
+    "H0-IF-01",
+    "H1-SCH-01",
+    "H1-PIN-01",
+    "H1-PWR-01",
+    "H1-AUD-01",
+    "H1-ERC-01",
+    "H2-LAY-01",
+    "H2-DRC-01",
+    "H2-MECH-01",
+    "H3-ENG-01",
+    "H3-LIC-01",
+    "H3-MESH-01",
+    "H3-VIS-01",
+    "HW-DES-01",
+    "HW-DES-02",
+    "HW-DES-03",
+    "HW-DES-04",
+    "HW-DES-05",
+    "HW-DES-06",
+    "H4-PKG-01",
+    "H4-JLC-01",
+    "F1-FW-01",
+    "F1-NET-01",
+    "HW-PWR-01",
+    "HW-THM-01",
+    "HW-AUD-01",
+    "HW-WAKE-01",
+    "HW-LAT-01",
+    "HW-MECH-01",
+    "HW-SYS-01"
+  ],
+  "original_8_manual_ids_unchanged": [
+    "MAN-AI-03",
+    "MAN-AI-06",
+    "MAN-AI-07",
+    "MAN-AI-09",
+    "MAN-OPS-01",
+    "MAN-OPS-02",
+    "MAN-OPS-05",
+    "MAN-VIS-04"
+  ],
+  "warnings_retained": {
+    "MainPower": [
+      {
+        "type": "warn",
+        "rule": "ATTRMATCHCODE",
+        "primitives": [
+          {
+            "primitiveId": "08ab8a225fccfcfc",
+            "sheet": "73a86dbe8b4f1e6a",
+            "name": "J1($1I49)"
+          }
+        ]
+      }
+    ],
+    "AudioFrontEnd": [],
+    "MicLeft_inherited": [
+      {
+        "type": "warn",
+        "rule": "ATTRMATCHCODE",
+        "primitives": [
+          {
+            "primitiveId": "3952f0c77e71dda8",
+            "sheet": "d3f9292078e8b449",
+            "name": "MIC101($1I1)"
+          }
+        ]
+      }
+    ],
+    "MicRight_inherited": [
+      {
+        "type": "warn",
+        "rule": "ATTRMATCHCODE",
+        "primitives": [
+          {
+            "primitiveId": "c4290d300ffb523b",
+            "sheet": "290698c2beb1cc57",
+            "name": "MIC102($1I1)"
+          }
+        ]
+      }
+    ]
+  },
+  "source_bindings": [
+    {
+      "path": "requirements/h9-manufacturing-specification.json",
+      "sha256": "20e742379afe95371415cdb5a79f51fbb93c41df4cf2582e82f4671ba5286209",
+      "bytes": 36743
+    },
+    {
+      "path": "verification/h10/manufacturing/delivery-manifest.json",
+      "sha256": "2a507522c2d5bbd0a70afee50362b99a372d5b53b67a162f767c35317a955d40",
+      "bytes": 48732
+    },
+    {
+      "path": "requirements/h1g-mechanical-interface.json",
+      "sha256": "b4b4cd369443c22ac06a8cc59d5e23fa81644263b57ce9c917cbbbe499e90f3d",
+      "bytes": 163028
+    }
+  ],
+  "next_batch": "Use this exact fixture geometry to review real machine/tool/preload/protection parameters and instrumented first-article depaneling plan. Do not automatically manufacture, contact vendors, change H10 panels or mark stress/acoustics passed."
+}

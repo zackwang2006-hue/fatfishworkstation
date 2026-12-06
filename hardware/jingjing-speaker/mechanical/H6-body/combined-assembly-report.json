@@ -1,0 +1,52 @@
+{
+  "status": "COMBINED_NATIVE_SOLID_ASSEMBLY_WITH_EXPLICIT_ENVELOPES",
+  "parts": 313,
+  "STEP_reread_solids": 313,
+  "sources": [
+    {
+      "report": "internals-report.json",
+      "sha256": "1a5d7052b24f7896d8d4146896a0d339bcae83fdceaef4a871e753be26e59dc0"
+    },
+    {
+      "report": "harness-report.json",
+      "sha256": "777b3f86f5809d52eb19afa4cf2ca949d61a50aa13cf7138b9cf0ee9bca41733"
+    },
+    {
+      "report": "support/cad-report.json",
+      "sha256": "7eb8bb5116e6f0f0e73e17c4761f74efef6d52ac3886bfee198ab112ca481d52"
+    },
+    {
+      "report": "cover-hardware-report.json",
+      "sha256": "14a0226622cb0edfe10fbf666fda3e45400f0899b5846b23b48e4f947a454b83"
+    },
+    {
+      "report": "torso-hardware-report.json",
+      "sha256": "ae7bef58ef7f78d454a6eb239aa915c8d82fb25558a6a040c97a72fce3b28a8f"
+    },
+    {
+      "report": "neck-hardware-report.json",
+      "sha256": "5e577aa834c827883e2d66f07346fdf0a7a583615361777c445e2372a993dedf"
+    },
+    {
+      "report": "arm-hardware-report.json",
+      "sha256": "3a4e784b3c8410ea68c77a8501dced58a2fdab745f0489dbd28f0bf52a48856f"
+    },
+    {
+      "report": "hair-hardware-report.json",
+      "sha256": "bb1cb8d5522db7f1b1a624880761550f45ff610e85ac5f18e62eff5f2222b075"
+    }
+  ],
+  "excluded_integrated_features": [
+    "H5_MicLeft_MIC_front_cradle",
+    "H5_MicRight_MIC_front_cradle"
+  ],
+  "file": "H6_engineering_assembly.step",
+  "sha256": "dc55c6dba22f3dd6b791609ea98bf8a9dd9cd84a0c71437cf83769d73681190e",
+  "limits": [
+    "Character and freeform curved cover are inBlender/GLB andSTL, not approximated as a bounding box in thisSTEP.",
+    "Front microphone cradles are fused into the closed torso STL and omitted here as separate physical parts.",
+    "ENV/REF/MATED/FFC objects are declared space allocations. Do not sum their volumes as actual electronic mass.",
+    "See independent review for contact exceptions, fit scope, physical tests and manufacturing gaps.",
+    "Front hair magnet bodies are supplied by the final skin manifest/scene alongside the freeform printed parts; they are not duplicated as native STEP solids in this engineering-only assembly."
+  ]
+}

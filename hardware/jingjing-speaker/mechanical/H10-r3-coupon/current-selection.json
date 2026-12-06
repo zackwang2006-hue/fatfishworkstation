@@ -1,0 +1,38 @@
+{
+  "status": "H10_COUPON_DELIVERED_THERMAL_CANDIDATE_NOT_PROMOTED",
+  "source_path_base": "project-relative",
+  "current_engineering_STEP_unchanged": {
+    "path": "mechanical/H9-hidden-reinforcement/output/H9_current_engineering_assembly.step",
+    "sha256": "1e1014392d7403c504eec686260f1afa4891fd4dc0753c3688bd9f822cfdf7b3",
+    "bytes": 11102340
+  },
+  "current_P04_unchanged": {
+    "path": "mechanical/H6T-tail/output/H6T_P04_tail_enlarged_R4.stl",
+    "sha256": "f4593dfa64da7642cf94018b377c9024fcd2ecc273470383999d1e817eea25f7",
+    "bytes": 45827537
+  },
+  "new_current_character_parts": [],
+  "coupon_not_full_part": [
+    {
+      "path": "mechanical/H10-r3-coupon/output/C21_R3_AF4p2_post_and_root.step",
+      "sha256": "73bbd7024d1e0149f2ba51c747dc99fced7a2956d3702cd5cfa4d7ea2121227a",
+      "bytes": 178478
+    },
+    {
+      "path": "mechanical/H10-r3-coupon/output/C21_R3_AF4p2_post_and_root.stl",
+      "sha256": "a3e1de1d7e27480fdcf2291d4b2b02284b47bd1bd79ae74756123f30e1a9d2bf",
+      "bytes": 281184
+    }
+  ],
+  "thermal_review_only": {
+    "path": "mechanical/H10-thermal-edge/output/H10_P04_hidden_thermal_lip_R1_candidate.stl",
+    "sha256": "f8793a67f24e326eae5a1ac5a26efe1f0302d31f5cded4afcf56edc2ca24bfbd",
+    "bytes": 45839871
+  },
+  "reason_not_promoted": "Actual P04 rear+20deg view has452/4096 depth changes. Existing channel stays free, but visible-surface protection is not established.",
+  "open_items": [
+    "Actual material, slicing/support, wash/cure and trial measurements",
+    "C21 fixture boundary is not the full carrier load path",
+    "Thermal terminal feature printability and any locally visible redesign require further review"
+  ]
+}

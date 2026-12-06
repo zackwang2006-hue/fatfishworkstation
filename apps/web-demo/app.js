@@ -1,0 +1,5 @@
+let publicAccess=false;
+const form=document.getElementById('entry'),status=document.getElementById('status');
+fetch('/experience-config').then(r=>r.json()).then(c=>{publicAccess=c.publicAccess;const input=document.getElementById('invite');input.hidden=publicAccess;input.required=!publicAccess;document.getElementById('invite-label').hidden=publicAccess;form.querySelector('button').disabled=false;status.textContent=publicAccess?'无需邀请码，点击进入独立体验会话。':'';}).catch(()=>{status.textContent='暂时无法连接，请刷新重试。';});
+fetch('/state').then(r=>{if(r.ok)location.replace('/desktop/ui/index.html');}).catch(()=>{});
+form.onsubmit=async event=>{event.preventDefault();const button=form.querySelector('button');button.disabled=true;status.textContent='正在建立独立体验会话…';try{const r=await fetch('/session',{method:'POST',headers:publicAccess?{}:{'X-Demo-Invite':document.getElementById('invite').value.trim()}});if(!r.ok){const v=await r.json();throw Error(({INVITE_REQUIRED:'邀请码不正确',SESSION_LIMIT:'体验人数已满，请稍后重试',TOTAL_SESSION_LIMIT:'体验总额度已用完，请联系维护者'})[v.error]??'暂时无法建立体验会话');}location.replace('/desktop/ui/index.html');}catch(e){status.textContent=e.message;button.disabled=false;}};

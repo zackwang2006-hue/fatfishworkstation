@@ -1,0 +1,1905 @@
+{
+  "schema_version": "1.0",
+  "revision": "H1-power-interface-A-frozen",
+  "date": "2026-12-05",
+  "board": "Main",
+  "status": "frozen_design_input_not_native_ERC_or_hardware_verified",
+  "scope": "Main electrical intent; audio in h1-audio-design.json; native pin aliases must be reviewed before wire generation",
+  "components": [
+    {
+      "ref": "J1",
+      "code": "C49261571",
+      "mpn": "HX-TYPE-C 16P 180 LT H13.0",
+      "value": "USB-C vertical 16P H13mm",
+      "package": "vertical SMT + 4 shell stakes",
+      "pins": {
+        "A1": "GND",
+        "A12": "GND",
+        "B1": "GND",
+        "B12": "GND",
+        "S1": "GND",
+        "S2": "GND",
+        "S3": "GND",
+        "S4": "GND",
+        "A4": "USB_VBUS_RAW",
+        "A9": "USB_VBUS_RAW",
+        "B4": "USB_VBUS_RAW",
+        "B9": "USB_VBUS_RAW",
+        "A5": "USB_CC1",
+        "B5": "USB_CC2",
+        "A6": "USB_DP_CONN",
+        "B6": "USB_DP_CONN",
+        "A7": "USB_DM_CONN",
+        "B7": "USB_DM_CONN"
+      },
+      "nc_pins": [
+        "A8",
+        "B8"
+      ],
+      "group": "USB",
+      "page": "Main",
+      "dnp": false,
+      "note": "Manufacturer p1 terminal names; S1..S4 denote shell stakes, not verified native pad labels. Map native pin numbers before wiring. No external 5.1k Rd because TUSB320 supplies Rd.",
+      "source_url": "https://www.lcsc.com/product-detail/C49261571.html",
+      "native_pin_mapping_required": true,
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "D1",
+      "code": "C7519",
+      "mpn": "USBLC6-2SC6",
+      "value": "USB data ESD",
+      "package": "SOT-23-6",
+      "pins": {
+        "1": "USB_DM_CONN",
+        "2": "GND",
+        "3": "USB_DP_CONN",
+        "4": "USB_DP_CONN",
+        "5": "5V_SYS",
+        "6": "USB_DM_CONN"
+      },
+      "nc_pins": [],
+      "group": "USB",
+      "page": "Main",
+      "dnp": false,
+      "note": "Pin5 uses protected 5V_SYS; diode routing with short GND. Not DC overvoltage protection or USB compliance certification.",
+      "source_url": "https://www.lcsc.com/product-detail/C7519.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "D2",
+      "code": "C19224",
+      "mpn": "PESD5V0S1BA,115",
+      "value": "CC ESD bidirectional 5V",
+      "package": "SOD-323",
+      "pins": {
+        "1": "USB_CC1",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "USB",
+      "page": "Main",
+      "dnp": false,
+      "note": "Bidirectional polarity interchangeable; no PD.",
+      "source_url": "https://www.lcsc.com/product-detail/C19224.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "D3",
+      "code": "C19224",
+      "mpn": "PESD5V0S1BA,115",
+      "value": "CC ESD bidirectional 5V",
+      "package": "SOD-323",
+      "pins": {
+        "1": "USB_CC2",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "USB",
+      "page": "Main",
+      "dnp": false,
+      "note": "Bidirectional polarity interchangeable; no PD.",
+      "source_url": "https://www.lcsc.com/product-detail/C19224.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "D4",
+      "code": "C84316",
+      "mpn": "SM6T6V8A",
+      "value": "VBUS surge TVS 5.8V standoff",
+      "package": "SMB",
+      "pins": {
+        "1": "USB_VBUS_RAW",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "InputProtection",
+      "page": "Main",
+      "dnp": false,
+      "note": "1=K and2=A are intended polarity; native library must confirm. 10.5V /13.4V pulse clamp protects 28V-rated eFuse input, NOT 5.5V loads.",
+      "source_url": "https://www.lcsc.com/product-detail/C84316.html",
+      "native_pin_mapping_required": true,
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "R1",
+      "code": "C23345",
+      "mpn": "0603WAF220JT5E",
+      "value": "22R 1%",
+      "package": "0603",
+      "pins": {
+        "1": "USB_DM_CONN",
+        "2": "USB_DM_MCU"
+      },
+      "nc_pins": [],
+      "group": "USB",
+      "page": "Main",
+      "dnp": false,
+      "note": "Place near U1; differential route 90ohm target after stackup.",
+      "source_url": "https://www.lcsc.com/product-detail/C23345.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "R2",
+      "code": "C23345",
+      "mpn": "0603WAF220JT5E",
+      "value": "22R 1%",
+      "package": "0603",
+      "pins": {
+        "1": "USB_DP_CONN",
+        "2": "USB_DP_MCU"
+      },
+      "nc_pins": [],
+      "group": "USB",
+      "page": "Main",
+      "dnp": false,
+      "note": "",
+      "source_url": "https://www.lcsc.com/product-detail/C23345.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "C1",
+      "code": "C14663",
+      "mpn": "CC0603KRX7R9BB104",
+      "value": "100nF 50V X7R 10%",
+      "package": "0603",
+      "pins": {
+        "1": "USB_VBUS_RAW",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "InputProtection",
+      "page": "Main",
+      "dnp": false,
+      "note": "50V input bypass; direct connector capacitance kept low.",
+      "source_url": "https://www.lcsc.com/product-detail/C14663.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "U6",
+      "code": "C3662807",
+      "mpn": "TPS259474ARPWR",
+      "value": "Adjustable OVLO circuit-breaker eFuse",
+      "package": "VQFN-HR10 RPW 2x2mm",
+      "pins": {
+        "1": "EFUSE_UVLO",
+        "2": "EFUSE_OVLO",
+        "4": "GND",
+        "5": "USB_VBUS_RAW",
+        "6": "5V_SYS",
+        "7": "EFUSE_DVDT",
+        "8": "GND",
+        "9": "EFUSE_ILM"
+      },
+      "nc_pins": [
+        "3",
+        "10"
+      ],
+      "group": "InputProtection",
+      "page": "Main",
+      "dnp": false,
+      "note": "PG unused; PGTH tiedGND. ITIMER open is fastest circuit-breaker response; do not ground. This variant is circuit-breaker, not continuous active current limit. A suffix auto-retry. Pin map TI p5-6.",
+      "source_url": "https://www.lcsc.com/product-detail/C3662807.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "R3",
+      "code": "C25962",
+      "mpn": "0603WAF2492T5E",
+      "value": "24.9k 1%",
+      "package": "0603",
+      "pins": {
+        "1": "USB_VBUS_RAW",
+        "2": "EFUSE_UVLO"
+      },
+      "nc_pins": [],
+      "group": "InputProtection",
+      "page": "Main",
+      "dnp": false,
+      "note": "Nominal rising UVLO4.188V; falling3.804V.",
+      "source_url": "https://www.lcsc.com/product-detail/C25962.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "R4",
+      "code": "C25804",
+      "mpn": "0603WAF1002T5E",
+      "value": "10k 1%",
+      "package": "0603",
+      "pins": {
+        "1": "EFUSE_UVLO",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "InputProtection",
+      "page": "Main",
+      "dnp": false,
+      "note": "",
+      "source_url": "https://www.lcsc.com/product-detail/C25804.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "R5",
+      "code": "C861338",
+      "mpn": "RT0603BRD0734K8L",
+      "value": "34.8k 0.1% 25ppm/K",
+      "package": "0603",
+      "pins": {
+        "1": "USB_VBUS_RAW",
+        "2": "EFUSE_OVLO"
+      },
+      "nc_pins": [],
+      "group": "InputProtection",
+      "page": "Main",
+      "dnp": false,
+      "note": "0.1% critical resistor; do not substitute1%.",
+      "source_url": "https://www.lcsc.com/product-detail/C861338.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "R6",
+      "code": "C95204",
+      "mpn": "RT0603BRD0710KL",
+      "value": "10k 0.1% 25ppm/K",
+      "package": "0603",
+      "pins": {
+        "1": "EFUSE_OVLO",
+        "2": "EFUSE_OVLO_BOTTOM"
+      },
+      "nc_pins": [],
+      "group": "InputProtection",
+      "page": "Main",
+      "dnp": false,
+      "note": "Bottom leg10k +22ohm. The22ohm trims worst-case trip below5.5V with temperature/leakage budget.",
+      "source_url": "https://www.lcsc.com/product-detail/C95204.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "R7",
+      "code": "C23345",
+      "mpn": "0603WAF220JT5E",
+      "value": "22R 1%",
+      "package": "0603",
+      "pins": {
+        "1": "EFUSE_OVLO_BOTTOM",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "InputProtection",
+      "page": "Main",
+      "dnp": false,
+      "note": "",
+      "source_url": "https://www.lcsc.com/product-detail/C23345.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "R8",
+      "code": "C22845",
+      "mpn": "0603WAF1651T5E",
+      "value": "1.65k 1%",
+      "package": "0603",
+      "pins": {
+        "1": "EFUSE_ILM",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "InputProtection",
+      "page": "Main",
+      "dnp": false,
+      "note": "CC3A-only. 3334/1650=2.0206Atyp; +/-10%IC and1%R ->1.801..2.245A; add100ppm/K60K resistor drift ->~1.79..2.26A. Total OUTload includesAON; upstreamowncurrent<1mAbudget, farbelow3A. Circuit-breaker not currentclamp; actualtransientsunmeasured.",
+      "source_url": "https://www.lcsc.com/product-detail/C22845.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "C2",
+      "code": "C1621",
+      "mpn": "CL10B472KB8NNNC",
+      "value": "4.7nF 50V X7R 10%",
+      "package": "0603",
+      "pins": {
+        "1": "EFUSE_DVDT",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "InputProtection",
+      "page": "Main",
+      "dnp": false,
+      "note": "Nominal slew0.426V/ms (~11.75ms to5V); no ITIMER capacitor.",
+      "source_url": "https://www.lcsc.com/product-detail/C1621.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "C3",
+      "code": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "value": "1uF 50V X5R 10%",
+      "package": "0603",
+      "pins": {
+        "1": "5V_SYS",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "InputProtection",
+      "page": "Main",
+      "dnp": false,
+      "note": "",
+      "source_url": "https://www.lcsc.com/product-detail/C15849.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "U7",
+      "code": "C80670",
+      "mpn": "LP5907MFX-3.3/NOPB",
+      "value": "3.3V always-on CC LDO",
+      "package": "SOT-23-5",
+      "pins": {
+        "1": "5V_SYS",
+        "2": "GND",
+        "3": "5V_SYS",
+        "5": "3V3_AON"
+      },
+      "nc_pins": [
+        "4"
+      ],
+      "group": "AlwaysOn",
+      "page": "Main",
+      "dnp": false,
+      "note": "Independent AON domain avoids deadlock when main buck disabled. TUSB VDD recommended max5.0V, so never directlyVBUS5.25V.",
+      "source_url": "https://www.lcsc.com/product-detail/C80670.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "C4",
+      "code": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "value": "1uF 50V X5R 10%",
+      "package": "0603",
+      "pins": {
+        "1": "5V_SYS",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "AlwaysOn",
+      "page": "Main",
+      "dnp": false,
+      "note": "",
+      "source_url": "https://www.lcsc.com/product-detail/C15849.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "C5",
+      "code": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "value": "1uF 50V X5R 10%",
+      "package": "0603",
+      "pins": {
+        "1": "3V3_AON",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "AlwaysOn",
+      "page": "Main",
+      "dnp": false,
+      "note": "",
+      "source_url": "https://www.lcsc.com/product-detail/C15849.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "C6",
+      "code": "C14663",
+      "mpn": "CC0603KRX7R9BB104",
+      "value": "100nF 50V X7R 10%",
+      "package": "0603",
+      "pins": {
+        "1": "3V3_AON",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "AlwaysOn",
+      "page": "Main",
+      "dnp": false,
+      "note": "",
+      "source_url": "https://www.lcsc.com/product-detail/C14663.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "U4",
+      "code": "C132554",
+      "mpn": "TUSB320LAIRWBR",
+      "value": "USB-C sink current detection GPIO mode",
+      "package": "X2QFN12 RWB 1.6x1.6mm",
+      "pins": {
+        "1": "USB_CC1",
+        "2": "USB_CC2",
+        "3": "GND",
+        "4": "CC_VBUS_DET",
+        "7": "CC_OUT1",
+        "8": "CC_OUT2",
+        "10": "GND",
+        "11": "GND",
+        "12": "3V3_AON"
+      },
+      "nc_pins": [
+        "5",
+        "6",
+        "9"
+      ],
+      "group": "TypeC",
+      "page": "Main",
+      "dnp": false,
+      "note": "PORTlow=UFP; ADDRfloating=GPIO; EN_Nlowenabled. BothOUT1andOUT2mustbelowfor3A. Defaultand1.5AOFF. No MCU connection to AON outputs. TI p3,p12 Table3;3.5VVDDrequirementfor3AadvertisingisDFPonly, thisboardisUFP.",
+      "source_url": "https://www.lcsc.com/product-detail/C132554.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "R9",
+      "code": "C407504",
+      "mpn": "0603WAF9003T5E",
+      "value": "900k 1%",
+      "package": "0603",
+      "pins": {
+        "1": "USB_VBUS_RAW",
+        "2": "CC_VBUS_DET"
+      },
+      "nc_pins": [],
+      "group": "TypeC",
+      "page": "Main",
+      "dnp": false,
+      "note": "Required900kohm +/-1% series VBUS_DET, TI p9/19.",
+      "source_url": "https://www.lcsc.com/product-detail/C407504.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "C7",
+      "code": "C14663",
+      "mpn": "CC0603KRX7R9BB104",
+      "value": "100nF 50V X7R 10%",
+      "package": "0603",
+      "pins": {
+        "1": "3V3_AON",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "TypeC",
+      "page": "Main",
+      "dnp": false,
+      "note": "",
+      "source_url": "https://www.lcsc.com/product-detail/C14663.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "R10",
+      "code": "C25804",
+      "mpn": "0603WAF1002T5E",
+      "value": "10k 1%",
+      "package": "0603",
+      "pins": {
+        "1": "3V3_AON",
+        "2": "CC_OUT1"
+      },
+      "nc_pins": [],
+      "group": "TypeC",
+      "page": "Main",
+      "dnp": false,
+      "note": "OUT1 open-drain pull-up.",
+      "source_url": "https://www.lcsc.com/product-detail/C25804.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "R11",
+      "code": "C31850",
+      "mpn": "0603WAF2202T5E",
+      "value": "22k 1%",
+      "package": "0603",
+      "pins": {
+        "1": "CC_OUT1",
+        "2": "Q_ENABLE_BASE"
+      },
+      "nc_pins": [],
+      "group": "TypeC",
+      "page": "Main",
+      "dnp": false,
+      "note": "",
+      "source_url": "https://www.lcsc.com/product-detail/C31850.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "R12",
+      "code": "C25803",
+      "mpn": "0603WAF1003T5E",
+      "value": "100k 1%",
+      "package": "0603",
+      "pins": {
+        "1": "Q_ENABLE_BASE",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "TypeC",
+      "page": "Main",
+      "dnp": false,
+      "note": "",
+      "source_url": "https://www.lcsc.com/product-detail/C25803.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "Q1",
+      "code": "C20526",
+      "mpn": "MMBT3904(RANGE:100-300)",
+      "value": "OUT1 enable inhibit",
+      "package": "SOT-23",
+      "pins": {
+        "1": "Q_ENABLE_BASE",
+        "2": "GND",
+        "3": "SYS_ENABLE"
+      },
+      "nc_pins": [],
+      "group": "TypeC",
+      "page": "Main",
+      "dnp": false,
+      "note": "JSCJ p1:1B2E3C. OUT1 high/unattached/default ->Q1on->main disabled. Q2 also inhibits whenOUT2high, requiringbothlow.",
+      "source_url": "https://www.lcsc.com/product-detail/C20526.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "R13",
+      "code": "C25804",
+      "mpn": "0603WAF1002T5E",
+      "value": "10k 1%",
+      "package": "0603",
+      "pins": {
+        "1": "3V3_AON",
+        "2": "SYS_ENABLE"
+      },
+      "nc_pins": [],
+      "group": "TypeC",
+      "page": "Main",
+      "dnp": false,
+      "note": "",
+      "source_url": "https://www.lcsc.com/product-detail/C25804.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "R14",
+      "code": "C25803",
+      "mpn": "0603WAF1003T5E",
+      "value": "100k 1%",
+      "package": "0603",
+      "pins": {
+        "1": "SYS_ENABLE",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "TypeC",
+      "page": "Main",
+      "dnp": false,
+      "note": "",
+      "source_url": "https://www.lcsc.com/product-detail/C25803.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "C8",
+      "code": "C14663",
+      "mpn": "CC0603KRX7R9BB104",
+      "value": "100nF 50V X7R 10%",
+      "package": "0603",
+      "pins": {
+        "1": "SYS_ENABLE",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "TypeC",
+      "page": "Main",
+      "dnp": false,
+      "note": "RC holds initial enable low while Q1 establishes state; verify startup waveform.",
+      "source_url": "https://www.lcsc.com/product-detail/C14663.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "R15",
+      "code": "C4190",
+      "mpn": "0603WAF2201T5E",
+      "value": "2.2k 1%",
+      "package": "0603",
+      "pins": {
+        "1": "3V3_AON",
+        "2": "LOW_POWER_LED_A"
+      },
+      "nc_pins": [],
+      "group": "TypeC",
+      "page": "Main",
+      "dnp": false,
+      "note": "",
+      "source_url": "https://www.lcsc.com/product-detail/C4190.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "LED1",
+      "code": "C2296",
+      "mpn": "KT-0805Y",
+      "value": "Insufficient USB supply yellow LED",
+      "package": "0805",
+      "pins": {
+        "1": "LOW_POWER_LED_A",
+        "2": "SYS_ENABLE"
+      },
+      "nc_pins": [],
+      "group": "TypeC",
+      "page": "Main",
+      "dnp": false,
+      "note": "Manufacturer p2 drawing visually inspected:1ANODE+,2CATHODE-. Confirm native pin polarity before importing. Lights only when main disabled with5Vpresent. No MCU required.",
+      "source_url": "https://www.lcsc.com/product-detail/C2296.html",
+      "native_pin_mapping_required": true,
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "U2",
+      "code": "C141836",
+      "mpn": "TLV62569DBVR",
+      "value": "3.3V synchronous buck",
+      "package": "SOT-23-5",
+      "pins": {
+        "1": "SYS_ENABLE",
+        "2": "GND",
+        "3": "BUCK_SW",
+        "4": "5V_SYS",
+        "5": "BUCK_FB"
+      },
+      "nc_pins": [],
+      "group": "Buck",
+      "page": "Main",
+      "dnp": false,
+      "note": "TI p3 pad map; p8-9 reference2.2uH4.7uF10uF. U3 deliberately absent: removed independent audio LDO to avoid differential rail shutdown/backfeed.",
+      "source_url": "https://www.lcsc.com/product-detail/C141836.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "L1",
+      "code": "C3039735",
+      "mpn": "XAL4020-222ME",
+      "value": "2.2uH shielded inductor",
+      "package": "4x4mm",
+      "pins": {
+        "1": "BUCK_SW",
+        "2": "3V3_DIG"
+      },
+      "nc_pins": [],
+      "group": "Buck",
+      "page": "Main",
+      "dnp": false,
+      "note": "Coilcraft reference part named in TI TLV62569 Table2. Verify native package land pattern and transient current.",
+      "source_url": "https://www.lcsc.com/product-detail/C3039735.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "C9",
+      "code": "C86039",
+      "mpn": "GRM21BR71A475KA73L",
+      "value": "4.7uF 10V X7R 10%",
+      "package": "0805",
+      "pins": {
+        "1": "5V_SYS",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "Buck",
+      "page": "Main",
+      "dnp": false,
+      "note": "",
+      "source_url": "https://www.lcsc.com/product-detail/C86039.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "C10",
+      "code": "C14663",
+      "mpn": "CC0603KRX7R9BB104",
+      "value": "100nF 50V X7R 10%",
+      "package": "0603",
+      "pins": {
+        "1": "5V_SYS",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "Buck",
+      "page": "Main",
+      "dnp": false,
+      "note": "",
+      "source_url": "https://www.lcsc.com/product-detail/C14663.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "C11",
+      "code": "C86038",
+      "mpn": "GRM21BR71A106KE51L",
+      "value": "10uF 10V X7R 10%",
+      "package": "0805",
+      "pins": {
+        "1": "3V3_DIG",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "Buck",
+      "page": "Main",
+      "dnp": false,
+      "note": "Check effective capacitance vs DC bias; total directly visible output includingMCU10uF is30uF.",
+      "source_url": "https://www.lcsc.com/product-detail/C86038.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "C12",
+      "code": "C86038",
+      "mpn": "GRM21BR71A106KE51L",
+      "value": "10uF 10V X7R 10%",
+      "package": "0805",
+      "pins": {
+        "1": "3V3_DIG",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "Buck",
+      "page": "Main",
+      "dnp": false,
+      "note": "Check effective capacitance vs DC bias; total directly visible output includingMCU10uF is30uF.",
+      "source_url": "https://www.lcsc.com/product-detail/C86038.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "R16",
+      "code": "C23137",
+      "mpn": "0603WAF3303T5E",
+      "value": "330k 1%",
+      "package": "0603",
+      "pins": {
+        "1": "3V3_DIG",
+        "2": "BUCK_FB_TOP_MID"
+      },
+      "nc_pins": [],
+      "group": "Buck",
+      "page": "Main",
+      "dnp": false,
+      "note": "",
+      "source_url": "https://www.lcsc.com/product-detail/C23137.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "R17",
+      "code": "C25808",
+      "mpn": "0603WAF1203T5E",
+      "value": "120k 1%",
+      "package": "0603",
+      "pins": {
+        "1": "BUCK_FB_TOP_MID",
+        "2": "BUCK_FB"
+      },
+      "nc_pins": [],
+      "group": "Buck",
+      "page": "Main",
+      "dnp": false,
+      "note": "",
+      "source_url": "https://www.lcsc.com/product-detail/C25808.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "R18",
+      "code": "C25803",
+      "mpn": "0603WAF1003T5E",
+      "value": "100k 1%",
+      "package": "0603",
+      "pins": {
+        "1": "BUCK_FB",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "Buck",
+      "page": "Main",
+      "dnp": false,
+      "note": "0.6*(1+(330k+120k)/100k)=3.3V nominal; low-currentaccuracy per datasheet, not exact3.300V.",
+      "source_url": "https://www.lcsc.com/product-detail/C25803.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "C13",
+      "code": "C318672",
+      "mpn": "CL10C6R8CB8NNNC",
+      "value": "6.8pF 50V C0G +/-0.25pF",
+      "package": "0603",
+      "pins": {
+        "1": "3V3_DIG",
+        "2": "BUCK_FB"
+      },
+      "nc_pins": [],
+      "group": "Buck",
+      "page": "Main",
+      "dnp": true,
+      "note": "TI optional feedforward6.8pF for100k lower divider; DNP until stability verification.",
+      "source_url": "https://www.lcsc.com/product-detail/C318672.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "FB1",
+      "code": "C79382",
+      "mpn": "BLM21PG121SN1D",
+      "value": "120ohm@100MHz 3A DCRmax0.03ohm",
+      "package": "0805",
+      "pins": {
+        "1": "3V3_DIG",
+        "2": "3V3_AUDIO"
+      },
+      "nc_pins": [],
+      "group": "AudioPower",
+      "page": "Main",
+      "dnp": false,
+      "note": "Common DC domain; no independent regulator/discharge. At100mA drop<=3mV / loss0.3mW using initial DCR rating; lifetime posttest DCR can be higher. Validate bead/cap ringing and power-down against0.3V I/O-over-rail limit.",
+      "source_url": "https://www.lcsc.com/product-detail/C79382.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "C14",
+      "code": "C86038",
+      "mpn": "GRM21BR71A106KE51L",
+      "value": "10uF 10V X7R 10%",
+      "package": "0805",
+      "pins": {
+        "1": "3V3_AUDIO",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "AudioPower",
+      "page": "Main",
+      "dnp": false,
+      "note": "",
+      "source_url": "https://www.lcsc.com/product-detail/C86038.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "C15",
+      "code": "C14663",
+      "mpn": "CC0603KRX7R9BB104",
+      "value": "100nF 50V X7R 10%",
+      "package": "0603",
+      "pins": {
+        "1": "3V3_AUDIO",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "AudioPower",
+      "page": "Main",
+      "dnp": false,
+      "note": "",
+      "source_url": "https://www.lcsc.com/product-detail/C14663.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "R19",
+      "code": "C21189",
+      "mpn": "0603WAF0000T5E",
+      "value": "0R",
+      "package": "0603",
+      "pins": {
+        "1": "3V3_DIG",
+        "2": "3V3_AUDIO"
+      },
+      "nc_pins": [],
+      "group": "AudioPower",
+      "page": "Main",
+      "dnp": true,
+      "note": "Alternative to FB1 only, never both populated. Use if bead resonances/noise worse.",
+      "source_url": "https://www.lcsc.com/product-detail/C21189.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "U1",
+      "code": "C2913202",
+      "mpn": "ESP32-S3-WROOM-1-N16R8",
+      "value": "ESP32-S3 16MBflash8MBPSRAM",
+      "package": "18x25.5mm PCB antenna module",
+      "pins": {
+        "1": "GND",
+        "2": "3V3_DIG",
+        "3": "MCU_EN",
+        "4": "USER_KEY_N",
+        "6": "MIC_MUTE_SENSE",
+        "9": "MCU_MCLK",
+        "10": "I2C_SDA",
+        "11": "I2C_SCL",
+        "12": "MCU_DAC_SDIN",
+        "13": "USB_DM_MCU",
+        "14": "USB_DP_MCU",
+        "16": "STRAP_GPIO46",
+        "17": "MCU_DAC_BCLK",
+        "18": "ADC_SDOUT",
+        "19": "MCU_ADC_BCLK",
+        "20": "MCU_ADC_LRCK",
+        "22": "MCU_DAC_LRCK",
+        "25": "MCU_PA_ENABLE",
+        "26": "STRAP_GPIO45",
+        "27": "BOOT_N",
+        "36": "UART_RX",
+        "37": "UART_TX",
+        "40": "GND",
+        "41": "GND"
+      },
+      "nc_pins": [
+        "5",
+        "7",
+        "8",
+        "15",
+        "21",
+        "23",
+        "24",
+        "28",
+        "29",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "35",
+        "38",
+        "39"
+      ],
+      "group": "MCU",
+      "page": "Main",
+      "dnp": false,
+      "note": "GPIO35/36/37 unavailable with octalPSRAM; GPIO3leftNC bootstrapdefault. GPIO0boot externalpullup;GPIO45/46pulldowns. GPIO4userkey,6muteread,48PA. UnusedGPIO5/7/15/21/47 etc reserved,not wired. Moduleantenna copper/component keepout per manufacturer.",
+      "source_url": "https://www.lcsc.com/product-detail/C2913202.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "C17",
+      "code": "C86038",
+      "mpn": "GRM21BR71A106KE51L",
+      "value": "10uF 10V X7R 10%",
+      "package": "0805",
+      "pins": {
+        "1": "3V3_DIG",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "MCU",
+      "page": "Main",
+      "dnp": false,
+      "note": "",
+      "source_url": "https://www.lcsc.com/product-detail/C86038.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "C18",
+      "code": "C14663",
+      "mpn": "CC0603KRX7R9BB104",
+      "value": "100nF 50V X7R 10%",
+      "package": "0603",
+      "pins": {
+        "1": "3V3_DIG",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "MCU",
+      "page": "Main",
+      "dnp": false,
+      "note": "",
+      "source_url": "https://www.lcsc.com/product-detail/C14663.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "R21",
+      "code": "C25804",
+      "mpn": "0603WAF1002T5E",
+      "value": "10k 1%",
+      "package": "0603",
+      "pins": {
+        "1": "3V3_DIG",
+        "2": "MCU_EN"
+      },
+      "nc_pins": [],
+      "group": "MCU",
+      "page": "Main",
+      "dnp": false,
+      "note": "",
+      "source_url": "https://www.lcsc.com/product-detail/C25804.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "C19",
+      "code": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "value": "1uF 50V X5R 10%",
+      "package": "0603",
+      "pins": {
+        "1": "MCU_EN",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "MCU",
+      "page": "Main",
+      "dnp": false,
+      "note": "10ms RC startup; brownout enabled in firmware; not precision reset supervisor.",
+      "source_url": "https://www.lcsc.com/product-detail/C15849.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "R22",
+      "code": "C25804",
+      "mpn": "0603WAF1002T5E",
+      "value": "10k 1%",
+      "package": "0603",
+      "pins": {
+        "1": "3V3_DIG",
+        "2": "BOOT_N"
+      },
+      "nc_pins": [],
+      "group": "MCU",
+      "page": "Main",
+      "dnp": false,
+      "note": "",
+      "source_url": "https://www.lcsc.com/product-detail/C25804.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "R23",
+      "code": "C25804",
+      "mpn": "0603WAF1002T5E",
+      "value": "10k 1%",
+      "package": "0603",
+      "pins": {
+        "1": "STRAP_GPIO45",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "MCU",
+      "page": "Main",
+      "dnp": false,
+      "note": "",
+      "source_url": "https://www.lcsc.com/product-detail/C25804.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "R24",
+      "code": "C25804",
+      "mpn": "0603WAF1002T5E",
+      "value": "10k 1%",
+      "package": "0603",
+      "pins": {
+        "1": "STRAP_GPIO46",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "MCU",
+      "page": "Main",
+      "dnp": false,
+      "note": "",
+      "source_url": "https://www.lcsc.com/product-detail/C25804.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "R25",
+      "code": "C25804",
+      "mpn": "0603WAF1002T5E",
+      "value": "10k 1%",
+      "package": "0603",
+      "pins": {
+        "1": "3V3_DIG",
+        "2": "USER_KEY_N"
+      },
+      "nc_pins": [],
+      "group": "MCU",
+      "page": "Main",
+      "dnp": false,
+      "note": "",
+      "source_url": "https://www.lcsc.com/product-detail/C25804.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "C20",
+      "code": "C14663",
+      "mpn": "CC0603KRX7R9BB104",
+      "value": "100nF 50V X7R 10%",
+      "package": "0603",
+      "pins": {
+        "1": "USER_KEY_N",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "MCU",
+      "page": "Main",
+      "dnp": false,
+      "note": "",
+      "source_url": "https://www.lcsc.com/product-detail/C14663.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "SW1",
+      "code": "C318884",
+      "mpn": "TS-1187A-B-A-B",
+      "value": "Normally-open tactile button",
+      "package": "SMD4pad",
+      "pins": {
+        "A": "MCU_EN",
+        "B": "MCU_EN",
+        "C": "GND",
+        "D": "GND"
+      },
+      "nc_pins": [],
+      "group": "MCU",
+      "page": "Main",
+      "dnp": false,
+      "note": "Manufacturer drawing names A/B same contact, C/D same contact. Explicit native numeric-pad mapping required; never assign guessed1/2/3/4.",
+      "source_url": "https://www.lcsc.com/product-detail/C318884.html",
+      "native_pin_mapping_required": true,
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "SW2",
+      "code": "C318884",
+      "mpn": "TS-1187A-B-A-B",
+      "value": "Normally-open tactile button",
+      "package": "SMD4pad",
+      "pins": {
+        "A": "BOOT_N",
+        "B": "BOOT_N",
+        "C": "GND",
+        "D": "GND"
+      },
+      "nc_pins": [],
+      "group": "MCU",
+      "page": "Main",
+      "dnp": false,
+      "note": "Manufacturer drawing names A/B same contact, C/D same contact. Explicit native numeric-pad mapping required; never assign guessed1/2/3/4.",
+      "source_url": "https://www.lcsc.com/product-detail/C318884.html",
+      "native_pin_mapping_required": true,
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "SW3",
+      "code": "C318884",
+      "mpn": "TS-1187A-B-A-B",
+      "value": "Normally-open tactile button",
+      "package": "SMD4pad",
+      "pins": {
+        "A": "USER_KEY_N",
+        "B": "USER_KEY_N",
+        "C": "GND",
+        "D": "GND"
+      },
+      "nc_pins": [],
+      "group": "MCU",
+      "page": "Main",
+      "dnp": false,
+      "note": "Manufacturer drawing names A/B same contact, C/D same contact. Explicit native numeric-pad mapping required; never assign guessed1/2/3/4.",
+      "source_url": "https://www.lcsc.com/product-detail/C318884.html",
+      "native_pin_mapping_required": true,
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "R26",
+      "code": "C23197",
+      "mpn": "0603WAF510JT5E",
+      "value": "51R 1%",
+      "package": "0603",
+      "pins": {
+        "1": "MCU_MCLK",
+        "2": "AUDIO_MCLK"
+      },
+      "nc_pins": [],
+      "group": "AudioInterface",
+      "page": "Main",
+      "dnp": false,
+      "note": "Source termination near MCU. ADC_SDOUT source termination is on Audio board; do not duplicate.",
+      "source_url": "https://www.lcsc.com/product-detail/C23197.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "R27",
+      "code": "C23197",
+      "mpn": "0603WAF510JT5E",
+      "value": "51R 1%",
+      "package": "0603",
+      "pins": {
+        "1": "MCU_ADC_BCLK",
+        "2": "ADC_BCLK"
+      },
+      "nc_pins": [],
+      "group": "AudioInterface",
+      "page": "Main",
+      "dnp": false,
+      "note": "Source termination near MCU. ADC_SDOUT source termination is on Audio board; do not duplicate.",
+      "source_url": "https://www.lcsc.com/product-detail/C23197.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "R28",
+      "code": "C23197",
+      "mpn": "0603WAF510JT5E",
+      "value": "51R 1%",
+      "package": "0603",
+      "pins": {
+        "1": "MCU_ADC_LRCK",
+        "2": "ADC_LRCK"
+      },
+      "nc_pins": [],
+      "group": "AudioInterface",
+      "page": "Main",
+      "dnp": false,
+      "note": "Source termination near MCU. ADC_SDOUT source termination is on Audio board; do not duplicate.",
+      "source_url": "https://www.lcsc.com/product-detail/C23197.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "R29",
+      "code": "C23197",
+      "mpn": "0603WAF510JT5E",
+      "value": "51R 1%",
+      "package": "0603",
+      "pins": {
+        "1": "MCU_DAC_BCLK",
+        "2": "DAC_BCLK"
+      },
+      "nc_pins": [],
+      "group": "AudioInterface",
+      "page": "Main",
+      "dnp": false,
+      "note": "Source termination near MCU. ADC_SDOUT source termination is on Audio board; do not duplicate.",
+      "source_url": "https://www.lcsc.com/product-detail/C23197.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "R30",
+      "code": "C23197",
+      "mpn": "0603WAF510JT5E",
+      "value": "51R 1%",
+      "package": "0603",
+      "pins": {
+        "1": "MCU_DAC_LRCK",
+        "2": "DAC_LRCK"
+      },
+      "nc_pins": [],
+      "group": "AudioInterface",
+      "page": "Main",
+      "dnp": false,
+      "note": "Source termination near MCU. ADC_SDOUT source termination is on Audio board; do not duplicate.",
+      "source_url": "https://www.lcsc.com/product-detail/C23197.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "R31",
+      "code": "C23197",
+      "mpn": "0603WAF510JT5E",
+      "value": "51R 1%",
+      "package": "0603",
+      "pins": {
+        "1": "MCU_DAC_SDIN",
+        "2": "DAC_SDIN"
+      },
+      "nc_pins": [],
+      "group": "AudioInterface",
+      "page": "Main",
+      "dnp": false,
+      "note": "Source termination near MCU. ADC_SDOUT source termination is on Audio board; do not duplicate.",
+      "source_url": "https://www.lcsc.com/product-detail/C23197.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "SW4",
+      "code": "C2939725",
+      "mpn": "SS-12D07VG3",
+      "value": "Physical microphone privacy SPDT",
+      "package": "THT3pin2mm",
+      "pins": {
+        "1": "MIC_RUN_FEED",
+        "2": "MIC_HW_RUN",
+        "3": "GND"
+      },
+      "nc_pins": [],
+      "group": "Privacy",
+      "page": "Main",
+      "dnp": false,
+      "note": "Manufacturer SHORTING make-before-break, so1k resistor mandatory on3V3throw. Pin2intended centerCOM; native geometry/terminal mapping must be confirmed. 1and3swappable only if run/mute silkscreen corrected.",
+      "source_url": "https://www.lcsc.com/product-detail/C2939725.html",
+      "native_pin_mapping_required": true,
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "R32",
+      "code": "C21190",
+      "mpn": "0603WAF1001T5E",
+      "value": "1k 1%",
+      "package": "0603",
+      "pins": {
+        "1": "3V3_AUDIO",
+        "2": "MIC_RUN_FEED"
+      },
+      "nc_pins": [],
+      "group": "Privacy",
+      "page": "Main",
+      "dnp": false,
+      "note": "Limits make-before-break transition3.3mA. Audio10k pulldown yieldsRUN~3.0V; TI VIHmet.",
+      "source_url": "https://www.lcsc.com/product-detail/C21190.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "R33",
+      "code": "C25819",
+      "mpn": "0603WAF4702T5E",
+      "value": "47k 1%",
+      "package": "0603",
+      "pins": {
+        "1": "MIC_HW_RUN",
+        "2": "MIC_MUTE_SENSE"
+      },
+      "nc_pins": [],
+      "group": "Privacy",
+      "page": "Main",
+      "dnp": false,
+      "note": "MCU read-only;47k prevents firmware output overriding hard switch. Common3.3V DCdomain; no AONbackfeed.",
+      "source_url": "https://www.lcsc.com/product-detail/C25819.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "J2",
+      "code": "C9144",
+      "mpn": "2.54-2*10P弯简牛",
+      "value": "Keyed20pinIDC Audio interface",
+      "package": "2x10 rightangleTHT2.54mm",
+      "pins": {
+        "1": "GND",
+        "2": "3V3_AUDIO",
+        "3": "GND",
+        "4": "AUDIO_MCLK",
+        "5": "GND",
+        "6": "ADC_BCLK",
+        "7": "ADC_LRCK",
+        "8": "ADC_SDOUT",
+        "9": "GND",
+        "10": "DAC_BCLK",
+        "11": "DAC_LRCK",
+        "12": "DAC_SDIN",
+        "13": "GND",
+        "14": "I2C_SDA",
+        "15": "I2C_SCL",
+        "16": "MIC_HW_RUN",
+        "17": "GND",
+        "18": "DAC_OUTP",
+        "19": "DAC_OUTN",
+        "20": "GND"
+      },
+      "nc_pins": [],
+      "group": "AudioInterface",
+      "page": "Main",
+      "dnp": false,
+      "note": "33.02x9mm body;1-to-1 keyed20wirecable<=50mm. Root must verify native pin1/odd/even orientation vs source triangle and mating cable. J101 identical logic. Never route classD speaker over this cable.",
+      "source_url": "https://www.lcsc.com/product-detail/C9144.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "U5",
+      "code": "C112137",
+      "mpn": "PAM8302AADCR",
+      "value": "Mono analog-input classD2Wclean target",
+      "package": "SOP-8",
+      "pins": {
+        "1": "PA_SD_N",
+        "3": "PA_INP",
+        "4": "PA_INN",
+        "5": "SPK_P_RAW",
+        "6": "5V_SYS",
+        "7": "GND",
+        "8": "SPK_N_RAW"
+      },
+      "nc_pins": [
+        "2"
+      ],
+      "group": "PowerAmplifier",
+      "page": "Main",
+      "dnp": false,
+      "note": "5.5Vrecommended6Vabsolute. 5V4ohm1%THD1.8Wminimum2Wtyp;2.5Wspecifiedat10%THD. Both outputs are driven BTL; neither ground.",
+      "source_url": "https://www.lcsc.com/product-detail/C112137.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "R34",
+      "code": "C21190",
+      "mpn": "0603WAF1001T5E",
+      "value": "1k 1%",
+      "package": "0603",
+      "pins": {
+        "1": "MCU_PA_ENABLE",
+        "2": "PA_SD_N"
+      },
+      "nc_pins": [],
+      "group": "PowerAmplifier",
+      "page": "Main",
+      "dnp": false,
+      "note": "",
+      "source_url": "https://www.lcsc.com/product-detail/C21190.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "R35",
+      "code": "C25804",
+      "mpn": "0603WAF1002T5E",
+      "value": "10k 1%",
+      "package": "0603",
+      "pins": {
+        "1": "PA_SD_N",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "PowerAmplifier",
+      "page": "Main",
+      "dnp": false,
+      "note": "Hard default shutdown during MCU reset/unpowered. Firmware: hold low until validDACclock/data and10ms settling, then controlled ramp; reverse order to shut down.",
+      "source_url": "https://www.lcsc.com/product-detail/C25804.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "C21",
+      "code": "C14663",
+      "mpn": "CC0603KRX7R9BB104",
+      "value": "100nF 50V X7R 10%",
+      "package": "0603",
+      "pins": {
+        "1": "DAC_OUTP",
+        "2": "PA_COUPLED_P"
+      },
+      "nc_pins": [],
+      "group": "PowerAmplifier",
+      "page": "Main",
+      "dnp": false,
+      "note": "",
+      "source_url": "https://www.lcsc.com/product-detail/C14663.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "C22",
+      "code": "C14663",
+      "mpn": "CC0603KRX7R9BB104",
+      "value": "100nF 50V X7R 10%",
+      "package": "0603",
+      "pins": {
+        "1": "DAC_OUTN",
+        "2": "PA_COUPLED_N"
+      },
+      "nc_pins": [],
+      "group": "PowerAmplifier",
+      "page": "Main",
+      "dnp": false,
+      "note": "",
+      "source_url": "https://www.lcsc.com/product-detail/C14663.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "R36",
+      "code": "C22807",
+      "mpn": "0603WAF1503T5E",
+      "value": "150k 1%",
+      "package": "0603",
+      "pins": {
+        "1": "PA_COUPLED_P",
+        "2": "PA_INP"
+      },
+      "nc_pins": [],
+      "group": "PowerAmplifier",
+      "page": "Main",
+      "dnp": false,
+      "note": "External150k plusinternal10k:gain150/160=0.9375(-0.56dB). DACdifferential1.8Vrmsassumption->1.6875Vrmsoutput/~0.712W4ohm, leaving headroom for low5V_SYS approachingUVLO. Includes already1uF seriescaps onAudio board;effectiveeacharm~90.9nF;approxper-armfc10.94Hz. Firmwareinitialtotalamplitudecap-3dBFSand150HzspeechHP. PAinternalgainandDACfullscalehaveunguaranteedtolerances;verifybeforeincreasing.",
+      "source_url": "https://www.lcsc.com/product-detail/C22807.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "R37",
+      "code": "C22807",
+      "mpn": "0603WAF1503T5E",
+      "value": "150k 1%",
+      "package": "0603",
+      "pins": {
+        "1": "PA_COUPLED_N",
+        "2": "PA_INN"
+      },
+      "nc_pins": [],
+      "group": "PowerAmplifier",
+      "page": "Main",
+      "dnp": false,
+      "note": "Matchedgainleg; no17.5dBfullscaleconfiguration. Default does not claim2Woutput; loweringto100krequiresvoltage/clippingtestandBOMrevision.",
+      "source_url": "https://www.lcsc.com/product-detail/C22807.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "C23",
+      "code": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "value": "1uF 50V X5R 10%",
+      "package": "0603",
+      "pins": {
+        "1": "5V_SYS",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "PowerAmplifier",
+      "page": "Main",
+      "dnp": false,
+      "note": "",
+      "source_url": "https://www.lcsc.com/product-detail/C15849.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "C24",
+      "code": "C86038",
+      "mpn": "GRM21BR71A106KE51L",
+      "value": "10uF 10V X7R 10%",
+      "package": "0805",
+      "pins": {
+        "1": "5V_SYS",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "PowerAmplifier",
+      "page": "Main",
+      "dnp": false,
+      "note": "",
+      "source_url": "https://www.lcsc.com/product-detail/C86038.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "R38",
+      "code": "C21189",
+      "mpn": "0603WAF0000T5E",
+      "value": "0R",
+      "package": "0603",
+      "pins": {
+        "1": "SPK_P_RAW",
+        "2": "SPK_P"
+      },
+      "nc_pins": [],
+      "group": "PowerAmplifier",
+      "page": "Main",
+      "dnp": false,
+      "note": "UNI-ROYAL p4:0603jumper1Arated/2Aoverload/<50mohm. At2W4ohm0.707Arms,loss<25mW. Each speaker lead must be short/twisted; EMI bead substitution only after validation.",
+      "source_url": "https://www.lcsc.com/product-detail/C21189.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "R39",
+      "code": "C21189",
+      "mpn": "0603WAF0000T5E",
+      "value": "0R",
+      "package": "0603",
+      "pins": {
+        "1": "SPK_N_RAW",
+        "2": "SPK_N"
+      },
+      "nc_pins": [],
+      "group": "PowerAmplifier",
+      "page": "Main",
+      "dnp": false,
+      "note": "Same1AratingasR38. Do not add outputtoGND capacitors arbitrarily; evaluate EMI with actualwirelength.",
+      "source_url": "https://www.lcsc.com/product-detail/C21189.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "J3",
+      "code": "C131337",
+      "mpn": "B2B-PH-K-S(LF)(SN)",
+      "value": "Speaker connector2mm2pin",
+      "package": "JSTPH verticalTHT",
+      "pins": {
+        "1": "SPK_P",
+        "2": "SPK_N"
+      },
+      "nc_pins": [],
+      "group": "PowerAmplifier",
+      "page": "Main",
+      "dnp": false,
+      "note": "JSTPH2A withAWG24. MatePHR-2 +SPH-002T-P0.5S; verify housing/pin1; do not attach grounded scopeclip tospeakeroutputs.",
+      "source_url": "https://www.lcsc.com/product-detail/C131337.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "R40",
+      "code": "C4190",
+      "mpn": "0603WAF2201T5E",
+      "value": "2.2k 1%",
+      "package": "0603",
+      "pins": {
+        "1": "3V3_AUDIO",
+        "2": "I2C_SDA"
+      },
+      "nc_pins": [],
+      "group": "AudioInterface",
+      "page": "Main",
+      "dnp": false,
+      "note": "OnlyboardlevelI2Cpullup pair. At100pFestimatedt_r~0.8473RC=186ns;400kHzrequires<300ns andactualbusC<~161pF. CheckcodecIOLandwaveforms.",
+      "source_url": "https://www.lcsc.com/product-detail/C4190.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "R41",
+      "code": "C4190",
+      "mpn": "0603WAF2201T5E",
+      "value": "2.2k 1%",
+      "package": "0603",
+      "pins": {
+        "1": "3V3_AUDIO",
+        "2": "I2C_SCL"
+      },
+      "nc_pins": [],
+      "group": "AudioInterface",
+      "page": "Main",
+      "dnp": false,
+      "note": "Audio board intentionally has no duplicatedpullups. Low-levelsink~1.5mA.",
+      "source_url": "https://www.lcsc.com/product-detail/C4190.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "R42",
+      "code": "C25804",
+      "mpn": "0603WAF1002T5E",
+      "value": "10k 1%",
+      "package": "0603",
+      "pins": {
+        "1": "3V3_AON",
+        "2": "CC_OUT2"
+      },
+      "nc_pins": [],
+      "group": "TypeC",
+      "page": "Main",
+      "dnp": false,
+      "note": "OUT2 independentopen-drainpullup; mustnotonlyuseOUT2becauseDefaultattachedalsohasOUT2low.",
+      "source_url": "https://www.lcsc.com/product-detail/C25804.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "R43",
+      "code": "C31850",
+      "mpn": "0603WAF2202T5E",
+      "value": "22k 1%",
+      "package": "0603",
+      "pins": {
+        "1": "CC_OUT2",
+        "2": "Q_ENABLE2_BASE"
+      },
+      "nc_pins": [],
+      "group": "TypeC",
+      "page": "Main",
+      "dnp": false,
+      "note": "",
+      "source_url": "https://www.lcsc.com/product-detail/C31850.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "R44",
+      "code": "C25803",
+      "mpn": "0603WAF1003T5E",
+      "value": "100k 1%",
+      "package": "0603",
+      "pins": {
+        "1": "Q_ENABLE2_BASE",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "TypeC",
+      "page": "Main",
+      "dnp": false,
+      "note": "",
+      "source_url": "https://www.lcsc.com/product-detail/C25803.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    },
+    {
+      "ref": "Q2",
+      "code": "C20526",
+      "mpn": "MMBT3904(RANGE:100-300)",
+      "value": "OUT2 enable inhibit",
+      "package": "SOT-23",
+      "pins": {
+        "1": "Q_ENABLE2_BASE",
+        "2": "GND",
+        "3": "SYS_ENABLE"
+      },
+      "nc_pins": [],
+      "group": "TypeC",
+      "page": "Main",
+      "dnp": false,
+      "note": "CollectorparallelQ1. EitherOUThigh->SYS_ENABLElow; onlybothOUTslow=3Aallowmainstartup.",
+      "source_url": "https://www.lcsc.com/product-detail/C20526.html",
+      "inventory_status": "catalog_identity_verified; order-time_stock_not_committed"
+    }
+  ],
+  "omitted_refs": {
+    "U3": "Independent audio LP5907 removed; FB1 supplies same3.3V DCdomain. U7 is always-on LDO."
+  },
+  "interface": {
+    "J2": {
+      "1": "GND",
+      "2": "3V3_AUDIO",
+      "3": "GND",
+      "4": "AUDIO_MCLK",
+      "5": "GND",
+      "6": "ADC_BCLK",
+      "7": "ADC_LRCK",
+      "8": "ADC_SDOUT",
+      "9": "GND",
+      "10": "DAC_BCLK",
+      "11": "DAC_LRCK",
+      "12": "DAC_SDIN",
+      "13": "GND",
+      "14": "I2C_SDA",
+      "15": "I2C_SCL",
+      "16": "MIC_HW_RUN",
+      "17": "GND",
+      "18": "DAC_OUTP",
+      "19": "DAC_OUTN",
+      "20": "GND"
+    },
+    "cable": "keyedIDC20conductor1-to-1, redstripepin1,<=50mm; orientation/clearance/nativefootprint audit pending"
+  },
+  "gpio": {
+    "4": "USER_KEY_N",
+    "6": "MIC_MUTE_SENSE(read-only)",
+    "8": "DAC_SDIN",
+    "9": "DAC_BCLK",
+    "10": "ADC_SDOUT",
+    "11": "ADC_BCLK",
+    "12": "ADC_LRCK",
+    "14": "DAC_LRCK",
+    "16": "AUDIO_MCLK",
+    "17": "I2C_SDA",
+    "18": "I2C_SCL",
+    "19": "USB_D-",
+    "20": "USB_D+",
+    "43": "UART_TX",
+    "44": "UART_RX",
+    "48": "PA_ENABLE"
+  },
+  "firmware_output_limits": {
+    "initial_total_DAC_PCM_gain_max_dB": -3,
+    "initial_speech_highpass_Hz": 150,
+    "not_a_measured_audio_setting": true,
+    "release_condition": "VerifyES8311fullscalevoltage/PAclipping/speakerSPL/eFusepeakbeforeincreasing."
+  },
+  "external_items": [
+    {
+      "ref": "SPK1",
+      "code": "C50387224",
+      "mpn": "XHXDZ40MM-4Ω3W-TFHM",
+      "value": "4ohm3Wnominalspeaker",
+      "dimensions_mm": {
+        "diameter": 40,
+        "diameter_tolerance": 0.2,
+        "depth": 6.3,
+        "depth_tolerance": 0.2,
+        "magnet_diameter": 16.3
+      },
+      "pins": {
+        "P": "SPK_P",
+        "N": "SPK_N"
+      },
+      "source_url": "https://www.lcsc.com/product-detail/C50387224.html",
+      "note": "Originalp6mechanical drawing visually inspected. NoenclosureTSparametersavailable;2Wcleanoutputtargetrequiresactualacoustictest."
+    },
+    {
+      "ref": "CAB1",
+      "mpn": "20-way IDC female-female 2.54mm pitch keyed, custom<=50mm",
+      "code": null,
+      "note": "Procurement/terminal exactPN pending; logical straight-through pin1-to1 documented, not an approved ready cable SKU."
+    }
+  ],
+  "testpoints": [
+    {
+      "name": "USB_VBUS_RAW",
+      "net": "USB_VBUS_RAW"
+    },
+    {
+      "name": "5V_SYS",
+      "net": "5V_SYS"
+    },
+    {
+      "name": "3V3_AON",
+      "net": "3V3_AON"
+    },
+    {
+      "name": "CC_OUT1",
+      "net": "CC_OUT1"
+    },
+    {
+      "name": "CC_OUT2",
+      "net": "CC_OUT2"
+    },
+    {
+      "name": "SYS_ENABLE",
+      "net": "SYS_ENABLE"
+    },
+    {
+      "name": "3V3_DIG",
+      "net": "3V3_DIG"
+    },
+    {
+      "name": "3V3_AUDIO",
+      "net": "3V3_AUDIO"
+    },
+    {
+      "name": "GND",
+      "net": "GND"
+    },
+    {
+      "name": "UART_TX",
+      "net": "UART_TX"
+    },
+    {
+      "name": "UART_RX",
+      "net": "UART_RX"
+    },
+    {
+      "name": "BOOT_N",
+      "net": "BOOT_N"
+    },
+    {
+      "name": "MCU_EN",
+      "net": "MCU_EN"
+    },
+    {
+      "name": "PA_SD_N",
+      "net": "PA_SD_N"
+    }
+  ],
+  "truth_table": [
+    {
+      "OUT1": "H",
+      "OUT2": "H",
+      "advertisement": "unattachedDefault",
+      "main_buck": "OFF",
+      "insufficient_power_LED": "ON"
+    },
+    {
+      "OUT1": "H",
+      "OUT2": "L",
+      "advertisement": "attachedDefault",
+      "main_buck": "OFF",
+      "insufficient_power_LED": "ON"
+    },
+    {
+      "OUT1": "L",
+      "OUT2": "H",
+      "advertisement": "1.5A",
+      "main_buck": "OFF",
+      "insufficient_power_LED": "ON"
+    },
+    {
+      "OUT1": "L",
+      "OUT2": "L",
+      "advertisement": "3A",
+      "main_buck": "ON",
+      "insufficient_power_LED": "OFF"
+    }
+  ],
+  "supply_requirement": "USB-C5VsourcewithCC3Aadvertisement; nominal5V3Aadapter. NoPDnegotiation. Default/1.5AonlyAONindicatorandmainOFF.",
+  "source_manifests": [
+    "../sources/source-manifest.json",
+    "../sources/h1-source-manifest.json"
+  ],
+  "not_manufacturing_release": true,
+  "unmeasured": [
+    "allactualpower/thermal/audio/USBESD/currenttransients",
+    "buck-bead-capstabilityandpowerdownI/Ooverrail",
+    "CCstartupglitchandTUSBattach/detachcurrentresponse",
+    "nativeERC/DRC/footprintgeometry",
+    "speakerSPL/AEC/voiceperformance"
+  ]
+}

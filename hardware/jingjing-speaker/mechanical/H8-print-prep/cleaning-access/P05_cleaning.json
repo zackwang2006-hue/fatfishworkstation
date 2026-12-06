@@ -1,0 +1,71 @@
+{
+  "id": "P05",
+  "source": {
+    "path_from_project_root": "mechanical/H6-body/skin/output/parts/H6_removable_bezel_final.stl",
+    "sha256": "704a14aaa1559ac82d9e9ce735d6e5a89693c5bed14355e39704b71414795fa3"
+  },
+  "boundary_topology": {
+    "watertight": true,
+    "winding_consistent": true,
+    "surface_connected_components": 1
+  },
+  "topology_interpretation": "One connected watertight boundary was read; no separate sealed inner boundary was enumerated. This alone does not certify washability, drain orientation, self-intersection or print-layer cup behaviour.",
+  "probes": [
+    {
+      "name": "open ring",
+      "start_world_mm": [
+        0.0,
+        0.0,
+        125.0
+      ],
+      "end_world_mm": [
+        0.0,
+        50.0,
+        125.0
+      ],
+      "length_mm": 50.0,
+      "sample_ring_radius_mm": 1,
+      "sample_ray_count": 9,
+      "blocked_sample_rays": [],
+      "actual_intersections": [],
+      "starts_inside_material": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "ends_inside_material": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "result": "SAMPLED_STRAIGHT_PATH_CLEAR",
+      "cavity_access_note": "ring is open; four screw bores remain narrow features",
+      "qualification": "Nine sampled rays only; not swept-cylinder clearance, fluid flow, blind-floor cleanliness or whole-cavity certification."
+    }
+  ],
+  "candidate_cleaning_protocol": [
+    "Print separately, before hardware/adhesive/paint assembly. Use only wash chemistry/time and cure schedule approved for selected resin SKU.",
+    "Orient named open mouths down in repeated drain rotations; flush small blind pockets through the same opening and inspect their floors. Air cannot be assumed to vent independently through a blind bore.",
+    "Dry fully by supplier process before post-cure/adhesive; no specified pressure/time is invented.",
+    "Mask Mic/voice/thermal passages, locating seats, nut pockets and bearing surfaces during paint."
+  ],
+  "drain_holes_added": false,
+  "speaker_chamber_new_holes_forbidden": false,
+  "pending": [
+    "Final slicer orientation, support contacts, layer islands/cups and trapped-resin analysis.",
+    "Supplier approval of narrow through/blind features; generic hollow-part escape-hole guidance is not satisfied merely by counting fastener holes.",
+    "Physical flushing/drying inspection and acceptance under selected resin/process."
+  ]
+}

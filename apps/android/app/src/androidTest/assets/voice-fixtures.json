@@ -1,0 +1,887 @@
+{
+  "version": 1,
+  "valid": [
+    {
+      "name": "awaiting_upload",
+      "kind": "task",
+      "entity": {
+        "id": "voice-task",
+        "version": 1,
+        "created_at": 1,
+        "updated_at": 2,
+        "device_id": "owner-device",
+        "epoch": "epoch-one",
+        "provider_id": "asr-main",
+        "language": "zh",
+        "audio": {
+          "format": "wav_pcm_s16le_16000_mono",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "bytes": 3244,
+          "sample_count": null,
+          "duration_ms": null
+        },
+        "status": "awaiting_upload",
+        "text": null,
+        "error": null,
+        "usage": null,
+        "started_at": null,
+        "finished_at": null,
+        "audio_state": "not_uploaded",
+        "audio_deleted_at": null
+      }
+    },
+    {
+      "name": "ready",
+      "kind": "task",
+      "entity": {
+        "id": "voice-task",
+        "version": 1,
+        "created_at": 1,
+        "updated_at": 2,
+        "device_id": "owner-device",
+        "epoch": "epoch-one",
+        "provider_id": "asr-main",
+        "language": "zh",
+        "audio": {
+          "format": "wav_pcm_s16le_16000_mono",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "bytes": 3244,
+          "sample_count": 1600,
+          "duration_ms": 100
+        },
+        "status": "ready",
+        "text": null,
+        "error": null,
+        "usage": null,
+        "started_at": null,
+        "finished_at": null,
+        "audio_state": "temporary",
+        "audio_deleted_at": null
+      }
+    },
+    {
+      "name": "queued",
+      "kind": "task",
+      "entity": {
+        "id": "voice-task",
+        "version": 1,
+        "created_at": 1,
+        "updated_at": 2,
+        "device_id": "owner-device",
+        "epoch": "epoch-one",
+        "provider_id": "asr-main",
+        "language": "zh",
+        "audio": {
+          "format": "wav_pcm_s16le_16000_mono",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "bytes": 3244,
+          "sample_count": 1600,
+          "duration_ms": 100
+        },
+        "status": "queued",
+        "text": null,
+        "error": null,
+        "usage": null,
+        "started_at": null,
+        "finished_at": null,
+        "audio_state": "temporary",
+        "audio_deleted_at": null
+      }
+    },
+    {
+      "name": "running",
+      "kind": "task",
+      "entity": {
+        "id": "voice-task",
+        "version": 1,
+        "created_at": 1,
+        "updated_at": 2,
+        "device_id": "owner-device",
+        "epoch": "epoch-one",
+        "provider_id": "asr-main",
+        "language": "zh",
+        "audio": {
+          "format": "wav_pcm_s16le_16000_mono",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "bytes": 3244,
+          "sample_count": 1600,
+          "duration_ms": 100
+        },
+        "status": "running",
+        "text": null,
+        "error": null,
+        "usage": null,
+        "started_at": 1,
+        "finished_at": null,
+        "audio_state": "temporary",
+        "audio_deleted_at": null
+      }
+    },
+    {
+      "name": "completed",
+      "kind": "task",
+      "entity": {
+        "id": "voice-task",
+        "version": 1,
+        "created_at": 1,
+        "updated_at": 2,
+        "device_id": "owner-device",
+        "epoch": "epoch-one",
+        "provider_id": "asr-main",
+        "language": "zh",
+        "audio": {
+          "format": "wav_pcm_s16le_16000_mono",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "bytes": 3244,
+          "sample_count": 1600,
+          "duration_ms": 100
+        },
+        "status": "completed",
+        "text": "鲸鲸，明天下午三点提醒我报名。",
+        "error": null,
+        "usage": {
+          "input_tokens": null,
+          "output_tokens": null,
+          "total_tokens": null,
+          "audio_seconds": 0.1
+        },
+        "started_at": 1,
+        "finished_at": 2,
+        "audio_state": "deleted",
+        "audio_deleted_at": 2
+      }
+    },
+    {
+      "name": "failed",
+      "kind": "task",
+      "entity": {
+        "id": "voice-task",
+        "version": 1,
+        "created_at": 1,
+        "updated_at": 2,
+        "device_id": "owner-device",
+        "epoch": "epoch-one",
+        "provider_id": "asr-main",
+        "language": "zh",
+        "audio": {
+          "format": "wav_pcm_s16le_16000_mono",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "bytes": 3244,
+          "sample_count": null,
+          "duration_ms": null
+        },
+        "status": "failed",
+        "text": null,
+        "error": {
+          "code": "VOICE_AUDIO_INVALID",
+          "retryable": false
+        },
+        "usage": null,
+        "started_at": null,
+        "finished_at": 2,
+        "audio_state": "deleted",
+        "audio_deleted_at": 2
+      }
+    },
+    {
+      "name": "cancelled",
+      "kind": "task",
+      "entity": {
+        "id": "voice-task",
+        "version": 1,
+        "created_at": 1,
+        "updated_at": 2,
+        "device_id": "owner-device",
+        "epoch": "epoch-one",
+        "provider_id": "asr-main",
+        "language": "zh",
+        "audio": {
+          "format": "wav_pcm_s16le_16000_mono",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "bytes": 3244,
+          "sample_count": null,
+          "duration_ms": null
+        },
+        "status": "cancelled",
+        "text": null,
+        "error": {
+          "code": "VOICE_CANCELLED",
+          "retryable": false
+        },
+        "usage": null,
+        "started_at": null,
+        "finished_at": 2,
+        "audio_state": "deleted",
+        "audio_deleted_at": 2
+      }
+    },
+    {
+      "name": "interrupted",
+      "kind": "task",
+      "entity": {
+        "id": "voice-task",
+        "version": 1,
+        "created_at": 1,
+        "updated_at": 2,
+        "device_id": "owner-device",
+        "epoch": "epoch-one",
+        "provider_id": "asr-main",
+        "language": "zh",
+        "audio": {
+          "format": "wav_pcm_s16le_16000_mono",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "bytes": 3244,
+          "sample_count": null,
+          "duration_ms": null
+        },
+        "status": "interrupted",
+        "text": null,
+        "error": {
+          "code": "VOICE_SERVER_RESTARTED",
+          "retryable": false
+        },
+        "usage": null,
+        "started_at": null,
+        "finished_at": 2,
+        "audio_state": "deleted",
+        "audio_deleted_at": 2
+      }
+    },
+    {
+      "name": "provider-true",
+      "kind": "provider",
+      "entity": {
+        "id": "asr-main",
+        "name": "独立语音服务",
+        "kind": "openai_transcription",
+        "model": "configured-model",
+        "configured": true
+      }
+    },
+    {
+      "name": "provider-false",
+      "kind": "provider",
+      "entity": {
+        "id": "asr-main",
+        "name": "独立语音服务",
+        "kind": "openai_transcription",
+        "model": "configured-model",
+        "configured": false
+      }
+    },
+    {
+      "name": "receipt-create",
+      "kind": "receipt",
+      "entity": {
+        "epoch": "epoch-one",
+        "device_id": "owner-device",
+        "request_id": "request-create",
+        "task_id": "voice-task",
+        "operation": "create",
+        "accepted": true
+      }
+    },
+    {
+      "name": "receipt-upload",
+      "kind": "receipt",
+      "entity": {
+        "epoch": "epoch-one",
+        "device_id": "owner-device",
+        "request_id": "request-upload",
+        "task_id": "voice-task",
+        "operation": "upload",
+        "accepted": true
+      }
+    },
+    {
+      "name": "receipt-start",
+      "kind": "receipt",
+      "entity": {
+        "epoch": "epoch-one",
+        "device_id": "owner-device",
+        "request_id": "request-start",
+        "task_id": "voice-task",
+        "operation": "start",
+        "accepted": true
+      }
+    },
+    {
+      "name": "receipt-cancel",
+      "kind": "receipt",
+      "entity": {
+        "epoch": "epoch-one",
+        "device_id": "owner-device",
+        "request_id": "request-cancel",
+        "task_id": "voice-task",
+        "operation": "cancel",
+        "accepted": true
+      }
+    }
+  ],
+  "invalid": [
+    {
+      "name": "unknown-task-field",
+      "kind": "task",
+      "entity": {
+        "id": "voice-task",
+        "version": 1,
+        "created_at": 1,
+        "updated_at": 2,
+        "device_id": "owner-device",
+        "epoch": "epoch-one",
+        "provider_id": "asr-main",
+        "language": "zh",
+        "audio": {
+          "format": "wav_pcm_s16le_16000_mono",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "bytes": 3244,
+          "sample_count": null,
+          "duration_ms": null
+        },
+        "status": "awaiting_upload",
+        "text": null,
+        "error": null,
+        "usage": null,
+        "started_at": null,
+        "finished_at": null,
+        "audio_state": "not_uploaded",
+        "audio_deleted_at": null,
+        "audio_path": "secret"
+      }
+    },
+    {
+      "name": "wrong-task-id",
+      "kind": "task",
+      "entity": {
+        "id": "../file",
+        "version": 1,
+        "created_at": 1,
+        "updated_at": 2,
+        "device_id": "owner-device",
+        "epoch": "epoch-one",
+        "provider_id": "asr-main",
+        "language": "zh",
+        "audio": {
+          "format": "wav_pcm_s16le_16000_mono",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "bytes": 3244,
+          "sample_count": null,
+          "duration_ms": null
+        },
+        "status": "awaiting_upload",
+        "text": null,
+        "error": null,
+        "usage": null,
+        "started_at": null,
+        "finished_at": null,
+        "audio_state": "not_uploaded",
+        "audio_deleted_at": null
+      }
+    },
+    {
+      "name": "unknown-status",
+      "kind": "task",
+      "entity": {
+        "id": "voice-task",
+        "version": 1,
+        "created_at": 1,
+        "updated_at": 2,
+        "device_id": "owner-device",
+        "epoch": "epoch-one",
+        "provider_id": "asr-main",
+        "language": "zh",
+        "audio": {
+          "format": "wav_pcm_s16le_16000_mono",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "bytes": 3244,
+          "sample_count": null,
+          "duration_ms": null
+        },
+        "status": "transcribing",
+        "text": null,
+        "error": null,
+        "usage": null,
+        "started_at": null,
+        "finished_at": null,
+        "audio_state": "not_uploaded",
+        "audio_deleted_at": null
+      }
+    },
+    {
+      "name": "wrong-sha",
+      "kind": "task",
+      "entity": {
+        "id": "voice-task",
+        "version": 1,
+        "created_at": 1,
+        "updated_at": 2,
+        "device_id": "owner-device",
+        "epoch": "epoch-one",
+        "provider_id": "asr-main",
+        "language": "zh",
+        "audio": {
+          "format": "wav_pcm_s16le_16000_mono",
+          "sha256": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+          "bytes": 3244,
+          "sample_count": null,
+          "duration_ms": null
+        },
+        "status": "awaiting_upload",
+        "text": null,
+        "error": null,
+        "usage": null,
+        "started_at": null,
+        "finished_at": null,
+        "audio_state": "not_uploaded",
+        "audio_deleted_at": null
+      }
+    },
+    {
+      "name": "short-size",
+      "kind": "task",
+      "entity": {
+        "id": "voice-task",
+        "version": 1,
+        "created_at": 1,
+        "updated_at": 2,
+        "device_id": "owner-device",
+        "epoch": "epoch-one",
+        "provider_id": "asr-main",
+        "language": "zh",
+        "audio": {
+          "format": "wav_pcm_s16le_16000_mono",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "bytes": 10,
+          "sample_count": null,
+          "duration_ms": null
+        },
+        "status": "awaiting_upload",
+        "text": null,
+        "error": null,
+        "usage": null,
+        "started_at": null,
+        "finished_at": null,
+        "audio_state": "not_uploaded",
+        "audio_deleted_at": null
+      }
+    },
+    {
+      "name": "extra-audio-chunk-field",
+      "kind": "task",
+      "entity": {
+        "id": "voice-task",
+        "version": 1,
+        "created_at": 1,
+        "updated_at": 2,
+        "device_id": "owner-device",
+        "epoch": "epoch-one",
+        "provider_id": "asr-main",
+        "language": "zh",
+        "audio": {
+          "format": "wav_pcm_s16le_16000_mono",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "bytes": 3244,
+          "sample_count": 1600,
+          "duration_ms": 100,
+          "codec": "mp3"
+        },
+        "status": "ready",
+        "text": null,
+        "error": null,
+        "usage": null,
+        "started_at": null,
+        "finished_at": null,
+        "audio_state": "temporary",
+        "audio_deleted_at": null
+      }
+    },
+    {
+      "name": "wrong-duration",
+      "kind": "task",
+      "entity": {
+        "id": "voice-task",
+        "version": 1,
+        "created_at": 1,
+        "updated_at": 2,
+        "device_id": "owner-device",
+        "epoch": "epoch-one",
+        "provider_id": "asr-main",
+        "language": "zh",
+        "audio": {
+          "format": "wav_pcm_s16le_16000_mono",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "bytes": 3244,
+          "sample_count": 1600,
+          "duration_ms": 101
+        },
+        "status": "ready",
+        "text": null,
+        "error": null,
+        "usage": null,
+        "started_at": null,
+        "finished_at": null,
+        "audio_state": "temporary",
+        "audio_deleted_at": null
+      }
+    },
+    {
+      "name": "metadata-length-does-not-match-samples",
+      "kind": "task",
+      "entity": {
+        "id": "voice-task",
+        "version": 1,
+        "created_at": 1,
+        "updated_at": 2,
+        "device_id": "owner-device",
+        "epoch": "epoch-one",
+        "provider_id": "asr-main",
+        "language": "zh",
+        "audio": {
+          "format": "wav_pcm_s16le_16000_mono",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "bytes": 3246,
+          "sample_count": 1600,
+          "duration_ms": 100
+        },
+        "status": "ready",
+        "text": null,
+        "error": null,
+        "usage": null,
+        "started_at": null,
+        "finished_at": null,
+        "audio_state": "temporary",
+        "audio_deleted_at": null
+      }
+    },
+    {
+      "name": "wrong-format",
+      "kind": "task",
+      "entity": {
+        "id": "voice-task",
+        "version": 1,
+        "created_at": 1,
+        "updated_at": 2,
+        "device_id": "owner-device",
+        "epoch": "epoch-one",
+        "provider_id": "asr-main",
+        "language": "zh",
+        "audio": {
+          "format": "mp3",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "bytes": 3244,
+          "sample_count": 1600,
+          "duration_ms": 100
+        },
+        "status": "ready",
+        "text": null,
+        "error": null,
+        "usage": null,
+        "started_at": null,
+        "finished_at": null,
+        "audio_state": "temporary",
+        "audio_deleted_at": null
+      }
+    },
+    {
+      "name": "active-text",
+      "kind": "task",
+      "entity": {
+        "id": "voice-task",
+        "version": 1,
+        "created_at": 1,
+        "updated_at": 2,
+        "device_id": "owner-device",
+        "epoch": "epoch-one",
+        "provider_id": "asr-main",
+        "language": "zh",
+        "audio": {
+          "format": "wav_pcm_s16le_16000_mono",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "bytes": 3244,
+          "sample_count": 1600,
+          "duration_ms": 100
+        },
+        "status": "ready",
+        "text": "not final",
+        "error": null,
+        "usage": null,
+        "started_at": null,
+        "finished_at": null,
+        "audio_state": "temporary",
+        "audio_deleted_at": null
+      }
+    },
+    {
+      "name": "terminal-audio-retained",
+      "kind": "task",
+      "entity": {
+        "id": "voice-task",
+        "version": 1,
+        "created_at": 1,
+        "updated_at": 2,
+        "device_id": "owner-device",
+        "epoch": "epoch-one",
+        "provider_id": "asr-main",
+        "language": "zh",
+        "audio": {
+          "format": "wav_pcm_s16le_16000_mono",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "bytes": 3244,
+          "sample_count": 1600,
+          "duration_ms": 100
+        },
+        "status": "completed",
+        "text": "鲸鲸，明天下午三点提醒我报名。",
+        "error": null,
+        "usage": {
+          "input_tokens": null,
+          "output_tokens": null,
+          "total_tokens": null,
+          "audio_seconds": 0.1
+        },
+        "started_at": 1,
+        "finished_at": 2,
+        "audio_state": "temporary",
+        "audio_deleted_at": null
+      }
+    },
+    {
+      "name": "completed-with-error",
+      "kind": "task",
+      "entity": {
+        "id": "voice-task",
+        "version": 1,
+        "created_at": 1,
+        "updated_at": 2,
+        "device_id": "owner-device",
+        "epoch": "epoch-one",
+        "provider_id": "asr-main",
+        "language": "zh",
+        "audio": {
+          "format": "wav_pcm_s16le_16000_mono",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "bytes": 3244,
+          "sample_count": 1600,
+          "duration_ms": 100
+        },
+        "status": "completed",
+        "text": "鲸鲸，明天下午三点提醒我报名。",
+        "error": {
+          "code": "VOICE_TIMEOUT",
+          "retryable": false
+        },
+        "usage": {
+          "input_tokens": null,
+          "output_tokens": null,
+          "total_tokens": null,
+          "audio_seconds": 0.1
+        },
+        "started_at": 1,
+        "finished_at": 2,
+        "audio_state": "deleted",
+        "audio_deleted_at": 2
+      }
+    },
+    {
+      "name": "completed-nul",
+      "kind": "task",
+      "entity": {
+        "id": "voice-task",
+        "version": 1,
+        "created_at": 1,
+        "updated_at": 2,
+        "device_id": "owner-device",
+        "epoch": "epoch-one",
+        "provider_id": "asr-main",
+        "language": "zh",
+        "audio": {
+          "format": "wav_pcm_s16le_16000_mono",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "bytes": 3244,
+          "sample_count": 1600,
+          "duration_ms": 100
+        },
+        "status": "completed",
+        "text": "a\u0000b",
+        "error": null,
+        "usage": {
+          "input_tokens": null,
+          "output_tokens": null,
+          "total_tokens": null,
+          "audio_seconds": 0.1
+        },
+        "started_at": 1,
+        "finished_at": 2,
+        "audio_state": "deleted",
+        "audio_deleted_at": 2
+      }
+    },
+    {
+      "name": "oversize-text",
+      "kind": "task",
+      "entity": {
+        "id": "voice-task",
+        "version": 1,
+        "created_at": 1,
+        "updated_at": 2,
+        "device_id": "owner-device",
+        "epoch": "epoch-one",
+        "provider_id": "asr-main",
+        "language": "zh",
+        "audio": {
+          "format": "wav_pcm_s16le_16000_mono",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "bytes": 3244,
+          "sample_count": 1600,
+          "duration_ms": 100
+        },
+        "status": "completed",
+        "text": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "error": null,
+        "usage": {
+          "input_tokens": null,
+          "output_tokens": null,
+          "total_tokens": null,
+          "audio_seconds": 0.1
+        },
+        "started_at": 1,
+        "finished_at": 2,
+        "audio_state": "deleted",
+        "audio_deleted_at": 2
+      }
+    },
+    {
+      "name": "usage-all-unknown-object",
+      "kind": "task",
+      "entity": {
+        "id": "voice-task",
+        "version": 1,
+        "created_at": 1,
+        "updated_at": 2,
+        "device_id": "owner-device",
+        "epoch": "epoch-one",
+        "provider_id": "asr-main",
+        "language": "zh",
+        "audio": {
+          "format": "wav_pcm_s16le_16000_mono",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "bytes": 3244,
+          "sample_count": 1600,
+          "duration_ms": 100
+        },
+        "status": "completed",
+        "text": "鲸鲸，明天下午三点提醒我报名。",
+        "error": null,
+        "usage": {
+          "input_tokens": null,
+          "output_tokens": null,
+          "total_tokens": null,
+          "audio_seconds": null
+        },
+        "started_at": 1,
+        "finished_at": 2,
+        "audio_state": "deleted",
+        "audio_deleted_at": 2
+      }
+    },
+    {
+      "name": "failed-retryable-true",
+      "kind": "task",
+      "entity": {
+        "id": "voice-task",
+        "version": 1,
+        "created_at": 1,
+        "updated_at": 2,
+        "device_id": "owner-device",
+        "epoch": "epoch-one",
+        "provider_id": "asr-main",
+        "language": "zh",
+        "audio": {
+          "format": "wav_pcm_s16le_16000_mono",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "bytes": 3244,
+          "sample_count": null,
+          "duration_ms": null
+        },
+        "status": "failed",
+        "text": null,
+        "error": {
+          "code": "VOICE_AUDIO_INVALID",
+          "retryable": true
+        },
+        "usage": null,
+        "started_at": null,
+        "finished_at": 2,
+        "audio_state": "deleted",
+        "audio_deleted_at": 2
+      }
+    },
+    {
+      "name": "unsafe-error-code",
+      "kind": "task",
+      "entity": {
+        "id": "voice-task",
+        "version": 1,
+        "created_at": 1,
+        "updated_at": 2,
+        "device_id": "owner-device",
+        "epoch": "epoch-one",
+        "provider_id": "asr-main",
+        "language": "zh",
+        "audio": {
+          "format": "wav_pcm_s16le_16000_mono",
+          "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "bytes": 3244,
+          "sample_count": null,
+          "duration_ms": null
+        },
+        "status": "failed",
+        "text": null,
+        "error": {
+          "code": "https://secret.example/key",
+          "retryable": false
+        },
+        "usage": null,
+        "started_at": null,
+        "finished_at": 2,
+        "audio_state": "deleted",
+        "audio_deleted_at": 2
+      }
+    },
+    {
+      "name": "provider-secret-field",
+      "kind": "provider",
+      "entity": {
+        "id": "asr-main",
+        "name": "独立语音服务",
+        "kind": "openai_transcription",
+        "model": "configured-model",
+        "configured": true,
+        "api_key": "not-real"
+      }
+    },
+    {
+      "name": "provider-codex",
+      "kind": "provider",
+      "entity": {
+        "id": "asr-main",
+        "name": "独立语音服务",
+        "kind": "codex",
+        "model": "configured-model",
+        "configured": true
+      }
+    },
+    {
+      "name": "receipt-not-success",
+      "kind": "receipt",
+      "entity": {
+        "epoch": "epoch-one",
+        "device_id": "owner-device",
+        "request_id": "request-create",
+        "task_id": "voice-task",
+        "operation": "create",
+        "accepted": false
+      }
+    }
+  ]
+}

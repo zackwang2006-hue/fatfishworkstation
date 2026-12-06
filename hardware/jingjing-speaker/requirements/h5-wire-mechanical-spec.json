@@ -1,0 +1,235 @@
+{
+  "revision": "H5-wire-candidate",
+  "status": "ENGINEERING_SPEC_NOT_PURCHASE_OR_FACTORY_RELEASE",
+  "date": "2026-12-06",
+  "sources": [
+    {
+      "title": "JST SH contact official",
+      "url": "https://www.jst-mfg.com/product/pdf/eng/eSH.pdf",
+      "page": 2,
+      "supports": "SSH-003T-P0.2-H AWG32..28 and insulationOD0.4..0.8mm"
+    },
+    {
+      "title": "JST PH contact official",
+      "url": "https://www.jst.com/wp-content/uploads/2025/06/ePH.pdf",
+      "page": 2,
+      "supports": "SPH-002T-P0.5S AWG30..24 and insulationOD0.8..1.5mm"
+    }
+  ],
+  "microphones": [
+    {
+      "side": "MicLeft",
+      "from_board": "AudioFrontEnd",
+      "from_header": "J102",
+      "to_terminal": "J201",
+      "board_mm": [
+        6,
+        8,
+        1
+      ],
+      "purchased_mate": "JST SHR-04V-S",
+      "contacts": [
+        "SSH-003T-P0.2-H",
+        "SSH-003T-P0.2-H",
+        "SSH-003T-P0.2-H",
+        "SSH-003T-P0.2-H"
+      ],
+      "contact_lcsc_code": "C263995",
+      "pin_order": [
+        "GND",
+        "MIC_VDD",
+        "GND",
+        "MIC1_OUT"
+      ],
+      "twisted_pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "wire_target": {
+        "AWG": 30,
+        "construction": "stranded",
+        "insulation_diameter_nominal_mm": 0.65,
+        "insulation_diameter_max_mm": 0.7,
+        "insulation_material": "not selected; microphone-safe outgassing and supplier bend limit required"
+      },
+      "aggregate_envelope_diameter_mm": 1.9,
+      "geometry_lengths_mm": {
+        "bundle_centreline": 99.15951068373684,
+        "fanout_axial": 4,
+        "individual_solder_tails": [
+          15.431131537533213,
+          16.015274749634354,
+          14.180149996974745,
+          13.5960067848736
+        ]
+      },
+      "cut_length_status": "NOT_FROZEN: geometry excludes crimp insertion, stripping and extra helical conductor length; do not order a nominal118mm lead from this centreline",
+      "strain_relief": "B-face solder wires in swept cradle grooves,neutral-cure silicone formed around insulated wires outsidePCB; adhesion/cure/pull test pending",
+      "mate_release": "Disconnect Audio-sideSH after rear access is open; never pull PCB by its solder tails. No Microphone-side plug remains."
+    },
+    {
+      "side": "MicRight",
+      "from_board": "AudioFrontEnd",
+      "from_header": "J103",
+      "to_terminal": "J301",
+      "board_mm": [
+        6,
+        8,
+        1
+      ],
+      "purchased_mate": "JST SHR-04V-S",
+      "contacts": [
+        "SSH-003T-P0.2-H",
+        "SSH-003T-P0.2-H",
+        "SSH-003T-P0.2-H",
+        "SSH-003T-P0.2-H"
+      ],
+      "contact_lcsc_code": "C263995",
+      "pin_order": [
+        "GND",
+        "MIC_VDD",
+        "GND",
+        "MIC2_OUT"
+      ],
+      "twisted_pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "wire_target": {
+        "AWG": 30,
+        "construction": "stranded",
+        "insulation_diameter_nominal_mm": 0.65,
+        "insulation_diameter_max_mm": 0.7,
+        "insulation_material": "not selected; microphone-safe outgassing and supplier bend limit required"
+      },
+      "aggregate_envelope_diameter_mm": 1.9,
+      "geometry_lengths_mm": {
+        "bundle_centreline": 99.35190124302,
+        "fanout_axial": 4,
+        "individual_solder_tails": [
+          13.5960067848736,
+          14.18014999697474,
+          16.015274749634358,
+          15.431131537533215
+        ]
+      },
+      "cut_length_status": "NOT_FROZEN: geometry excludes crimp insertion, stripping and extra helical conductor length; do not order a nominal118mm lead from this centreline",
+      "strain_relief": "B-face solder wires in swept cradle grooves,neutral-cure silicone formed around insulated wires outsidePCB; adhesion/cure/pull test pending",
+      "mate_release": "Disconnect Audio-sideSH after rear access is open; never pull PCB by its solder tails. No Microphone-side plug remains."
+    }
+  ],
+  "speaker": {
+    "mate": "JST PHR-2",
+    "contacts": [
+      "SPH-002T-P0.5S",
+      "SPH-002T-P0.5S"
+    ],
+    "wire_AWG": 28,
+    "insulation_OD_nominal_mm": 0.9,
+    "insulation_OD_max_mm": 1.0,
+    "pins": {
+      "1": "SPK_P",
+      "2": "SPK_N"
+    },
+    "topology": "BTL; neither conductor ground",
+    "bundle_diameter_mm": 2.5,
+    "contact_fan_axial_mm": 4,
+    "cut_length_status": "NOT_FROZEN: crimp, stripping and actual driver terminal continuation excluded",
+    "centreline_length_to_gland_mm": 48.980189025027904,
+    "gland": {
+      "OD_mm": 3.8,
+      "bores_mm": [
+        1.0,
+        1.0
+      ],
+      "pitch_mm": 1.4,
+      "web_mm": 0.4,
+      "position_mm": [
+        20.35,
+        2,
+        125
+      ],
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "bore_centres_yz_mm": [
+        [
+          2,
+          124.3
+        ],
+        [
+          2,
+          125.7
+        ]
+      ],
+      "status": "Geometric match only; silicone preload, pullout and acoustic leak need test"
+    },
+    "terminal_continuation": "Unknown actual basket terminal positions: design does not falsely claim full solder termination; check sample before cutting final leads."
+  },
+  "FFC": {
+    "contact_mapping": "1\u21921 through20\u219220",
+    "opposite_exposed_faces": true,
+    "conductor_count": 20,
+    "pitch_mm": 0.5,
+    "length_mm": 49,
+    "length_tolerance_mm": 0.3,
+    "width_mm": [
+      10.45,
+      10.55
+    ],
+    "end_thickness_mm": [
+      0.27,
+      0.33
+    ],
+    "exposed_copper_mm": [
+      3.95,
+      4.05
+    ],
+    "stiffener_length_mm": [
+      7.25,
+      7.75
+    ],
+    "procurement": "custom drawing; no validated catalog cableSKU",
+    "insertion_depth_engineering_assumption_mm": 3.5,
+    "inside_bend_radius_engineering_assumption_mm": 5,
+    "source": "requirements/h1d-mechanical-interface.json; H5 actual entire fold in harness-report",
+    "native_interface_sha256": "dc8457a65326a19d177f0a5e289afb9e985900c66fc465b3cef719b7e1673a76"
+  },
+  "assembly_order": [
+    "DisconnectUSBpower.",
+    "Remove4curvedcover screws andcover, then removablebezel.",
+    "Disconnect2AudioSH microphone plugs andMainPH speakerplug; release supporting cable restraints without pulling solder joints.",
+    "Open Main-side J2 latch only; keep Audio-side J101 latched under the speaker. During rearward Audio-tray removal the entire FFC travels with Audio and its Main end exits along the open Main mouth. Never pull against a closed Main latch. Final geometric sequence is bound in independent service report; hand access/cable tolerances unqualified.",
+    "Detach stand4upperM3 andcradle4M2, then withdrawAudio cradle and attached FFC together rearward; only open Audio latch after tray removal.",
+    "ForMain service remove4nylonM2.5 and translate Main -Y0.5mm, then lift16.5mm and withdraw rearward; actual closed shell/tool/wires remain subject to final independent service audit.",
+    "ForMic service split actual torso per shell instructions, undo rearM2, slidebackplate downlocalv.7 then retractlocal\u2212w; exact local path tested without whole skin/wires only."
+  ],
+  "gates": [
+    "H5-WIRE-01",
+    "H5-FIT-01",
+    "H5-SERVICE-01",
+    "H5-THERMAL-01",
+    "H5-PHYS-01"
+  ],
+  "harness_report_sha256": "65c72ff8bbf270f753fc82e3f7015477b8dec457380f9b208ab0140e49f28322",
+  "limits": [
+    "Connector manufacturer ranges are not wire procurement availability.",
+    "Allocated wire curves do not prove supplier minimum bend radius or fatigue.",
+    "Full shell visual/interference, retention, waveform/noise and acoustic tests remain independent gates.",
+    "ExistingH4 files, failures and MAN acceptance IDs retained."
+  ]
+}

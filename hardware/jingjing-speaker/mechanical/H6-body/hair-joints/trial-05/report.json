@@ -1,0 +1,118 @@
+{
+  "sources": [
+    {
+      "path": "mechanical/H6-body/hair-joints/trial-04/output/H6_face_core_with_rear_hair_lock.stl",
+      "sha256": "28b69365e49a93be0279ed18bea054d0e34a57289453ef96f0c2b22e22c19970"
+    },
+    {
+      "path": "mechanical/H6-body/hair-joints/trial-04/output/H6_rear_hair_keyed_M2.stl",
+      "sha256": "95782f3f33f076988387e2b62d95368da6858d828035262b4d9439351f6394db"
+    },
+    {
+      "path": "mechanical/H6-body/arm-joints/output/H6_Left_arm_two_key_M2.stl",
+      "sha256": "af9fdd17d2faff915f6cf5c114bd3c6e523c7f98fe4dfbf2cbf3b30d37779e6c"
+    }
+  ],
+  "operations": [
+    {
+      "name": "core_hidden_inner_edges_continuous_sweep_negative",
+      "path": "mechanical/H6-body/hair-joints/trial-05/construction/core_hidden_inner_edges_continuous_sweep_negative.stl",
+      "sha256": "bb8c49a380c3b999206ebe06c2febb3096b4577dfd5e86642298f72b169b11b2",
+      "volume_mm3": 13737.223555545866,
+      "STL_watertight": false,
+      "STL_components": 103,
+      "bounds_mm": [
+        [
+          -16.63970947265625,
+          -0.10000000149011612,
+          224.89999389648438
+        ],
+        [
+          16.602092742919922,
+          19.100000381469727,
+          257.9231262207031
+        ]
+      ],
+      "com_mm": [
+        -0.01072455496444808,
+        9.453815447136284,
+        243.1266502306957
+      ],
+      "removed_hair_mm3": 8.160957470911669,
+      "translation_range_Y_mm": [
+        -8.0,
+        0
+      ],
+      "box_clearance_each_axis_mm": 0.1
+    },
+    {
+      "name": "left_arm_hidden_hair_edge_continuous_sweep_negative",
+      "path": "mechanical/H6-body/hair-joints/trial-05/construction/left_arm_hidden_hair_edge_continuous_sweep_negative.stl",
+      "sha256": "2654aa90a8b7bee54963496e0ae4ef03b2dc00c4ace60f85916f7970e607a7f4",
+      "volume_mm3": 1778.7550041478644,
+      "STL_watertight": false,
+      "STL_components": 105,
+      "bounds_mm": [
+        [
+          -34.099998474121094,
+          0.8999999761581421,
+          172.89999389648438
+        ],
+        [
+          -24.899999618530273,
+          22.533456802368164,
+          209.10000610351562
+        ]
+      ],
+      "com_mm": [
+        -28.723082885927965,
+        11.002406442952834,
+        188.796139042272
+      ],
+      "removed_hair_mm3": 1.8230897260404748,
+      "translation_range_Y_mm": [
+        -2.0,
+        0
+      ],
+      "box_clearance_each_axis_mm": 0.1
+    }
+  ],
+  "parts": [
+    {
+      "name": "H6_rear_hair_keyed_M2",
+      "path": "mechanical/H6-body/hair-joints/trial-05/output/H6_rear_hair_keyed_M2.stl",
+      "sha256": "1a52258229412fe1b334c386c6ea92be592d0f4c429e4833fd26b8c8a446b245",
+      "volume_mm3": 26945.495789346707,
+      "STL_watertight": false,
+      "STL_components": 17,
+      "bounds_mm": [
+        [
+          -62.782833099365234,
+          -3.1322314739227295,
+          142.95004272460938
+        ],
+        [
+          62.78289031982422,
+          89.12427520751953,
+          283.5039367675781
+        ]
+      ],
+      "com_mm": [
+        0.20427030478049976,
+        35.78136151392835,
+        222.85369540384013
+      ]
+    },
+    {
+      "name": "H6_face_core_with_rear_hair_lock",
+      "path": "mechanical/H6-body/hair-joints/trial-05/output/H6_face_core_with_rear_hair_lock.stl",
+      "sha256": "28b69365e49a93be0279ed18bea054d0e34a57289453ef96f0c2b22e22c19970",
+      "unchanged_from_trial04": true
+    }
+  ],
+  "assembly_precondition": "Remove both magnet-retained front hair modules before rear withdrawal. Their core-side magnets stay fitted.",
+  "limits": [
+    "Continuous exact-Manifold Minkowski geometric sweep, .1mm clearance; printer shrinkage not measured.",
+    "Final mesh closure/full-body paths still checked independently."
+  ]
+}

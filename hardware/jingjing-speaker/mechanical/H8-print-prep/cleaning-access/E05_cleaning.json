@@ -1,0 +1,114 @@
+{
+  "id": "E05",
+  "source": {
+    "path_from_project_root": "mechanical/H6-body/support/output/S6_01_upper_case.stl",
+    "sha256": "e0d0ca19ecfcaed2f8e025be132fd549ea421bde5ebdbcc969b43feb733572f5"
+  },
+  "boundary_topology": {
+    "watertight": true,
+    "winding_consistent": true,
+    "surface_connected_components": 1
+  },
+  "topology_interpretation": "One connected watertight boundary was read; no separate sealed inner boundary was enumerated. This alone does not certify washability, drain orientation, self-intersection or print-layer cup behaviour.",
+  "probes": [
+    {
+      "name": "base large open underside",
+      "start_world_mm": [
+        0.0,
+        10.0,
+        -18.0
+      ],
+      "end_world_mm": [
+        0.0,
+        10.0,
+        -2.1
+      ],
+      "length_mm": 15.9,
+      "sample_ring_radius_mm": 1,
+      "sample_ray_count": 9,
+      "blocked_sample_rays": [],
+      "actual_intersections": [],
+      "starts_inside_material": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "ends_inside_material": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "result": "SAMPLED_STRAIGHT_PATH_CLEAR",
+      "cavity_access_note": "open underside, no new hollowing",
+      "qualification": "Nine sampled rays only; not swept-cylinder clearance, fluid flow, blind-floor cleanliness or whole-cavity certification."
+    },
+    {
+      "name": "M2.5 nut pocket side inlet",
+      "start_world_mm": [
+        -55.5,
+        -53.0,
+        -14.45
+      ],
+      "end_world_mm": [
+        -62.0,
+        -53.0,
+        -14.45
+      ],
+      "length_mm": 6.5,
+      "sample_ring_radius_mm": 0.15,
+      "sample_ray_count": 9,
+      "blocked_sample_rays": [],
+      "actual_intersections": [],
+      "starts_inside_material": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "ends_inside_material": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "result": "SAMPLED_STRAIGHT_PATH_CLEAR",
+      "cavity_access_note": "actual side entry; do not block with supports or leave uncured resin under roof",
+      "qualification": "Nine sampled rays only; not swept-cylinder clearance, fluid flow, blind-floor cleanliness or whole-cavity certification."
+    }
+  ],
+  "candidate_cleaning_protocol": [
+    "Print separately, before hardware/adhesive/paint assembly. Use only wash chemistry/time and cure schedule approved for selected resin SKU.",
+    "Orient named open mouths down in repeated drain rotations; flush small blind pockets through the same opening and inspect their floors. Air cannot be assumed to vent independently through a blind bore.",
+    "Dry fully by supplier process before post-cure/adhesive; no specified pressure/time is invented.",
+    "Mask Mic/voice/thermal passages, locating seats, nut pockets and bearing surfaces during paint."
+  ],
+  "drain_holes_added": false,
+  "speaker_chamber_new_holes_forbidden": false,
+  "pending": [
+    "Final slicer orientation, support contacts, layer islands/cups and trapped-resin analysis.",
+    "Supplier approval of narrow through/blind features; generic hollow-part escape-hole guidance is not satisfied merely by counting fastener holes.",
+    "Physical flushing/drying inspection and acceptance under selected resin/process."
+  ]
+}

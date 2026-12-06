@@ -1,0 +1,145 @@
+{
+  "revision": "H6-arm-M2-01",
+  "parts": [
+    {
+      "name": "H6_Left_arm_M2_nut",
+      "kind": "steel",
+      "material": "A2 stainless candidate",
+      "role": "physical",
+      "density_g_cm3": 7.9,
+      "volume_mm3": 17.145017510173222,
+      "mass_estimate_g": 0.13544563833036846,
+      "com_mm": [
+        -21.249999999999996,
+        -10.499999999999998,
+        193.49999999999946
+      ],
+      "bounds_mm": [
+        [
+          -22.049999237060547,
+          -12.809401512145996,
+          191.5
+        ],
+        [
+          -20.450000762939453,
+          -8.190598487854004,
+          195.5
+        ]
+      ],
+      "color": [
+        0.05,
+        0.05,
+        0.055
+      ],
+      "note": "Nominal M2 AF4x1.6 nut or ISO4762-like M2x6 OD3.8 head2 AF1.5; no helical thread, actual tolerance/torque/procurement pending.",
+      "sha256": "6e530fb6b7a699d550d5cdba82c1dd555c6caec9bac03b2d6e033e75686b6f89",
+      "step_sha256": "06187b9288df5d12e9a0a9d0484d4ae8b631f07ffbe9c74c4477a7c26397450e"
+    },
+    {
+      "name": "H6_Left_arm_M2x6_screw",
+      "kind": "steel",
+      "material": "A2 stainless candidate",
+      "role": "physical",
+      "density_g_cm3": 7.9,
+      "volume_mm3": 39.572325031796936,
+      "mass_estimate_g": 0.3126213677511958,
+      "com_mm": [
+        -17.429442923736303,
+        -10.5,
+        193.50000000000026
+      ],
+      "bounds_mm": [
+        [
+          -22.5,
+          -12.399999618530273,
+          191.60037231445312
+        ],
+        [
+          -14.5,
+          -8.600000381469727,
+          195.39962768554688
+        ]
+      ],
+      "color": [
+        0.05,
+        0.05,
+        0.055
+      ],
+      "note": "Nominal M2 AF4x1.6 nut or ISO4762-like M2x6 OD3.8 head2 AF1.5; no helical thread, actual tolerance/torque/procurement pending.",
+      "sha256": "e02de6304e6d8abe3bad989ee85d14dccf0d380bd3684f093d795f083c881d71",
+      "step_sha256": "76dff62e79156da57447295ef788283bfba0523039522246d1d7db8468116cbf"
+    },
+    {
+      "name": "H6_Right_arm_M2_nut",
+      "kind": "steel",
+      "material": "A2 stainless candidate",
+      "role": "physical",
+      "density_g_cm3": 7.9,
+      "volume_mm3": 17.145017510173222,
+      "mass_estimate_g": 0.13544563833036846,
+      "com_mm": [
+        21.249999999999996,
+        -10.499999999999998,
+        193.50000000000003
+      ],
+      "bounds_mm": [
+        [
+          20.450000762939453,
+          -12.809401512145996,
+          191.5
+        ],
+        [
+          22.049999237060547,
+          -8.190598487854004,
+          195.5
+        ]
+      ],
+      "color": [
+        0.05,
+        0.05,
+        0.055
+      ],
+      "note": "Nominal M2 AF4x1.6 nut or ISO4762-like M2x6 OD3.8 head2 AF1.5; no helical thread, actual tolerance/torque/procurement pending.",
+      "sha256": "ff7241252ab2c11e83a2f2d0bedf396c61e54b9ba56e48091113477312155751",
+      "step_sha256": "ec4a8991a732d3581beedc96283998f77f4e4561533d975383396596a93b5c42"
+    },
+    {
+      "name": "H6_Right_arm_M2x6_screw",
+      "kind": "steel",
+      "material": "A2 stainless candidate",
+      "role": "physical",
+      "density_g_cm3": 7.9,
+      "volume_mm3": 39.572325031796936,
+      "mass_estimate_g": 0.3126213677511958,
+      "com_mm": [
+        17.429442923736303,
+        -10.5,
+        193.50000000000026
+      ],
+      "bounds_mm": [
+        [
+          14.5,
+          -12.399999618530273,
+          191.60037231445312
+        ],
+        [
+          22.5,
+          -8.600000381469727,
+          195.39962768554688
+        ]
+      ],
+      "color": [
+        0.05,
+        0.05,
+        0.055
+      ],
+      "note": "Nominal M2 AF4x1.6 nut or ISO4762-like M2x6 OD3.8 head2 AF1.5; no helical thread, actual tolerance/torque/procurement pending.",
+      "sha256": "ae388385a40a6b6f822fcd18cf5084d1ff5613420e1a325fdbe76b178387a6b0",
+      "step_sha256": "0f8e927fad72509dd4e88cf74b4637ead6bc52dfccd5e333277e97cbdc43e6c7"
+    }
+  ],
+  "print_solids_counted_elsewhere": true,
+  "limits": [
+    "Thread engagement nominal1.6mm; actual screw length/nut tolerance and resin-compatible torque require qualification."
+  ]
+}

@@ -1,0 +1,296 @@
+{
+  "revision": "H6-rear-hair-keyed-M2-01",
+  "status": "GEOMETRY_FROZEN_NOMINAL_ASSEMBLY_CANDIDATE_NOT_PHYSICAL_QUALIFICATION",
+  "coordinate_system": "World mm: X right, Y rear, Z up. Organic source coordinates retained.",
+  "unique_print_parts": [
+    {
+      "name": "H6_face_core_with_rear_hair_lock",
+      "path": "mechanical/H6-body/hair-joints/output/H6_face_core_with_rear_hair_lock.stl",
+      "sha256": "28b69365e49a93be0279ed18bea054d0e34a57289453ef96f0c2b22e22c19970",
+      "volume_mm3": 29790.291775524587,
+      "com_mm": [
+        -0.0008064075875103918,
+        4.496339313648027,
+        244.68421399988605
+      ],
+      "bounds_mm": [
+        [
+          -45.94186782836914,
+          -19.75,
+          219.4499969482422
+        ],
+        [
+          45.86362838745117,
+          34.29999923706055,
+          267.36541748046875
+        ]
+      ],
+      "closed": true,
+      "components": 1
+    },
+    {
+      "name": "H6_rear_hair_keyed_M2",
+      "path": "mechanical/H6-body/hair-joints/output/H6_rear_hair_keyed_M2.stl",
+      "sha256": "e8a6b0eab4bf5102ef0865e531332e148ed67b76672ed0292267d40196f3eb01",
+      "volume_mm3": 26945.495789346707,
+      "com_mm": [
+        0.20427030478050265,
+        35.78136151392835,
+        222.8536954038402
+      ],
+      "bounds_mm": [
+        [
+          -62.782833099365234,
+          -3.1322314739227295,
+          142.95004272460938
+        ],
+        [
+          62.78289031982422,
+          89.12427520751953,
+          283.5039367675781
+        ]
+      ],
+      "closed": true,
+      "components": 1
+    }
+  ],
+  "source_chain": [
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_face_neck_pair_ready.stl",
+      "sha256": "9b1f094398bb18838e2214f9891fb934a16010aa7587052edb39204ea4ac28cc"
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_rear_hair_service_candidate.stl",
+      "sha256": "d9fd69835e22a114345e494da0e6bd8aa2d97898f0601167c842b854a5d60895"
+    },
+    {
+      "path": "mechanical/H6-body/joints/construction/H6_head_neck_lock_negative.stl",
+      "sha256": "9178c644f2186d665c8e1ba6a38edce04add465a60e3b82d67621189c071b651"
+    }
+  ],
+  "hardware_report": {
+    "path": "mechanical/H6-body/hair-hardware-report.json",
+    "sha256": "bb1cb8d5522db7f1b1a624880761550f45ff610e85ac5f18e62eff5f2222b075"
+  },
+  "locating_interface": {
+    "axis": [
+      0,
+      1,
+      0
+    ],
+    "centres_XZ_mm": [
+      [
+        -9,
+        252
+      ],
+      [
+        9,
+        252
+      ]
+    ],
+    "integral_core_pins_diameter_mm": 3.0,
+    "pin_Y_mm": [
+      31.3,
+      34.3
+    ],
+    "bearing_face_Y_mm": 31.5,
+    "engagement_from_bearing_mm": 2.8,
+    "rear_pockets_diameter_mm": 3.3,
+    "pocket_Y_mm": [
+      31.3,
+      34.6
+    ],
+    "diametral_clearance_mm": 0.3,
+    "pocket_blind_wall_nominal_mm": 1.1,
+    "core_spreader_bbox_mm": [
+      [
+        -13.3,
+        24,
+        248
+      ],
+      [
+        13.3,
+        31.5,
+        256
+      ]
+    ],
+    "core_spreader_actual_source_overlap_mm3": 852.5077813690077,
+    "receiver_source_hair_actual_overlap_mm3": 7.6605276254556856,
+    "receiver_method": "Continuous triangulated backface from actual first +Y hair-material intervals; 65 x 25 grid, up to .35 mm or .45 local thickness embed, rear capped Y35.7. Interior bridge is allowed to cross the original cavity.",
+    "receiver_backface_dense_sample_count": 6321,
+    "receiver_backface_sample_failure_count": 0,
+    "minimum_sampled_backface_burial_mm": 0.171462901743908,
+    "bonding_note": "Monolithic printed union with real overlap, no adhesive-only load path. Small attachment section and resin print orientation require physical strength evaluation; overlap volume is not an allowable-load rating."
+  },
+  "fastener_interface": {
+    "screw": "M2 x 10 socket head candidate, OD3.8 x 2 head, AF1.5 socket; nominal nonhelical geometry",
+    "axis_XZ_mm": [
+      0,
+      252
+    ],
+    "shaft_Y_mm": [
+      25.7,
+      35.7
+    ],
+    "head_Y_mm": [
+      35.7,
+      37.7
+    ],
+    "clearance_shaft_diameter_mm": 2.2,
+    "rear_counterbore_tool_diameter_mm": 4.3,
+    "rear_counterbore_Y_mm": [
+      35.7,
+      80
+    ],
+    "nut": "M2 AF4 x 1.6 candidate",
+    "nut_Y_mm": [
+      27.6,
+      29.2
+    ],
+    "nut_pocket_AF_mm": 4.3,
+    "nut_pocket_Y_mm": [
+      27.3,
+      29.2
+    ],
+    "nut_side_slot_bbox_mm": [
+      [
+        -20,
+        27.3,
+        249.85
+      ],
+      [
+        0,
+        29.2,
+        254.15
+      ]
+    ],
+    "nut_load_direction": "+X into the core from the left, before rear hair assembly",
+    "nominal_head_annular_bearing_area_mm2": 7.539822368615502,
+    "bearing_area_status": "Analytic nominal annulus; actual mesh contact independently reviewed separately.",
+    "appearance": "Authorized visible functional diameter4.3 rear access hole with recessed black screw; no invented decorative cap.",
+    "torque": null,
+    "torque_status": "Not specified until actual resin/cure, washer decision and purchased screw/nut trial."
+  },
+  "assembly_sequence": [
+    "Load M2 nut through the core left-side slot before rear-hair installation; verify antirotation and rear bearing.",
+    "Fit core to the torso using the separate neck-lock procedure; both front cosmetic modules remain removed for rear-hair installation.",
+    "Bring rear hair from +Y toward -Y onto the two locating pins and seat bearing face Y31.5.",
+    "Insert M2x10 from the rear Ø4.3 access opening; tighten with AF1.5 tool only after actual resin torque is qualified.",
+    "Attach the two magnetic front cosmetic modules last."
+  ],
+  "service_sequence": [
+    "Remove both front cosmetic modules and their bonded magnets; retain core-side magnets.",
+    "Reach rear M2x10 through Ø4.3 opening with the allocated straight AF1.5 tool; remove screw rearward.",
+    "Withdraw rear hair along +Y without rotation, using checked travel0..45mm.",
+    "Only then follow independently checked neck-lock/head-core and body service steps; this local report does not assert every whole-product removal sequence."
+  ],
+  "verification": {
+    "STL_roundtrip": {
+      "path": "mechanical/H6-body/hair-joints/evidence/final-STL-roundtrip.json",
+      "sha256": "9f844212ed1ece0056b21e9fdd2b79d6eb4496bac78b87346854770c73b7474d"
+    },
+    "sampled_assembly": {
+      "path": "mechanical/H6-body/hair-joints/evidence/final-assembly-screen.json",
+      "sha256": "7d7cd3f24d5154cd95d5758b93f511c1238d2283480f74cb38772ade528e4956"
+    },
+    "receiver_sample": {
+      "path": "mechanical/H6-body/hair-joints/trial-04/receiver-dense-containment.json",
+      "sha256": "0ddfb24698e6b000a261bb9a8886af3d7a8c2d3fcfbc05eaa76de2abadf199bc"
+    },
+    "continuous_local_clearance_operations": {
+      "path": "mechanical/H6-body/hair-joints/trial-05/report.json",
+      "sha256": "b3c9024506c768145b856d9a67471c2066cf241fbc3f9d0261c3b4d0021e3be0"
+    },
+    "four_new_parts_against_obstacle_set_count": 81,
+    "static_intersection_threshold_mm3": 0.001,
+    "static_hits_above_threshold": [],
+    "paths": [
+      {
+        "kind": "hair_withdraw",
+        "steps": 115,
+        "range_mm": [
+          0.0,
+          45.0
+        ],
+        "max_intersection_mm3": 0.0004041893194989463,
+        "hits_over0p001": []
+      },
+      {
+        "kind": "screw_withdraw",
+        "steps": 101,
+        "range_mm": [
+          0.0,
+          50.0
+        ],
+        "max_intersection_mm3": 9.067500405851494e-16,
+        "hits_over0p001": []
+      },
+      {
+        "kind": "tool_insert",
+        "steps": 101,
+        "range_mm": [
+          0.0,
+          50.0
+        ],
+        "max_intersection_mm3": 0.0,
+        "hits_over0p001": []
+      },
+      {
+        "kind": "nut_side_load",
+        "steps": 81,
+        "range_mm": [
+          0.0,
+          20.0
+        ],
+        "max_intersection_mm3": 9.38311928155855e-15,
+        "hits_over0p001": []
+      }
+    ],
+    "not_a_full_81x81_global_static_audit": true,
+    "scope": "Hair/core/new hardware against bound head/body/arm/skirt/upper engineering objects. Sampled motion plus continuous local sweep cuts; final art-integrated torso and whole-assembly order require independent current-source audit."
+  },
+  "mass_model": {
+    "not_measured": true,
+    "parts": [
+      {
+        "name": "H6_face_core_with_rear_hair_lock",
+        "volume_mm3": 29790.291775524587,
+        "density_assumed_g_cm3": 1.15,
+        "mass_assumed_g": 34.25883554185327,
+        "com_world_mm": [
+          -0.0008064075875103918,
+          4.496339313648027,
+          244.68421399988605
+        ]
+      },
+      {
+        "name": "H6_rear_hair_keyed_M2",
+        "volume_mm3": 26945.495789346707,
+        "density_assumed_g_cm3": 1.15,
+        "mass_assumed_g": 30.987320157748712,
+        "com_world_mm": [
+          0.20427030478050265,
+          35.78136151392835,
+          222.8536954038402
+        ]
+      }
+    ],
+    "rear_weight_N": 0.30388180322498637,
+    "gravity_bending_about_joint_X_Nmm": 1.3010278571106053,
+    "note": "Self-weight only, provisional uniform1.15g/cm3 resin. Does not establish handling pull load, pin root strength, creep, impact resistance or whole-product tip stability."
+  },
+  "preserved_failures": [
+    "Trial01 translated thin-shell union produced disconnected/nonclosed outputs; rejected.",
+    "Trial02/03 dense receiver tests found first-material-interval overrun; replaced by trial04 Y35.7 cap.",
+    "Trial03 motion with front cosmetics installed collided: therefore removing both front pieces is mandatory.",
+    "Original nominal .5mm path missed small core/left-arm contacts; trial05 continuous local sweep plus .1mm clearance removes9.984047mm3 hidden material.",
+    "Trial05 raw STL carried16 zero-area/zero-volume residual facets; archived explicitly, only already-watertight main component exported as unique printable rear."
+  ],
+  "pending": [
+    "Independent current-source full-body/static/service rebind and true backview appearance approval.",
+    "Printer/resin specification, shrinkage and clearance coupon, build orientation/support removal and post-cure.",
+    "Actual nut/screw dimensions, socket/tool handle space, torque/preload and repeated assembly wear.",
+    "Receiver attachment and integral pin root strength, creep/impact/pull validation; no arbitrary force rating.",
+    "Final aggregate mass and whole-product stability with all unique printed parts and hardware."
+  ]
+}

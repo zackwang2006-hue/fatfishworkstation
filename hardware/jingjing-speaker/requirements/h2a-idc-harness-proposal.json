@@ -1,0 +1,344 @@
+{
+  "schema": "jingjing.external-harness-proposal.v1",
+  "date": "2026-12-05",
+  "status": "design-candidate-not-fit-or-signal-validated",
+  "scope": {
+    "changes": [
+      "external female socket selection",
+      "external cable length override",
+      "mating clearance envelopes"
+    ],
+    "unchanged": [
+      "C9144 J2/J101",
+      "20 pin mapping",
+      "GPIO",
+      "frozen electrical JSON",
+      "native EDA"
+    ]
+  },
+  "assembly": {
+    "ref": "WH1",
+    "qty": 1,
+    "assembly_code": null,
+    "custom_assembly_required": true,
+    "ends": [
+      {
+        "end": "main",
+        "mates_to": "J2"
+      },
+      {
+        "end": "audio",
+        "mates_to": "J101"
+      }
+    ],
+    "female": {
+      "brand": "OMRON",
+      "mpn_purchased": "XG4M-2030-T",
+      "code": "C2803444",
+      "qty": 2,
+      "installed_socket": "XG4M-2030",
+      "mandatory_open_end_cover": true,
+      "optional_strain_relief": "XG4T-2004",
+      "install_optional_strain_relief": false,
+      "product_url": "https://www.lcsc.com/product-detail/C2803444.html",
+      "manufacturer_pdf": "sources/h1-idc-mate/C2803444.pdf",
+      "evidence_pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "dimensions_mm": {
+        "length": 30.0,
+        "contact_span": 22.86,
+        "contact_pitch": 2.54,
+        "row_pitch": 2.54,
+        "body_width": 6.1,
+        "guide_key_width": 3.8,
+        "assembled_depth_without_optional_relief": 10.6,
+        "assembled_depth_with_relief": 16.1
+      },
+      "missing_manufacturer_dimensions": [
+        "cross-brand mating insertion depth",
+        "complete unannotated tolerances",
+        "guide projection thickness"
+      ],
+      "nominal_compatibility": {
+        "male": "BOOMELE C9144",
+        "male_pin_square_mm": 0.64,
+        "male_aperture_min_mm": [
+          30.62,
+          6.4
+        ],
+        "male_keyslot_min_mm": 4.3,
+        "nominal_total_clearances_mm": [
+          0.62,
+          0.3,
+          0.5
+        ],
+        "status": "geometric-inference-not-certified-cross-brand-mating"
+      },
+      "rated_A": 1,
+      "insertion_durability_cycles": 50
+    },
+    "cable": {
+      "conductor_count": 20,
+      "wire_awg": 28,
+      "conductor_pitch_mm": 1.27,
+      "style": "UL2651 stranded flat ribbon or validated equivalent",
+      "conductor_construction_candidate": "7/0.127 mm tinned copper",
+      "selected_raw_cable_code": null,
+      "selected_raw_cable_mpn": null,
+      "candidate_length_mm": 200,
+      "length_definition": "centre of one IDC termination to centre of the other, along cable; establish in fabrication drawing",
+      "length_frozen": false,
+      "old_length_mm": 50,
+      "old_length_status": "disproven by current board pose; preserve frozen source note as superseded evidence",
+      "manufacturer_min_bend_radius_mm": null,
+      "bend_radius_status": "unknown; no R5/R6 guarantee",
+      "engineering_swept_cross_section_mm": [
+        27,
+        1.2
+      ],
+      "width_reference": {
+        "mpn": "3M 3365/20",
+        "width_nominal_mm": 25.4,
+        "width_tolerance_mm": 0.381,
+        "thickness_nominal_mm": 0.89,
+        "thickness_tolerance_mm": 0.0762,
+        "not_substitute_guarantee": true
+      }
+    },
+    "pin_map": {
+      "1": "1",
+      "2": "2",
+      "3": "3",
+      "4": "4",
+      "5": "5",
+      "6": "6",
+      "7": "7",
+      "8": "8",
+      "9": "9",
+      "10": "10",
+      "11": "11",
+      "12": "12",
+      "13": "13",
+      "14": "14",
+      "15": "15",
+      "16": "16",
+      "17": "17",
+      "18": "18",
+      "19": "19",
+      "20": "20"
+    },
+    "pin1_mark": "red cable edge at terminal 1, triangle and key shown in mating-face assembly drawing",
+    "required_acceptance": [
+      "all 20 one-to-one continuity",
+      "no adjacent shorts",
+      "key and pin1 orientation",
+      "proper open-end cover fully compressed",
+      "cross-brand insertion/retention check",
+      "separate soft cable restraint without connector strain relief"
+    ]
+  },
+  "stock_snapshot": {
+    "observed_date": "2026-12-05",
+    "requested_qty": 2,
+    "url": "https://www.lcsc.com/product-image/C2803444.html?whichImg=sch",
+    "direct_page_observed_quantity": 100,
+    "minimum": 1,
+    "packaging": "100 per full tray; minimum 1",
+    "price_usd_1plus": 0.975,
+    "old_search_index_quantities": [
+      0,
+      6,
+      70
+    ],
+    "status": "visible snapshot, not reserved stock or delivery promise",
+    "purchase_made": false
+  },
+  "mating_envelope": {
+    "units": "mm",
+    "policy": "reserve full 12 mm outside header mouth without subtracting unknown insertion overlap",
+    "engineering_size_length_axial_normal": [
+      31,
+      12,
+      10
+    ],
+    "not_manufacturer_part_dimensions": true,
+    "main": {
+      "header_native_origin_uv": [
+        39,
+        25
+      ],
+      "side": "A",
+      "rotation_deg": 0,
+      "opening_direction_local": [
+        0,
+        -1,
+        0
+      ],
+      "mother_bbox_uvw_minmax": [
+        [
+          23.5,
+          0.677,
+          0
+        ],
+        [
+          54.5,
+          12.677,
+          10
+        ]
+      ],
+      "bottom_right_boss_nominal_radius": 3.25,
+      "nominal_horizontal_clearance_to_boss": 2.25,
+      "old_clearance_for_oversized_dummy": 0.74
+    },
+    "audio": {
+      "board_world_origin": [
+        -30,
+        -9.5,
+        122
+      ],
+      "header_native_origin_uv": [
+        30,
+        9.477
+      ],
+      "side": "A",
+      "rotation_deg": 180,
+      "opening_direction_local": [
+        0,
+        1,
+        0
+      ],
+      "mother_bbox_uvw_minmax": [
+        [
+          14.5,
+          21.8,
+          0
+        ],
+        [
+          45.5,
+          33.8,
+          10
+        ]
+      ],
+      "world_Ymax_with_header_tolerance_allowance": 24.45,
+      "world_Zmax": 132
+    }
+  },
+  "routing": {
+    "main_proxy_exit_world_mm": [
+      6.5,
+      20.07,
+      25.93
+    ],
+    "audio_proxy_exit_world_mm": [
+      0,
+      24.3,
+      127
+    ],
+    "proxy_straight_distance_mm": 101.367,
+    "proxy_is_measured_termination_centre": false,
+    "models_route_estimate_mm": [
+      140,
+      150
+    ],
+    "models_route_plus_service_estimate_mm": [
+      170,
+      180
+    ],
+    "candidate_length_mm": 200,
+    "verified_collision_free": false,
+    "ribbon_exit_axes": "width along local u; cable can leave open-end cap along plus/minus local w, not along mating axis v",
+    "audio_exit_preference": "minus w/down",
+    "main_exit_preference": "pending full components/holder routing",
+    "narrow_corridor_warning": "25.4 mm flat ribbon does not fit an 8-12 mm corridor without explicit edge-on/twist geometry",
+    "RF_region_must_avoid": {
+      "main_local_bbox": [
+        [
+          8.5,
+          34,
+          -15
+        ],
+        [
+          56.5,
+          70,
+          15
+        ]
+      ]
+    }
+  },
+  "electrical_estimate": {
+    "not_measured": true,
+    "i2c": {
+      "pullups": [
+        "R40",
+        "R41"
+      ],
+      "ohms": 2200,
+      "tolerance_percent": 1,
+      "total_C_budget_pF": 120,
+      "allocation_pF": {
+        "cable": 20,
+        "devices": 45,
+        "pcb": 45,
+        "connectors_margin": 10
+      },
+      "allocation_not_part_maximums": true,
+      "rise_time_formula": "0.8473*Rmax*Cb",
+      "estimated_rise_ns": 225.92,
+      "fast_mode_limit_ns": 300,
+      "Cmax_for_Rmax_pF": 159.35,
+      "first_firmware_speed_hz": 100000,
+      "400k_release": "measure rise time, low level and full-bus communication before enabling"
+    },
+    "i2s": {
+      "source_series_ohms": 51,
+      "main_refs": [
+        "R26",
+        "R27",
+        "R28",
+        "R29",
+        "R30",
+        "R31"
+      ],
+      "audio_adc_source_ref": "R104",
+      "mclk_hz": 4096000,
+      "adc_bclk_hz": 1024000,
+      "dac_bclk_hz": 512000,
+      "reference_cable_200mm_delay_ns": 0.972,
+      "estimated_51R_120pF_rise_10_90_ns": 13.464,
+      "warning": "not source impedance matching or timing proof; edge rate, reflection, load/stubs and crosstalk require remote waveform checks"
+    },
+    "reference_only_3m3365": {
+      "capacitance_unbalanced_GSG_pF_per_m": 47.5,
+      "delay_unbalanced_ns_per_m": 4.86,
+      "source": "https://multimedia.3m.com/mws/media/22052O/3m-round-conductor-flat-cable-050in-3365-series-ts0080.pdf",
+      "not_guaranteed_for_UL2651_generic_or_SDA_SCL_adjacency": true
+    }
+  },
+  "alternative_not_approved": {
+    "code": "C7496759",
+    "mpn": "CL2542320200BC10E",
+    "url": "https://www.lcsc.com/product-detail/C7496759.html",
+    "pdf": "sources/h1-idc-mate/C7496759-assembly.pdf",
+    "length_mm": 200,
+    "length_tolerance_mm": 10,
+    "length_excludes_plugs": true,
+    "why_not_drop_in": [
+      "three piece with reverse-fold strain cover",
+      "connector not selected Omron",
+      "complete mating body not dimensioned in cable drawing"
+    ]
+  },
+  "open_gates": [
+    "27x1.2 mm ribbon swept route and service insertion path",
+    "actual cable material and manufacturer bend limit or controlled fixture validation",
+    "cross-brand insertion depth, tolerance and retention",
+    "termination drawing, pin1 and line length definition",
+    "supplier stock and custom assembly availability at ordering",
+    "I2C/I2S far-end measurements and RF concurrent-noise test"
+  ],
+  "evidence_manifest": "sources/h1-idc-mate/download-manifest.json"
+}

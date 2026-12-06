@@ -1,0 +1,190 @@
+{
+  "purchase_candidates": [
+    {
+      "name": "comb screw",
+      "mpn": "SSCF-M3-30-A2",
+      "quantity_per_fixture": 2,
+      "source": {
+        "path": "verification/h13/fixtures/sources/Accu-SSCF-M3-30-A2.pdf",
+        "url": "https://www.accu.co.uk/api/product-datasheet?id=642041",
+        "sha256": "0f460dfb936c61603b40f090f1910021696db06757c9e745ffa75a7e50f36753",
+        "bytes": 460579,
+        "fetched_utc": "2026-12-06T19:23:52.248779+00:00",
+        "primary_vendor": true
+      },
+      "thread": "M3x0.5 RH, fully threaded, DIN912/ISO4762",
+      "length_nominal": 30,
+      "length_incoming_acceptance_mm": [
+        29.7,
+        30.3
+      ],
+      "length_acceptance_is_engineering_allocation": true,
+      "head_diameter_max": 5.5,
+      "head_height_max": 3,
+      "drive_AF": 2.5,
+      "drive_depth": 1.3,
+      "quantity_six_fixtures": 12,
+      "incoming_actual_measurements": null,
+      "lot_certificate_and_stock_status": "PENDING_NO_ORDER",
+      "official_head_height_range_mm": [
+        2.86,
+        3.0
+      ],
+      "official_head_diameter_range_mm": [
+        5.32,
+        5.5
+      ],
+      "thread_gauging": "M3x0.5 RH mating thread GO/NO-GO class and certificate to be agreed; no CAD-cylinder proof of thread quality."
+    },
+    {
+      "name": "retainer screw",
+      "mpn": "SSCF-M3-10-A2",
+      "quantity_per_fixture": 4,
+      "source": {
+        "path": "verification/h13/fixtures/sources/Accu-SSCF-M3-10-A2.pdf",
+        "url": "https://www.accu.co.uk/api/product-datasheet?id=3819",
+        "sha256": "f741f80fb747f926f1a21c986cc7a73f32973d4d2ee8ce50c82226c86529435c",
+        "bytes": 487089,
+        "fetched_utc": "2026-12-06T19:23:54.063258+00:00",
+        "primary_vendor": true
+      },
+      "thread": "M3x0.5 RH, fully threaded, DIN912/ISO4762",
+      "length_nominal": 10,
+      "length_incoming_acceptance_mm": [
+        9.8,
+        10.2
+      ],
+      "length_acceptance_is_engineering_allocation": true,
+      "head_diameter_max": 5.5,
+      "head_height_max": 3,
+      "drive_AF": 2.5,
+      "drive_depth": 1.3,
+      "quantity_six_fixtures": 24,
+      "incoming_actual_measurements": null,
+      "lot_certificate_and_stock_status": "PENDING_NO_ORDER",
+      "official_head_height_range_mm": [
+        2.86,
+        3.0
+      ],
+      "official_head_diameter_range_mm": [
+        5.32,
+        5.5
+      ],
+      "thread_gauging": "M3x0.5 RH mating thread GO/NO-GO class and certificate to be agreed; no CAD-cylinder proof of thread quality."
+    },
+    {
+      "name": "hex nut",
+      "mpn": "HPN-M3-A2",
+      "quantity_per_fixture": 6,
+      "source": {
+        "path": "verification/h13/fixtures/sources/Accu-HPN-M3-A2.pdf",
+        "url": "https://www.accu.co.uk/api/product-datasheet?id=7888",
+        "sha256": "a70a88c2c026bdbe793f6f65b41f0bae45516e34790374d5ad012d18b2025e69",
+        "bytes": 404930,
+        "fetched_utc": "2026-12-06T19:23:55.872426+00:00",
+        "primary_vendor": true
+      },
+      "thread": "M3x0.5 RH, DIN934",
+      "AF_mm": [
+        5.32,
+        5.5
+      ],
+      "height_mm": [
+        2.15,
+        2.4
+      ],
+      "locations": "2 captive under long comb screws +4 external under retaining plate",
+      "effective_flank_engagement_mm": null,
+      "quantity_six_fixtures": 36,
+      "incoming_actual_measurements": null,
+      "lot_certificate_and_stock_status": "PENDING_NO_ORDER"
+    },
+    {
+      "name": "flat washer",
+      "mpn": "HPW-M3-A2",
+      "quantity_per_fixture": 10,
+      "source": {
+        "path": "verification/h13/fixtures/sources/Accu-HPW-M3-A2.pdf",
+        "url": "https://www.accu.co.uk/api/product-datasheet?id=72482",
+        "sha256": "704a918d666fdfe05de576987a846f86ec7ebe57534df2c6a3c0e31bacc0f0ff",
+        "bytes": 390193,
+        "fetched_utc": "2026-12-06T19:23:57.899877+00:00",
+        "primary_vendor": true
+      },
+      "standard": "DIN125",
+      "ID_mm": [
+        3.2,
+        3.38
+      ],
+      "OD_max_mm": 7,
+      "thickness_mm": [
+        0.45,
+        0.55
+      ],
+      "CAD_nominal_thickness_mm": 0.5,
+      "quantity_six_fixtures": 60,
+      "incoming_actual_measurements": null,
+      "lot_certificate_and_stock_status": "PENDING_NO_ORDER"
+    }
+  ],
+  "availability": "Official vendor dimension/SKU references only; live product pages contain contradictory stock templates. No current availability or supplier quote claimed. Equivalent substitution requires the same thread/size bounds, not merely M3 label.",
+  "new_custom_parts": [
+    "lower nest derived from H11",
+    "raised upper comb derived from H11",
+    "bottom retaining plate with four feet",
+    "2 shoulder locators per orientation"
+  ],
+  "machine_mount_fasteners": null,
+  "torque_or_preload_N": null,
+  "tools": [
+    {
+      "mpn": "05027103001",
+      "manufacturer": "Wera",
+      "catalog": "950 PKL BM HexPlus 2.5, long arm112/short18, overall third dimension3",
+      "actual_HexPlus_cross_section": null,
+      "actual_socket_usable_depth": null,
+      "restriction": "Long end is ball-ended. AF2.48 probe is a geometry test artifact, not this purchased tool. Full seating and safe final-torque tool selection need supplier/first-article confirmation.",
+      "source": "verification/h13/fixtures/sources/Wera-05027103001.pdf"
+    },
+    {
+      "mpn": "05028230001",
+      "manufacturer": "Wera",
+      "catalog": "395 AF5.5 nutdriver, shaft8.1x125, handle33x98",
+      "actual_socket_depth": null,
+      "source": "verification/h13/fixtures/sources/Wera-05028230001.pdf"
+    }
+  ],
+  "custom_parts": [
+    {
+      "item": "lower_nest",
+      "quantity_six_fixtures": 6,
+      "status": "CUSTOM_DRAWING_NOT_CATALOG_SKU"
+    },
+    {
+      "item": "upper_comb",
+      "quantity_six_fixtures": 6,
+      "status": "CUSTOM_DRAWING_NOT_CATALOG_SKU"
+    },
+    {
+      "item": "retaining_plate_with_integral_feet",
+      "quantity_six_fixtures": 6,
+      "status": "CUSTOM_DRAWING_NOT_CATALOG_SKU"
+    },
+    {
+      "item": "round_locator",
+      "quantity_six_fixtures": 6,
+      "status": "CUSTOM_DRAWING_NOT_CATALOG_SKU"
+    },
+    {
+      "item": "relieved_keyed_locator",
+      "quantity_six_fixtures": 6,
+      "status": "CUSTOM_DRAWING_NOT_CATALOG_SKU"
+    },
+    {
+      "item": "measured_selected_shim",
+      "quantity_six_fixtures": 12,
+      "status": "CUSTOM_DRAWING_NOT_CATALOG_SKU"
+    }
+  ],
+  "incoming_acceptance_note": "Catalog limits and engineering acceptance ranges are separate. No purchase, stock, machining or test approval."
+}

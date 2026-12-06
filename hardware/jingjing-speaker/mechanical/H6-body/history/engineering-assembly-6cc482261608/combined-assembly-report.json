@@ -1,0 +1,43 @@
+{
+  "status": "COMBINED_NATIVE_SOLID_ASSEMBLY_WITH_EXPLICIT_ENVELOPES",
+  "parts": 307,
+  "STEP_reread_solids": 307,
+  "sources": [
+    {
+      "report": "internals-report.json",
+      "sha256": "1a5d7052b24f7896d8d4146896a0d339bcae83fdceaef4a871e753be26e59dc0"
+    },
+    {
+      "report": "harness-report.json",
+      "sha256": "777b3f86f5809d52eb19afa4cf2ca949d61a50aa13cf7138b9cf0ee9bca41733"
+    },
+    {
+      "report": "support/cad-report.json",
+      "sha256": "7eb8bb5116e6f0f0e73e17c4761f74efef6d52ac3886bfee198ab112ca481d52"
+    },
+    {
+      "report": "cover-hardware-report.json",
+      "sha256": "14a0226622cb0edfe10fbf666fda3e45400f0899b5846b23b48e4f947a454b83"
+    },
+    {
+      "report": "torso-hardware-report.json",
+      "sha256": "ae7bef58ef7f78d454a6eb239aa915c8d82fb25558a6a040c97a72fce3b28a8f"
+    },
+    {
+      "report": "neck-hardware-report.json",
+      "sha256": "7da9ea833593f40b099c91e9bbbb09c52386cf1800b4a0b32c38cd5498c3aefa"
+    }
+  ],
+  "excluded_integrated_features": [
+    "H5_MicLeft_MIC_front_cradle",
+    "H5_MicRight_MIC_front_cradle"
+  ],
+  "file": "H6_engineering_assembly.step",
+  "sha256": "6cc482261608c57a375a2b3afd83f3fc25ee5739af6e5f61528e4c9e697b9f6d",
+  "limits": [
+    "Character and freeform curved cover are inBlender/GLB andSTL, not approximated as a bounding box in thisSTEP.",
+    "Front microphone cradles are fused into the closed torso STL and omitted here as separate physical parts.",
+    "ENV/REF/MATED/FFC objects are declared space allocations. Do not sum their volumes as actual electronic mass.",
+    "See independent review for contact exceptions, fit scope, physical tests and manufacturing gaps."
+  ]
+}

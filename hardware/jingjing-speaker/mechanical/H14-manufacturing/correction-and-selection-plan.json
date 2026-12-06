@@ -1,0 +1,49 @@
+{
+  "status": "EXECUTABLE_FIRST_ARTICLE_PLAN_NO_CAD_CHANGE_NO_PROCESS_APPROVAL",
+  "units": "mm",
+  "normal_selection_allowed_scope": "Select measured parts within the proposed drawing limits and actual accepted vendor contracts. Preserve all nominal H13 geometry and source evidence. Proposed tolerances still require supplier acceptance.",
+  "steps": [
+    {
+      "id": "S01_LOCATOR_AXIAL",
+      "measure": ["Pocket depth from A at each station", "Flange thickness and Ap-to-tip length", "Keeper local closure elevation e relative A after the four retainer screws are seated", "Actual pin axial travel"],
+      "calculation": "float=depth-flange-e",
+      "pass_data": "Measured travel0.06..0.14, both positive axial stops, no binding across full guiding length; dimensions remain within accepted individual ranges. Measurement uncertainty must be included in acceptance guardband.",
+      "allowed_correction_candidate": "Try another measured pin/keeper pairing. Supplier-approved controlled lapping of flange may only remain1.98..2.02 thick with the proposed face geometry and22.33..22.37 Ap-to-tip rechecked; remeasure assembled travel. Pocket finishing may only remain2.08..2.12 deep and4.18..4.22 diameter. No automatic lapping authorization is implied.",
+      "stop_condition": "No legal pair reaches target, a stop/bearing face is damaged, or adjustment requires a nominal geometry change: quarantine fixture and issue derived design/process revision. Never overtorque to bend keeper."
+    },
+    {
+      "id": "S02_PAIRED_PATTERN",
+      "measure": ["Actual two PCB hole diameters/forms and centers with specified PCB datum", "Actual guide pitch/transverse error", "Both tips at lower and upper stops including their permitted radial bias and key free angle", "Actual side-stop and PCB seating clearance"],
+      "pass_data": "With actual keyed orientation, panel settles onto every lower contact without forcing and both pins fully engage at the required insertion depth; toolpath alignment remains within a separately approved machine tolerance. A paired functional gauge must reproduce the measured two-hole geometry, not two unrelated single-hole GO tests.",
+      "allowed_correction_candidate": "Reassign measured round/relief pin pairs of the same accepted dimensions to a serialized fixture/panel lot; record orientation and measured hole pattern. No claim of interchangeability between lots.",
+      "stop_condition": "Any force-fit, insufficient engagement, side-stop blockage or alignment outside approved machine contract: quarantine. Do not enlarge PCB NPTH, hand-ream guide, grind relief tip outside1.38..1.42, bend pins or use adhesive to force alignment.",
+      "next_revision_if_no_pair": "Obtain explicit NPTH pattern contract, then engineer revised guide/pin or datum arrangement and rerun actual fit/toolpath/board-holding checks. Current clipped-circle relief cannot be treated as0.30mm."
+    },
+    {
+      "id": "S03_SHIM_CONTACT_MAP",
+      "measure": ["Both-side PCB thickness at each intended contact patch", "Lower contact height relative A", "Upper contact height at measured reference shim0.5", "Each selected shim final thickness after burr removal"],
+      "zero_nominal_compression_formula": "required_shim=0.5+z_lower+actual_board_thickness-z_upper_at_reference_shim",
+      "preload_note": "This is only zero geometric compression. Desired clamping compression/force and allowable Mic strain remain null until experiment.",
+      "candidate_selection_inventory_mm": {"Main_Audio": [0.30,0.70], "Mic": [0.36,0.64]},
+      "inventory_status": "Engineering reserve range to cover the stated +/-0.02 independent contact-height sensitivity. Not an instruction to install out-of-H13-range shims without new stack/access review; no thickness increment or tolerance falsely assumed available.",
+      "currently_geometry_reviewed_range_mm": {"Main_Audio": [0.34,0.66], "Mic": [0.40,0.60]},
+      "pass_data": "Measured selection within original range, actual same-stack tool/bolt engagement and contact map accepted, plus physical preload/strain qualification. Nominal stack alone is insufficient.",
+      "stop_condition": "Required shim outside original range or unqualified compression: stop, use documented machining correction of contact map within separately approved geometry limits or issue extended-shim/tool-stack revision. Do not reuse old sweep for.30/.70."
+    },
+    {
+      "id": "S04_FASTENERS_AND_TOOLS",
+      "measure": ["Each actual underhead length, washer thickness, head height and socket depth", "Nut real height/chamfer/full-thread interval and captured orientation", "Screw complete-thread interval excluding tip runout", "Purchased HexPlus/ball end and nutdriver socket depth in the same correlated stack"],
+      "pass_data": "Catalog/incoming ranges satisfied; retained nut cannot spin/escape, actual usable thread interval meets a load-qualified requirement, tip does not bottom on keeper or machine, real tool seats and can apply approved torque without slipping. Required torque/engagement not yet specified by load validation.",
+      "stop_condition": "H14 head top10.13..10.73 lies partly outside priorH13 envelope10.29..10.71; no automatic whole-tolerance access inheritance. No AF2.48 probe substitution for actualAF2.5 tool."
+    }
+  ],
+  "supplier_questionnaire": [
+    {"item":"PCB NPTH finished diameter and hole form at2.0 nominal", "answer":null, "need":"Explicit ordinary FR4 NPTH limits, not PTH/HDI-only wording."},
+    {"item":"Two tooling-hole pattern position and datum/correlation", "answer":null, "need":"Relative pitch/transverse position, hole axes/board thickness, actual lot inspection."},
+    {"item":"Machining capability for guide, pocket, key, closure and paired datums", "answer":null, "need":"Accept or redline every proposed tolerance, inspection temperature/method and uncertainty."},
+    {"item":"Monolithic ESD blank thicker than24.5mm plus allowance", "answer":null, "need":"Specific stock/grade/lamination/ESD and machining certificate."},
+    {"item":"M3 full-thread/chamfer/fit class and actual tool profile/socket depth", "answer":null, "need":"Lot-specific or manufacturer drawing; no idealized CAD substitution."},
+    {"item":"Machine pattern, spindle/cutter/runout/extraction and clamp preload", "answer":null, "need":"Actual machine and qualified first-article process, unpowered Main RF exception."}
+  ],
+  "no_supplier_contact_or_order": true
+}

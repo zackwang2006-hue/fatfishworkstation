@@ -1,0 +1,29 @@
+{
+  "batch": "H4-slim-20261206",
+  "status": "INCREMENTAL_ENGINEERING_REVIEW_CANDIDATE",
+  "preserved_failures": [
+    {"id":"H4-CUP-P0", "failure":"Original tapered driver cup had only0.5mm radial wall at mouth (20.8outer minus20.3inner).", "correction":"Delete taper; stopR22 cup atY8.5 with20.5driver recess,minimum1.5wall; add0.4radial sleeve. Speaker front stillY11. Real driver frame and gasket specification unverified."},
+    {"id":"H4-CARRIER-P0", "failure":"First carrier and removable cradle intersected211.7213689mm3 at lower cover posts.", "correction":"Cradle hasR3.3 through-clearances around fixedR3posts; exact-volume recheck zero."},
+    {"id":"H4-MIC-BOOT-P0", "failure":"Nominal1.1mm sensor top ignored0.15mm solder allocation; two boots overlapped sensor envelopes0.602718mm3 each.", "correction":"Boot base now1.25, external port unchanged,duct5.25mm; regenerated zero intersection."},
+    {"id":"H4-AUDIO-RF-P0", "failure":"Steel Audio mounting hardware extended belowPCB and could intrude into antenna reserve.", "correction":"Four Audio screws and nuts changed to nonmetallic allocations. Geometry preserved; actual nylon head/thread/strength still pending."},
+    {"id":"H4-SW4-P0", "failure":"OldSW4 native(40,17) collided with9 source Body triangles and lower access crossed a leg.", "correction":"Native switch moved to(37.3,2.6),R32/R33 andC15 revised after actual collision audit; same netlist. Final native readback completed."},
+    {"id":"H4-MIC-VISIBLE-P0", "failure":"Whole-character side render showed a grey microphone clip outside the shoulder despite earlier component-only bounds screens.", "correction":"Move the complete boards/clips into continuous chest fabric; source-surface placement revised, native2D unchanged. New healthy-skin front/side previews show no protruding clip. Actual microphone spacing33.81mm is below earlier40-65mm guidance and needs acoustic review."},
+    {"id":"H4-MIC-CLIP-P0", "failure":"First added front lips formed two disconnected solids because lateral clearance left0.3mm gaps to the walls. Generator stopped on3solids assertion before export.", "correction":"Extend lip roots0.1mm into side walls without enlarging clip bounds; regenerate one valid solid and rerun mating-box interference."},
+    {"id":"H4-MIC-AABB-P0", "failure":"When Mic world transforms entered the ECAD interface, the Main/Audio generator briefly added duplicate rotated Mic AABBs and false body/PCB overlaps.", "correction":"That generator now owns only Main/Audio. Mic PCB and components have one owner in rigid-transform harness CAD. Old outputs retained underhistory/rotated-mic-aabb-generator-guard."},
+    {"id":"H4-BEZEL-SERVICE-P0", "failure":"Keeping the inner curved border permanently fixed blocked the cradle and Main lower connectors during rearward removal; local carrier-only path had been insufficient.", "correction":"Border is a separately removable compression bezel retained by the four cover screws. Real carrier clearance and screw-seat clearance revised; independent removal sequence requires current report, not a wording-only exemption."}
+  ],
+  "main_screw_source": {
+    "url":"https://www.accu.co.uk/slotted-pan-head-screws/497015-SFP-M2-5-8-V2-N",
+    "part":"SFP-M2.5-8-V2-N",
+    "dimensions_mm":{"thread":2.5,"under_head_length":8,"head_diameter":4.5,"head_height_max":1.6,"slot_width":0.7,"slot_depth":0.8},
+    "limits":"Manufacturer lists not fully threaded. No stock/order claim. Dimensional reference does not prove thread engagement or nylon strength. Offset slotted tool candidate still needs hand/tool test."
+  },
+  "pending": [
+    "PCB routing, final ERC/DRC and fabrication package remain a later gated batch.",
+    "Character animation skin is not yet a fully closed manufactured shell; final print partitions and real wall integrity remain unresolved.",
+    "Mic clips have lower stops and four retaining lips; their elastic assembly and attachment to finished body remain unqualified. Mic/speaker wire envelopes need complete routing.",
+    "Actual speaker rim and terminals, T/S, acoustic sealing and sound response remain unmeasured.",
+    "USB plug SKU/tolerances, mute control access, FFC insertion depth/current/bend and manual service require verification.",
+    "Thermal, RF, audio, latency, power and physical standing/friction/strength tests have not been performed."
+  ]
+}

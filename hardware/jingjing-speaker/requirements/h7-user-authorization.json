@@ -1,0 +1,22 @@
+{
+  "client_date": "2026-12-06",
+  "user_request_verbatim": "尾巴这样可以了，按照下一批方案继续推进，完善打印公差和试片文件，复核 PCB 功率与信号回流，注意兼顾外观。完成后汇报验收结果和下一步计划。",
+  "appearance_acceptance": {
+    "scope": "H6T tail enlargement shown in the preceding response",
+    "part": "P04",
+    "source": "mechanical/H6T-tail/output/H6T_P04_tail_enlarged_R4.stl",
+    "sha256": "f4593dfa64da7642cf94018b377c9024fcd2ecc273470383999d1e817eea25f7",
+    "does_not_imply": "Acceptance of all other appearance, physical printability, strength, thermal/acoustic performance or factory process. Historical records remain unchanged."
+  },
+  "authorized_work": [
+    "Create process-specific tolerance definitions, printable calibration coupons and blank measurement records using current interfaces.",
+    "Review actual source-to-load PCB power branches and critical signal return paths.",
+    "Preserve appearance; prefer hidden mating-face improvements and recheck affected geometry when changed.",
+    "Report executed acceptance results, remaining gaps and the next execution plan."
+  ],
+  "execution_constraints": [
+    "Background-only; no application windows, installers, foreground focus or native UI regressions.",
+    "Retain H6, H6T, H1E, prior archives, failed evidence, original 34 criteria and 8 MAN identifiers.",
+    "Engineering-file deliverable; no purchase, external message, print order or physical result is implied."
+  ]
+}

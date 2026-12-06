@@ -1,0 +1,120 @@
+{
+  "revision": "H13-batch-acceptance-01",
+  "client_date": "2026-12-07",
+  "status": "COMPLETE_WITH_OPEN_PRODUCT_ISSUES",
+  "engineering_file_batch_complete": true,
+  "original36_fixture_geometry_closed": true,
+  "physical_tests_performed": false,
+  "manufacturing_release": false,
+  "criteria": [
+    {
+      "id": "H13-FIXTURE-01",
+      "status": "PASS_ORIGINAL36_GEOMETRY_REPAIR_ONLY",
+      "details": "Old36 reproduced, same36 closed in six saved new fixtures; independent870 interface checks. Captured custom shoulder pins, antirotation and paired standard M3 hardware defined. Physical qualification remains pending."
+    },
+    {
+      "id": "H13-TOOL-01",
+      "status": "BOUNDED_NOMINAL_REVIEW_WITH_RAW_FAILURE_PRESERVED",
+      "details": "Original198/234 multistate circular-tool representation checks retained. Separate36 nominal/36 correlated-stack/12 captured-nut witnesses pass. AF2.5 boundary has no nominal manufacturing margin; actual HexPlus/socket depth/torque not qualified."
+    },
+    {
+      "id": "H13-FW-01",
+      "status": "PASS_ACTUAL_ESP32_BUILD_AND_HOST_C",
+      "details": "Real AFE fetch calls C framer.1976 stable inputs,29 artifact/source checks,3 host programs182592 assertions. Diagnostic device allocation1..16000 samples, not60s device recording; no hardware execution or network sink."
+    },
+    {
+      "id": "H13-AUTH-01",
+      "status": "PASS24_REAL_LOOPBACK_MTLS_TESTS_ONLY",
+      "details": "Real test PKI and TLS, C-generated2237-sample exact interop, revocation/rotation/context binding. Delayed session adoption bug reproduced then fixed with distinct replacement connection. Two cumulative inner connections is a test limitation, not production renewal."
+    },
+    {
+      "id": "H13-LOOK-01",
+      "status": "PASS13_FROZEN_APPEARANCE_REFERENCES",
+      "details": "Character/tail/PCB/current engineering assembly unchanged; only separate jig CAD and firmware/test artifacts added."
+    },
+    {
+      "id": "H13-HISTORY-01",
+      "status": "FINAL_ARCHIVE_GATE_RECORDED_SEPARATELY",
+      "details": "3234 old hardware inputs,34 original/8MAN IDs and failures retained; final memberCRC/SHA/preservation in package-validation."
+    }
+  ],
+  "source_bindings": [
+    {
+      "path": "verification/h13/fixtures/delivery-manifest.json",
+      "sha256": "e85d5da113b8f2ba5ce3789a770a54304c432d4f8d0976d47448ebccc0bc60fd",
+      "bytes": 223276
+    },
+    {
+      "path": "verification/h13/fixture-independent/independent-review-manifest.json",
+      "sha256": "70cbe148aacd89594c6daf25afc524452a2c3b0cec73ec7d73904cabcdab6484",
+      "bytes": 68917
+    },
+    {
+      "path": "verification/h13/firmware/delivery-manifest.json",
+      "sha256": "6fcf801e5312cf2afa1acdf3553dc6b55f5f5231f20958b59c852b8a8ae11896",
+      "bytes": 49519
+    },
+    {
+      "path": "verification/h13/auth/delivery-manifest.json",
+      "sha256": "d95b813f623d1e49b290fab1ae5e04ae3434f015cfd71cbd23b52e4e86dda220",
+      "bytes": 34845
+    },
+    {
+      "path": "requirements/h13-current-delivery-index.json",
+      "sha256": "8047a3cb52d5f337a0e3a43e83fd4466dd094fa7bcee93a60c1d507618cf5ac4",
+      "bytes": 10058
+    }
+  ],
+  "original_34_ids_preserved": [
+    "H0-TOOL-01",
+    "H0-SRC-01",
+    "H0-PART-01",
+    "H0-MECH-01",
+    "H0-IF-01",
+    "H1-SCH-01",
+    "H1-PIN-01",
+    "H1-PWR-01",
+    "H1-AUD-01",
+    "H1-ERC-01",
+    "H2-LAY-01",
+    "H2-DRC-01",
+    "H2-MECH-01",
+    "H3-ENG-01",
+    "H3-LIC-01",
+    "H3-MESH-01",
+    "H3-VIS-01",
+    "HW-DES-01",
+    "HW-DES-02",
+    "HW-DES-03",
+    "HW-DES-04",
+    "HW-DES-05",
+    "HW-DES-06",
+    "H4-PKG-01",
+    "H4-JLC-01",
+    "F1-FW-01",
+    "F1-NET-01",
+    "HW-PWR-01",
+    "HW-THM-01",
+    "HW-AUD-01",
+    "HW-WAKE-01",
+    "HW-LAT-01",
+    "HW-MECH-01",
+    "HW-SYS-01"
+  ],
+  "original_manual_ids_preserved": [
+    "MAN-AI-03",
+    "MAN-AI-06",
+    "MAN-AI-07",
+    "MAN-AI-09",
+    "MAN-OPS-01",
+    "MAN-OPS-02",
+    "MAN-OPS-05",
+    "MAN-VIS-04"
+  ],
+  "open_items": [
+    "Actual standard threads/tool profiles/socket depth, custom machining tolerances/material/retention force/preload/PCB strain/dust/machine acceptance.",
+    "Main transient RF tool-space exception remains powered-off process candidate only.",
+    "Real ESP32 Wi-Fi/TLS sink, trusted production pairing/storage/voice-scoped authorization and repeated certificate/connection lifecycle.",
+    "C22 thin tip and material-specific printing process still unqualified; no physical power/temperature/voice/acoustic/stability measurements."
+  ]
+}

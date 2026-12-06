@@ -1,0 +1,157 @@
+{
+  "id": "P04",
+  "source": {
+    "path_from_project_root": "mechanical/H6T-tail/output/H6T_P04_tail_enlarged_R4.stl",
+    "sha256": "f4593dfa64da7642cf94018b377c9024fcd2ecc273470383999d1e817eea25f7"
+  },
+  "boundary_topology": {
+    "watertight": true,
+    "winding_consistent": true,
+    "surface_connected_components": 1
+  },
+  "topology_interpretation": "One connected watertight boundary was read; no separate sealed inner boundary was enumerated. This alone does not certify washability, drain orientation, self-intersection or print-layer cup behaviour.",
+  "probes": [
+    {
+      "name": "speaker duct centre",
+      "start_world_mm": [
+        0.0,
+        10.0,
+        131.0
+      ],
+      "end_world_mm": [
+        0.0,
+        16.0,
+        131.0
+      ],
+      "length_mm": 6.0,
+      "sample_ring_radius_mm": 0.25,
+      "sample_ray_count": 9,
+      "blocked_sample_rays": [],
+      "actual_intersections": [],
+      "starts_inside_material": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "ends_inside_material": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "result": "SAMPLED_STRAIGHT_PATH_CLEAR",
+      "cavity_access_note": "clean open inner duct before attaching driver; no new chamber drain",
+      "qualification": "Nine sampled rays only; not swept-cylinder clearance, fluid flow, blind-floor cleanliness or whole-cavity certification."
+    },
+    {
+      "name": "upper side thermal slot 1",
+      "start_world_mm": [
+        4.5,
+        20.0,
+        151.8
+      ],
+      "end_world_mm": [
+        0.0,
+        20.0,
+        151.8
+      ],
+      "length_mm": 4.5,
+      "sample_ring_radius_mm": 0.1,
+      "sample_ray_count": 9,
+      "blocked_sample_rays": [],
+      "actual_intersections": [],
+      "starts_inside_material": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "ends_inside_material": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "result": "SAMPLED_STRAIGHT_PATH_CLEAR",
+      "cavity_access_note": "design-location probe only; actual curved lateral route is separately source-verified in H6/H6T",
+      "qualification": "Nine sampled rays only; not swept-cylinder clearance, fluid flow, blind-floor cleanliness or whole-cavity certification."
+    },
+    {
+      "name": "upper side thermal slot 2",
+      "start_world_mm": [
+        4.5,
+        20.0,
+        154.5
+      ],
+      "end_world_mm": [
+        0.0,
+        20.0,
+        154.5
+      ],
+      "length_mm": 4.5,
+      "sample_ring_radius_mm": 0.1,
+      "sample_ray_count": 9,
+      "blocked_sample_rays": [],
+      "actual_intersections": [],
+      "starts_inside_material": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "ends_inside_material": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "result": "SAMPLED_STRAIGHT_PATH_CLEAR",
+      "cavity_access_note": "same shallow side exit, actual location depends on curved surface",
+      "qualification": "Nine sampled rays only; not swept-cylinder clearance, fluid flow, blind-floor cleanliness or whole-cavity certification."
+    }
+  ],
+  "candidate_cleaning_protocol": [
+    "Print separately, before hardware/adhesive/paint assembly. Use only wash chemistry/time and cure schedule approved for selected resin SKU.",
+    "Orient named open mouths down in repeated drain rotations; flush small blind pockets through the same opening and inspect their floors. Air cannot be assumed to vent independently through a blind bore.",
+    "Dry fully by supplier process before post-cure/adhesive; no specified pressure/time is invented.",
+    "Mask Mic/voice/thermal passages, locating seats, nut pockets and bearing surfaces during paint."
+  ],
+  "drain_holes_added": false,
+  "speaker_chamber_new_holes_forbidden": true,
+  "pending": [
+    "Final slicer orientation, support contacts, layer islands/cups and trapped-resin analysis.",
+    "Supplier approval of narrow through/blind features; generic hollow-part escape-hole guidance is not satisfied merely by counting fastener holes.",
+    "Physical flushing/drying inspection and acceptance under selected resin/process."
+  ]
+}

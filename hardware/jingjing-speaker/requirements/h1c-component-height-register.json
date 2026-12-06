@@ -1,0 +1,2449 @@
+{
+  "schema_version": "1.0",
+  "created_at": "2026-12-05T16:29:03.807263+00:00",
+  "status": "dimension_register_for_layout_not_assembly_release",
+  "source_bom": {
+    "path": "requirements/h1-bom.json",
+    "sha256": "33ff4a722247238680be6544c8a464da473858aa419f18cd335df71296e0d9af"
+  },
+  "units": "mm",
+  "scope": {
+    "original_unique_procurement_codes": 55,
+    "original_procurement_instances": 156,
+    "original_default_physical_procurement_instances": 154,
+    "original_dnp_instances": 2,
+    "original_copper_testpoints": 4,
+    "new_unique_codes": 3,
+    "registered_unique_codes": 58,
+    "h1c_expected_total_instances_from_hardware_message": 164,
+    "h1c_native_inventory_verified": false
+  },
+  "definitions": {
+    "height_max_mm": "Published or explicitly derived dimensional upper bound at stated datum. null means unknown, never zero. Does not include unspecified solder rise, PCB bow, structural tolerance, latch operation or wire mating.",
+    "projected_extent_max_mm": "Two in-plane extents of package including leads where documented; orientation must map to native footprint. Some maximum labels carry explicit qualification, inspect notes.",
+    "nominal": "Manufacturer nominal or basic dimension; must not be relabeled guaranteed maximum.",
+    "historical_refs": "Original H1 refs retained for traceability. MIC101/C111 and MIC102/C114 move to separate small boards; actual H1C export must determine current board membership.",
+    "physical_fit": "Requires every populated native placement, top/bottom side, rotation, PCB datum, dimensional tolerance, seating/solder allowance, mated connectors and tool/extraction paths. Registry coverage alone never passes it."
+  },
+  "engineering_allowances": {
+    "smt_solder_height_initial_budget_mm": 0.15,
+    "purpose": "Provisional positive allowance in enclosure budgeting only; not measured solder thickness nor an approved manufacturing tolerance.",
+    "board_bow_and_cad_assembly_clearance_mm": null,
+    "through_hole_tails": "Must model below PCB, including board thickness and clipping; do not hide within upper-side height.",
+    "no_generic_3mm_height_pass": true
+  },
+  "rows": [
+    {
+      "code": "C1604",
+      "mpns": [
+        "0603B222K500NT"
+      ],
+      "legacy_instance_ids": [
+        "AudioFrontEnd:C138"
+      ],
+      "legacy_design_quantity": 1,
+      "legacy_populated_quantity": 1,
+      "legacy_dnp_instance_ids": [],
+      "h1c_disposition": "retained_pending_native_inventory_reconcile",
+      "height_max_mm": 0.9,
+      "height_nominal_mm": 0.8,
+      "projected_extent_max_mm": [
+        1.7,
+        0.9
+      ],
+      "projected_extent_nominal_mm": [
+        1.6,
+        0.8
+      ],
+      "height_reference": "package seating plane / bottom termination; solder and assembly clearance excluded",
+      "evidence_status": "manufacturer_dimension_bound",
+      "sources": [
+        {
+          "path": "sources/h1c-heights/FH-general-MLCC-A0006.pdf",
+          "sha256": "fcbcad908c6c321869c5ef7948315c2fe84700c50cf2e2e415e12de023482b2a",
+          "pdf_pages_1_based": [
+            3,
+            4,
+            9
+          ],
+          "interpretation": "FH exact manufacturer identity from frozen native netlist. X7R 0603 50V 2.2nF/10nF are size DA on p9; p4 gives L1.60±.10 W.80±.10 T.80±.10. Do not substitute similarly named Walsin/Novacap parts.",
+          "url": null
+        }
+      ],
+      "notes": [
+        "FH exact manufacturer identity from frozen native netlist. X7R 0603 50V 2.2nF/10nF are size DA on p9; p4 gives L1.60±.10 W.80±.10 T.80±.10. Do not substitute similarly named Walsin/Novacap parts."
+      ]
+    },
+    {
+      "code": "C1621",
+      "mpns": [
+        "CL10B472KB8NNNC"
+      ],
+      "legacy_instance_ids": [
+        "MainPower:C2"
+      ],
+      "legacy_design_quantity": 1,
+      "legacy_populated_quantity": 1,
+      "legacy_dnp_instance_ids": [],
+      "h1c_disposition": "retained_pending_native_inventory_reconcile",
+      "height_max_mm": 0.9,
+      "height_nominal_mm": 0.8,
+      "projected_extent_max_mm": [
+        1.7,
+        0.9
+      ],
+      "projected_extent_nominal_mm": [
+        1.6,
+        0.8
+      ],
+      "height_reference": "package seating plane / bottom termination; solder and assembly clearance excluded",
+      "evidence_status": "manufacturer_dimension_bound",
+      "sources": [
+        {
+          "path": "sources/h1c-heights/CL10B472KB8NNN.html",
+          "sha256": "93267867d1d603d56b64de8e46a00b2c524401a8306a8d219f671509472a636d",
+          "pdf_pages_1_based": [],
+          "interpretation": "Exact Samsung official page L/W/T: 1.60±0.10 / 0.80±0.10 / 0.80±0.10 mm. Published design-reference dimensions, not measured lot.",
+          "url": "https://product.samsungsem.com/mlcc/CL10B472KB8NNN.do"
+        }
+      ],
+      "notes": [
+        "Exact Samsung official page L/W/T: 1.60±0.10 / 0.80±0.10 / 0.80±0.10 mm. Published design-reference dimensions, not measured lot."
+      ]
+    },
+    {
+      "code": "C1623",
+      "mpns": [
+        "CL10B474KA8NNNC"
+      ],
+      "legacy_instance_ids": [
+        "AudioFrontEnd:C130",
+        "AudioFrontEnd:C134"
+      ],
+      "legacy_design_quantity": 2,
+      "legacy_populated_quantity": 2,
+      "legacy_dnp_instance_ids": [],
+      "h1c_disposition": "retained_pending_native_inventory_reconcile",
+      "height_max_mm": 0.9,
+      "height_nominal_mm": 0.8,
+      "projected_extent_max_mm": [
+        1.7,
+        0.9
+      ],
+      "projected_extent_nominal_mm": [
+        1.6,
+        0.8
+      ],
+      "height_reference": "package seating plane / bottom termination; solder and assembly clearance excluded",
+      "evidence_status": "manufacturer_dimension_bound",
+      "sources": [
+        {
+          "path": "sources/h1c-heights/CL10B474KA8NNN.html",
+          "sha256": "748b6cba99052564c7f5a99f45b2f9be33d347f8c79ad375f12c7c532fb7be7e",
+          "pdf_pages_1_based": [],
+          "interpretation": "Exact Samsung official page L/W/T: 1.60±0.10 / 0.80±0.10 / 0.80±0.10 mm. Published design-reference dimensions, not measured lot.",
+          "url": "https://product.samsungsem.com/mlcc/CL10B474KA8NNN.do"
+        }
+      ],
+      "notes": [
+        "Exact Samsung official page L/W/T: 1.60±0.10 / 0.80±0.10 / 0.80±0.10 mm. Published design-reference dimensions, not measured lot."
+      ]
+    },
+    {
+      "code": "C2296",
+      "mpns": [
+        "KT-0805Y"
+      ],
+      "legacy_instance_ids": [
+        "MainPower:LED1"
+      ],
+      "legacy_design_quantity": 1,
+      "legacy_populated_quantity": 1,
+      "legacy_dnp_instance_ids": [],
+      "h1c_disposition": "retained_pending_native_inventory_reconcile",
+      "height_max_mm": 0.95,
+      "height_nominal_mm": 0.85,
+      "projected_extent_max_mm": [
+        2.1,
+        1.35
+      ],
+      "projected_extent_nominal_mm": [
+        2,
+        1.25
+      ],
+      "height_reference": "package seating plane / bottom termination; solder and assembly clearance excluded",
+      "evidence_status": "manufacturer_dimension_bound",
+      "sources": [
+        {
+          "path": "sources/pdf/led-kt0805y.pdf",
+          "sha256": "d8a2b8369f288161dcff4afa195ea47335d87a620086e1a2aa5c1f197573c972",
+          "pdf_pages_1_based": [
+            2
+          ],
+          "interpretation": "Kento KT0805Y L2.0 W1.25 H.85; general tolerance ±.10 mm.",
+          "url": null
+        }
+      ],
+      "notes": [
+        "Kento KT0805Y L2.0 W1.25 H.85; general tolerance ±.10 mm."
+      ]
+    },
+    {
+      "code": "C4184",
+      "mpns": [
+        "0603WAF2002T5E"
+      ],
+      "legacy_instance_ids": [
+        "AudioFrontEnd:R114",
+        "AudioFrontEnd:R120"
+      ],
+      "legacy_design_quantity": 2,
+      "legacy_populated_quantity": 2,
+      "legacy_dnp_instance_ids": [],
+      "h1c_disposition": "retained_pending_native_inventory_reconcile",
+      "height_max_mm": 0.55,
+      "height_nominal_mm": 0.45,
+      "projected_extent_max_mm": [
+        1.7,
+        0.9
+      ],
+      "projected_extent_nominal_mm": [
+        1.6,
+        0.8
+      ],
+      "height_reference": "package seating plane / bottom termination; solder and assembly clearance excluded",
+      "evidence_status": "manufacturer_dimension_bound",
+      "sources": [
+        {
+          "path": "sources/pdf/uniroyal-0603-resistors.pdf",
+          "sha256": "d20b4e5f35745009db079d282eee44b798b9bd27c26033ae50d6a7cd4fc6b9cb",
+          "pdf_pages_1_based": [
+            4
+          ],
+          "interpretation": "Uniroyal thick-film 0603: L1.60±0.10, W0.80±0.10, H0.45±0.10 mm.",
+          "url": null
+        }
+      ],
+      "notes": [
+        "Uniroyal thick-film 0603: L1.60±0.10, W0.80±0.10, H0.45±0.10 mm."
+      ]
+    },
+    {
+      "code": "C4190",
+      "mpns": [
+        "0603WAF2201T5E"
+      ],
+      "legacy_instance_ids": [
+        "MainPower:R15",
+        "MainPower:R40",
+        "MainPower:R41",
+        "AudioFrontEnd:R112",
+        "AudioFrontEnd:R118"
+      ],
+      "legacy_design_quantity": 5,
+      "legacy_populated_quantity": 5,
+      "legacy_dnp_instance_ids": [],
+      "h1c_disposition": "retained_pending_native_inventory_reconcile",
+      "height_max_mm": 0.55,
+      "height_nominal_mm": 0.45,
+      "projected_extent_max_mm": [
+        1.7,
+        0.9
+      ],
+      "projected_extent_nominal_mm": [
+        1.6,
+        0.8
+      ],
+      "height_reference": "package seating plane / bottom termination; solder and assembly clearance excluded",
+      "evidence_status": "manufacturer_dimension_bound",
+      "sources": [
+        {
+          "path": "sources/pdf/uniroyal-0603-resistors.pdf",
+          "sha256": "d20b4e5f35745009db079d282eee44b798b9bd27c26033ae50d6a7cd4fc6b9cb",
+          "pdf_pages_1_based": [
+            4
+          ],
+          "interpretation": "Uniroyal thick-film 0603: L1.60±0.10, W0.80±0.10, H0.45±0.10 mm.",
+          "url": null
+        }
+      ],
+      "notes": [
+        "Uniroyal thick-film 0603: L1.60±0.10, W0.80±0.10, H0.45±0.10 mm."
+      ]
+    },
+    {
+      "code": "C7519",
+      "mpns": [
+        "USBLC6-2SC6"
+      ],
+      "legacy_instance_ids": [
+        "MainPower:D1"
+      ],
+      "legacy_design_quantity": 1,
+      "legacy_populated_quantity": 1,
+      "legacy_dnp_instance_ids": [],
+      "h1c_disposition": "retained_pending_native_inventory_reconcile",
+      "height_max_mm": 1.45,
+      "height_nominal_mm": null,
+      "projected_extent_max_mm": [
+        3.05,
+        3.0
+      ],
+      "projected_extent_nominal_mm": [
+        2.9,
+        2.8
+      ],
+      "height_reference": "package seating plane / bottom termination; solder and assembly clearance excluded",
+      "evidence_status": "manufacturer_dimension_bound",
+      "sources": [
+        {
+          "path": "sources/pdf/usblc6-2.pdf",
+          "sha256": "8ba7ab4ec1781b7f6052f5999a2304bd611c0ed2b5e8f36ffa5092552932a42e",
+          "pdf_pages_1_based": [
+            12
+          ],
+          "interpretation": "USBLC6-2SC6 uses SOT-23-6L, NOT SOT666 p11. Amax1.45; complete lead span3.0; body width1.75max.",
+          "url": null
+        }
+      ],
+      "notes": [
+        "USBLC6-2SC6 uses SOT-23-6L, NOT SOT666 p11. Amax1.45; complete lead span3.0; body width1.75max."
+      ],
+      "body_xy_max_mm": [
+        3.05,
+        1.75
+      ]
+    },
+    {
+      "code": "C9144",
+      "mpns": [
+        "2.54-2*10P",
+        "2.54-2*10P弯简牛"
+      ],
+      "legacy_instance_ids": [
+        "MainPower:J2",
+        "AudioFrontEnd:J101"
+      ],
+      "legacy_design_quantity": 2,
+      "legacy_populated_quantity": 2,
+      "legacy_dnp_instance_ids": [],
+      "h1c_disposition": "superseded_by_C596730",
+      "height_max_mm": 9.1,
+      "height_nominal_mm": 9,
+      "projected_extent_max_mm": [
+        33.32,
+        14.1
+      ],
+      "projected_extent_nominal_mm": [
+        33.02,
+        13.9
+      ],
+      "height_reference": "package seating plane / bottom termination; solder and assembly clearance excluded",
+      "evidence_status": "manufacturer_dimension_bound",
+      "sources": [
+        {
+          "path": "sources/pdf/idc-c9144.pdf",
+          "sha256": "5728a7614f65e6ca177a98dd9088790032c19e72b128eb0aea3910ee0f93e7f5",
+          "pdf_pages_1_based": [
+            1
+          ],
+          "interpretation": "Old two-row10-position right-angle IDC: 33.02±.30 length,9±.1 height; complete projection13.9±.2. H1C replaces it; retain historical envelope only.",
+          "url": null
+        }
+      ],
+      "notes": [
+        "Old two-row10-position right-angle IDC: 33.02±.30 length,9±.1 height; complete projection13.9±.2. H1C replaces it; retain historical envelope only."
+      ]
+    },
+    {
+      "code": "C11133",
+      "mpns": [
+        "TS5A23157DGSR"
+      ],
+      "legacy_instance_ids": [
+        "AudioFrontEnd:U104"
+      ],
+      "legacy_design_quantity": 1,
+      "legacy_populated_quantity": 1,
+      "legacy_dnp_instance_ids": [],
+      "h1c_disposition": "retained_pending_native_inventory_reconcile",
+      "height_max_mm": 1.1,
+      "height_nominal_mm": null,
+      "projected_extent_max_mm": [
+        3.1,
+        5.05
+      ],
+      "projected_extent_nominal_mm": [
+        3,
+        4.9
+      ],
+      "height_reference": "package seating plane / bottom termination; solder and assembly clearance excluded",
+      "evidence_status": "manufacturer_dimension_bound",
+      "sources": [
+        {
+          "path": "sources/h1-audio/ts5a23157.pdf",
+          "sha256": "1c66d77a96bd7cc83f6b6e39216e231185b65848e69db05039bef4bf1ca5245e",
+          "pdf_pages_1_based": [
+            26
+          ],
+          "interpretation": "DGS0010A VSSOP: A1.1max, body3.0±.1; full lead span4.75..5.05 TYP (not independently guaranteed maximum); mold flash excluded.",
+          "url": null
+        }
+      ],
+      "notes": [
+        "DGS0010A VSSOP: A1.1max, body3.0±.1; full lead span4.75..5.05 TYP (not independently guaranteed maximum); mold flash excluded."
+      ],
+      "projected_extent_bound_qualification": "5.05 lead-span limit is marked TYP; add explicit allowance before fit release",
+      "body_xy_max_mm": [
+        3.1,
+        3.1
+      ]
+    },
+    {
+      "code": "C14663",
+      "mpns": [
+        "CC0603KRX7R9BB104"
+      ],
+      "legacy_instance_ids": [
+        "MainPower:C1",
+        "MainPower:C6",
+        "MainPower:C7",
+        "MainPower:C8",
+        "MainPower:C10",
+        "MainPower:C15",
+        "MainPower:C18",
+        "MainPower:C20",
+        "MainPower:C21",
+        "MainPower:C22",
+        "AudioFrontEnd:C101",
+        "AudioFrontEnd:C102",
+        "AudioFrontEnd:C105",
+        "AudioFrontEnd:C106",
+        "AudioFrontEnd:C109"
+      ],
+      "legacy_design_quantity": 15,
+      "legacy_populated_quantity": 15,
+      "legacy_dnp_instance_ids": [],
+      "h1c_disposition": "retained_pending_native_inventory_reconcile",
+      "height_max_mm": 0.9,
+      "height_nominal_mm": 0.8,
+      "projected_extent_max_mm": [
+        1.7,
+        0.9
+      ],
+      "projected_extent_nominal_mm": [
+        1.6,
+        0.8
+      ],
+      "height_reference": "package seating plane / bottom termination; solder and assembly clearance excluded",
+      "evidence_status": "manufacturer_dimension_bound",
+      "sources": [
+        {
+          "path": "sources/h1c-heights/CC0603KRX7R9BB104.pdf",
+          "sha256": "650339059ac7f2a9a833576e11e4e20d938217db5dca203477421f292b6733cd",
+          "pdf_pages_1_based": [
+            1
+          ],
+          "interpretation": "Exact Yageo sheet T0.8±0.1, L1.6±0.1, W0.8±0.1 mm.",
+          "url": null
+        }
+      ],
+      "notes": [
+        "Exact Yageo sheet T0.8±0.1, L1.6±0.1, W0.8±0.1 mm."
+      ]
+    },
+    {
+      "code": "C14858",
+      "mpns": [
+        "CL10C101JB8NNNC"
+      ],
+      "legacy_instance_ids": [
+        "AudioFrontEnd:C139"
+      ],
+      "legacy_design_quantity": 1,
+      "legacy_populated_quantity": 1,
+      "legacy_dnp_instance_ids": [],
+      "h1c_disposition": "retained_pending_native_inventory_reconcile",
+      "height_max_mm": 0.9,
+      "height_nominal_mm": 0.8,
+      "projected_extent_max_mm": [
+        1.7,
+        0.9
+      ],
+      "projected_extent_nominal_mm": [
+        1.6,
+        0.8
+      ],
+      "height_reference": "package seating plane / bottom termination; solder and assembly clearance excluded",
+      "evidence_status": "manufacturer_dimension_bound",
+      "sources": [
+        {
+          "path": "sources/h1c-heights/CL10C101JB8NNN.html",
+          "sha256": "6b98971db37b8cd617d3ad5fcffac267715425297cefa13c1e9f496d58422718",
+          "pdf_pages_1_based": [],
+          "interpretation": "Exact Samsung official page L/W/T: 1.60±0.10 / 0.80±0.10 / 0.80±0.10 mm. Published design-reference dimensions, not measured lot.",
+          "url": "https://product.samsungsem.com/mlcc/CL10C101JB8NNN.do"
+        }
+      ],
+      "notes": [
+        "Exact Samsung official page L/W/T: 1.60±0.10 / 0.80±0.10 / 0.80±0.10 mm. Published design-reference dimensions, not measured lot."
+      ]
+    },
+    {
+      "code": "C15849",
+      "mpns": [
+        "CL10A105KB8NNNC"
+      ],
+      "legacy_instance_ids": [
+        "MainPower:C3",
+        "MainPower:C4",
+        "MainPower:C5",
+        "MainPower:C19",
+        "MainPower:C23",
+        "AudioFrontEnd:C103",
+        "AudioFrontEnd:C104",
+        "AudioFrontEnd:C107",
+        "AudioFrontEnd:C108",
+        "AudioFrontEnd:C110",
+        "AudioFrontEnd:C112",
+        "AudioFrontEnd:C113",
+        "AudioFrontEnd:C115",
+        "AudioFrontEnd:C116",
+        "AudioFrontEnd:C117",
+        "AudioFrontEnd:C118",
+        "AudioFrontEnd:C119",
+        "AudioFrontEnd:C120",
+        "AudioFrontEnd:C121",
+        "AudioFrontEnd:C122",
+        "AudioFrontEnd:C123",
+        "AudioFrontEnd:C124",
+        "AudioFrontEnd:C125",
+        "AudioFrontEnd:C126",
+        "AudioFrontEnd:C127",
+        "AudioFrontEnd:C128",
+        "AudioFrontEnd:C129",
+        "AudioFrontEnd:C132",
+        "AudioFrontEnd:C133",
+        "AudioFrontEnd:C136"
+      ],
+      "legacy_design_quantity": 30,
+      "legacy_populated_quantity": 30,
+      "legacy_dnp_instance_ids": [],
+      "h1c_disposition": "retained_pending_native_inventory_reconcile",
+      "height_max_mm": 0.9,
+      "height_nominal_mm": 0.8,
+      "projected_extent_max_mm": [
+        1.7,
+        0.9
+      ],
+      "projected_extent_nominal_mm": [
+        1.6,
+        0.8
+      ],
+      "height_reference": "package seating plane / bottom termination; solder and assembly clearance excluded",
+      "evidence_status": "manufacturer_dimension_bound",
+      "sources": [
+        {
+          "path": "sources/h1c-heights/CL10A105KB8NNN.html",
+          "sha256": "6024e286752faf3782add21680dc36f68bbb5adf5f76d8e1ba19aaa00691dc32",
+          "pdf_pages_1_based": [],
+          "interpretation": "Exact Samsung official page L/W/T: 1.60±0.10 / 0.80±0.10 / 0.80±0.10 mm. Published design-reference dimensions, not measured lot.",
+          "url": "https://product.samsungsem.com/mlcc/CL10A105KB8NNN.do"
+        }
+      ],
+      "notes": [
+        "Exact Samsung official page L/W/T: 1.60±0.10 / 0.80±0.10 / 0.80±0.10 mm. Published design-reference dimensions, not measured lot."
+      ]
+    },
+    {
+      "code": "C19224",
+      "mpns": [
+        "PESD5V0S1BA,115"
+      ],
+      "legacy_instance_ids": [
+        "MainPower:D2",
+        "MainPower:D3"
+      ],
+      "legacy_design_quantity": 2,
+      "legacy_populated_quantity": 2,
+      "legacy_dnp_instance_ids": [],
+      "h1c_disposition": "retained_pending_native_inventory_reconcile",
+      "height_max_mm": 1.1,
+      "height_nominal_mm": null,
+      "projected_extent_max_mm": [
+        1.35,
+        2.7
+      ],
+      "projected_extent_nominal_mm": [
+        1.25,
+        2.5
+      ],
+      "height_reference": "package seating plane / bottom termination; solder and assembly clearance excluded",
+      "evidence_status": "manufacturer_dimension_bound",
+      "sources": [
+        {
+          "path": "sources/pdf/pesd5v0s1ba.pdf",
+          "sha256": "6546e415b8885ea3790c91629034c6b4e5c6961d5fde734e55dfa479dd8dc49a",
+          "pdf_pages_1_based": [
+            7
+          ],
+          "interpretation": "SOD323 Amax1.1; body1.8×1.35max; full lead spanHD2.7max.",
+          "url": null
+        }
+      ],
+      "notes": [
+        "SOD323 Amax1.1; body1.8×1.35max; full lead spanHD2.7max."
+      ],
+      "body_xy_max_mm": [
+        1.35,
+        1.8
+      ]
+    },
+    {
+      "code": "C20526",
+      "mpns": [
+        "MMBT3904(RANGE:100-300)"
+      ],
+      "legacy_instance_ids": [
+        "MainPower:Q1",
+        "MainPower:Q2"
+      ],
+      "legacy_design_quantity": 2,
+      "legacy_populated_quantity": 2,
+      "legacy_dnp_instance_ids": [],
+      "h1c_disposition": "retained_pending_native_inventory_reconcile",
+      "height_max_mm": 1.15,
+      "height_nominal_mm": null,
+      "projected_extent_max_mm": [
+        3.0,
+        2.55
+      ],
+      "projected_extent_nominal_mm": null,
+      "height_reference": "package seating plane / bottom termination; solder and assembly clearance excluded",
+      "evidence_status": "manufacturer_dimension_bound",
+      "sources": [
+        {
+          "path": "sources/pdf/mmbt3904-c20526.pdf",
+          "sha256": "6c2034cb0bd0d85be51c9c4f82aad838a688aa70c20de1a71681be8ec02b659b",
+          "pdf_pages_1_based": [
+            3
+          ],
+          "interpretation": "JSCJ exact MMBT3904 SOT23 Amax1.15; D3.0 and E1 lead span2.55max; body width1.4max.",
+          "url": null
+        }
+      ],
+      "notes": [
+        "JSCJ exact MMBT3904 SOT23 Amax1.15; D3.0 and E1 lead span2.55max; body width1.4max."
+      ],
+      "body_xy_max_mm": [
+        3,
+        1.4
+      ]
+    },
+    {
+      "code": "C21120",
+      "mpns": [
+        "CL10B224KA8NNNC"
+      ],
+      "legacy_instance_ids": [
+        "AudioFrontEnd:C131",
+        "AudioFrontEnd:C135"
+      ],
+      "legacy_design_quantity": 2,
+      "legacy_populated_quantity": 2,
+      "legacy_dnp_instance_ids": [],
+      "h1c_disposition": "retained_pending_native_inventory_reconcile",
+      "height_max_mm": 0.9,
+      "height_nominal_mm": 0.8,
+      "projected_extent_max_mm": [
+        1.7,
+        0.9
+      ],
+      "projected_extent_nominal_mm": [
+        1.6,
+        0.8
+      ],
+      "height_reference": "package seating plane / bottom termination; solder and assembly clearance excluded",
+      "evidence_status": "manufacturer_dimension_bound",
+      "sources": [
+        {
+          "path": "sources/h1c-heights/CL10B224KA8NNN.html",
+          "sha256": "ff9e5216b446bb989656e397341bfcd48b5a7f9723c26f6679669599f5127f14",
+          "pdf_pages_1_based": [],
+          "interpretation": "Exact Samsung official page L/W/T: 1.60±0.10 / 0.80±0.10 / 0.80±0.10 mm. Published design-reference dimensions, not measured lot.",
+          "url": "https://product.samsungsem.com/mlcc/CL10B224KA8NNN.do"
+        }
+      ],
+      "notes": [
+        "Exact Samsung official page L/W/T: 1.60±0.10 / 0.80±0.10 / 0.80±0.10 mm. Published design-reference dimensions, not measured lot."
+      ]
+    },
+    {
+      "code": "C21189",
+      "mpns": [
+        "0603WAF0000T5E"
+      ],
+      "legacy_instance_ids": [
+        "MainPower:R19",
+        "MainPower:R38",
+        "MainPower:R39",
+        "AudioFrontEnd:R110",
+        "AudioFrontEnd:R111",
+        "AudioFrontEnd:R115",
+        "AudioFrontEnd:R116",
+        "AudioFrontEnd:R117",
+        "AudioFrontEnd:R121"
+      ],
+      "legacy_design_quantity": 9,
+      "legacy_populated_quantity": 8,
+      "legacy_dnp_instance_ids": [
+        "MainPower:R19"
+      ],
+      "h1c_disposition": "retained_pending_native_inventory_reconcile",
+      "height_max_mm": 0.55,
+      "height_nominal_mm": 0.45,
+      "projected_extent_max_mm": [
+        1.7,
+        0.9
+      ],
+      "projected_extent_nominal_mm": [
+        1.6,
+        0.8
+      ],
+      "height_reference": "package seating plane / bottom termination; solder and assembly clearance excluded",
+      "evidence_status": "manufacturer_dimension_bound",
+      "sources": [
+        {
+          "path": "sources/pdf/uniroyal-0603-resistors.pdf",
+          "sha256": "d20b4e5f35745009db079d282eee44b798b9bd27c26033ae50d6a7cd4fc6b9cb",
+          "pdf_pages_1_based": [
+            4
+          ],
+          "interpretation": "Uniroyal thick-film 0603: L1.60±0.10, W0.80±0.10, H0.45±0.10 mm.",
+          "url": null
+        }
+      ],
+      "notes": [
+        "Uniroyal thick-film 0603: L1.60±0.10, W0.80±0.10, H0.45±0.10 mm."
+      ]
+    },
+    {
+      "code": "C21190",
+      "mpns": [
+        "0603WAF1001T5E"
+      ],
+      "legacy_instance_ids": [
+        "MainPower:R32",
+        "MainPower:R34"
+      ],
+      "legacy_design_quantity": 2,
+      "legacy_populated_quantity": 2,
+      "legacy_dnp_instance_ids": [],
+      "h1c_disposition": "retained_pending_native_inventory_reconcile",
+      "height_max_mm": 0.55,
+      "height_nominal_mm": 0.45,
+      "projected_extent_max_mm": [
+        1.7,
+        0.9
+      ],
+      "projected_extent_nominal_mm": [
+        1.6,
+        0.8
+      ],
+      "height_reference": "package seating plane / bottom termination; solder and assembly clearance excluded",
+      "evidence_status": "manufacturer_dimension_bound",
+      "sources": [
+        {
+          "path": "sources/pdf/uniroyal-0603-resistors.pdf",
+          "sha256": "d20b4e5f35745009db079d282eee44b798b9bd27c26033ae50d6a7cd4fc6b9cb",
+          "pdf_pages_1_based": [
+            4
+          ],
+          "interpretation": "Uniroyal thick-film 0603: L1.60±0.10, W0.80±0.10, H0.45±0.10 mm.",
+          "url": null
+        }
+      ],
+      "notes": [
+        "Uniroyal thick-film 0603: L1.60±0.10, W0.80±0.10, H0.45±0.10 mm."
+      ]
+    },
+    {
+      "code": "C22775",
+      "mpns": [
+        "0603WAF1000T5E"
+      ],
+      "legacy_instance_ids": [
+        "AudioFrontEnd:R106",
+        "AudioFrontEnd:R108"
+      ],
+      "legacy_design_quantity": 2,
+      "legacy_populated_quantity": 2,
+      "legacy_dnp_instance_ids": [],
+      "h1c_disposition": "retained_pending_native_inventory_reconcile",
+      "height_max_mm": 0.55,
+      "height_nominal_mm": 0.45,
+      "projected_extent_max_mm": [
+        1.7,
+        0.9
+      ],
+      "projected_extent_nominal_mm": [
+        1.6,
+        0.8
+      ],
+      "height_reference": "package seating plane / bottom termination; solder and assembly clearance excluded",
+      "evidence_status": "manufacturer_dimension_bound",
+      "sources": [
+        {
+          "path": "sources/pdf/uniroyal-0603-resistors.pdf",
+          "sha256": "d20b4e5f35745009db079d282eee44b798b9bd27c26033ae50d6a7cd4fc6b9cb",
+          "pdf_pages_1_based": [
+            4
+          ],
+          "interpretation": "Uniroyal thick-film 0603: L1.60±0.10, W0.80±0.10, H0.45±0.10 mm.",
+          "url": null
+        }
+      ],
+      "notes": [
+        "Uniroyal thick-film 0603: L1.60±0.10, W0.80±0.10, H0.45±0.10 mm."
+      ]
+    },
+    {
+      "code": "C22807",
+      "mpns": [
+        "0603WAF1503T5E"
+      ],
+      "legacy_instance_ids": [
+        "MainPower:R36",
+        "MainPower:R37"
+      ],
+      "legacy_design_quantity": 2,
+      "legacy_populated_quantity": 2,
+      "legacy_dnp_instance_ids": [],
+      "h1c_disposition": "retained_pending_native_inventory_reconcile",
+      "height_max_mm": 0.55,
+      "height_nominal_mm": 0.45,
+      "projected_extent_max_mm": [
+        1.7,
+        0.9
+      ],
+      "projected_extent_nominal_mm": [
+        1.6,
+        0.8
+      ],
+      "height_reference": "package seating plane / bottom termination; solder and assembly clearance excluded",
+      "evidence_status": "manufacturer_dimension_bound",
+      "sources": [
+        {
+          "path": "sources/pdf/uniroyal-0603-resistors.pdf",
+          "sha256": "d20b4e5f35745009db079d282eee44b798b9bd27c26033ae50d6a7cd4fc6b9cb",
+          "pdf_pages_1_based": [
+            4
+          ],
+          "interpretation": "Uniroyal thick-film 0603: L1.60±0.10, W0.80±0.10, H0.45±0.10 mm.",
+          "url": null
+        }
+      ],
+      "notes": [
+        "Uniroyal thick-film 0603: L1.60±0.10, W0.80±0.10, H0.45±0.10 mm."
+      ]
+    },
+    {
+      "code": "C22845",
+      "mpns": [
+        "0603WAF1651T5E"
+      ],
+      "legacy_instance_ids": [
+        "MainPower:R8"
+      ],
+      "legacy_design_quantity": 1,
+      "legacy_populated_quantity": 1,
+      "legacy_dnp_instance_ids": [],
+      "h1c_disposition": "retained_pending_native_inventory_reconcile",
+      "height_max_mm": 0.55,
+      "height_nominal_mm": 0.45,
+      "projected_extent_max_mm": [
+        1.7,
+        0.9
+      ],
+      "projected_extent_nominal_mm": [
+        1.6,
+        0.8
+      ],
+      "height_reference": "package seating plane / bottom termination; solder and assembly clearance excluded",
+      "evidence_status": "manufacturer_dimension_bound",
+      "sources": [
+        {
+          "path": "sources/pdf/uniroyal-0603-resistors.pdf",
+          "sha256": "d20b4e5f35745009db079d282eee44b798b9bd27c26033ae50d6a7cd4fc6b9cb",
+          "pdf_pages_1_based": [
+            4
+          ],
+          "interpretation": "Uniroyal thick-film 0603: L1.60±0.10, W0.80±0.10, H0.45±0.10 mm.",
+          "url": null
+        }
+      ],
+      "notes": [
+        "Uniroyal thick-film 0603: L1.60±0.10, W0.80±0.10, H0.45±0.10 mm."
+      ]
+    },
+    {
+      "code": "C23137",
+      "mpns": [
+        "0603WAF3303T5E"
+      ],
+      "legacy_instance_ids": [
+        "MainPower:R16"
+      ],
+      "legacy_design_quantity": 1,
+      "legacy_populated_quantity": 1,
+      "legacy_dnp_instance_ids": [],
+      "h1c_disposition": "retained_pending_native_inventory_reconcile",
+      "height_max_mm": 0.55,
+      "height_nominal_mm": 0.45,
+      "projected_extent_max_mm": [
+        1.7,
+        0.9
+      ],
+      "projected_extent_nominal_mm": [
+        1.6,
+        0.8
+      ],
+      "height_reference": "package seating plane / bottom termination; solder and assembly clearance excluded",
+      "evidence_status": "manufacturer_dimension_bound",
+      "sources": [
+        {
+          "path": "sources/pdf/uniroyal-0603-resistors.pdf",
+          "sha256": "d20b4e5f35745009db079d282eee44b798b9bd27c26033ae50d6a7cd4fc6b9cb",
+          "pdf_pages_1_based": [
+            4
+          ],
+          "interpretation": "Uniroyal thick-film 0603: L1.60±0.10, W0.80±0.10, H0.45±0.10 mm.",
+          "url": null
+        }
+      ],
+      "notes": [
+        "Uniroyal thick-film 0603: L1.60±0.10, W0.80±0.10, H0.45±0.10 mm."
+      ]
+    },
+    {
+      "code": "C23159",
+      "mpns": [
+        "0603WAF4301T5E"
+      ],
+      "legacy_instance_ids": [
+        "AudioFrontEnd:R122"
+      ],
+      "legacy_design_quantity": 1,
+      "legacy_populated_quantity": 1,
+      "legacy_dnp_instance_ids": [],
+      "h1c_disposition": "retained_pending_native_inventory_reconcile",
+      "height_max_mm": 0.55,
+      "height_nominal_mm": 0.45,
+      "projected_extent_max_mm": [
+        1.7,
+        0.9
+      ],
+      "projected_extent_nominal_mm": [
+        1.6,
+        0.8
+      ],
+      "height_reference": "package seating plane / bottom termination; solder and assembly clearance excluded",
+      "evidence_status": "manufacturer_dimension_bound",
+      "sources": [
+        {
+          "path": "sources/pdf/uniroyal-0603-resistors.pdf",
+          "sha256": "d20b4e5f35745009db079d282eee44b798b9bd27c26033ae50d6a7cd4fc6b9cb",
+          "pdf_pages_1_based": [
+            4
+          ],
+          "interpretation": "Uniroyal thick-film 0603: L1.60±0.10, W0.80±0.10, H0.45±0.10 mm.",
+          "url": null
+        }
+      ],
+      "notes": [
+        "Uniroyal thick-film 0603: L1.60±0.10, W0.80±0.10, H0.45±0.10 mm."
+      ]
+    },
+    {
+      "code": "C23197",
+      "mpns": [
+        "0603WAF510JT5E"
+      ],
+      "legacy_instance_ids": [
+        "MainPower:R26",
+        "MainPower:R27",
+        "MainPower:R28",
+        "MainPower:R29",
+        "MainPower:R30",
+        "MainPower:R31",
+        "AudioFrontEnd:R104"
+      ],
+      "legacy_design_quantity": 7,
+      "legacy_populated_quantity": 7,
+      "legacy_dnp_instance_ids": [],
+      "h1c_disposition": "retained_pending_native_inventory_reconcile",
+      "height_max_mm": 0.55,
+      "height_nominal_mm": 0.45,
+      "projected_extent_max_mm": [
+        1.7,
+        0.9
+      ],
+      "projected_extent_nominal_mm": [
+        1.6,
+        0.8
+      ],
+      "height_reference": "package seating plane / bottom termination; solder and assembly clearance excluded",
+      "evidence_status": "manufacturer_dimension_bound",
+      "sources": [
+        {
+          "path": "sources/pdf/uniroyal-0603-resistors.pdf",
+          "sha256": "d20b4e5f35745009db079d282eee44b798b9bd27c26033ae50d6a7cd4fc6b9cb",
+          "pdf_pages_1_based": [
+            4
+          ],
+          "interpretation": "Uniroyal thick-film 0603: L1.60±0.10, W0.80±0.10, H0.45±0.10 mm.",
+          "url": null
+        }
+      ],
+      "notes": [
+        "Uniroyal thick-film 0603: L1.60±0.10, W0.80±0.10, H0.45±0.10 mm."
+      ]
+    },
+    {
+      "code": "C23345",
+      "mpns": [
+        "0603WAF220JT5E"
+      ],
+      "legacy_instance_ids": [
+        "MainPower:R1",
+        "MainPower:R2",
+        "MainPower:R7"
+      ],
+      "legacy_design_quantity": 3,
+      "legacy_populated_quantity": 3,
+      "legacy_dnp_instance_ids": [],
+      "h1c_disposition": "retained_pending_native_inventory_reconcile",
+      "height_max_mm": 0.55,
+      "height_nominal_mm": 0.45,
+      "projected_extent_max_mm": [
+        1.7,
+        0.9
+      ],
+      "projected_extent_nominal_mm": [
+        1.6,
+        0.8
+      ],
+      "height_reference": "package seating plane / bottom termination; solder and assembly clearance excluded",
+      "evidence_status": "manufacturer_dimension_bound",
+      "sources": [
+        {
+          "path": "sources/pdf/uniroyal-0603-resistors.pdf",
+          "sha256": "d20b4e5f35745009db079d282eee44b798b9bd27c26033ae50d6a7cd4fc6b9cb",
+          "pdf_pages_1_based": [
+            4
+          ],
+          "interpretation": "Uniroyal thick-film 0603: L1.60±0.10, W0.80±0.10, H0.45±0.10 mm.",
+          "url": null
+        }
+      ],
+      "notes": [
+        "Uniroyal thick-film 0603: L1.60±0.10, W0.80±0.10, H0.45±0.10 mm."
+      ]
+    },
+    {
+      "code": "C25803",
+      "mpns": [
+        "0603WAF1003T5E"
+      ],
+      "legacy_instance_ids": [
+        "MainPower:R12",
+        "MainPower:R14",
+        "MainPower:R18",
+        "MainPower:R44",
+        "AudioFrontEnd:R107",
+        "AudioFrontEnd:R109"
+      ],
+      "legacy_design_quantity": 6,
+      "legacy_populated_quantity": 6,
+      "legacy_dnp_instance_ids": [],
+      "h1c_disposition": "retained_pending_native_inventory_reconcile",
+      "height_max_mm": 0.55,
+      "height_nominal_mm": 0.45,
+      "projected_extent_max_mm": [
+        1.7,
+        0.9
+      ],
+      "projected_extent_nominal_mm": [
+        1.6,
+        0.8
+      ],
+      "height_reference": "package seating plane / bottom termination; solder and assembly clearance excluded",
+      "evidence_status": "manufacturer_dimension_bound",
+      "sources": [
+        {
+          "path": "sources/pdf/uniroyal-0603-resistors.pdf",
+          "sha256": "d20b4e5f35745009db079d282eee44b798b9bd27c26033ae50d6a7cd4fc6b9cb",
+          "pdf_pages_1_based": [
+            4
+          ],
+          "interpretation": "Uniroyal thick-film 0603: L1.60±0.10, W0.80±0.10, H0.45±0.10 mm.",
+          "url": null
+        }
+      ],
+      "notes": [
+        "Uniroyal thick-film 0603: L1.60±0.10, W0.80±0.10, H0.45±0.10 mm."
+      ]
+    },
+    {
+      "code": "C25804",
+      "mpns": [
+        "0603WAF1002T5E"
+      ],
+      "legacy_instance_ids": [
+        "MainPower:R4",
+        "MainPower:R10",
+        "MainPower:R13",
+        "MainPower:R21",
+        "MainPower:R22",
+        "MainPower:R23",
+        "MainPower:R24",
+        "MainPower:R25",
+        "MainPower:R35",
+        "MainPower:R42",
+        "AudioFrontEnd:R101",
+        "AudioFrontEnd:R102",
+        "AudioFrontEnd:R103",
+        "AudioFrontEnd:R105",
+        "AudioFrontEnd:R113",
+        "AudioFrontEnd:R119"
+      ],
+      "legacy_design_quantity": 16,
+      "legacy_populated_quantity": 16,
+      "legacy_dnp_instance_ids": [],
+      "h1c_disposition": "retained_pending_native_inventory_reconcile",
+      "height_max_mm": 0.55,
+      "height_nominal_mm": 0.45,
+      "projected_extent_max_mm": [
+        1.7,
+        0.9
+      ],
+      "projected_extent_nominal_mm": [
+        1.6,
+        0.8
+      ],
+      "height_reference": "package seating plane / bottom termination; solder and assembly clearance excluded",
+      "evidence_status": "manufacturer_dimension_bound",
+      "sources": [
+        {
+          "path": "sources/pdf/uniroyal-0603-resistors.pdf",
+          "sha256": "d20b4e5f35745009db079d282eee44b798b9bd27c26033ae50d6a7cd4fc6b9cb",
+          "pdf_pages_1_based": [
+            4
+          ],
+          "interpretation": "Uniroyal thick-film 0603: L1.60±0.10, W0.80±0.10, H0.45±0.10 mm.",
+          "url": null
+        }
+      ],
+      "notes": [
+        "Uniroyal thick-film 0603: L1.60±0.10, W0.80±0.10, H0.45±0.10 mm."
+      ]
+    },
+    {
+      "code": "C25808",
+      "mpns": [
+        "0603WAF1203T5E"
+      ],
+      "legacy_instance_ids": [
+        "MainPower:R17"
+      ],
+      "legacy_design_quantity": 1,
+      "legacy_populated_quantity": 1,
+      "legacy_dnp_instance_ids": [],
+      "h1c_disposition": "retained_pending_native_inventory_reconcile",
+      "height_max_mm": 0.55,
+      "height_nominal_mm": 0.45,
+      "projected_extent_max_mm": [
+        1.7,
+        0.9
+      ],
+      "projected_extent_nominal_mm": [
+        1.6,
+        0.8
+      ],
+      "height_reference": "package seating plane / bottom termination; solder and assembly clearance excluded",
+      "evidence_status": "manufacturer_dimension_bound",
+      "sources": [
+        {
+          "path": "sources/pdf/uniroyal-0603-resistors.pdf",
+          "sha256": "d20b4e5f35745009db079d282eee44b798b9bd27c26033ae50d6a7cd4fc6b9cb",
+          "pdf_pages_1_based": [
+            4
+          ],
+          "interpretation": "Uniroyal thick-film 0603: L1.60±0.10, W0.80±0.10, H0.45±0.10 mm.",
+          "url": null
+        }
+      ],
+      "notes": [
+        "Uniroyal thick-film 0603: L1.60±0.10, W0.80±0.10, H0.45±0.10 mm."
+      ]
+    },
+    {
+      "code": "C25819",
+      "mpns": [
+        "0603WAF4702T5E"
+      ],
+      "legacy_instance_ids": [
+        "MainPower:R33"
+      ],
+      "legacy_design_quantity": 1,
+      "legacy_populated_quantity": 1,
+      "legacy_dnp_instance_ids": [],
+      "h1c_disposition": "retained_pending_native_inventory_reconcile",
+      "height_max_mm": 0.55,
+      "height_nominal_mm": 0.45,
+      "projected_extent_max_mm": [
+        1.7,
+        0.9
+      ],
+      "projected_extent_nominal_mm": [
+        1.6,
+        0.8
+      ],
+      "height_reference": "package seating plane / bottom termination; solder and assembly clearance excluded",
+      "evidence_status": "manufacturer_dimension_bound",
+      "sources": [
+        {
+          "path": "sources/pdf/uniroyal-0603-resistors.pdf",
+          "sha256": "d20b4e5f35745009db079d282eee44b798b9bd27c26033ae50d6a7cd4fc6b9cb",
+          "pdf_pages_1_based": [
+            4
+          ],
+          "interpretation": "Uniroyal thick-film 0603: L1.60±0.10, W0.80±0.10, H0.45±0.10 mm.",
+          "url": null
+        }
+      ],
+      "notes": [
+        "Uniroyal thick-film 0603: L1.60±0.10, W0.80±0.10, H0.45±0.10 mm."
+      ]
+    },
+    {
+      "code": "C25962",
+      "mpns": [
+        "0603WAF2492T5E"
+      ],
+      "legacy_instance_ids": [
+        "MainPower:R3"
+      ],
+      "legacy_design_quantity": 1,
+      "legacy_populated_quantity": 1,
+      "legacy_dnp_instance_ids": [],
+      "h1c_disposition": "retained_pending_native_inventory_reconcile",
+      "height_max_mm": 0.55,
+      "height_nominal_mm": 0.45,
+      "projected_extent_max_mm": [
+        1.7,
+        0.9
+      ],
+      "projected_extent_nominal_mm": [
+        1.6,
+        0.8
+      ],
+      "height_reference": "package seating plane / bottom termination; solder and assembly clearance excluded",
+      "evidence_status": "manufacturer_dimension_bound",
+      "sources": [
+        {
+          "path": "sources/pdf/uniroyal-0603-resistors.pdf",
+          "sha256": "d20b4e5f35745009db079d282eee44b798b9bd27c26033ae50d6a7cd4fc6b9cb",
+          "pdf_pages_1_based": [
+            4
+          ],
+          "interpretation": "Uniroyal thick-film 0603: L1.60±0.10, W0.80±0.10, H0.45±0.10 mm.",
+          "url": null
+        }
+      ],
+      "notes": [
+        "Uniroyal thick-film 0603: L1.60±0.10, W0.80±0.10, H0.45±0.10 mm."
+      ]
+    },
+    {
+      "code": "C31850",
+      "mpns": [
+        "0603WAF2202T5E"
+      ],
+      "legacy_instance_ids": [
+        "MainPower:R11",
+        "MainPower:R43"
+      ],
+      "legacy_design_quantity": 2,
+      "legacy_populated_quantity": 2,
+      "legacy_dnp_instance_ids": [],
+      "h1c_disposition": "retained_pending_native_inventory_reconcile",
+      "height_max_mm": 0.55,
+      "height_nominal_mm": 0.45,
+      "projected_extent_max_mm": [
+        1.7,
+        0.9
+      ],
+      "projected_extent_nominal_mm": [
+        1.6,
+        0.8
+      ],
+      "height_reference": "package seating plane / bottom termination; solder and assembly clearance excluded",
+      "evidence_status": "manufacturer_dimension_bound",
+      "sources": [
+        {
+          "path": "sources/pdf/uniroyal-0603-resistors.pdf",
+          "sha256": "d20b4e5f35745009db079d282eee44b798b9bd27c26033ae50d6a7cd4fc6b9cb",
+          "pdf_pages_1_based": [
+            4
+          ],
+          "interpretation": "Uniroyal thick-film 0603: L1.60±0.10, W0.80±0.10, H0.45±0.10 mm.",
+          "url": null
+        }
+      ],
+      "notes": [
+        "Uniroyal thick-film 0603: L1.60±0.10, W0.80±0.10, H0.45±0.10 mm."
+      ]
+    },
+    {
+      "code": "C57112",
+      "mpns": [
+        "0603B103K500NT"
+      ],
+      "legacy_instance_ids": [
+        "AudioFrontEnd:C137"
+      ],
+      "legacy_design_quantity": 1,
+      "legacy_populated_quantity": 1,
+      "legacy_dnp_instance_ids": [],
+      "h1c_disposition": "retained_pending_native_inventory_reconcile",
+      "height_max_mm": 0.9,
+      "height_nominal_mm": 0.8,
+      "projected_extent_max_mm": [
+        1.7,
+        0.9
+      ],
+      "projected_extent_nominal_mm": [
+        1.6,
+        0.8
+      ],
+      "height_reference": "package seating plane / bottom termination; solder and assembly clearance excluded",
+      "evidence_status": "manufacturer_dimension_bound",
+      "sources": [
+        {
+          "path": "sources/h1c-heights/FH-general-MLCC-A0006.pdf",
+          "sha256": "fcbcad908c6c321869c5ef7948315c2fe84700c50cf2e2e415e12de023482b2a",
+          "pdf_pages_1_based": [
+            3,
+            4,
+            9
+          ],
+          "interpretation": "FH exact manufacturer identity from frozen native netlist. X7R 0603 50V 2.2nF/10nF are size DA on p9; p4 gives L1.60±.10 W.80±.10 T.80±.10. Do not substitute similarly named Walsin/Novacap parts.",
+          "url": null
+        }
+      ],
+      "notes": [
+        "FH exact manufacturer identity from frozen native netlist. X7R 0603 50V 2.2nF/10nF are size DA on p9; p4 gives L1.60±.10 W.80±.10 T.80±.10. Do not substitute similarly named Walsin/Novacap parts."
+      ]
+    },
+    {
+      "code": "C79382",
+      "mpns": [
+        "BLM21PG121SN1D"
+      ],
+      "legacy_instance_ids": [
+        "MainPower:FB1"
+      ],
+      "legacy_design_quantity": 1,
+      "legacy_populated_quantity": 1,
+      "legacy_dnp_instance_ids": [],
+      "h1c_disposition": "retained_pending_native_inventory_reconcile",
+      "height_max_mm": 1.05,
+      "height_nominal_mm": 0.85,
+      "projected_extent_max_mm": [
+        2.2,
+        1.45
+      ],
+      "projected_extent_nominal_mm": [
+        2,
+        1.25
+      ],
+      "height_reference": "package seating plane / bottom termination; solder and assembly clearance excluded",
+      "evidence_status": "manufacturer_dimension_bound",
+      "sources": [
+        {
+          "path": "sources/pdf/bead-blm21pg121sn1d.pdf",
+          "sha256": "651645d072b5710a8594bf47864946d4432144ef3c6437a404b0de3349ef308e",
+          "pdf_pages_1_based": [
+            1,
+            3
+          ],
+          "interpretation": "BLM21PG121SN1D explicitly listed p1; common style p3 T.85±.2. The thicker1.25 exception applies only21BD222/272, not PG121.",
+          "url": null
+        }
+      ],
+      "notes": [
+        "BLM21PG121SN1D explicitly listed p1; common style p3 T.85±.2. The thicker1.25 exception applies only21BD222/272, not PG121."
+      ]
+    },
+    {
+      "code": "C80670",
+      "mpns": [
+        "LP5907MFX-3.3/NOPB"
+      ],
+      "legacy_instance_ids": [
+        "MainPower:U7"
+      ],
+      "legacy_design_quantity": 1,
+      "legacy_populated_quantity": 1,
+      "legacy_dnp_instance_ids": [],
+      "h1c_disposition": "retained_pending_native_inventory_reconcile",
+      "height_max_mm": 1.45,
+      "height_nominal_mm": null,
+      "projected_extent_max_mm": [
+        3.05,
+        3.0
+      ],
+      "projected_extent_nominal_mm": null,
+      "height_reference": "package seating plane / bottom termination; solder and assembly clearance excluded",
+      "evidence_status": "manufacturer_dimension_bound",
+      "sources": [
+        {
+          "path": "sources/pdf/lp5907-datasheet.pdf",
+          "sha256": "f5deda2f0cd6f251622fa0fbb57fd0ddff831b797f96b9a0a53ed35059e1c4ba",
+          "pdf_pages_1_based": [
+            37
+          ],
+          "interpretation": "MFX maps to DBV0005A SOT23-5. Height1.45max, body3.05×1.75max, full span3max; mold flash/protrusions excluded.",
+          "url": null
+        }
+      ],
+      "notes": [
+        "MFX maps to DBV0005A SOT23-5. Height1.45max, body3.05×1.75max, full span3max; mold flash/protrusions excluded."
+      ],
+      "body_xy_max_mm": [
+        3.05,
+        1.75
+      ]
+    },
+    {
+      "code": "C84316",
+      "mpns": [
+        "SM6T6V8A"
+      ],
+      "legacy_instance_ids": [
+        "MainPower:D4"
+      ],
+      "legacy_design_quantity": 1,
+      "legacy_populated_quantity": 1,
+      "legacy_dnp_instance_ids": [],
+      "h1c_disposition": "retained_pending_native_inventory_reconcile",
+      "height_max_mm": 2.65,
+      "height_nominal_mm": null,
+      "projected_extent_max_mm": [
+        5.6,
+        3.95
+      ],
+      "projected_extent_nominal_mm": null,
+      "height_reference": "package seating plane / bottom termination; solder and assembly clearance excluded",
+      "evidence_status": "manufacturer_dimension_bound",
+      "sources": [
+        {
+          "path": "sources/pdf/sm6t.pdf",
+          "sha256": "b2bac6da92776e08191aeda5f108dfb0d5a18da02d1034d67a70848146fbbfe6",
+          "pdf_pages_1_based": [
+            6,
+            7
+          ],
+          "interpretation": "SMB total seated height conservatively A1max2.45 + A2max.20 =2.65; A1 alone excludes stand-off. Lead-to-lead Emax5.6, bodyE1max4.6.",
+          "url": null
+        }
+      ],
+      "notes": [
+        "SMB total seated height conservatively A1max2.45 + A2max.20 =2.65; A1 alone excludes stand-off. Lead-to-lead Emax5.6, bodyE1max4.6."
+      ],
+      "body_xy_max_mm": [
+        4.6,
+        3.95
+      ]
+    },
+    {
+      "code": "C86038",
+      "mpns": [
+        "GRM21BR71A106KE51L"
+      ],
+      "legacy_instance_ids": [
+        "MainPower:C11",
+        "MainPower:C12",
+        "MainPower:C14",
+        "MainPower:C17",
+        "MainPower:C24"
+      ],
+      "legacy_design_quantity": 5,
+      "legacy_populated_quantity": 5,
+      "legacy_dnp_instance_ids": [],
+      "h1c_disposition": "retained_pending_native_inventory_reconcile",
+      "height_max_mm": 1.4,
+      "height_nominal_mm": 1.25,
+      "projected_extent_max_mm": [
+        2.15,
+        1.4
+      ],
+      "projected_extent_nominal_mm": [
+        2,
+        1.25
+      ],
+      "height_reference": "package seating plane / bottom termination; solder and assembly clearance excluded",
+      "evidence_status": "manufacturer_dimension_bound",
+      "sources": [
+        {
+          "path": "sources/h1c-heights/GRM21BR71A106KE51.pdf",
+          "sha256": "e8432c7acfa982b24eb06dd145682f78051dc4649abbeb35bbca8646b1408e4f",
+          "pdf_pages_1_based": [
+            1
+          ],
+          "interpretation": "Exact Murata reference sheet (official PIM download): T1.25±0.15, L2.0±0.15, W1.25±0.15 mm. Use1.40, not merchant-derived1.35; approval sheet before ordering.",
+          "url": null
+        }
+      ],
+      "notes": [
+        "Exact Murata reference sheet (official PIM download): T1.25±0.15, L2.0±0.15, W1.25±0.15 mm. Use1.40, not merchant-derived1.35; approval sheet before ordering."
+      ]
+    },
+    {
+      "code": "C86039",
+      "mpns": [
+        "GRM21BR71A475KA73L"
+      ],
+      "legacy_instance_ids": [
+        "MainPower:C9"
+      ],
+      "legacy_design_quantity": 1,
+      "legacy_populated_quantity": 1,
+      "legacy_dnp_instance_ids": [],
+      "h1c_disposition": "retained_pending_native_inventory_reconcile",
+      "height_max_mm": 1.4,
+      "height_nominal_mm": 1.25,
+      "projected_extent_max_mm": [
+        2.15,
+        1.4
+      ],
+      "projected_extent_nominal_mm": [
+        2,
+        1.25
+      ],
+      "height_reference": "package seating plane / bottom termination; solder and assembly clearance excluded",
+      "evidence_status": "manufacturer_dimension_bound",
+      "sources": [
+        {
+          "path": "sources/h1c-heights/GRM21BR71A475KA73.pdf",
+          "sha256": "9a056ae9129e210beda011242b617589799bbffc695f8e277b739f2e0720c180",
+          "pdf_pages_1_based": [
+            1
+          ],
+          "interpretation": "Exact Murata reference sheet (official PIM download): T1.25±0.15, L2.0±0.15, W1.25±0.15 mm. Use1.40, not merchant-derived1.35; approval sheet before ordering.",
+          "url": null
+        }
+      ],
+      "notes": [
+        "Exact Murata reference sheet (official PIM download): T1.25±0.15, L2.0±0.15, W1.25±0.15 mm. Use1.40, not merchant-derived1.35; approval sheet before ordering."
+      ]
+    },
+    {
+      "code": "C95204",
+      "mpns": [
+        "RT0603BRD0710KL"
+      ],
+      "legacy_instance_ids": [
+        "MainPower:R6"
+      ],
+      "legacy_design_quantity": 1,
+      "legacy_populated_quantity": 1,
+      "legacy_dnp_instance_ids": [],
+      "h1c_disposition": "retained_pending_native_inventory_reconcile",
+      "height_max_mm": 0.55,
+      "height_nominal_mm": 0.45,
+      "projected_extent_max_mm": [
+        1.7,
+        0.9
+      ],
+      "projected_extent_nominal_mm": [
+        1.6,
+        0.8
+      ],
+      "height_reference": "package seating plane / bottom termination; solder and assembly clearance excluded",
+      "evidence_status": "manufacturer_dimension_bound",
+      "sources": [
+        {
+          "path": "sources/h1c-heights/RT0603BRD0710KL.pdf",
+          "sha256": "6f4d615f118360efe6a8ac9629295acd9d604de567b0455025fe81edfecfd0ef",
+          "pdf_pages_1_based": [
+            1
+          ],
+          "interpretation": "Exact Yageo RT specsheet: T0.45±0.10 mm; L1.6±0.1, W0.8±0.1.",
+          "url": null
+        }
+      ],
+      "notes": [
+        "Exact Yageo RT specsheet: T0.45±0.10 mm; L1.6±0.1, W0.8±0.1."
+      ]
+    },
+    {
+      "code": "C112137",
+      "mpns": [
+        "PAM8302AADCR"
+      ],
+      "legacy_instance_ids": [
+        "MainPower:U5"
+      ],
+      "legacy_design_quantity": 1,
+      "legacy_populated_quantity": 1,
+      "legacy_dnp_instance_ids": [],
+      "h1c_disposition": "retained_pending_native_inventory_reconcile",
+      "height_max_mm": 1.7,
+      "height_nominal_mm": 1.6,
+      "projected_extent_max_mm": [
+        4.95,
+        6.1
+      ],
+      "projected_extent_nominal_mm": [
+        4.9,
+        6
+      ],
+      "height_reference": "package seating plane / bottom termination; solder and assembly clearance excluded",
+      "evidence_status": "manufacturer_dimension_bound",
+      "sources": [
+        {
+          "path": "sources/pdf/pam8302a-datasheet.pdf",
+          "sha256": "fb2ab762c31b5fd45f352b116a5e528fa434e9f46aebbee2582e362fc64ef516",
+          "pdf_pages_1_based": [
+            10
+          ],
+          "interpretation": "AADCR is SO-8 lower table, not MSOP8. A1.40..1.50 is BODYheight; separate A1=.10...20 stand-off: total seated max1.50+.20=1.70. D4.85..4.95, complete E5.90..6.10; molded E0max3.95 and E1max3.90. Earlier1.50 misinterpretation retained in verification/h4-slim/history/PAM-SO8-height-correction.json.",
+          "url": null
+        }
+      ],
+      "notes": [
+        "AADCR is SO-8 lower table, not MSOP8. A1.40..1.50 is BODYheight; separate A1=.10...20 stand-off: total seated max1.50+.20=1.70. D4.85..4.95, complete E5.90..6.10; molded E0max3.95 and E1max3.90. Earlier1.50 misinterpretation retained in verification/h4-slim/history/PAM-SO8-height-correction.json."
+      ],
+      "body_xy_max_mm": [
+        4.95,
+        3.95
+      ],
+      "body_height_max_mm": 1.5,
+      "stand_off_max_mm": 0.2
+    },
+    {
+      "code": "C131337",
+      "mpns": [
+        "B2B-PH-K-S(LF)(SN)"
+      ],
+      "legacy_instance_ids": [
+        "MainPower:J3"
+      ],
+      "legacy_design_quantity": 1,
+      "legacy_populated_quantity": 1,
+      "legacy_dnp_instance_ids": [],
+      "h1c_disposition": "retained_pending_native_inventory_reconcile",
+      "height_max_mm": null,
+      "height_nominal_mm": 6,
+      "projected_extent_max_mm": null,
+      "projected_extent_nominal_mm": [
+        5.9,
+        4.5
+      ],
+      "height_reference": "package seating plane / bottom termination; solder and assembly clearance excluded",
+      "evidence_status": "nominal_only_maximum_unresolved",
+      "sources": [
+        {
+          "path": "sources/pdf/jst-ph.pdf",
+          "sha256": "53d4704a03e4fc2bf756a24d6c0dfaa80e9ef3a41ed28621a4eeba632967e8b9",
+          "pdf_pages_1_based": [
+            1,
+            2
+          ],
+          "interpretation": "B2B-PH-K-S top-entry header nominal6mm, 5.9×4.5. With PHR-2 mated height8mm nominal. Catalog does not state envelope tolerances; maximum and wire bend/extraction remain unresolved.",
+          "url": null
+        }
+      ],
+      "notes": [
+        "B2B-PH-K-S top-entry header nominal6mm, 5.9×4.5. With PHR-2 mated height8mm nominal. Catalog does not state envelope tolerances; maximum and wire bend/extraction remain unresolved."
+      ],
+      "mated_height_nominal_mm": 8,
+      "mated_height_max_mm": null,
+      "below_seating_plane_nominal_mm": 3.4
+    },
+    {
+      "code": "C132554",
+      "mpns": [
+        "TUSB320LAIRWBR"
+      ],
+      "legacy_instance_ids": [
+        "MainPower:U4"
+      ],
+      "legacy_design_quantity": 1,
+      "legacy_populated_quantity": 1,
+      "legacy_dnp_instance_ids": [],
+      "h1c_disposition": "retained_pending_native_inventory_reconcile",
+      "height_max_mm": 0.4,
+      "height_nominal_mm": null,
+      "projected_extent_max_mm": [
+        1.65,
+        1.65
+      ],
+      "projected_extent_nominal_mm": [
+        1.6,
+        1.6
+      ],
+      "height_reference": "package seating plane / bottom termination; solder and assembly clearance excluded",
+      "evidence_status": "manufacturer_dimension_bound",
+      "sources": [
+        {
+          "path": "sources/pdf/tusb320lai-datasheet.pdf",
+          "sha256": "62f7b3f65338e25ebd6fd46ef04474ba806b06b1cc04bc0b3d7b8191b01ca87d",
+          "pdf_pages_1_based": [
+            35
+          ],
+          "interpretation": "RWB0012A X2QFN A.4max; both sides1.55..1.65 mm.",
+          "url": null
+        }
+      ],
+      "notes": [
+        "RWB0012A X2QFN A.4max; both sides1.55..1.65 mm."
+      ]
+    },
+    {
+      "code": "C141836",
+      "mpns": [
+        "TLV62569DBVR"
+      ],
+      "legacy_instance_ids": [
+        "MainPower:U2"
+      ],
+      "legacy_design_quantity": 1,
+      "legacy_populated_quantity": 1,
+      "legacy_dnp_instance_ids": [],
+      "h1c_disposition": "retained_pending_native_inventory_reconcile",
+      "height_max_mm": 1.45,
+      "height_nominal_mm": null,
+      "projected_extent_max_mm": [
+        3.05,
+        3.0
+      ],
+      "projected_extent_nominal_mm": null,
+      "height_reference": "package seating plane / bottom termination; solder and assembly clearance excluded",
+      "evidence_status": "manufacturer_dimension_bound",
+      "sources": [
+        {
+          "path": "sources/pdf/tlv62569-datasheet.pdf",
+          "sha256": "1ba6f55dfe678d06d563acd6632f1f950a497d812270806021097b55cd81d3c4",
+          "pdf_pages_1_based": [
+            21
+          ],
+          "interpretation": "DBV0005A SOT23-5 height1.45max; body3.05×1.75max, full span3max; mold flash/protrusions excluded.",
+          "url": null
+        }
+      ],
+      "notes": [
+        "DBV0005A SOT23-5 height1.45max; body3.05×1.75max, full span3max; mold flash/protrusions excluded."
+      ],
+      "body_xy_max_mm": [
+        3.05,
+        1.75
+      ]
+    },
+    {
+      "code": "C318672",
+      "mpns": [
+        "CL10C6R8CB8NNNC"
+      ],
+      "legacy_instance_ids": [
+        "MainPower:C13"
+      ],
+      "legacy_design_quantity": 1,
+      "legacy_populated_quantity": 0,
+      "legacy_dnp_instance_ids": [
+        "MainPower:C13"
+      ],
+      "h1c_disposition": "retained_pending_native_inventory_reconcile",
+      "height_max_mm": 0.9,
+      "height_nominal_mm": 0.8,
+      "projected_extent_max_mm": [
+        1.7,
+        0.9
+      ],
+      "projected_extent_nominal_mm": [
+        1.6,
+        0.8
+      ],
+      "height_reference": "package seating plane / bottom termination; solder and assembly clearance excluded",
+      "evidence_status": "manufacturer_dimension_bound",
+      "sources": [
+        {
+          "path": "sources/h1c-heights/CL10C6R8CB8NNN.html",
+          "sha256": "8adb9c30a5ecc85d1d1d0bd50cbec0d5517dc9db785107d51af08ba280159670",
+          "pdf_pages_1_based": [],
+          "interpretation": "Exact Samsung official page L/W/T: 1.60±0.10 / 0.80±0.10 / 0.80±0.10 mm. Published design-reference dimensions, not measured lot.",
+          "url": "https://product.samsungsem.com/mlcc/CL10C6R8CB8NNN.do"
+        }
+      ],
+      "notes": [
+        "Exact Samsung official page L/W/T: 1.60±0.10 / 0.80±0.10 / 0.80±0.10 mm. Published design-reference dimensions, not measured lot."
+      ]
+    },
+    {
+      "code": "C318884",
+      "mpns": [
+        "TS-1187A-B-A-B"
+      ],
+      "legacy_instance_ids": [
+        "MainPower:SW1",
+        "MainPower:SW2",
+        "MainPower:SW3"
+      ],
+      "legacy_design_quantity": 3,
+      "legacy_populated_quantity": 3,
+      "legacy_dnp_instance_ids": [],
+      "h1c_disposition": "retained_pending_native_inventory_reconcile",
+      "height_max_mm": 1.55,
+      "height_nominal_mm": 1.5,
+      "projected_extent_max_mm": [
+        6.75,
+        5.15
+      ],
+      "projected_extent_nominal_mm": [
+        6.5,
+        5.1
+      ],
+      "height_reference": "package seating plane / bottom termination; solder and assembly clearance excluded",
+      "evidence_status": "manufacturer_dimension_bound",
+      "sources": [
+        {
+          "path": "sources/pdf/tactile-c318884.pdf",
+          "sha256": "64b75233cadaceb75ab3f3e33b532af8d04de98821c910ea13eb76c5fd1eed34",
+          "pdf_pages_1_based": [
+            1
+          ],
+          "interpretation": "TS-1187A-B-A-B: middle ordering code A is height1.5, figureH±.05. FirstB is160gf operating force, lastB brass keystake. Body5.1±.05 square, lead-span6.5±.25.",
+          "url": null
+        }
+      ],
+      "notes": [
+        "TS-1187A-B-A-B: middle ordering code A is height1.5, figureH±.05. FirstB is160gf operating force, lastB brass keystake. Body5.1±.05 square, lead-span6.5±.25."
+      ],
+      "body_xy_max_mm": [
+        5.15,
+        5.15
+      ],
+      "actuation_stroke_mm": {
+        "figure": ".2±.1",
+        "specification": ".25 nominal",
+        "conflict_unresolved": true
+      }
+    },
+    {
+      "code": "C365743",
+      "mpns": [
+        "ES7210"
+      ],
+      "legacy_instance_ids": [
+        "AudioFrontEnd:U101"
+      ],
+      "legacy_design_quantity": 1,
+      "legacy_populated_quantity": 1,
+      "legacy_dnp_instance_ids": [],
+      "h1c_disposition": "retained_pending_native_inventory_reconcile",
+      "height_max_mm": 0.8,
+      "height_nominal_mm": 0.75,
+      "projected_extent_max_mm": null,
+      "projected_extent_nominal_mm": [
+        4,
+        4
+      ],
+      "height_reference": "package seating plane / bottom termination; solder and assembly clearance excluded",
+      "evidence_status": "manufacturer_dimension_bound",
+      "sources": [
+        {
+          "path": "sources/pdf/es7210-rev22-datasheet.pdf",
+          "sha256": "2928a1e361e8f549b189e596c766630a19a18e5a6f196702f3e153bccc20fce1",
+          "pdf_pages_1_based": [
+            10
+          ],
+          "interpretation": "QFN32 total thickness A.70/.75/.80mm. Body4.00 BSC is basic dimension, not a separately specified max.",
+          "url": null
+        }
+      ],
+      "notes": [
+        "QFN32 total thickness A.70/.75/.80mm. Body4.00 BSC is basic dimension, not a separately specified max."
+      ]
+    },
+    {
+      "code": "C407504",
+      "mpns": [
+        "0603WAF9003T5E"
+      ],
+      "legacy_instance_ids": [
+        "MainPower:R9"
+      ],
+      "legacy_design_quantity": 1,
+      "legacy_populated_quantity": 1,
+      "legacy_dnp_instance_ids": [],
+      "h1c_disposition": "retained_pending_native_inventory_reconcile",
+      "height_max_mm": 0.55,
+      "height_nominal_mm": 0.45,
+      "projected_extent_max_mm": [
+        1.7,
+        0.9
+      ],
+      "projected_extent_nominal_mm": [
+        1.6,
+        0.8
+      ],
+      "height_reference": "package seating plane / bottom termination; solder and assembly clearance excluded",
+      "evidence_status": "manufacturer_dimension_bound",
+      "sources": [
+        {
+          "path": "sources/pdf/uniroyal-0603-resistors.pdf",
+          "sha256": "d20b4e5f35745009db079d282eee44b798b9bd27c26033ae50d6a7cd4fc6b9cb",
+          "pdf_pages_1_based": [
+            4
+          ],
+          "interpretation": "Uniroyal thick-film 0603: L1.60±0.10, W0.80±0.10, H0.45±0.10 mm.",
+          "url": null
+        }
+      ],
+      "notes": [
+        "Uniroyal thick-film 0603: L1.60±0.10, W0.80±0.10, H0.45±0.10 mm."
+      ]
+    },
+    {
+      "code": "C481302",
+      "mpns": [
+        "ZTS6216"
+      ],
+      "legacy_instance_ids": [
+        "AudioFrontEnd:MIC101",
+        "AudioFrontEnd:MIC102"
+      ],
+      "legacy_design_quantity": 2,
+      "legacy_populated_quantity": 2,
+      "legacy_dnp_instance_ids": [],
+      "h1c_disposition": "retained_pending_native_inventory_reconcile",
+      "height_max_mm": 1.1,
+      "height_nominal_mm": 1,
+      "projected_extent_max_mm": [
+        2.85,
+        1.95
+      ],
+      "projected_extent_nominal_mm": [
+        2.75,
+        1.85
+      ],
+      "height_reference": "package seating plane / bottom termination; solder and assembly clearance excluded",
+      "evidence_status": "manufacturer_dimension_bound",
+      "sources": [
+        {
+          "path": "sources/pdf/zts6216-datasheet.pdf",
+          "sha256": "6182ab4592edea6b49ec6a94b8d31d5d1efcdc11904bd572796a105ff9f68eb1",
+          "pdf_pages_1_based": [
+            6,
+            7
+          ],
+          "interpretation": "ZTS6216 p6 L2.75±.10 W1.85±.10 H1.00±.10, top acoustic port .50±.05. p7 legacy model/text contradiction retained; no through-PCB sound hole inferred.",
+          "url": null
+        }
+      ],
+      "notes": [
+        "ZTS6216 p6 L2.75±.10 W1.85±.10 H1.00±.10, top acoustic port .50±.05. p7 legacy model/text contradiction retained; no through-PCB sound hole inferred."
+      ],
+      "acoustic_port_offset_for_current_rotation_mm": [
+        0,
+        -0.625
+      ],
+      "sealing_interface_requires_tolerance_stack": true
+    },
+    {
+      "code": "C861338",
+      "mpns": [
+        "RT0603BRD0734K8L"
+      ],
+      "legacy_instance_ids": [
+        "MainPower:R5"
+      ],
+      "legacy_design_quantity": 1,
+      "legacy_populated_quantity": 1,
+      "legacy_dnp_instance_ids": [],
+      "h1c_disposition": "retained_pending_native_inventory_reconcile",
+      "height_max_mm": 0.55,
+      "height_nominal_mm": 0.45,
+      "projected_extent_max_mm": [
+        1.7,
+        0.9
+      ],
+      "projected_extent_nominal_mm": [
+        1.6,
+        0.8
+      ],
+      "height_reference": "package seating plane / bottom termination; solder and assembly clearance excluded",
+      "evidence_status": "manufacturer_dimension_bound",
+      "sources": [
+        {
+          "path": "sources/h1c-heights/RT0603BRD0734K8L.pdf",
+          "sha256": "a223324c0e34bfb8de42f31b067245584d28871fe75b15fc7a431dd0f54327ab",
+          "pdf_pages_1_based": [
+            1
+          ],
+          "interpretation": "Exact Yageo RT specsheet: T0.45±0.10 mm; L1.6±0.1, W0.8±0.1.",
+          "url": null
+        }
+      ],
+      "notes": [
+        "Exact Yageo RT specsheet: T0.45±0.10 mm; L1.6±0.1, W0.8±0.1."
+      ]
+    },
+    {
+      "code": "C962342",
+      "mpns": [
+        "ES8311"
+      ],
+      "legacy_instance_ids": [
+        "AudioFrontEnd:U102"
+      ],
+      "legacy_design_quantity": 1,
+      "legacy_populated_quantity": 1,
+      "legacy_dnp_instance_ids": [],
+      "h1c_disposition": "retained_pending_native_inventory_reconcile",
+      "height_max_mm": 0.6,
+      "height_nominal_mm": 0.55,
+      "projected_extent_max_mm": null,
+      "projected_extent_nominal_mm": [
+        3,
+        3
+      ],
+      "height_reference": "package seating plane / bottom termination; solder and assembly clearance excluded",
+      "evidence_status": "manufacturer_dimension_bound",
+      "sources": [
+        {
+          "path": "sources/pdf/es8311-rev10-datasheet.pdf",
+          "sha256": "be42a2cb09093378feaccf55c227be579edc5a17786a11cc34254ea91264538a",
+          "pdf_pages_1_based": [
+            30
+          ],
+          "interpretation": "QFN20 total thickness A.50/.55/.60mm. Body3.00 BSC is basic dimension, not a separately specified max.",
+          "url": null
+        }
+      ],
+      "notes": [
+        "QFN20 total thickness A.50/.55/.60mm. Body3.00 BSC is basic dimension, not a separately specified max."
+      ]
+    },
+    {
+      "code": "C2149796",
+      "mpns": [
+        "TPS22919DCKR"
+      ],
+      "legacy_instance_ids": [
+        "AudioFrontEnd:U103"
+      ],
+      "legacy_design_quantity": 1,
+      "legacy_populated_quantity": 1,
+      "legacy_dnp_instance_ids": [],
+      "h1c_disposition": "retained_pending_native_inventory_reconcile",
+      "height_max_mm": 1.1,
+      "height_nominal_mm": null,
+      "projected_extent_max_mm": [
+        2.15,
+        2.4
+      ],
+      "projected_extent_nominal_mm": null,
+      "height_reference": "package seating plane / bottom termination; solder and assembly clearance excluded",
+      "evidence_status": "manufacturer_dimension_bound",
+      "sources": [
+        {
+          "path": "sources/h1-audio/tps22919.pdf",
+          "sha256": "743c59b01fb0891d2d0f1faba779161cd2d2b6c18edf68e6d5b3279016240c84",
+          "pdf_pages_1_based": [
+            24
+          ],
+          "interpretation": "DCK0006A SC70: A1.1max, body2.15×1.4max, full lead span2.4max; mold flash excluded.",
+          "url": null
+        }
+      ],
+      "notes": [
+        "DCK0006A SC70: A1.1max, body2.15×1.4max, full lead span2.4max; mold flash excluded."
+      ],
+      "body_xy_max_mm": [
+        2.15,
+        1.4
+      ]
+    },
+    {
+      "code": "C2168319",
+      "mpns": [
+        "C1206C104J3GACTU"
+      ],
+      "legacy_instance_ids": [
+        "AudioFrontEnd:C111",
+        "AudioFrontEnd:C114"
+      ],
+      "legacy_design_quantity": 2,
+      "legacy_populated_quantity": 2,
+      "legacy_dnp_instance_ids": [],
+      "h1c_disposition": "retained_pending_native_inventory_reconcile",
+      "height_max_mm": 1.8,
+      "height_nominal_mm": 1.6,
+      "projected_extent_max_mm": [
+        3.4,
+        1.8
+      ],
+      "projected_extent_nominal_mm": [
+        3.2,
+        1.6
+      ],
+      "height_reference": "package seating plane / bottom termination; solder and assembly clearance excluded",
+      "evidence_status": "manufacturer_dimension_bound",
+      "sources": [
+        {
+          "path": "sources/h1c-heights/C1206C104J3GACTU.pdf",
+          "sha256": "bc3533bf41cd41cf374d674b9b3e8280754a37ec943082de35b757cb79dd8eca",
+          "pdf_pages_1_based": [
+            1
+          ],
+          "interpretation": "Exact KEMET sheet T1.6±0.2, L3.2±0.2, W1.6±0.2 mm. This 1206 C0G is taller than the ADC/DAC.",
+          "url": null
+        }
+      ],
+      "notes": [
+        "Exact KEMET sheet T1.6±0.2, L3.2±0.2, W1.6±0.2 mm. This 1206 C0G is taller than the ADC/DAC."
+      ]
+    },
+    {
+      "code": "C2913202",
+      "mpns": [
+        "ESP32-S3-WROOM-1-N16R8"
+      ],
+      "legacy_instance_ids": [
+        "MainPower:U1"
+      ],
+      "legacy_design_quantity": 1,
+      "legacy_populated_quantity": 1,
+      "legacy_dnp_instance_ids": [],
+      "h1c_disposition": "retained_pending_native_inventory_reconcile",
+      "height_max_mm": 3.25,
+      "height_nominal_mm": 3.1,
+      "projected_extent_max_mm": [
+        18.2,
+        25.7
+      ],
+      "projected_extent_nominal_mm": [
+        18,
+        25.5
+      ],
+      "height_reference": "package seating plane / bottom termination; solder and assembly clearance excluded",
+      "evidence_status": "manufacturer_dimension_bound",
+      "sources": [
+        {
+          "path": "sources/pdf/esp32-s3-wroom-1-datasheet.pdf",
+          "sha256": "27d71971da07c280c6068d08c74720d1a25b8f20cf8494dc1765bdd28d40d435",
+          "pdf_pages_1_based": [
+            42
+          ],
+          "interpretation": "WROOM-1 (PCB antenna, not1U):18±.2 by25.5±.2, thickness3.1±.15mm. PCB antenna RF keepout is separate from package envelope.",
+          "url": null
+        }
+      ],
+      "notes": [
+        "WROOM-1 (PCB antenna, not1U):18±.2 by25.5±.2, thickness3.1±.15mm. PCB antenna RF keepout is separate from package envelope."
+      ],
+      "rf_keepout_required": true
+    },
+    {
+      "code": "C2939725",
+      "mpns": [
+        "SS-12D07VG3"
+      ],
+      "legacy_instance_ids": [
+        "MainPower:SW4"
+      ],
+      "legacy_design_quantity": 1,
+      "legacy_populated_quantity": 1,
+      "legacy_dnp_instance_ids": [],
+      "h1c_disposition": "retained_pending_native_inventory_reconcile",
+      "height_max_mm": 7.9,
+      "height_nominal_mm": 7.7,
+      "projected_extent_max_mm": [
+        8.8,
+        4.5
+      ],
+      "projected_extent_nominal_mm": [
+        8.7,
+        4.4
+      ],
+      "height_reference": "body underside assumed flush with PCB component face; verify against native mounting datum",
+      "evidence_status": "manufacturer_dimension_bound",
+      "sources": [
+        {
+          "path": "sources/pdf/ss12d07vg3-c2939725.pdf",
+          "sha256": "2d6b1dcdebf62217b50fb7266d0cb3210cd65637e28ca7b0226caec90962917a",
+          "pdf_pages_1_based": [
+            1
+          ],
+          "interpretation": "Body4.7 plus actuator3.0 above underside seating assumption; each general ±.1 gives7.9 bound. Body8.7×4.4 ±.1. THT tail beneath board is separate; native seating/PCB datum requires cross-check.",
+          "url": null
+        }
+      ],
+      "notes": [
+        "Body4.7 plus actuator3.0 above underside seating assumption; each general ±.1 gives7.9 bound. Body8.7×4.4 ±.1. THT tail beneath board is separate; native seating/PCB datum requires cross-check."
+      ],
+      "seating_datum_validation": "pending",
+      "below_seating_plane_max_mm": 2.8
+    },
+    {
+      "code": "C3039735",
+      "mpns": [
+        "XAL4020-222ME"
+      ],
+      "legacy_instance_ids": [
+        "MainPower:L1"
+      ],
+      "legacy_design_quantity": 1,
+      "legacy_populated_quantity": 1,
+      "legacy_dnp_instance_ids": [],
+      "h1c_disposition": "retained_pending_native_inventory_reconcile",
+      "height_max_mm": 2.1,
+      "height_nominal_mm": null,
+      "projected_extent_max_mm": [
+        4.3,
+        4.3
+      ],
+      "projected_extent_nominal_mm": [
+        4,
+        4
+      ],
+      "height_reference": "package seating plane / bottom termination; solder and assembly clearance excluded",
+      "evidence_status": "manufacturer_dimension_bound",
+      "sources": [
+        {
+          "path": "sources/h1c-heights/xal40xx.pdf",
+          "sha256": "b26cf975bd56a807173b05665bddd49ed49323400330eb8f6fa63e24ff6d7d15",
+          "pdf_pages_1_based": [
+            4
+          ],
+          "interpretation": "XAL4020 -222 row height2.1max and body4±.3 both axes. Note optional tin-lead/SAC terminations may be .13mm taller before mounting; ME standard termination identity must remain unchanged.",
+          "url": null
+        }
+      ],
+      "notes": [
+        "XAL4020 -222 row height2.1max and body4±.3 both axes. Note optional tin-lead/SAC terminations may be .13mm taller before mounting; ME standard termination identity must remain unchanged."
+      ]
+    },
+    {
+      "code": "C3662807",
+      "mpns": [
+        "TPS259474ARPWR"
+      ],
+      "legacy_instance_ids": [
+        "MainPower:U6"
+      ],
+      "legacy_design_quantity": 1,
+      "legacy_populated_quantity": 1,
+      "legacy_dnp_instance_ids": [],
+      "h1c_disposition": "retained_pending_native_inventory_reconcile",
+      "height_max_mm": 1.0,
+      "height_nominal_mm": null,
+      "projected_extent_max_mm": [
+        2.1,
+        2.1
+      ],
+      "projected_extent_nominal_mm": [
+        2,
+        2
+      ],
+      "height_reference": "package seating plane / bottom termination; solder and assembly clearance excluded",
+      "evidence_status": "manufacturer_dimension_bound",
+      "sources": [
+        {
+          "path": "sources/pdf/tps25947-datasheet.pdf",
+          "sha256": "8f96de389903091650d4f462dcfad3210071c3ae7093623a7978f34baf8a65b4",
+          "pdf_pages_1_based": [
+            72
+          ],
+          "interpretation": "RPW0010A VQFN-HR total height1.0max, body1.9..2.1mm both axes.",
+          "url": null
+        }
+      ],
+      "notes": [
+        "RPW0010A VQFN-HR total height1.0max, body1.9..2.1mm both axes."
+      ]
+    },
+    {
+      "code": "C49261571",
+      "mpns": [
+        "HX-TYPE-C 16P 180 LT H13.0"
+      ],
+      "legacy_instance_ids": [
+        "MainPower:J1"
+      ],
+      "legacy_design_quantity": 1,
+      "legacy_populated_quantity": 1,
+      "legacy_dnp_instance_ids": [],
+      "h1c_disposition": "superseded_by_C5291559",
+      "height_max_mm": null,
+      "height_nominal_mm": null,
+      "projected_extent_max_mm": null,
+      "projected_extent_nominal_mm": null,
+      "height_reference": "package seating plane / bottom termination; solder and assembly clearance excluded",
+      "evidence_status": "nominal_only_maximum_unresolved",
+      "sources": [
+        {
+          "path": "sources/pdf/usb-vertical-c49261571.pdf",
+          "sha256": "4ace81780e8dfffaacbb5c9992961c7cdc1f330d50584b7cd7326280ee413498",
+          "pdf_pages_1_based": [
+            1
+          ],
+          "interpretation": "Superseded legacy USB has unresolved seating-height interpretation and known NPTH/slot copper clearance failure. Do not inherit package-nameH13 as a verified board height.",
+          "url": null
+        }
+      ],
+      "notes": [
+        "Superseded legacy USB has unresolved seating-height interpretation and known NPTH/slot copper clearance failure. Do not inherit package-nameH13 as a verified board height."
+      ]
+    },
+    {
+      "code": "C5291559",
+      "mpns": [
+        "USB4145-03-0230-C"
+      ],
+      "legacy_instance_ids": [],
+      "proposed_h1c_instance_ids": [
+        "MainPower:J1"
+      ],
+      "height_max_mm": 7.66,
+      "height_nominal_mm": 7.46,
+      "projected_extent_max_mm": [
+        9.14,
+        3.89
+      ],
+      "projected_extent_nominal_mm": [
+        8.94,
+        3.69
+      ],
+      "height_reference": "package seating plane / bottom termination; solder and assembly clearance excluded",
+      "evidence_status": "manufacturer_dimension_bound",
+      "sources": [
+        {
+          "path": "sources/h1b-usb/USB4145-C5291559.pdf",
+          "sha256": "c38c5977f6123b0178fa25853140c16bb2d8c70808f2203f3ab604ce31d18516",
+          "pdf_pages_1_based": [
+            1,
+            2
+          ],
+          "interpretation": "GCT USB4145-03-0230-C: height7.46, width8.94, depth3.69; unqualified two-decimal dimensions use title-block±.20. Thus max7.66/9.14/3.89. S stake2.30±.10 below seat; complete footprint DFM and connector insertion force independent.",
+          "url": null
+        }
+      ],
+      "notes": [
+        "GCT USB4145-03-0230-C: height7.46, width8.94, depth3.69; unqualified two-decimal dimensions use title-block±.20. Thus max7.66/9.14/3.89. S stake2.30±.10 below seat; complete footprint DFM and connector insertion force independent."
+      ],
+      "below_seating_plane_max_mm": 2.4,
+      "h1c_disposition": "new_replacement"
+    },
+    {
+      "code": "C596730",
+      "mpns": [
+        "FH12-20S-0.5SH(55)"
+      ],
+      "legacy_instance_ids": [],
+      "proposed_h1c_instance_ids": [
+        "MainPower:J2",
+        "AudioFrontEnd:J101"
+      ],
+      "height_max_mm": 2.2,
+      "height_nominal_mm": 2,
+      "projected_extent_max_mm": [
+        14.4,
+        6.9
+      ],
+      "projected_extent_nominal_mm": [
+        14.1,
+        6.4
+      ],
+      "height_reference": "drawing reference b, lead coplanarity up to .1mm separate",
+      "evidence_status": "manufacturer_dimension_bound",
+      "sources": [
+        {
+          "path": "sources/h1c-heights/FH12-Hirose-EDC3-150229-11.pdf",
+          "sha256": "1a3abf123335cb8ee809fb5f47805b5129065f50a45f6fa136ed982b590a87b6",
+          "pdf_pages_1_based": [
+            1,
+            5
+          ],
+          "interpretation": "Hirose EDC3-150229-11 p1 <34contacts; p5 exact20pin row D14.1±.3. Height2±.2 relative b datum; full depth upper estimate5.6+.3 plus .8+.2=6.9. Lead coplanarity.1max is separate; open-latch(4.8) is reference only. Actual locked envelope does not permit installation without latch access.",
+          "url": null
+        }
+      ],
+      "notes": [
+        "Hirose EDC3-150229-11 p1 <34contacts; p5 exact20pin row D14.1±.3. Height2±.2 relative b datum; full depth upper estimate5.6+.3 plus .8+.2=6.9. Lead coplanarity.1max is separate; open-latch(4.8) is reference only. Actual locked envelope does not permit installation without latch access."
+      ],
+      "lead_coplanarity_max_mm": 0.1,
+      "latch_open_height_reference_mm": 4.8,
+      "latch_open_height_max_mm": null,
+      "ffc_end_thickness_nominal_mm": 0.3,
+      "h1c_disposition": "new_replacement",
+      "source_host_note": "Manufacturer-authored Hirose drawing mirrored by SnapEDA; official direct-download403 preserved"
+    },
+    {
+      "code": "C160404",
+      "mpns": [
+        "SM04B-SRSS-TB(LF)(SN)"
+      ],
+      "legacy_instance_ids": [],
+      "proposed_h1c_instance_ids": [
+        "AudioFrontEnd:J102",
+        "AudioFrontEnd:J103",
+        "MicLeft:J201",
+        "MicRight:J301"
+      ],
+      "height_max_mm": null,
+      "height_nominal_mm": 2.95,
+      "projected_extent_max_mm": null,
+      "projected_extent_nominal_mm": [
+        6,
+        4.95
+      ],
+      "height_reference": "package seating plane / bottom termination; solder and assembly clearance excluded",
+      "evidence_status": "nominal_only_maximum_unresolved",
+      "sources": [
+        {
+          "path": "sources/h1c-heights/jst-SH-official.pdf",
+          "sha256": "ea3071ca5ee5a6069eba534fa39a10f34c9fb742ee42135a69ab4156bfa0f5de",
+          "pdf_pages_1_based": [
+            1,
+            2,
+            3
+          ],
+          "interpretation": "JST SM04B-SRSS-TB(LF)(SN) side entry: body2.9 + drawing standoff.05 => seating height2.95 nominal; B6mm, projection4.25+.7=4.95nom. No drawing envelope tolerance given. Engineering3.2mm space allocation is provisional, not max certification.",
+          "url": null
+        }
+      ],
+      "notes": [
+        "JST SM04B-SRSS-TB(LF)(SN) side entry: body2.9 + drawing standoff.05 => seating height2.95 nominal; B6mm, projection4.25+.7=4.95nom. No drawing envelope tolerance given. Engineering3.2mm space allocation is provisional, not max certification."
+      ],
+      "body_height_nominal_mm": 2.9,
+      "engineering_space_allocation_mm": 3.2,
+      "h1c_disposition": "new_mic_interconnect",
+      "mated_wire_bend_and_extraction": "pending"
+    }
+  ],
+  "open_items": [
+    "JST PH C131337 maximum tolerance, mating housing and extraction/wire bend envelope unresolved.",
+    "JST SH C160404 published nominal only; verify manufacturer tolerance or actual dimension-controlled part before fit release.",
+    "Hirose open-latch4.8mm is reference dimension; preserve opening and insertion access, full20pin continuity/current return and cable bend independently.",
+    "Old C49261571 is inactive H1C, its unresolved historical height does not authorize its reuse.",
+    "SS12 mounting datum and all THT tails need actual H1C footprint/board reconciliation.",
+    "QFN BSC in-plane sizes and molded flash exclusions need explicit geometry allowance, not false maximum claims.",
+    "No electrolytic capacitor exists among the frozen55unique codes; XAL inductor and connectors dominate local heights.",
+    "New actual164native instance inventory and all positions are not verified by this register.",
+    "Inventory/stock and actual purchased dimensions have not been verified."
+  ]
+}

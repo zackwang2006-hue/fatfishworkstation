@@ -1,0 +1,260 @@
+{
+  "status": "FROZEN_STEP_PROFILE_EXTRACTION_AND_SOURCE_DIMENSION_MAP",
+  "sources": [
+    {
+      "name": "S6_01_upper_case",
+      "path_from_project": "mechanical/H6-body/support/output/S6_01_upper_case.step",
+      "sha256": "db382dc6047645e124a3bdf99841518a9b36a64a24051e4763c24f8502750cd6",
+      "valid_single_STEP": true,
+      "volume_mm3": 91953.96424732648
+    },
+    {
+      "name": "S6_02_bottom_cover",
+      "path_from_project": "mechanical/H6-body/support/output/S6_02_bottom_cover.step",
+      "sha256": "fa0518961ab21797d5cfc7dfbb5a66b777696e5d8e487e94646bd33e1e255c60",
+      "valid_single_STEP": true,
+      "volume_mm3": 46972.46391544249
+    },
+    {
+      "name": "S6_03_steel_ballast_12mm",
+      "path_from_project": "mechanical/H6-body/support/output/S6_03_steel_ballast_12mm.step",
+      "sha256": "f535190c98ae373c2ff1c6b7fe17a1a651e49f194ff4a5312753fc448795638a",
+      "valid_single_STEP": true,
+      "volume_mm3": 233161.42004466418
+    },
+    {
+      "name": "S6_13_cover_nut_1",
+      "path_from_project": "mechanical/H6-body/support/output/S6_13_cover_nut_1.step",
+      "sha256": "edc8b174fa1e936d0f39bd1fb222382bf60052ceca06dc41620a85d21c5a643f",
+      "valid_single_STEP": true,
+      "volume_mm3": 33.48379314671955
+    },
+    {
+      "name": "S6_14_M2p5x6_cover_screw_1",
+      "path_from_project": "mechanical/H6-body/support/output/S6_14_M2p5x6_cover_screw_1.step",
+      "sha256": "e7b39fb79645dbe8d833f9ace6dea43ddfcdacb5053787f8bc97495acf2f93eb",
+      "valid_single_STEP": true,
+      "volume_mm3": 39.75637016024732
+    },
+    {
+      "name": "S6_11_M3x18_root_screw_1",
+      "path_from_project": "mechanical/H6-body/support/output/S6_11_M3x18_root_screw_1.step",
+      "sha256": "25af086b136b979f0a8a940522468588df7bc83cce59a924866b1854a0b7e33a",
+      "valid_single_STEP": true,
+      "volume_mm3": 190.39039763823277
+    },
+    {
+      "name": "S6_10_root_washer_1",
+      "path_from_project": "mechanical/H6-body/support/output/S6_10_root_washer_1.step",
+      "sha256": "223c0739349b987b65c29eb8fab2a4c003aa71da2aa6234e438a946c09c6c83e",
+      "valid_single_STEP": true,
+      "volume_mm3": 10.115928344559357
+    },
+    {
+      "name": "S6_07_M3x12_hex_foot_bolt_1",
+      "path_from_project": "mechanical/H6-body/support/output/S6_07_M3x12_hex_foot_bolt_1.step",
+      "sha256": "9580956335fbfd046bac2a62e290fd1a98e5ccc3d47f522e45056b4196c339de",
+      "valid_single_STEP": true,
+      "volume_mm3": 137.21753857594138
+    },
+    {
+      "name": "S6_08_level_nut_1",
+      "path_from_project": "mechanical/H6-body/support/output/S6_08_level_nut_1.step",
+      "sha256": "c8e2ce0a99571a26e7706dd8adb094f654cefb68913fe022a36adb999bfcb5e7",
+      "valid_single_STEP": true,
+      "volume_mm3": 45.90884398543102
+    },
+    {
+      "name": "S6_09_foot_spacer_1",
+      "path_from_project": "mechanical/H6-body/support/output/S6_09_foot_spacer_1.step",
+      "sha256": "5ee3e5964626fe9ded4376c12c4c5ff47fc01cf00b3afc26348a96d2607477b4",
+      "valid_single_STEP": true,
+      "volume_mm3": 123.55883906568923
+    }
+  ],
+  "support_parameters": {
+    "path": "mechanical/H6-body/support/parameters.json",
+    "sha256": "37d086e26f2802c83a4beed2dc506cc2b839db505dcd25d888863a4f9c99614e"
+  },
+  "analytic_M2p5_cover_faces": [
+    {
+      "type": "cylinder",
+      "radius_mm": 1.4,
+      "surface_centroid_mm": [
+        -61.9999999999999,
+        -52.99999999999999,
+        -17.275000000000002
+      ],
+      "area_mm2": 4.838052686528606
+    },
+    {
+      "type": "cylinder",
+      "radius_mm": 2.6,
+      "surface_centroid_mm": [
+        -62.00000000000017,
+        -53.0,
+        -18.875
+      ],
+      "area_mm2": 4.084070449666462
+    },
+    {
+      "type": "cone",
+      "reference_radius_mm": 2.6,
+      "semiangle_rad": 0.785398163397,
+      "surface_centroid_mm": [
+        -61.999999999999865,
+        -53.0,
+        -18.209999999999724
+      ],
+      "area_mm2": 21.32583810316444
+    }
+  ],
+  "interfaces": {
+    "M2p5_cover": {
+      "role": "printed upper nut pocket and printed bottom-cover screw clearance",
+      "world_axes_xy": [
+        [
+          -62,
+          -53
+        ],
+        [
+          62,
+          -53
+        ],
+        [
+          -62,
+          73
+        ],
+        [
+          62,
+          73
+        ]
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "upper_pocket_AF_mm": 5.2,
+      "upper_pocket_Z_mm": [
+        -15.6,
+        -13.3
+      ],
+      "metal_nut_AF_mm": 5,
+      "metal_nut_Z_mm": [
+        -15.5,
+        -13.5
+      ],
+      "upper_shank_diameter_mm": 2.8,
+      "upper_pocket_entry_direction_first_mount": [
+        1,
+        0,
+        0
+      ],
+      "lower_cover_Z_mm": [
+        -19,
+        -17
+      ],
+      "lower_through_diameter_mm": 2.8,
+      "lower_mouth_diameter_mm": 5.2,
+      "mouth_cyl_Z_mm": [
+        -19,
+        -18.75
+      ],
+      "cone_Z_mm": [
+        -18.75,
+        -17.55
+      ],
+      "cone_included_angle_deg": 90,
+      "screw_head_max_diameter_mm": 5,
+      "screw_shank_diameter_mm": 2.5,
+      "screw_head_bottom_Z_mm": -19,
+      "screw_head_cone_Z_mm": [
+        -18.75,
+        -17.5
+      ],
+      "screw_tip_Z_mm": -13
+    },
+    "M3_root": {
+      "role": "steel ballast shank hole plus printed cover tool access; NOT a printed bearing replacement",
+      "world_axes_xy": [
+        [
+          -5,
+          36
+        ],
+        [
+          5,
+          36
+        ],
+        [
+          -5,
+          48
+        ],
+        [
+          5,
+          48
+        ]
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "steel_shank_hole_diameter_mm": 3.4,
+      "printed_cover_tool_hole_diameter_mm": 6.6,
+      "cap_head_diameter_mm": 5.5,
+      "cap_head_height_mm": 3,
+      "washer_OD_mm": 6,
+      "washer_ID_mm": 3.2,
+      "washer_thickness_mm": 0.5,
+      "cover_tool_radial_clearance_to_head_mm": 0.55,
+      "cover_tool_radial_clearance_to_washer_mm": 0.3
+    },
+    "M3_foot": {
+      "role": "steel captured nut/steel spacer load path, plastic cover only clearance",
+      "world_axes_xy": [
+        [
+          -67,
+          -30
+        ],
+        [
+          67,
+          -30
+        ],
+        [
+          0,
+          73.5
+        ]
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "steel_pocket_AF_mm": 5.8,
+      "steel_pocket_opening_Z_mm": -16,
+      "steel_pocket_roof_Z_mm": -12.6,
+      "actual_pocket_depth_mm": 3.4,
+      "metal_nut_AF_mm": 5.5,
+      "metal_nut_thickness_mm": 2.4,
+      "steel_hole_diameter_mm": 3.4,
+      "spacer_OD_mm": 8,
+      "spacer_ID_mm": 3.4,
+      "spacer_length_mm": 3,
+      "printed_cover_hole_diameter_mm": 8.7,
+      "nominal_spacer_radial_clearance_mm": 0.35,
+      "hex_head_AF_mm": 5.5,
+      "hex_head_height_mm": 2,
+      "load_rule": "Rubber→metal hex head→3mm steel spacer→steel ballast. Polymer coupon cannot qualify this compression path."
+    }
+  },
+  "source_script": {
+    "path": "mechanical/H6-body/build_support.py",
+    "sha256": "f1f653c176e4bfe248a7bb92d3a446e7e67e37dbf493b8e722851a0cebcbd3cc"
+  },
+  "limits": [
+    "Threads remain nominal CAD envelopes; actual purchased thread/head tolerance is unknown.",
+    "Profile coupons do not reproduce entire base warp, tool ergonomics or structural load.",
+    "SLA calibration c is per-flat/per-radius; no role-part geometry changes."
+  ]
+}

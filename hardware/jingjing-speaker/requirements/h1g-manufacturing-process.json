@@ -1,0 +1,193 @@
+{
+  "status": "H1G_ACTUAL_ROUTE_CORRECTION__FACTORY_RELEASE_PENDING",
+  "main": {
+    "layers": 6,
+    "nominal_thickness_mm": 1.6,
+    "stack": "JLC06161H-3313",
+    "physical_sequence_mm": [
+      0.035,
+      0.0994,
+      0.0152,
+      0.55,
+      0.0152,
+      0.1088,
+      0.0152,
+      0.55,
+      0.0152,
+      0.0994,
+      0.035
+    ],
+    "layer_roles": [
+      "L1 signal",
+      "L2 continuous GND",
+      "L3 signal",
+      "L4 signal",
+      "L5 continuous GND",
+      "L6 signal"
+    ],
+    "official_table_note": "Official table repeats .55mm with copper core yet lists copper separately; selected nominal build is1.6mm; do not manufacture from thickness arithmetic alone. Fabricator stack confirmation required.",
+    "reference": "L2/L5 actual GND fills; L3/L4 signals; RF copper excluded above local v33.2. Return integrity and thermal/EMI validation remain pending."
+  },
+  "audio": {
+    "layers": 6,
+    "nominal_thickness_mm": 1.6,
+    "stack": "JLC06161H-3313",
+    "physical_sequence_mm": [
+      0.035,
+      0.0994,
+      0.0152,
+      0.55,
+      0.0152,
+      0.1088,
+      0.0152,
+      0.55,
+      0.0152,
+      0.0994,
+      0.035
+    ],
+    "layer_roles": [
+      "L1 signal",
+      "L2 continuous GND",
+      "L3 signal",
+      "L4 signal",
+      "L5 continuous GND",
+      "L6 signal"
+    ],
+    "official_table_note": "Official table repeats .55mm with copper core yet lists copper separately; selected nominal build is1.6mm; do not manufacture from thickness arithmetic alone. Fabricator stack confirmation required."
+  },
+  "pofv": {
+    "required_for_boards": [
+      "MainPower",
+      "AudioFrontEnd"
+    ],
+    "process": "Non-conductive epoxy filled, planarized, electroplated copper capped; soldermask tenting alone is insufficient.",
+    "selection": "BothMain/Audio6layer require epoxyfilled and coppercapped via-in-pad, not mere tenting. Manufacturer confirmation and order options remain pending.",
+    "through_via_nominal_drill_mm": [
+      0.2,
+      0.2032
+    ],
+    "signal_land_diameter_mm": [
+      0.4064,
+      0.5,
+      0.508
+    ],
+    "power_through_via_nominal_drill_mm": [
+      0.3,
+      0.3048
+    ],
+    "power_land_diameter_mm": [
+      0.508,
+      0.6,
+      0.6096
+    ],
+    "exact_via_coordinates": "requirements/h1g-via-manufacturing-map.json",
+    "restrictions": [
+      "Do not place via into a narrowQFNpad without adequate annulus and foreign-pad clearance.",
+      "A same-net pad via on one surface must also avoid all foreign copper/pads on the opposite surface.",
+      "ComponentPTH andNPTH must NOT be resin plugged; provide explicit via drill map and fabrication confirmation.",
+      "Manufacturer final accepted aperture/drill/filled-via list and controlled-impedance quote remain pending."
+    ]
+  },
+  "sources": [
+    {
+      "path": "verification/h1d/sources/JLC-impedance-stackup.html",
+      "url": "https://cart.jlcpcb.com/client/template/placeOrder/impedance.html",
+      "sha256": "c9ad456a0a0d3e67156588bb13c58894dc2306d8ea5750114f93d96682f0275d"
+    },
+    {
+      "path": "verification/h1d/sources/JLC-via-filled-capped.html",
+      "url": "https://jlcpcb.com/blog/five-via-finishes",
+      "sha256": "f572f3762e8e1dacd05943f1a0e5f62d5784add7734e8c82922d2d37fbd66ecf"
+    }
+  ],
+  "mic": {
+    "layers": 2,
+    "nominal_thickness_mm": 1.0,
+    "thickness_tolerance_pct": 10,
+    "board_shape_mm": [
+      6,
+      8
+    ],
+    "copper_reference": "Top/Bottom actual grounded fills; no acoustic through-hole"
+  },
+  "design_rules": {
+    "common_copper_clearance_mm": 0.1016,
+    "minimum_trace_mm": 0.1016,
+    "revision_reason": "4mil generic signal clearance explicitly adopted for compact QFN routing, replacing original global6mil. NativeDRC0doesnotcertifyUSB/power6mil requirements.",
+    "USB": {
+      "width_mm": 0.127,
+      "nominal_edge_gap_mm": 0.1524,
+      "differential_target_ohm": 90,
+      "tolerance_pct": 10,
+      "status": "Independent field estimate only; final controlledimpedance stack/coupon and uncoupledbranch routing assessment pending",
+      "new_D1_to_R_edge_gap_mm": 0.15494
+    },
+    "power": "Actual main-trunk widths .8/.6mm; short .25/.3/.45mm input escape necks and .3mm speaker/3V3 links explicitly profiled. LowcurrentVBUSsense/ESDreference6milbranches separate. No implicit2Athrough6mil claim."
+  },
+  "via_rule_distinction": "Signalvias.4064/.2032 have .1016ring allowed under JLC via-specific diameter-minus-hole rule; ordinary componentPTH retain separate ring rules. Minimum .2mm drill-to-foreign-copper and hole-to-hole need per-layer CAM audit; .0032mm nominal margin at4mil copperclearance is not fabrication approval.",
+  "CAM": {
+    "native": "verification/h1g/cam/native",
+    "normalized": "verification/h1g/cam/normalized-final",
+    "trace": "verification/h1g/cam/normalized-final/normalization-manifest.json",
+    "native_exporter_limit": "Zero nominal copper NPTH pads emit 1um copper flashes in LCEDA4.1.71. The normalized set is a disclosed CAM derivative, not a native exporter fix.",
+    "drill_policy": "Drill_PTH_Through.DRL contains all actual PTH/vias. Drill_PTH_Through_Via.DRL is the coordinate subset for via process review; NOT an additional drilling operation. Drill_NPTH_Through.DRL remains separate.",
+    "regeneration_warning": "Re-exporting nativeCAD recreates exporter sentinels. Any future edit invalidates this normalization manifest and requires new export, normalization and independent checks.",
+    "inherited_Mic_CAM": [
+      "verification/h1e/cam/normalized-final-v4/MicLeft-H1E-normalized-Gerber.zip",
+      "verification/h1e/cam/normalized-final-v4/MicRight-H1E-normalized-Gerber.zip"
+    ],
+    "inheritance_basis": "Mic native files are byte-identical to the frozen predecessor; no fresh Mic export or inspection is implied."
+  },
+  "source_h1d_sha256": "c9e9156b47efc14cde2d4d02b5f075f9a4789ba437524c17c03485f3679ae8f8",
+  "stencil": {
+    "native_forks": "verification/h1e/native-paste-repair-derivation.json",
+    "method": "Preserve original custom aperture/notches and ES8311 EP. Intersect each affected aperture with its own land, never neighbouring copper.",
+    "engineering_inset_mm": {
+      "R0603": 0.01,
+      "C0805": 0.01,
+      "L0805": 0.01,
+      "ES8311_peripheral_pads": 0.005,
+      "C1206": 0.005,
+      "ES7210_peripheral_pads": 0.005
+    },
+    "foil_thickness_status": "0.10mm used only for aperture-area-ratio sensitivity; final thickness/step stencil/alloy/transfer/reflow not approved",
+    "dnp": "C13/R19 default DNP; stencil presence is not authorization to assemble. Assembly operator must apply current DNP map.",
+    "additional_native_fork": "verification/h1e/native-U101-paste-repair-derivation.json",
+    "testpoint_no_paste_explicit_source": "verification/h1e/testpoint-paste-explicit-repair.json"
+  },
+  "assembly_pending": [
+    "Fabricator confirmation of 6layer stack, filled-and-capped via list and controlled impedance coupon",
+    "Double-sided SMT sequence, carrier/panel tabs and fiducials; no production panel defined",
+    "Stencil thickness and paste transfer/EP coverage; all four boards not physically assembled or reflow tested",
+    "USB 90ohm target requires supplier acceptance; estimate is not measured impedance",
+    "Tiny Mic boards need actual panel/fixture and wire-pad strain relief process"
+  ],
+  "soldermask": {
+    "status": "NATIVE_SMD_1_TO_1_OPENINGS_ACTUAL_CAM_REVIEW_CONTROLS_RELEASE",
+    "SMD_expansion_mm": 0,
+    "PTH_NPTH_via": "unchanged",
+    "source": "verification/h1e/native-soldermask-repair-derivation.json",
+    "colour_requirement": "green1oz candidate; black/white .13mm bridge not qualified",
+    "geometric_requirements": {
+      "positive_bridge_mm": 0.1,
+      "opening_to_neighbour_trace_mm": 0.09
+    },
+    "limits": "No mask registration/ink/reflow supplier confirmation; do not infer from nativeDRC alone",
+    "additional_zero_diameter_SMD_repair": "verification/h1e/native-USB-SMD-soldermask-repair-derivation.json"
+  },
+  "current_data_review": "verification/h1g/H1G-delivery-manifest.json",
+  "derived_from": {
+    "path": "requirements\\h1f-manufacturing-process.json",
+    "sha256": "04c9191dda5809664b01d44b7cc8f37677b701e31d1fb67a2f94cb106506d321"
+  },
+  "H7_previous_findings_superseded_in_scope": {
+    "USB": "Actual A/B connector-to-MCU path disparity remains about 5.48/5.33mm; D1-to-series-resistor paths not paired. 5mil width and 6mil nominal gap are design targets, not proof of uniform controlled impedance. Six added return GND vias improve available return paths only, not full paired-return compliance.",
+    "Audio": "MCLK 15.319mm L3 branch remains; MIC2_OUT same-layer close parallel portion remains about6.061mm within0.35mm centreline band. L3/L4 have no intervening GND layer. No measured crosstalk failure or passing SI result claimed.",
+    "changes": "No signal/power traces, component pads, board outlines or placements changed. Six MainPower GND vias only."
+  },
+  "H8_actual_signal_review": {
+    "USB": "D1-to-series-resistors paired5mil width/6.1mil gap onBottom, no new signal vias. Actual source-to-MCU path disparity fortwo orientations about+0.074/-0.076mm. Existing connector duplicate-pin fanout and short terminal breakouts remain nonuniform; not a whole-channel controlled-impedance or SI test pass.",
+    "Audio": "MIC2_OUT critical branch movedL3->Bottom under continuousL5GND; SCL branch movedBottom->L3 withL2 reference. Same-layer6.061mm MCLK/MIC2 near run removed. ResidualSCL/ADC_MIC3N local88deg L3/L4 crossing lacks intermediateground and remains qualification item.",
+    "power": "SPK_N_RAW .3mm trace reduced40.676->8.856mm and6->2vias, actualDC branch loss improves; PWM/EMI unmeasured. C1 .1uF movedB11.5,13.3rot270; shunt branch .2mm only, source-to-U6 input trunk unchanged."
+  }
+}

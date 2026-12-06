@@ -1,0 +1,6177 @@
+{
+  "id": "upper_torso_load_post",
+  "part_id": "E01",
+  "source": {
+    "path_from_project_root": "mechanical/H6-body/internals/H6_01_carrier_with_leg_keys.stl",
+    "sha256": "97750ad19d61ff6e7acfbf18854f3f32b64ccf0b67efcc1d94319df484b63fc5"
+  },
+  "ROI_definition_world_mm": "nearX=+/-8,Y=-6,Z161.8..165.5",
+  "selection": "Every eligible face enumerated; at most256 evenly indexed samples after lexicographic face-centre sort. No random sampling.",
+  "eligible_face_count": 2454,
+  "probes_requested": 256,
+  "probes_with_exit": 256,
+  "initial_inward_offset_mm": 0.0005,
+  "normal_chord_min_mm": 0.0538008579997022,
+  "normal_chord_percentiles_mm": [
+    1.0480918504805514,
+    2.2994698769843307,
+    10.5
+  ],
+  "opposing_wall_like_count": 248,
+  "opposing_wall_like_min_mm": 0.0538008579997022,
+  "below_0p8_count": 6,
+  "below_0p3_count": 2,
+  "probes": [
+    {
+      "source_triangle": 17084,
+      "point_world_mm": [
+        9.089365323384603,
+        -5.497519175211589,
+        161.86666870117188
+      ],
+      "inward_direction": [
+        0.9115070967927508,
+        0.41128434506610023,
+        0.0
+      ],
+      "exit_triangle": 17373,
+      "exit_point_world_mm": [
+        11.185615362262807,
+        -4.551662771714121,
+        161.86666870117188
+      ],
+      "normal_chord_mm": 2.2997627185285947,
+      "opposite_normal_dot": -0.9999999933258621,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4743,
+      "point_world_mm": [
+        -8.0,
+        -4.033582051595052,
+        164.0
+      ],
+      "inward_direction": [
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "exit_triangle": 5849,
+      "exit_point_world_mm": [
+        -8.0,
+        -4.033582051595052,
+        166.0
+      ],
+      "normal_chord_mm": 2.0,
+      "opposite_normal_dot": -1.0,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4089,
+      "point_world_mm": [
+        -7.95016352335612,
+        -7.198632876078288,
+        161.86666870117188
+      ],
+      "inward_direction": [
+        0.04984063247950362,
+        -0.9987571833804465,
+        -0.0
+      ],
+      "exit_triangle": 3866,
+      "exit_point_world_mm": [
+        -7.835548150074622,
+        -9.495412063978891,
+        161.86666870117188
+      ],
+      "normal_chord_mm": 2.29963721525066,
+      "opposite_normal_dot": -0.9999720512766244,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 17182,
+      "point_world_mm": [
+        9.578150431315104,
+        -6.216605027516683,
+        164.0
+      ],
+      "inward_direction": [
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "exit_triangle": 17196,
+      "exit_point_world_mm": [
+        9.578150431315104,
+        -6.216605027516683,
+        166.0
+      ],
+      "normal_chord_mm": 2.0,
+      "opposite_normal_dot": -1.0,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 3566,
+      "point_world_mm": [
+        -9.19950262705485,
+        -6.019938309987386,
+        161.93333435058594
+      ],
+      "inward_direction": [
+        -0.9996892422267452,
+        -0.024928276637504954,
+        0.0
+      ],
+      "exit_triangle": 3491,
+      "exit_point_world_mm": [
+        -11.498703334859243,
+        -6.077271237929702,
+        161.93333435058594
+      ],
+      "normal_chord_mm": 2.299915424400355,
+      "opposite_normal_dot": -0.9999999879942025,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 3804,
+      "point_world_mm": [
+        -8.763466199239096,
+        -5.074622472127278,
+        165.33333333333334
+      ],
+      "inward_direction": [
+        -0.6427925915049733,
+        0.7660402628493626,
+        -0.0
+      ],
+      "exit_triangle": 5044,
+      "exit_point_world_mm": [
+        -10.241518029918732,
+        -3.3131721569830517,
+        165.33333333333334
+      ],
+      "normal_chord_mm": 2.299422629030409,
+      "opposite_normal_dot": -0.9999999788077966,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4253,
+      "point_world_mm": [
+        -6.946506182352702,
+        -7.166849931081136,
+        164.0
+      ],
+      "inward_direction": [
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "exit_triangle": 4258,
+      "exit_point_world_mm": [
+        -6.946506182352702,
+        -7.166849931081136,
+        166.0
+      ],
+      "normal_chord_mm": 2.0,
+      "opposite_normal_dot": -1.0,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 16801,
+      "point_world_mm": [
+        9.041239102681478,
+        -6.544325510660808,
+        161.8000030517578
+      ],
+      "inward_direction": [
+        -0.0,
+        -0.0,
+        -1.0
+      ],
+      "exit_triangle": 16975,
+      "exit_point_world_mm": [
+        9.041239102681478,
+        -6.544325510660808,
+        158.5957683909802
+      ],
+      "normal_chord_mm": 3.2042346607776153,
+      "opposite_normal_dot": -0.4999891909818566,
+      "opposing_wall_like": false,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 16481,
+      "point_world_mm": [
+        8.096381505330404,
+        -4.035945812861125,
+        164.0
+      ],
+      "inward_direction": [
+        -0.0,
+        0.0,
+        1.0
+      ],
+      "exit_triangle": 17608,
+      "exit_point_world_mm": [
+        8.096381505330404,
+        -4.035945812861125,
+        166.0
+      ],
+      "normal_chord_mm": 2.0,
+      "opposite_normal_dot": -1.0,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 3764,
+      "point_world_mm": [
+        -8.383211453755697,
+        -4.071290810902913,
+        162.0
+      ],
+      "inward_direction": [
+        -0.0,
+        0.0,
+        -1.0
+      ],
+      "exit_triangle": 4981,
+      "exit_point_world_mm": [
+        -8.383211453755697,
+        -4.071290810902913,
+        159.13713829371295
+      ],
+      "normal_chord_mm": 2.862861706287049,
+      "opposite_normal_dot": -0.9397040394772597,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 16748,
+      "point_world_mm": [
+        8.493135452270508,
+        -7.0929005940755205,
+        161.8000030517578
+      ],
+      "inward_direction": [
+        -0.0,
+        -0.0,
+        -1.0
+      ],
+      "exit_triangle": 16980,
+      "exit_point_world_mm": [
+        8.493135452270508,
+        -7.0929005940755205,
+        159.09398347763096
+      ],
+      "normal_chord_mm": 2.706019574126856,
+      "opposite_normal_dot": -0.9214912990644422,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 18340,
+      "point_world_mm": [
+        8.463224411010742,
+        -3.306903680165609,
+        162.0
+      ],
+      "inward_direction": [
+        -0.0,
+        0.0,
+        -0.9999999999999999
+      ],
+      "exit_triangle": 18297,
+      "exit_point_world_mm": [
+        8.463224411010742,
+        -3.306903680165609,
+        159.10659067058455
+      ],
+      "normal_chord_mm": 2.893409329415448,
+      "opposite_normal_dot": -0.921491299064442,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4182,
+      "point_world_mm": [
+        -6.966078599294026,
+        -6.608449935913086,
+        161.86666870117188
+      ],
+      "inward_direction": [
+        0.8660256674379041,
+        -0.49999954333852437,
+        -0.0
+      ],
+      "exit_triangle": 4300,
+      "exit_point_world_mm": [
+        -4.974742930836919,
+        -7.758146720083355,
+        161.86666870117188
+      ],
+      "normal_chord_mm": 2.299395668431376,
+      "opposite_normal_dot": -0.999996696760041,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4152,
+      "point_world_mm": [
+        -7.178836345672607,
+        -7.382420539855957,
+        162.0
+      ],
+      "inward_direction": [
+        -0.0,
+        -0.0,
+        -1.0
+      ],
+      "exit_triangle": 4415,
+      "exit_point_world_mm": [
+        -7.178836345672607,
+        -7.382420539855957,
+        158.87455279122383
+      ],
+      "normal_chord_mm": 3.1254472087761656,
+      "opposite_normal_dot": -0.7330667785125203,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 15915,
+      "point_world_mm": [
+        6.997692584991455,
+        -6.65923007329305,
+        164.66666666666666
+      ],
+      "inward_direction": [
+        -0.8400237900830261,
+        -0.5425495664863702,
+        -0.0
+      ],
+      "exit_triangle": 15696,
+      "exit_point_world_mm": [
+        5.066083981295442,
+        -7.9068059430824436,
+        164.66666666666666
+      ],
+      "normal_chord_mm": 2.2994689275467985,
+      "opposite_normal_dot": -0.9999999904746453,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4594,
+      "point_world_mm": [
+        -6.447242101033528,
+        -5.707818031311035,
+        164.0
+      ],
+      "inward_direction": [
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "exit_triangle": 4823,
+      "exit_point_world_mm": [
+        -6.447242101033528,
+        -5.707818031311035,
+        166.0
+      ],
+      "normal_chord_mm": 2.0,
+      "opposite_normal_dot": -1.0,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 16912,
+      "point_world_mm": [
+        11.269240061442057,
+        -7.247233549753825,
+        162.0
+      ],
+      "inward_direction": [
+        -0.9315428220211228,
+        0.36363164076761295,
+        2.3949448337665564e-05
+      ],
+      "exit_triangle": 16811,
+      "exit_point_world_mm": [
+        9.9925172576352,
+        -6.7488594578935714,
+        162.00003282383386
+      ],
+      "normal_chord_mm": 1.370546553122286,
+      "opposite_normal_dot": -0.9885555723716019,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 3864,
+      "point_world_mm": [
+        -8.126809120178223,
+        -9.49687131245931,
+        162.0
+      ],
+      "inward_direction": [
+        0.041896200604546484,
+        0.9991219641613521,
+        9.542151331382198e-05
+      ],
+      "exit_triangle": 3197,
+      "exit_point_world_mm": [
+        -8.068234104471784,
+        -8.100000381469727,
+        162.00013340867574
+      ],
+      "normal_chord_mm": 1.398098511588719,
+      "opposite_normal_dot": -0.9991219641613521,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4632,
+      "point_world_mm": [
+        -8.16893450419108,
+        -4.812285423278809,
+        161.93333435058594
+      ],
+      "inward_direction": [
+        -0.14904421901718895,
+        0.9888305318797334,
+        -0.0
+      ],
+      "exit_triangle": 5030,
+      "exit_point_world_mm": [
+        -8.511779674480383,
+        -2.537686822104809,
+        161.93333435058594
+      ],
+      "normal_chord_mm": 2.3002916352613676,
+      "opposite_normal_dot": -0.9999704992431658,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 16765,
+      "point_world_mm": [
+        9.00378386179606,
+        -7.2291843096415205,
+        162.0
+      ],
+      "inward_direction": [
+        -0.0,
+        -0.0,
+        -1.0
+      ],
+      "exit_triangle": 16964,
+      "exit_point_world_mm": [
+        9.00378386179606,
+        -7.2291843096415205,
+        158.65693917377158
+      ],
+      "normal_chord_mm": 3.343060826228424,
+      "opposite_normal_dot": -0.5425366788130558,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 15822,
+      "point_world_mm": [
+        7.599074204762776,
+        -7.130691210428874,
+        161.93333435058594
+      ],
+      "inward_direction": [
+        -0.34202139429456857,
+        -0.9396921654695218,
+        -0.0
+      ],
+      "exit_triangle": 15510,
+      "exit_point_world_mm": [
+        6.812572345569604,
+        -9.291578358250122,
+        161.93333435058594
+      ],
+      "normal_chord_mm": 2.299569185767927,
+      "opposite_normal_dot": -0.9999555056735552,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 16790,
+      "point_world_mm": [
+        8.96658706665039,
+        -6.707211017608643,
+        161.8000030517578
+      ],
+      "inward_direction": [
+        -0.0,
+        -0.0,
+        -1.0
+      ],
+      "exit_triangle": 16991,
+      "exit_point_world_mm": [
+        8.96658706665039,
+        -6.707211017608643,
+        158.71061480560903
+      ],
+      "normal_chord_mm": 3.0893882461487863,
+      "opposite_normal_dot": -0.5837201181849381,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 17268,
+      "point_world_mm": [
+        8.400925636291504,
+        -4.869308789571126,
+        164.66666666666666
+      ],
+      "inward_direction": [
+        0.3420239556263186,
+        0.93969123321319,
+        0.0
+      ],
+      "exit_triangle": 18417,
+      "exit_point_world_mm": [
+        9.187545797572614,
+        -2.7081149396520194,
+        164.66666666666666
+      ],
+      "normal_chord_mm": 2.2998978531800254,
+      "opposite_normal_dot": -0.9999998944273156,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 16802,
+      "point_world_mm": [
+        9.06296443939209,
+        -6.5561567942301435,
+        161.93333435058594
+      ],
+      "inward_direction": [
+        0.8898710556917019,
+        -0.45621212636462866,
+        -0.0
+      ],
+      "exit_triangle": 16910,
+      "exit_point_world_mm": [
+        11.109122782284407,
+        -7.6051652348564405,
+        161.93333435058594
+      ],
+      "normal_chord_mm": 2.299387455974536,
+      "opposite_normal_dot": -0.9999972930180714,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 16900,
+      "point_world_mm": [
+        10.862044334411621,
+        -8.013051350911459,
+        162.0
+      ],
+      "inward_direction": [
+        -0.8137210398832944,
+        0.5812555958006494,
+        4.002102300726249e-05
+      ],
+      "exit_triangle": 16811,
+      "exit_point_world_mm": [
+        9.729648874541102,
+        -7.204160876845075,
+        162.00005569430127
+      ],
+      "normal_chord_mm": 1.391626127834829,
+      "opposite_normal_dot": -0.9953308878549044,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 3723,
+      "point_world_mm": [
+        -9.772226333618164,
+        -3.9200495878855386,
+        162.0
+      ],
+      "inward_direction": [
+        -0.0,
+        -0.0,
+        -1.0
+      ],
+      "exit_triangle": 4924,
+      "exit_point_world_mm": [
+        -9.772226333618164,
+        -3.9200495878855386,
+        155.58007501378947
+      ],
+      "normal_chord_mm": 6.419924986210532,
+      "opposite_normal_dot": -0.7970912151344082,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4684,
+      "point_world_mm": [
+        -7.429793039957683,
+        -4.118086814880371,
+        162.0
+      ],
+      "inward_direction": [
+        0.0,
+        -0.0,
+        -1.0
+      ],
+      "exit_triangle": 4386,
+      "exit_point_world_mm": [
+        -7.429793039957683,
+        -4.118086814880371,
+        159.05545169783002
+      ],
+      "normal_chord_mm": 2.944548302169977,
+      "opposite_normal_dot": -0.878258984214454,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4607,
+      "point_world_mm": [
+        -6.902431488037109,
+        -5.515698750813802,
+        165.33333333333334
+      ],
+      "inward_direction": [
+        0.9115041091445606,
+        0.41129096636393675,
+        -0.0
+      ],
+      "exit_triangle": 4861,
+      "exit_point_world_mm": [
+        -4.80655335797884,
+        -4.569991833154702,
+        165.33333333333334
+      ],
+      "normal_chord_mm": 2.2993622398754012,
+      "opposite_normal_dot": -0.9999999933139001,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 16829,
+      "point_world_mm": [
+        8.97666072845459,
+        -7.2584160168965655,
+        164.0
+      ],
+      "inward_direction": [
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "exit_triangle": 16722,
+      "exit_point_world_mm": [
+        8.97666072845459,
+        -7.2584160168965655,
+        166.0
+      ],
+      "normal_chord_mm": 2.0,
+      "opposite_normal_dot": -0.9999999999999999,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 16174,
+      "point_world_mm": [
+        6.847910722096761,
+        -6.33450714747111,
+        161.86666870117188
+      ],
+      "inward_direction": [
+        -0.9626249073264296,
+        -0.2708381210147172,
+        -0.0
+      ],
+      "exit_triangle": 15717,
+      "exit_point_world_mm": [
+        4.634091777747914,
+        -6.95737339432473,
+        161.86666870117188
+      ],
+      "normal_chord_mm": 2.2997731800826267,
+      "opposite_normal_dot": -0.9999008267801124,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 16366,
+      "point_world_mm": [
+        7.734377225240071,
+        -4.836897850036621,
+        161.8000030517578
+      ],
+      "inward_direction": [
+        -0.0,
+        0.0,
+        -1.0
+      ],
+      "exit_triangle": 16071,
+      "exit_point_world_mm": [
+        7.734377225240071,
+        -4.836897850036621,
+        159.17019008811653
+      ],
+      "normal_chord_mm": 2.6298129636412853,
+      "opposite_normal_dot": -0.9801715114866995,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 16203,
+      "point_world_mm": [
+        6.48003355662028,
+        -5.635144869486491,
+        162.0
+      ],
+      "inward_direction": [
+        -0.0,
+        -0.0,
+        -1.0
+      ],
+      "exit_triangle": 15546,
+      "exit_point_world_mm": [
+        6.48003355662028,
+        -5.635144869486491,
+        149.4928639411555
+      ],
+      "normal_chord_mm": 12.507136058844509,
+      "opposite_normal_dot": -0.9396948597489357,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 15720,
+      "point_world_mm": [
+        4.804960409800212,
+        -7.426985899607341,
+        164.0
+      ],
+      "inward_direction": [
+        0.9115055343143923,
+        0.41128778302165153,
+        -0.00014300828330546795
+      ],
+      "exit_triangle": 15874,
+      "exit_point_world_mm": [
+        6.069558055083407,
+        -6.856376569918366,
+        163.99980159425093
+      ],
+      "normal_chord_mm": 1.3873724269094958,
+      "opposite_normal_dot": -0.995030859120327,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 15842,
+      "point_world_mm": [
+        7.890478610992432,
+        -7.194658915201823,
+        161.93333435058594
+      ],
+      "inward_direction": [
+        -0.09956920960262026,
+        -0.9950306389750566,
+        -0.0
+      ],
+      "exit_triangle": 15512,
+      "exit_point_world_mm": [
+        7.661517109537821,
+        -9.48275289528172,
+        161.93333435058594
+      ],
+      "normal_chord_mm": 2.299521130763145,
+      "opposite_normal_dot": -0.9999663059087894,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 15717,
+      "point_world_mm": [
+        4.648852666219075,
+        -7.007206281026204,
+        162.0
+      ],
+      "inward_direction": [
+        0.9587153751707471,
+        0.28436738268378264,
+        0.00014517847318686728
+      ],
+      "exit_triangle": 15718,
+      "exit_point_world_mm": [
+        5.936184653964202,
+        -6.625366959908615,
+        162.00019494095673
+      ],
+      "normal_chord_mm": 1.342767646253564,
+      "opposite_normal_dot": -0.9724556061933716,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 16755,
+      "point_world_mm": [
+        8.564968744913736,
+        -7.058307647705078,
+        161.93333435058594
+      ],
+      "inward_direction": [
+        0.4782556906561501,
+        -0.878220641043587,
+        -0.0
+      ],
+      "exit_triangle": 16529,
+      "exit_point_world_mm": [
+        9.664729957934027,
+        -9.07779851077973,
+        161.93333435058594
+      ],
+      "normal_chord_mm": 2.299525618840951,
+      "opposite_normal_dot": -0.9999861443829394,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 3198,
+      "point_world_mm": [
+        -10.261434555053711,
+        -8.670267740885416,
+        164.0
+      ],
+      "inward_direction": [
+        0.6427876484615367,
+        0.7660444000963929,
+        -0.00012675269393169197
+      ],
+      "exit_triangle": 3292,
+      "exit_point_world_mm": [
+        -9.44496859415094,
+        -7.69724161209179,
+        163.99983899930203
+      ],
+      "normal_chord_mm": 1.2701954725746827,
+      "opposite_normal_dot": -0.939692625136237,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 3607,
+      "point_world_mm": [
+        -9.043893178304037,
+        -5.408822536468506,
+        161.93333435058594
+      ],
+      "inward_direction": [
+        -0.8660256674379041,
+        0.49999954333852437,
+        -0.0
+      ],
+      "exit_triangle": 3526,
+      "exit_point_world_mm": [
+        -11.035724411644152,
+        -4.258839638128052,
+        161.93333435058594
+      ],
+      "normal_chord_mm": 2.299967897294376,
+      "opposite_normal_dot": -0.9999999859113496,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 16337,
+      "point_world_mm": [
+        7.0739946365356445,
+        -4.265315612157186,
+        162.0
+      ],
+      "inward_direction": [
+        -0.0,
+        0.0,
+        -1.0
+      ],
+      "exit_triangle": 16057,
+      "exit_point_world_mm": [
+        7.0739946365356445,
+        -4.265315612157186,
+        158.76287967009597
+      ],
+      "normal_chord_mm": 3.2371203299040303,
+      "opposite_normal_dot": -0.6234619915540112,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 3816,
+      "point_world_mm": [
+        -8.926005363464355,
+        -4.265315612157186,
+        164.0
+      ],
+      "inward_direction": [
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "exit_triangle": 3827,
+      "exit_point_world_mm": [
+        -8.926005363464355,
+        -4.265315612157186,
+        166.0
+      ],
+      "normal_chord_mm": 2.0,
+      "opposite_normal_dot": -1.0,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 3746,
+      "point_world_mm": [
+        -8.41966724395752,
+        -4.876130263010661,
+        161.86666870117188
+      ],
+      "inward_direction": [
+        -0.34202395562631865,
+        0.9396912332131901,
+        -0.0
+      ],
+      "exit_triangle": 5024,
+      "exit_point_world_mm": [
+        -9.206210147592001,
+        -2.7151486740517634,
+        161.86666870117188
+      ],
+      "normal_chord_mm": 2.299671969450661,
+      "opposite_normal_dot": -0.9998960119951378,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4502,
+      "point_world_mm": [
+        -6.40410836537679,
+        -6.138875325520833,
+        162.0
+      ],
+      "inward_direction": [
+        -0.0,
+        0.0,
+        -1.0
+      ],
+      "exit_triangle": 3892,
+      "exit_point_world_mm": [
+        -6.40410836537679,
+        -6.138875325520833,
+        149.52049788792357
+      ],
+      "normal_chord_mm": 12.479502112076432,
+      "opposite_normal_dot": -0.9396948597489357,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 15858,
+      "point_world_mm": [
+        8.174024105072021,
+        -7.062887986501058,
+        161.8000030517578
+      ],
+      "inward_direction": [
+        0.0,
+        -0.0,
+        -1.0
+      ],
+      "exit_triangle": 16078,
+      "exit_point_world_mm": [
+        8.174024105072021,
+        -7.062887986501058,
+        159.18694574051742
+      ],
+      "normal_chord_mm": 2.6130573112403965,
+      "opposite_normal_dot": -0.9888093808457495,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4832,
+      "point_world_mm": [
+        -4.558286984761556,
+        -5.368820031483968,
+        164.0
+      ],
+      "inward_direction": [
+        -0.9848075063420694,
+        -0.173649566761807,
+        -5.844443263496903e-05
+      ],
+      "exit_triangle": 4851,
+      "exit_point_world_mm": [
+        -5.550000190734863,
+        -5.543687269457082,
+        163.9999411457414
+      ],
+      "normal_chord_mm": 1.0070122329356408,
+      "opposite_normal_dot": -0.9848075063420694,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4837,
+      "point_world_mm": [
+        -4.668726444244385,
+        -4.929064114888509,
+        162.0
+      ],
+      "inward_direction": [
+        -0.9501846162175348,
+        -0.3116876457305552,
+        8.125564620343521e-05
+      ],
+      "exit_triangle": 4794,
+      "exit_point_world_mm": [
+        -5.550000190734863,
+        -5.218147030565685,
+        162.00007536268902
+      ],
+      "normal_chord_mm": 0.927476336123632,
+      "opposite_normal_dot": -0.9501846162175348,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4861,
+      "point_world_mm": [
+        -4.817714373270671,
+        -4.544881820678711,
+        164.0
+      ],
+      "inward_direction": [
+        -0.9115055375462875,
+        -0.41128778447994113,
+        -0.00011558561727926164
+      ],
+      "exit_triangle": 4851,
+      "exit_point_world_mm": [
+        -5.550000190734863,
+        -4.875302426001293,
+        163.99990714076355
+      ],
+      "normal_chord_mm": 0.8033805471280594,
+      "opposite_normal_dot": -0.9115055375462875,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 18450,
+      "point_world_mm": [
+        10.61717414855957,
+        -3.677258014678955,
+        164.0
+      ],
+      "inward_direction": [
+        -0.7497818667915773,
+        -0.6616850658634191,
+        -0.00016076025636040298
+      ],
+      "exit_triangle": 17378,
+      "exit_point_world_mm": [
+        10.449999809265137,
+        -3.824789941771372,
+        163.99996415625554
+      ],
+      "normal_chord_mm": 0.22296396685318154,
+      "opposite_normal_dot": -0.7497818667915773,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": true,
+      "below_0p3_challenge_range": true
+    },
+    {
+      "source_triangle": 17338,
+      "point_world_mm": [
+        11.498613039652506,
+        -5.943130811055501,
+        162.0
+      ],
+      "inward_direction": [
+        -0.9997027305100331,
+        -0.02438135785357486,
+        -0.0
+      ],
+      "exit_triangle": 17335,
+      "exit_point_world_mm": [
+        10.449999809265137,
+        -5.968705027909969,
+        162.0
+      ],
+      "normal_chord_mm": 1.0489250438001532,
+      "opposite_normal_dot": -0.9997027305100331,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 17360,
+      "point_world_mm": [
+        11.468709945678711,
+        -5.539887587229411,
+        164.0
+      ],
+      "inward_direction": [
+        -0.9922391541144165,
+        -0.1243441153521437,
+        -4.4939958930693096e-05
+      ],
+      "exit_triangle": 17378,
+      "exit_point_world_mm": [
+        10.449999809265137,
+        -5.667548958167411,
+        163.99995386113167
+      ],
+      "normal_chord_mm": 1.0266780263501931,
+      "opposite_normal_dot": -0.9922391541144165,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 17343,
+      "point_world_mm": [
+        11.379834175109863,
+        -5.093966166178386,
+        162.0
+      ],
+      "inward_direction": [
+        -0.964247364602367,
+        -0.26500380192565914,
+        6.944303929410046e-05
+      ],
+      "exit_triangle": 17335,
+      "exit_point_world_mm": [
+        10.449999809265137,
+        -5.349512254408142,
+        162.0000669646885
+      ],
+      "normal_chord_mm": 0.9643110263808378,
+      "opposite_normal_dot": -0.964247364602367,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4694,
+      "point_world_mm": [
+        -6.533984820048015,
+        -4.699983517328898,
+        162.0
+      ],
+      "inward_direction": [
+        -0.0,
+        0.0,
+        -1.0
+      ],
+      "exit_triangle": 3892,
+      "exit_point_world_mm": [
+        -6.533984820048015,
+        -4.699983517328898,
+        149.47322768713738
+      ],
+      "normal_chord_mm": 12.526772312862619,
+      "opposite_normal_dot": -0.9396948597489357,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4228,
+      "point_world_mm": [
+        -7.488485972086589,
+        -7.085153579711914,
+        164.66666666666666
+      ],
+      "inward_direction": [
+        0.4338841469635762,
+        -0.9009686714940147,
+        -0.0
+      ],
+      "exit_triangle": 3886,
+      "exit_point_world_mm": [
+        -6.490820649266702,
+        -9.15682457019901,
+        164.66666666666666
+      ],
+      "normal_chord_mm": 2.299381827618696,
+      "opposite_normal_dot": -0.9999999973563047,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 3704,
+      "point_world_mm": [
+        -8.944123903910318,
+        -5.259841283162435,
+        164.66666666666666
+      ],
+      "inward_direction": [
+        -0.7818288770995622,
+        0.6234930688734541,
+        -0.0
+      ],
+      "exit_triangle": 3530,
+      "exit_point_world_mm": [
+        -10.74194896212013,
+        -3.8261113511096863,
+        164.66666666666666
+      ],
+      "normal_chord_mm": 2.299512221752929,
+      "opposite_normal_dot": -0.9999999854417589,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4764,
+      "point_world_mm": [
+        -6.610818068186442,
+        -4.608417431513469,
+        164.0
+      ],
+      "inward_direction": [
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "exit_triangle": 4858,
+      "exit_point_world_mm": [
+        -6.610818068186442,
+        -4.608417431513469,
+        166.0
+      ],
+      "normal_chord_mm": 2.0,
+      "opposite_normal_dot": -0.9999999999999999,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 17169,
+      "point_world_mm": [
+        8.851810137430826,
+        -5.155237356821696,
+        164.66666666666666
+      ],
+      "inward_direction": [
+        0.7158620014247861,
+        0.6982417882912048,
+        0.0
+      ],
+      "exit_triangle": 18449,
+      "exit_point_world_mm": [
+        10.497866749564245,
+        -3.5496967495579383,
+        164.66666666666666
+      ],
+      "normal_chord_mm": 2.2994049256103257,
+      "opposite_normal_dot": -0.9999992309586605,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 17187,
+      "point_world_mm": [
+        9.607793172200521,
+        -6.019938309987386,
+        164.0
+      ],
+      "inward_direction": [
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "exit_triangle": 17198,
+      "exit_point_world_mm": [
+        9.607793172200521,
+        -6.019938309987386,
+        166.0
+      ],
+      "normal_chord_mm": 2.0,
+      "opposite_normal_dot": -1.0,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 16783,
+      "point_world_mm": [
+        8.837189674377441,
+        -6.858328342437744,
+        161.8000030517578
+      ],
+      "inward_direction": [
+        -0.0,
+        -0.0,
+        -1.0
+      ],
+      "exit_triangle": 18305,
+      "exit_point_world_mm": [
+        8.837189674377441,
+        -6.858328342437744,
+        158.8596834642905
+      ],
+      "normal_chord_mm": 2.9403195874673145,
+      "opposite_normal_dot": -0.7330704653168403,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4237,
+      "point_world_mm": [
+        -7.332465648651123,
+        -6.996795813242595,
+        164.66666666666666
+      ],
+      "inward_direction": [
+        0.5633158050722511,
+        -0.8262416739403803,
+        -0.0
+      ],
+      "exit_triangle": 4301,
+      "exit_point_world_mm": [
+        -6.037193689015007,
+        -8.896631859917187,
+        164.66666666666666
+      ],
+      "normal_chord_mm": 2.2993708821466208,
+      "opposite_normal_dot": -0.9999999978935203,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4795,
+      "point_world_mm": [
+        -4.508626937866211,
+        -6.231615384419759,
+        162.0
+      ],
+      "inward_direction": [
+        -0.9972312368848257,
+        0.0743630295814032,
+        3.5546666793719334e-06
+      ],
+      "exit_triangle": 4163,
+      "exit_point_world_mm": [
+        -5.659312076490098,
+        -6.14580937490318,
+        162.00000410165862
+      ],
+      "normal_chord_mm": 1.1538799588934094,
+      "opposite_normal_dot": -0.9008091831258702,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 16292,
+      "point_world_mm": [
+        6.810923099517822,
+        -5.840939044952393,
+        165.33333333333334
+      ],
+      "inward_direction": [
+        -0.9922388389057829,
+        0.1243466387438913,
+        -0.0
+      ],
+      "exit_triangle": 16095,
+      "exit_point_world_mm": [
+        4.529377854743943,
+        -5.555017479291245,
+        165.33333333333334
+      ],
+      "normal_chord_mm": 2.299391190219798,
+      "opposite_normal_dot": -0.9999999873738702,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4302,
+      "point_world_mm": [
+        -5.906126022338867,
+        -8.803479194641113,
+        164.0
+      ],
+      "inward_direction": [
+        -0.6038027639943031,
+        0.797133751899114,
+        -6.144983142409267e-05
+      ],
+      "exit_triangle": 4328,
+      "exit_point_world_mm": [
+        -6.636794295649632,
+        -7.838858996076814,
+        163.99992563889253
+      ],
+      "normal_chord_mm": 1.2101108455966902,
+      "opposite_normal_dot": -0.9214753335274803,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 17258,
+      "point_world_mm": [
+        9.416305224100748,
+        -4.637649138768514,
+        162.0
+      ],
+      "inward_direction": [
+        0.0,
+        -0.0,
+        -1.0
+      ],
+      "exit_triangle": 16557,
+      "exit_point_world_mm": [
+        9.416305224100748,
+        -4.637649138768514,
+        151.5
+      ],
+      "normal_chord_mm": 10.5,
+      "opposite_normal_dot": -1.0,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 17217,
+      "point_world_mm": [
+        8.324739138285318,
+        -4.845808347066243,
+        161.8000030517578
+      ],
+      "inward_direction": [
+        -0.0,
+        -0.0,
+        -1.0
+      ],
+      "exit_triangle": 18294,
+      "exit_point_world_mm": [
+        8.324739138285318,
+        -4.845808347066243,
+        159.15521988525725
+      ],
+      "normal_chord_mm": 2.6447831665005594,
+      "opposite_normal_dot": -0.9691137989455982,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 16777,
+      "point_world_mm": [
+        8.704031308492025,
+        -6.944331010182698,
+        161.8000030517578
+      ],
+      "inward_direction": [
+        -0.0,
+        -0.0,
+        -1.0
+      ],
+      "exit_triangle": 18300,
+      "exit_point_world_mm": [
+        8.704031308492025,
+        -6.944331010182698,
+        158.97163993782362
+      ],
+      "normal_chord_mm": 2.828363113934188,
+      "opposite_normal_dot": -0.7972139638690017,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 3639,
+      "point_world_mm": [
+        -9.601834932963053,
+        -6.099444071451823,
+        164.0
+      ],
+      "inward_direction": [
+        -0.0,
+        -0.0,
+        0.9999999999999999
+      ],
+      "exit_triangle": 3652,
+      "exit_point_world_mm": [
+        -9.601834932963053,
+        -6.099444071451823,
+        166.0
+      ],
+      "normal_chord_mm": 2.0,
+      "opposite_normal_dot": -0.9999999999999999,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 16291,
+      "point_world_mm": [
+        6.80447260538737,
+        -5.900407314300537,
+        165.33333333333334
+      ],
+      "inward_direction": [
+        -0.9972039142676012,
+        0.07472853116029167,
+        -0.0
+      ],
+      "exit_triangle": 16094,
+      "exit_point_world_mm": [
+        4.511511638201084,
+        -5.7285772576450125,
+        165.33333333333334
+      ],
+      "normal_chord_mm": 2.2993902594840465,
+      "opposite_normal_dot": -0.9999999875865058,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4196,
+      "point_world_mm": [
+        -7.595854759216309,
+        -7.4997514088948565,
+        164.0
+      ],
+      "inward_direction": [
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "exit_triangle": 4052,
+      "exit_point_world_mm": [
+        -7.595854759216309,
+        -7.4997514088948565,
+        166.0
+      ],
+      "normal_chord_mm": 2.0,
+      "opposite_normal_dot": -1.0,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 3228,
+      "point_world_mm": [
+        -9.563724199930826,
+        -6.89130179087321,
+        162.0
+      ],
+      "inward_direction": [
+        -0.0,
+        0.0,
+        -1.0
+      ],
+      "exit_triangle": 3033,
+      "exit_point_world_mm": [
+        -9.563724199930826,
+        -6.89130179087321,
+        151.5
+      ],
+      "normal_chord_mm": 10.5,
+      "opposite_normal_dot": -1.0,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 16742,
+      "point_world_mm": [
+        8.363125483194986,
+        -7.143391450246175,
+        161.93333435058594
+      ],
+      "inward_direction": [
+        0.29475442698398335,
+        -0.9555730363364925,
+        -0.0
+      ],
+      "exit_triangle": 16525,
+      "exit_point_world_mm": [
+        9.040899184109856,
+        -9.340685923341354,
+        161.93333435058594
+      ],
+      "normal_chord_mm": 2.2994521502189302,
+      "opposite_normal_dot": -0.9999804788730502,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 3708,
+      "point_world_mm": [
+        -8.778744379679361,
+        -5.087442557017009,
+        164.66666666666666
+      ],
+      "inward_direction": [
+        -0.6427925915049733,
+        0.7660402628493626,
+        -0.0
+      ],
+      "exit_triangle": 5041,
+      "exit_point_world_mm": [
+        -10.25680576854028,
+        -3.3259808510263427,
+        164.66666666666666
+      ],
+      "normal_chord_mm": 2.299437498805527,
+      "opposite_normal_dot": -0.99998955735839,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4169,
+      "point_world_mm": [
+        -7.13426399230957,
+        -6.830485026041667,
+        161.86666870117188
+      ],
+      "inward_direction": [
+        0.7158659848687156,
+        -0.698237704301296,
+        -0.0
+      ],
+      "exit_triangle": 4295,
+      "exit_point_world_mm": [
+        -5.488219533618119,
+        -8.435995454401196,
+        161.86666870117188
+      ],
+      "normal_chord_mm": 2.299375153288395,
+      "opposite_normal_dot": -0.9999927784093879,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 15944,
+      "point_world_mm": [
+        7.772073109944661,
+        -7.177817344665527,
+        164.66666666666666
+      ],
+      "inward_direction": [
+        -0.19815097292185907,
+        -0.9801715114866993,
+        -0.0
+      ],
+      "exit_triangle": 15523,
+      "exit_point_world_mm": [
+        7.316439675692431,
+        -9.431648882050915,
+        164.66666666666666
+      ],
+      "normal_chord_mm": 2.299425672928234,
+      "opposite_normal_dot": -0.999999994417569,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4168,
+      "point_world_mm": [
+        -7.154428799947103,
+        -6.838366190592448,
+        161.8000030517578
+      ],
+      "inward_direction": [
+        -0.0,
+        -0.0,
+        -1.0
+      ],
+      "exit_triangle": 4413,
+      "exit_point_world_mm": [
+        -7.154428799947103,
+        -6.838366190592448,
+        158.85115824045968
+      ],
+      "normal_chord_mm": 2.9488448112981303,
+      "opposite_normal_dot": -0.6982496547718721,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 17510,
+      "point_world_mm": [
+        5.593377272288005,
+        -3.4599048296610513,
+        164.66666666666666
+      ],
+      "inward_direction": [
+        0.682491677054814,
+        -0.7308933580799785,
+        9.93251229233027e-05
+      ],
+      "exit_triangle": 16317,
+      "exit_point_world_mm": [
+        7.162647684646956,
+        -5.140466454052067,
+        164.66689504743943
+      ],
+      "normal_chord_mm": 2.299325347278801,
+      "opposite_normal_dot": -0.999994981336287,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 3754,
+      "point_world_mm": [
+        -8.28635279337565,
+        -4.835008144378662,
+        161.93333435058594
+      ],
+      "inward_direction": [
+        -0.24675616552669405,
+        0.9690775999756482,
+        -0.0
+      ],
+      "exit_triangle": 5033,
+      "exit_point_world_mm": [
+        -8.85391551652395,
+        -2.6060372069748863,
+        161.93333435058594
+      ],
+      "normal_chord_mm": 2.300095407694685,
+      "opposite_normal_dot": -0.9998514820479749,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4723,
+      "point_world_mm": [
+        -7.655933062235515,
+        -4.850729783376058,
+        164.66666666666666
+      ],
+      "inward_direction": [
+        0.29475442698398335,
+        0.9555730363364925,
+        -0.0
+      ],
+      "exit_triangle": 5884,
+      "exit_point_world_mm": [
+        -6.978019193400927,
+        -2.6529808957839918,
+        164.66666666666666
+      ],
+      "normal_chord_mm": 2.299927691574333,
+      "opposite_normal_dot": -0.9999998839419367,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 17333,
+      "point_world_mm": [
+        10.44162368774414,
+        -6.0,
+        162.66666666666666
+      ],
+      "inward_direction": [
+        0.0,
+        -1.0,
+        -0.0
+      ],
+      "exit_triangle": 16896,
+      "exit_point_world_mm": [
+        10.44162368774414,
+        -8.507358396735539,
+        162.66666666666666
+      ],
+      "normal_chord_mm": 2.5073583967355386,
+      "opposite_normal_dot": -0.7302974838614877,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 17044,
+      "point_world_mm": [
+        9.167330423990885,
+        -6.2766642570495605,
+        161.93333435058594
+      ],
+      "inward_direction": [
+        0.974927803600253,
+        -0.22252140968272324,
+        -0.0
+      ],
+      "exit_triangle": 16915,
+      "exit_point_world_mm": [
+        11.409016978471577,
+        -6.788315735577279,
+        161.93333435058594
+      ],
+      "normal_chord_mm": 2.2993359571883176,
+      "opposite_normal_dot": -0.9999993925344648,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 17241,
+      "point_world_mm": [
+        8.732289632161459,
+        -5.049759705861409,
+        161.93333435058594
+      ],
+      "inward_direction": [
+        0.6038082803798812,
+        0.7971295757558434,
+        -0.0
+      ],
+      "exit_triangle": 18371,
+      "exit_point_world_mm": [
+        10.120676514943256,
+        -3.216852998850794,
+        161.93333435058594
+      ],
+      "normal_chord_mm": 2.299383641953872,
+      "opposite_normal_dot": -0.9999820322417481,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 16165,
+      "point_world_mm": [
+        6.394194602966309,
+        -5.940234502156575,
+        162.0
+      ],
+      "inward_direction": [
+        -0.0,
+        -0.0,
+        -1.0
+      ],
+      "exit_triangle": 15546,
+      "exit_point_world_mm": [
+        6.394194602966309,
+        -5.940234502156575,
+        149.52410612885436
+      ],
+      "normal_chord_mm": 12.475893871145644,
+      "opposite_normal_dot": -0.9396948597489357,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4515,
+      "point_world_mm": [
+        -6.842508951822917,
+        -5.6846920649210615,
+        161.93333435058594
+      ],
+      "inward_direction": [
+        0.9626249073264296,
+        0.2708381210147172,
+        -0.0
+      ],
+      "exit_triangle": 4802,
+      "exit_point_world_mm": [
+        -4.6289810606387425,
+        -5.0619077069648055,
+        161.93333435058594
+      ],
+      "normal_chord_mm": 2.299470826421863,
+      "opposite_normal_dot": -0.999981629116209,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 16439,
+      "point_world_mm": [
+        7.417515754699707,
+        -4.951231002807617,
+        164.66666666666666
+      ],
+      "inward_direction": [
+        -0.4782590379082376,
+        0.8782188182105225,
+        -0.0
+      ],
+      "exit_triangle": 17581,
+      "exit_point_world_mm": [
+        6.317691596715933,
+        -2.931642880671146,
+        164.66666666666666
+      ],
+      "normal_chord_mm": 2.2996411375602577,
+      "opposite_normal_dot": -0.9999480986151486,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4495,
+      "point_world_mm": [
+        -6.828231016794841,
+        -5.7427802085876465,
+        161.93333435058594
+      ],
+      "inward_direction": [
+        0.974927803600253,
+        0.22252140968272324,
+        -0.0
+      ],
+      "exit_triangle": 4801,
+      "exit_point_world_mm": [
+        -4.586446640673416,
+        -5.231106402858558,
+        161.93333435058594
+      ],
+      "normal_chord_mm": 2.299436294505985,
+      "opposite_normal_dot": -0.9999876944592997,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 3559,
+      "point_world_mm": [
+        -9.179670015970865,
+        -6.218133767445882,
+        161.86666870117188
+      ],
+      "inward_direction": [
+        -0.9848069766101067,
+        -0.17365258080449145,
+        -0.0
+      ],
+      "exit_triangle": 3172,
+      "exit_point_world_mm": [
+        -11.444527908920566,
+        -6.617499762617794,
+        161.86666870117188
+      ],
+      "normal_chord_mm": 2.2997987897544885,
+      "opposite_normal_dot": -0.9998938803331585,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 16185,
+      "point_world_mm": [
+        6.818824450174968,
+        -6.000741163889567,
+        161.8000030517578
+      ],
+      "inward_direction": [
+        -0.0,
+        0.0,
+        -1.0
+      ],
+      "exit_triangle": 16047,
+      "exit_point_world_mm": [
+        6.818824450174968,
+        -6.000741163889567,
+        158.2095971988472
+      ],
+      "normal_chord_mm": 3.5904058529106067,
+      "opposite_normal_dot": -0.17363122459707978,
+      "opposing_wall_like": false,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 3350,
+      "point_world_mm": [
+        -8.89285945892334,
+        -6.801253318786621,
+        164.66666666666666
+      ],
+      "inward_direction": [
+        -0.749784129280807,
+        -0.6616825216662611,
+        -0.0
+      ],
+      "exit_triangle": 3168,
+      "exit_point_world_mm": [
+        -10.616959227604102,
+        -8.32276682913415,
+        164.66666666666666
+      ],
+      "normal_chord_mm": 2.2994615401295837,
+      "opposite_normal_dot": -0.99999999121697,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4132,
+      "point_world_mm": [
+        -7.885900020599365,
+        -6.850223223368327,
+        161.8000030517578
+      ],
+      "inward_direction": [
+        0.0,
+        -0.0,
+        -1.0
+      ],
+      "exit_triangle": 4374,
+      "exit_point_world_mm": [
+        -7.885900020599365,
+        -6.850223223368327,
+        159.19419872205384
+      ],
+      "normal_chord_mm": 2.6058043297039717,
+      "opposite_normal_dot": -0.9950416868042236,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 3738,
+      "point_world_mm": [
+        -8.564968744913736,
+        -4.941692352294922,
+        161.93333435058594
+      ],
+      "inward_direction": [
+        -0.4782556906561501,
+        0.878220641043587,
+        -0.0
+      ],
+      "exit_triangle": 5008,
+      "exit_point_world_mm": [
+        -9.66480049345268,
+        -2.9220719648892097,
+        161.93333435058594
+      ],
+      "normal_chord_mm": 2.2996731037951954,
+      "opposite_normal_dot": -0.9999479014883457,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 3867,
+      "point_world_mm": [
+        -7.605915228525798,
+        -9.476897875467936,
+        162.0
+      ],
+      "inward_direction": [
+        -0.10675281562043491,
+        0.994285587042883,
+        8.806758234959049e-05
+      ],
+      "exit_triangle": 3197,
+      "exit_point_world_mm": [
+        -7.753747688555906,
+        -8.100000381469727,
+        162.00012195694578
+      ],
+      "normal_chord_mm": 1.3848108752066466,
+      "opposite_normal_dot": -0.994285587042883,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 16878,
+      "point_world_mm": [
+        9.113057772318522,
+        -6.447555859883626,
+        165.33333333333334
+      ],
+      "inward_direction": [
+        0.9308709755480639,
+        -0.3653480900212783,
+        -0.0
+      ],
+      "exit_triangle": 16920,
+      "exit_point_world_mm": [
+        11.253412635019714,
+        -7.287601990439192,
+        165.33333333333334
+      ],
+      "normal_chord_mm": 2.2993034683899425,
+      "opposite_normal_dot": -0.9999999996113467,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 3603,
+      "point_world_mm": [
+        -9.06848176320394,
+        -5.463316122690837,
+        161.8000030517578
+      ],
+      "inward_direction": [
+        -0.0,
+        0.0,
+        -1.0
+      ],
+      "exit_triangle": 3461,
+      "exit_point_world_mm": [
+        -9.06848176320394,
+        -5.463316122690837,
+        158.5453917985775
+      ],
+      "normal_chord_mm": 3.2546112531803146,
+      "opposite_normal_dot": -0.45625742457797996,
+      "opposing_wall_like": false,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4481,
+      "point_world_mm": [
+        -6.8009945551554365,
+        -6.039876619974772,
+        161.93333435058594
+      ],
+      "inward_direction": [
+        0.9996892422267452,
+        -0.024928276637504954,
+        -0.0
+      ],
+      "exit_triangle": 4796,
+      "exit_point_world_mm": [
+        -4.502412000267632,
+        -6.097194133640074,
+        161.93333435058594
+      ],
+      "normal_chord_mm": 2.299297079328228,
+      "opposite_normal_dot": -0.9999999928435721,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 15839,
+      "point_world_mm": [
+        7.811343987782796,
+        -7.184741973876953,
+        161.86666870117188
+      ],
+      "inward_direction": [
+        -0.14904304449641462,
+        -0.9888307089119147,
+        0.0
+      ],
+      "exit_triangle": 15513,
+      "exit_point_world_mm": [
+        7.468590902665885,
+        -9.458747965119668,
+        161.86666870117188
+      ],
+      "normal_chord_mm": 2.2996919197068384,
+      "opposite_normal_dot": -0.9999643256978931,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4702,
+      "point_world_mm": [
+        -6.331053256988525,
+        -3.8362884521484375,
+        162.0
+      ],
+      "inward_direction": [
+        -0.0,
+        0.0,
+        -1.0
+      ],
+      "exit_triangle": 5935,
+      "exit_point_world_mm": [
+        -6.331053256988525,
+        -3.8362884521484375,
+        155.5080810889973
+      ],
+      "normal_chord_mm": 6.491918911002699,
+      "opposite_normal_dot": -0.8262537795542744,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4717,
+      "point_world_mm": [
+        -7.930243810017903,
+        -4.802361170450847,
+        165.33333333333334
+      ],
+      "inward_direction": [
+        0.049840632479503634,
+        0.9987571833804467,
+        -0.0
+      ],
+      "exit_triangle": 5860,
+      "exit_point_world_mm": [
+        -7.81562797199959,
+        -2.505572669682207,
+        165.33333333333334
+      ],
+      "normal_chord_mm": 2.2996465397072865,
+      "opposite_normal_dot": -0.9999998529753331,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 16464,
+      "point_world_mm": [
+        7.831065813700358,
+        -4.812285423278809,
+        165.33333333333334
+      ],
+      "inward_direction": [
+        -0.1490430444964146,
+        0.9888307089119146,
+        -0.0
+      ],
+      "exit_triangle": 17613,
+      "exit_point_world_mm": [
+        7.488320869872967,
+        -2.5383334456743336,
+        165.33333333333334
+      ],
+      "normal_chord_mm": 2.2996372959600704,
+      "opposite_normal_dot": -0.9999998603963559,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 3755,
+      "point_world_mm": [
+        -9.170239130655924,
+        -4.419800678888957,
+        162.0
+      ],
+      "inward_direction": [
+        -0.0,
+        0.0,
+        -1.0
+      ],
+      "exit_triangle": 3456,
+      "exit_point_world_mm": [
+        -9.170239130655924,
+        -4.419800678888957,
+        158.2639232207696
+      ],
+      "normal_chord_mm": 3.7360767792303875,
+      "opposite_normal_dot": -0.22251795193772864,
+      "opposing_wall_like": false,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 3168,
+      "point_world_mm": [
+        -10.633599917093912,
+        -8.304044087727865,
+        164.0
+      ],
+      "inward_direction": [
+        0.7497818698991953,
+        0.6616850686059026,
+        -0.0001324932752602561
+      ],
+      "exit_triangle": 3292,
+      "exit_point_world_mm": [
+        -9.614086800886183,
+        -7.404320270275163,
+        163.99981984276047
+      ],
+      "normal_chord_mm": 1.3597462904041655,
+      "opposite_normal_dot": -0.9801726764610281,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 5016,
+      "point_world_mm": [
+        -8.975433349609375,
+        -3.447394927342733,
+        162.0
+      ],
+      "inward_direction": [
+        -0.0,
+        -0.0,
+        -1.0
+      ],
+      "exit_triangle": 3464,
+      "exit_point_world_mm": [
+        -8.975433349609375,
+        -3.447394927342733,
+        158.69830962214837
+      ],
+      "normal_chord_mm": 3.301690377851628,
+      "opposite_normal_dot": -0.5837201181849381,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 3673,
+      "point_world_mm": [
+        -9.140335400899252,
+        -6.372612317403157,
+        165.33333333333334
+      ],
+      "inward_direction": [
+        -0.9479266980213645,
+        -0.3184885793530326,
+        0.0
+      ],
+      "exit_triangle": 3185,
+      "exit_point_world_mm": [
+        -11.319981179178274,
+        -7.104939288323935,
+        165.33333333333334
+      ],
+      "normal_chord_mm": 2.299382202050709,
+      "opposite_normal_dot": -0.9999999892974654,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 15927,
+      "point_world_mm": [
+        7.437387148539226,
+        -7.483894348144531,
+        164.0
+      ],
+      "inward_direction": [
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "exit_triangle": 15764,
+      "exit_point_world_mm": [
+        7.437387148539226,
+        -7.483894348144531,
+        166.0
+      ],
+      "normal_chord_mm": 2.0,
+      "opposite_normal_dot": -1.0,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4224,
+      "point_world_mm": [
+        -7.713647206624349,
+        -7.164991855621338,
+        164.66666666666666
+      ],
+      "inward_direction": [
+        0.2467561655266941,
+        -0.9690775999756485,
+        -0.0
+      ],
+      "exit_triangle": 3882,
+      "exit_point_world_mm": [
+        -7.146256988939074,
+        -9.39328531783525,
+        164.66666666666666
+      ],
+      "normal_chord_mm": 2.2993963148770606,
+      "opposite_normal_dot": -0.9999999965211201,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 15957,
+      "point_world_mm": [
+        8.04983647664388,
+        -7.198632876078288,
+        165.33333333333334
+      ],
+      "inward_direction": [
+        0.049840632479503634,
+        -0.9987571833804467,
+        -0.0
+      ],
+      "exit_triangle": 15528,
+      "exit_point_world_mm": [
+        8.164437407992947,
+        -9.495122661877874,
+        165.33333333333334
+      ],
+      "normal_chord_mm": 2.299347453028337,
+      "opposite_normal_dot": -0.9999999956090845,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 17236,
+      "point_world_mm": [
+        8.671363512674967,
+        -5.03456989924113,
+        161.8000030517578
+      ],
+      "inward_direction": [
+        -0.0,
+        -0.0,
+        -1.0
+      ],
+      "exit_triangle": 16982,
+      "exit_point_world_mm": [
+        8.671363512674967,
+        -5.03456989924113,
+        158.99417994166893
+      ],
+      "normal_chord_mm": 2.8058231100888804,
+      "opposite_normal_dot": -0.8262330752099006,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 16918,
+      "point_world_mm": [
+        11.101677258809408,
+        -7.619612693786621,
+        164.0
+      ],
+      "inward_direction": [
+        -0.8898716764768049,
+        0.45621091422727966,
+        -3.382706697314909e-05
+      ],
+      "exit_triangle": 16888,
+      "exit_point_world_mm": [
+        9.857926085641704,
+        -6.981978218186049,
+        163.99995272076262
+      ],
+      "normal_chord_mm": 1.3976747502426246,
+      "opposite_normal_dot": -0.9987569361756865,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 16339,
+      "point_world_mm": [
+        7.252432346343994,
+        -5.06257979075114,
+        161.8000030517578
+      ],
+      "inward_direction": [
+        -0.0,
+        0.0,
+        -1.0
+      ],
+      "exit_triangle": 16062,
+      "exit_point_world_mm": [
+        7.252432346343994,
+        -5.06257979075114,
+        158.93867131983538
+      ],
+      "normal_chord_mm": 2.8613317319224336,
+      "opposite_normal_dot": -0.7972139638690017,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 3713,
+      "point_world_mm": [
+        -8.865736325581869,
+        -5.169514973958333,
+        165.33333333333334
+      ],
+      "inward_direction": [
+        -0.7158620014247861,
+        0.6982417882912048,
+        -0.0
+      ],
+      "exit_triangle": 4992,
+      "exit_point_world_mm": [
+        -10.511755793635977,
+        -3.564010596510252,
+        165.33333333333334
+      ],
+      "normal_chord_mm": 2.2993530384040812,
+      "opposite_normal_dot": -0.99999999474314,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 17049,
+      "point_world_mm": [
+        9.191556612650553,
+        -6.139271259307861,
+        161.86666870117188
+      ],
+      "inward_direction": [
+        0.9922398221534908,
+        -0.12433879255006798,
+        -0.0
+      ],
+      "exit_triangle": 16917,
+      "exit_point_world_mm": [
+        11.473017347080496,
+        -6.42516391009237,
+        161.86666870117188
+      ],
+      "normal_chord_mm": 2.299303740378424,
+      "opposite_normal_dot": -0.9999998135784868,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 15857,
+      "point_world_mm": [
+        8.247475941975912,
+        -7.17386531829834,
+        161.93333435058594
+      ],
+      "inward_direction": [
+        0.1981509729218591,
+        -0.9801715114866995,
+        -0.0
+      ],
+      "exit_triangle": 16523,
+      "exit_point_world_mm": [
+        8.703117832438258,
+        -9.427738685083446,
+        161.93333435058594
+      ],
+      "normal_chord_mm": 2.299468348520442,
+      "opposite_normal_dot": -0.9999773273931968,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 17593,
+      "point_world_mm": [
+        7.1444729169209795,
+        -2.6069389184316,
+        165.33333333333334
+      ],
+      "inward_direction": [
+        0.24675655828819062,
+        -0.9690773705654775,
+        -0.0005007990285358006
+      ],
+      "exit_triangle": 16453,
+      "exit_point_world_mm": [
+        7.711919117929677,
+        -4.835448167489297,
+        165.33218168610586
+      ],
+      "normal_chord_mm": 2.299619531676107,
+      "opposite_normal_dot": -0.9999998746000631,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 15843,
+      "point_world_mm": [
+        8.00997225443522,
+        -7.199626922607422,
+        161.86666870117188
+      ],
+      "inward_direction": [
+        0.0,
+        -1.0,
+        -0.0
+      ],
+      "exit_triangle": 15515,
+      "exit_point_world_mm": [
+        8.00997225443522,
+        -9.499123807168797,
+        161.86666870117188
+      ],
+      "normal_chord_mm": 2.299496884561375,
+      "opposite_normal_dot": -0.9999702282963495,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4646,
+      "point_world_mm": [
+        -7.831065813700358,
+        -4.812285423278809,
+        161.86666870117188
+      ],
+      "inward_direction": [
+        0.14904304449641462,
+        0.9888307089119147,
+        -0.0
+      ],
+      "exit_triangle": 5804,
+      "exit_point_world_mm": [
+        -7.488221660601072,
+        -2.53767523867789,
+        161.86666870117188
+      ],
+      "normal_chord_mm": 2.3003029377029,
+      "opposite_normal_dot": -0.9999985648591478,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 15811,
+      "point_world_mm": [
+        7.360123952229817,
+        -7.464220682779948,
+        162.0
+      ],
+      "inward_direction": [
+        -0.0,
+        0.0,
+        -1.0
+      ],
+      "exit_triangle": 16064,
+      "exit_point_world_mm": [
+        7.360123952229817,
+        -7.464220682779948,
+        159.01485871657513
+      ],
+      "normal_chord_mm": 2.9851412834248663,
+      "opposite_normal_dot": -0.8532544511683615,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4671,
+      "point_world_mm": [
+        -7.365963141123454,
+        -4.981569290161133,
+        161.93333435058594
+      ],
+      "inward_direction": [
+        0.5214367927501529,
+        0.8532899103859333,
+        -0.0
+      ],
+      "exit_triangle": 5908,
+      "exit_point_world_mm": [
+        -6.166957007695464,
+        -3.019490951291068,
+        161.93333435058594
+      ],
+      "normal_chord_mm": 2.2994275626470717,
+      "opposite_normal_dot": -0.9999612910046539,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 16131,
+      "point_world_mm": [
+        6.1286923090616865,
+        -4.00873605410258,
+        162.0
+      ],
+      "inward_direction": [
+        -0.0,
+        -0.0,
+        -1.0
+      ],
+      "exit_triangle": 17400,
+      "exit_point_world_mm": [
+        6.1286923090616865,
+        -4.00873605410258,
+        149.61443086646648
+      ],
+      "normal_chord_mm": 12.385569133533522,
+      "opposite_normal_dot": -0.9555739023773313,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 15920,
+      "point_world_mm": [
+        6.879655361175537,
+        -6.4289900461832685,
+        165.33333333333334
+      ],
+      "inward_direction": [
+        -0.9308736858509525,
+        -0.3653411843609508,
+        0.0
+      ],
+      "exit_triangle": 15721,
+      "exit_point_world_mm": [
+        4.739221604218564,
+        -7.269048816453448,
+        165.33333333333334
+      ],
+      "normal_chord_mm": 2.2993815267216506,
+      "opposite_normal_dot": -0.9999999895480769,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 17126,
+      "point_world_mm": [
+        9.5372683207194,
+        -5.671072642008464,
+        162.0
+      ],
+      "inward_direction": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "exit_triangle": 16550,
+      "exit_point_world_mm": [
+        9.5372683207194,
+        -5.671072642008464,
+        151.5
+      ],
+      "normal_chord_mm": 10.5,
+      "opposite_normal_dot": -1.0,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 3612,
+      "point_world_mm": [
+        -9.013127962748209,
+        -5.357523759206136,
+        161.86666870117188
+      ],
+      "inward_direction": [
+        -0.8400274221754108,
+        0.5425439429146123,
+        -0.0
+      ],
+      "exit_triangle": 3527,
+      "exit_point_world_mm": [
+        -10.94517647903954,
+        -4.109682090875288,
+        161.86666870117188
+      ],
+      "normal_chord_mm": 2.2999826735274005,
+      "opposite_normal_dot": -0.9999999857687533,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 18427,
+      "point_world_mm": [
+        10.231577555338541,
+        -3.304831107457479,
+        165.33333333333334
+      ],
+      "inward_direction": [
+        -0.6427876400163962,
+        -0.7660443900318675,
+        -0.00020577379785978285
+      ],
+      "exit_triangle": 17273,
+      "exit_point_world_mm": [
+        8.753537132666942,
+        -5.066290885991845,
+        165.33286017241326
+      ],
+      "normal_chord_mm": 2.29942259411506,
+      "opposite_normal_dot": -0.9999999788077966,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 15911,
+      "point_world_mm": [
+        6.902431488037109,
+        -6.484301249186198,
+        164.66666666666666
+      ],
+      "inward_direction": [
+        -0.9115041091445606,
+        -0.41129096636393675,
+        0.0
+      ],
+      "exit_triangle": 15720,
+      "exit_point_world_mm": [
+        4.806449792303772,
+        -7.430054897985787,
+        164.66666666666666
+      ],
+      "normal_chord_mm": 2.2994758605097236,
+      "opposite_normal_dot": -0.9999999897682331,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 16537,
+      "point_world_mm": [
+        9.49789841969808,
+        -9.162310918172201,
+        164.0
+      ],
+      "inward_direction": [
+        -0.4338828179394367,
+        0.9009693085843915,
+        -7.270417407196122e-05
+      ],
+      "exit_triangle": 16706,
+      "exit_point_world_mm": [
+        8.98631796429342,
+        -8.100000381469727,
+        163.99991427631392
+      ],
+      "normal_chord_mm": 1.1790751655809264,
+      "opposite_normal_dot": -0.9009693085843915,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 15806,
+      "point_world_mm": [
+        6.986871719360352,
+        -6.642476240793864,
+        161.93333435058594
+      ],
+      "inward_direction": [
+        -0.840023790083026,
+        -0.5425495664863701,
+        0.0
+      ],
+      "exit_triangle": 15696,
+      "exit_point_world_mm": [
+        5.054946441326914,
+        -7.890256642319758,
+        161.93333435058594
+      ],
+      "normal_chord_mm": 2.299845910128915,
+      "opposite_normal_dot": -0.999999990474645,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 16781,
+      "point_world_mm": [
+        8.808643023173014,
+        -6.886171658833821,
+        161.86666870117188
+      ],
+      "inward_direction": [
+        0.6801698287361571,
+        -0.7330545710088892,
+        -0.0
+      ],
+      "exit_triangle": 16896,
+      "exit_point_world_mm": [
+        10.372668049201256,
+        -8.571803167412602,
+        161.86666870117188
+      ],
+      "normal_chord_mm": 2.299462516492978,
+      "opposite_normal_dot": -0.9999918187637236,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 16805,
+      "point_world_mm": [
+        9.097568194071451,
+        -6.484301249186198,
+        161.86666870117188
+      ],
+      "inward_direction": [
+        0.9115070967927508,
+        -0.41128434506610023,
+        -0.0
+      ],
+      "exit_triangle": 16911,
+      "exit_point_world_mm": [
+        11.193427092719606,
+        -7.429981164915319,
+        161.86666870117188
+      ],
+      "normal_chord_mm": 2.299333604776848,
+      "opposite_normal_dot": -0.9999978381369508,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4690,
+      "point_world_mm": [
+        -6.753724257151286,
+        -4.47906756401062,
+        162.0
+      ],
+      "inward_direction": [
+        -0.0,
+        0.0,
+        -1.0
+      ],
+      "exit_triangle": 5687,
+      "exit_point_world_mm": [
+        -6.753724257151286,
+        -4.47906756401062,
+        149.39325070178762
+      ],
+      "normal_chord_mm": 12.606749298212378,
+      "opposite_normal_dot": -0.9396948597489357,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 3329,
+      "point_world_mm": [
+        -8.483774820963541,
+        -7.495777448018392,
+        164.0
+      ],
+      "inward_direction": [
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "exit_triangle": 3222,
+      "exit_point_world_mm": [
+        -8.483774820963541,
+        -7.495777448018392,
+        166.0
+      ],
+      "normal_chord_mm": 2.0,
+      "opposite_normal_dot": -1.0,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 16747,
+      "point_world_mm": [
+        8.42938486735026,
+        -7.044294198354085,
+        161.8000030517578
+      ],
+      "inward_direction": [
+        -0.0,
+        -0.0,
+        -1.0
+      ],
+      "exit_triangle": 16979,
+      "exit_point_world_mm": [
+        8.42938486735026,
+        -7.044294198354085,
+        159.12033429137077
+      ],
+      "normal_chord_mm": 2.6796687603870453,
+      "opposite_normal_dot": -0.9397040394772597,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 3562,
+      "point_world_mm": [
+        -9.189076741536459,
+        -6.159060955047607,
+        161.93333435058594
+      ],
+      "inward_direction": [
+        -0.9922398221534908,
+        -0.12433879255006798,
+        -0.0
+      ],
+      "exit_triangle": 3173,
+      "exit_point_world_mm": [
+        -11.471051612807365,
+        -6.445018032952035,
+        161.93333435058594
+      ],
+      "normal_chord_mm": 2.2998218982163614,
+      "opposite_normal_dot": -0.9998901245077548,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4679,
+      "point_world_mm": [
+        -8.19253126780192,
+        -4.043031771977742,
+        162.0
+      ],
+      "inward_direction": [
+        -0.0,
+        0.0,
+        -1.0
+      ],
+      "exit_triangle": 4369,
+      "exit_point_world_mm": [
+        -8.19253126780192,
+        -4.043031771977742,
+        159.18415351235203
+      ],
+      "normal_chord_mm": 2.815846487647974,
+      "opposite_normal_dot": -0.9888093808457495,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 3772,
+      "point_world_mm": [
+        -9.319315274556478,
+        -4.541990280151367,
+        164.0
+      ],
+      "inward_direction": [
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "exit_triangle": 3781,
+      "exit_point_world_mm": [
+        -9.319315274556478,
+        -4.541990280151367,
+        166.0
+      ],
+      "normal_chord_mm": 2.0,
+      "opposite_normal_dot": -1.0,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 3247,
+      "point_world_mm": [
+        -8.52334213256836,
+        -7.490818977355957,
+        162.0
+      ],
+      "inward_direction": [
+        -0.0,
+        0.0,
+        -1.0
+      ],
+      "exit_triangle": 3474,
+      "exit_point_world_mm": [
+        -8.52334213256836,
+        -7.490818977355957,
+        159.07945600143844
+      ],
+      "normal_chord_mm": 2.9205439985615556,
+      "opposite_normal_dot": -0.9009063594596284,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 15849,
+      "point_world_mm": [
+        8.146136283874512,
+        -7.17210070292155,
+        161.8000030517578
+      ],
+      "inward_direction": [
+        -0.0,
+        -0.0,
+        -1.0
+      ],
+      "exit_triangle": 17492,
+      "exit_point_world_mm": [
+        8.146136283874512,
+        -7.17210070292155,
+        159.1909965993341
+      ],
+      "normal_chord_mm": 2.6090064524236993,
+      "opposite_normal_dot": -0.9950417656374215,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 3715,
+      "point_world_mm": [
+        -9.966273307800293,
+        -4.9582591851552325,
+        162.0
+      ],
+      "inward_direction": [
+        -0.0,
+        0.0,
+        -1.0
+      ],
+      "exit_triangle": 3033,
+      "exit_point_world_mm": [
+        -9.966273307800293,
+        -4.9582591851552325,
+        151.5
+      ],
+      "normal_chord_mm": 10.5,
+      "opposite_normal_dot": -1.0,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 17059,
+      "point_world_mm": [
+        9.19950262705485,
+        -5.980061690012614,
+        161.93333435058594
+      ],
+      "inward_direction": [
+        0.9996892422267452,
+        0.024928276637504954,
+        -0.0
+      ],
+      "exit_triangle": 17338,
+      "exit_point_world_mm": [
+        11.498115819381068,
+        -5.922743412371362,
+        161.93333435058594
+      ],
+      "normal_chord_mm": 2.2993277262904237,
+      "opposite_normal_dot": -0.9999998503489549,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4150,
+      "point_world_mm": [
+        -7.300944646199544,
+        -6.706158638000488,
+        161.8000030517578
+      ],
+      "inward_direction": [
+        -0.0,
+        -0.0,
+        -1.0
+      ],
+      "exit_triangle": 5738,
+      "exit_point_world_mm": [
+        -7.300944646199544,
+        -6.706158638000488,
+        158.9752992380253
+      ],
+      "normal_chord_mm": 2.824703813732526,
+      "opposite_normal_dot": -0.8262305462405015,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 18341,
+      "point_world_mm": [
+        8.593690872192383,
+        -3.3326303958892822,
+        162.0
+      ],
+      "inward_direction": [
+        -0.0,
+        0.0,
+        -1.0
+      ],
+      "exit_triangle": 18302,
+      "exit_point_world_mm": [
+        8.593690872192383,
+        -3.3326303958892822,
+        159.0426656511864
+      ],
+      "normal_chord_mm": 2.957334348813589,
+      "opposite_normal_dot": -0.8782608065686195,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4534,
+      "point_world_mm": [
+        -7.009335041046143,
+        -5.324576059977214,
+        161.8000030517578
+      ],
+      "inward_direction": [
+        -0.0,
+        -0.0,
+        -1.0
+      ],
+      "exit_triangle": 5773,
+      "exit_point_world_mm": [
+        -7.009335041046143,
+        -5.324576059977214,
+        158.67712244689594
+      ],
+      "normal_chord_mm": 3.1228806048618765,
+      "opposite_normal_dot": -0.5837201181849381,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 5063,
+      "point_world_mm": [
+        -8.593690872192383,
+        -3.3326303958892822,
+        164.0
+      ],
+      "inward_direction": [
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "exit_triangle": 5071,
+      "exit_point_world_mm": [
+        -8.593690872192383,
+        -3.3326303958892822,
+        166.0
+      ],
+      "normal_chord_mm": 2.0,
+      "opposite_normal_dot": -1.0,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 16356,
+      "point_world_mm": [
+        7.488485972086589,
+        -4.914846420288086,
+        161.86666870117188
+      ],
+      "inward_direction": [
+        -0.4338841469635762,
+        0.9009686714940148,
+        -0.0
+      ],
+      "exit_triangle": 17530,
+      "exit_point_world_mm": [
+        6.490648343809849,
+        -2.8428176342474103,
+        161.86666870117188
+      ],
+      "normal_chord_mm": 2.299778950809435,
+      "opposite_normal_dot": -0.9999326097870711,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 17261,
+      "point_world_mm": [
+        9.966273307800293,
+        -4.9582591851552325,
+        162.0
+      ],
+      "inward_direction": [
+        0.0,
+        -0.0,
+        -1.0
+      ],
+      "exit_triangle": 16550,
+      "exit_point_world_mm": [
+        9.966273307800293,
+        -4.9582591851552325,
+        151.5
+      ],
+      "normal_chord_mm": 10.5,
+      "opposite_normal_dot": -1.0,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 3344,
+      "point_world_mm": [
+        -8.363125483194986,
+        -7.143391450246175,
+        165.33333333333334
+      ],
+      "inward_direction": [
+        -0.29475442698398335,
+        -0.9555730363364925,
+        0.0
+      ],
+      "exit_triangle": 2998,
+      "exit_point_world_mm": [
+        -9.040871634737469,
+        -9.340596610221649,
+        165.33333333333334
+      ],
+      "normal_chord_mm": 2.2993586847104766,
+      "opposite_normal_dot": -0.9999999939412287,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 3883,
+      "point_world_mm": [
+        -6.989326000213623,
+        -9.350003560384115,
+        164.0
+      ],
+      "inward_direction": [
+        -0.2947512628214727,
+        0.9555740089268656,
+        -8.079966349060746e-05
+      ],
+      "exit_triangle": 4054,
+      "exit_point_world_mm": [
+        -7.374895314650753,
+        -8.100000381469727,
+        163.99989430453812
+      ],
+      "normal_chord_mm": 1.3081175997222596,
+      "opposite_normal_dot": -0.9555740089268656,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 15815,
+      "point_world_mm": [
+        7.516225337982178,
+        -7.495777448018392,
+        162.0
+      ],
+      "inward_direction": [
+        -0.0,
+        0.0,
+        -1.0
+      ],
+      "exit_triangle": 16067,
+      "exit_point_world_mm": [
+        7.516225337982178,
+        -7.495777448018392,
+        159.09792898902708
+      ],
+      "normal_chord_mm": 2.902071010972918,
+      "opposite_normal_dot": -0.9214900968298425,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 17260,
+      "point_world_mm": [
+        9.319315274556478,
+        -4.541990280151367,
+        162.0
+      ],
+      "inward_direction": [
+        0.0,
+        -0.0,
+        -1.0
+      ],
+      "exit_triangle": 16557,
+      "exit_point_world_mm": [
+        9.319315274556478,
+        -4.541990280151367,
+        151.5
+      ],
+      "normal_chord_mm": 10.5,
+      "opposite_normal_dot": -1.0,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 16334,
+      "point_world_mm": [
+        6.829761346181233,
+        -4.419800678888957,
+        162.0
+      ],
+      "inward_direction": [
+        -0.0,
+        0.0,
+        -1.0
+      ],
+      "exit_triangle": 16048,
+      "exit_point_world_mm": [
+        6.829761346181233,
+        -4.419800678888957,
+        158.26392739914868
+      ],
+      "normal_chord_mm": 3.7360726008513154,
+      "opposite_normal_dot": -0.22251795193772864,
+      "opposing_wall_like": false,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 15917,
+      "point_world_mm": [
+        6.956106344858806,
+        -6.591177463531494,
+        165.33333333333334
+      ],
+      "inward_direction": [
+        -0.866025667437904,
+        -0.4999995433385243,
+        0.0
+      ],
+      "exit_triangle": 15697,
+      "exit_point_world_mm": [
+        4.964785994426586,
+        -7.74086540384674,
+        165.33333333333334
+      ],
+      "normal_chord_mm": 2.299377980705175,
+      "opposite_normal_dot": -0.9999999902450984,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4745,
+      "point_world_mm": [
+        -7.807468732198079,
+        -4.043031771977742,
+        164.0
+      ],
+      "inward_direction": [
+        -0.0,
+        0.0,
+        1.0
+      ],
+      "exit_triangle": 5851,
+      "exit_point_world_mm": [
+        -7.807468732198079,
+        -4.043031771977742,
+        166.0
+      ],
+      "normal_chord_mm": 2.0,
+      "opposite_normal_dot": -1.0,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4187,
+      "point_world_mm": [
+        -6.927936395009358,
+        -6.538408597310384,
+        161.86666870117188
+      ],
+      "inward_direction": [
+        0.8898742909887365,
+        -0.4562058156548353,
+        -0.0
+      ],
+      "exit_triangle": 4315,
+      "exit_point_world_mm": [
+        -4.881813694299309,
+        -7.587380440929043,
+        161.86666870117188
+      ],
+      "normal_chord_mm": 2.2993390430873206,
+      "opposite_normal_dot": -0.9999973038151907,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 17231,
+      "point_world_mm": [
+        8.617018699645996,
+        -4.971169471740723,
+        161.86666870117188
+      ],
+      "inward_direction": [
+        0.5214403386415968,
+        0.8532877435175877,
+        -0.0
+      ],
+      "exit_triangle": 18387,
+      "exit_point_world_mm": [
+        9.816142171771219,
+        -3.0089174442235658,
+        161.86666870117188
+      ],
+      "normal_chord_mm": 2.2996369541509902,
+      "opposite_normal_dot": -0.9999613406838777,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 16411,
+      "point_world_mm": [
+        6.753724257151286,
+        -4.47906756401062,
+        164.0
+      ],
+      "inward_direction": [
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "exit_triangle": 16420,
+      "exit_point_world_mm": [
+        6.753724257151286,
+        -4.47906756401062,
+        166.0
+      ],
+      "normal_chord_mm": 2.0,
+      "opposite_normal_dot": -1.0,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4665,
+      "point_world_mm": [
+        -7.4530008633931475,
+        -4.933038711547852,
+        161.8000030517578
+      ],
+      "inward_direction": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "exit_triangle": 5740,
+      "exit_point_world_mm": [
+        -7.4530008633931475,
+        -4.933038711547852,
+        159.06805919046357
+      ],
+      "normal_chord_mm": 2.7319438612942406,
+      "opposite_normal_dot": -0.9009063594596284,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 18415,
+      "point_world_mm": [
+        9.022024472554525,
+        -2.6533304850260415,
+        165.33333333333334
+      ],
+      "inward_direction": [
+        -0.2947562195288376,
+        -0.9555723619572769,
+        -0.0004817805086848266
+      ],
+      "exit_triangle": 17277,
+      "exit_point_world_mm": [
+        8.344201074289668,
+        -4.850771158899555,
+        165.33222542761337
+      ],
+      "normal_chord_mm": 2.299606771142424,
+      "opposite_normal_dot": -0.9999998839419367,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4314,
+      "point_world_mm": [
+        -4.982760906219482,
+        -7.771960894266765,
+        164.0
+      ],
+      "inward_direction": [
+        -0.8660251016874106,
+        0.5000005218724114,
+        -3.707595331513765e-05
+      ],
+      "exit_triangle": 4328,
+      "exit_point_world_mm": [
+        -6.194317946490495,
+        -7.072467136830211,
+        163.99994813125835
+      ],
+      "normal_chord_mm": 1.3989860546886557,
+      "opposite_normal_dot": -0.9999999993123702,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 3628,
+      "point_world_mm": [
+        -8.808643023173014,
+        -5.113828341166179,
+        161.86666870117188
+      ],
+      "inward_direction": [
+        -0.6801698287361571,
+        0.7330545710088892,
+        -0.0
+      ],
+      "exit_triangle": 4986,
+      "exit_point_world_mm": [
+        -10.37266291356133,
+        -3.4282023675349413,
+        161.86666870117188
+      ],
+      "normal_chord_mm": 2.299454965967052,
+      "opposite_normal_dot": -0.9999948676841954,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 16826,
+      "point_world_mm": [
+        8.887038866678873,
+        -7.337507883707683,
+        164.0
+      ],
+      "inward_direction": [
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "exit_triangle": 16847,
+      "exit_point_world_mm": [
+        8.887038866678873,
+        -7.337507883707683,
+        166.0
+      ],
+      "normal_chord_mm": 2.0,
+      "opposite_normal_dot": -1.0,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4491,
+      "point_world_mm": [
+        -6.810923099517822,
+        -5.840939044952393,
+        161.86666870117188
+      ],
+      "inward_direction": [
+        0.9922388389057828,
+        0.12434663874389129,
+        0.0
+      ],
+      "exit_triangle": 4799,
+      "exit_point_world_mm": [
+        -4.529340013003724,
+        -5.555012736992299,
+        161.86666870117188
+      ],
+      "normal_chord_mm": 2.29942932795311,
+      "opposite_normal_dot": -0.9999961982640081,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 3641,
+      "point_world_mm": [
+        -9.5372683207194,
+        -6.328927357991536,
+        164.0
+      ],
+      "inward_direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "exit_triangle": 3192,
+      "exit_point_world_mm": [
+        -9.5372683207194,
+        -6.328927357991536,
+        166.0
+      ],
+      "normal_chord_mm": 2.0,
+      "opposite_normal_dot": -0.9999999999999999,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 16810,
+      "point_world_mm": [
+        9.133983294169107,
+        -6.391518274943034,
+        161.93333435058594
+      ],
+      "inward_direction": [
+        0.9479266980213644,
+        -0.31848857935303254,
+        -0.0
+      ],
+      "exit_triangle": 16913,
+      "exit_point_world_mm": [
+        11.313604009609325,
+        -7.123836825141047,
+        161.93333435058594
+      ],
+      "normal_chord_mm": 2.2993557624126466,
+      "opposite_normal_dot": -0.9999987253871506,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4835,
+      "point_world_mm": [
+        -6.1286923090616865,
+        -4.00873605410258,
+        162.0
+      ],
+      "inward_direction": [
+        -0.0,
+        0.0,
+        -1.0
+      ],
+      "exit_triangle": 3895,
+      "exit_point_world_mm": [
+        -6.1286923090616865,
+        -4.00873605410258,
+        149.61443086646648
+      ],
+      "normal_chord_mm": 12.385569133533522,
+      "opposite_normal_dot": -0.9555739023773313,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4461,
+      "point_world_mm": [
+        -8.083585103352865,
+        -5.49043607711792,
+        161.8000030517578
+      ],
+      "inward_direction": [
+        -0.0,
+        0.0,
+        -1.0
+      ],
+      "exit_triangle": 5726,
+      "exit_point_world_mm": [
+        -8.083585103352865,
+        -5.49043607711792,
+        159.1969448365293
+      ],
+      "normal_chord_mm": 2.603058215228515,
+      "opposite_normal_dot": -0.9987500324672793,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 16752,
+      "point_world_mm": [
+        8.529483477274576,
+        -7.076499938964844,
+        161.86666870117188
+      ],
+      "inward_direction": [
+        0.4338841469635762,
+        -0.9009686714940148,
+        -0.0
+      ],
+      "exit_triangle": 16528,
+      "exit_point_world_mm": [
+        9.52716690946621,
+        -9.148208533906306,
+        161.86666870117188
+      ],
+      "normal_chord_mm": 2.2994235654233015,
+      "opposite_normal_dot": -0.999984814888407,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 16819,
+      "point_world_mm": [
+        8.639876047770182,
+        -7.464220682779948,
+        164.0
+      ],
+      "inward_direction": [
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "exit_triangle": 16704,
+      "exit_point_world_mm": [
+        8.639876047770182,
+        -7.464220682779948,
+        166.0
+      ],
+      "normal_chord_mm": 2.0,
+      "opposite_normal_dot": -0.9999999999999999,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 16376,
+      "point_world_mm": [
+        7.990027745564778,
+        -4.802361170450847,
+        161.8000030517578
+      ],
+      "inward_direction": [
+        -0.0,
+        0.0,
+        -1.0
+      ],
+      "exit_triangle": 16075,
+      "exit_point_world_mm": [
+        7.990027745564778,
+        -4.802361170450847,
+        159.1996307373047
+      ],
+      "normal_chord_mm": 2.600372314453125,
+      "opposite_normal_dot": -1.0,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 16347,
+      "point_world_mm": [
+        7.384969234466553,
+        -4.9746120770772295,
+        161.8000030517578
+      ],
+      "inward_direction": [
+        -0.0,
+        0.0,
+        -1.0
+      ],
+      "exit_triangle": 17478,
+      "exit_point_world_mm": [
+        7.384969234466553,
+        -4.9746120770772295,
+        159.03004373651117
+      ],
+      "normal_chord_mm": 2.7699593152466377,
+      "opposite_normal_dot": -0.8532544511683615,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 3677,
+      "point_world_mm": [
+        -9.197017669677734,
+        -6.0797038078308105,
+        165.33333333333334
+      ],
+      "inward_direction": [
+        -0.9972033203643274,
+        -0.0747364559927808,
+        0.0
+      ],
+      "exit_triangle": 3490,
+      "exit_point_world_mm": [
+        -11.489974759518255,
+        -6.251551898524684,
+        165.33333333333334
+      ],
+      "normal_chord_mm": 2.299387740709478,
+      "opposite_normal_dot": -0.9999999881976963,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 3796,
+      "point_world_mm": [
+        -8.634037017822266,
+        -4.981569290161133,
+        164.66666666666666
+      ],
+      "inward_direction": [
+        -0.5214403386415968,
+        0.8532877435175878,
+        -0.0
+      ],
+      "exit_triangle": 5049,
+      "exit_point_world_mm": [
+        -9.83313250880286,
+        -3.0193630511378675,
+        164.66666666666666
+      ],
+      "normal_chord_mm": 2.299583292892828,
+      "opposite_normal_dot": -0.9999614331387892,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4305,
+      "point_world_mm": [
+        -5.512286980946858,
+        -8.460692405700684,
+        164.0
+      ],
+      "inward_direction": [
+        -0.7158677852697495,
+        0.6982358564679902,
+        -5.249186194076414e-05
+      ],
+      "exit_triangle": 4328,
+      "exit_point_world_mm": [
+        -6.46135905717094,
+        -7.534996114251461,
+        163.99993040815437
+      ],
+      "normal_chord_mm": 1.3257644718101917,
+      "opposite_normal_dot": -0.9690775684375246,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 16283,
+      "point_world_mm": [
+        6.8009945551554365,
+        -6.039876619974772,
+        164.66666666666666
+      ],
+      "inward_direction": [
+        -0.9996892422267452,
+        -0.024928276637504954,
+        -0.0
+      ],
+      "exit_triangle": 16092,
+      "exit_point_world_mm": [
+        4.502217271439153,
+        -6.097198989403146,
+        164.66666666666666
+      ],
+      "normal_chord_mm": 2.299491868689015,
+      "opposite_normal_dot": -0.9999999879942025,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 16458,
+      "point_world_mm": [
+        7.930243810017903,
+        -4.802361170450847,
+        164.66666666666666
+      ],
+      "inward_direction": [
+        -0.049840632479503634,
+        0.9987571833804467,
+        -0.0
+      ],
+      "exit_triangle": 17618,
+      "exit_point_world_mm": [
+        7.815609954780477,
+        -2.5052116223575887,
+        164.66666666666666
+      ],
+      "normal_chord_mm": 2.3000080363058855,
+      "opposite_normal_dot": -0.9999998529753331,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4285,
+      "point_world_mm": [
+        -6.910634517669678,
+        -6.502480824788411,
+        165.33333333333334
+      ],
+      "inward_direction": [
+        0.9115041091445606,
+        -0.41129096636393675,
+        -0.0
+      ],
+      "exit_triangle": 4339,
+      "exit_point_world_mm": [
+        -4.814807942477321,
+        -7.448164479743142,
+        165.33333333333334
+      ],
+      "normal_chord_mm": 2.2993056796631155,
+      "opposite_normal_dot": -0.9999999995244836,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4465,
+      "point_world_mm": [
+        -6.859664599100749,
+        -6.372612317403157,
+        161.86666870117188
+      ],
+      "inward_direction": [
+        0.9479266980213644,
+        -0.31848857935303254,
+        -0.0
+      ],
+      "exit_triangle": 4318,
+      "exit_point_world_mm": [
+        -4.6800751398979,
+        -7.104920365993128,
+        161.86666870117188
+      ],
+      "normal_chord_mm": 2.2993227891485395,
+      "opposite_normal_dot": -0.9999987295413882,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4571,
+      "point_world_mm": [
+        -6.433603445688884,
+        -5.7452898025512695,
+        164.0
+      ],
+      "inward_direction": [
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "exit_triangle": 4817,
+      "exit_point_world_mm": [
+        -6.433603445688884,
+        -5.7452898025512695,
+        166.0
+      ],
+      "normal_chord_mm": 2.0,
+      "opposite_normal_dot": -1.0,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 3698,
+      "point_world_mm": [
+        -9.089365323384603,
+        -5.497519175211589,
+        165.33333333333334
+      ],
+      "inward_direction": [
+        -0.9115070967927507,
+        0.41128434506610023,
+        -0.0
+      ],
+      "exit_triangle": 3520,
+      "exit_point_world_mm": [
+        -11.185280870783243,
+        -4.55181369879915,
+        165.33333333333334
+      ],
+      "normal_chord_mm": 2.299395753223837,
+      "opposite_normal_dot": -0.9999999862505855,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 3244,
+      "point_world_mm": [
+        -8.714796384175619,
+        -7.436951955159505,
+        162.0
+      ],
+      "inward_direction": [
+        -0.0,
+        0.0,
+        -1.0
+      ],
+      "exit_triangle": 3470,
+      "exit_point_world_mm": [
+        -8.714796384175619,
+        -7.436951955159505,
+        158.96348799536403
+      ],
+      "normal_chord_mm": 3.0365120046359664,
+      "opposite_normal_dot": -0.7972139638690017,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4685,
+      "point_world_mm": [
+        -7.248279889424642,
+        -4.182969729105632,
+        162.0
+      ],
+      "inward_direction": [
+        0.0,
+        -0.0,
+        -1.0
+      ],
+      "exit_triangle": 5739,
+      "exit_point_world_mm": [
+        -7.248279889424642,
+        -4.182969729105632,
+        158.93523719855008
+      ],
+      "normal_chord_mm": 3.064762801449916,
+      "opposite_normal_dot": -0.7659879876330825,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 3753,
+      "point_world_mm": [
+        -8.305680592854818,
+        -4.839929580688477,
+        161.86666870117188
+      ],
+      "inward_direction": [
+        -0.24675616552669405,
+        0.9690775999756482,
+        -0.0
+      ],
+      "exit_triangle": 5033,
+      "exit_point_world_mm": [
+        -8.873173334740459,
+        -2.6112334784602056,
+        161.86666870117188
+      ],
+      "normal_chord_mm": 2.2998118027743857,
+      "opposite_normal_dot": -0.9998514820479749,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4227,
+      "point_world_mm": [
+        -7.5248338381449384,
+        -7.101554234822591,
+        164.66666666666666
+      ],
+      "inward_direction": [
+        0.38842892414497654,
+        -0.9214786871586212,
+        -0.0
+      ],
+      "exit_triangle": 3885,
+      "exit_point_world_mm": [
+        -6.631685973676654,
+        -9.220389034266052,
+        164.66666666666666
+      ],
+      "normal_chord_mm": 2.29938557339496,
+      "opposite_normal_dot": -0.999999997116878,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 16338,
+      "point_world_mm": [
+        7.16012716293335,
+        -4.222005367279053,
+        162.0
+      ],
+      "inward_direction": [
+        -0.0,
+        0.0,
+        -1.0
+      ],
+      "exit_triangle": 17473,
+      "exit_point_world_mm": [
+        7.16012716293335,
+        -4.222005367279053,
+        158.8570002738658
+      ],
+      "normal_chord_mm": 3.1429997261342066,
+      "opposite_normal_dot": -0.6982496547718721,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 15808,
+      "point_world_mm": [
+        7.322323640187581,
+        -7.4515204429626465,
+        162.0
+      ],
+      "inward_direction": [
+        -0.0,
+        0.0,
+        -1.0
+      ],
+      "exit_triangle": 16063,
+      "exit_point_world_mm": [
+        7.322323640187581,
+        -7.4515204429626465,
+        158.98987564674687
+      ],
+      "normal_chord_mm": 3.0101243532531328,
+      "opposite_normal_dot": -0.8262305462405015,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 16333,
+      "point_world_mm": [
+        6.331053256988525,
+        -3.8362884521484375,
+        162.0
+      ],
+      "inward_direction": [
+        -0.0,
+        -0.0,
+        -1.0
+      ],
+      "exit_triangle": 17653,
+      "exit_point_world_mm": [
+        6.331053256988525,
+        -3.8362884521484375,
+        155.5080810889973
+      ],
+      "normal_chord_mm": 6.491918911002699,
+      "opposite_normal_dot": -0.8262537795542744,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 15919,
+      "point_world_mm": [
+        6.910634517669678,
+        -6.502480824788411,
+        165.33333333333334
+      ],
+      "inward_direction": [
+        -0.9115041091445606,
+        -0.41129096636393675,
+        -0.0
+      ],
+      "exit_triangle": 15720,
+      "exit_point_world_mm": [
+        4.814739660289286,
+        -7.448195290188011,
+        165.33333333333334
+      ],
+      "normal_chord_mm": 2.2993805912157352,
+      "opposite_normal_dot": -0.9999999897682331,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 17065,
+      "point_world_mm": [
+        9.151753425598145,
+        -5.805540084838867,
+        161.8000030517578
+      ],
+      "inward_direction": [
+        -0.0,
+        -0.0,
+        -1.0
+      ],
+      "exit_triangle": 16971,
+      "exit_point_world_mm": [
+        9.151753425598145,
+        -5.805540084838867,
+        158.33569611802614
+      ],
+      "normal_chord_mm": 3.4643069337316774,
+      "opposite_normal_dot": -0.2708785310503131,
+      "opposing_wall_like": false,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4471,
+      "point_world_mm": [
+        -6.818824450174968,
+        -6.198146979014079,
+        161.8000030517578
+      ],
+      "inward_direction": [
+        -0.0,
+        -0.0,
+        -1.0
+      ],
+      "exit_triangle": 4405,
+      "exit_point_world_mm": [
+        -6.818824450174968,
+        -6.198146979014079,
+        158.2095971988472
+      ],
+      "normal_chord_mm": 3.5904058529106067,
+      "opposite_normal_dot": -0.17363122459707978,
+      "opposing_wall_like": false,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4148,
+      "point_world_mm": [
+        -7.2677108446757,
+        -6.950240294138591,
+        161.93333435058594
+      ],
+      "inward_direction": [
+        0.6038082803798812,
+        -0.7971295757558434,
+        -0.0
+      ],
+      "exit_triangle": 4292,
+      "exit_point_world_mm": [
+        -5.879314678206257,
+        -8.783159257195102,
+        161.93333435058594
+      ],
+      "normal_chord_mm": 2.2993990171780108,
+      "opposite_normal_dot": -0.999989744038305,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4268,
+      "point_world_mm": [
+        -7.107140858968099,
+        -6.801253318786621,
+        164.66666666666666
+      ],
+      "inward_direction": [
+        0.7497801755219958,
+        -0.6616870018325924,
+        -0.0
+      ],
+      "exit_triangle": 4306,
+      "exit_point_world_mm": [
+        -5.383132920076114,
+        -8.32270411391712,
+        164.66666666666666
+      ],
+      "normal_chord_mm": 2.29935119008946,
+      "opposite_normal_dot": -0.999999998778041,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 17138,
+      "point_world_mm": [
+        9.183133443196615,
+        -6.198492209116618,
+        165.33333333333334
+      ],
+      "inward_direction": [
+        0.9848069766101067,
+        -0.17365258080449145,
+        -0.0
+      ],
+      "exit_triangle": 16932,
+      "exit_point_world_mm": [
+        11.447494925492427,
+        -6.597770671408247,
+        165.33333333333334
+      ],
+      "normal_chord_mm": 2.299294720768708,
+      "opposite_normal_dot": -0.9999999998874224,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 17609,
+      "point_world_mm": [
+        7.2357096672058105,
+        -2.5851856072743735,
+        164.66666666666666
+      ],
+      "inward_direction": [
+        0.21635570572769627,
+        -0.9763144879463169,
+        0.0004787746773845056
+      ],
+      "exit_triangle": 16454,
+      "exit_point_world_mm": [
+        7.7331806888115295,
+        -4.830045127357483,
+        164.6677675229028
+      ],
+      "normal_chord_mm": 2.299320093882028,
+      "opposite_normal_dot": -0.9998267409238428,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 5817,
+      "point_world_mm": [
+        -7.024566491444905,
+        -3.447394927342733,
+        162.0
+      ],
+      "inward_direction": [
+        -0.0,
+        0.0,
+        -1.0
+      ],
+      "exit_triangle": 4417,
+      "exit_point_world_mm": [
+        -7.024566491444905,
+        -3.447394927342733,
+        158.69830940105481
+      ],
+      "normal_chord_mm": 3.3016905989451857,
+      "opposite_normal_dot": -0.5837201181849381,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 3369,
+      "point_world_mm": [
+        -8.732289632161459,
+        -6.950240294138591,
+        164.66666666666666
+      ],
+      "inward_direction": [
+        -0.6038082803798811,
+        -0.7971295757558433,
+        0.0
+      ],
+      "exit_triangle": 3199,
+      "exit_point_world_mm": [
+        -10.120717523210269,
+        -8.783201139032952,
+        164.66666666666666
+      ],
+      "normal_chord_mm": 2.2994515579933617,
+      "opposite_normal_dot": -0.9999999921795379,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 17582,
+      "point_world_mm": [
+        6.43135945002238,
+        -2.872047265370687,
+        164.66666666666666
+      ],
+      "inward_direction": [
+        0.44429959176572664,
+        -0.8958781973997205,
+        0.0003580232336245494
+      ],
+      "exit_triangle": 16438,
+      "exit_point_world_mm": [
+        7.4529477804420114,
+        -4.931960731200547,
+        164.66748987777075
+      ],
+      "normal_chord_mm": 2.2993231354538404,
+      "opposite_normal_dot": -0.9999327387012162,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 16452,
+      "point_world_mm": [
+        7.655933062235515,
+        -4.850729783376058,
+        165.33333333333334
+      ],
+      "inward_direction": [
+        -0.29475442698398335,
+        0.9555730363364925,
+        -0.0
+      ],
+      "exit_triangle": 17592,
+      "exit_point_world_mm": [
+        6.978113864703761,
+        -2.6532878134619664,
+        165.33333333333334
+      ],
+      "normal_chord_mm": 2.2996065045312672,
+      "opposite_normal_dot": -0.9999998839419367,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 17106,
+      "point_world_mm": [
+        8.916207949320475,
+        -5.231210231781006,
+        161.8000030517578
+      ],
+      "inward_direction": [
+        -0.0,
+        -0.0,
+        -1.0
+      ],
+      "exit_triangle": 18307,
+      "exit_point_world_mm": [
+        8.916207949320475,
+        -5.231210231781006,
+        158.77479782431618
+      ],
+      "normal_chord_mm": 3.0252052274416315,
+      "opposite_normal_dot": -0.6616943830949142,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4507,
+      "point_world_mm": [
+        -6.394194602966309,
+        -5.940234502156575,
+        162.0
+      ],
+      "inward_direction": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "exit_triangle": 3892,
+      "exit_point_world_mm": [
+        -6.394194602966309,
+        -5.940234502156575,
+        149.52410612885436
+      ],
+      "normal_chord_mm": 12.475893871145644,
+      "opposite_normal_dot": -0.9396948597489357,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 3759,
+      "point_world_mm": [
+        -8.839872678120932,
+        -4.222005367279053,
+        162.0
+      ],
+      "inward_direction": [
+        -0.0,
+        0.0,
+        -1.0
+      ],
+      "exit_triangle": 4972,
+      "exit_point_world_mm": [
+        -8.839872678120932,
+        -4.222005367279053,
+        158.85700046008947
+      ],
+      "normal_chord_mm": 3.1429995399105337,
+      "opposite_normal_dot": -0.6982537386986785,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 3488,
+      "point_world_mm": [
+        -10.44162368774414,
+        -5.166833321253459,
+        162.0
+      ],
+      "inward_direction": [
+        -0.0,
+        0.0,
+        -1.0
+      ],
+      "exit_triangle": 3411,
+      "exit_point_world_mm": [
+        -10.44162368774414,
+        -5.166833321253459,
+        160.0
+      ],
+      "normal_chord_mm": 2.0,
+      "opposite_normal_dot": -1.0,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 17239,
+      "point_world_mm": [
+        8.763466199239096,
+        -5.074622472127278,
+        161.86666870117188
+      ],
+      "inward_direction": [
+        0.6427925915049733,
+        0.7660402628493626,
+        0.0
+      ],
+      "exit_triangle": 18370,
+      "exit_point_world_mm": [
+        10.241558387822806,
+        -3.3131240609411026,
+        161.86666870117188
+      ],
+      "normal_chord_mm": 2.299485414296774,
+      "opposite_normal_dot": -0.9999894755482488,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 5917,
+      "point_world_mm": [
+        -5.593377272288005,
+        -3.4599048296610513,
+        164.66666666666666
+      ],
+      "inward_direction": [
+        -0.682491677054814,
+        -0.7308933580799785,
+        9.93251229233027e-05
+      ],
+      "exit_triangle": 4622,
+      "exit_point_world_mm": [
+        -7.162647684646956,
+        -5.140466454052067,
+        164.66689504743943
+      ],
+      "normal_chord_mm": 2.299325347278801,
+      "opposite_normal_dot": -0.999994981336287,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4127,
+      "point_world_mm": [
+        -7.400497277577718,
+        -7.038369178771973,
+        161.8000030517578
+      ],
+      "inward_direction": [
+        -0.0,
+        -0.0,
+        -1.0
+      ],
+      "exit_triangle": 5741,
+      "exit_point_world_mm": [
+        -7.400497277577718,
+        -7.038369178771973,
+        159.03950104725425
+      ],
+      "normal_chord_mm": 2.7605020045035644,
+      "opposite_normal_dot": -0.878258984214454,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4214,
+      "point_world_mm": [
+        -7.772073109944661,
+        -7.177817344665527,
+        164.66666666666666
+      ],
+      "inward_direction": [
+        0.19815097292185907,
+        -0.9801715114866993,
+        -0.0
+      ],
+      "exit_triangle": 3881,
+      "exit_point_world_mm": [
+        -7.316444803048301,
+        -9.431623519126475,
+        164.66666666666666
+      ],
+      "normal_chord_mm": 2.299399796921696,
+      "opposite_normal_dot": -0.9999999962764777,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 3372,
+      "point_world_mm": [
+        -8.684013684590658,
+        -6.9855607350667315,
+        165.33333333333334
+      ],
+      "inward_direction": [
+        -0.5633120958614845,
+        -0.8262442027972976,
+        0.0
+      ],
+      "exit_triangle": 3200,
+      "exit_point_world_mm": [
+        -9.979274865651064,
+        -8.885399296713201,
+        165.33333333333334
+      ],
+      "normal_chord_mm": 2.299366888402311,
+      "opposite_normal_dot": -0.9999999923872687,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 16812,
+      "point_world_mm": [
+        9.563724199930826,
+        -6.89130179087321,
+        162.0
+      ],
+      "inward_direction": [
+        -0.0,
+        0.0,
+        -1.0
+      ],
+      "exit_triangle": 16550,
+      "exit_point_world_mm": [
+        9.563724199930826,
+        -6.89130179087321,
+        151.5
+      ],
+      "normal_chord_mm": 10.5,
+      "opposite_normal_dot": -1.0,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 17116,
+      "point_world_mm": [
+        9.601834932963053,
+        -6.099444071451823,
+        162.0
+      ],
+      "inward_direction": [
+        -0.0,
+        0.0,
+        -0.9999999999999999
+      ],
+      "exit_triangle": 16550,
+      "exit_point_world_mm": [
+        9.601834932963053,
+        -6.099444071451823,
+        151.5
+      ],
+      "normal_chord_mm": 10.5,
+      "opposite_normal_dot": -0.9999999999999999,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4280,
+      "point_world_mm": [
+        -6.879655361175537,
+        -6.4289900461832685,
+        164.66666666666666
+      ],
+      "inward_direction": [
+        0.9308736858509525,
+        -0.3653411843609508,
+        -0.0
+      ],
+      "exit_triangle": 4340,
+      "exit_point_world_mm": [
+        -4.739277390415352,
+        -7.269026921973547,
+        164.66666666666666
+      ],
+      "normal_chord_mm": 2.2993215978638086,
+      "opposite_normal_dot": -0.9999999996261308,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 3667,
+      "point_world_mm": [
+        -9.157490730285645,
+        -6.3153079350789385,
+        164.66666666666666
+      ],
+      "inward_direction": [
+        -0.962626985033995,
+        -0.27083073622534204,
+        0.0
+      ],
+      "exit_triangle": 3178,
+      "exit_point_world_mm": [
+        -11.371034184101042,
+        -6.938078346239228,
+        164.66666666666666
+      ],
+      "normal_chord_mm": 2.2994820301419523,
+      "opposite_normal_dot": -0.9999999890128558,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 3719,
+      "point_world_mm": [
+        -9.416305224100748,
+        -4.637649138768514,
+        162.0
+      ],
+      "inward_direction": [
+        -0.0,
+        0.0,
+        -1.0
+      ],
+      "exit_triangle": 3033,
+      "exit_point_world_mm": [
+        -9.416305224100748,
+        -4.637649138768514,
+        151.5
+      ],
+      "normal_chord_mm": 10.5,
+      "opposite_normal_dot": -1.0,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4485,
+      "point_world_mm": [
+        -6.80447260538737,
+        -5.900407314300537,
+        161.86666870117188
+      ],
+      "inward_direction": [
+        0.9972039142676011,
+        0.07472853116029166,
+        0.0
+      ],
+      "exit_triangle": 4798,
+      "exit_point_world_mm": [
+        -4.511519294399742,
+        -5.728577831385721,
+        161.86666870117188
+      ],
+      "normal_chord_mm": 2.299382581817976,
+      "opposite_normal_dot": -0.9999986376811826,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 16445,
+      "point_world_mm": [
+        7.283609231313069,
+        -5.0377170244852705,
+        165.33333333333334
+      ],
+      "inward_direction": [
+        -0.6038082803798811,
+        0.7971295757558433,
+        -0.0
+      ],
+      "exit_triangle": 17517,
+      "exit_point_world_mm": [
+        5.8951802595971525,
+        -3.2047547529266174,
+        165.33333333333334
+      ],
+      "normal_chord_mm": 2.2994533477454104,
+      "opposite_normal_dot": -0.9999999681565033,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 3540,
+      "point_world_mm": [
+        -9.607793172200521,
+        -6.019938309987386,
+        162.0
+      ],
+      "inward_direction": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "exit_triangle": 3033,
+      "exit_point_world_mm": [
+        -9.607793172200521,
+        -6.019938309987386,
+        151.5
+      ],
+      "normal_chord_mm": 10.5,
+      "opposite_normal_dot": -1.0,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 15816,
+      "point_world_mm": [
+        7.555990537007649,
+        -7.498757362365723,
+        162.0
+      ],
+      "inward_direction": [
+        -0.0,
+        0.0,
+        -1.0
+      ],
+      "exit_triangle": 16067,
+      "exit_point_world_mm": [
+        7.555990537007649,
+        -7.498757362365723,
+        159.11468975199512
+      ],
+      "normal_chord_mm": 2.8853102480048847,
+      "opposite_normal_dot": -0.9214900968298425,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4458,
+      "point_world_mm": [
+        -8.23477554321289,
+        -6.326298236846924,
+        161.8000030517578
+      ],
+      "inward_direction": [
+        0.0,
+        -0.0,
+        -1.0
+      ],
+      "exit_triangle": 4368,
+      "exit_point_world_mm": [
+        -8.23477554321289,
+        -6.326298236846924,
+        159.17642614871548
+      ],
+      "normal_chord_mm": 2.623576903042334,
+      "opposite_normal_dot": -0.9801715114866995,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 16409,
+      "point_world_mm": [
+        6.610818068186442,
+        -4.608417431513469,
+        164.0
+      ],
+      "inward_direction": [
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "exit_triangle": 16418,
+      "exit_point_world_mm": [
+        6.610818068186442,
+        -4.608417431513469,
+        166.0
+      ],
+      "normal_chord_mm": 2.0,
+      "opposite_normal_dot": -1.0,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4716,
+      "point_world_mm": [
+        -8.04983647664388,
+        -4.801367123921712,
+        165.33333333333334
+      ],
+      "inward_direction": [
+        -0.049840632479503634,
+        0.9987571833804467,
+        -0.0
+      ],
+      "exit_triangle": 5858,
+      "exit_point_world_mm": [
+        -8.164452319431357,
+        -2.5045785275837296,
+        165.33333333333334
+      ],
+      "normal_chord_mm": 2.299646635395552,
+      "opposite_normal_dot": -0.9999998529789716,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 16406,
+      "point_world_mm": [
+        6.533984820048015,
+        -4.699983517328898,
+        164.0
+      ],
+      "inward_direction": [
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "exit_triangle": 16151,
+      "exit_point_world_mm": [
+        6.533984820048015,
+        -4.699983517328898,
+        166.0
+      ],
+      "normal_chord_mm": 2.0,
+      "opposite_normal_dot": -1.0,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 16219,
+      "point_world_mm": [
+        6.937035242716472,
+        -5.4438432057698565,
+        161.86666870117188
+      ],
+      "inward_direction": [
+        -0.8898742909887365,
+        0.4562058156548353,
+        -0.0
+      ],
+      "exit_triangle": 16136,
+      "exit_point_world_mm": [
+        4.890347055106754,
+        -4.3945814578187345,
+        161.86666870117188
+      ],
+      "normal_chord_mm": 2.299974511383679,
+      "opposite_normal_dot": -0.9999999860714663,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 3171,
+      "point_world_mm": [
+        -11.397051493326822,
+        -6.839468479156494,
+        162.0
+      ],
+      "inward_direction": [
+        0.9716395668818446,
+        0.2364667641277877,
+        0.00014673988734538178
+      ],
+      "exit_triangle": 3227,
+      "exit_point_world_mm": [
+        -10.119685576323546,
+        -6.528597457332802,
+        162.0001929115869
+      ],
+      "normal_chord_mm": 1.3146499592462657,
+      "opposite_normal_dot": -0.9596979366478828,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 3660,
+      "point_world_mm": [
+        -9.500895182291666,
+        -5.60012420018514,
+        164.0
+      ],
+      "inward_direction": [
+        -0.0,
+        0.0,
+        1.0
+      ],
+      "exit_triangle": 3663,
+      "exit_point_world_mm": [
+        -9.500895182291666,
+        -5.60012420018514,
+        166.0
+      ],
+      "normal_chord_mm": 2.0,
+      "opposite_normal_dot": -1.0,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 16245,
+      "point_world_mm": [
+        7.53482707341512,
+        -6.005835215250651,
+        161.8000030517578
+      ],
+      "inward_direction": [
+        -0.0,
+        0.0,
+        -1.0
+      ],
+      "exit_triangle": 16067,
+      "exit_point_world_mm": [
+        7.53482707341512,
+        -6.005835215250651,
+        159.10576949494748
+      ],
+      "normal_chord_mm": 2.6942335568103317,
+      "opposite_normal_dot": -0.9214900968298425,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 3481,
+      "point_world_mm": [
+        -11.499179204305014,
+        -5.978118737538655,
+        162.0
+      ],
+      "inward_direction": [
+        0.9999559969060153,
+        -0.009379795989880986,
+        0.00015387944988710472
+      ],
+      "exit_triangle": 3489,
+      "exit_point_world_mm": [
+        -10.449999809265137,
+        -5.9879602592783225,
+        162.00016145425263
+      ],
+      "normal_chord_mm": 1.04922556421099,
+      "opposite_normal_dot": -0.9999559969060153,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 3510,
+      "point_world_mm": [
+        -11.282068888346354,
+        -4.7863945960998535,
+        162.0
+      ],
+      "inward_direction": [
+        0.9370437698596435,
+        -0.34921189411884773,
+        0.00016239813457532453
+      ],
+      "exit_triangle": 3489,
+      "exit_point_world_mm": [
+        -10.449999809265137,
+        -5.096485147352545,
+        162.00014420507412
+      ],
+      "normal_chord_mm": 0.8879724788158503,
+      "opposite_normal_dot": -0.9370437698596435,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 3515,
+      "point_world_mm": [
+        -10.88273811340332,
+        -4.016396681467692,
+        162.0
+      ],
+      "inward_direction": [
+        0.8225931101509005,
+        -0.5686304134313257,
+        0.00016749085965248105
+      ],
+      "exit_triangle": 3489,
+      "exit_point_world_mm": [
+        -10.449999809265137,
+        -4.3155338341536975,
+        162.00008811125412
+      ],
+      "normal_chord_mm": 0.5260660450447971,
+      "opposite_normal_dot": -0.8225931101509005,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": true,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 3525,
+      "point_world_mm": [
+        -11.110125541687012,
+        -4.396283308664958,
+        164.0
+      ],
+      "inward_direction": [
+        0.8898716646059319,
+        -0.45621090814143384,
+        -0.0001668059830729968
+      ],
+      "exit_triangle": 3529,
+      "exit_point_world_mm": [
+        -10.449999809265137,
+        -4.734710266005011,
+        163.99987625977303
+      ],
+      "normal_chord_mm": 0.7418212745477218,
+      "opposite_normal_dot": -0.8898716646059319,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": true,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 16137,
+      "point_world_mm": [
+        4.97353458404541,
+        -4.243496417999268,
+        164.0
+      ],
+      "inward_direction": [
+        0.8660250900820694,
+        -0.5000005151720551,
+        -0.00016785715068621943
+      ],
+      "exit_triangle": 16145,
+      "exit_point_world_mm": [
+        5.550000190734863,
+        -4.576319454681015,
+        163.99988826666188
+      ],
+      "normal_chord_mm": 0.6656453875196898,
+      "opposite_normal_dot": -0.8660250900820694,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": true,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 17509,
+      "point_world_mm": [
+        5.5114396413167315,
+        -3.5401318073272705,
+        164.0
+      ],
+      "inward_direction": [
+        0.7167274064355064,
+        -0.6973534432869982,
+        -0.0
+      ],
+      "exit_triangle": 16145,
+      "exit_point_world_mm": [
+        5.550000190734863,
+        -3.5776500209051574,
+        164.0
+      ],
+      "normal_chord_mm": 0.0538008579997022,
+      "opposite_normal_dot": -0.7167274064355064,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": true,
+      "below_0p3_challenge_range": true
+    },
+    {
+      "source_triangle": 16083,
+      "point_world_mm": [
+        4.506227493286133,
+        -5.804296493530273,
+        162.0
+      ],
+      "inward_direction": [
+        0.9982597680526961,
+        -0.05896958025135111,
+        0.0001552171286174917
+      ],
+      "exit_triangle": 16090,
+      "exit_point_world_mm": [
+        5.550000190734863,
+        -5.865954630836998,
+        162.00016229382996
+      ],
+      "normal_chord_mm": 1.0455922705217464,
+      "opposite_normal_dot": -0.9982597680526961,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 16130,
+      "point_world_mm": [
+        5.219372113545735,
+        -3.8756229877471924,
+        162.0
+      ],
+      "inward_direction": [
+        0.7933760823299114,
+        -0.6087317665923115,
+        0.00016830996702132015
+      ],
+      "exit_triangle": 16090,
+      "exit_point_world_mm": [
+        5.550000190734863,
+        -4.129303200694001,
+        162.00007014075922
+      ],
+      "normal_chord_mm": 0.41673562457059543,
+      "opposite_normal_dot": -0.7933760823299114,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": true,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 16258,
+      "point_world_mm": [
+        6.40410836537679,
+        -6.138875325520833,
+        164.0
+      ],
+      "inward_direction": [
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "exit_triangle": 16100,
+      "exit_point_world_mm": [
+        6.40410836537679,
+        -6.138875325520833,
+        166.0
+      ],
+      "normal_chord_mm": 2.0,
+      "opposite_normal_dot": -1.0,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 17550,
+      "point_world_mm": [
+        8.199310938517252,
+        -3.274630546569824,
+        162.0
+      ],
+      "inward_direction": [
+        -0.0,
+        0.0,
+        -1.0
+      ],
+      "exit_triangle": 16078,
+      "exit_point_world_mm": [
+        8.199310938517252,
+        -3.274630546569824,
+        159.18313064419013
+      ],
+      "normal_chord_mm": 2.816869355809871,
+      "opposite_normal_dot": -0.9888093808457495,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 3584,
+      "point_world_mm": [
+        -8.662712732950846,
+        -6.0009942054748535,
+        161.8000030517578
+      ],
+      "inward_direction": [
+        -0.0,
+        0.0,
+        -0.9999999999999999
+      ],
+      "exit_triangle": 3471,
+      "exit_point_world_mm": [
+        -8.662712732950846,
+        -6.0009942054748535,
+        159.0000780716207
+      ],
+      "normal_chord_mm": 2.7999249801371207,
+      "opposite_normal_dot": -0.8262330752099005,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 3357,
+      "point_world_mm": [
+        -9.097568194071451,
+        -6.484301249186198,
+        164.66666666666666
+      ],
+      "inward_direction": [
+        -0.9115070967927507,
+        -0.41128434506610023,
+        0.0
+      ],
+      "exit_triangle": 3183,
+      "exit_point_world_mm": [
+        -11.193556867465066,
+        -7.43003972103779,
+        164.66666666666666
+      ],
+      "normal_chord_mm": 2.299475978594799,
+      "opposite_normal_dot": -0.9999999897659261,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 15904,
+      "point_world_mm": [
+        7.107140858968099,
+        -6.801253318786621,
+        164.66666666666666
+      ],
+      "inward_direction": [
+        -0.7497801755219958,
+        -0.6616870018325924,
+        -0.0
+      ],
+      "exit_triangle": 15704,
+      "exit_point_world_mm": [
+        5.383049870054609,
+        -8.322777406225352,
+        164.66666666666666
+      ],
+      "normal_chord_mm": 2.2994619559168528,
+      "opposite_normal_dot": -0.9999999912207296,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 3279,
+      "point_world_mm": [
+        -9.113057772318522,
+        -6.447555859883626,
+        161.86666870117188
+      ],
+      "inward_direction": [
+        -0.9308709755480638,
+        -0.3653480900212783,
+        -0.0
+      ],
+      "exit_triangle": 3176,
+      "exit_point_world_mm": [
+        -11.253826883585884,
+        -7.2877645746494855,
+        161.86666870117188
+      ],
+      "normal_chord_mm": 2.2997484801875507,
+      "opposite_normal_dot": -0.999907727162368,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 3181,
+      "point_world_mm": [
+        -11.473509470621744,
+        -6.423537572224935,
+        164.0
+      ],
+      "inward_direction": [
+        0.9922391436321313,
+        0.12434411403853851,
+        -0.0001521451462393176
+      ],
+      "exit_triangle": 3292,
+      "exit_point_world_mm": [
+        -10.267592001877803,
+        -6.272416000155455,
+        163.99981509045392
+      ],
+      "normal_chord_mm": 1.215349622601696,
+      "opposite_normal_dot": -0.921476370799974,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4552,
+      "point_world_mm": [
+        -6.48003355662028,
+        -5.635144869486491,
+        162.0
+      ],
+      "inward_direction": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "exit_triangle": 3892,
+      "exit_point_world_mm": [
+        -6.48003355662028,
+        -5.635144869486491,
+        149.49286394115552
+      ],
+      "normal_chord_mm": 12.50713605884448,
+      "opposite_normal_dot": -0.9396948597489357,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 3257,
+      "point_world_mm": [
+        -8.45678742726644,
+        -7.109301249186198,
+        161.86666870117188
+      ],
+      "inward_direction": [
+        -0.3884260716821854,
+        -0.9214798895459116,
+        -0.0
+      ],
+      "exit_triangle": 2988,
+      "exit_point_world_mm": [
+        -9.350000907388369,
+        -9.228310036209965,
+        161.86666870117188
+      ],
+      "normal_chord_mm": 2.299571386270812,
+      "opposite_normal_dot": -0.9999533009477641,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 16360,
+      "point_world_mm": [
+        7.636874516805013,
+        -4.856608549753825,
+        161.86666870117188
+      ],
+      "inward_direction": [
+        -0.29475442698398335,
+        0.9555730363364925,
+        -0.0
+      ],
+      "exit_triangle": 17538,
+      "exit_point_world_mm": [
+        6.959029487347687,
+        -2.659082834561315,
+        161.86666870117188
+      ],
+      "normal_chord_mm": 2.299694143335665,
+      "opposite_normal_dot": -0.999874938255867,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 17517,
+      "point_world_mm": [
+        5.904215653737386,
+        -3.197910706202189,
+        165.33333333333334
+      ],
+      "inward_direction": [
+        0.6038044821129234,
+        -0.7971324129125771,
+        -0.0002523182855030324
+      ],
+      "exit_triangle": 16445,
+      "exit_point_world_mm": [
+        7.292635903281464,
+        -5.030879517203443,
+        165.33275313920214
+      ],
+      "normal_chord_mm": 2.2994533672315733,
+      "opposite_normal_dot": -0.9999999681565033,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4248,
+      "point_world_mm": [
+        -7.081784566243489,
+        -7.3126451174418134,
+        164.0
+      ],
+      "inward_direction": [
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "exit_triangle": 4075,
+      "exit_point_world_mm": [
+        -7.081784566243489,
+        -7.3126451174418134,
+        166.0
+      ],
+      "normal_chord_mm": 2.0,
+      "opposite_normal_dot": -1.0,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 17064,
+      "point_world_mm": [
+        9.197017669677734,
+        -5.9202961921691895,
+        161.93333435058594
+      ],
+      "inward_direction": [
+        0.9972033203643272,
+        0.0747364559927808,
+        -0.0
+      ],
+      "exit_triangle": 17339,
+      "exit_point_world_mm": [
+        11.489937671147308,
+        -5.748450881102445,
+        161.93333435058594
+      ],
+      "normal_chord_mm": 2.2993505483233423,
+      "opposite_normal_dot": -0.9999986245311686,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 15790,
+      "point_world_mm": [
+        7.055876096089681,
+        -6.740158716837565,
+        161.86666870117188
+      ],
+      "inward_direction": [
+        -0.7818288770995622,
+        -0.6234930688734541,
+        0.0
+      ],
+      "exit_triangle": 15705,
+      "exit_point_world_mm": [
+        5.257794311932377,
+        -8.1740933827567,
+        161.86666870117188
+      ],
+      "normal_chord_mm": 2.299840587658834,
+      "opposite_normal_dot": -0.9999999909548347,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 17262,
+      "point_world_mm": [
+        9.772226333618164,
+        -3.9200495878855386,
+        162.0
+      ],
+      "inward_direction": [
+        -0.0,
+        0.0,
+        -1.0
+      ],
+      "exit_triangle": 18262,
+      "exit_point_world_mm": [
+        9.772226333618164,
+        -3.9200495878855386,
+        155.5800739808608
+      ],
+      "normal_chord_mm": 6.419926019139211,
+      "opposite_normal_dot": -0.7970912143627199,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4230,
+      "point_world_mm": [
+        -7.694319407145183,
+        -7.160070419311523,
+        165.33333333333334
+      ],
+      "inward_direction": [
+        0.2467561655266941,
+        -0.9690775999756485,
+        -0.0
+      ],
+      "exit_triangle": 3882,
+      "exit_point_world_mm": [
+        -7.126942917066475,
+        -9.388309969535044,
+        165.33333333333334
+      ],
+      "normal_chord_mm": 2.2993406826032436,
+      "opposite_normal_dot": -0.9999999965211201,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 16238,
+      "point_world_mm": [
+        7.191356658935547,
+        -5.113828341166179,
+        161.86666870117188
+      ],
+      "inward_direction": [
+        -0.680173802290249,
+        0.7330508840987952,
+        -0.0
+      ],
+      "exit_triangle": 17496,
+      "exit_point_world_mm": [
+        5.627327805977974,
+        -3.428211033419115,
+        161.86666870117188
+      ],
+      "normal_chord_mm": 2.2994547095040248,
+      "opposite_normal_dot": -0.9999948848636904,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4539,
+      "point_world_mm": [
+        -7.055876096089681,
+        -5.259841283162435,
+        161.93333435058594
+      ],
+      "inward_direction": [
+        0.7818288770995622,
+        0.6234930688734541,
+        -0.0
+      ],
+      "exit_triangle": 4836,
+      "exit_point_world_mm": [
+        -5.257787058346234,
+        -3.82590083265179,
+        161.93333435058594
+      ],
+      "normal_chord_mm": 2.2998498653746564,
+      "opposite_normal_dot": -0.9998892358390081,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 17165,
+      "point_world_mm": [
+        8.93168862660726,
+        -5.244248072306315,
+        164.66666666666666
+      ],
+      "inward_direction": [
+        0.7818288770995622,
+        0.6234930688734541,
+        0.0
+      ],
+      "exit_triangle": 17379,
+      "exit_point_world_mm": [
+        10.729497423996754,
+        -3.810531107936212,
+        164.66666666666666
+      ],
+      "normal_chord_mm": 2.2994914233137913,
+      "opposite_normal_dot": -0.9999999879883217,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4118,
+      "point_world_mm": [
+        -7.543212254842122,
+        -7.109301249186198,
+        161.86666870117188
+      ],
+      "inward_direction": [
+        0.38842892414497654,
+        -0.9214786871586212,
+        -0.0
+      ],
+      "exit_triangle": 3873,
+      "exit_point_world_mm": [
+        -6.6500020796959864,
+        -9.228283869654442,
+        161.86666870117188
+      ],
+      "normal_chord_mm": 2.2995459905883715,
+      "opposite_normal_dot": -0.9999833989050406,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 16162,
+      "point_world_mm": [
+        6.447242101033528,
+        -6.292181968688965,
+        162.0
+      ],
+      "inward_direction": [
+        -0.0,
+        -0.0,
+        -1.0
+      ],
+      "exit_triangle": 15546,
+      "exit_point_world_mm": [
+        6.447242101033528,
+        -6.292181968688965,
+        149.5047988118261
+      ],
+      "normal_chord_mm": 12.495201188173894,
+      "opposite_normal_dot": -0.9396948597489357,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4554,
+      "point_world_mm": [
+        -7.221255461374919,
+        -5.087442557017009,
+        165.33333333333334
+      ],
+      "inward_direction": [
+        0.6427847431648251,
+        0.7660468484071519,
+        -0.0
+      ],
+      "exit_triangle": 5915,
+      "exit_point_world_mm": [
+        -5.7432218574185026,
+        -3.325977313495597,
+        165.33333333333334
+      ],
+      "normal_chord_mm": 2.2994223488864196,
+      "opposite_normal_dot": -0.9999999788213545,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 16306,
+      "point_world_mm": [
+        6.859664599100749,
+        -5.627387682596843,
+        165.33333333333334
+      ],
+      "inward_direction": [
+        -0.9479266980213645,
+        0.3184885793530326,
+        -0.0
+      ],
+      "exit_triangle": 16133,
+      "exit_point_world_mm": [
+        4.680007594467238,
+        -4.895056939796129,
+        165.33333333333334
+      ],
+      "normal_chord_mm": 2.2993940451125323,
+      "opposite_normal_dot": -0.99999998661468,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 15725,
+      "point_world_mm": [
+        4.551873207092285,
+        -6.595869382222493,
+        164.0
+      ],
+      "inward_direction": [
+        0.9848074968295963,
+        0.17364956508448753,
+        -0.0001507786215429214
+      ],
+      "exit_triangle": 15874,
+      "exit_point_world_mm": [
+        5.792821672195448,
+        -6.3770548809609195,
+        163.9998100050014
+      ],
+      "normal_chord_mm": 1.2600924232382107,
+      "opposite_normal_dot": -0.9396931585979559,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 3613,
+      "point_world_mm": [
+        -9.002307256062826,
+        -5.34076992670695,
+        161.93333435058594
+      ],
+      "inward_direction": [
+        -0.8400274221754108,
+        0.5425439429146123,
+        -0.0
+      ],
+      "exit_triangle": 3527,
+      "exit_point_world_mm": [
+        -10.934346325194543,
+        -4.092934359961708,
+        161.93333435058594
+      ],
+      "normal_chord_mm": 2.29997142727595,
+      "opposite_normal_dot": -0.9999999857687533,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 15883,
+      "point_world_mm": [
+        7.02333943049113,
+        -7.2584160168965655,
+        164.0
+      ],
+      "inward_direction": [
+        -0.0,
+        -0.0,
+        1.0
+      ],
+      "exit_triangle": 15893,
+      "exit_point_world_mm": [
+        7.02333943049113,
+        -7.2584160168965655,
+        166.0
+      ],
+      "normal_chord_mm": 2.0,
+      "opposite_normal_dot": -1.0,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 16740,
+      "point_world_mm": [
+        8.28635279337565,
+        -7.164991855621338,
+        161.93333435058594
+      ],
+      "inward_direction": [
+        0.24675616552669405,
+        -0.9690775999756482,
+        -0.0
+      ],
+      "exit_triangle": 16524,
+      "exit_point_world_mm": [
+        8.853790643488356,
+        -9.393472383144672,
+        161.93333435058594
+      ],
+      "normal_chord_mm": 2.299589349273302,
+      "opposite_normal_dot": -0.9999789415724928,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 17045,
+      "point_world_mm": [
+        9.17523193359375,
+        -6.237578233083089,
+        161.8000030517578
+      ],
+      "inward_direction": [
+        -0.0,
+        -0.0,
+        -1.0
+      ],
+      "exit_triangle": 16970,
+      "exit_point_world_mm": [
+        9.17523193359375,
+        -6.237578233083089,
+        158.242048013399
+      ],
+      "normal_chord_mm": 3.5579550383588128,
+      "opposite_normal_dot": -0.22251795193772864,
+      "opposing_wall_like": false,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 15512,
+      "point_world_mm": [
+        7.6996127764383955,
+        -9.486255963643393,
+        162.0
+      ],
+      "inward_direction": [
+        0.09139826776241997,
+        0.9958144139654734,
+        9.792154955369378e-05
+      ],
+      "exit_triangle": 15741,
+      "exit_point_world_mm": [
+        7.826846683790786,
+        -8.100000381469727,
+        162.00013631485223
+      ],
+      "normal_chord_mm": 1.3920822622494495,
+      "opposite_normal_dot": -0.9958144139654734,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 3533,
+      "point_world_mm": [
+        -9.578150431315104,
+        -6.216605027516683,
+        162.0
+      ],
+      "inward_direction": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "exit_triangle": 3033,
+      "exit_point_world_mm": [
+        -9.578150431315104,
+        -6.216605027516683,
+        151.5
+      ],
+      "normal_chord_mm": 10.5,
+      "opposite_normal_dot": -1.0,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    },
+    {
+      "source_triangle": 4297,
+      "point_world_mm": [
+        -5.241501331329346,
+        -8.152762413024902,
+        162.0
+      ],
+      "inward_direction": [
+        -0.7838875594025415,
+        0.620902804274524,
+        4.310405205264366e-05
+      ],
+      "exit_triangle": 4163,
+      "exit_point_world_mm": [
+        -6.323307541372934,
+        -7.295883768325389,
+        162.00005948586713
+      ],
+      "normal_chord_mm": 1.3800527857185447,
+      "opposite_normal_dot": -0.9893179141755561,
+      "opposing_wall_like": true,
+      "below_0p8_review_trigger": false,
+      "below_0p3_challenge_range": false
+    }
+  ],
+  "qualification": "LOCAL_DIRECTED_GEOMETRY_WARNING_ONLY_NOT_MINIMUM_WALL_CERTIFICATE",
+  "limits": [
+    "Terminal/curved/grazing surfaces may produce small chords; even an opposing normal is not a structural thickness guarantee.",
+    "256 samples cannot prove unprobed faces or final slicer feature resolution.",
+    "0.8mm is a generic SLA review trigger from JLC service guidance, not selected resin approval; long hairs and large skins may need more.",
+    "No automatic thickening, clipping or appearance changes applied."
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "status": "OPEN_FACTORY_CONFIRMATIONS",
+  "items": [
+    {
+      "id": "H9-MFG-01",
+      "title": "受控文件与加工入口",
+      "required_response": "收件清单/版本/4板用量与所有代料先书面确认；工厂 CAM 工程补偿后返回差异及校验和。",
+      "approved": false
+    },
+    {
+      "id": "H9-MFG-02",
+      "title": "材料、层叠、板厚、表面",
+      "required_response": "确认实际材料牌号/Tg/Dk/Df、成品铜厚和板厚公差、ENIG厚度及环保等级。原生11层铜/介质字段和1.5384mm，不把它替代成品1.6mm控制；原生阻焊Er/厚度模板不是材料证书。",
+      "approved": false
+    },
+    {
+      "id": "H9-MFG-03",
+      "title": "USB差分阻抗与测试券",
+      "required_response": "厂家按真实叠层评估现W/S，明确蚀刻补偿及测试券W/S；任何需改成品几何/线间距的建议先回工程审。端口分叉/ESD焊盘/局部扇出非均匀，测试券通过不能替代整通道SI测试。",
+      "approved": false
+    },
+    {
+      "id": "H9-MFG-04",
+      "title": "过孔填孔盖铜与分类",
+      "required_response": "逐孔核对钻径、盖铜平整/凹陷、孔壁镀铜最低/平均值和验收截面；页面18µm为平均孔铜，不能作为最小保证。确认POFV、普通PTH/NPTH三类独立处理并返图。",
+      "approved": false
+    },
+    {
+      "id": "H9-MFG-05",
+      "title": "孔、槽、边框和分板",
+      "required_response": "声明Excellon孔径是设计成孔要求，确认钻头补偿/成品公差；若Ø.71定位孔或小麦焊孔需收紧公差，先核接插件实体/线股径再报价。总PTH文件已包含via，via-only是工艺参考子集，禁止再钻一次。",
+      "approved": false
+    },
+    {
+      "id": "H9-MFG-06",
+      "title": "铜线、阻焊和数值边界",
+      "required_response": "接受真实量化坐标和制造公差后再审最紧处；当前CAM名义间距合格不是蚀刻/对位保证。不得自动删窄桥、放大mask或缩细功率颈部而不回传差异。",
+      "approved": false
+    },
+    {
+      "id": "H9-MFG-07",
+      "title": "钢网、EP和焊膏转印",
+      "required_response": "按U101 0.4mm脚距及所有双面器件提供钢网厚度/阶梯/切割/电抛光、开口面积比、EP是否分窗、合金粒度、SPI目标、空洞标准与MSL/回流温度/次数方案；任何EP/窗变更返图审核。",
+      "approved": false
+    },
+    {
+      "id": "H9-MFG-08",
+      "title": "DNP与禁止打膏位置",
+      "required_response": "确认DNP stencil overlay、首件目检和实装BOM；若需预留锡量采用别的方案须明确批准，不把空位误当漏装。",
+      "approved": false
+    },
+    {
+      "id": "H9-MFG-09",
+      "title": "双面位置、极性与机器角度",
+      "required_response": "厂家逐位号将MPN/封装/吸取中心、0°/底面规则及pin1/二极管/LED极性与装配图对齐，返上下视图。J1、SW4、MIC101/102与所有IC必须人工交叉确认；不可只凭DRC或C号。",
+      "approved": false
+    },
+    {
+      "id": "H9-MFG-10",
+      "title": "拼板、轨道、Fiducial及夹具",
+      "required_response": "厂家出面板/支撑/桥位/分板方式、数量和面板CPL转换。避ESP天线边、FFC/USB开口、Mic顶声口与4线焊接区，不得改变单板铜或安装尺寸。禁止把板上安装孔当唯一传送定位、或默认6×8小板可散板机贴。",
+      "approved": false
+    },
+    {
+      "id": "H9-MFG-11",
+      "title": "双面焊接顺序与麦小板工装",
+      "required_response": "确认托盘支点不压背面C0G/天线模块；麦声口不能吸取、进清洗液/胶/锡屑。Mic四PTH手焊后做线束卸力、显微镜/声口检查；激光/铣分板防粉尘。锁定实际线股与焊点凸起，不用板厚名义值证明夹具适配。",
+      "approved": false
+    },
+    {
+      "id": "H9-MFG-12",
+      "title": "检验、返图与放行",
+      "required_response": "先返DFM+阻抗/填孔/钢网/拼板/位置图确认，再制造首件；实际通电与语音验收沿原34+8编号，不由本表代签。",
+      "approved": false
+    }
+  ],
+  "retained_engineering_risks": [
+    "USB connector fanout discontinuities and actual controlled impedance/SI unmeasured",
+    "Audio residual short SCL/ADC_MIC3N adjacent-signal-layer crossing/noise unmeasured",
+    "0.71W nominal amplifier output estimate; default firmware attenuation and RF/power thermal tests not implemented/qualified by this package"
+  ],
+  "original_34_ids": [
+    "H0-TOOL-01",
+    "H0-SRC-01",
+    "H0-PART-01",
+    "H0-MECH-01",
+    "H0-IF-01",
+    "H1-SCH-01",
+    "H1-PIN-01",
+    "H1-PWR-01",
+    "H1-AUD-01",
+    "H1-ERC-01",
+    "H2-LAY-01",
+    "H2-DRC-01",
+    "H2-MECH-01",
+    "H3-ENG-01",
+    "H3-LIC-01",
+    "H3-MESH-01",
+    "H3-VIS-01",
+    "HW-DES-01",
+    "HW-DES-02",
+    "HW-DES-03",
+    "HW-DES-04",
+    "HW-DES-05",
+    "HW-DES-06",
+    "H4-PKG-01",
+    "H4-JLC-01",
+    "F1-FW-01",
+    "F1-NET-01",
+    "HW-PWR-01",
+    "HW-THM-01",
+    "HW-AUD-01",
+    "HW-WAKE-01",
+    "HW-LAT-01",
+    "HW-MECH-01",
+    "HW-SYS-01"
+  ],
+  "original_8_manual_ids": [
+    "MAN-AI-03",
+    "MAN-AI-06",
+    "MAN-AI-07",
+    "MAN-AI-09",
+    "MAN-OPS-01",
+    "MAN-OPS-02",
+    "MAN-OPS-05",
+    "MAN-VIS-04"
+  ]
+}

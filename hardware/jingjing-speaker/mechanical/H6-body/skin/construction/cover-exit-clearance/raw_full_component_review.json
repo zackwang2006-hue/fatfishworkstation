@@ -1,0 +1,275 @@
+{
+  "status": "LOCAL_CONTINUOUS_COVER_CLEARANCE_CANDIDATE_REQUIRES_READBACK_AND_INDEPENDENT_MOTION",
+  "source": [
+    {
+      "path": "C:\\FatFishWorkstation\\hardware\\jingjing-speaker\\mechanical\\H6-body\\skin\\output\\parts\\H6_skirt_lower_panel_service.stl",
+      "sha256": "1eb462d05f2e6a2523254d7fd5c7ea726360ef728685f3e94d03041e192e306a"
+    },
+    {
+      "path": "C:\\FatFishWorkstation\\hardware\\jingjing-speaker\\mechanical\\H6-body\\skin\\output\\parts\\H6_curved_cover_lower_panel_service.stl",
+      "sha256": "c5bfeca4404abdbf187cd4eb52c498ea9664f0e2c5c2c748016d67e387f0279c"
+    },
+    {
+      "path": "C:\\FatFishWorkstation\\hardware\\jingjing-speaker\\verification\\h6\\body-contact-localization-cover.json",
+      "sha256": "cfa17f6d89b39fd497169933278930f967b415282c63daf8f4788624b0856f02"
+    },
+    {
+      "path": "C:\\FatFishWorkstation\\hardware\\jingjing-speaker\\mechanical\\H6-body\\skin\\output\\parts\\H6_skirt_leg_installation_clearance.stl",
+      "sha256": "f95228448f1e310c18f3d6f2919571861342bb471ed011c6b84648f427ef5acc"
+    }
+  ],
+  "output_path": "output\\parts\\H6_skirt_cover_exit_service.stl",
+  "sha256": "26474634a8aa3b58cb858c9ac21e130a8735067373ddd3c549c4672aaaddc9ce",
+  "removed_volume_mm3": 7.0760249900922645,
+  "original_engineering_base_cut_mm3": 0.029531540938999443,
+  "regions": [
+    {
+      "region": 0,
+      "contact_bounds_mm": [
+        [
+          -14.273663520812988,
+          12.259950439214252,
+          153.91226196289062
+        ],
+        [
+          -13.409507108935866,
+          13.602863737589137,
+          155.7579810428377
+        ]
+      ],
+      "negative_bounds_mm": [
+        [
+          -14.353663520812988,
+          12.179950439214252,
+          153.8322619628906
+        ],
+        [
+          -13.329507108935866,
+          13.682863737589138,
+          155.83798104283773
+        ]
+      ],
+      "removed_candidate_volume_mm3": 0.2692446923577203,
+      "continuous_cover_motion_mm": [
+        0,
+        50,
+        0
+      ],
+      "allocation_mm": 0.05
+    },
+    {
+      "region": 1,
+      "contact_bounds_mm": [
+        [
+          -33.08000183105469,
+          24.474271151557296,
+          102.0
+        ],
+        [
+          -29.379545593261717,
+          31.162383541924303,
+          113.0
+        ]
+      ],
+      "negative_bounds_mm": [
+        [
+          -33.160001831054686,
+          24.394271151557298,
+          101.92
+        ],
+        [
+          -29.29954559326172,
+          31.2423835419243,
+          113.08
+        ]
+      ],
+      "removed_candidate_volume_mm3": 1.6435028762773534,
+      "continuous_cover_motion_mm": [
+        0,
+        50,
+        0
+      ],
+      "allocation_mm": 0.05
+    },
+    {
+      "region": 2,
+      "contact_bounds_mm": [
+        [
+          29.379545593261717,
+          24.47391138056069,
+          102.0
+        ],
+        [
+          33.08000183105469,
+          31.162773469823165,
+          113.0
+        ]
+      ],
+      "negative_bounds_mm": [
+        [
+          29.29954559326172,
+          24.39391138056069,
+          101.92
+        ],
+        [
+          33.160001831054686,
+          31.242773469823163,
+          113.08
+        ]
+      ],
+      "removed_candidate_volume_mm3": 1.7017497177928242,
+      "continuous_cover_motion_mm": [
+        0,
+        50,
+        0
+      ],
+      "allocation_mm": 0.05
+    },
+    {
+      "region": 3,
+      "contact_bounds_mm": [
+        [
+          -7.115488856466171,
+          5.710099745507573,
+          162.05
+        ],
+        [
+          -1.291584849357605,
+          8.38710938529189,
+          163.52749633789062
+        ]
+      ],
+      "negative_bounds_mm": [
+        [
+          -7.195488856466171,
+          5.6300997455075725,
+          161.97
+        ],
+        [
+          -1.211584849357605,
+          8.46710938529189,
+          163.60749633789064
+        ]
+      ],
+      "removed_candidate_volume_mm3": 1.3188122683568877,
+      "continuous_cover_motion_mm": [
+        0,
+        50,
+        0
+      ],
+      "allocation_mm": 0.05
+    },
+    {
+      "region": 4,
+      "contact_bounds_mm": [
+        [
+          -0.38938242197036743,
+          5.791068609563342,
+          162.05
+        ],
+        [
+          7.689135126971167,
+          8.641510852892507,
+          163.5244903564453
+        ]
+      ],
+      "negative_bounds_mm": [
+        [
+          -0.46938242197036745,
+          5.711068609563342,
+          161.97
+        ],
+        [
+          7.769135126971167,
+          8.721510852892507,
+          163.60449035644533
+        ]
+      ],
+      "removed_candidate_volume_mm3": 2.1427154353082787,
+      "continuous_cover_motion_mm": [
+        0,
+        50,
+        0
+      ],
+      "allocation_mm": 0.05
+    }
+  ],
+  "components": [
+    {
+      "id": 0,
+      "faces": 280516,
+      "closed": true,
+      "volume_mm3": 68538.01087832385,
+      "bounds_mm": [
+        [
+          -55.66114044189453,
+          -35.61122131347656,
+          67.98629760742188
+        ],
+        [
+          55.662330627441406,
+          38.38425064086914,
+          164.3693389892578
+        ]
+      ]
+    },
+    {
+      "id": 1,
+      "faces": 2,
+      "closed": false,
+      "volume_mm3": 0.0,
+      "bounds_mm": [
+        [
+          -32.52000885009765,
+          28.075473846962765,
+          104.59997253417968
+        ],
+        [
+          -32.50815346303679,
+          28.1071016184213,
+          104.65924852900167
+        ]
+      ]
+    },
+    {
+      "id": 2,
+      "faces": 1252,
+      "closed": true,
+      "volume_mm3": 0.6343422980352325,
+      "bounds_mm": [
+        [
+          -2.5814947878692114,
+          6.187728028519528,
+          162.05
+        ],
+        [
+          0.07120956939244287,
+          8.625276169398704,
+          163.36123676949978
+        ]
+      ]
+    },
+    {
+      "id": 3,
+      "faces": 2,
+      "closed": false,
+      "volume_mm3": 0.0,
+      "bounds_mm": [
+        [
+          29.36818199123243,
+          24.465904676182568,
+          113.05
+        ],
+        [
+          29.414287773570734,
+          24.75453709606367,
+          113.05000000151678
+        ]
+      ]
+    }
+  ],
+  "limits": [
+    "Cuts are bounded to the actual independently reported contact neighborhoods. No global remesh or front-outline widening.",
+    "This is a geometry candidate; no manufacturing wall thickness, strength or printed fit release is inferred."
+  ]
+}

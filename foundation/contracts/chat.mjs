@@ -1,0 +1,30 @@
+export const CHAT_VERSION=2;
+export const CHAT_LIMITS=Object.freeze({page:100,pageBytes:512*1024,userBytes:16384,assistantBytes:65536,attachments:8,contextMessages:40,contextBytes:262144,deltaBytes:4096,maxEvents:2048,maxRunMs:180000});
+export const RUN_STATUSES=['queued','running','completed','failed','cancelled','interrupted'];
+export const CHAT_ERRORS=['PROVIDER_TOOL_ARGUMENTS_INVALID','PROVIDER_TOOL_REJECTED','MODEL_BUDGET_LIMIT','PROVIDER_NOT_FOUND','PROVIDER_NOT_CONFIGURED','PROVIDER_UNAVAILABLE','PROVIDER_AUTH_REQUIRED','PROVIDER_AUTH_FAILED','PROVIDER_RATE_LIMITED','PROVIDER_TIMEOUT','PROVIDER_CONNECTION_FAILED','PROVIDER_PROTOCOL_ERROR','PROVIDER_FAILED','PROVIDER_UNSUPPORTED','PROVIDER_ATTACHMENTS_UNSUPPORTED','PROVIDER_TOOLS_UNSUPPORTED','PROVIDER_CONTEXT_TOO_LARGE','CHAT_CONTEXT_TOO_LARGE','CHAT_OUTPUT_TOO_LARGE','CHAT_EVENT_LIMIT','CHAT_RUN_TIMEOUT','CHAT_STREAM_INTERRUPTED','CHAT_CONTEXT_CHANGED','CHAT_SERVER_RESTARTED','CHAT_CANCELLED','PROVIDER_CANCELLED','PROVIDER_CLI_REQUEST_REJECTED','PROVIDER_CLI_UNAVAILABLE','PROVIDER_CLI_VERSION_UNSUPPORTED','PROVIDER_CONFIG_REVIEW_REQUIRED','PROVIDER_EMPTY_RESPONSE','PROVIDER_HOME_NOT_EMPTY','PROVIDER_HOME_NOT_INITIALIZED','PROVIDER_INVALID_CONFIG','PROVIDER_RESPONSE_TOO_LARGE','PROVIDER_STREAM_INTERRUPTED','PROVIDER_UPSTREAM_ERROR','PROVIDER_FINISH_REJECTED','PROVIDER_MODEL_NOT_LISTED','PROVIDER_OUTPUT_TRUNCATED','PROVIDER_REQUEST_REJECTED','PROVIDER_STREAM_UNSUPPORTED','AGENT_TOOL_LIMIT','AGENT_ROUND_LIMIT','AGENT_CONTEXT_TOO_LARGE','AGENT_TOOL_TIMEOUT','AGENT_CANCELLED','AGENT_TOOL_FAILED','AGENT_INTERRUPTED','INVALID_AGENT_INPUT'];
+export class ChatValidationError extends Error{constructor(field='input'){super('INVALID_CHAT_INPUT');this.code='INVALID_CHAT_INPUT';this.field=field;}}
+const fail=f=>{throw new ChatValidationError(f);};
+export const chatId=x=>typeof x==='string'&&/^[A-Za-z0-9_-]{1,100}$/.test(x);
+export const chatBytes=x=>new TextEncoder().encode(x).length;
+export function chatObject(x,keys,optional=[]){if(!x||typeof x!=='object'||Array.isArray(x)||Object.keys(x).some(k=>!keys.includes(k)&&!optional.includes(k))||keys.some(k=>!(k in x)))fail('keys');return x;}
+function integer(x,min=0){return Number.isSafeInteger(x)&&x>=min;}
+function text(x,max,field){if(typeof x!=='string'||chatBytes(x)>max||/[\uD800-\uDBFF](?![\uDC00-\uDFFF])|(?<![\uD800-\uDBFF])[\uDC00-\uDFFF]/u.test(x))fail(field);}
+export function validateChatMutation(kind,input){
+ const fields={create:['epoch','request_id','conversation_id','title'],send:['epoch','request_id','message_id','run_id','provider_id','text','attachments'],cancel:['epoch','request_id'],retry:['epoch','request_id','run_id','provider_id'],probe:['epoch','request_id']}[kind];if(!fields)fail('kind');chatObject(input,fields);
+ if(typeof input.epoch!=='string'||!input.epoch||!chatId(input.request_id))fail('identity');
+ for(const key of ['conversation_id','message_id','run_id','provider_id'])if(key in input&&!chatId(input[key]))fail(key);
+ if(kind==='create'){text(input.title,512,'title');if(!input.title.trim()||[...input.title].length>120)fail('title');}
+ if(kind==='send'){text(input.text,CHAT_LIMITS.userBytes,'text');if(!Array.isArray(input.attachments)||input.attachments.length>8||new Set(input.attachments).size!==input.attachments.length||input.attachments.some(x=>typeof x!=='string'||!/^[a-f0-9]{64}$/.test(x)))fail('attachments');if(!input.text.trim()&&!input.attachments.length)fail('text');}
+ return input;
+}
+export function validateChatEntity(kind,e){
+ const common=['id','version','created_at','updated_at'];const keys={conversation:[...common,'title','last_message_seq','active_run_id'],message:[...common,'conversation_id','seq','role','text','attachments','run_id','status'],run:[...common,'conversation_id','user_message_id','assistant_message_id','provider_id','status','error','usage','last_event_seq']}[kind];if(!keys)fail('kind');chatObject(e,keys);
+ if(!chatId(e.id)||!integer(e.version,1)||!integer(e.created_at)||!integer(e.updated_at)||e.updated_at<e.created_at)fail('metadata');
+ for(const key of ['conversation_id','user_message_id','assistant_message_id','provider_id'])if(key in e&&!chatId(e[key]))fail(key);
+ if(kind==='conversation'){text(e.title,512,'title');if(!e.title.trim()||[...e.title].length>120||!integer(e.last_message_seq)||!(e.active_run_id===null||chatId(e.active_run_id)))fail('conversation');}
+ if(kind==='message'){if(!integer(e.seq,1)||!['user','assistant'].includes(e.role))fail('message');text(e.text,e.role==='user'?CHAT_LIMITS.userBytes:CHAT_LIMITS.assistantBytes,'text');if(!Array.isArray(e.attachments)||e.attachments.length>8||new Set(e.attachments).size!==e.attachments.length||e.attachments.some(x=>typeof x!=='string'||!/^[a-f0-9]{64}$/.test(x)))fail('attachments');if(e.role==='user'?(e.run_id!==null||e.status!=='complete'):(!chatId(e.run_id)||!['streaming','complete','failed','cancelled','interrupted'].includes(e.status)||e.attachments.length!==0))fail('status');}
+ if(kind==='run'){if(!RUN_STATUSES.includes(e.status)||!integer(e.last_event_seq))fail('run');if(e.error!==null){chatObject(e.error,['code','retryable']);if(!CHAT_ERRORS.includes(e.error.code)||typeof e.error.retryable!=='boolean')fail('error');}if(e.usage!==null){chatObject(e.usage,[],['input_tokens','output_tokens','total_tokens']);if(!Object.keys(e.usage).length||Object.values(e.usage).some(x=>!integer(x)))fail('usage');}}
+ return e;
+}
+export function safeChatError(error,fallback='PROVIDER_FAILED'){const code=CHAT_ERRORS.includes(error?.code)?error.code:fallback;return {code,retryable:typeof error?.retryable==='boolean'?error.retryable:['PROVIDER_UNAVAILABLE','PROVIDER_RATE_LIMITED','PROVIDER_TIMEOUT','PROVIDER_CONNECTION_FAILED','CHAT_STREAM_INTERRUPTED','CHAT_CONTEXT_CHANGED','CHAT_SERVER_RESTARTED'].includes(code)};}
+export function safeUsage(value){if(!value||typeof value!=='object')return null;const out={};for(const key of ['input_tokens','output_tokens','total_tokens'])if(integer(value[key]))out[key]=value[key];return Object.keys(out).length?out:null;}

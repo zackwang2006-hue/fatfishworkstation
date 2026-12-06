@@ -1,0 +1,2878 @@
+{
+  "protocol_version": 4,
+  "content_version": 1,
+  "synthetic": true,
+  "template_verified": false,
+  "valid": [
+    {
+      "id": "cash",
+      "version": 1,
+      "deleted": false,
+      "updated_at": 1,
+      "title": "现金",
+      "type": "bill_account",
+      "content_version": 1,
+      "content": {
+        "institution": "cash",
+        "kind": "cash",
+        "currency": "CNY",
+        "owned": true,
+        "description": ""
+      }
+    },
+    {
+      "id": "bank",
+      "version": 1,
+      "deleted": false,
+      "updated_at": 1,
+      "title": "银行卡",
+      "type": "bill_account",
+      "content_version": 1,
+      "content": {
+        "institution": "boc",
+        "kind": "bank",
+        "currency": "CNY",
+        "owned": true,
+        "description": ""
+      }
+    },
+    {
+      "id": "usd",
+      "version": 1,
+      "deleted": false,
+      "updated_at": 1,
+      "title": "美元",
+      "type": "bill_account",
+      "content_version": 1,
+      "content": {
+        "institution": "other",
+        "kind": "bank",
+        "currency": "USD",
+        "owned": true,
+        "description": ""
+      }
+    },
+    {
+      "id": "expense-1",
+      "version": 1,
+      "deleted": false,
+      "updated_at": 1,
+      "title": "消费 1",
+      "type": "bill_entry",
+      "content_version": 1,
+      "content": {
+        "kind": "expense",
+        "date": "2026-11-30",
+        "amount_minor": 100,
+        "currency": "CNY",
+        "account_id": "cash",
+        "counter_account_id": null,
+        "related_entry_id": null,
+        "category": "生活",
+        "description": "",
+        "sources": []
+      }
+    },
+    {
+      "id": "income-1",
+      "version": 1,
+      "deleted": false,
+      "updated_at": 1,
+      "title": "收入 1",
+      "type": "bill_entry",
+      "content_version": 1,
+      "content": {
+        "kind": "income",
+        "date": "2026-12-01",
+        "amount_minor": 1000,
+        "currency": "CNY",
+        "account_id": "cash",
+        "counter_account_id": null,
+        "related_entry_id": null,
+        "category": "收入",
+        "description": "",
+        "sources": []
+      }
+    },
+    {
+      "id": "fee-1",
+      "version": 1,
+      "deleted": false,
+      "updated_at": 1,
+      "title": "手续费 1",
+      "type": "bill_entry",
+      "content_version": 1,
+      "content": {
+        "kind": "fee",
+        "date": "2026-12-01",
+        "amount_minor": 1,
+        "currency": "CNY",
+        "account_id": "cash",
+        "counter_account_id": null,
+        "related_entry_id": null,
+        "category": "手续费",
+        "description": "",
+        "sources": []
+      }
+    },
+    {
+      "id": "transfer-1",
+      "version": 1,
+      "deleted": false,
+      "updated_at": 1,
+      "title": "本人互转 1",
+      "type": "bill_entry",
+      "content_version": 1,
+      "content": {
+        "kind": "transfer",
+        "date": "2026-12-02",
+        "amount_minor": 10000,
+        "currency": "CNY",
+        "account_id": "cash",
+        "counter_account_id": "bank",
+        "related_entry_id": null,
+        "category": "",
+        "description": "",
+        "sources": []
+      }
+    },
+    {
+      "id": "refund-1",
+      "version": 1,
+      "deleted": false,
+      "updated_at": 1,
+      "title": "跨月部分退款 1",
+      "type": "bill_entry",
+      "content_version": 1,
+      "content": {
+        "kind": "refund",
+        "date": "2026-12-02",
+        "amount_minor": 50,
+        "currency": "CNY",
+        "account_id": "cash",
+        "counter_account_id": null,
+        "related_entry_id": "expense-1",
+        "category": "生活",
+        "description": "",
+        "sources": []
+      }
+    },
+    {
+      "id": "jpy",
+      "version": 1,
+      "deleted": false,
+      "updated_at": 1,
+      "title": "日元",
+      "type": "bill_account",
+      "content_version": 1,
+      "content": {
+        "institution": "cash",
+        "kind": "cash",
+        "currency": "JPY",
+        "owned": true,
+        "description": ""
+      }
+    }
+  ],
+  "invalid": [
+    {
+      "name": "fractional amount",
+      "record": {
+        "id": "expense-1",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "消费 1",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "expense",
+          "date": "2026-11-30",
+          "amount_minor": 1.1,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "生活",
+          "description": "",
+          "sources": []
+        }
+      }
+    },
+    {
+      "name": "zero amount",
+      "record": {
+        "id": "expense-1",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "消费 1",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "expense",
+          "date": "2026-11-30",
+          "amount_minor": 0,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "生活",
+          "description": "",
+          "sources": []
+        }
+      }
+    },
+    {
+      "name": "negative amount",
+      "record": {
+        "id": "expense-1",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "消费 1",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "expense",
+          "date": "2026-11-30",
+          "amount_minor": -1,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "生活",
+          "description": "",
+          "sources": []
+        }
+      }
+    },
+    {
+      "name": "unsafe amount",
+      "record": {
+        "id": "expense-1",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "消费 1",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "expense",
+          "date": "2026-11-30",
+          "amount_minor": 9000000000000001,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "生活",
+          "description": "",
+          "sources": []
+        }
+      }
+    },
+    {
+      "name": "amount limit",
+      "record": {
+        "id": "expense-1",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "消费 1",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "expense",
+          "date": "2026-11-30",
+          "amount_minor": 9000000000001,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "生活",
+          "description": "",
+          "sources": []
+        }
+      }
+    },
+    {
+      "name": "invalid day",
+      "record": {
+        "id": "expense-1",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "消费 1",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "expense",
+          "date": "2026-02-30",
+          "amount_minor": 100,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "生活",
+          "description": "",
+          "sources": []
+        }
+      }
+    },
+    {
+      "name": "year zero",
+      "record": {
+        "id": "expense-1",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "消费 1",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "expense",
+          "date": "0000-01-01",
+          "amount_minor": 100,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "生活",
+          "description": "",
+          "sources": []
+        }
+      }
+    },
+    {
+      "name": "unknown currency",
+      "record": {
+        "id": "expense-1",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "消费 1",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "expense",
+          "date": "2026-11-30",
+          "amount_minor": 100,
+          "currency": "XYZ",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "生活",
+          "description": "",
+          "sources": []
+        }
+      }
+    },
+    {
+      "name": "missing field",
+      "record": {
+        "id": "expense-1",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "消费 1",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "expense",
+          "date": "2026-11-30",
+          "amount_minor": 100,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "description": "",
+          "sources": []
+        }
+      }
+    },
+    {
+      "name": "unexpected field",
+      "record": {
+        "id": "expense-1",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "消费 1",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "expense",
+          "date": "2026-11-30",
+          "amount_minor": 100,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "生活",
+          "description": "",
+          "sources": [],
+          "balance": 1
+        }
+      }
+    },
+    {
+      "name": "unknown kind",
+      "record": {
+        "id": "expense-1",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "消费 1",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "credit",
+          "date": "2026-11-30",
+          "amount_minor": 100,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "生活",
+          "description": "",
+          "sources": []
+        }
+      }
+    },
+    {
+      "name": "invalid account id",
+      "record": {
+        "id": "expense-1",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "消费 1",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "expense",
+          "date": "2026-11-30",
+          "amount_minor": 100,
+          "currency": "CNY",
+          "account_id": "a/b",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "生活",
+          "description": "",
+          "sources": []
+        }
+      }
+    },
+    {
+      "name": "expense counter account",
+      "record": {
+        "id": "expense-1",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "消费 1",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "expense",
+          "date": "2026-11-30",
+          "amount_minor": 100,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": "bank",
+          "related_entry_id": null,
+          "category": "生活",
+          "description": "",
+          "sources": []
+        }
+      }
+    },
+    {
+      "name": "expense related entry",
+      "record": {
+        "id": "expense-1",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "消费 1",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "expense",
+          "date": "2026-11-30",
+          "amount_minor": 100,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": "expense-2",
+          "category": "生活",
+          "description": "",
+          "sources": []
+        }
+      }
+    },
+    {
+      "name": "refund without original",
+      "record": {
+        "id": "expense-1",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "消费 1",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "refund",
+          "date": "2026-11-30",
+          "amount_minor": 100,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "生活",
+          "description": "",
+          "sources": []
+        }
+      }
+    },
+    {
+      "name": "transfer without counter",
+      "record": {
+        "id": "expense-1",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "消费 1",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "transfer",
+          "date": "2026-11-30",
+          "amount_minor": 100,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "生活",
+          "description": "",
+          "sources": []
+        }
+      }
+    },
+    {
+      "name": "self transfer",
+      "record": {
+        "id": "expense-1",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "消费 1",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "transfer",
+          "date": "2026-11-30",
+          "amount_minor": 100,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": "cash",
+          "related_entry_id": null,
+          "category": "生活",
+          "description": "",
+          "sources": []
+        }
+      }
+    },
+    {
+      "name": "duplicate source",
+      "record": {
+        "id": "expense-1",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "消费 1",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "expense",
+          "date": "2026-11-30",
+          "amount_minor": 100,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "生活",
+          "description": "",
+          "sources": [
+            {
+              "import_id": "import",
+              "row_id": "row"
+            },
+            {
+              "import_id": "import",
+              "row_id": "row"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "invalid source",
+      "record": {
+        "id": "expense-1",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "消费 1",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "expense",
+          "date": "2026-11-30",
+          "amount_minor": 100,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "生活",
+          "description": "",
+          "sources": [
+            {
+              "import_id": "import",
+              "row_id": "row",
+              "extra": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "long category",
+      "record": {
+        "id": "expense-1",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "消费 1",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "expense",
+          "date": "2026-11-30",
+          "amount_minor": 100,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+          "description": "",
+          "sources": []
+        }
+      }
+    },
+    {
+      "name": "account owned type",
+      "record": {
+        "id": "cash",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "现金",
+        "type": "bill_account",
+        "content_version": 1,
+        "content": {
+          "institution": "cash",
+          "kind": "cash",
+          "currency": "CNY",
+          "owned": "true",
+          "description": ""
+        }
+      }
+    },
+    {
+      "name": "account missing currency",
+      "record": {
+        "id": "cash",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "现金",
+        "type": "bill_account",
+        "content_version": 1,
+        "content": {
+          "institution": "cash",
+          "kind": "cash",
+          "owned": true,
+          "description": ""
+        }
+      }
+    }
+  ],
+  "golden": {
+    "accounts": [
+      {
+        "id": "cash",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "现金",
+        "type": "bill_account",
+        "content_version": 1,
+        "content": {
+          "institution": "cash",
+          "kind": "cash",
+          "currency": "CNY",
+          "owned": true,
+          "description": ""
+        }
+      },
+      {
+        "id": "bank",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "银行卡",
+        "type": "bill_account",
+        "content_version": 1,
+        "content": {
+          "institution": "boc",
+          "kind": "bank",
+          "currency": "CNY",
+          "owned": true,
+          "description": ""
+        }
+      }
+    ],
+    "records": [
+      {
+        "id": "expense-1",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "消费 1",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "expense",
+          "date": "2026-11-30",
+          "amount_minor": 100,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "生活",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "expense-2",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "消费 2",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "expense",
+          "date": "2026-11-30",
+          "amount_minor": 200,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "生活",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "expense-3",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "消费 3",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "expense",
+          "date": "2026-11-30",
+          "amount_minor": 300,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "生活",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "expense-4",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "消费 4",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "expense",
+          "date": "2026-11-30",
+          "amount_minor": 400,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "生活",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "expense-5",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "消费 5",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "expense",
+          "date": "2026-11-30",
+          "amount_minor": 500,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "生活",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "expense-6",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "消费 6",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "expense",
+          "date": "2026-11-30",
+          "amount_minor": 600,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "生活",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "expense-7",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "消费 7",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "expense",
+          "date": "2026-11-30",
+          "amount_minor": 700,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "生活",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "expense-8",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "消费 8",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "expense",
+          "date": "2026-11-30",
+          "amount_minor": 800,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "生活",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "expense-9",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "消费 9",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "expense",
+          "date": "2026-11-30",
+          "amount_minor": 900,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "生活",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "expense-10",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "消费 10",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "expense",
+          "date": "2026-11-30",
+          "amount_minor": 1000,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "生活",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "expense-11",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "消费 11",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "expense",
+          "date": "2026-11-30",
+          "amount_minor": 1100,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "生活",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "expense-12",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "消费 12",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "expense",
+          "date": "2026-11-30",
+          "amount_minor": 1200,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "生活",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "expense-13",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "消费 13",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "expense",
+          "date": "2026-11-30",
+          "amount_minor": 1300,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "生活",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "expense-14",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "消费 14",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "expense",
+          "date": "2026-11-30",
+          "amount_minor": 1400,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "生活",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "expense-15",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "消费 15",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "expense",
+          "date": "2026-11-30",
+          "amount_minor": 1500,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "生活",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "expense-16",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "消费 16",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "expense",
+          "date": "2026-11-30",
+          "amount_minor": 1600,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "生活",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "expense-17",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "消费 17",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "expense",
+          "date": "2026-11-30",
+          "amount_minor": 1700,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "生活",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "expense-18",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "消费 18",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "expense",
+          "date": "2026-11-30",
+          "amount_minor": 1800,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "生活",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "expense-19",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "消费 19",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "expense",
+          "date": "2026-11-30",
+          "amount_minor": 1900,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "生活",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "expense-20",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "消费 20",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "expense",
+          "date": "2026-11-30",
+          "amount_minor": 2000,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "生活",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "income-1",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "收入 1",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "income",
+          "date": "2026-12-01",
+          "amount_minor": 1000,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "收入",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "income-2",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "收入 2",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "income",
+          "date": "2026-12-01",
+          "amount_minor": 2000,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "收入",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "income-3",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "收入 3",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "income",
+          "date": "2026-12-01",
+          "amount_minor": 3000,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "收入",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "income-4",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "收入 4",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "income",
+          "date": "2026-12-01",
+          "amount_minor": 4000,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "收入",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "income-5",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "收入 5",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "income",
+          "date": "2026-12-01",
+          "amount_minor": 5000,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "收入",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "income-6",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "收入 6",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "income",
+          "date": "2026-12-01",
+          "amount_minor": 6000,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "收入",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "income-7",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "收入 7",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "income",
+          "date": "2026-12-01",
+          "amount_minor": 7000,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "收入",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "income-8",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "收入 8",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "income",
+          "date": "2026-12-01",
+          "amount_minor": 8000,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "收入",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "income-9",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "收入 9",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "income",
+          "date": "2026-12-01",
+          "amount_minor": 9000,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "收入",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "income-10",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "收入 10",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "income",
+          "date": "2026-12-01",
+          "amount_minor": 10000,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "收入",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "income-11",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "收入 11",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "income",
+          "date": "2026-12-01",
+          "amount_minor": 11000,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "收入",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "income-12",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "收入 12",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "income",
+          "date": "2026-12-01",
+          "amount_minor": 12000,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "收入",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "income-13",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "收入 13",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "income",
+          "date": "2026-12-01",
+          "amount_minor": 13000,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "收入",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "income-14",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "收入 14",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "income",
+          "date": "2026-12-01",
+          "amount_minor": 14000,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "收入",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "income-15",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "收入 15",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "income",
+          "date": "2026-12-01",
+          "amount_minor": 15000,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "收入",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "income-16",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "收入 16",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "income",
+          "date": "2026-12-01",
+          "amount_minor": 16000,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "收入",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "income-17",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "收入 17",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "income",
+          "date": "2026-12-01",
+          "amount_minor": 17000,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "收入",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "income-18",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "收入 18",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "income",
+          "date": "2026-12-01",
+          "amount_minor": 18000,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "收入",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "income-19",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "收入 19",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "income",
+          "date": "2026-12-01",
+          "amount_minor": 19000,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "收入",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "income-20",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "收入 20",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "income",
+          "date": "2026-12-01",
+          "amount_minor": 20000,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "收入",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "fee-1",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "手续费 1",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "fee",
+          "date": "2026-12-01",
+          "amount_minor": 1,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "手续费",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "fee-2",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "手续费 2",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "fee",
+          "date": "2026-12-01",
+          "amount_minor": 2,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "手续费",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "fee-3",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "手续费 3",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "fee",
+          "date": "2026-12-01",
+          "amount_minor": 3,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "手续费",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "fee-4",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "手续费 4",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "fee",
+          "date": "2026-12-01",
+          "amount_minor": 4,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "手续费",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "fee-5",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "手续费 5",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "fee",
+          "date": "2026-12-01",
+          "amount_minor": 5,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "手续费",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "fee-6",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "手续费 6",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "fee",
+          "date": "2026-12-01",
+          "amount_minor": 6,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "手续费",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "fee-7",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "手续费 7",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "fee",
+          "date": "2026-12-01",
+          "amount_minor": 7,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "手续费",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "fee-8",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "手续费 8",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "fee",
+          "date": "2026-12-01",
+          "amount_minor": 8,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "手续费",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "fee-9",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "手续费 9",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "fee",
+          "date": "2026-12-01",
+          "amount_minor": 9,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "手续费",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "fee-10",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "手续费 10",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "fee",
+          "date": "2026-12-01",
+          "amount_minor": 10,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "手续费",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "fee-11",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "手续费 11",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "fee",
+          "date": "2026-12-01",
+          "amount_minor": 11,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "手续费",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "fee-12",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "手续费 12",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "fee",
+          "date": "2026-12-01",
+          "amount_minor": 12,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "手续费",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "fee-13",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "手续费 13",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "fee",
+          "date": "2026-12-01",
+          "amount_minor": 13,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "手续费",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "fee-14",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "手续费 14",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "fee",
+          "date": "2026-12-01",
+          "amount_minor": 14,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "手续费",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "fee-15",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "手续费 15",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "fee",
+          "date": "2026-12-01",
+          "amount_minor": 15,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "手续费",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "fee-16",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "手续费 16",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "fee",
+          "date": "2026-12-01",
+          "amount_minor": 16,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "手续费",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "fee-17",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "手续费 17",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "fee",
+          "date": "2026-12-01",
+          "amount_minor": 17,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "手续费",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "fee-18",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "手续费 18",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "fee",
+          "date": "2026-12-01",
+          "amount_minor": 18,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "手续费",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "fee-19",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "手续费 19",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "fee",
+          "date": "2026-12-01",
+          "amount_minor": 19,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "手续费",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "fee-20",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "手续费 20",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "fee",
+          "date": "2026-12-01",
+          "amount_minor": 20,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": null,
+          "category": "手续费",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "transfer-1",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "本人互转 1",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "transfer",
+          "date": "2026-12-02",
+          "amount_minor": 10000,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": "bank",
+          "related_entry_id": null,
+          "category": "",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "transfer-2",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "本人互转 2",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "transfer",
+          "date": "2026-12-02",
+          "amount_minor": 20000,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": "bank",
+          "related_entry_id": null,
+          "category": "",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "transfer-3",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "本人互转 3",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "transfer",
+          "date": "2026-12-02",
+          "amount_minor": 30000,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": "bank",
+          "related_entry_id": null,
+          "category": "",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "transfer-4",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "本人互转 4",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "transfer",
+          "date": "2026-12-02",
+          "amount_minor": 40000,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": "bank",
+          "related_entry_id": null,
+          "category": "",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "transfer-5",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "本人互转 5",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "transfer",
+          "date": "2026-12-02",
+          "amount_minor": 50000,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": "bank",
+          "related_entry_id": null,
+          "category": "",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "transfer-6",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "本人互转 6",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "transfer",
+          "date": "2026-12-02",
+          "amount_minor": 60000,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": "bank",
+          "related_entry_id": null,
+          "category": "",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "transfer-7",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "本人互转 7",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "transfer",
+          "date": "2026-12-02",
+          "amount_minor": 70000,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": "bank",
+          "related_entry_id": null,
+          "category": "",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "transfer-8",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "本人互转 8",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "transfer",
+          "date": "2026-12-02",
+          "amount_minor": 80000,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": "bank",
+          "related_entry_id": null,
+          "category": "",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "transfer-9",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "本人互转 9",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "transfer",
+          "date": "2026-12-02",
+          "amount_minor": 90000,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": "bank",
+          "related_entry_id": null,
+          "category": "",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "transfer-10",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "本人互转 10",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "transfer",
+          "date": "2026-12-02",
+          "amount_minor": 100000,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": "bank",
+          "related_entry_id": null,
+          "category": "",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "transfer-11",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "本人互转 11",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "transfer",
+          "date": "2026-12-02",
+          "amount_minor": 110000,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": "bank",
+          "related_entry_id": null,
+          "category": "",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "transfer-12",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "本人互转 12",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "transfer",
+          "date": "2026-12-02",
+          "amount_minor": 120000,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": "bank",
+          "related_entry_id": null,
+          "category": "",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "transfer-13",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "本人互转 13",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "transfer",
+          "date": "2026-12-02",
+          "amount_minor": 130000,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": "bank",
+          "related_entry_id": null,
+          "category": "",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "transfer-14",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "本人互转 14",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "transfer",
+          "date": "2026-12-02",
+          "amount_minor": 140000,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": "bank",
+          "related_entry_id": null,
+          "category": "",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "transfer-15",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "本人互转 15",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "transfer",
+          "date": "2026-12-02",
+          "amount_minor": 150000,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": "bank",
+          "related_entry_id": null,
+          "category": "",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "transfer-16",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "本人互转 16",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "transfer",
+          "date": "2026-12-02",
+          "amount_minor": 160000,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": "bank",
+          "related_entry_id": null,
+          "category": "",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "transfer-17",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "本人互转 17",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "transfer",
+          "date": "2026-12-02",
+          "amount_minor": 170000,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": "bank",
+          "related_entry_id": null,
+          "category": "",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "transfer-18",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "本人互转 18",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "transfer",
+          "date": "2026-12-02",
+          "amount_minor": 180000,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": "bank",
+          "related_entry_id": null,
+          "category": "",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "transfer-19",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "本人互转 19",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "transfer",
+          "date": "2026-12-02",
+          "amount_minor": 190000,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": "bank",
+          "related_entry_id": null,
+          "category": "",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "transfer-20",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "本人互转 20",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "transfer",
+          "date": "2026-12-02",
+          "amount_minor": 200000,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": "bank",
+          "related_entry_id": null,
+          "category": "",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "refund-1",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "跨月部分退款 1",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "refund",
+          "date": "2026-12-02",
+          "amount_minor": 50,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": "expense-1",
+          "category": "生活",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "refund-2",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "跨月部分退款 2",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "refund",
+          "date": "2026-12-02",
+          "amount_minor": 100,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": "expense-2",
+          "category": "生活",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "refund-3",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "跨月部分退款 3",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "refund",
+          "date": "2026-12-02",
+          "amount_minor": 150,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": "expense-3",
+          "category": "生活",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "refund-4",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "跨月部分退款 4",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "refund",
+          "date": "2026-12-02",
+          "amount_minor": 200,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": "expense-4",
+          "category": "生活",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "refund-5",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "跨月部分退款 5",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "refund",
+          "date": "2026-12-02",
+          "amount_minor": 250,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": "expense-5",
+          "category": "生活",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "refund-6",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "跨月部分退款 6",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "refund",
+          "date": "2026-12-02",
+          "amount_minor": 300,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": "expense-6",
+          "category": "生活",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "refund-7",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "跨月部分退款 7",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "refund",
+          "date": "2026-12-02",
+          "amount_minor": 350,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": "expense-7",
+          "category": "生活",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "refund-8",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "跨月部分退款 8",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "refund",
+          "date": "2026-12-02",
+          "amount_minor": 400,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": "expense-8",
+          "category": "生活",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "refund-9",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "跨月部分退款 9",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "refund",
+          "date": "2026-12-02",
+          "amount_minor": 450,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": "expense-9",
+          "category": "生活",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "refund-10",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "跨月部分退款 10",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "refund",
+          "date": "2026-12-02",
+          "amount_minor": 500,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": "expense-10",
+          "category": "生活",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "refund-11",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "跨月部分退款 11",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "refund",
+          "date": "2026-12-02",
+          "amount_minor": 550,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": "expense-11",
+          "category": "生活",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "refund-12",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "跨月部分退款 12",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "refund",
+          "date": "2026-12-02",
+          "amount_minor": 600,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": "expense-12",
+          "category": "生活",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "refund-13",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "跨月部分退款 13",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "refund",
+          "date": "2026-12-02",
+          "amount_minor": 650,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": "expense-13",
+          "category": "生活",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "refund-14",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "跨月部分退款 14",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "refund",
+          "date": "2026-12-02",
+          "amount_minor": 700,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": "expense-14",
+          "category": "生活",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "refund-15",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "跨月部分退款 15",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "refund",
+          "date": "2026-12-02",
+          "amount_minor": 750,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": "expense-15",
+          "category": "生活",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "refund-16",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "跨月部分退款 16",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "refund",
+          "date": "2026-12-02",
+          "amount_minor": 800,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": "expense-16",
+          "category": "生活",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "refund-17",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "跨月部分退款 17",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "refund",
+          "date": "2026-12-02",
+          "amount_minor": 850,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": "expense-17",
+          "category": "生活",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "refund-18",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "跨月部分退款 18",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "refund",
+          "date": "2026-12-02",
+          "amount_minor": 900,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": "expense-18",
+          "category": "生活",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "refund-19",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "跨月部分退款 19",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "refund",
+          "date": "2026-12-02",
+          "amount_minor": 950,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": "expense-19",
+          "category": "生活",
+          "description": "",
+          "sources": []
+        }
+      },
+      {
+        "id": "refund-20",
+        "version": 1,
+        "deleted": false,
+        "updated_at": 1,
+        "title": "跨月部分退款 20",
+        "type": "bill_entry",
+        "content_version": 1,
+        "content": {
+          "kind": "refund",
+          "date": "2026-12-02",
+          "amount_minor": 1000,
+          "currency": "CNY",
+          "account_id": "cash",
+          "counter_account_id": null,
+          "related_entry_id": "expense-20",
+          "category": "生活",
+          "description": "",
+          "sources": []
+        }
+      }
+    ],
+    "expected": {
+      "all": {
+        "income_minor": 210000,
+        "expense_minor": 21000,
+        "fee_minor": 210,
+        "refund_minor": 10500,
+        "net_expense_minor": 10710,
+        "transfer_minor": 2100000,
+        "entry_count": 100
+      },
+      "november": {
+        "income_minor": 0,
+        "expense_minor": 21000,
+        "fee_minor": 0,
+        "refund_minor": 0,
+        "net_expense_minor": 21000,
+        "transfer_minor": 0,
+        "entry_count": 20
+      },
+      "december": {
+        "income_minor": 210000,
+        "expense_minor": 0,
+        "fee_minor": 210,
+        "refund_minor": 10500,
+        "net_expense_minor": -10290,
+        "transfer_minor": 2100000,
+        "entry_count": 80
+      }
+    }
+  }
+}

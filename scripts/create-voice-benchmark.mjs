@@ -1,0 +1,14 @@
+/** One-time deterministic reference corpus; not recognition results or actual recordings. */
+import {writeFile,readFile} from 'node:fs/promises';
+import {createHash} from 'node:crypto';
+const groups={
+ schedule:['明天下午三点提醒我去图书馆。','十二月十八日上午十点开始活动，报名截止是十二月十五日晚上六点。','每周三晚上七点打球，提前一个小时提醒我。','把周五上午九点的会议改到下午两点半。','我只知道活动在下周，具体日期还没有确定。','这周日晚上八点复习计算机图形学。','元旦那天安排一个全天活动，叫作年度回顾。','下周二上午十点到十一点半参加宣讲会。','课程作业截止到十二月二十日二十三点五十九分。','别拆解任务，只把报名截止日期记下来。'],
+ money:['今天午饭花了二十九块五，用的是招商银行卡。','微信支付了零点二九元，但扣的是中国银行卡。','我从中国银行转了一千五百元到招商银行。','退款十二元五角，请关联昨天那笔消费。','这笔两百元是收入，不是支出。','江西农商银行的流水里有一笔八十八元的转账。','帮我记一笔现金支出，七块八毛买早餐。','这个月支付宝账单有退款，也有银行卡扣款。','我说的是一百零五元，不是一千零五元。','先显示完整流水，确认以后再记账。'],
+ names:['狗修金今天要复习计算机图形学。','鲸鲸，提醒我给王晓明发课程资料。','这门课程叫概率论与数理统计。','我要复习离散数学里的图论。','记一下灵感，项目名字叫鲸鲸工作台。','把英语口语练习放到人生地图的英语节点。','我想了解 Codex CLI 的登录方式。','这篇资料讨论的是 Python 和 JavaScript。','学习计划里有 OpenGL 和线性代数。','别把招商银行听成交通银行。'],
+ colloquial:['那个，嗯，明天下午，大概三点吧，提醒我去跑步。','不对，我刚才说错了，是后天，不是明天。','先别保存，我还要改一下时间。','把这段话放进随手记，标题等会儿再想。','我已经做完了，这件事可以打勾。','这不是新建任务，是恢复刚才删除的笔记。','今天值得骄傲的事情是完成了课程展示。','先列出草案，等我确认再执行。','我想早点睡，固定一下生活规律。','这条灵感和计算机图形学课程有关。'],
+ noisy:['今天下午四点半提醒我报名，别漏掉截止时间。','先停止录音，不要直接发送识别结果。','现在有一点背景噪声，我要记下跑步计划。','我在窗边说话，明天早上七点起床。','把三十五元六角的支出改成三十五元八角。','这是我自己的两个账户之间的转账。','取消上一个想法，我想重新录一段。','这个链接的活动时间需要先读取原文。','如果没听清楚金额，就让我自己修改。','语音输入结束以后，还要核对文字再发送。']
+};
+const cases=Object.entries(groups).flatMap(([category,texts])=>texts.map((reference,index)=>({id:'VOICE-'+String(Object.keys(groups).indexOf(category)*10+index+1).padStart(2,'0'),category,platform:index%2===0?'windows':'android',reference,environment:category==='noisy'?'record and describe moderate background noise; do not synthesize a score':'quiet ordinary Mandarin',critical_review:category==='schedule'?'dates/times/repetition':category==='money'?'amount/sign/account/transfer/refund':category==='names'?'names/terms':'negation/correction/intent'})));
+const corpus={version:1,name:'鲸鲸普通话语音输入50段',purpose:'Human-recorded recognition quality only. Synthetic transport tests never fill these scores.',normalization:'NFKC, lowercase ASCII, remove whitespace and ordinary Chinese sentence punctuation; preserve decimal points, signs, currency, date/time separators and digits. Also report raw code-point CER. No numeric or semantic substitutions.',target:{samples:50,windows:25,android:25,normalized_micro_cer_max:0.10,critical_fields_human_review:true},cases};
+const path=new URL('../foundation/contracts/voice-benchmark.json',import.meta.url);try{await readFile(path);throw Error('Corpus already exists; do not overwrite frozen references');}catch(e){if(e.code!=='ENOENT')throw e;}
+const bytes=JSON.stringify(corpus,null,2)+'\n';await writeFile(path,bytes,{flag:'wx'});await writeFile(new URL('../foundation/contracts/voice-benchmark.sha256',import.meta.url),createHash('sha256').update(bytes).digest('hex')+'\n',{flag:'wx'});console.log('Frozen 50 references: 25 Windows + 25 Android; no recordings or recognition scores generated.');

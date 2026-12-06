@@ -1,0 +1,5895 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "鲸鲸公共记录与日程服务（0.5）",
+    "version": "0.5.0-alpha.1",
+    "description": "Single-user local development API. Protocol 4 is mandatory on every v1 business route, including attachments. Legacy title/event payloads keep their original shape and fingerprints; typed note/relation/life_node/achievement use complete content version 1. Records share one command, proposal, undo and sync flow. Local drafts use client state protocol 1 and the existing immutable command flow; no separate server draft write API. Device identity comes from bearer authentication, never request actor/device_id. Each command retains its creation epoch. Sync push is atomic per command, not per batch. Only an owner confirms proposals. HTTP JSON requests are limited to 1 MiB."
+  },
+  "servers": [
+    {
+      "url": "http://127.0.0.1:4180"
+    }
+  ],
+  "security": [
+    {
+      "bearerAuth": []
+    }
+  ],
+  "paths": {
+    "/health": {
+      "get": {
+        "operationId": "health",
+        "responses": {
+          "200": {
+            "description": "Success; sync push contains a result per command",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Health"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid request"
+          },
+          "401": {
+            "description": "Missing, expired or revoked device token"
+          },
+          "403": {
+            "description": "Role, origin or host rejected"
+          },
+          "409": {
+            "description": "Version/idempotency/epoch conflict; no silent overwrite"
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "security": []
+      }
+    },
+    "/v1/records": {
+      "get": {
+        "operationId": "listRecords",
+        "responses": {
+          "200": {
+            "description": "Success; sync push contains a result per command"
+          },
+          "400": {
+            "description": "Invalid request"
+          },
+          "401": {
+            "description": "Missing, expired or revoked device token"
+          },
+          "403": {
+            "description": "Role, origin or host rejected"
+          },
+          "409": {
+            "description": "Version/idempotency/epoch conflict; no silent overwrite"
+          },
+          "426": {
+            "description": "CLIENT_UPGRADE_REQUIRED; details.required_protocol=4. No business mutation or cursor response.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "X-Jingjing-Protocol",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "const": "4"
+            },
+            "description": "Exact protocol declaration after authentication. Missing/unsupported header returns 426 before business data access."
+          }
+        ]
+      },
+      "post": {
+        "operationId": "manualWrite",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Command"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success; sync push contains a result per command"
+          },
+          "400": {
+            "description": "Invalid request"
+          },
+          "401": {
+            "description": "Missing, expired or revoked device token"
+          },
+          "403": {
+            "description": "Role, origin or host rejected"
+          },
+          "409": {
+            "description": "Version/idempotency/epoch conflict; no silent overwrite"
+          },
+          "426": {
+            "description": "CLIENT_UPGRADE_REQUIRED; details.required_protocol=4. No business mutation or cursor response.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "X-Jingjing-Protocol",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "const": "4"
+            },
+            "description": "Exact protocol declaration after authentication. Missing/unsupported header returns 426 before business data access."
+          }
+        ]
+      }
+    },
+    "/v1/records/{id}/restore": {
+      "parameters": [
+        {
+          "name": "id",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+          }
+        }
+      ],
+      "post": {
+        "operationId": "restoreRecord",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Restore"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success; sync push contains a result per command"
+          },
+          "400": {
+            "description": "Invalid request"
+          },
+          "401": {
+            "description": "Missing, expired or revoked device token"
+          },
+          "403": {
+            "description": "Role, origin or host rejected"
+          },
+          "409": {
+            "description": "Version/idempotency/epoch conflict; no silent overwrite"
+          },
+          "426": {
+            "description": "CLIENT_UPGRADE_REQUIRED; details.required_protocol=4. No business mutation or cursor response.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "description": "Returns {command_id,status:\"completed\",records:[complete restored record],undo_until}. Version conflict is a persisted conflict receipt; dependency failure rolls back the complete restore. Existing create/update/delete sync mutation format remains unchanged; protocol3 and schema4 protect new record types.",
+        "parameters": [
+          {
+            "name": "X-Jingjing-Protocol",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "const": "4"
+            },
+            "description": "Exact protocol declaration after authentication. Missing/unsupported header returns 426 before business data access."
+          }
+        ]
+      }
+    },
+    "/v1/proposals": {
+      "get": {
+        "operationId": "listProposals",
+        "responses": {
+          "200": {
+            "description": "Success; sync push contains a result per command",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ProposalPage"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid request"
+          },
+          "401": {
+            "description": "Missing, expired or revoked device token"
+          },
+          "403": {
+            "description": "Role, origin or host rejected"
+          },
+          "409": {
+            "description": "Version/idempotency/epoch conflict; no silent overwrite"
+          },
+          "413": {
+            "description": "A complete single proposal exceeds the 3 MiB response limit; no partial proposal is returned",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "426": {
+            "description": "CLIENT_UPGRADE_REQUIRED; details.required_protocol=4. No business mutation or cursor response.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "cursor",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "minimum": 0,
+              "default": 0
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100,
+              "default": 100
+            }
+          },
+          {
+            "name": "epoch",
+            "in": "query",
+            "description": "Required when cursor>0; restart from 0 for a fresh list, never silently follow a restored epoch",
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          {
+            "name": "X-Jingjing-Protocol",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "const": "4"
+            },
+            "description": "Exact protocol declaration after authentication. Missing/unsupported header returns 426 before business data access."
+          }
+        ],
+        "description": "Read complete pages until has_more=false, even when fewer than limit items are returned. Accumulate a fresh list separately and publish only after the entire refresh succeeds. Cursors are stable rowids because proposals are not physically deleted."
+      },
+      "post": {
+        "operationId": "createProposal",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Proposal"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success; sync push contains a result per command"
+          },
+          "400": {
+            "description": "Invalid request"
+          },
+          "401": {
+            "description": "Missing, expired or revoked device token"
+          },
+          "403": {
+            "description": "Role, origin or host rejected"
+          },
+          "409": {
+            "description": "Version/idempotency/epoch conflict; no silent overwrite"
+          },
+          "426": {
+            "description": "CLIENT_UPGRADE_REQUIRED; details.required_protocol=4. No business mutation or cursor response.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "X-Jingjing-Protocol",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "const": "4"
+            },
+            "description": "Exact protocol declaration after authentication. Missing/unsupported header returns 426 before business data access."
+          }
+        ]
+      }
+    },
+    "/v1/proposals/{id}/decision": {
+      "parameters": [
+        {
+          "name": "id",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+          }
+        }
+      ],
+      "post": {
+        "operationId": "decideProposal",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Decision"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success; sync push contains a result per command"
+          },
+          "400": {
+            "description": "Invalid request"
+          },
+          "401": {
+            "description": "Missing, expired or revoked device token"
+          },
+          "403": {
+            "description": "Role, origin or host rejected"
+          },
+          "409": {
+            "description": "Version/idempotency/epoch conflict; no silent overwrite"
+          },
+          "426": {
+            "description": "CLIENT_UPGRADE_REQUIRED; details.required_protocol=4. No business mutation or cursor response.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "X-Jingjing-Protocol",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "const": "4"
+            },
+            "description": "Exact protocol declaration after authentication. Missing/unsupported header returns 426 before business data access."
+          }
+        ]
+      }
+    },
+    "/v1/commands/{id}/undo": {
+      "parameters": [
+        {
+          "name": "id",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+          }
+        }
+      ],
+      "post": {
+        "operationId": "undoCommand",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Undo"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success; sync push contains a result per command"
+          },
+          "400": {
+            "description": "Invalid request"
+          },
+          "401": {
+            "description": "Missing, expired or revoked device token"
+          },
+          "403": {
+            "description": "Role, origin or host rejected"
+          },
+          "409": {
+            "description": "Version/idempotency/epoch conflict; no silent overwrite"
+          },
+          "426": {
+            "description": "CLIENT_UPGRADE_REQUIRED; details.required_protocol=4. No business mutation or cursor response.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "X-Jingjing-Protocol",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "const": "4"
+            },
+            "description": "Exact protocol declaration after authentication. Missing/unsupported header returns 426 before business data access."
+          }
+        ]
+      }
+    },
+    "/v1/sync/push": {
+      "post": {
+        "operationId": "pushCommands",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Push"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success; sync push contains a result per command"
+          },
+          "400": {
+            "description": "Invalid request"
+          },
+          "401": {
+            "description": "Missing, expired or revoked device token"
+          },
+          "403": {
+            "description": "Role, origin or host rejected"
+          },
+          "409": {
+            "description": "Version/idempotency/epoch conflict; no silent overwrite"
+          },
+          "426": {
+            "description": "CLIENT_UPGRADE_REQUIRED; details.required_protocol=4. No business mutation or cursor response.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "X-Jingjing-Protocol",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "const": "4"
+            },
+            "description": "Exact protocol declaration after authentication. Missing/unsupported header returns 426 before business data access."
+          }
+        ]
+      }
+    },
+    "/v1/sync/pull": {
+      "get": {
+        "operationId": "pullChanges",
+        "responses": {
+          "200": {
+            "description": "Success; sync push contains a result per command",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/PullPage"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid request"
+          },
+          "401": {
+            "description": "Missing, expired or revoked device token"
+          },
+          "403": {
+            "description": "Role, origin or host rejected"
+          },
+          "409": {
+            "description": "Version/idempotency/epoch conflict; no silent overwrite"
+          },
+          "426": {
+            "description": "CLIENT_UPGRADE_REQUIRED; details.required_protocol=4. No business mutation or cursor response.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "cursor",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "minimum": 0,
+              "default": 0
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100,
+              "default": 100
+            }
+          },
+          {
+            "name": "epoch",
+            "in": "query",
+            "description": "Required after first page; restored database returns SYNC_RESET_REQUIRED for old epochs",
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          {
+            "name": "X-Jingjing-Protocol",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "const": "4"
+            },
+            "description": "Exact protocol declaration after authentication. Missing/unsupported header returns 426 before business data access."
+          }
+        ]
+      }
+    },
+    "/v1/conflicts": {
+      "get": {
+        "operationId": "listConflicts",
+        "responses": {
+          "200": {
+            "description": "Success; sync push contains a result per command"
+          },
+          "400": {
+            "description": "Invalid request"
+          },
+          "401": {
+            "description": "Missing, expired or revoked device token"
+          },
+          "403": {
+            "description": "Role, origin or host rejected"
+          },
+          "409": {
+            "description": "Version/idempotency/epoch conflict; no silent overwrite"
+          },
+          "426": {
+            "description": "CLIENT_UPGRADE_REQUIRED; details.required_protocol=4. No business mutation or cursor response.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "X-Jingjing-Protocol",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "const": "4"
+            },
+            "description": "Exact protocol declaration after authentication. Missing/unsupported header returns 426 before business data access."
+          }
+        ]
+      }
+    },
+    "/v1/devices": {
+      "get": {
+        "operationId": "listDevices",
+        "responses": {
+          "200": {
+            "description": "Success; sync push contains a result per command"
+          },
+          "400": {
+            "description": "Invalid request"
+          },
+          "401": {
+            "description": "Missing, expired or revoked device token"
+          },
+          "403": {
+            "description": "Role, origin or host rejected"
+          },
+          "409": {
+            "description": "Version/idempotency/epoch conflict; no silent overwrite"
+          },
+          "426": {
+            "description": "CLIENT_UPGRADE_REQUIRED; details.required_protocol=4. No business mutation or cursor response.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "X-Jingjing-Protocol",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "const": "4"
+            },
+            "description": "Exact protocol declaration after authentication. Missing/unsupported header returns 426 before business data access."
+          }
+        ]
+      }
+    },
+    "/v1/devices/{id}/revoke": {
+      "parameters": [
+        {
+          "name": "id",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+          }
+        }
+      ],
+      "post": {
+        "operationId": "revokeDevice",
+        "responses": {
+          "200": {
+            "description": "Success; sync push contains a result per command"
+          },
+          "400": {
+            "description": "Invalid request"
+          },
+          "401": {
+            "description": "Missing, expired or revoked device token"
+          },
+          "403": {
+            "description": "Role, origin or host rejected"
+          },
+          "409": {
+            "description": "Version/idempotency/epoch conflict; no silent overwrite"
+          },
+          "426": {
+            "description": "CLIENT_UPGRADE_REQUIRED; details.required_protocol=4. No business mutation or cursor response.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "X-Jingjing-Protocol",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "const": "4"
+            },
+            "description": "Exact protocol declaration after authentication. Missing/unsupported header returns 426 before business data access."
+          }
+        ]
+      }
+    },
+    "/v1/attachments": {
+      "get": {
+        "operationId": "listAttachments",
+        "responses": {
+          "200": {
+            "description": "Success; sync push contains a result per command"
+          },
+          "400": {
+            "description": "Invalid request"
+          },
+          "401": {
+            "description": "Missing, expired or revoked device token"
+          },
+          "403": {
+            "description": "Role, origin or host rejected"
+          },
+          "409": {
+            "description": "Version/idempotency/epoch conflict; no silent overwrite"
+          },
+          "426": {
+            "description": "CLIENT_UPGRADE_REQUIRED; details.required_protocol=4. No business mutation or cursor response.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "X-Jingjing-Protocol",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "const": "4"
+            },
+            "description": "Exact protocol declaration after authentication. Missing/unsupported header returns 426 before business data access."
+          }
+        ]
+      }
+    },
+    "/v1/attachments/{id}": {
+      "parameters": [
+        {
+          "name": "id",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        }
+      ],
+      "put": {
+        "operationId": "uploadAttachment",
+        "responses": {
+          "200": {
+            "description": "Success; sync push contains a result per command",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Attachment"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid request"
+          },
+          "401": {
+            "description": "Missing, expired or revoked device token"
+          },
+          "403": {
+            "description": "Role, origin or host rejected"
+          },
+          "409": {
+            "description": "Version/idempotency/epoch conflict; no silent overwrite"
+          },
+          "426": {
+            "description": "CLIENT_UPGRADE_REQUIRED; details.required_protocol=4. No business mutation or cursor response.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "description": "Owner only. Raw bytes, max 20 MiB. SHA-256 must match path ID. Incomplete uploads may be fully retried; no byte-range resume.",
+        "parameters": [
+          {
+            "name": "epoch",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          {
+            "name": "filename",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "maxLength": 255
+            }
+          },
+          {
+            "name": "X-Jingjing-Protocol",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "const": "4"
+            },
+            "description": "Exact protocol declaration after authentication. Missing/unsupported header returns 426 before business data access."
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "*/*": {
+              "schema": {
+                "type": "string",
+                "format": "binary"
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/attachments/{id}/content": {
+      "parameters": [
+        {
+          "name": "id",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        }
+      ],
+      "get": {
+        "operationId": "downloadAttachment",
+        "responses": {
+          "200": {
+            "description": "Verified binary file",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "type": "string",
+                  "format": "binary"
+                }
+              }
+            }
+          },
+          "426": {
+            "description": "CLIENT_UPGRADE_REQUIRED; details.required_protocol=4. No business mutation or cursor response.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Authentication, missing/incomplete file or checksum error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "description": "Owner/agent authenticated binary download; verifies stored size/hash and forces attachment disposition.",
+        "parameters": [
+          {
+            "name": "X-Jingjing-Protocol",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "const": "4"
+            },
+            "description": "Exact protocol declaration after authentication. Missing/unsupported header returns 426 before business data access."
+          }
+        ]
+      }
+    },
+    "/v1/events": {
+      "get": {
+        "operationId": "eventTimeline",
+        "responses": {
+          "200": {
+            "description": "Success; sync push contains a result per command",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/EventTimeline"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid request"
+          },
+          "401": {
+            "description": "Missing, expired or revoked device token"
+          },
+          "403": {
+            "description": "Role, origin or host rejected"
+          },
+          "409": {
+            "description": "Version/idempotency/epoch conflict; no silent overwrite"
+          },
+          "426": {
+            "description": "CLIENT_UPGRADE_REQUIRED; details.required_protocol=4. No business mutation or cursor response.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "from",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 253402271999999,
+              "description": "UTC Unix milliseconds; no inferred time"
+            }
+          },
+          {
+            "name": "to",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 253402271999999,
+              "description": "UTC Unix milliseconds; no inferred time"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 50000
+            }
+          },
+          {
+            "name": "include_completed",
+            "in": "query",
+            "schema": {
+              "type": "boolean",
+              "default": true
+            }
+          },
+          {
+            "name": "X-Jingjing-Protocol",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "const": "4"
+            },
+            "description": "Exact protocol declaration after authentication. Missing/unsupported header returns 426 before business data access."
+          }
+        ],
+        "description": "Derived timeline only; still write via normal commands. Half-open [from,to), max range 366 days; overlapping event intervals are included. Cancelled instances and deleted records are omitted. Expansion fails explicitly if the limit is exceeded."
+      }
+    },
+    "/v1/reminders/plan": {
+      "get": {
+        "operationId": "eventReminderPlan",
+        "responses": {
+          "200": {
+            "description": "Success; sync push contains a result per command",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ReminderPlan"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid request"
+          },
+          "401": {
+            "description": "Missing, expired or revoked device token"
+          },
+          "403": {
+            "description": "Role, origin or host rejected"
+          },
+          "409": {
+            "description": "Version/idempotency/epoch conflict; no silent overwrite"
+          },
+          "426": {
+            "description": "CLIENT_UPGRADE_REQUIRED; details.required_protocol=4. No business mutation or cursor response.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "from",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 253402271999999,
+              "description": "UTC Unix milliseconds; no inferred time"
+            }
+          },
+          {
+            "name": "to",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 253402271999999,
+              "description": "UTC Unix milliseconds; no inferred time"
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 50000
+            }
+          },
+          {
+            "name": "X-Jingjing-Protocol",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "const": "4"
+            },
+            "description": "Exact protocol declaration after authentication. Missing/unsupported header returns 426 before business data access."
+          }
+        ],
+        "description": "Derived reminders whose fire_at lies in [from,to), max range 366 days. Completed/cancelled/deleted items are omitted. Replace all pending alarms after updates and persist delivered IDs separately. This endpoint does not send notifications or create background jobs."
+      }
+    },
+    "/v1/life-nodes/{id}/branch": {
+      "parameters": [
+        {
+          "name": "id",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+          }
+        }
+      ],
+      "get": {
+        "operationId": "reviewLifeBranch",
+        "responses": {
+          "200": {
+            "description": "Success; sync push contains a result per command",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/LifeBranchPreview"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid request"
+          },
+          "401": {
+            "description": "Missing, expired or revoked device token"
+          },
+          "403": {
+            "description": "Role, origin or host rejected"
+          },
+          "409": {
+            "description": "Version/idempotency/epoch conflict; no silent overwrite"
+          },
+          "426": {
+            "description": "CLIENT_UPGRADE_REQUIRED; details.required_protocol=4. No business mutation or cursor response.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "action",
+            "in": "query",
+            "schema": {
+              "enum": [
+                "archive",
+                "restore"
+              ],
+              "default": "archive"
+            }
+          },
+          {
+            "name": "archive_command_id",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+            }
+          },
+          {
+            "name": "X-Jingjing-Protocol",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "const": "4"
+            },
+            "description": "Exact protocol declaration after authentication. Missing/unsupported header returns 426 before business data access."
+          }
+        ],
+        "description": "Owner-only complete versioned branch review, <=3MiB. Restore reviews original archive membership only, defaulting to the latest archive of this root; never includes independently deleted nodes."
+      }
+    },
+    "/v1/life-nodes/{id}/archive": {
+      "parameters": [
+        {
+          "name": "id",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+          }
+        }
+      ],
+      "post": {
+        "operationId": "archiveLifeBranch",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LifeBranchRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success; sync push contains a result per command"
+          },
+          "400": {
+            "description": "Invalid request"
+          },
+          "401": {
+            "description": "Missing, expired or revoked device token"
+          },
+          "403": {
+            "description": "Role, origin or host rejected"
+          },
+          "409": {
+            "description": "Version/idempotency/epoch conflict; no silent overwrite"
+          },
+          "426": {
+            "description": "CLIENT_UPGRADE_REQUIRED; details.required_protocol=4. No business mutation or cursor response.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "description": "Atomically archive exactly the reviewed member IDs/versions, otherwise persist VERSION_CONFLICT. Receipt includes all records and archive_command_id. Full receipt <=3MiB before writes; oversized branches return LIFE_BRANCH_TOO_LARGE. No file/relation cascade.",
+        "parameters": [
+          {
+            "name": "X-Jingjing-Protocol",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "const": "4"
+            },
+            "description": "Exact protocol declaration after authentication. Missing/unsupported header returns 426 before business data access."
+          }
+        ]
+      }
+    },
+    "/v1/life-nodes/{id}/restore-branch": {
+      "parameters": [
+        {
+          "name": "id",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+          }
+        }
+      ],
+      "post": {
+        "operationId": "restoreLifeBranch",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/LifeBranchRestore"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success; sync push contains a result per command"
+          },
+          "400": {
+            "description": "Invalid request"
+          },
+          "401": {
+            "description": "Missing, expired or revoked device token"
+          },
+          "403": {
+            "description": "Role, origin or host rejected"
+          },
+          "409": {
+            "description": "Version/idempotency/epoch conflict; no silent overwrite"
+          },
+          "426": {
+            "description": "CLIENT_UPGRADE_REQUIRED; details.required_protocol=4. No business mutation or cursor response.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "description": "Restore exact reviewed original archive membership, including after72h. Final tree/dependency validity required. This restore has its own72h undo. Persist scope/path/body and replay unchanged on lost reply.",
+        "parameters": [
+          {
+            "name": "X-Jingjing-Protocol",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "const": "4"
+            },
+            "description": "Exact protocol declaration after authentication. Missing/unsupported header returns 426 before business data access."
+          }
+        ]
+      }
+    },
+    "/v1/bills/imports": {
+      "post": {
+        "operationId": "createBillImport",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/BillImportRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success; sync push contains a result per command",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BillImportResponse"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid request"
+          },
+          "401": {
+            "description": "Missing, expired or revoked device token"
+          },
+          "403": {
+            "description": "Role, origin or host rejected"
+          },
+          "409": {
+            "description": "Version/idempotency/epoch conflict; no silent overwrite"
+          },
+          "426": {
+            "description": "CLIENT_UPGRADE_REQUIRED; details.required_protocol=4. No business mutation or cursor response.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "description": "Owner only. Parse an already-complete attachment asynchronously, <=50,000 canonical rows; original bytes preserved. Same request_id/body returns same import. Models/OCR do not silently invent unknown fields.",
+        "parameters": [
+          {
+            "name": "X-Jingjing-Protocol",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "const": "4"
+            },
+            "description": "Exact protocol declaration after authentication. Missing/unsupported header returns 426 before business data access."
+          }
+        ]
+      },
+      "get": {
+        "operationId": "listBillImports",
+        "responses": {
+          "200": {
+            "description": "Success; sync push contains a result per command",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BillImportsPage"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid request"
+          },
+          "401": {
+            "description": "Missing, expired or revoked device token"
+          },
+          "403": {
+            "description": "Role, origin or host rejected"
+          },
+          "409": {
+            "description": "Version/idempotency/epoch conflict; no silent overwrite"
+          },
+          "426": {
+            "description": "CLIENT_UPGRADE_REQUIRED; details.required_protocol=4. No business mutation or cursor response.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "epoch",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "minimum": 0,
+              "default": 0
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 200,
+              "default": 200
+            }
+          },
+          {
+            "name": "X-Jingjing-Protocol",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "const": "4"
+            },
+            "description": "Exact protocol declaration after authentication. Missing/unsupported header returns 426 before business data access."
+          }
+        ]
+      }
+    },
+    "/v1/bills/imports/{id}": {
+      "parameters": [
+        {
+          "name": "id",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+          }
+        }
+      ],
+      "get": {
+        "operationId": "getBillImport",
+        "responses": {
+          "200": {
+            "description": "Success; sync push contains a result per command",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BillImportResponse"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid request"
+          },
+          "401": {
+            "description": "Missing, expired or revoked device token"
+          },
+          "403": {
+            "description": "Role, origin or host rejected"
+          },
+          "409": {
+            "description": "Version/idempotency/epoch conflict; no silent overwrite"
+          },
+          "426": {
+            "description": "CLIENT_UPGRADE_REQUIRED; details.required_protocol=4. No business mutation or cursor response.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "X-Jingjing-Protocol",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "const": "4"
+            },
+            "description": "Exact protocol declaration after authentication. Missing/unsupported header returns 426 before business data access."
+          }
+        ]
+      }
+    },
+    "/v1/bills/imports/{id}/rows": {
+      "parameters": [
+        {
+          "name": "id",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+          }
+        }
+      ],
+      "get": {
+        "operationId": "reviewBillRows",
+        "responses": {
+          "200": {
+            "description": "Success; sync push contains a result per command",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BillRowsPage"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid request"
+          },
+          "401": {
+            "description": "Missing, expired or revoked device token"
+          },
+          "403": {
+            "description": "Role, origin or host rejected"
+          },
+          "409": {
+            "description": "Version/idempotency/epoch conflict; no silent overwrite"
+          },
+          "426": {
+            "description": "CLIENT_UPGRADE_REQUIRED; details.required_protocol=4. No business mutation or cursor response.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "epoch",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "minimum": 0,
+              "default": 0
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 200,
+              "default": 200
+            }
+          },
+          {
+            "name": "revision",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "integer",
+              "minimum": 1
+            }
+          },
+          {
+            "name": "X-Jingjing-Protocol",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "const": "4"
+            },
+            "description": "Exact protocol declaration after authentication. Missing/unsupported header returns 426 before business data access."
+          }
+        ],
+        "description": "Immutable requested revision, <=200 rows and <=512KiB encoded. Current candidates are informational; only full revision hash and ledger_revision authorize confirmation."
+      }
+    },
+    "/v1/bills/imports/{id}/rows/{row_id}": {
+      "parameters": [
+        {
+          "name": "id",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+          }
+        },
+        {
+          "name": "row_id",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+          }
+        }
+      ],
+      "post": {
+        "operationId": "editBillRow",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/BillEditRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success; sync push contains a result per command",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BillImportResponse"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid request"
+          },
+          "401": {
+            "description": "Missing, expired or revoked device token"
+          },
+          "403": {
+            "description": "Role, origin or host rejected"
+          },
+          "409": {
+            "description": "Version/idempotency/epoch conflict; no silent overwrite"
+          },
+          "426": {
+            "description": "CLIENT_UPGRADE_REQUIRED; details.required_protocol=4. No business mutation or cursor response.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "X-Jingjing-Protocol",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "const": "4"
+            },
+            "description": "Exact protocol declaration after authentication. Missing/unsupported header returns 426 before business data access."
+          }
+        ]
+      }
+    },
+    "/v1/bills/imports/{id}/cancel": {
+      "parameters": [
+        {
+          "name": "id",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+          }
+        }
+      ],
+      "post": {
+        "operationId": "billImport_cancel",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/BillCancelRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success; sync push contains a result per command",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BillImportResponse"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid request"
+          },
+          "401": {
+            "description": "Missing, expired or revoked device token"
+          },
+          "403": {
+            "description": "Role, origin or host rejected"
+          },
+          "409": {
+            "description": "Version/idempotency/epoch conflict; no silent overwrite"
+          },
+          "426": {
+            "description": "CLIENT_UPGRADE_REQUIRED; details.required_protocol=4. No business mutation or cursor response.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "description": "Owner-only idempotent operation with fixed request_id/body; failed parsing preserves the original file.",
+        "parameters": [
+          {
+            "name": "X-Jingjing-Protocol",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "const": "4"
+            },
+            "description": "Exact protocol declaration after authentication. Missing/unsupported header returns 426 before business data access."
+          }
+        ]
+      }
+    },
+    "/v1/bills/imports/{id}/refresh": {
+      "parameters": [
+        {
+          "name": "id",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+          }
+        }
+      ],
+      "post": {
+        "operationId": "billImport_refresh",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/BillReviewRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success; sync push contains a result per command",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BillImportResponse"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid request"
+          },
+          "401": {
+            "description": "Missing, expired or revoked device token"
+          },
+          "403": {
+            "description": "Role, origin or host rejected"
+          },
+          "409": {
+            "description": "Version/idempotency/epoch conflict; no silent overwrite"
+          },
+          "426": {
+            "description": "CLIENT_UPGRADE_REQUIRED; details.required_protocol=4. No business mutation or cursor response.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "description": "Owner-only idempotent operation with fixed request_id/body; failed parsing preserves the original file.",
+        "parameters": [
+          {
+            "name": "X-Jingjing-Protocol",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "const": "4"
+            },
+            "description": "Exact protocol declaration after authentication. Missing/unsupported header returns 426 before business data access."
+          }
+        ]
+      }
+    },
+    "/v1/bills/imports/{id}/confirm": {
+      "parameters": [
+        {
+          "name": "id",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+          }
+        }
+      ],
+      "post": {
+        "operationId": "billImport_confirm",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/BillConfirmRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success; sync push contains a result per command",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BillReceipt"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid request"
+          },
+          "401": {
+            "description": "Missing, expired or revoked device token"
+          },
+          "403": {
+            "description": "Role, origin or host rejected"
+          },
+          "409": {
+            "description": "Version/idempotency/epoch conflict; no silent overwrite"
+          },
+          "426": {
+            "description": "CLIENT_UPGRADE_REQUIRED; details.required_protocol=4. No business mutation or cursor response.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "description": "Atomic entire latest reviewed revision. Any account/ledger/source-matching change causes durable VERSION_CONFLICT. Pending remains excluded from confirmed reports.",
+        "parameters": [
+          {
+            "name": "X-Jingjing-Protocol",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "const": "4"
+            },
+            "description": "Exact protocol declaration after authentication. Missing/unsupported header returns 426 before business data access."
+          }
+        ]
+      }
+    },
+    "/v1/bills/imports/{id}/undo": {
+      "parameters": [
+        {
+          "name": "id",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+          }
+        }
+      ],
+      "post": {
+        "operationId": "billImport_undo",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/BillUndoRequest"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Success; sync push contains a result per command",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BillReceipt"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid request"
+          },
+          "401": {
+            "description": "Missing, expired or revoked device token"
+          },
+          "403": {
+            "description": "Role, origin or host rejected"
+          },
+          "409": {
+            "description": "Version/idempotency/epoch conflict; no silent overwrite"
+          },
+          "426": {
+            "description": "CLIENT_UPGRADE_REQUIRED; details.required_protocol=4. No business mutation or cursor response.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "description": "Atomic within inclusive72h, guarded by every affected/referenced version and external source dependencies. Preserve originals; no partial rollback.",
+        "parameters": [
+          {
+            "name": "X-Jingjing-Protocol",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "const": "4"
+            },
+            "description": "Exact protocol declaration after authentication. Missing/unsupported header returns 426 before business data access."
+          }
+        ]
+      }
+    },
+    "/v1/bills/commands/{id}/records": {
+      "parameters": [
+        {
+          "name": "id",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+          }
+        }
+      ],
+      "get": {
+        "operationId": "billCommandRecords",
+        "responses": {
+          "200": {
+            "description": "Success; sync push contains a result per command",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BillResultsPage"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid request"
+          },
+          "401": {
+            "description": "Missing, expired or revoked device token"
+          },
+          "403": {
+            "description": "Role, origin or host rejected"
+          },
+          "409": {
+            "description": "Version/idempotency/epoch conflict; no silent overwrite"
+          },
+          "426": {
+            "description": "CLIENT_UPGRADE_REQUIRED; details.required_protocol=4. No business mutation or cursor response.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "epoch",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "minimum": 0,
+              "default": 0
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 200,
+              "default": 200
+            }
+          },
+          {
+            "name": "X-Jingjing-Protocol",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "const": "4"
+            },
+            "description": "Exact protocol declaration after authentication. Missing/unsupported header returns 426 before business data access."
+          }
+        ],
+        "description": "Fixed result snapshots, <=200 rows/512KiB; independent of ordinary sync cursor."
+      }
+    },
+    "/v1/bills/entries/{id}/sources": {
+      "parameters": [
+        {
+          "name": "id",
+          "in": "path",
+          "required": true,
+          "schema": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+          }
+        }
+      ],
+      "get": {
+        "operationId": "billEntrySources",
+        "responses": {
+          "200": {
+            "description": "Success; sync push contains a result per command",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BillSourcesPage"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid request"
+          },
+          "401": {
+            "description": "Missing, expired or revoked device token"
+          },
+          "403": {
+            "description": "Role, origin or host rejected"
+          },
+          "409": {
+            "description": "Version/idempotency/epoch conflict; no silent overwrite"
+          },
+          "426": {
+            "description": "CLIENT_UPGRADE_REQUIRED; details.required_protocol=4. No business mutation or cursor response.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "epoch",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          {
+            "name": "cursor",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "minimum": 0,
+              "default": 0
+            }
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 200,
+              "default": 200
+            }
+          },
+          {
+            "name": "X-Jingjing-Protocol",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "const": "4"
+            },
+            "description": "Exact protocol declaration after authentication. Missing/unsupported header returns 426 before business data access."
+          }
+        ]
+      }
+    },
+    "/v1/bills/report": {
+      "get": {
+        "operationId": "billReport",
+        "responses": {
+          "200": {
+            "description": "Success; sync push contains a result per command"
+          },
+          "400": {
+            "description": "Invalid request"
+          },
+          "401": {
+            "description": "Missing, expired or revoked device token"
+          },
+          "403": {
+            "description": "Role, origin or host rejected"
+          },
+          "409": {
+            "description": "Version/idempotency/epoch conflict; no silent overwrite"
+          },
+          "426": {
+            "description": "CLIENT_UPGRADE_REQUIRED; details.required_protocol=4. No business mutation or cursor response.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "parameters": [
+          {
+            "name": "month",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "pattern": "^\\d{4}-\\d{2}$"
+            }
+          },
+          {
+            "name": "currency",
+            "in": "query",
+            "schema": {
+              "enum": [
+                "CNY",
+                "USD",
+                "EUR",
+                "HKD",
+                "JPY"
+              ]
+            }
+          },
+          {
+            "name": "category_cursor",
+            "in": "query",
+            "schema": {
+              "type": "integer",
+              "minimum": 0,
+              "default": 0
+            }
+          },
+          {
+            "name": "X-Jingjing-Protocol",
+            "in": "header",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "const": "4"
+            },
+            "description": "Exact protocol declaration after authentication. Missing/unsupported header returns 426 before business data access."
+          }
+        ],
+        "description": "Confirmed economic events, separate currencies, actual-month refunds, own transfers excluded from income/expense. <=200 category summaries with entry_count, category_cursor and has_more_categories. Also unresolved row/amount totals. No initial balances: account_balance_available=false."
+      }
+    },
+    "/v1/capabilities": {
+      "get": {
+        "operationId": "capabilities",
+        "responses": {
+          "200": {
+            "description": "Success; sync push contains a result per command",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Capabilities"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid request"
+          },
+          "401": {
+            "description": "Missing, expired or revoked device token"
+          },
+          "403": {
+            "description": "Role, origin or host rejected"
+          },
+          "409": {
+            "description": "Version/idempotency/epoch conflict; no silent overwrite"
+          },
+          "default": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Error"
+                }
+              }
+            }
+          }
+        },
+        "security": [],
+        "description": "Public capability discovery; no protocol header or authentication. Host/origin guards still apply."
+      }
+    }
+  },
+  "components": {
+    "securitySchemes": {
+      "bearerAuth": {
+        "type": "http",
+        "scheme": "bearer",
+        "description": "Local development device token, 30-day expiry; provision via manage.mjs"
+      }
+    },
+    "schemas": {
+      "Event": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "start_at",
+          "end_at",
+          "timezone",
+          "all_day",
+          "description",
+          "location",
+          "source_url",
+          "completed",
+          "reminder_minutes",
+          "checkpoints",
+          "recurrence",
+          "exceptions"
+        ],
+        "properties": {
+          "start_at": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 253402271999999,
+                "description": "UTC Unix milliseconds; no inferred time"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "end_at": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 253402271999999,
+                "description": "UTC Unix milliseconds; no inferred time"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "timezone": {
+            "const": "Asia/Shanghai"
+          },
+          "all_day": {
+            "type": "boolean"
+          },
+          "description": {
+            "type": "string",
+            "maxLength": 20000
+          },
+          "location": {
+            "type": "string",
+            "maxLength": 500
+          },
+          "source_url": {
+            "type": "string",
+            "maxLength": 2000,
+            "description": "Empty or HTTP(S) URL without embedded username/password"
+          },
+          "completed": {
+            "type": "boolean"
+          },
+          "reminder_minutes": {
+            "type": "array",
+            "maxItems": 32,
+            "uniqueItems": true,
+            "items": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 527040
+            },
+            "description": "Explicit minutes before the reminder target; [] disables reminders. UI defaults: event [1440,60], deadlines [4320,1440]."
+          },
+          "checkpoints": {
+            "type": "array",
+            "maxItems": 100,
+            "items": {
+              "$ref": "#/components/schemas/Checkpoint"
+            }
+          },
+          "recurrence": {
+            "anyOf": [
+              {
+                "type": "null"
+              },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "frequency",
+                  "interval",
+                  "until"
+                ],
+                "properties": {
+                  "frequency": {
+                    "enum": [
+                      "daily",
+                      "weekly"
+                    ]
+                  },
+                  "interval": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 365
+                  },
+                  "until": {
+                    "anyOf": [
+                      {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 253402271999999,
+                        "description": "UTC Unix milliseconds; no inferred time"
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  }
+                }
+              }
+            ]
+          },
+          "exceptions": {
+            "type": "array",
+            "maxItems": 1000,
+            "items": {
+              "$ref": "#/components/schemas/EventException"
+            }
+          }
+        },
+        "description": "Complete event replacement only. At least start_at or one checkpoint is required. Non-null end_at must be after start_at. All-day starts/ends use midnight UTC+08; main reminders anchor at 09:00, checkpoint reminders at explicit at. Recurrence is fixed UTC+08 (no historical DST); until includes original occurrences at or before the exact timestamp. Checkpoint completion belongs to the series; per-occurrence checkpoint overrides are not supported."
+      },
+      "Checkpoint": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "title",
+          "at",
+          "kind",
+          "completed",
+          "reminder_minutes"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 500
+          },
+          "at": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 253402271999999,
+            "description": "UTC Unix milliseconds; no inferred time"
+          },
+          "kind": {
+            "enum": [
+              "registration_deadline",
+              "deadline",
+              "milestone"
+            ]
+          },
+          "completed": {
+            "type": "boolean"
+          },
+          "reminder_minutes": {
+            "type": "array",
+            "maxItems": 32,
+            "uniqueItems": true,
+            "items": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 527040
+            },
+            "description": "Explicit minutes before the reminder target; [] disables reminders. UI defaults: event [1440,60], deadlines [4320,1440]."
+          }
+        }
+      },
+      "EventException": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "occurrence_at",
+          "cancelled",
+          "completed",
+          "start_at",
+          "end_at"
+        ],
+        "properties": {
+          "occurrence_at": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 253402271999999,
+            "description": "Original planned recurring start, never the rescheduled start"
+          },
+          "cancelled": {
+            "type": "boolean"
+          },
+          "completed": {
+            "type": "boolean"
+          },
+          "start_at": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 253402271999999,
+                "description": "UTC Unix milliseconds; no inferred time"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "end_at": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 253402271999999,
+                "description": "UTC Unix milliseconds; no inferred time"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "description": "Null start inherits the original occurrence. Null end inherits original duration relative to the effective start, or remains unknown. A changed start shifts checkpoints by the same amount."
+      },
+      "Health": {
+        "type": "object",
+        "required": [
+          "status",
+          "service",
+          "schema",
+          "version",
+          "protocol_version",
+          "min_protocol_version"
+        ],
+        "properties": {
+          "status": {
+            "const": "ok"
+          },
+          "service": {
+            "const": "jingjing"
+          },
+          "schema": {
+            "const": 5
+          },
+          "version": {
+            "const": "0.5.0-alpha.1"
+          },
+          "protocol_version": {
+            "const": 4
+          },
+          "min_protocol_version": {
+            "const": 4
+          }
+        }
+      },
+      "Mutation": {
+        "type": "object",
+        "required": [
+          "entity_id",
+          "base_version",
+          "action"
+        ],
+        "properties": {
+          "entity_id": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+          },
+          "base_version": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9007199254740991
+          },
+          "action": {
+            "enum": [
+              "create",
+              "update",
+              "delete"
+            ]
+          },
+          "payload": {}
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "action": {
+                  "enum": [
+                    "create",
+                    "update"
+                  ]
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "payload"
+              ],
+              "properties": {
+                "payload": {
+                  "anyOf": [
+                    {
+                      "$ref": "#/components/schemas/LegacyPayload"
+                    },
+                    {
+                      "$ref": "#/components/schemas/NotePayload"
+                    },
+                    {
+                      "$ref": "#/components/schemas/RelationPayload"
+                    },
+                    {
+                      "$ref": "#/components/schemas/LifeNodePayload"
+                    },
+                    {
+                      "$ref": "#/components/schemas/AchievementPayload"
+                    },
+                    {
+                      "$ref": "#/components/schemas/BillAccountPayload"
+                    },
+                    {
+                      "$ref": "#/components/schemas/BillEntryPayload"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "action": {
+                  "const": "delete"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "payload": {
+                  "$ref": "#/components/schemas/DeletePayload"
+                }
+              }
+            }
+          }
+        ],
+        "description": "Complete payload replacement. Existing events require event; typed note/relation/life_node/achievement cannot convert to legacy or each other. Legacy basic/event conversion remains supported. Delete preserves the complete payload in its tombstone. Note image and relation dependencies are checked against the final transaction state."
+      },
+      "Command": {
+        "type": "object",
+        "required": [
+          "entity_id",
+          "base_version",
+          "action",
+          "command_id",
+          "epoch"
+        ],
+        "properties": {
+          "entity_id": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+          },
+          "base_version": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9007199254740991
+          },
+          "action": {
+            "enum": [
+              "create",
+              "update",
+              "delete"
+            ]
+          },
+          "payload": {},
+          "command_id": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+          },
+          "epoch": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "action": {
+                  "enum": [
+                    "create",
+                    "update"
+                  ]
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "payload"
+              ],
+              "properties": {
+                "payload": {
+                  "anyOf": [
+                    {
+                      "$ref": "#/components/schemas/LegacyPayload"
+                    },
+                    {
+                      "$ref": "#/components/schemas/NotePayload"
+                    },
+                    {
+                      "$ref": "#/components/schemas/RelationPayload"
+                    },
+                    {
+                      "$ref": "#/components/schemas/LifeNodePayload"
+                    },
+                    {
+                      "$ref": "#/components/schemas/AchievementPayload"
+                    },
+                    {
+                      "$ref": "#/components/schemas/BillAccountPayload"
+                    },
+                    {
+                      "$ref": "#/components/schemas/BillEntryPayload"
+                    }
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "action": {
+                  "const": "delete"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "payload": {
+                  "$ref": "#/components/schemas/DeletePayload"
+                }
+              }
+            }
+          }
+        ],
+        "description": "Complete payload replacement. Existing events require event; typed note/relation/life_node/achievement cannot convert to legacy or each other. Legacy basic/event conversion remains supported. Delete preserves the complete payload in its tombstone. Note image and relation dependencies are checked against the final transaction state."
+      },
+      "Proposal": {
+        "type": "object",
+        "required": [
+          "request_id",
+          "epoch",
+          "mutations"
+        ],
+        "properties": {
+          "request_id": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+          },
+          "epoch": {
+            "type": "string",
+            "minLength": 1
+          },
+          "mutations": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 50,
+            "items": {
+              "$ref": "#/components/schemas/Mutation"
+            }
+          }
+        }
+      },
+      "Decision": {
+        "type": "object",
+        "required": [
+          "command_id",
+          "epoch",
+          "decision"
+        ],
+        "properties": {
+          "command_id": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+          },
+          "epoch": {
+            "type": "string",
+            "minLength": 1
+          },
+          "decision": {
+            "enum": [
+              "confirm",
+              "cancel"
+            ]
+          }
+        }
+      },
+      "Undo": {
+        "type": "object",
+        "required": [
+          "command_id",
+          "epoch"
+        ],
+        "properties": {
+          "command_id": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+          },
+          "epoch": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "Restore": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "command_id",
+          "epoch",
+          "base_version"
+        ],
+        "properties": {
+          "command_id": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+          },
+          "epoch": {
+            "type": "string",
+            "minLength": 1
+          },
+          "base_version": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 9007199254740991
+          }
+        },
+        "description": "Restore the complete existing tombstone at exactly base_version. No replacement payload is accepted. Owner only; original deletion age and device do not limit restoration. Persist path, scope and body before HTTP; replay the same command after an unknown outcome. This new restore command has its own 72-hour undo window."
+      },
+      "Push": {
+        "type": "object",
+        "required": [
+          "commands"
+        ],
+        "properties": {
+          "commands": {
+            "type": "array",
+            "maxItems": 100,
+            "items": {
+              "$ref": "#/components/schemas/Command"
+            }
+          }
+        }
+      },
+      "Record": {
+        "oneOf": [
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "version",
+              "deleted",
+              "updated_at",
+              "title"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+              },
+              "version": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 9007199254740991
+              },
+              "deleted": {
+                "type": "boolean"
+              },
+              "updated_at": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "title": {
+                "type": "string",
+                "maxLength": 500
+              },
+              "event": {
+                "$ref": "#/components/schemas/Event"
+              }
+            }
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "version",
+              "deleted",
+              "updated_at",
+              "title",
+              "type",
+              "content_version",
+              "content"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+              },
+              "version": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 9007199254740991
+              },
+              "deleted": {
+                "type": "boolean"
+              },
+              "updated_at": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "title": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 500
+              },
+              "type": {
+                "const": "note"
+              },
+              "content_version": {
+                "const": 1
+              },
+              "content": {
+                "$ref": "#/components/schemas/NoteContent"
+              }
+            }
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "version",
+              "deleted",
+              "updated_at",
+              "title",
+              "type",
+              "content_version",
+              "content"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+              },
+              "version": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 9007199254740991
+              },
+              "deleted": {
+                "type": "boolean"
+              },
+              "updated_at": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "title": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 500
+              },
+              "type": {
+                "const": "relation"
+              },
+              "content_version": {
+                "const": 1
+              },
+              "content": {
+                "$ref": "#/components/schemas/RelationContent"
+              }
+            }
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "version",
+              "deleted",
+              "updated_at",
+              "title",
+              "type",
+              "content_version",
+              "content"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+              },
+              "version": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 9007199254740991
+              },
+              "deleted": {
+                "type": "boolean"
+              },
+              "updated_at": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "title": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 500
+              },
+              "type": {
+                "const": "life_node"
+              },
+              "content_version": {
+                "const": 1
+              },
+              "content": {
+                "$ref": "#/components/schemas/LifeNodeContent"
+              }
+            }
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "version",
+              "deleted",
+              "updated_at",
+              "title",
+              "type",
+              "content_version",
+              "content"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+              },
+              "version": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 9007199254740991
+              },
+              "deleted": {
+                "type": "boolean"
+              },
+              "updated_at": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "title": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 500
+              },
+              "type": {
+                "const": "achievement"
+              },
+              "content_version": {
+                "const": 1
+              },
+              "content": {
+                "$ref": "#/components/schemas/AchievementContent"
+              }
+            }
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "version",
+              "deleted",
+              "updated_at",
+              "title",
+              "type",
+              "content_version",
+              "content"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+              },
+              "version": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 9007199254740991
+              },
+              "deleted": {
+                "type": "boolean"
+              },
+              "updated_at": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "title": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 500
+              },
+              "type": {
+                "const": "bill_account"
+              },
+              "content_version": {
+                "const": 1
+              },
+              "content": {
+                "$ref": "#/components/schemas/BillAccountContent"
+              }
+            }
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "version",
+              "deleted",
+              "updated_at",
+              "title",
+              "type",
+              "content_version",
+              "content"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+              },
+              "version": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 9007199254740991
+              },
+              "deleted": {
+                "type": "boolean"
+              },
+              "updated_at": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "title": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 500
+              },
+              "type": {
+                "const": "bill_entry"
+              },
+              "content_version": {
+                "const": 1
+              },
+              "content": {
+                "$ref": "#/components/schemas/BillEntryContent"
+              }
+            }
+          }
+        ],
+        "description": "Complete records and tombstones. Unknown type/content version causes the client to reject the entire sync page without advancing its cursor."
+      },
+      "PullPage": {
+        "type": "object",
+        "required": [
+          "epoch",
+          "cursor",
+          "has_more",
+          "changes"
+        ],
+        "properties": {
+          "epoch": {
+            "type": "string",
+            "minLength": 1
+          },
+          "cursor": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "has_more": {
+            "type": "boolean"
+          },
+          "changes": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "cursor",
+                "command_id",
+                "record"
+              ],
+              "properties": {
+                "cursor": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "command_id": {
+                  "type": "string",
+                  "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+                },
+                "record": {
+                  "$ref": "#/components/schemas/Record"
+                }
+              }
+            }
+          }
+        },
+        "description": "Encoded UTF-8 response including envelope is limited to 1 MiB. A page can have fewer than limit changes and still has_more=true. Complete records are never split; cursor is the last included change. Legal record sizes guarantee at least one change fits."
+      },
+      "Error": {
+        "type": "object",
+        "required": [
+          "error"
+        ],
+        "properties": {
+          "error": {
+            "type": "string"
+          },
+          "details": {
+            "type": "object"
+          }
+        }
+      },
+      "Attachment": {
+        "type": "object",
+        "required": [
+          "id",
+          "status",
+          "size",
+          "filename",
+          "mime",
+          "created_at",
+          "updated_at"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "status": {
+            "enum": [
+              "incomplete",
+              "complete"
+            ]
+          },
+          "size": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "filename": {
+            "type": "string",
+            "maxLength": 255
+          },
+          "mime": {
+            "type": "string"
+          },
+          "created_at": {
+            "type": "integer"
+          },
+          "updated_at": {
+            "type": "integer"
+          }
+        }
+      },
+      "Occurrence": {
+        "type": "object",
+        "required": [
+          "id",
+          "entity_id",
+          "version",
+          "title",
+          "event_title",
+          "kind",
+          "at",
+          "start_at",
+          "end_at",
+          "occurrence_at",
+          "checkpoint_id",
+          "timezone",
+          "all_day",
+          "description",
+          "location",
+          "source_url",
+          "completed",
+          "reminder_minutes"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "entity_id": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+          },
+          "version": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "title": {
+            "type": "string"
+          },
+          "event_title": {
+            "type": "string"
+          },
+          "kind": {
+            "enum": [
+              "event",
+              "registration_deadline",
+              "deadline",
+              "milestone"
+            ]
+          },
+          "at": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 253402271999999,
+            "description": "UTC Unix milliseconds; no inferred time"
+          },
+          "start_at": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 253402271999999,
+            "description": "UTC Unix milliseconds; no inferred time"
+          },
+          "end_at": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 253402271999999,
+                "description": "UTC Unix milliseconds; no inferred time"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "occurrence_at": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 253402271999999,
+                "description": "UTC Unix milliseconds; no inferred time"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "checkpoint_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "timezone": {
+            "const": "Asia/Shanghai"
+          },
+          "all_day": {
+            "type": "boolean"
+          },
+          "description": {
+            "type": "string"
+          },
+          "location": {
+            "type": "string"
+          },
+          "source_url": {
+            "type": "string"
+          },
+          "completed": {
+            "type": "boolean"
+          },
+          "reminder_minutes": {
+            "type": "array",
+            "maxItems": 32,
+            "uniqueItems": true,
+            "items": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 527040
+            },
+            "description": "Explicit minutes before the reminder target; [] disables reminders. UI defaults: event [1440,60], deadlines [4320,1440]."
+          }
+        }
+      },
+      "Reminder": {
+        "type": "object",
+        "required": [
+          "id",
+          "epoch",
+          "entity_id",
+          "version",
+          "title",
+          "event_title",
+          "kind",
+          "occurrence_at",
+          "checkpoint_id",
+          "timezone",
+          "all_day",
+          "target_at",
+          "fire_at",
+          "minutes"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "description": "JSON.stringify([epoch,entity_id,occurrence_at,checkpoint_id,minutes,target_at]); excludes title/version to avoid re-sending delivered alarms after cosmetic edits"
+          },
+          "epoch": {
+            "type": "string",
+            "minLength": 1
+          },
+          "entity_id": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+          },
+          "version": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "title": {
+            "type": "string"
+          },
+          "event_title": {
+            "type": "string"
+          },
+          "kind": {
+            "enum": [
+              "event",
+              "registration_deadline",
+              "deadline",
+              "milestone"
+            ]
+          },
+          "occurrence_at": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 253402271999999,
+                "description": "UTC Unix milliseconds; no inferred time"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "checkpoint_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "timezone": {
+            "const": "Asia/Shanghai"
+          },
+          "all_day": {
+            "type": "boolean"
+          },
+          "target_at": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 253402271999999,
+            "description": "UTC Unix milliseconds; no inferred time"
+          },
+          "fire_at": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 253402271999999,
+            "description": "UTC Unix milliseconds; no inferred time"
+          },
+          "minutes": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      },
+      "EventTimeline": {
+        "type": "object",
+        "required": [
+          "epoch",
+          "occurrences"
+        ],
+        "properties": {
+          "epoch": {
+            "type": "string",
+            "minLength": 1
+          },
+          "occurrences": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Occurrence"
+            }
+          }
+        }
+      },
+      "ReminderPlan": {
+        "type": "object",
+        "required": [
+          "epoch",
+          "reminders"
+        ],
+        "properties": {
+          "epoch": {
+            "type": "string",
+            "minLength": 1
+          },
+          "reminders": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Reminder"
+            }
+          }
+        }
+      },
+      "LegacyPayload": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "title"
+        ],
+        "properties": {
+          "title": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 500
+          },
+          "event": {
+            "$ref": "#/components/schemas/Event"
+          }
+        },
+        "description": "No default type/version fields are inserted. Validation preserves the submitted payload. Server fingerprinting retains the historical event normalization."
+      },
+      "DeletePayload": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "title": {
+            "type": "string",
+            "maxLength": 500
+          },
+          "event": {
+            "$ref": "#/components/schemas/Event"
+          }
+        },
+        "description": "Prefer {}. Historical title/event deletion payloads remain valid, including an empty title. Server mutation fingerprint normalizes deletion to {}; queued commands themselves are never rewritten."
+      },
+      "TextMarks": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "bold",
+          "color",
+          "font_size",
+          "href"
+        ],
+        "properties": {
+          "bold": {
+            "type": "boolean"
+          },
+          "color": {
+            "anyOf": [
+              {
+                "type": "null"
+              },
+              {
+                "type": "string",
+                "pattern": "^#[0-9a-fA-F]{6}$"
+              }
+            ]
+          },
+          "font_size": {
+            "enum": [
+              null,
+              12,
+              14,
+              16,
+              18,
+              20,
+              24,
+              32
+            ]
+          },
+          "href": {
+            "anyOf": [
+              {
+                "type": "null"
+              },
+              {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 2000,
+                "pattern": "^https?://"
+              }
+            ],
+            "description": "Absolute HTTP(S), no credentials, whitespace, backslashes or control characters"
+          }
+        }
+      },
+      "TextRun": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "text",
+          "marks"
+        ],
+        "properties": {
+          "text": {
+            "type": "string",
+            "maxLength": 200000
+          },
+          "marks": {
+            "$ref": "#/components/schemas/TextMarks"
+          }
+        }
+      },
+      "NoteBlock": {
+        "oneOf": [
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "type",
+              "runs"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+              },
+              "type": {
+                "const": "paragraph"
+              },
+              "runs": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/TextRun"
+                }
+              }
+            }
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "type",
+              "runs"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+              },
+              "type": {
+                "const": "quote"
+              },
+              "runs": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/TextRun"
+                }
+              }
+            }
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "type",
+              "runs",
+              "level"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+              },
+              "type": {
+                "const": "heading"
+              },
+              "runs": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/TextRun"
+                }
+              },
+              "level": {
+                "enum": [
+                  1,
+                  2,
+                  3
+                ]
+              }
+            }
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "type",
+              "runs",
+              "style",
+              "indent"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+              },
+              "type": {
+                "const": "list_item"
+              },
+              "runs": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/components/schemas/TextRun"
+                }
+              },
+              "style": {
+                "enum": [
+                  "bullet",
+                  "ordered"
+                ]
+              },
+              "indent": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 6
+              }
+            }
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "type",
+              "attachment_id",
+              "alt"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+              },
+              "type": {
+                "const": "image"
+              },
+              "attachment_id": {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              },
+              "alt": {
+                "type": "string",
+                "maxLength": 1000
+              }
+            }
+          }
+        ]
+      },
+      "NoteContent": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "blocks"
+        ],
+        "properties": {
+          "blocks": {
+            "type": "array",
+            "maxItems": 1000,
+            "items": {
+              "$ref": "#/components/schemas/NoteBlock"
+            }
+          }
+        },
+        "description": "Block IDs are unique. Across the document: at most 10,000 runs, 200,000 UTF-16 text/alt units and 512 KiB serialized UTF-8 JSON. Structured data only; no HTML/script blocks. Every image requires complete server attachment metadata."
+      },
+      "RelationContent": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "source_id",
+          "target",
+          "relation"
+        ],
+        "properties": {
+          "source_id": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+          },
+          "relation": {
+            "const": "reference"
+          },
+          "target": {
+            "oneOf": [
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "kind",
+                  "id"
+                ],
+                "properties": {
+                  "kind": {
+                    "const": "record"
+                  },
+                  "id": {
+                    "type": "string",
+                    "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+                  }
+                }
+              },
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "kind",
+                  "id"
+                ],
+                "properties": {
+                  "kind": {
+                    "const": "attachment"
+                  },
+                  "id": {
+                    "type": "string",
+                    "pattern": "^[a-f0-9]{64}$"
+                  }
+                }
+              }
+            ]
+          }
+        },
+        "description": "Ordinary directed reference, not a tree edge. Source and record target must be live non-relation records; self links and duplicate active edges are rejected. Cycles are allowed. Attachment target must be complete. Endpoint deletion retains the relation; visibility is derived by clients, never inserted into its record snapshot."
+      },
+      "NotePayload": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "title",
+          "type",
+          "content_version",
+          "content"
+        ],
+        "properties": {
+          "title": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 500
+          },
+          "type": {
+            "const": "note"
+          },
+          "content_version": {
+            "const": 1
+          },
+          "content": {
+            "$ref": "#/components/schemas/NoteContent"
+          }
+        }
+      },
+      "RelationPayload": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "title",
+          "type",
+          "content_version",
+          "content"
+        ],
+        "properties": {
+          "title": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 500
+          },
+          "type": {
+            "const": "relation"
+          },
+          "content_version": {
+            "const": 1
+          },
+          "content": {
+            "$ref": "#/components/schemas/RelationContent"
+          }
+        }
+      },
+      "LifeNodeContent": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "parent_id",
+          "description",
+          "order",
+          "attention",
+          "knowledge"
+        ],
+        "properties": {
+          "parent_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "description": {
+            "type": "string",
+            "maxLength": 20000
+          },
+          "order": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 1000000
+          },
+          "attention": {
+            "anyOf": [
+              {
+                "type": "null"
+              },
+              {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 100
+              }
+            ]
+          },
+          "knowledge": {
+            "type": "array",
+            "maxItems": 1000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "title",
+                "completed"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+                },
+                "title": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 500
+                },
+                "completed": {
+                  "type": "boolean"
+                }
+              }
+            }
+          }
+        },
+        "description": "Single active root and single-parent acyclic tree. Root cannot be moved/deleted/archived. Parent must be an active life_node. Unique checklist IDs, maximum content 512KiB. Null attention means unset; 0 is an explicit user value. Tree constraints are checked against the final transaction state."
+      },
+      "AchievementContent": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "kind",
+          "description",
+          "date",
+          "achieved",
+          "photos"
+        ],
+        "properties": {
+          "kind": {
+            "enum": [
+              "record",
+              "goal"
+            ]
+          },
+          "description": {
+            "type": "string",
+            "maxLength": 20000
+          },
+          "date": {
+            "anyOf": [
+              {
+                "type": "null"
+              },
+              {
+                "type": "string",
+                "format": "date",
+                "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+              }
+            ]
+          },
+          "achieved": {
+            "type": "boolean"
+          },
+          "photos": {
+            "type": "array",
+            "maxItems": 20,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "attachment_id",
+                "alt"
+              ],
+              "properties": {
+                "attachment_id": {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{64}$"
+                },
+                "alt": {
+                  "type": "string",
+                  "maxLength": 1000
+                }
+              }
+            }
+          }
+        },
+        "description": "record requires achieved=true. Any achieved item requires a real calendar date; an unachieved goal requires date=null. Photo hashes must be unique and already uploaded. Unrelated event changes never automatically achieve a goal."
+      },
+      "LifeNodePayload": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "title",
+          "type",
+          "content_version",
+          "content"
+        ],
+        "properties": {
+          "title": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 500
+          },
+          "type": {
+            "const": "life_node"
+          },
+          "content_version": {
+            "const": 1
+          },
+          "content": {
+            "$ref": "#/components/schemas/LifeNodeContent"
+          }
+        }
+      },
+      "AchievementPayload": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "title",
+          "type",
+          "content_version",
+          "content"
+        ],
+        "properties": {
+          "title": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 500
+          },
+          "type": {
+            "const": "achievement"
+          },
+          "content_version": {
+            "const": 1
+          },
+          "content": {
+            "$ref": "#/components/schemas/AchievementContent"
+          }
+        }
+      },
+      "LifeBranchRequest": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "epoch",
+          "command_id",
+          "expected"
+        ],
+        "properties": {
+          "epoch": {
+            "type": "string",
+            "minLength": 1
+          },
+          "command_id": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+          },
+          "expected": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 10000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "version"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+                },
+                "version": {
+                  "type": "integer",
+                  "minimum": 1
+                }
+              }
+            }
+          }
+        }
+      },
+      "LifeBranchRestore": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "epoch",
+          "command_id",
+          "expected",
+          "archive_command_id"
+        ],
+        "properties": {
+          "epoch": {
+            "type": "string",
+            "minLength": 1
+          },
+          "command_id": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+          },
+          "expected": {
+            "type": "array",
+            "minItems": 1,
+            "maxItems": 10000,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "id",
+                "version"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+                },
+                "version": {
+                  "type": "integer",
+                  "minimum": 1
+                }
+              }
+            }
+          },
+          "archive_command_id": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+          }
+        }
+      },
+      "LifeBranchPreview": {
+        "type": "object",
+        "required": [
+          "epoch",
+          "root_id",
+          "action",
+          "archive_command_id",
+          "records"
+        ],
+        "properties": {
+          "epoch": {
+            "type": "string",
+            "minLength": 1
+          },
+          "root_id": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+          },
+          "action": {
+            "enum": [
+              "archive",
+              "restore"
+            ]
+          },
+          "archive_command_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "records": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Record"
+            }
+          }
+        }
+      },
+      "BillAccountContent": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "institution",
+          "kind",
+          "currency",
+          "owned",
+          "description"
+        ],
+        "properties": {
+          "institution": {
+            "enum": [
+              "wechat",
+              "alipay",
+              "boc",
+              "cmb",
+              "jxrcb",
+              "cash",
+              "other"
+            ]
+          },
+          "kind": {
+            "enum": [
+              "bank",
+              "wallet",
+              "cash",
+              "other"
+            ]
+          },
+          "currency": {
+            "enum": [
+              "CNY",
+              "USD",
+              "EUR",
+              "HKD",
+              "JPY"
+            ]
+          },
+          "owned": {
+            "type": "boolean"
+          },
+          "description": {
+            "type": "string",
+            "maxLength": 20000
+          }
+        }
+      },
+      "BillSource": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "import_id",
+          "row_id"
+        ],
+        "properties": {
+          "import_id": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+          },
+          "row_id": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+          }
+        }
+      },
+      "BillEntryContent": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "kind",
+          "date",
+          "amount_minor",
+          "currency",
+          "account_id",
+          "counter_account_id",
+          "related_entry_id",
+          "category",
+          "description",
+          "sources"
+        ],
+        "properties": {
+          "kind": {
+            "enum": [
+              "expense",
+              "income",
+              "refund",
+              "transfer",
+              "fee"
+            ]
+          },
+          "date": {
+            "type": "string",
+            "format": "date",
+            "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+          },
+          "amount_minor": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 9000000000000
+          },
+          "currency": {
+            "enum": [
+              "CNY",
+              "USD",
+              "EUR",
+              "HKD",
+              "JPY"
+            ]
+          },
+          "account_id": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+          },
+          "counter_account_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "related_entry_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "category": {
+            "type": "string",
+            "maxLength": 100
+          },
+          "description": {
+            "type": "string",
+            "maxLength": 20000
+          },
+          "sources": {
+            "type": "array",
+            "maxItems": 100,
+            "uniqueItems": true,
+            "items": {
+              "$ref": "#/components/schemas/BillSource"
+            }
+          }
+        },
+        "description": "Transfer requires distinct own active same-currency accounts and no related entry. Refund requires an active expense/fee in the same currency, with total refunds <= original amount; it counts in its actual month. Other kinds require null references. Initial source references are immutable and only created by confirmed imports."
+      },
+      "BillAccountPayload": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "title",
+          "type",
+          "content_version",
+          "content"
+        ],
+        "properties": {
+          "title": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 500
+          },
+          "type": {
+            "const": "bill_account"
+          },
+          "content_version": {
+            "const": 1
+          },
+          "content": {
+            "$ref": "#/components/schemas/BillAccountContent"
+          }
+        }
+      },
+      "BillEntryPayload": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "title",
+          "type",
+          "content_version",
+          "content"
+        ],
+        "properties": {
+          "title": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 500
+          },
+          "type": {
+            "const": "bill_entry"
+          },
+          "content_version": {
+            "const": 1
+          },
+          "content": {
+            "$ref": "#/components/schemas/BillEntryContent"
+          }
+        }
+      },
+      "BillRawRow": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "row_id",
+          "line",
+          "page",
+          "raw_text",
+          "occurred_on",
+          "amount_minor",
+          "currency",
+          "direction",
+          "transaction_id",
+          "kind_hint",
+          "counterparty",
+          "description",
+          "reference_id",
+          "payment_channel",
+          "issues"
+        ],
+        "properties": {
+          "row_id": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+          },
+          "line": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "page": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "minimum": 1
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "raw_text": {
+            "type": "string",
+            "maxLength": 20000
+          },
+          "occurred_on": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date",
+                "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "amount_minor": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 9000000000000
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "currency": {
+            "anyOf": [
+              {
+                "enum": [
+                  "CNY",
+                  "USD",
+                  "EUR",
+                  "HKD",
+                  "JPY"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "direction": {
+            "enum": [
+              "out",
+              "in",
+              "unknown"
+            ]
+          },
+          "transaction_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "kind_hint": {
+            "enum": [
+              "expense",
+              "income",
+              "refund",
+              "transfer",
+              "fee",
+              "unknown"
+            ]
+          },
+          "counterparty": {
+            "type": "string",
+            "maxLength": 500
+          },
+          "description": {
+            "type": "string",
+            "maxLength": 2000
+          },
+          "reference_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "payment_channel": {
+            "enum": [
+              null,
+              "wechat",
+              "alipay"
+            ]
+          },
+          "issues": {
+            "type": "array",
+            "maxItems": 100,
+            "items": {
+              "type": "string",
+              "maxLength": 200
+            }
+          }
+        }
+      },
+      "BillRowDecision": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "action",
+          "payload",
+          "entry_id",
+          "reason"
+        ],
+        "properties": {
+          "action": {
+            "enum": [
+              "create",
+              "link",
+              "exclude",
+              "pending"
+            ]
+          },
+          "payload": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/BillEntryPayload"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "entry_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "reason": {
+            "type": "string",
+            "maxLength": 2000
+          }
+        },
+        "description": "create: complete entry payload and null entry_id; link: null payload and known entry_id; exclude/pending: null payload and entry_id, nonempty reason. All decisions belong to the hash of the full immutable revision."
+      },
+      "BillTotals": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "currency",
+          "income_minor",
+          "expense_minor",
+          "fee_minor",
+          "refund_minor",
+          "net_expense_minor",
+          "transfer_minor",
+          "pending_minor"
+        ],
+        "properties": {
+          "currency": {
+            "enum": [
+              "CNY",
+              "USD",
+              "EUR",
+              "HKD",
+              "JPY"
+            ]
+          },
+          "income_minor": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9007199254740991
+          },
+          "expense_minor": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9007199254740991
+          },
+          "fee_minor": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9007199254740991
+          },
+          "refund_minor": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9007199254740991
+          },
+          "net_expense_minor": {
+            "type": "integer",
+            "minimum": -9007199254740991,
+            "maximum": 9007199254740991
+          },
+          "transfer_minor": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9007199254740991
+          },
+          "pending_minor": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9007199254740991
+          }
+        }
+      },
+      "BillCounts": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "create",
+          "link",
+          "exclude",
+          "pending"
+        ],
+        "properties": {
+          "create": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 50000
+          },
+          "link": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 50000
+          },
+          "exclude": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 50000
+          },
+          "pending": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 50000
+          }
+        }
+      },
+      "BillSummary": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "counts",
+          "currencies",
+          "unvalued_pending",
+          "ledger_revision"
+        ],
+        "properties": {
+          "counts": {
+            "$ref": "#/components/schemas/BillCounts"
+          },
+          "currencies": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/BillTotals"
+            }
+          },
+          "unvalued_pending": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "ledger_revision": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      },
+      "BillMeta": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "source",
+          "account_id",
+          "attachment_id",
+          "status",
+          "progress",
+          "error",
+          "row_count",
+          "revision",
+          "hash",
+          "summary",
+          "parser",
+          "created_at",
+          "updated_at",
+          "confirm_command_id"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+          },
+          "source": {
+            "enum": [
+              "wechat",
+              "alipay",
+              "boc",
+              "cmb",
+              "jxrcb"
+            ]
+          },
+          "account_id": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+          },
+          "attachment_id": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "status": {
+            "enum": [
+              "parsing",
+              "draft",
+              "confirmed",
+              "cancelled",
+              "failed"
+            ]
+          },
+          "progress": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 100
+          },
+          "error": {
+            "anyOf": [
+              {
+                "type": "string",
+                "maxLength": 200
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "row_count": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 50000
+          },
+          "revision": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "hash": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "summary": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/BillSummary"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "parser": {
+            "anyOf": [
+              {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "parser_version",
+                  "template_id",
+                  "template_verified",
+                  "warnings"
+                ],
+                "properties": {
+                  "parser_version": {
+                    "type": "string",
+                    "maxLength": 200
+                  },
+                  "template_id": {
+                    "type": "string",
+                    "maxLength": 200
+                  },
+                  "template_verified": {
+                    "const": false
+                  },
+                  "warnings": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "maxLength": 200
+                    }
+                  }
+                }
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "created_at": {
+            "type": "integer"
+          },
+          "updated_at": {
+            "type": "integer"
+          },
+          "confirm_command_id": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        }
+      },
+      "BillImportResponse": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "epoch",
+          "import"
+        ],
+        "properties": {
+          "epoch": {
+            "type": "string",
+            "minLength": 1
+          },
+          "import": {
+            "$ref": "#/components/schemas/BillMeta"
+          }
+        }
+      },
+      "BillImportRequest": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "epoch",
+          "request_id",
+          "attachment_id",
+          "source",
+          "account_id"
+        ],
+        "properties": {
+          "epoch": {
+            "type": "string",
+            "minLength": 1
+          },
+          "request_id": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+          },
+          "attachment_id": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "source": {
+            "enum": [
+              "wechat",
+              "alipay",
+              "boc",
+              "cmb",
+              "jxrcb"
+            ]
+          },
+          "account_id": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+          }
+        }
+      },
+      "BillCancelRequest": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "epoch",
+          "request_id"
+        ],
+        "properties": {
+          "epoch": {
+            "type": "string",
+            "minLength": 1
+          },
+          "request_id": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+          }
+        }
+      },
+      "BillReviewRequest": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "epoch",
+          "request_id",
+          "revision",
+          "hash"
+        ],
+        "properties": {
+          "epoch": {
+            "type": "string",
+            "minLength": 1
+          },
+          "request_id": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+          },
+          "revision": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "hash": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        }
+      },
+      "BillEditRequest": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "epoch",
+          "request_id",
+          "revision",
+          "hash",
+          "decision"
+        ],
+        "properties": {
+          "epoch": {
+            "type": "string",
+            "minLength": 1
+          },
+          "request_id": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+          },
+          "revision": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "hash": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "decision": {
+            "$ref": "#/components/schemas/BillRowDecision"
+          }
+        }
+      },
+      "BillConfirmRequest": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "epoch",
+          "command_id",
+          "revision",
+          "hash"
+        ],
+        "properties": {
+          "epoch": {
+            "type": "string",
+            "minLength": 1
+          },
+          "command_id": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+          },
+          "revision": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "hash": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          }
+        }
+      },
+      "BillUndoRequest": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "epoch",
+          "command_id",
+          "target_command_id"
+        ],
+        "properties": {
+          "epoch": {
+            "type": "string",
+            "minLength": 1
+          },
+          "command_id": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+          },
+          "target_command_id": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+          }
+        }
+      },
+      "BillBatch": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "import_id",
+          "revision",
+          "hash",
+          "record_count",
+          "counts"
+        ],
+        "properties": {
+          "import_id": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+          },
+          "revision": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "hash": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "record_count": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 50000
+          },
+          "counts": {
+            "$ref": "#/components/schemas/BillCounts"
+          }
+        }
+      },
+      "BillReceipt": {
+        "type": "object",
+        "required": [
+          "command_id",
+          "status",
+          "bill_batch"
+        ],
+        "properties": {
+          "command_id": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+          },
+          "status": {
+            "enum": [
+              "completed",
+              "undone"
+            ]
+          },
+          "bill_batch": {
+            "$ref": "#/components/schemas/BillBatch"
+          },
+          "undo_until": {
+            "type": "integer"
+          },
+          "target": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+          },
+          "repeated": {
+            "type": "boolean"
+          },
+          "undone": {
+            "type": "boolean"
+          }
+        },
+        "description": "Compact immutable receipt, no inline records. record_count counts created/tombstoned entities only; link changes independent evidence without changing record versions. Fetch all fixed result pages before accepting materialization."
+      },
+      "BillImportsPage": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "epoch",
+          "cursor",
+          "has_more",
+          "imports"
+        ],
+        "properties": {
+          "epoch": {
+            "type": "string",
+            "minLength": 1
+          },
+          "cursor": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "has_more": {
+            "type": "boolean"
+          },
+          "imports": {
+            "type": "array",
+            "maxItems": 200,
+            "items": {
+              "$ref": "#/components/schemas/BillMeta"
+            }
+          }
+        }
+      },
+      "BillRowsPage": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "epoch",
+          "import_id",
+          "revision",
+          "hash",
+          "cursor",
+          "has_more",
+          "rows"
+        ],
+        "properties": {
+          "epoch": {
+            "type": "string",
+            "minLength": 1
+          },
+          "import_id": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+          },
+          "revision": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "hash": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "cursor": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "has_more": {
+            "type": "boolean"
+          },
+          "rows": {
+            "type": "array",
+            "maxItems": 200,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "row",
+                "decision",
+                "issues",
+                "candidates"
+              ],
+              "properties": {
+                "row": {
+                  "$ref": "#/components/schemas/BillRawRow"
+                },
+                "decision": {
+                  "$ref": "#/components/schemas/BillRowDecision"
+                },
+                "issues": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "maxLength": 200
+                  }
+                },
+                "candidates": {
+                  "type": "array",
+                  "maxItems": 10,
+                  "items": {
+                    "type": "object",
+                    "description": "Informational current-ledger candidates only; never automatic fuzzy matching."
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "BillResultsPage": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "epoch",
+          "command_id",
+          "cursor",
+          "has_more",
+          "records"
+        ],
+        "properties": {
+          "epoch": {
+            "type": "string",
+            "minLength": 1
+          },
+          "command_id": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+          },
+          "cursor": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "has_more": {
+            "type": "boolean"
+          },
+          "records": {
+            "type": "array",
+            "maxItems": 200,
+            "items": {
+              "$ref": "#/components/schemas/Record"
+            }
+          }
+        }
+      },
+      "BillSourcesPage": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "epoch",
+          "entry_id",
+          "cursor",
+          "has_more",
+          "rows"
+        ],
+        "properties": {
+          "epoch": {
+            "type": "string",
+            "minLength": 1
+          },
+          "entry_id": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+          },
+          "cursor": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "has_more": {
+            "type": "boolean"
+          },
+          "rows": {
+            "type": "array",
+            "maxItems": 200,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "import_id",
+                "source",
+                "account_id",
+                "attachment_id",
+                "row"
+              ],
+              "properties": {
+                "import_id": {
+                  "type": "string",
+                  "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+                },
+                "source": {
+                  "enum": [
+                    "wechat",
+                    "alipay",
+                    "boc",
+                    "cmb",
+                    "jxrcb"
+                  ]
+                },
+                "account_id": {
+                  "type": "string",
+                  "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+                },
+                "attachment_id": {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{64}$"
+                },
+                "row": {
+                  "$ref": "#/components/schemas/BillRawRow"
+                }
+              }
+            }
+          }
+        }
+      },
+      "Capabilities": {
+        "type": "object",
+        "required": [
+          "protocol_version",
+          "min_protocol_version",
+          "record_types"
+        ],
+        "properties": {
+          "protocol_version": {
+            "const": 4
+          },
+          "min_protocol_version": {
+            "const": 4
+          },
+          "record_types": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "basic",
+              "event",
+              "note",
+              "relation",
+              "life_node",
+              "achievement",
+              "bill_account",
+              "bill_entry"
+            ],
+            "properties": {
+              "basic": {
+                "const": 1
+              },
+              "event": {
+                "const": 1
+              },
+              "note": {
+                "const": 1
+              },
+              "relation": {
+                "const": 1
+              },
+              "life_node": {
+                "const": 1
+              },
+              "achievement": {
+                "const": 1
+              },
+              "bill_account": {
+                "const": 1
+              },
+              "bill_entry": {
+                "const": 1
+              }
+            }
+          }
+        }
+      },
+      "ProposalView": {
+        "type": "object",
+        "required": [
+          "id",
+          "status",
+          "mutations",
+          "expires_at",
+          "result"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+          },
+          "status": {
+            "enum": [
+              "pending",
+              "expired",
+              "completed",
+              "cancelled",
+              "undone"
+            ]
+          },
+          "mutations": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Mutation"
+            }
+          },
+          "expires_at": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 253402271999999,
+            "description": "UTC Unix milliseconds; no inferred time"
+          },
+          "result": {
+            "anyOf": [
+              {
+                "type": "null"
+              },
+              {
+                "type": "object",
+                "properties": {
+                  "command_id": {
+                    "type": "string",
+                    "pattern": "^[a-zA-Z0-9_-]{1,100}$"
+                  },
+                  "status": {
+                    "type": "string"
+                  },
+                  "records": {
+                    "type": "array",
+                    "items": {
+                      "$ref": "#/components/schemas/Record"
+                    }
+                  },
+                  "undo_until": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 253402271999999,
+                    "description": "UTC Unix milliseconds; no inferred time"
+                  },
+                  "undone": {
+                    "type": "boolean"
+                  },
+                  "repeated": {
+                    "type": "boolean"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      },
+      "ProposalPage": {
+        "type": "object",
+        "required": [
+          "epoch",
+          "cursor",
+          "has_more",
+          "proposals"
+        ],
+        "properties": {
+          "epoch": {
+            "type": "string",
+            "minLength": 1
+          },
+          "cursor": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "has_more": {
+            "type": "boolean"
+          },
+          "proposals": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/ProposalView"
+            }
+          }
+        },
+        "description": "Ascending SQLite rowid list cursor, independent of change-log cursor. Proposal status updates retain rowid: start each full refresh at cursor 0. Ordinary encoded UTF-8 page including envelope is <=1 MiB. One complete proposal including mutations/result may use <=3 MiB; larger proposals return 413 PROPOSAL_RESPONSE_TOO_LARGE without truncating fields or skipping the cursor."
+      }
+    }
+  }
+}

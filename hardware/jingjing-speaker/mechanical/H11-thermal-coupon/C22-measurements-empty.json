@@ -1,0 +1,92 @@
+{
+  "coupon_id": "C22",
+  "authoritative_STL_SHA256": "01ffa782af4d3caf1f8a88e64f24a8bc1acd75a4e88db4d960dcd3a215ba7c13",
+  "records": [],
+  "blank_record": {
+    "sample_id": null,
+    "set_id": null,
+    "material_SKU_batch": null,
+    "machine_id": null,
+    "layer_height_mm": null,
+    "build_orientation_matrix": null,
+    "support_map_ref": null,
+    "wash_fluid_batch": null,
+    "wash_process_ref": null,
+    "drying_process_ref": null,
+    "postcure_process_ref": null,
+    "measurement_temperature_C": null,
+    "time_after_cure_h": null,
+    "instrument_id_resolution_uncertainty": null,
+    "stage_photos": {
+      "after_wash_dry": [],
+      "after_cure": [],
+      "after_support_removal": []
+    },
+    "edge_observations": [
+      {
+        "id": "C22-E01",
+        "measured_edge_position_mm": null,
+        "measured_local_profile_ref": null,
+        "edge_survival_or_loss": null,
+        "chip_size_mm": null,
+        "residual_support_or_resin": null,
+        "instrument_resolves_feature": null
+      },
+      {
+        "id": "C22-E02",
+        "measured_edge_position_mm": null,
+        "measured_local_profile_ref": null,
+        "edge_survival_or_loss": null,
+        "chip_size_mm": null,
+        "residual_support_or_resin": null,
+        "instrument_resolves_feature": null
+      },
+      {
+        "id": "C22-E03",
+        "measured_edge_position_mm": null,
+        "measured_local_profile_ref": null,
+        "edge_survival_or_loss": null,
+        "chip_size_mm": null,
+        "residual_support_or_resin": null,
+        "instrument_resolves_feature": null
+      },
+      {
+        "id": "C22-E04",
+        "measured_edge_position_mm": null,
+        "measured_local_profile_ref": null,
+        "edge_survival_or_loss": null,
+        "chip_size_mm": null,
+        "residual_support_or_resin": null,
+        "instrument_resolves_feature": null
+      }
+    ],
+    "channel_observations": [
+      {
+        "id": "C22-V12",
+        "entry_width_height_mm": null,
+        "outlet_clear": null,
+        "visible_residual_resin": null,
+        "dry_state_verified": null,
+        "inspection_method": null,
+        "inspection_blind_spots": null,
+        "flow_test_method_and_load": null,
+        "observed_result": null
+      },
+      {
+        "id": "C22-V15",
+        "entry_width_height_mm": null,
+        "outlet_clear": null,
+        "visible_residual_resin": null,
+        "dry_state_verified": null,
+        "inspection_method": null,
+        "inspection_blind_spots": null,
+        "flow_test_method_and_load": null,
+        "observed_result": null
+      }
+    ],
+    "fixture_damage": null,
+    "paint_state": "UNPAINTED",
+    "acceptance_limit_and_approver_ref": null,
+    "result": "NOT_MEASURED"
+  }
+}

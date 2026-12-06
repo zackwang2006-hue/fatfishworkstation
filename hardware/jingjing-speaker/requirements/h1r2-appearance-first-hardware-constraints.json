@@ -1,0 +1,266 @@
+{
+  "schema_version": "1.0",
+  "revision": "H1R2-appearance-first-hardware-boundaries-P0",
+  "date": "2026-12-05",
+  "status": "independent_engineering_constraints_only_no_new_shape_fit_release",
+  "authority": "User rejects current body proportions; appearance is a primary requirement within functional constraints. Engineering decisions remain with agents, not the user.",
+  "scope": "New read-only design input; no modification of current native PCB, frozen electrical JSON or previous enclosure.",
+  "precedence": "For R2 packaging decisions this document overrides any interpretation that historical board outline, mounting hole, global coordinates, 65.09mL volume or 200mm harness is mandatory. Historical files remain evidence of H1/H2A only.",
+  "candidate_overall_height_mm": [
+    240,
+    260
+  ],
+  "candidate_height_status": "appearance exploration range, not an approved shape or proof of fit",
+  "retained_functional_contract": [
+    "A 40mm 4ohm speaker housed in the character body with a usable acoustic outlet and independently sealed rear chamber",
+    "ESP32-S3 networked voice endpoint; online inference permitted",
+    "Two independent microphone channels, ES7210 ADC and ES8311 DAC functions, analog AEC reference, PAM8302A speaker drive",
+    "Preserve ADC/DAC/AEC timing coherence and continuously available sharedMCLK, or a separately verified equivalent synchronization scheme; board partition must not break capture/playback/reference synchronization",
+    "USB-C permanent5V supply; present circuit uses CC3A-only enable, input protection/eFuse, always-on CC detection, Buck3.3V and FB1 audio feed",
+    "Physical microphone mute cannot be overridden by firmware; default PA shutdown and reliable boot/recovery remain",
+    "Continuous signal return paths, local decoupling, safe power sequencing and serviceable interconnects",
+    "All added or changed board shapes, connector families or GPIO maps require a traceable electrical revision and net/ERC/DRC review; function may not be silently removed for shape"
+  ],
+  "hard_physical_constraints": [
+    {
+      "id": "R2-HW-SPK-01",
+      "object": "SPK1 C50387224 / XHXDZ40MM-4ohm3W-TFHM",
+      "constraint_type": "selected_part_maximum_entity",
+      "body_mm": {
+        "diameter_nominal": 40.0,
+        "diameter_max": 40.2,
+        "total_depth_nominal": 6.3,
+        "total_depth_max": 6.5
+      },
+      "required_space": "No printed material, PCB or clamp may intersect the complete maximum speaker cylinder. Add real assembly tolerance, rim support/gasket, terminals/wire bend, front diaphragm clearance and grille separately.",
+      "not_in_body_envelope": [
+        "terminal/wire service loop",
+        "front moving diaphragm sweep",
+        "gasket compression",
+        "clamp and screw access",
+        "rear chamber air"
+      ],
+      "unknown": [
+        "safe clamp land/rim section",
+        "diaphragm excursion",
+        "minimum acoustically suitable rear volume",
+        "complete T/S parameters"
+      ],
+      "source": {
+        "file": "sources/pdf/speaker-40mm-c50387224.pdf",
+        "pages_1_based": [
+          2,
+          6
+        ]
+      }
+    },
+    {
+      "id": "R2-HW-SPK-02",
+      "object": "speaker acoustic partition",
+      "constraint_type": "functional_geometry",
+      "required": [
+        "Front acoustic outlet is unblocked by clothing, apron, hair or tabletop",
+        "Front and rear sound fields have a sealed baffle boundary",
+        "Rear chamber is sealed from microphone cavity and electronics ventilation, including wire penetrations",
+        "Clamping loads act on verified rigid rim, never diaphragm or moving suspension",
+        "Speaker vibration is isolated from microphones and avoidable loose enclosure parts"
+      ],
+      "rear_chamber_min_net_ml": null,
+      "reason_minimum_unknown": "Selected speaker data does not supply sufficient T/S parameters or system measurements to establish a minimum volume with acceptable response. Geometric nonzero air is not acoustic validation.",
+      "old_65_09_ml": "Historical geometric estimate only, not a sound-quality result or minimum requirement; recompute net air after driver/internal structures for each new candidate",
+      "current_power_context": "4ohm/3W is the driver rating. Existing150k input resistors imply about0.71W at assumed1.8Vrms DAC differential fullscale before default firmware-3dB; output quality/THD not measured. Do not enlarge body to meet a fictitious3W output claim."
+    },
+    {
+      "id": "R2-HW-ELEC-01",
+      "object": "electronics compartment",
+      "constraint_type": "full_entity_and_service_envelope",
+      "minimum_board_area_mm2": null,
+      "minimum_compartment_dimensions_mm": null,
+      "required": [
+        "Fit complete footprints and all required passives with routable continuous ground and actual connector mates",
+        "Count PCB thickness, components on both sides, PTH protrusions, solder joints, board support, screw heads, wires, tool and removal access",
+        "Maintain local Buck switching loops and PA decoupling without routing them through sensitive microphone/AEC circuitry",
+        "Provide a qualified heat path and any needed ventilation outside the sealed rear acoustic chamber",
+        "Place recover/program/test interfaces where assembly and service can actually access them"
+      ],
+      "unverified": "21 key placements and139 staged instances do not establish a minimum board size or thermal performance. No enclosure minimum is derived by adding chip body areas.",
+      "thermal_release": "Recompute loss/temperature with new copper area and chamber partition; dense layout or a larger shell alone does not establish cooling. No new temperature guarantee."
+    },
+    {
+      "id": "R2-HW-RF-01",
+      "object": "current U1 ESP32-S3-WROOM-1-N16R8 with PCB antenna",
+      "constraint_type": "selected_part_entity_plus_manufacturer_design_rule",
+      "module_nominal_mm": [
+        18.0,
+        25.5,
+        3.1
+      ],
+      "module_max_mm": [
+        18.2,
+        25.7,
+        3.25
+      ],
+      "antenna_region_nominal_mm": [
+        18.0,
+        6.0
+      ],
+      "manufacturer_recommended_clearance_mm": 15,
+      "clearance_reference": "Around actual PCB antenna region, not around the complete module or the old global keepout box",
+      "required_design_actions": [
+        "Prefer antenna beyond baseboard edge; otherwise use manufacturer edge-cutout arrangement",
+        "Keep copper, other PCBs, speaker magnet, metal fasteners and harness away from antenna region; apply module land pattern and assembly keepout",
+        "Account for housing material/coating, local thickness and nearby dielectric loading",
+        "Validate installed RF throughput/range; a clearance box alone is not RF approval"
+      ],
+      "adjustable": [
+        "module orientation",
+        "board edge/cutout geometry",
+        "antenna location toward an available nonmetal head/hair/upper-body region"
+      ],
+      "external_antenna_option": "WROOM-1U plus qualified external antenna is a possible controlled electrical/RF change, not a drop-in validated solution or permission to remove antenna clearance",
+      "source": {
+        "file": "sources/pdf/esp32-s3-wroom-1-datasheet.pdf",
+        "pages_1_based": [
+          42,
+          45
+        ],
+        "url": "https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32s3/pcb-layout-design.html",
+        "access_date": "2026-12-05"
+      }
+    },
+    {
+      "id": "R2-HW-MIC-01",
+      "object": "dual ZTS6216 top-port microphones",
+      "constraint_type": "manufacturer_recommended_array_and_port_geometry",
+      "mic_body_nominal_mm": [
+        2.75,
+        1.85,
+        1.0
+      ],
+      "mic_body_max_mm": [
+        2.85,
+        1.95,
+        1.1
+      ],
+      "device_top_port_diameter_nominal_mm": 0.5,
+      "device_top_port_tolerance_mm": 0.05,
+      "recommended_microphone_spacing_mm": [
+        40,
+        65
+      ],
+      "spacing_measurement": "Measure actual microphone pickup locations, not merely the two exterior openings. Record both microphone/top-port and exterior-aperture coordinates; displaced ducts require phase/acoustic review.",
+      "old_spacing_mm": 44,
+      "old_spacing_status": "Within manufacturer guideline; adjustable within recommendation after geometry/algorithm consistency review. Not a requirement to retain60mm audio board.",
+      "layout": "Prefer two horizontally separated matched pickup centres near the product horizontal centre; identical short acoustic structures and consistent channel mapping",
+      "external_port_diameter_recommendation_mm": {
+        "greater_than": 1.0
+      },
+      "external_port_depth_over_diameter_recommendation": {
+        "less_than": 2.0
+      },
+      "required": [
+        "Top ports align to external sound paths using real package rotation and port offset",
+        "No shared air leakage path to speaker rear chamber or electronics vents",
+        "Matched sealed silicone/foam interfaces and dust mesh",
+        "Avoid hair/clothing/desktop blockage and vibration contact",
+        "Retain low-noise supply, short analog routing, matched channels and production footprint/stencil review"
+      ],
+      "adjustable": [
+        "shoulder/collar/head-area placement where visible apertures can be integrated cleanly",
+        "separate microphone islands or shaped audio PCB, subject to new interconnect review",
+        "port diameter and local wall thickness within verified acoustic behavior"
+      ],
+      "old_duct_status": "H2A9.5mm nominal duct with2.4mm bore is untested and does not meet the simple<2 depth/diameter recommendation if treated as one pickup duct. Do not inherit it; prefer much shorter direct exterior paths and verify resonances/amplitude/phase.",
+      "not_guaranteed": "Smaller spacing or arbitrary remote-microphone wiring is not automatically equivalent to the current two-channel AFE; requires engineering validation, not user approval of electronics",
+      "future_acoustic_validation_targets": {
+        "interchannel_sensitivity_difference_dB_less_than": 3,
+        "phase_difference_deg_within": 10,
+        "microphone_structure_resonance_Hz_above": 9000,
+        "status": "manufacturer guideline targets; test frequencies/fixtures to define; not demonstrated by geometry"
+      },
+      "source": {
+        "file": "sources/pdf/zts6216-datasheet.pdf",
+        "pages_1_based": [
+          6,
+          7
+        ],
+        "url": "https://docs.espressif.com/projects/esp-sr/en/latest/esp32s3/audio_front_end/Espressif_Microphone_Design_Guidelines.html",
+        "access_date": "2026-12-05"
+      }
+    },
+    {
+      "id": "R2-HW-IO-01",
+      "object": "USB, controls, service and harness",
+      "constraint_type": "functional_access_and_mechanical_load",
+      "required": [
+        "USB cable plug/overmold must insert and remove without shell collision; support connector insertion loads through structure",
+        "Physical mute remains accessible and electrically authoritative",
+        "Maintain boot/recovery/test access without destructive disassembly",
+        "Real mates, strain relief, wire bend radius and removal sweeps included",
+        "I2S/MCLK ground returns, source termination, I2C capacitance and power drop re-evaluated after harness change"
+      ],
+      "old_J1": "C49261571 is manufacturing-blocked and cannot be carried into a new release by waiving NPTH clearance",
+      "J1_candidate": "C5291559/H7.46mm remains a candidate with land-pattern/fabrication/structure gates; port pose may change with new board orientation",
+      "fixed_harness_length_mm": null,
+      "fixed_connector_family": null,
+      "connector_freedom": "C9144 IDC and20-core wide ribbon are provisional; smaller locking/FFC/board-to-board solutions may be selected with full current rating, pin/net mapping, return path and assembly review. Do not silently alter the frozen input.",
+      "old_200mm": "H2A first-sample routing estimate only; new pose defines new length. Existing<=50mm assumption was already superseded and remains historical evidence."
+    }
+  ],
+  "explicitly_adjustable_items": [
+    "65x55mm MainPower outline,1.6mm nominal thickness subject to manufacturing review, original four holes and all candidate placements",
+    "60x25mm AudioFrontEnd outline, hole pattern, component placement and board split",
+    "board orientation and division between narrow tall main board, shaped board or multiple boards",
+    "21key and139staged physical placements; no current routing to preserve at expense of appearance",
+    "global transforms and all old H2A world coordinates",
+    "speaker position/axis; fixed driver dimensions do not fix old front-facing lower-skirt placement",
+    "speaker40.8mm seat,52mm clamp OD,23mm bolt circle,2.4mm chamber wall and old fastener scheme; all provisional, not manufacturer physical minima",
+    "65.09mL rear volume estimate and old wedge shape; new volume must be measured and acoustically evaluated",
+    "200mm harness,25.4mm ribbon width and C9144/C2803444 connector family",
+    "old44mm exact mic spacing,6x6mm boots and9.5mm ducts; retain functional sealing/array consistency instead",
+    "USB opening position and orientation, rear service-lid outline, support beams and heat/vent paths",
+    "GPIO assignment only through reviewed electrical/firmware revision if a new board layout requires it; strap/PSRAM constraints remain"
+  ],
+  "geometry_screening_method": {
+    "new_character_measurements_status": "A_iteration1 actual triangle meshes received and sampled; see h1r2-A-hardware-space-screen.json. Exterior envelope only; no hollow solid or positive fit release.",
+    "required_inputs": [
+      "candidate model/revision/hash and real-world scale",
+      "local exterior and inner usable cross-sections at prospective speaker, electronics and mic sites",
+      "assumed shell wall/process tolerance and non-watertight/disconnected surfaces identified",
+      "actual speaker orientation, insertion path and rear-air partition",
+      "antenna clearance relative to all nearby parts and shell",
+      "all mates/wires/supports and service removal sweeps"
+    ],
+    "speaker_screening": "A bare max-cylinder intersection can reject a pose. Passing bare-cylinder screen only permits further clamp/gasket/chamber design, not full fit or acoustic acceptance.",
+    "outer_width_warning": "40.2mm is driver diameter, not a minimum exterior body width. A front-facing circle needs that clear span plus chosen walls, gasket/support and tolerance; a rotated driver trades lateral width for depth and changes acoustic direction.",
+    "yaw_cylinder_projection_formula": {
+      "width_mm": "40.2*abs(cos(theta))+6.5*abs(sin(theta))",
+      "depth_mm": "40.2*abs(sin(theta))+6.5*abs(cos(theta))",
+      "scope": "bare cylinder projected bounding box for yaw around vertical axis; excludes all mounts, chamber, grille and acoustic validation"
+    },
+    "electronics_screening": "No asserted minimum PCB size until all footprints, passives, returns, assembly clearance and routing feasibility are placed in the new usable volume. Compare alternative layouts without widening approved appearance by default.",
+    "decision_if_conflict": "Agents revise placement, board shape/split, connector and acoustic partition; expose a genuine unavoidable dimensional conflict with measured evidence. Do not ask user to solve PCB engineering or claim fit from visual inspection alone.",
+    "comparison_file": "requirements/h1r2-A-hardware-space-screen.json"
+  },
+  "can_progress_before_appearance_freeze": [
+    "Read-only new character proportion/cross-section measurement and hardware envelope comparisons",
+    "Speaker maximum-entity/gasket/clamp interface research; acoustic test plan and net rear-volume accounting method",
+    "Native library pin/footprint/stencil corrections as separate reviewed library candidates, without changing current boards",
+    "USB replacement/manufacturing review and alternative compact connector research",
+    "Electrical/netlist/ERC audits, power budget updates, firmware interface and hardware mute review independent of board pose",
+    "Propose alternative narrower/taller board partition envelopes with explicit unknown routing density and thermal margins"
+  ],
+  "must_wait_for_appearance_and_space_gate": [
+    "Final board outlines, mounting holes, structural rails and assembled component coordinates",
+    "Routing-dependent final placement, production routing and Gerber/SMT manufacturing package",
+    "Printable final shell split, speaker clamp, rear acoustic chamber geometry/volume, mic ports and service lids",
+    "Final harness construction drawing, length, bend radius and strain-relief locations",
+    "Final USB cutout/support and claimed RF/acoustic/thermal/assembly acceptance",
+    "Procurement or fabrication against unapproved new enclosure constraints"
+  ],
+  "user_role": "Evaluate character appearance/proportions. Agents own engineering choices, measurements, validation and necessary PCB redesign.",
+  "historical_failures_preserved": true,
+  "native_or_existing_enclosure_modified": false,
+  "fit_verified": false,
+  "fabrication_ready": false
+}

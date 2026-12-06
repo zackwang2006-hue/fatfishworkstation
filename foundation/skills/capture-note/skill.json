@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "id": "capture-note",
+  "version": "1.0.0",
+  "name": "灵感收纳",
+  "description": "把用户明确要求保存的文字或资料整理为随手记草案，保留原意、来源和用户指定的格式。",
+  "instructions": "仅在用户明确要求保存灵感或笔记时工作。通过run_skill_tool调用本包工具，先describe_record_type获取note完整结构。保留用户表达，不擅自编造经历、结论或知识；用户指定的颜色/加粗按已有格式保存。需要合并旧笔记时先query_records/read_record读取完整版本，保留未要求改动的内容。引用附件时先实际read_attachment读取支持的文本，图片只有引用时不臆测画面。使用propose_records生成完整待确认草案，展示来源和全文；等待用户确认，不把创建草案说成保存成功。不调用日程、账单导入、分支或未声明工具，查询真实执行状态用query_agent_proposals。",
+  "allowed_tools": ["describe_record_type", "query_records", "read_record", "read_attachment", "propose_records", "query_agent_proposals"]
+}

@@ -1,0 +1,433 @@
+{
+  "status": "LOCAL_GEOMETRY_CANDIDATE_NOT_SKIN_ATTACHED",
+  "board_mm": [
+    6,
+    8,
+    1
+  ],
+  "actual_parts": [
+    "MIC_front_cradle",
+    "MIC_rear_pressure_plate",
+    "MIC_M2_nut",
+    "MIC_M2x5_rear_screw",
+    "MIC_edge_pad_L",
+    "MIC_edge_pad_R"
+  ],
+  "parts": [
+    {
+      "name": "MIC_front_cradle",
+      "kind": "polymer",
+      "role": "physical",
+      "bounds_mm": [
+        [
+          -1.1000001000000317,
+          -5.600847203257691,
+          -4.300000100000003
+        ],
+        [
+          7.100000100000008,
+          9.2000001,
+          0.750000100000001
+        ]
+      ],
+      "volume_mm3": 139.82861551914397,
+      "com_mm": [
+        2.8482178300464867,
+        2.5183462078455574,
+        -1.6101251944526278
+      ],
+      "note": "Fuse exterior rail faces to actual closed torso; until fused this is a separate unattached candidate. Side-insert M2 nut before shell assembly. Minimum side wall .8mm, front edge lips .6mm; lips are anti-fall keepers, backplate/pads carry clamping load. SLA tough resin candidate, material/print not qualified."
+    },
+    {
+      "name": "MIC_rear_pressure_plate",
+      "kind": "polymer",
+      "role": "physical",
+      "bounds_mm": [
+        [
+          -0.6000001000000338,
+          -5.600477732644313,
+          -4.300477732644312
+        ],
+        [
+          6.600000100000019,
+          8.500000100000014,
+          -1.2499998999999995
+        ]
+      ],
+      "volume_mm3": 99.92802957057685,
+      "com_mm": [
+        2.9999999999999996,
+        2.7331730150751214,
+        -3.6007144483326856
+      ],
+      "note": "Rear underside -4.3; C0G max -3.05 leaves .25 to plate top -3.3. Edge supports end at -1.25. Upper tongue slides under cradle slot; lower single screw locks the tongue. Motion and retained tolerance require physical fit check."
+    },
+    {
+      "name": "MIC_M2_nut",
+      "kind": "steel",
+      "role": "physical",
+      "bounds_mm": [
+        [
+          0.690598823241496,
+          -5.200000100000002,
+          -1.1001977702299355
+        ],
+        [
+          5.309401176758504,
+          -1.1999998999999992,
+          0.5001977702299351
+        ]
+      ],
+      "volume_mm3": 17.14370209113796,
+      "com_mm": [
+        3.0,
+        -3.2,
+        -0.30000000000000016
+      ],
+      "note": "AF4x1.6 allocation, exact purchased nut/grade not frozen; no modelled thread."
+    },
+    {
+      "name": "MIC_M2x5_rear_screw",
+      "kind": "steel",
+      "role": "physical",
+      "bounds_mm": [
+        [
+          1.0996243265631236,
+          -5.100000100000001,
+          -6.300375673436876
+        ],
+        [
+          4.900375673436876,
+          -1.299999899999999,
+          0.7001977702299357
+        ]
+      ],
+      "volume_mm3": 36.05199363664928,
+      "com_mm": [
+        3.0,
+        -3.200000000000001,
+        -3.7490960628299628
+      ],
+      "note": "M2x5 screw shaft, allocated3.8x2 socket head; full1.6mm nominal nut engagement, tip+.7, no modelled threads. Driver inserted from negative local w after torso separation."
+    },
+    {
+      "name": "MIC_edge_pad_L",
+      "kind": "silicone",
+      "role": "physical",
+      "bounds_mm": [
+        [
+          -0.3000001000000005,
+          2.7999998999999995,
+          -1.2500001000000005
+        ],
+        [
+          0.35000010000000054,
+          7.7000001000000005,
+          -1.0999998999999996
+        ]
+      ],
+      "volume_mm3": 0.4777499999999998,
+      "com_mm": [
+        0.025000000000000015,
+        5.25,
+        -1.175
+      ],
+      "note": "Allocated compressed .15 edge pad ends at worst-case1.1mm PCB bottom; final pad thickness/preload depends on supplied board thickness."
+    },
+    {
+      "name": "MIC_edge_pad_R",
+      "kind": "silicone",
+      "role": "physical",
+      "bounds_mm": [
+        [
+          5.649999899999999,
+          2.7999998999999995,
+          -1.2500001000000005
+        ],
+        [
+          6.3000001,
+          7.7000001000000005,
+          -1.0999998999999996
+        ]
+      ],
+      "volume_mm3": 0.4777499999999999,
+      "com_mm": [
+        5.975,
+        5.25,
+        -1.175
+      ],
+      "note": "Allocated compressed .15 edge pad ends at worst-case1.1mm PCB bottom; final pad thickness/preload depends on supplied board thickness."
+    },
+    {
+      "name": "CHECK_PCB_6x8_max",
+      "kind": "FR4",
+      "role": "allocated_envelope",
+      "bounds_mm": [
+        [
+          -0.10000010000000187,
+          -0.10000010000000142,
+          -1.1000495175574845
+        ],
+        [
+          6.100000100000002,
+          8.1000001,
+          4.951755748440416e-05
+        ]
+      ],
+      "volume_mm3": 55.060062020262805,
+      "com_mm": [
+        2.9999999999999996,
+        4.043149777844473,
+        -0.5499999999999999
+      ],
+      "note": "Worst-case centred outline+0.2mm overall, thickness1.1mm. This check proxy is not fabrication geometry."
+    },
+    {
+      "name": "CHECK_MIC_body",
+      "kind": "proxy",
+      "role": "allocated_envelope",
+      "bounds_mm": [
+        [
+          2.0249998999999987,
+          4.324999899999999,
+          -1.0000000099301366e-07
+        ],
+        [
+          3.9750001000000013,
+          7.175000100000001,
+          1.250000100000001
+        ]
+      ],
+      "volume_mm3": 6.946875,
+      "com_mm": [
+        3.0000000000000004,
+        5.75,
+        0.625
+      ],
+      "note": ""
+    },
+    {
+      "name": "CHECK_C0G_body",
+      "kind": "proxy",
+      "role": "allocated_envelope",
+      "bounds_mm": [
+        [
+          1.299999899999999,
+          4.5999998999999985,
+          -3.0500001000000014
+        ],
+        [
+          4.700000100000001,
+          6.4000001000000015,
+          -1.0999998999999991
+        ]
+      ],
+      "volume_mm3": 11.934000000000003,
+      "com_mm": [
+        3.0,
+        5.499999999999999,
+        -2.075
+      ],
+      "note": ""
+    },
+    {
+      "name": "CHECK_solder_A_1",
+      "kind": "proxy",
+      "role": "allocated_envelope",
+      "bounds_mm": [
+        [
+          0.5448911813735356,
+          0.6999998999999996,
+          -0.00010881862646424531
+        ],
+        [
+          1.6451088186264642,
+          1.8000001000000003,
+          1.5001088186264642
+        ]
+      ],
+      "volume_mm3": 1.4254976665663688,
+      "com_mm": [
+        1.0949999999999998,
+        1.25,
+        0.7499999999999999
+      ],
+      "note": "1.5mm A-side solder/stripped-wire work envelope; manual process unqualified."
+    },
+    {
+      "name": "CHECK_solder_B_1",
+      "kind": "proxy",
+      "role": "allocated_envelope",
+      "bounds_mm": [
+        [
+          0.5448911813735356,
+          0.6999998999999996,
+          -2.6001088186264645
+        ],
+        [
+          1.6451088186264642,
+          1.8000001000000003,
+          -1.099891181373536
+        ]
+      ],
+      "volume_mm3": 1.4254976665663688,
+      "com_mm": [
+        1.095,
+        1.25,
+        -1.8499999999999999
+      ],
+      "note": "1.5mm B-side solder/stripped-wire work envelope; manual process unqualified."
+    },
+    {
+      "name": "CHECK_solder_A_2",
+      "kind": "proxy",
+      "role": "allocated_envelope",
+      "bounds_mm": [
+        [
+          1.8148911813735358,
+          0.6999998999999995,
+          -0.00010881862646434566
+        ],
+        [
+          2.9151088186264644,
+          1.8000001000000005,
+          1.5001088186264644
+        ]
+      ],
+      "volume_mm3": 1.4254976665663683,
+      "com_mm": [
+        2.365,
+        1.25,
+        0.75
+      ],
+      "note": "1.5mm A-side solder/stripped-wire work envelope; manual process unqualified."
+    },
+    {
+      "name": "CHECK_solder_B_2",
+      "kind": "proxy",
+      "role": "allocated_envelope",
+      "bounds_mm": [
+        [
+          1.8148911813735358,
+          0.6999998999999995,
+          -2.6001088186264645
+        ],
+        [
+          2.9151088186264644,
+          1.8000001000000005,
+          -1.0998911813735357
+        ]
+      ],
+      "volume_mm3": 1.4254976665663681,
+      "com_mm": [
+        2.3650000000000007,
+        1.2500000000000004,
+        -1.85
+      ],
+      "note": "1.5mm B-side solder/stripped-wire work envelope; manual process unqualified."
+    },
+    {
+      "name": "CHECK_solder_A_3",
+      "kind": "proxy",
+      "role": "allocated_envelope",
+      "bounds_mm": [
+        [
+          3.084891181373535,
+          0.6999998999999988,
+          -0.00010881862646504819
+        ],
+        [
+          4.185108818626465,
+          1.8000001000000012,
+          1.500108818626465
+        ]
+      ],
+      "volume_mm3": 1.4254976665663683,
+      "com_mm": [
+        3.6349999999999993,
+        1.25,
+        0.75
+      ],
+      "note": "1.5mm A-side solder/stripped-wire work envelope; manual process unqualified."
+    },
+    {
+      "name": "CHECK_solder_B_3",
+      "kind": "proxy",
+      "role": "allocated_envelope",
+      "bounds_mm": [
+        [
+          3.084891181373535,
+          0.6999998999999988,
+          -2.600108818626465
+        ],
+        [
+          4.185108818626465,
+          1.8000001000000012,
+          -1.099891181373535
+        ]
+      ],
+      "volume_mm3": 1.4254976665663681,
+      "com_mm": [
+        3.6350000000000007,
+        1.2500000000000004,
+        -1.85
+      ],
+      "note": "1.5mm B-side solder/stripped-wire work envelope; manual process unqualified."
+    },
+    {
+      "name": "CHECK_solder_A_4",
+      "kind": "proxy",
+      "role": "allocated_envelope",
+      "bounds_mm": [
+        [
+          4.354891181373535,
+          0.6999998999999989,
+          -0.00010881862646498658
+        ],
+        [
+          5.455108818626465,
+          1.8000001000000012,
+          1.500108818626465
+        ]
+      ],
+      "volume_mm3": 1.4254976665663681,
+      "com_mm": [
+        4.905000000000001,
+        1.2499999999999998,
+        0.7500000000000001
+      ],
+      "note": "1.5mm A-side solder/stripped-wire work envelope; manual process unqualified."
+    },
+    {
+      "name": "CHECK_solder_B_4",
+      "kind": "proxy",
+      "role": "allocated_envelope",
+      "bounds_mm": [
+        [
+          4.354891181373535,
+          0.6999998999999989,
+          -2.600108818626465
+        ],
+        [
+          5.455108818626465,
+          1.8000001000000012,
+          -1.099891181373535
+        ]
+      ],
+      "volume_mm3": 1.4254976665663681,
+      "com_mm": [
+        4.905000000000001,
+        1.25,
+        -1.85
+      ],
+      "note": "1.5mm B-side solder/stripped-wire work envelope; manual process unqualified."
+    }
+  ],
+  "unexpected_intersections": [],
+  "limits": [
+    "Shell attachment and final source-skin pose are separate gates.",
+    "Single screw and tongue need assembly-motion and printed retention testing.",
+    "Four B-face wire tails pass through0.9mm swept cradle grooves for0.7mm max wire; print/process/strain relief remain qualified separately.",
+    "Exact nut/screw specification, torque and polymer strength not qualified."
+  ]
+}

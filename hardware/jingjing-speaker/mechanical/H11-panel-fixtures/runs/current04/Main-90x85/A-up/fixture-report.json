@@ -1,0 +1,2565 @@
+{
+  "status": "GEOMETRY_CANDIDATE_NOT_PROCESS_QUALIFIED",
+  "panel": "Main-90x85",
+  "orientation": "A-up",
+  "source_bindings": [
+    {
+      "path": "verification/h10/manufacturing/panels/Main-90x85/review/panel-validation.json",
+      "sha256": "48bacc0ef17331079ec131d7ce49d02c39e50dcd91773a9979e168d806a51b0b",
+      "bytes": 18136
+    },
+    {
+      "path": "verification/h10/manufacturing/panels/Main-90x85/fabrication/Gerber_BoardOutlineLayer.GKO",
+      "sha256": "16fc879b07e51d5059ee5194d0fb41e8dae2d77141b60e8a44732e3d4336aa32",
+      "bytes": 1169
+    },
+    {
+      "path": "requirements/h1g-mechanical-interface.json",
+      "sha256": "b4b4cd369443c22ac06a8cc59d5e23fa81644263b57ce9c917cbbbe499e90f3d",
+      "bytes": 163028
+    }
+  ],
+  "panel_size_mm": [
+    90,
+    85,
+    1.6
+  ],
+  "population": {
+    "registered": 92,
+    "dnp": [
+      "MainPower:R19",
+      "MainPower:C13"
+    ],
+    "copper_only": [
+      "MainPower:TP1",
+      "MainPower:TP2",
+      "MainPower:TP3",
+      "MainPower:TP4"
+    ],
+    "physical": 86
+  },
+  "component_envelopes": [
+    {
+      "ref": "MainPower:U1",
+      "bbox_mm": [
+        35.4999563,
+        28.655047619999998,
+        0,
+        54.5000453,
+        54.79496262,
+        3.4
+      ],
+      "side_native": "A",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:J2",
+      "bbox_mm": [
+        37.449977000000004,
+        20.622,
+        0,
+        52.5499214,
+        27.8507319,
+        2.35
+      ],
+      "side_native": "A",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:J1",
+      "bbox_mm": [
+        27.470000759999998,
+        15.34000028,
+        -9.41,
+        37.17000076,
+        19.46000028,
+        -1.6
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:J3",
+      "bbox_mm": [
+        29.0500186,
+        18.900003400000003,
+        0,
+        34.9500068,
+        23.399994399999997,
+        8.65
+      ],
+      "side_native": "A",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:U5",
+      "bbox_mm": [
+        25.525037339999997,
+        23.585009499999998,
+        0,
+        30.47503734,
+        30.814992500000002,
+        1.8499999999999999
+      ],
+      "side_native": "A",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:U2",
+      "bbox_mm": [
+        60.14990192,
+        36.499923519999996,
+        0,
+        63.85009772,
+        39.499923519999996,
+        1.5999999999999999
+      ],
+      "side_native": "A",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:L1",
+      "bbox_mm": [
+        64.10998036000001,
+        36.85000026,
+        0,
+        68.71002196,
+        41.15000026,
+        2.25
+      ],
+      "side_native": "A",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:U6",
+      "bbox_mm": [
+        26.79474384,
+        29.80000342,
+        -2.75,
+        29.20500064,
+        32.19999862,
+        -1.6
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:U7",
+      "bbox_mm": [
+        43.1499029,
+        31.500075759999998,
+        -3.2,
+        46.850098700000004,
+        34.50007576,
+        -1.6
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:U4",
+      "bbox_mm": [
+        41.99743632,
+        21.99746124,
+        -2.1500000000000004,
+        44.00253772,
+        24.00253724,
+        -1.6
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:D1",
+      "bbox_mm": [
+        30.79497536,
+        21.814901279999997,
+        -3.2,
+        33.84497536,
+        25.185100279999997,
+        -1.6
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:D4",
+      "bbox_mm": [
+        22.82500056,
+        22.615577860000002,
+        -4.4,
+        26.775000560000002,
+        29.38442386,
+        -1.6
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:FB1",
+      "bbox_mm": [
+        55.27496102,
+        21.46751564,
+        0,
+        56.724961019999995,
+        24.53248284,
+        1.2
+      ],
+      "side_native": "A",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:SW4",
+      "bbox_mm": [
+        52.149996660000006,
+        15.349999879999999,
+        -9.65,
+        62.45000146,
+        19.84999988,
+        -1.6
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:SW1",
+      "bbox_mm": [
+        26.50000732,
+        42.92502535999999,
+        -3.3,
+        33.49999332,
+        48.07502536,
+        -1.6
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:SW2",
+      "bbox_mm": [
+        56.500005740000006,
+        41.425025819999995,
+        -3.3,
+        63.49999174,
+        46.57502581999999,
+        -1.6
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:SW3",
+      "bbox_mm": [
+        56.500005740000006,
+        22.42502572,
+        -3.3,
+        63.49999174,
+        27.57502572,
+        -1.6
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:Q1",
+      "bbox_mm": [
+        38.50000364,
+        21.49999924,
+        -2.9,
+        41.499997640000004,
+        24.49999924,
+        -1.6
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:Q2",
+      "bbox_mm": [
+        44.5000018,
+        21.49999924,
+        -2.9,
+        47.4999958,
+        24.49999924,
+        -1.6
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:C9",
+      "bbox_mm": [
+        60.294999419999996,
+        40.049999299999996,
+        0,
+        63.70500022,
+        41.4499993,
+        1.5499999999999998
+      ],
+      "side_native": "A",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:C11",
+      "bbox_mm": [
+        67.30000052,
+        41.49499908,
+        0,
+        68.70000052,
+        44.904999880000005,
+        1.5499999999999998
+      ],
+      "side_native": "A",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:C12",
+      "bbox_mm": [
+        64.50000104,
+        41.49499908,
+        0,
+        65.90000104,
+        44.904999880000005,
+        1.5499999999999998
+      ],
+      "side_native": "A",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:C14",
+      "bbox_mm": [
+        53.300000579999995,
+        21.294998839999998,
+        0,
+        54.70000058,
+        24.704999639999997,
+        1.5499999999999998
+      ],
+      "side_native": "A",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:C17",
+      "bbox_mm": [
+        31.294999,
+        44.30000096,
+        0,
+        34.704999799999996,
+        45.70000096,
+        1.5499999999999998
+      ],
+      "side_native": "A",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:C24",
+      "bbox_mm": [
+        30.5949996,
+        24.68,
+        0,
+        34.0050004,
+        26.08,
+        1.5499999999999998
+      ],
+      "side_native": "A",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:LED1",
+      "bbox_mm": [
+        41.44971072,
+        19.80022916,
+        -2.7,
+        44.55028872,
+        21.19976916,
+        -1.6
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:D2",
+      "bbox_mm": [
+        34.39502582,
+        26.32484646,
+        -2.85,
+        37.60497622,
+        27.674846459999998,
+        -1.6
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:D3",
+      "bbox_mm": [
+        34.39502582,
+        24.32484792,
+        -2.85,
+        37.60497622,
+        25.674847919999998,
+        -1.6
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:R3",
+      "bbox_mm": [
+        25.5500007,
+        29.84339932,
+        -2.3000000000000003,
+        26.4500007,
+        32.156602719999995,
+        -1.6
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:R4",
+      "bbox_mm": [
+        29.550000320000002,
+        29.84339932,
+        -2.3000000000000003,
+        30.45000032,
+        32.156602719999995,
+        -1.6
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:R5",
+      "bbox_mm": [
+        23.54999962,
+        31.84339786,
+        -2.3000000000000003,
+        24.44999962,
+        34.15660126,
+        -1.6
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:R6",
+      "bbox_mm": [
+        31.549998860000002,
+        31.84339786,
+        -2.3000000000000003,
+        32.44999886,
+        34.15660126,
+        -1.6
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:R7",
+      "bbox_mm": [
+        27.343399079999998,
+        28.54999994,
+        -2.3000000000000003,
+        29.656602479999997,
+        29.449999939999998,
+        -1.6
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:R8",
+      "bbox_mm": [
+        22.84339792,
+        30.55000102,
+        -2.3000000000000003,
+        25.15660132,
+        31.45000102,
+        -1.6
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:R9",
+      "bbox_mm": [
+        41.843398019999995,
+        24.550000320000002,
+        -2.3000000000000003,
+        44.15660142,
+        25.45000032,
+        -1.6
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:R10",
+      "bbox_mm": [
+        41.843398019999995,
+        26.04999986,
+        -2.3000000000000003,
+        44.15660142,
+        26.94999986,
+        -1.6
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:R11",
+      "bbox_mm": [
+        40.550001179999995,
+        24.84339916,
+        -2.3000000000000003,
+        41.45000118,
+        27.15660256,
+        -1.6
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:R12",
+      "bbox_mm": [
+        44.5500008,
+        24.84339916,
+        -2.3000000000000003,
+        45.4500008,
+        27.15660256,
+        -1.6
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:R13",
+      "bbox_mm": [
+        38.84339894,
+        20.04999916,
+        -2.3000000000000003,
+        41.15660234,
+        20.949999159999997,
+        -1.6
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:R14",
+      "bbox_mm": [
+        45.049999799999995,
+        18.84339846,
+        -2.3000000000000003,
+        45.9499998,
+        21.15660186,
+        -1.6
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:R15",
+      "bbox_mm": [
+        41.843398019999995,
+        18.54999962,
+        -2.3000000000000003,
+        44.15660142,
+        19.44999962,
+        -1.6
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:R16",
+      "bbox_mm": [
+        54.843397419999995,
+        34.55000064,
+        0,
+        57.15660082,
+        35.45000064,
+        0.7000000000000001
+      ],
+      "side_native": "A",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:R17",
+      "bbox_mm": [
+        57.49339719999999,
+        34.55000064,
+        0,
+        59.806600599999996,
+        35.45000064,
+        0.7000000000000001
+      ],
+      "side_native": "A",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:R18",
+      "bbox_mm": [
+        57.49339719999999,
+        36.05000018,
+        0,
+        59.806600599999996,
+        36.95000018,
+        0.7000000000000001
+      ],
+      "side_native": "A",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:R21",
+      "bbox_mm": [
+        43.8433991,
+        38.550000260000004,
+        -2.3000000000000003,
+        46.1566025,
+        39.450000259999996,
+        -1.6
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:R22",
+      "bbox_mm": [
+        43.8433991,
+        37.05000072,
+        -2.3000000000000003,
+        46.1566025,
+        37.95000072,
+        -1.6
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:R23",
+      "bbox_mm": [
+        43.8433991,
+        40.049999799999995,
+        -2.3000000000000003,
+        46.1566025,
+        40.9499998,
+        -1.6
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:R24",
+      "bbox_mm": [
+        42.54999972,
+        37.84339856,
+        -2.3000000000000003,
+        43.449999719999994,
+        40.15660196,
+        -1.6
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:R25",
+      "bbox_mm": [
+        46.54999934,
+        37.84339856,
+        -2.3000000000000003,
+        47.44999934,
+        40.15660196,
+        -1.6
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:R32",
+      "bbox_mm": [
+        56.8433985,
+        20.5500007,
+        -2.3000000000000003,
+        59.156601900000005,
+        21.450000699999997,
+        -1.6
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:R33",
+      "bbox_mm": [
+        59.843397579999994,
+        20.5500007,
+        -2.3000000000000003,
+        62.15660098,
+        21.450000699999997,
+        -1.6
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:R34",
+      "bbox_mm": [
+        24.05000116,
+        25.843397160000002,
+        0,
+        24.95000116,
+        28.15660056,
+        0.7000000000000001
+      ],
+      "side_native": "A",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:R35",
+      "bbox_mm": [
+        31.04999986,
+        27.343399239999997,
+        0,
+        31.94999986,
+        29.656602639999996,
+        0.7000000000000001
+      ],
+      "side_native": "A",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:R36",
+      "bbox_mm": [
+        27.84339808,
+        31.549999019999998,
+        0,
+        30.15660148,
+        32.44999901999999,
+        0.7000000000000001
+      ],
+      "side_native": "A",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:R37",
+      "bbox_mm": [
+        30.843397160000002,
+        30.55000102,
+        0,
+        33.15660056,
+        31.45000102,
+        0.7000000000000001
+      ],
+      "side_native": "A",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:R38",
+      "bbox_mm": [
+        22.84339792,
+        24.550000320000002,
+        0,
+        25.15660132,
+        25.45000032,
+        0.7000000000000001
+      ],
+      "side_native": "A",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:R39",
+      "bbox_mm": [
+        22.84339792,
+        28.54999994,
+        0,
+        25.15660132,
+        29.449999939999998,
+        0.7000000000000001
+      ],
+      "side_native": "A",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:R42",
+      "bbox_mm": [
+        39.0499991,
+        24.84339916,
+        -2.3000000000000003,
+        39.9499991,
+        27.15660256,
+        -1.6
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:R43",
+      "bbox_mm": [
+        46.05000034,
+        24.84339916,
+        -2.3000000000000003,
+        46.95000034,
+        27.15660256,
+        -1.6
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:R44",
+      "bbox_mm": [
+        38.84339894,
+        18.54999962,
+        -2.3000000000000003,
+        41.15660234,
+        19.44999962,
+        -1.6
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:R1",
+      "bbox_mm": [
+        33.54339938,
+        31.499999120000002,
+        -2.3000000000000003,
+        35.856602779999996,
+        32.399999120000004,
+        -1.6
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:R2",
+      "bbox_mm": [
+        33.54339938,
+        30.229999120000002,
+        -2.3000000000000003,
+        35.856602779999996,
+        31.12999912,
+        -1.6
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:R26",
+      "bbox_mm": [
+        35.80000052,
+        36.843398019999995,
+        -2.3000000000000003,
+        36.700000519999996,
+        39.15660142,
+        -1.6
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:R27",
+      "bbox_mm": [
+        42.64599902,
+        28.84339878,
+        -2.3000000000000003,
+        43.54599902,
+        31.15660218,
+        -1.6
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:R28",
+      "bbox_mm": [
+        43.91599902,
+        28.84339878,
+        -2.3000000000000003,
+        44.81599901999999,
+        31.15660218,
+        -1.6
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:R29",
+      "bbox_mm": [
+        40.10599902,
+        29.24339798,
+        -2.3000000000000003,
+        41.00599902,
+        31.55660138,
+        -1.6
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:R30",
+      "bbox_mm": [
+        46.399999640000004,
+        28.743398980000002,
+        -2.3000000000000003,
+        47.29999964,
+        31.05660238,
+        -1.6
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:R31",
+      "bbox_mm": [
+        35.80000052,
+        33.043397999999996,
+        -2.3000000000000003,
+        36.700000519999996,
+        35.3566014,
+        -1.6
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:R40",
+      "bbox_mm": [
+        43.8433991,
+        35.049999639999996,
+        -2.3000000000000003,
+        46.1566025,
+        35.94999964,
+        -1.6
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:R41",
+      "bbox_mm": [
+        42.54999972,
+        34.84339948,
+        -2.3000000000000003,
+        43.449999719999994,
+        37.156602879999994,
+        -1.6
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:C1",
+      "bbox_mm": [
+        31.04999986,
+        27.1999756,
+        -2.6500000000000004,
+        31.94999986,
+        29.400022,
+        -1.6
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:C2",
+      "bbox_mm": [
+        22.39997742,
+        34.55000064,
+        -2.6500000000000004,
+        24.60002382,
+        35.45000064,
+        -1.6
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:C3",
+      "bbox_mm": [
+        31.399977200000002,
+        34.55000064,
+        -2.6500000000000004,
+        33.6000236,
+        35.45000064,
+        -1.6
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:C4",
+      "bbox_mm": [
+        48.89997776,
+        33.0500011,
+        -2.6500000000000004,
+        51.10002416,
+        33.950001099999994,
+        -1.6
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:C5",
+      "bbox_mm": [
+        41.54999918,
+        31.89997636,
+        -2.6500000000000004,
+        42.44999918,
+        34.10002276,
+        -1.6
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:C6",
+      "bbox_mm": [
+        47.54999988,
+        30.899975819999998,
+        -2.6500000000000004,
+        48.44999988,
+        33.10002222,
+        -1.6
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:C7",
+      "bbox_mm": [
+        41.899976519999996,
+        27.5499994,
+        -2.6500000000000004,
+        44.10002292,
+        28.4499994,
+        -1.6
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:C8",
+      "bbox_mm": [
+        46.54999934,
+        18.89997696,
+        -2.6500000000000004,
+        47.44999934,
+        21.10002336,
+        -1.6
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:C10",
+      "bbox_mm": [
+        57.59997560000001,
+        38.50000036,
+        0,
+        59.800022,
+        39.40000036000001,
+        1.05
+      ],
+      "side_native": "A",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:C15",
+      "bbox_mm": [
+        58.89997554,
+        21.55000124,
+        0,
+        61.100021940000005,
+        22.45000124,
+        1.05
+      ],
+      "side_native": "A",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:C18",
+      "bbox_mm": [
+        31.8999762,
+        43.049998880000004,
+        0,
+        34.1000226,
+        43.949998879999995,
+        1.05
+      ],
+      "side_native": "A",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:C19",
+      "bbox_mm": [
+        43.8999776,
+        41.54999934,
+        -2.6500000000000004,
+        46.100024,
+        42.44999934,
+        -1.6
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:C20",
+      "bbox_mm": [
+        41.05000018,
+        37.89997706,
+        -2.6500000000000004,
+        41.950000179999996,
+        40.10002346,
+        -1.6
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:C21",
+      "bbox_mm": [
+        24.8999775,
+        31.549999019999998,
+        0,
+        27.1000239,
+        32.44999901999999,
+        1.05
+      ],
+      "side_native": "A",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:C22",
+      "bbox_mm": [
+        31.549998860000002,
+        31.89997636,
+        0,
+        32.44999886,
+        34.10002276,
+        1.05
+      ],
+      "side_native": "A",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MainPower:C23",
+      "bbox_mm": [
+        26.299976800000003,
+        22.05,
+        0,
+        28.5000232,
+        22.95,
+        1.05
+      ],
+      "side_native": "A",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    }
+  ],
+  "contacts": [
+    {
+      "board": "panel_frame",
+      "patch_panel_xy_mm": [
+        16.0,
+        1.5,
+        20.0,
+        5
+      ],
+      "upper_plane_z_mm": 0,
+      "lower_plane_z_mm": -1.6,
+      "area_mm2": 14,
+      "paired_support": true
+    },
+    {
+      "board": "panel_frame",
+      "patch_panel_xy_mm": [
+        70.0,
+        1.5,
+        74.0,
+        5
+      ],
+      "upper_plane_z_mm": 0,
+      "lower_plane_z_mm": -1.6,
+      "area_mm2": 14,
+      "paired_support": true
+    },
+    {
+      "board": "MainPower",
+      "patch_panel_xy_mm": [
+        21.35,
+        23.5,
+        22.35,
+        26.5
+      ],
+      "upper_plane_z_mm": 0,
+      "lower_plane_z_mm": -1.6,
+      "area_mm2": 3.0,
+      "paired_support": true
+    },
+    {
+      "board": "MainPower",
+      "patch_panel_xy_mm": [
+        21.35,
+        29.5,
+        22.35,
+        32.5
+      ],
+      "upper_plane_z_mm": 0,
+      "lower_plane_z_mm": -1.6,
+      "area_mm2": 3.0,
+      "paired_support": true
+    },
+    {
+      "board": "MainPower",
+      "patch_panel_xy_mm": [
+        67.65,
+        23.5,
+        68.65,
+        26.5
+      ],
+      "upper_plane_z_mm": 0,
+      "lower_plane_z_mm": -1.6,
+      "area_mm2": 3.0,
+      "paired_support": true
+    },
+    {
+      "board": "MainPower",
+      "patch_panel_xy_mm": [
+        67.65,
+        29.5,
+        68.65,
+        32.5
+      ],
+      "upper_plane_z_mm": 0,
+      "lower_plane_z_mm": -1.6,
+      "area_mm2": 3.0,
+      "paired_support": true
+    }
+  ],
+  "keepouts": [
+    {
+      "name": "antenna_no_added_fixture",
+      "bbox_mm": [
+        21,
+        34,
+        -15,
+        69,
+        70,
+        15
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "MainPower:U1",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "MainPower:J2",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "MainPower:J3",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "MainPower:U5",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "MainPower:FB1",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "MainPower:C14",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "MainPower:C24",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "MainPower:R34",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "MainPower:R35",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "MainPower:R36",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "MainPower:R37",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "MainPower:R38",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "MainPower:R39",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "MainPower:C15",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "MainPower:C21",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "MainPower:C22",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "MainPower:C23",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:U1",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:J2",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:J1",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:J3",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:U5",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:U2",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:L1",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:U6",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:U7",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:U4",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:D1",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:D4",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:FB1",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:SW4",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:SW1",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:SW2",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:SW3",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:Q1",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:Q2",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:C9",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:C11",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:C12",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:C14",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:C17",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:C24",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:LED1",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:D2",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:D3",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:R3",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:R4",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:R5",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:R6",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:R7",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:R8",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:R9",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:R10",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:R11",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:R12",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:R13",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:R14",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:R15",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:R16",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:R17",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:R18",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:R21",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:R22",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:R23",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:R24",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:R25",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:R32",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:R33",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:R34",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:R35",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:R36",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:R37",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:R38",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:R39",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:R42",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:R43",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:R44",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:R1",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:R2",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:R26",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:R27",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:R28",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:R29",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:R30",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:R31",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:R40",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:R41",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:C1",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:C2",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:C3",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:C4",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:C5",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:C6",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:C7",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:C8",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:C10",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:C15",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:C18",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:C19",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:C20",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:C21",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:C22",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MainPower:C23",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_keepout",
+      "fixture": "monolithic_lower_nest",
+      "keepout": "antenna_no_added_fixture",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "tool_fixture",
+      "tool": "tab0_cutting_bit",
+      "fixture": "removable_upper_comb",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "tool_fixture",
+      "tool": "tab0_cutting_bit",
+      "fixture": "monolithic_lower_nest",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "tool_fixture",
+      "tool": "tab0_shaft",
+      "fixture": "removable_upper_comb",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "tool_fixture",
+      "tool": "tab0_shaft",
+      "fixture": "monolithic_lower_nest",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "tool_fixture",
+      "tool": "tab1_cutting_bit",
+      "fixture": "removable_upper_comb",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "tool_fixture",
+      "tool": "tab1_cutting_bit",
+      "fixture": "monolithic_lower_nest",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "tool_fixture",
+      "tool": "tab1_shaft",
+      "fixture": "removable_upper_comb",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "tool_fixture",
+      "tool": "tab1_shaft",
+      "fixture": "monolithic_lower_nest",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "tool_fixture",
+      "tool": "tab2_cutting_bit",
+      "fixture": "removable_upper_comb",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "tool_fixture",
+      "tool": "tab2_cutting_bit",
+      "fixture": "monolithic_lower_nest",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "tool_fixture",
+      "tool": "tab2_shaft",
+      "fixture": "removable_upper_comb",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "tool_fixture",
+      "tool": "tab2_shaft",
+      "fixture": "monolithic_lower_nest",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "tool_fixture",
+      "tool": "tab3_cutting_bit",
+      "fixture": "removable_upper_comb",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "tool_fixture",
+      "tool": "tab3_cutting_bit",
+      "fixture": "monolithic_lower_nest",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "tool_fixture",
+      "tool": "tab3_shaft",
+      "fixture": "removable_upper_comb",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "tool_fixture",
+      "tool": "tab3_shaft",
+      "fixture": "monolithic_lower_nest",
+      "overlap_mm3": 0.0,
+      "pass": true
+    }
+  ],
+  "contact_checks": [
+    {
+      "board": "panel_frame",
+      "patch": [
+        16.0,
+        1.5,
+        20.0,
+        5
+      ],
+      "outside_laminate_mm2": 0.0,
+      "pass": true
+    },
+    {
+      "board": "panel_frame",
+      "patch": [
+        70.0,
+        1.5,
+        74.0,
+        5
+      ],
+      "outside_laminate_mm2": 0.0,
+      "pass": true
+    },
+    {
+      "board": "MainPower",
+      "patch": [
+        21.35,
+        23.5,
+        22.35,
+        26.5
+      ],
+      "outside_laminate_mm2": 0.0,
+      "pass": true
+    },
+    {
+      "board": "MainPower",
+      "patch": [
+        21.35,
+        29.5,
+        22.35,
+        32.5
+      ],
+      "outside_laminate_mm2": 0.0,
+      "pass": true
+    },
+    {
+      "board": "MainPower",
+      "patch": [
+        67.65,
+        23.5,
+        68.65,
+        26.5
+      ],
+      "outside_laminate_mm2": 0.0,
+      "pass": true
+    },
+    {
+      "board": "MainPower",
+      "patch": [
+        67.65,
+        29.5,
+        68.65,
+        32.5
+      ],
+      "outside_laminate_mm2": 0.0,
+      "pass": true
+    }
+  ],
+  "failures": [],
+  "geometry_checks_pass": true,
+  "exports": [
+    {
+      "step": {
+        "path": "mechanical/H11-panel-fixtures/runs/current04/Main-90x85/A-up/locating_pin_0.step",
+        "sha256": "70ad705745fed8728693e7bda115813b942ba1082a43e0572456b42b4cb6b616",
+        "bytes": 5736
+      },
+      "stl": {
+        "path": "mechanical/H11-panel-fixtures/runs/current04/Main-90x85/A-up/locating_pin_0.stl",
+        "sha256": "07c920b601a0301923b4c9ca99fc4148d9e507821fe758428c5309536c755010",
+        "bytes": 25084
+      },
+      "valid_STEP": true,
+      "solid_count": 1,
+      "volume_mm3": 6.72006303556942,
+      "bounds_mm": [
+        9.075,
+        2.925,
+        -2.1,
+        10.925,
+        4.775,
+        0.4
+      ],
+      "STL_is_volume": true,
+      "name": "locating_pin_0",
+      "role": "locator",
+      "note": "Nominal 1.85 mm round / 1.4 x 1.85 relieved pin in H10 2 mm tooling hole. Actual fits require metrology."
+    },
+    {
+      "step": {
+        "path": "mechanical/H11-panel-fixtures/runs/current04/Main-90x85/A-up/locating_pin_1.step",
+        "sha256": "e5187805417e027f0b0763fe5851ee1681c1c11bff2cbc4a38ab5639d1bfee83",
+        "bytes": 17888
+      },
+      "stl": {
+        "path": "mechanical/H11-panel-fixtures/runs/current04/Main-90x85/A-up/locating_pin_1.stl",
+        "sha256": "227b15ab47f9cea1c8f92da0ad77367f56f3555a9f6da128ff024107355aa3f5",
+        "bytes": 14284
+      },
+      "valid_STEP": true,
+      "solid_count": 1,
+      "volume_mm3": 5.788417239171604,
+      "bounds_mm": [
+        79.2999999999998,
+        2.925,
+        -2.1,
+        80.7000000000002,
+        4.775,
+        0.4
+      ],
+      "STL_is_volume": true,
+      "name": "locating_pin_1",
+      "role": "locator",
+      "note": "Nominal 1.85 mm round / 1.4 x 1.85 relieved pin in H10 2 mm tooling hole. Actual fits require metrology."
+    },
+    {
+      "step": {
+        "path": "mechanical/H11-panel-fixtures/runs/current04/Main-90x85/A-up/measured_thickness_shim_18.0.step",
+        "sha256": "54047a8e8845594c4caa38ce5e212ad4642a50b2de6e13d4bf562be59b173041",
+        "bytes": 20176
+      },
+      "stl": {
+        "path": "mechanical/H11-panel-fixtures/runs/current04/Main-90x85/A-up/measured_thickness_shim_18.0.stl",
+        "sha256": "6f68d6916804322c41486ee6ef7710620137cb381d80f3366abc37e2b1564627",
+        "bytes": 26084
+      },
+      "valid_STEP": true,
+      "solid_count": 1,
+      "volume_mm3": 13.46039861556259,
+      "bounds_mm": [
+        15.0,
+        -8.0,
+        2.5,
+        21.0,
+        -2.0,
+        3.0
+      ],
+      "STL_is_volume": true,
+      "name": "measured_thickness_shim_18.0",
+      "role": "setup_shim",
+      "note": "Nominal0.5mm. Select 0.5+(actual PCB thickness-nominal thickness), plus measured contact-height correction. Force/warpage must not be corrected by extra torque."
+    },
+    {
+      "step": {
+        "path": "mechanical/H11-panel-fixtures/runs/current04/Main-90x85/A-up/comb_M3_reference_18.0.step",
+        "sha256": "fc3124e54ef5bc01d2a6d540f26d3cbed611b0d8c83bb889d86b536b383ade56",
+        "bytes": 9478
+      },
+      "stl": {
+        "path": "mechanical/H11-panel-fixtures/runs/current04/Main-90x85/A-up/comb_M3_reference_18.0.stl",
+        "sha256": "251a7f7d3ed1d207b55d1be3a3211ba871a131d76d62c521aae0a4c64d1ec2b2",
+        "bytes": 50284
+      },
+      "valid_STEP": true,
+      "solid_count": 1,
+      "volume_mm3": 240.33183799961574,
+      "bounds_mm": [
+        15.0,
+        -8.0,
+        -21.0,
+        21.0,
+        -2.0,
+        7.0
+      ],
+      "STL_is_volume": true,
+      "name": "comb_M3_reference_18.0",
+      "role": "hardware",
+      "note": "Non-threaded allocated fastener; actual thread, washer, preload and torque pending."
+    },
+    {
+      "step": {
+        "path": "mechanical/H11-panel-fixtures/runs/current04/Main-90x85/A-up/measured_thickness_shim_72.0.step",
+        "sha256": "da86370eeddc0038274613320024f0573d457bdd99c6d7bd36cffd599401db23",
+        "bytes": 20176
+      },
+      "stl": {
+        "path": "mechanical/H11-panel-fixtures/runs/current04/Main-90x85/A-up/measured_thickness_shim_72.0.stl",
+        "sha256": "a1add3940a80f8290e1aefac524f228b50f2ebf68103638dc1fdbd44781ba44a",
+        "bytes": 26084
+      },
+      "valid_STEP": true,
+      "solid_count": 1,
+      "volume_mm3": 13.460398615562585,
+      "bounds_mm": [
+        69.0,
+        -8.0,
+        2.5,
+        75.0,
+        -2.0,
+        3.0
+      ],
+      "STL_is_volume": true,
+      "name": "measured_thickness_shim_72.0",
+      "role": "setup_shim",
+      "note": "Nominal0.5mm. Select 0.5+(actual PCB thickness-nominal thickness), plus measured contact-height correction. Force/warpage must not be corrected by extra torque."
+    },
+    {
+      "step": {
+        "path": "mechanical/H11-panel-fixtures/runs/current04/Main-90x85/A-up/comb_M3_reference_72.0.step",
+        "sha256": "74a7934f9f2b88b8b3d0503cd5f1ee483a589ea09129cf94861fde88818bcb8b",
+        "bytes": 9478
+      },
+      "stl": {
+        "path": "mechanical/H11-panel-fixtures/runs/current04/Main-90x85/A-up/comb_M3_reference_72.0.stl",
+        "sha256": "90bed26617a8b3eb21fdda20b7eec54bd36b33b57f6221b3eb6a9999f8c3e53e",
+        "bytes": 50284
+      },
+      "valid_STEP": true,
+      "solid_count": 1,
+      "volume_mm3": 240.33183799961574,
+      "bounds_mm": [
+        69.0,
+        -8.0,
+        -21.0,
+        75.0,
+        -2.0,
+        7.0
+      ],
+      "STL_is_volume": true,
+      "name": "comb_M3_reference_72.0",
+      "role": "hardware",
+      "note": "Non-threaded allocated fastener; actual thread, washer, preload and torque pending."
+    },
+    {
+      "step": {
+        "path": "mechanical/H11-panel-fixtures/runs/current04/Main-90x85/A-up/removable_upper_comb.step",
+        "sha256": "ed594033015945eebcb1865fec916b7466fd18ecc5f2f8ac8877dc250c46b9b1",
+        "bytes": 151279
+      },
+      "stl": {
+        "path": "mechanical/H11-panel-fixtures/runs/current04/Main-90x85/A-up/removable_upper_comb.stl",
+        "sha256": "b0686578fbf3d19210a3c58c9c960992f56c081d8a9069cf550d60c3edb8571b",
+        "bytes": 51084
+      },
+      "valid_STEP": true,
+      "solid_count": 1,
+      "volume_mm3": 1056.377949207035,
+      "bounds_mm": [
+        15.0,
+        -8.0,
+        0.0,
+        75.0,
+        32.5,
+        5.0
+      ],
+      "STL_is_volume": true,
+      "name": "removable_upper_comb",
+      "role": "fixture",
+      "note": "Explicit allocated comb; stiffness/preload is not qualified. Lift fully before loading/flipping."
+    },
+    {
+      "step": {
+        "path": "mechanical/H11-panel-fixtures/runs/current04/Main-90x85/A-up/monolithic_lower_nest.step",
+        "sha256": "1e381ca913294dd3552f3e7cd42186b1554bb150ca7a707d4ba88a5a027b2b7d",
+        "bytes": 300799
+      },
+      "stl": {
+        "path": "mechanical/H11-panel-fixtures/runs/current04/Main-90x85/A-up/monolithic_lower_nest.stl",
+        "sha256": "4dda014edadc19c118b761d86fe5f1d8ad8b1fd733a70da1694e8c250485376a",
+        "bytes": 273084
+      },
+      "valid_STEP": true,
+      "solid_count": 1,
+      "volume_mm3": 63490.15235502305,
+      "bounds_mm": [
+        -12.0,
+        -12.0,
+        -22.0,
+        102.0,
+        97.0,
+        2.5
+      ],
+      "STL_is_volume": true,
+      "name": "monolithic_lower_nest",
+      "role": "fixture",
+      "note": "All support roots, edge stops, frame rails and comb mounts are connected to the base; machining/material/ESD grade pending."
+    },
+    {
+      "step": {
+        "path": "mechanical/H11-panel-fixtures/runs/current04/Main-90x85/A-up/H10_panel_reference.step",
+        "sha256": "e301b125d86cf29109ff05d8e47465ef01d4421be92ce8783021a0c1496f6347",
+        "bytes": 149382
+      },
+      "stl": {
+        "path": "mechanical/H11-panel-fixtures/runs/current04/Main-90x85/A-up/H10_panel_reference.stl",
+        "sha256": "021c703722429191cdbf7d7ea7b64da824dda21f209de4953412282188b48c58",
+        "bytes": 84084
+      },
+      "valid_STEP": true,
+      "solid_count": 1,
+      "volume_mm3": 10685.814525286614,
+      "bounds_mm": [
+        0.0,
+        0.0,
+        -1.6,
+        90.0,
+        85.0,
+        2.22044604925e-16
+      ],
+      "STL_is_volume": true,
+      "name": "H10_panel_reference",
+      "role": "reference",
+      "note": "Exact H10 GKO and three tooling holes; component PTH/NPTH holes omitted from laminate solid except tooling. Not new fabrication CAM."
+    },
+    {
+      "step": {
+        "path": "mechanical/H11-panel-fixtures/runs/current04/Main-90x85/A-up/assembled_component_clearance_envelopes.step",
+        "sha256": "502144bfdd09b91b54340d8ddc53cc642220981017a64d210259df0d8118da1e",
+        "bytes": 1486480
+      },
+      "stl": {
+        "path": "mechanical/H11-panel-fixtures/runs/current04/Main-90x85/A-up/assembled_component_clearance_envelopes.stl",
+        "sha256": "f5184be447628b045ec88665b9c72be891d30d5ad3168232d4544f0949f0c25e",
+        "bytes": 51684
+      },
+      "valid_STEP": true,
+      "solid_count": 86,
+      "volume_mm3": 3473.524291556072,
+      "bounds_mm": [
+        22.39997742,
+        15.34000028,
+        -9.65,
+        68.71002196,
+        54.79496262,
+        8.65
+      ],
+      "STL_is_volume": true,
+      "name": "assembled_component_clearance_envelopes",
+      "role": "reference",
+      "note": "Conservative occupied XY with allocated Z; not vendor component STEP."
+    },
+    {
+      "name": "continuous_tool_sweeps",
+      "role": "check_only",
+      "step": {
+        "path": "mechanical/H11-panel-fixtures/runs/current04/Main-90x85/A-up/continuous_tool_sweeps.step",
+        "sha256": "cf6206d187c33f17626f6cb705a5706239c46b9e8d7726df469ca98421be29f9",
+        "bytes": 6353737
+      },
+      "stl": {
+        "path": "mechanical/H11-panel-fixtures/runs/current04/Main-90x85/A-up/continuous_tool_sweeps.stl",
+        "sha256": "febe958ff2615c4cee4964fd16c64f3c677a9f4ac6d2607c03280403152d9d95",
+        "bytes": 310484
+      },
+      "valid_STEP": true,
+      "solid_count": 16,
+      "volume_mm3": 20031.725886229735,
+      "bounds_mm": [
+        13.49999999999961,
+        16.39999999999961,
+        -2.2,
+        76.5000000000004,
+        39.600000000000385,
+        45.0
+      ],
+      "STL_is_volume": true
+    }
+  ],
+  "tool_allocation": {
+    "cutter_diameter_mm": 1,
+    "cutter_z_mm": [
+      -2.2,
+      2.3
+    ],
+    "flute_length_mm": 4.5,
+    "shaft_diameter_mm": 3.175,
+    "shaft_z_mm": [
+      2.3,
+      25
+    ],
+    "coaxial_extractor_outer_diameter_mm": 8,
+    "extractor_z_mm": [
+      8,
+      18
+    ],
+    "collet_diameter_mm": 12,
+    "collet_z_mm": [
+      25,
+      45
+    ],
+    "dimensional_reference": "UNION TOOL RCM FT 1.0 X 4.5, product code 1555100, total length38.1mm, shank3.175; official shop snapshot shows stock x, not procurement availability. Cutter tolerance/transition/chucking/extractor unapproved.",
+    "selected_tool_purchase": null,
+    "spindle_feed_runout_vacuum": null,
+    "continuous_sweep": true,
+    "nominal_cut_paths": [
+      {
+        "tab": 0,
+        "points_mm": [
+          [
+            19.5,
+            22.4
+          ],
+          [
+            19.5,
+            27.6
+          ]
+        ]
+      },
+      {
+        "tab": 1,
+        "points_mm": [
+          [
+            19.5,
+            28.4
+          ],
+          [
+            19.5,
+            33.6
+          ]
+        ]
+      },
+      {
+        "tab": 2,
+        "points_mm": [
+          [
+            70.5,
+            22.4
+          ],
+          [
+            70.5,
+            27.6
+          ]
+        ]
+      },
+      {
+        "tab": 3,
+        "points_mm": [
+          [
+            70.5,
+            28.4
+          ],
+          [
+            70.5,
+            33.6
+          ]
+        ]
+      }
+    ]
+  },
+  "flip_contract": {
+    "operation": "Physical 180 degree rotation about Y through (W/2,0,-t/2), after unclamping and removing tooling pins. Do not flip the clamped fixture.",
+    "point_map": [
+      "W-x",
+      "y",
+      "-t-z"
+    ],
+    "CPL_rewrite": false,
+    "A_up": "depanel candidate",
+    "B_up": "clamped visual/second-side geometry review only; not approved reflow/printing carrier"
+  },
+  "limitations": [
+    "Contact force, flatness, dynamic deflection and MLCC strain untested.",
+    "Nonsealed no-contact microphone shield is not validated against fine particles.",
+    "Thread/spring/shim details, machining tolerance and actual router assembly not selected.",
+    "Panel frame contact supports are not proof of stencil/reflow/placement carrier qualification.",
+    "All external USB/FFC/PH/SH mates and microphone wires absent while depaneling.",
+    "DNP lands and copper test points remain excluded from contact despite zero body height.",
+    "No machine coordinates, pick-up center, zero angle or clamp preload approved."
+  ]
+}

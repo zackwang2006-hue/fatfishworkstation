@@ -1,0 +1,16 @@
+{
+  "status": "CORRECTED_PRIOR_ASSUMPTION_PRESERVED",
+  "old_analysis_sha256": "703e3d182b1e1e8880c52cc265c416351aa0827415945500f20bcc6c52dbbd7d",
+  "old_nominal_hole_diameter_mm": 3.2,
+  "old_net_I_mm4": 28.8,
+  "old_net_section_stress_MPa": [
+    24.581154921858644,
+    29.789488255191984
+  ],
+  "independent_finding": "integration STEP radial probe1.699mmempty/1.701mmsolid; finalCADhole diameter3.4mm",
+  "new_nominal_hole_diameter_mm": 3.4,
+  "new_net_I_mm4": 28.35,
+  "new_analysis_sha256": "ab634a929361ec207f0fe1497515fcf0b940b6ff3b1d8ed06774d955e953c2a0",
+  "tipping_mass_and_contact_results_changed": false,
+  "evidence": "Independent review message and finalCADsource1276f1df867b2cb2372fb2f803aade4fa1bdb9067774b67e23248a13651e5900"
+}

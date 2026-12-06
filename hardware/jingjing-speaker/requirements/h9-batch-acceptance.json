@@ -1,0 +1,137 @@
+{
+  "revision": "H9-batch-acceptance-01",
+  "client_date": "2026-12-06",
+  "created_utc": "2026-12-06T15:36:35.459955+00:00",
+  "status": "COMPLETE_WITH_OPEN_PRODUCT_ISSUES",
+  "batch_work_status": "COMPLETE_WITH_OPEN_PRODUCT_ISSUES",
+  "engineering_file_batch_complete": true,
+  "physical_tests_performed": false,
+  "manufacturing_release": false,
+  "criteria": [
+    {
+      "id": "H9-MECH-01",
+      "status": "PASS_LOCAL_SUBTRACTIVE_CANDIDATE_ONLY",
+      "result": "R3 removes 4.738418 mm3 of internal slot-terminal wedges and adds no material. Local mouth side-section width 0.819174 mm, not global minimum wall. Roof Z164..166, bore, actual nut projected footprint and rear antirotation region preserved; independent final geometry review passed. Torque/creep/printing remain unqualified."
+    },
+    {
+      "id": "H9-THERMAL-01",
+      "status": "CONSTRAINT_IDENTIFIED_UNRESOLVED",
+      "result": "Tested underside pad consumes 0.288 mm3 of protected air channel, so rejected. Existing approved P04/tail remains untouched. The 0.008574 mm local chord is a terminal wedge, not uniform shell wall. No thermal or complete-printability pass."
+    },
+    {
+      "id": "H9-LOOK-01",
+      "status": "PASS_SOURCE_GEOMETRY_UNCHANGED",
+      "result": "All thirteen current character source meshes and accepted enlarged tail unchanged. Current313-solid engineering assembly only replaces E01; H8 C1 and other312 sources retained. No appearance/scale/base geometry modification."
+    },
+    {
+      "id": "H9-MFG-01",
+      "status": "PASS_REQUIREMENTS_AND_FILE_CONSISTENCY_ONLY",
+      "result": "Four-board manufacturing requirements and intake references completed;436 file/dimension/refdes checks pass, H1G unchanged. Twelve manufacturer signoffs open, including real stack90ohm,370 filled/capped vias,stencil/DNP4windows,dual-side panels,positions and fixtures. No order or approval implied."
+    },
+    {
+      "id": "H9-CAL-01",
+      "status": "PASS_WORKFLOW_AND_HOST_LOGIC_ONLY",
+      "result": "20 coupons/88 feature groups/40 unchanged STEP-STL files unified;60 planned specimens, blank observations.136 inventory/binding checks and27 synthetic logic cases pass. All single/paired pins require actual engagement-depth and functional evidence; no automatic CAD scaling or rung approval."
+    },
+    {
+      "id": "H9-VOICE-01",
+      "status": "PASS_HOST_PREPARATION_ONLY",
+      "result": "H1G GPIO/clock/power contract,21 device/service procedures and empty forms completed.59 entry checks passed, including an aggregator for18 existing backend subchecks; do not sum as77. No ESP32 firmware compilation/device tests/realASR/TTS. MCU lacksCC/VBUS/eFuse telemetry; hardware gating and reset-no-replay explicitly separated."
+    },
+    {
+      "id": "H9-HISTORY-01",
+      "status": "PRESERVED_AND_PACKAGE_VERIFICATION_REQUIRED",
+      "result": "Original34 criteria and8MAN IDs preserved without changing physical results. Rejected geometry, checker errors and superseded scripts/reports retained; final package validates1441 frozen historical inputs before/after and every ZIP member."
+    }
+  ],
+  "source_bindings": [
+    {
+      "path": "verification/h9/input-baseline.json",
+      "sha256": "7596712588300b1e6b523d0bb591bb3f09bbdcca8053444b3dd84d508fc4c2c3"
+    },
+    {
+      "path": "verification/h9/manufacturing/H9-manufacturing-delivery-manifest.json",
+      "sha256": "52e6c28d2d0f629ba2b17430823e485ce1b3aa5e6b56a86d4572a8785490b30c"
+    },
+    {
+      "path": "mechanical/H9-calibration/delivery-manifest.json",
+      "sha256": "ab642cb05478e870150e5657b55346ca1a34723ac894eb3e6a43b66c4dca422c"
+    },
+    {
+      "path": "verification/h9/bringup/final-review-manifest.json",
+      "sha256": "e79c5a1675f663f6803c9dc337e69e99dbbc5fd380aef0fb6c1a5f71b36e42f1"
+    },
+    {
+      "path": "verification/h1g/H1G-delivery-manifest.json",
+      "sha256": "fba381abb557756e2166e718c0b4af5722b2c7767888cff832a36860c1e2ed3e"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/current-assembly-manifest.json",
+      "sha256": "0ba4e4d273daa978c086dbcdb877f5b388138a411a04a81fc76baf42521d906f"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/delivery-manifest.json",
+      "sha256": "7e7e58e0551d1e806d6c957956038166d1b8c7d2bd07c3b0ec1ec5040388c4c0"
+    },
+    {
+      "path": "verification/h9/mechanical-independent/R3-independent-review.json",
+      "sha256": "44d78cc948123975e78a653584deaf4825ba782812e34f0423dfda658b145de6"
+    }
+  ],
+  "original_34_ids_preserved": [
+    "H0-TOOL-01",
+    "H0-SRC-01",
+    "H0-PART-01",
+    "H0-MECH-01",
+    "H0-IF-01",
+    "H1-SCH-01",
+    "H1-PIN-01",
+    "H1-PWR-01",
+    "H1-AUD-01",
+    "H1-ERC-01",
+    "H2-LAY-01",
+    "H2-DRC-01",
+    "H2-MECH-01",
+    "H3-ENG-01",
+    "H3-LIC-01",
+    "H3-MESH-01",
+    "H3-VIS-01",
+    "HW-DES-01",
+    "HW-DES-02",
+    "HW-DES-03",
+    "HW-DES-04",
+    "HW-DES-05",
+    "HW-DES-06",
+    "H4-PKG-01",
+    "H4-JLC-01",
+    "F1-FW-01",
+    "F1-NET-01",
+    "HW-PWR-01",
+    "HW-THM-01",
+    "HW-AUD-01",
+    "HW-WAKE-01",
+    "HW-LAT-01",
+    "HW-MECH-01",
+    "HW-SYS-01"
+  ],
+  "original_manual_ids_preserved": [
+    "MAN-AI-03",
+    "MAN-AI-06",
+    "MAN-AI-07",
+    "MAN-AI-09",
+    "MAN-OPS-01",
+    "MAN-OPS-02",
+    "MAN-OPS-05",
+    "MAN-VIS-04"
+  ],
+  "open_issues": [
+    "Thermal terminal-edge process/design qualification, without obstructing the existing vent.",
+    "Actual resin/support/cure/paint compensation, fastener torque, overhang and creep after internal relief.",
+    "Twelve factory confirmations; current DNP stencil still has four windows.",
+    "No current ESP32 buildable device project; firmware implementation and real service gateway remain next work.",
+    "Twenty-one device/service tests pending, including actual acoustics/thermal/voice and stability."
+  ],
+  "current_index": "requirements/h9-current-delivery-index.json",
+  "next_plan": "requirements/h9-next-batch-plan.md",
+  "post_package_evidence": "verification/h9/package-validation.json"
+}

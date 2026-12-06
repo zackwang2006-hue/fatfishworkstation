@@ -1,0 +1,28 @@
+[Unit]
+Description=Jingjing HTTPS service and optional QQ gateway
+After=network-online.target
+Wants=network-online.target
+StartLimitIntervalSec=300
+StartLimitBurst=5
+
+[Service]
+Type=exec
+User=jingjing
+Group=jingjing
+WorkingDirectory=/opt/jingjing/current
+Environment=JINGJING_SERVER_DATA=/var/lib/jingjing
+Environment=JINGJING_PYTHON=/opt/jingjing/python/bin/python3
+ExecStartPre=/usr/local/bin/node /opt/jingjing/current/ops/cli.mjs recover-dead-locks
+ExecStart=/usr/local/bin/node /opt/jingjing/current/ops/cli.mjs serve
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=45
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/jingjing
+
+[Install]
+WantedBy=multi-user.target

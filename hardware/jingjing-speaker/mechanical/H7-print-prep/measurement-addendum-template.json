@@ -1,0 +1,384 @@
+{
+  "status": "UNMEASURED",
+  "protocol_inherits": "measurement-template.json",
+  "features": [
+    {
+      "feature_id": "C13-F01",
+      "coupon_id": "C13",
+      "nominal": {
+        "id": "C13-F01",
+        "kind": "actual_leg_dual_round_sockets",
+        "pair_centre_top_mm": [
+          16,
+          19,
+          10
+        ],
+        "axis_into_part": [
+          0,
+          0,
+          -1
+        ],
+        "pitch_Y_mm": 5,
+        "diameter_mm": 3.3,
+        "radial_clearance_mm": 0.15,
+        "short_hole_top_centre_mm": [
+          16,
+          16.5,
+          10
+        ],
+        "short_depth_mm": 4,
+        "long_hole_top_centre_mm": [
+          16,
+          21.5,
+          10
+        ],
+        "long_depth_mm": 8,
+        "web_between_holes_mm": 1.7000000000000002,
+        "assembly_C14_rotation_matrix": [
+          [
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ]
+        ],
+        "assembly_C14_translation_mm": [
+          32,
+          3,
+          13.2
+        ],
+        "intended_endface_gap_mm": 0.2,
+        "intended_tip_bottom_gap_mm": 0.2,
+        "spacer": "Use separately measured 0.2 mm feeler/foil at shoulder; no fragile integral printed spacer."
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C13-F02",
+      "coupon_id": "C13",
+      "nominal": {
+        "id": "C13-F02",
+        "kind": "actual_leg_dual_round_sockets",
+        "pair_centre_top_mm": [
+          32,
+          19,
+          10
+        ],
+        "axis_into_part": [
+          0,
+          0,
+          -1
+        ],
+        "pitch_Y_mm": 5,
+        "diameter_mm": 3.4,
+        "radial_clearance_mm": 0.2,
+        "short_hole_top_centre_mm": [
+          32,
+          16.5,
+          10
+        ],
+        "short_depth_mm": 4,
+        "long_hole_top_centre_mm": [
+          32,
+          21.5,
+          10
+        ],
+        "long_depth_mm": 8,
+        "web_between_holes_mm": 1.6,
+        "assembly_C14_rotation_matrix": [
+          [
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ]
+        ],
+        "assembly_C14_translation_mm": [
+          48,
+          3,
+          13.2
+        ],
+        "intended_endface_gap_mm": 0.2,
+        "intended_tip_bottom_gap_mm": 0.2,
+        "spacer": "Use separately measured 0.2 mm feeler/foil at shoulder; no fragile integral printed spacer."
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C13-F03",
+      "coupon_id": "C13",
+      "nominal": {
+        "id": "C13-F03",
+        "kind": "actual_leg_dual_round_sockets",
+        "pair_centre_top_mm": [
+          48,
+          19,
+          10
+        ],
+        "axis_into_part": [
+          0,
+          0,
+          -1
+        ],
+        "pitch_Y_mm": 5,
+        "diameter_mm": 3.5,
+        "radial_clearance_mm": 0.25,
+        "short_hole_top_centre_mm": [
+          48,
+          16.5,
+          10
+        ],
+        "short_depth_mm": 4,
+        "long_hole_top_centre_mm": [
+          48,
+          21.5,
+          10
+        ],
+        "long_depth_mm": 8,
+        "web_between_holes_mm": 1.5,
+        "assembly_C14_rotation_matrix": [
+          [
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ]
+        ],
+        "assembly_C14_translation_mm": [
+          64,
+          3,
+          13.2
+        ],
+        "intended_endface_gap_mm": 0.2,
+        "intended_tip_bottom_gap_mm": 0.2,
+        "spacer": "Use separately measured 0.2 mm feeler/foil at shoulder; no fragile integral printed spacer."
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C13-F04",
+      "coupon_id": "C13",
+      "nominal": {
+        "id": "C13-F04",
+        "kind": "actual_leg_dual_round_sockets",
+        "pair_centre_top_mm": [
+          64,
+          19,
+          10
+        ],
+        "axis_into_part": [
+          0,
+          0,
+          -1
+        ],
+        "pitch_Y_mm": 5,
+        "diameter_mm": 3.6,
+        "radial_clearance_mm": 0.3,
+        "short_hole_top_centre_mm": [
+          64,
+          16.5,
+          10
+        ],
+        "short_depth_mm": 4,
+        "long_hole_top_centre_mm": [
+          64,
+          21.5,
+          10
+        ],
+        "long_depth_mm": 8,
+        "web_between_holes_mm": 1.4,
+        "assembly_C14_rotation_matrix": [
+          [
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ]
+        ],
+        "assembly_C14_translation_mm": [
+          80,
+          3,
+          13.2
+        ],
+        "intended_endface_gap_mm": 0.2,
+        "intended_tip_bottom_gap_mm": 0.2,
+        "spacer": "Use separately measured 0.2 mm feeler/foil at shoulder; no fragile integral printed spacer."
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C13-F05",
+      "coupon_id": "C13",
+      "nominal": {
+        "id": "C13-F05",
+        "kind": "actual_leg_dual_round_sockets",
+        "pair_centre_top_mm": [
+          80,
+          19,
+          10
+        ],
+        "axis_into_part": [
+          0,
+          0,
+          -1
+        ],
+        "pitch_Y_mm": 5,
+        "diameter_mm": 3.8,
+        "radial_clearance_mm": 0.4,
+        "short_hole_top_centre_mm": [
+          80,
+          16.5,
+          10
+        ],
+        "short_depth_mm": 4,
+        "long_hole_top_centre_mm": [
+          80,
+          21.5,
+          10
+        ],
+        "long_depth_mm": 8,
+        "web_between_holes_mm": 1.2000000000000002,
+        "assembly_C14_rotation_matrix": [
+          [
+            -1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ]
+        ],
+        "assembly_C14_translation_mm": [
+          96,
+          3,
+          13.2
+        ],
+        "intended_endface_gap_mm": 0.2,
+        "intended_tip_bottom_gap_mm": 0.2,
+        "spacer": "Use separately measured 0.2 mm feeler/foil at shoulder; no fragile integral printed spacer."
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C14-F01",
+      "coupon_id": "C14",
+      "nominal": {
+        "id": "C14-F01",
+        "kind": "actual_leg_dual_printed_pins",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "diameter_mm": 3,
+        "pitch_Y_mm": 5,
+        "short_base_centre_mm": [
+          16,
+          13.5,
+          3
+        ],
+        "long_base_centre_mm": [
+          16,
+          18.5,
+          3
+        ],
+        "short_length_mm": 4,
+        "long_length_mm": 8,
+        "assembly_endface_gap_mm": 0.2,
+        "source_note": "H6 pins actually span76.2..80.2 /72.2..80.2; paired leg top80 and holes76/72. This local rigid pair reproduces those relative depths."
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C15-F01",
+      "coupon_id": "C15",
+      "nominal": {
+        "id": "C15-F01",
+        "kind": "current_neck_screw_baseline",
+        "centre_top_mm": [
+          18,
+          19,
+          6
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "through_diameter_mm": 2.2,
+        "head_counterbore_diameter_mm": 4.3,
+        "counterbore_depth_mm": 2,
+        "nominal_head_diameter_mm": 3.8,
+        "nominal_head_height_mm": 2,
+        "body_radial_clearance_mm": 0.1,
+        "head_radial_clearance_mm": 0.25,
+        "purpose": "Current throat/head diameter control, NOT a new enlarged choice. 2 mm local counterbore reproduces nominal metal head height; original neck front access length is curved and not reproduced."
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "damage": null,
+      "notes": null
+    }
+  ]
+}

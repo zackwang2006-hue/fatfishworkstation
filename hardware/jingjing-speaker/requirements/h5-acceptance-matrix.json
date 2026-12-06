@@ -1,0 +1,1106 @@
+{
+  "schema_version": 1,
+  "revision": "H5-final-review-four-PCBs-routed-mechanical-subsets-qualified-manufacturing-pending",
+  "status": "in_progress",
+  "supplements_original_34_checks": true,
+  "initial_status_policy": "All checks start pending; only current executed evidence may change status.",
+  "checks": [
+    {
+      "id": "H5-IN-01",
+      "title": "输入与旧版保留",
+      "status": "in_progress",
+      "pass_criteria": "Bind new sources by SHA; frozen H4/H1C/ZIP and all original34 IDs, criteria, flags, MAN evidence unchanged.",
+      "owner": "integration",
+      "evidence_type": "file",
+      "evidence": [
+        {
+          "path": "verification/h5/history/baseline-validation-027174e35073.json",
+          "sha256": "027174e35073ba28a73c06388bd6c74dc7f5a762a7b985b88410d06e7b4ad8d4",
+          "original_current_path": "verification/h5/baseline-validation.json"
+        },
+        {
+          "sha256": "fde5a59af0125db93cb1495cb5eb455be6e29218350f1ba306a9e1815956825f",
+          "former_path": "verification/h5/baseline-validation.json",
+          "status": "historical_digest_retained_original_success_report_bytes_replaced",
+          "reason": "Baseline runner lacked autoarchive; same56checks rerun passed, now autoarchives. No failed engineering evidence or originalmatrix modified."
+        },
+        {
+          "path": "verification/h5/history/current-document-input-validation-8070118e82f6.json",
+          "sha256": "8070118e82f63fb0b89fa535d13d2b59fd66685ee63e7650104b19140bb3e5fa",
+          "original_current_path": "verification/h5/current-document-input-validation.json"
+        },
+        {
+          "path": "verification/h5/history/baseline-validation-770230f94eab.json",
+          "sha256": "770230f94eab4aaa1a1e045097a11b455a6a3e92d11bd8310f844022f8126628",
+          "original_current_path": "verification/h5/baseline-validation.json"
+        },
+        {
+          "path": "verification/h5/current-document-input-validation.json",
+          "sha256": "e09e592e343487ceeb5803f3f2f4b5966c6154d8173c2edfbd84751f1d9c7926"
+        },
+        {
+          "path": "verification/h5/baseline-validation.json",
+          "sha256": "68a8698ea3250bcf0ccc70949045e13ffda50ebd174ee52eae7c65b87ea96d5e"
+        }
+      ],
+      "attempts": [
+        {
+          "at_utc": "2026-12-05T17:29:41.720379+00:00",
+          "status": "passed",
+          "scope": "56 historical baseline integrity checks only; new H1D/CAD still in progress."
+        },
+        {
+          "at_utc": "2026-12-05T19:17:10.541789+00:00",
+          "status": "passed",
+          "scope": "Original34/MAN/frozen prior artifacts56checks pass;30current script/input-binding checks pass. Electrical routing remains unfinished."
+        },
+        {
+          "at_utc": "2026-12-05T19:56:14.548754+00:00",
+          "status": "passed",
+          "scope": "56original34/MAN/frozenH4H1Cintegritychecks pass."
+        },
+        {
+          "at_utc": "2026-12-05T20:23:12.762360+00:00",
+          "status": "passed",
+          "scope": "713currentbinding/syntax/H1Dmanifestchecks pass, notproductfunctions; disclosedoldsuccessreportdigestonlyretained."
+        },
+        {
+          "at_utc": "2026-12-05T20:23:12.762360+00:00",
+          "status": "passed",
+          "scope": "Original34+8MAN/H4/H1C/oldZIP56checks pass."
+        }
+      ]
+    },
+    {
+      "id": "H5-NET-01",
+      "title": "四板实际连接与功能保持",
+      "status": "passed",
+      "pass_criteria": "Compare actual reopened SCH/PCB nets, pad identities and true NC flags against explicit H1D derived intent; ADC/DAC/AEC/physical mute and supply protections retained.",
+      "owner": "hardware/integration",
+      "evidence_type": "file",
+      "evidence": [
+        {
+          "path": "verification/h5/routed-mic-independent.json",
+          "sha256": "283431c270d50f593260475439b6f231d7b92b993ec00add83d2b510786b742f"
+        },
+        {
+          "path": "verification/h5/preclosure-native-inventory-independent.json",
+          "sha256": "45fe8a99dcd66eb1bf22d0a9a6751c3e3ff0d2397e13d4d393fa2c3cc187cc69"
+        },
+        {
+          "path": "verification/h5/final-native-inventory-independent.json",
+          "sha256": "baf9a3a71948b15a290eb0ef980e97870da5cae23ee9d406f2eebac4beb4c7bd"
+        }
+      ],
+      "attempts": [
+        {
+          "at_utc": "2026-12-05T17:45:31.140674+00:00",
+          "status": "passed",
+          "scope": "Mic-only actual pad/source copper connectivity24 checks; all-fourboard final source pending."
+        },
+        {
+          "at_utc": "2026-12-05T20:10:13.344106+00:00",
+          "status": "passed",
+          "scope": "Preclosure164instances/541logicalpins/31NC/554physicalrecords exactintentpass; finalreopenpending."
+        },
+        {
+          "at_utc": "2026-12-05T20:20:45.485316+00:00",
+          "status": "passed",
+          "scope": "Finalclosed/reopenednative164instances541logicalpins31trueNC554physicalrecords, completeexplicitH1DintentandFFC/micmappingmatch."
+        }
+      ]
+    },
+    {
+      "id": "H5-STACK-01",
+      "title": "叠层与规则",
+      "status": "in_progress",
+      "pass_criteria": "Actual Main six-layer, Audio six-layer and Mic two-layer stackups, physical copper/material records, net classes and reference planes are explicit and independently verified from saved/reopened output. Audio L2/L5 continuous ground references and any L3/L4 signal use are audited; no earlier all-four-layer or L1-only-clock assumption silently retained.",
+      "owner": "hardware/integration",
+      "evidence_type": "file",
+      "evidence": [
+        {
+          "path": "verification/h5/routing-strategy-revision.json",
+          "sha256": "275f1bb2e72b18b9e2e13c2f7a114658ca3727dcc886e924fa813d422cfb21ff"
+        },
+        {
+          "path": "verification/h5/audio-sixlayer-stack-independent.json",
+          "sha256": "6b0216ca2387665242d32649b3187d2b6310303dc5d32e23901dc65659757585"
+        },
+        {
+          "path": "verification/h5/via-rule-classification-correction.json",
+          "sha256": "73a0c1a280303f1ab93ec10da5402716172a89ade12ceb00536a6c84f806c742"
+        },
+        {
+          "path": "verification/h5/main-sixlayer-stack-independent.json",
+          "sha256": "007e7695e8f2ca6f23232d9589b1096c67778a30b86d27df537bcbc7e121226a"
+        },
+        {
+          "path": "verification/h5/main-sixlayer-stack-independent.json",
+          "sha256": "007e7695e8f2ca6f23232d9589b1096c67778a30b86d27df537bcbc7e121226a"
+        }
+      ],
+      "attempts": [
+        {
+          "at_utc": "2026-12-05T17:50:51.211077+00:00",
+          "status": "in_progress",
+          "scope": "Revised L2solid/L3assisted strategy prereviewed; actual filledplanes and USBreturncorridor pending, olddoubleGNDproposal archived."
+        },
+        {
+          "at_utc": "2026-12-05T19:24:05.435719+00:00",
+          "status": "passed",
+          "scope": "Current observed active layers Main4/Audio6/Mic2 and11Audio copper/dielectric physical entries match JLC06161H-3313;14source subset checks pass. Final routes/groundplanes/manufacturer stack agreement remain pending. Main6 exists only as external router candidate.",
+          "evidence": [
+            {
+              "path": "verification/h5/audio-sixlayer-stack-independent.json",
+              "sha256": "6b0216ca2387665242d32649b3187d2b6310303dc5d32e23901dc65659757585"
+            }
+          ]
+        },
+        {
+          "at_utc": "2026-12-05T19:30:53.907759+00:00",
+          "status": "in_progress",
+          "scope": "Officialvia/PTHclasses distinguished: priorgeneralizedPTHring assumption withdrawn. Audio16/8milvia isexplicitpaidcandidate; actualnative/CAMhole-to-copper andgroundreferences still required.",
+          "evidence": [
+            {
+              "path": "verification/h5/via-rule-classification-correction.json",
+              "sha256": "73a0c1a280303f1ab93ec10da5402716172a89ade12ceb00536a6c84f806c742"
+            }
+          ]
+        },
+        {
+          "at_utc": "2026-12-05T19:56:14.548754+00:00",
+          "status": "passed",
+          "scope": "Main physical11layer records and unspecifieddielectric values12checks pass; planes/actual impedance pending."
+        },
+        {
+          "at_utc": "2026-12-05T20:20:45.485316+00:00",
+          "status": "passed",
+          "scope": "Main6/Audio6/Mic2+2 rawphysicalrecordschecked; finalreferenceplane/SI/currentclasses auditstillnotcomplete."
+        }
+      ],
+      "criteria_revisions": [
+        {
+          "at_utc": "2026-12-05T19:16:42.491457+00:00",
+          "previous_pass_criteria": "Actual four-layer stackup, material/copper and all net classes are explicit; two-layer Mic stackup separately recorded.",
+          "reason": "Explicit Audio six-layer routing revision; Main remains four-layer and Mic two-layer. This records strategy, not proof of actual final stack or return planes."
+        }
+      ],
+      "criteria_history": [
+        {
+          "at_utc": "2026-12-05T19:56:14.548754+00:00",
+          "pass_criteria": "Actual Main four-layer, Audio six-layer and Mic two-layer stackups, physical copper/material records, net classes and reference planes are explicit and independently verified from saved/reopened output. Audio L2/L5 continuous ground references and any L3/L4 signal use are audited; no earlier all-four-layer or L1-only-clock assumption silently retained.",
+          "reason": "Main now actually6-layer, physicalrecords independentlyread; no criteria silently waived."
+        }
+      ]
+    },
+    {
+      "id": "H5-POWER-01",
+      "title": "电源铜与回流",
+      "status": "in_progress",
+      "pass_criteria": "Audit actual high-current copper necks/vias/return, Buck hot loop and power/analog separation against corner current budget; not inferred from DRC.",
+      "owner": "hardware/integration",
+      "evidence_type": "file",
+      "evidence": [
+        {
+          "path": "verification/h5/main-first-routing-power-failure.json",
+          "sha256": "89c89042d8f186243da5292fedd1932d4b8d3ac1ac946c4a6b0dab2b30569c30"
+        },
+        {
+          "path": "verification/h5/empty-net-copper-omission-correction.json",
+          "sha256": "412eb5b923ae46ddfea98eac4d77c4cd65ba6d2de05d1f3712e298d773fc78da"
+        },
+        {
+          "path": "verification/h5/efuse-output-short-escape-proposal.json",
+          "sha256": "5e8fe3fb280dcf9815947b208a4868e3ee0bb1eb3ac3faf18f019e506e21ebaf"
+        },
+        {
+          "path": "verification/h5/native-allconnected-import-independent.json",
+          "sha256": "bd685c6e1670327fb65656fc3b3af1a116046eedd830263c91444d44803f62ef"
+        },
+        {
+          "path": "verification/h5/final-Main-nonGND-native-width-independent.json",
+          "sha256": "39e098c9ecfbaf1f9cbfcdf0e8c72716500bebc28290ef4446359d6934e3e306"
+        }
+      ],
+      "attempts": [
+        {
+          "at_utc": "2026-12-05T18:12:20.687033+00:00",
+          "status": "failed",
+          "scope": "FirstnativeSES imported routes violate intendedwidth/layer/USBpairing; DSNsinglequotedclassbindingrootcause verified, rerouteawaiting."
+        },
+        {
+          "at_utc": "2026-12-05T19:20:59.893734+00:00",
+          "status": "failed",
+          "scope": "Independent proposed U6.6 neck omitted NC/empty-net copper; hardware cross-review found U6.10/U5.2 overlap before implementation. Withdrawn proposal archived; new clearance helper includes every pad. Audio terminal proposals reaudited including NC; replacement joint eFuse candidate remains unimplemented here.",
+          "evidence": [
+            {
+              "path": "verification/h5/empty-net-copper-omission-correction.json",
+              "sha256": "412eb5b923ae46ddfea98eac4d77c4cd65ba6d2de05d1f3712e298d773fc78da"
+            },
+            {
+              "path": "verification/h5/efuse-output-short-escape-proposal.json",
+              "sha256": "5e8fe3fb280dcf9815947b208a4868e3ee0bb1eb3ac3faf18f019e506e21ebaf"
+            }
+          ]
+        },
+        {
+          "at_utc": "2026-12-05T19:56:14.548754+00:00",
+          "status": "failed",
+          "scope": "Native imported widths all6mil despite sourcevariablepower widths; repair and CAM required."
+        },
+        {
+          "at_utc": "2026-12-05T20:20:45.485316+00:00",
+          "status": "passed",
+          "scope": "FinalactualnonGNDtracecopperunionwidthcoverage matchesexplicitrepairedsource; noampacity/wholepaththermalapproval."
+        }
+      ]
+    },
+    {
+      "id": "H5-USB-01",
+      "title": "USB差分",
+      "status": "in_progress",
+      "pass_criteria": "Actual paired routes, continuity, skew, layer changes, ground reference and impedance geometry tied to a reproducible estimate/manufacturer target. No claim of measured impedance.",
+      "owner": "hardware/integration",
+      "evidence_type": "file",
+      "evidence": [
+        {
+          "path": "verification/h5/main-first-routing-power-failure.json",
+          "sha256": "89c89042d8f186243da5292fedd1932d4b8d3ac1ac946c4a6b0dab2b30569c30"
+        }
+      ],
+      "attempts": [
+        {
+          "at_utc": "2026-12-05T18:12:20.687033+00:00",
+          "status": "failed",
+          "scope": "FirstnativeSES imported routes violate intendedwidth/layer/USBpairing; DSNsinglequotedclassbindingrootcause verified, rerouteawaiting."
+        }
+      ]
+    },
+    {
+      "id": "H5-CLOCK-01",
+      "title": "时钟与音频回流",
+      "status": "in_progress",
+      "pass_criteria": "Source-end 51R, I2S/MCLK paths, continuous ground, ADC return and analog microphone/AEC quiet paths audited from actual layout.",
+      "owner": "hardware/integration",
+      "evidence_type": "file",
+      "evidence": [
+        {
+          "path": "verification/h5/main-first-routing-power-failure.json",
+          "sha256": "89c89042d8f186243da5292fedd1932d4b8d3ac1ac946c4a6b0dab2b30569c30"
+        },
+        {
+          "path": "verification/h5/final-Audio-nonGND-native-width-independent.json",
+          "sha256": "4c602e0ecbe44a1058ce3b3c9ce7c0fb4b2c3f3b0536f50b833b52d387f0c288"
+        }
+      ],
+      "attempts": [
+        {
+          "at_utc": "2026-12-05T18:12:20.688034+00:00",
+          "status": "failed",
+          "scope": "FirstnativeSES imported routes violate intendedwidth/layer/USBpairing; DSNsinglequotedclassbindingrootcause verified, rerouteawaiting."
+        },
+        {
+          "at_utc": "2026-12-05T20:20:45.485316+00:00",
+          "status": "passed",
+          "scope": "FinalAudiononGNDactualtracecopperunioncovered; sourceendtiming/return/analogseparation fullreviewpending."
+        }
+      ]
+    },
+    {
+      "id": "H5-ERC-01",
+      "title": "原理图规则",
+      "status": "pending",
+      "pass_criteria": "Native ERC/DRC plus independent pin-direction/domain/rule checks; Undefined pinType cannot stand in for electrical checking.",
+      "owner": "hardware/integration",
+      "evidence_type": "file",
+      "evidence": [],
+      "attempts": []
+    },
+    {
+      "id": "H5-DRC-01",
+      "title": "全板布线与DRC",
+      "status": "passed",
+      "pass_criteria": "All required nets actually connected, zero connection errors then full native DRC after copper refill; save/reopen preserves geometry and nets.",
+      "owner": "hardware/integration",
+      "evidence_type": "file",
+      "evidence": [
+        {
+          "path": "verification/h5/routed-mic-independent.json",
+          "sha256": "283431c270d50f593260475439b6f231d7b92b993ec00add83d2b510786b742f"
+        },
+        {
+          "path": "verification/h5/audio-fanout-placement-proposal.json",
+          "sha256": "8ef93fe18bc40c98b2e69ca9f14c8abea2b7b1c1a8f5e89e47695647927e3c7a"
+        },
+        {
+          "path": "verification/h5/final-native-DRC-independent.json",
+          "sha256": "7c50b0dc6d1157954d7aeeb96c45d81507f6c8bcca7cd5f68fe01b50eac38004"
+        }
+      ],
+      "attempts": [
+        {
+          "at_utc": "2026-12-05T17:45:31.140674+00:00",
+          "status": "passed",
+          "scope": "NativeMicDRC0 and independent21trace/2via graph per board; whole4board/copperfill/reopen still pending."
+        },
+        {
+          "at_utc": "2026-12-05T18:08:15.973687+00:00",
+          "status": "in_progress",
+          "scope": "ActualQFN pad escape blocked by .25mm surroundingchannels;21candidateplacementchanges proposed, not yet nativeapplied/routed."
+        },
+        {
+          "at_utc": "2026-12-05T20:20:45.485316+00:00",
+          "status": "passed",
+          "scope": "All4actualPCBnativeDRCzeroafterrefillandclose/reopen; CAMfunctionalgraphindependentlyconnected. SCH3libraryattributewarnings retained, ERCnotzero."
+        }
+      ]
+    },
+    {
+      "id": "H5-CAM-01",
+      "title": "真实制造输出",
+      "status": "in_progress",
+      "pass_criteria": "Gerber/drill rendered and parsed; USB two NPTH, four PTH slots, annular rings, soldermask/paste, all board drill sizes and counts match native source. Missing CAM export is not pass. PCBA panel/rails/fiducials and two-sidedMic assembly/depaneling requirements separately approved; single6x8mm boardDRC0 is not an assembly-line release.",
+      "owner": "hardware/integration",
+      "evidence_type": "file",
+      "evidence": [
+        {
+          "path": "verification/h5/mic-left-cam-independent.json",
+          "sha256": "33d87479ea70c265b636cbb788702c30f4c8f2aacf0a4a1127d1236ce48e3895"
+        },
+        {
+          "path": "verification/h5/main-DFM-repair-cam-independent.json",
+          "sha256": "09758c69854df818da73e1b06edceb8f216c1b0c9c13ecb17dbea29e65c237a3"
+        },
+        {
+          "path": "verification/h5/four-board-final-cam-subset-independent.json",
+          "sha256": "ca68eec9888fce015c8c2fb348ac3c3a6078d2746fee1b60d81cb297fca4bfe0"
+        },
+        {
+          "path": "verification/h5/four-board-CAM-hole-copper-independent.json",
+          "sha256": "25b07012d6aa3b2697b13f7f7e9fc595d6ded178a8c3f8aade54cee5d2d6e114"
+        },
+        {
+          "path": "verification/h5/release-draft-CAM-hole-copper-independent.json",
+          "sha256": "acf2be1d097c5fafc3488518b712ce8bd335652f77c25908e5fac957382e3502"
+        },
+        {
+          "path": "verification/h5/release-draft-CAM-subset-independent.json",
+          "sha256": "dc0c9fb57d9580ab469e30e6f7802ec0d2f6273ee97cf6a2f9cae3f8e8ddb2f7"
+        }
+      ],
+      "attempts": [
+        {
+          "at_utc": "2026-12-05T17:54:19.606508+00:00",
+          "status": "pending",
+          "scope": "JLCstandardPCBA70x70minimum verified; bareFR4smallboard andstandardPCBArequirements distinct. Panel/rails/fiducial/depanelingprocess notyetreviewed; keepboardoutlinesunchanged."
+        },
+        {
+          "at_utc": "2026-12-05T18:08:15.973687+00:00",
+          "status": "in_progress",
+          "scope": "Real firstMicLeft nativeCAM parsed; copper connectivity/6uniqueholes/MICpaste/PTHnopaste pass. Exactbottompaste numericdifference and Gerberzerolengthdraw retained; full4boardfinalCAM/panel/stencil pending."
+        },
+        {
+          "at_utc": "2026-12-05T19:16:42.491457+00:00",
+          "status": "failed",
+          "scope": "Revised Main actual CAM: SW4 2x1 slots and six NPTH drills pass. Strict no-dark-flash check still fails because exporter emits 0.001mm centered sentinel flashes; nominal drilled removal is not factory CAM release. Main/Audio routing remains unfinished.",
+          "evidence": [
+            {
+              "path": "verification/h5/main-DFM-repair-cam-independent.json",
+              "sha256": "09758c69854df818da73e1b06edceb8f216c1b0c9c13ecb17dbea29e65c237a3"
+            }
+          ]
+        },
+        {
+          "at_utc": "2026-12-05T20:10:13.344106+00:00",
+          "status": "failed",
+          "scope": "First4nativeCAMparsed:allSMDpastepresent,Mic4correctwindows; genuine0603pasteoutsidecopper/NPTHsentinel/maskparsercoverage retained; nofactoryrelease."
+        },
+        {
+          "at_utc": "2026-12-05T20:10:13.344106+00:00",
+          "status": "failed",
+          "scope": "FirstCAMactualcopper:MainGND3groups BEFOREstitchrepair; other3boardsallfunctionalnetsconnected;0crossnetshorts/0viaforeigngapbelow.2. NewMainCAMpending."
+        },
+        {
+          "at_utc": "2026-12-05T20:20:45.485316+00:00",
+          "status": "passed",
+          "scope": "Finalrelease-draft4boardsallfunctionalnetsconnected/nointer-netshorts/allpadcenterscopper/viaforeignholegap>=.2; nominalsubsetonly."
+        },
+        {
+          "at_utc": "2026-12-05T20:20:45.485316+00:00",
+          "status": "failed",
+          "scope": "Real0603pasteoutsidecopper,NPTH1umcenterflash,maskmacro/arcreaderlimitations and factoryPOFV/panelDFM remainunpassed;4ZIPCRCpass."
+        }
+      ]
+    },
+    {
+      "id": "H5-MICPCB-01",
+      "title": "缩板焊盘与封装",
+      "status": "in_progress",
+      "pass_criteria": "Actual 6x8 candidate or revised dimensions, complete MIC/C0G footprints/paste, PTH wiring mapping and board tolerances verified, no missing components.",
+      "owner": "hardware/integration",
+      "evidence_type": "file",
+      "evidence": [
+        {
+          "path": "verification/h5/release-draft-CAM-subset-independent.json",
+          "sha256": "dc0c9fb57d9580ab469e30e6f7802ec0d2f6273ee97cf6a2f9cae3f8e8ddb2f7"
+        }
+      ],
+      "attempts": [
+        {
+          "at_utc": "2026-12-05T20:23:12.762360+00:00",
+          "status": "in_progress",
+          "scope": "Actual6x8two-layer/MIC4paste.55x.49/wire4PTH.5/C0Gpresent; numericpasteedgeandboard/assemblytolerance/panelpending."
+        }
+      ]
+    },
+    {
+      "id": "H5-WIRE-01",
+      "title": "完整线束",
+      "status": "in_progress",
+      "pass_criteria": "Actual FFC, Audio SH mates, mic wire solder/strain relief, speaker wire/gland represented; terminal count, mating, routing, bend and current bounds explicit.",
+      "owner": "root/integration",
+      "evidence_type": "file",
+      "evidence": [
+        {
+          "path": "verification/h5/harness-internals-intersection-independent.json",
+          "sha256": "3da43eaf97e589d77a0158603fbe2f25a4bcfa1f4f6f87e93a06fbfbf007466c"
+        }
+      ],
+      "attempts": [
+        {
+          "at_utc": "2026-12-05T17:45:31.140674+00:00",
+          "status": "passed",
+          "scope": "Actual modeled harness static subset screen passed; supplierbend/terminalend/strainrelief/maintenance unresolved."
+        }
+      ]
+    },
+    {
+      "id": "H5-MICPOSE-01",
+      "title": "实际麦孔距离",
+      "status": "passed",
+      "pass_criteria": "Compute actual MEMS top ports from current board transforms, >=40 mm; mouth separation alone is insufficient.",
+      "owner": "models/integration",
+      "evidence_type": "file",
+      "evidence": [
+        {
+          "path": "verification/h5/history/mic-candidate-d4d8f10/candidate-microphone-independent.json",
+          "sha256": "f535cfb2ced06b631a3d483a9654da037a2066eeac67b5cfc9bfbffd621168a7"
+        },
+        {
+          "path": "verification/h5/history/mic-tight-5ec818df/candidate-tight-microphone-independent.json",
+          "sha256": "f571906cb74f886c5af0fa4d082e76f72c5217fd93c0a5d56e29f08a81dfe185"
+        },
+        {
+          "path": "verification/h5/history/mic-tight-5ec818df/actual-mount-source-independent.json",
+          "sha256": "b80452b95dcb6c02e186cc05a67f9d909c382929aeb95782584dae67f215ba5e"
+        },
+        {
+          "path": "verification/h5/history/final-source-microphone-airpath-independent-a268607fc38f.json",
+          "sha256": "a268607fc38f9e9ac1283ac5db534be3f64f9e4fb61cf2255f809124032ad400",
+          "original_current_path": "verification/h5/final-source-microphone-airpath-independent.json"
+        },
+        {
+          "path": "verification/h5/final-source-microphone-airpath-independent.json",
+          "sha256": "6770a135e6ce6ff649b0c27d61af089f62b37f67f53d4252f4abceb9c5fb1fd3"
+        },
+        {
+          "path": "verification/h5/final-source-microphone-airpath-independent.json",
+          "sha256": "6770a135e6ce6ff649b0c27d61af089f62b37f67f53d4252f4abceb9c5fb1fd3"
+        }
+      ],
+      "attempts": [
+        {
+          "at_utc": "2026-12-05T17:29:41.720379+00:00",
+          "status": "in_progress",
+          "scope": "Withdrawn d4d8f10 candidate. Actual port44.0038mm correct and axial50mm clear, but mount bbox intersects Body120/127 triangles; finite cone rays find hair at13.83mm. No whole-geometry or acoustic acceptance; preserve failure and await new pose."
+        },
+        {
+          "at_utc": "2026-12-05T17:37:31.166574+00:00",
+          "status": "in_progress",
+          "scope": "Tight candidate actual ports42.031744mm and axial50mm clear; actual17 STL screen only cradle touches sourceBody left2/right3 internal-surface candidates. Full shell/wires/final ports not yet ready; off-axis Body14.01mm/hair risks retained. Earlier outside-skin failure remains."
+        },
+        {
+          "at_utc": "2026-12-05T19:16:42.491457+00:00",
+          "status": "passed",
+          "scope": "Final saved source and current rigid poses: nominal actual MEMS ports42.031744mm, installed allocation42.197893mm; geometry subset only, no acoustic approval.",
+          "evidence": [
+            {
+              "path": "verification/h5/final-source-microphone-airpath-independent.json",
+              "sha256": "a268607fc38f9e9ac1283ac5db534be3f64f9e4fb61cf2255f809124032ad400"
+            }
+          ]
+        },
+        {
+          "at_utc": "2026-12-05T20:10:13.344106+00:00",
+          "status": "passed",
+          "scope": "Actual MEMS nominal42.031744mm, installedheight-bound42.197893mm both>=40; thisgeometricspacingonly, voice/AECunmeasured."
+        },
+        {
+          "at_utc": "2026-12-05T20:20:45.485316+00:00",
+          "status": "passed",
+          "scope": "Finalsavedsourceactualnominal42.031744mm/installed42.197893mm>=40; sourcegeometryonly, acousticsunmeasured."
+        }
+      ]
+    },
+    {
+      "id": "H5-AIR-01",
+      "title": "源皮与声路",
+      "status": "in_progress",
+      "pass_criteria": "Actual final continuous sealed pickup duct and unobstructed mouth; published guide aperture/depth ratio and mesh/damping provisions audited. Check saved source triangles and actual installed mount/duct; off-axis cone hits recorded as sound-field risk, not an invented50mm all-angle clearance rule. Acoustic quality remains unmeasured.",
+      "owner": "models/integration",
+      "evidence_type": "file",
+      "evidence": [
+        {
+          "path": "verification/h5/history/mic-candidate-d4d8f10/candidate-microphone-independent.json",
+          "sha256": "f535cfb2ced06b631a3d483a9654da037a2066eeac67b5cfc9bfbffd621168a7"
+        },
+        {
+          "path": "verification/h5/history/mic-tight-5ec818df/candidate-tight-microphone-independent.json",
+          "sha256": "f571906cb74f886c5af0fa4d082e76f72c5217fd93c0a5d56e29f08a81dfe185"
+        },
+        {
+          "path": "verification/h5/history/mic-tight-5ec818df/actual-mount-source-independent.json",
+          "sha256": "b80452b95dcb6c02e186cc05a67f9d909c382929aeb95782584dae67f215ba5e"
+        },
+        {
+          "path": "verification/h5/central-mic-channel-failure-diagnostic.json",
+          "sha256": "f8052e379a3e6f20ce1e3ba7f03de770a1e4ea44d11061b1f3792c186669b70f"
+        },
+        {
+          "path": "verification/h5/history/segmented-air-2558d86cc6a9.json",
+          "sha256": "2558d86cc6a9e8596b83717041916df3332b0437e3ecbe64fccfbd22c12d4bcb",
+          "original_current_path": "verification/h5/segmented-mic-air-volume-independent.json"
+        },
+        {
+          "path": "verification/h5/segmented-mic-air-volume-independent.json",
+          "sha256": "08966167636ee33eae474d68678240d56732a7b92ac8e299480d7ede92389692"
+        },
+        {
+          "path": "verification/h5/history/final-source-microphone-airpath-independent-a268607fc38f.json",
+          "sha256": "a268607fc38f9e9ac1283ac5db534be3f64f9e4fb61cf2255f809124032ad400",
+          "original_current_path": "verification/h5/final-source-microphone-airpath-independent.json"
+        }
+      ],
+      "attempts": [
+        {
+          "at_utc": "2026-12-05T17:29:41.720379+00:00",
+          "status": "in_progress",
+          "scope": "Withdrawn d4d8f10 candidate. Actual port44.0038mm correct and axial50mm clear, but mount bbox intersects Body120/127 triangles; finite cone rays find hair at13.83mm. No whole-geometry or acoustic acceptance; preserve failure and await new pose."
+        },
+        {
+          "at_utc": "2026-12-05T17:37:31.166574+00:00",
+          "status": "in_progress",
+          "scope": "Tight candidate actual ports42.031744mm and axial50mm clear; actual17 STL screen only cradle touches sourceBody left2/right3 internal-surface candidates. Full shell/wires/final ports not yet ready; off-axis Body14.01mm/hair risks retained. Earlier outside-skin failure remains."
+        },
+        {
+          "at_utc": "2026-12-05T18:45:40.821426+00:00",
+          "status": "failed",
+          "scope": "Actual closed front retained ~3.07mm internal solid on MEMS axis although externalsource rays clear. Failurepreserved; subsequently repaired with actual airvolume Boolean.",
+          "evidence": "verification/h5/central-mic-channel-failure-diagnostic.json"
+        },
+        {
+          "at_utc": "2026-12-05T18:45:40.821426+00:00",
+          "status": "passed",
+          "scope": "Limited segmentedairvolume screen after true repair: front0, nominalbootcircle meshresidue<.001mm3; two axial50mm clear. Acoustic/seal/AEC untested.",
+          "evidence": "verification/h5/segmented-mic-air-volume-independent.json"
+        },
+        {
+          "at_utc": "2026-12-05T19:16:42.491457+00:00",
+          "status": "passed",
+          "scope": "Final a6b77 front: six segmented air volumes clear of shell, coincident boot microdifferences retained below0.001mm3. Central axis clear; side-cone Body/hair intersections remain14.01–24.71mm away. Seal/resonance/response/AEC unmeasured.",
+          "evidence": [
+            {
+              "path": "verification/h5/segmented-mic-air-volume-independent.json",
+              "sha256": "08966167636ee33eae474d68678240d56732a7b92ac8e299480d7ede92389692"
+            },
+            {
+              "path": "verification/h5/final-source-microphone-airpath-independent.json",
+              "sha256": "a268607fc38f9e9ac1283ac5db534be3f64f9e4fb61cf2255f809124032ad400"
+            }
+          ]
+        }
+      ],
+      "criteria_clarification": {
+        "source": "https://docs.espressif.com/projects/esp-sr/en/latest/esp32s3/audio_front_end/Espressif_Microphone_Design_Guidelines.html",
+        "reason": "Manufacturer specifies no arbitrary50mm cone clearance. Separate physical blocked mouth/duct from broader acoustic response risk. No real-sound acceptance weakened."
+      }
+    },
+    {
+      "id": "H5-CLIP-01",
+      "title": "夹具固定与遮蔽",
+      "status": "in_progress",
+      "pass_criteria": "Complete clips, positive retention/fasteners, back-side C0G and solder-wire envelopes; actual source skin conceals clips, no unsupported floating mount.",
+      "owner": "root/models/integration",
+      "evidence_type": "file",
+      "evidence": [
+        {
+          "path": "verification/h5/history/mic-candidate-d4d8f10/candidate-microphone-independent.json",
+          "sha256": "f535cfb2ced06b631a3d483a9654da037a2066eeac67b5cfc9bfbffd621168a7"
+        },
+        {
+          "path": "verification/h5/history/mic-tight-5ec818df/candidate-tight-microphone-independent.json",
+          "sha256": "f571906cb74f886c5af0fa4d082e76f72c5217fd93c0a5d56e29f08a81dfe185"
+        },
+        {
+          "path": "verification/h5/history/mic-tight-5ec818df/actual-mount-source-independent.json",
+          "sha256": "b80452b95dcb6c02e186cc05a67f9d909c382929aeb95782584dae67f215ba5e"
+        },
+        {
+          "path": "verification/h5/local-mic-mount-independent.json",
+          "sha256": "64a4d0810144317eb40dce207e132ace8bdd51b855bcb6992cf676dd033d4077"
+        }
+      ],
+      "attempts": [
+        {
+          "at_utc": "2026-12-05T17:29:41.720379+00:00",
+          "status": "failed",
+          "scope": "Withdrawn d4d8f10 candidate. Actual port44.0038mm correct and axial50mm clear, but mount bbox intersects Body120/127 triangles; finite cone rays find hair at13.83mm. No whole-geometry or acoustic acceptance; preserve failure and await new pose."
+        },
+        {
+          "at_utc": "2026-12-05T17:34:09.999432+00:00",
+          "status": "passed",
+          "scope": "Local17 STEP only: zero unexpected >.001mm3, cap gap.25mm, sampled nut/screw/backplate assembly paths. World source skin, full wires/tool/preload/strength excluded; previous withdrawn-pose failure remains."
+        },
+        {
+          "at_utc": "2026-12-05T17:37:31.166574+00:00",
+          "status": "in_progress",
+          "scope": "Tight candidate actual ports42.031744mm and axial50mm clear; actual17 STL screen only cradle touches sourceBody left2/right3 internal-surface candidates. Full shell/wires/final ports not yet ready; off-axis Body14.01mm/hair risks retained. Earlier outside-skin failure remains."
+        },
+        {
+          "at_utc": "2026-12-05T18:08:15.973687+00:00",
+          "status": "in_progress",
+          "scope": "Updated local17 STEP inclBslot:40checks pass, .25capgap; final fusedtorso/wires/preload/strength not covered."
+        }
+      ]
+    },
+    {
+      "id": "H5-SHELL-01",
+      "title": "真实闭壳分件",
+      "status": "in_progress",
+      "pass_criteria": "Body/skirt actual final exported parts are closed positive manifold solids without unsecured fragments; wall/parting openings and fastening allocation explicit. Local repaired cover does not pass whole character.",
+      "owner": "models/integration",
+      "evidence_type": "file",
+      "evidence": [
+        {
+          "path": "verification/h5/history/closed-assembly-ea8af79a6d22.json",
+          "sha256": "ea8af79a6d22141493a32fe8d537e7a4ca1ef8415b5d753b2c06974d76084eb5",
+          "original_current_path": "verification/h5/closed-shell-assembly-independent.json"
+        }
+      ],
+      "attempts": [
+        {
+          "at_utc": "2026-12-05T19:16:42.491457+00:00",
+          "status": "passed",
+          "scope": "Five declared engineering shells are positive closed single bodies. Entire character still includes unclosed head/hair/limbs/shoes/decorations; whole-character manufacturing criterion remains incomplete.",
+          "evidence": [
+            {
+              "path": "verification/h5/closed-shell-assembly-independent.json",
+              "sha256": "ea8af79a6d22141493a32fe8d537e7a4ca1ef8415b5d753b2c06974d76084eb5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H5-FIT-01",
+      "title": "全件干涉",
+      "status": "in_progress",
+      "pass_criteria": "All current default devices, boards, fasteners, full mates and wires enumerated and actual solids tested; allowable mating pairs explicit and unknown tolerances separate.",
+      "owner": "integration",
+      "evidence_type": "file",
+      "evidence": [
+        {
+          "path": "verification/h5/harness-internals-intersection-independent.json",
+          "sha256": "3da43eaf97e589d77a0158603fbe2f25a4bcfa1f4f6f87e93a06fbfbf007466c"
+        },
+        {
+          "path": "verification/h5/history/closed-assembly-586ae41c1e0c.json",
+          "sha256": "586ae41c1e0c25c88e20ffe732dee1ab9ab2f3c04f371991703861da6176190e",
+          "original_current_path": "verification/h5/closed-shell-assembly-independent.json"
+        },
+        {
+          "path": "verification/h5/history/closed-assembly-ea8af79a6d22.json",
+          "sha256": "ea8af79a6d22141493a32fe8d537e7a4ca1ef8415b5d753b2c06974d76084eb5",
+          "original_current_path": "verification/h5/closed-shell-assembly-independent.json"
+        },
+        {
+          "path": "verification/h5/closed-shell-assembly-independent.json",
+          "sha256": "483c3350785c3650e3b52666bf82db15b6cda406254c642fcd5cf29edf63ebf8"
+        }
+      ],
+      "attempts": [
+        {
+          "at_utc": "2026-12-05T17:45:31.140674+00:00",
+          "status": "passed",
+          "scope": "Declared288internal/support/harness positive closedSTLs,13explicit permitted contacts, zero unexpected>.01mm3; excludes new character shell/cover and unmodeled driverterminal."
+        },
+        {
+          "at_utc": "2026-12-05T18:08:15.973687+00:00",
+          "status": "in_progress",
+          "scope": "294 current declared STL entries (188internals/59harness/47support), allclosed; 0unexpected>.01;13intentional contacts. Newlyclosedtorso/skirt/cover excluded."
+        },
+        {
+          "at_utc": "2026-12-05T18:45:40.821426+00:00",
+          "status": "in_progress",
+          "scope": "Prior310engineeringentriesstaticpassed, but finalroute placements/shellserviceairway/grille repairs rolling; recompute finalbindings. Wholecharacter stillpartlydecorative/unclosed.",
+          "evidence": "verification/h5/closed-shell-assembly-independent.json"
+        },
+        {
+          "at_utc": "2026-12-05T19:16:42.491457+00:00",
+          "status": "passed",
+          "scope": "310 current declared physical/allocation entries,0unexpected intersections above0.01mm3,13allowedcontacts,52tiny intersections retained. Not worst-tolerance or final routing release.",
+          "evidence": [
+            {
+              "path": "verification/h5/closed-shell-assembly-independent.json",
+              "sha256": "ea8af79a6d22141493a32fe8d537e7a4ca1ef8415b5d753b2c06974d76084eb5"
+            }
+          ]
+        },
+        {
+          "at_utc": "2026-12-05T19:56:14.548754+00:00",
+          "status": "passed",
+          "scope": "Finaldc8457 fourlowparts:310entries,0unexpected>.01mm3,13intentional,52microresidues; no worsttolerance or fullprintability pass."
+        }
+      ]
+    },
+    {
+      "id": "H5-FASTENER-01",
+      "title": "螺孔夹紧与工具",
+      "status": "in_progress",
+      "pass_criteria": "Actual axes, clearances, nut insertion, screw engagement and load-bearing paths; real tool motion/driver class without decorative-skin load substitution.",
+      "owner": "root/integration",
+      "evidence_type": "file",
+      "evidence": [
+        {
+          "path": "verification/h5/local-mic-mount-independent.json",
+          "sha256": "64a4d0810144317eb40dce207e132ace8bdd51b855bcb6992cf676dd033d4077"
+        },
+        {
+          "path": "verification/h5/history/rear-tool-5283df24be23.json",
+          "sha256": "5283df24be231cb1318fcc5073b8ddf5e4b657265d4f65d3f7a78cc5c370280d",
+          "original_current_path": "verification/h5/rear-torso-tool-independent.json"
+        },
+        {
+          "path": "verification/h5/rear-torso-tool-independent.json",
+          "sha256": "dd67abc2ae333303eff14fdfa1fee05609bf01b3a0115955676df4f09eb38f4d"
+        }
+      ],
+      "attempts": [
+        {
+          "at_utc": "2026-12-05T17:34:09.999432+00:00",
+          "status": "passed",
+          "scope": "Local17 STEP only: zero unexpected >.001mm3, cap gap.25mm, sampled nut/screw/backplate assembly paths. World source skin, full wires/tool/preload/strength excluded; previous withdrawn-pose failure remains."
+        },
+        {
+          "at_utc": "2026-12-05T19:16:42.491457+00:00",
+          "status": "passed",
+          "scope": "Two actual rear-torso AF1.5 driver shafts clear final shells and67 source meshes; actual hand/handle, selected tool and fastener strength/torque remain unverified.",
+          "evidence": [
+            {
+              "path": "verification/h5/rear-torso-tool-independent.json",
+              "sha256": "5283df24be231cb1318fcc5073b8ddf5e4b657265d4f65d3f7a78cc5c370280d"
+            }
+          ]
+        },
+        {
+          "at_utc": "2026-12-05T20:20:45.485316+00:00",
+          "status": "passed",
+          "scope": "Finalsource rearAF1.5toolshaftpathclear; wholehand/toolSKU/torque/preloadnotqualified."
+        }
+      ]
+    },
+    {
+      "id": "H5-SERVICE-01",
+      "title": "完整拆装",
+      "status": "in_progress",
+      "pass_criteria": "Ordered removal/insertion sweeps include current shell, clips, wires and tools; no permanent part silently removed to obtain pass.",
+      "owner": "integration",
+      "evidence_type": "file",
+      "evidence": [
+        {
+          "path": "verification/h5/local-mic-mount-independent.json",
+          "sha256": "64a4d0810144317eb40dce207e132ace8bdd51b855bcb6992cf676dd033d4077"
+        },
+        {
+          "path": "verification/h5/history/complete-service-c1c7b1ee6464.json",
+          "sha256": "c1c7b1ee6464c9eb79580ba35b5bd978e7251c47119c8dfb2e94903a150630c5",
+          "original_current_path": "verification/h5/complete-service-path-independent.json"
+        },
+        {
+          "path": "verification/h5/main-nudge-service-independent.json",
+          "sha256": "46ddc9fad8abf78140fa7b8562b861f7dcdcd96f4675b248bb2a0b1d0c969af4"
+        },
+        {
+          "path": "verification/h5/history/complete-service-ce380733067f.json",
+          "sha256": "ce380733067f3d68832112e5e0cb20b3e40f4f3e00a7873d2b48d780f1e22102",
+          "original_current_path": "verification/h5/complete-service-path-independent.json"
+        },
+        {
+          "path": "verification/h5/fixed-tail-service-scope-validation.json",
+          "sha256": "6d6e513b6b83913839e677f817502126038185e6c03b16dca6dbab221f1e6e45"
+        },
+        {
+          "path": "verification/h5/complete-service-path-independent.json",
+          "sha256": "2967ef5d591fd470382344f243205407b31bef09478241168ff32c622324643a"
+        }
+      ],
+      "attempts": [
+        {
+          "at_utc": "2026-12-05T17:34:09.999432+00:00",
+          "status": "passed",
+          "scope": "Local17 STEP only: zero unexpected >.001mm3, cap gap.25mm, sampled nut/screw/backplate assembly paths. World source skin, full wires/tool/preload/strength excluded; previous withdrawn-pose failure remains."
+        },
+        {
+          "at_utc": "2026-12-05T18:45:40.821426+00:00",
+          "status": "failed",
+          "scope": "Twelveactualclosedpart path screens: bezel/skirt undercut, tray/C23/Mainheads/skirt, Main/skirt lift and rear/front interference; conservativelatchbox unresolved. Flexiblewire parking/toolaccess notproved.",
+          "evidence": "verification/h5/complete-service-path-independent.json"
+        },
+        {
+          "at_utc": "2026-12-05T18:45:40.821426+00:00",
+          "status": "failed",
+          "scope": "AlternativeMain−Y0.5 thenlift clearsactualchamferboardbutSW4hits skirtshell2.3813mm3; −Y1worse. Hiddenopening repair pending.",
+          "evidence": "verification/h5/main-nudge-service-independent.json"
+        },
+        {
+          "at_utc": "2026-12-05T19:16:42.491457+00:00",
+          "status": "passed",
+          "scope": "13subsetpasses; selected sequence0fail. Unused Audio-in-place conservative latch box remains failed. OpenMainFH12 only, Audio stays latched and exits withtray+FFC; actualMain−Y0.5,+Z16.5,+Y65.5. Flexiblewireparking/handgrip/repeatedmating not approved.",
+          "evidence": [
+            {
+              "path": "verification/h5/complete-service-path-independent.json",
+              "sha256": "ce380733067f3d68832112e5e0cb20b3e40f4f3e00a7873d2b48d780f1e22102"
+            },
+            {
+              "path": "verification/h5/fixed-tail-service-scope-validation.json",
+              "sha256": "6d6e513b6b83913839e677f817502126038185e6c03b16dca6dbab221f1e6e45"
+            }
+          ]
+        },
+        {
+          "at_utc": "2026-12-05T19:56:14.548754+00:00",
+          "status": "passed",
+          "scope": "Finalnativefourlowparts:selectedsequence13subsets pass,0selectedfailure; nonselectedAudioinplacelatchboxfailure retained; hands/flexibleparking pending."
+        }
+      ]
+    },
+    {
+      "id": "H5-RF-01",
+      "title": "天线禁区",
+      "status": "in_progress",
+      "pass_criteria": "All-layer antenna copper keepout and actual metal/wire objects checked against defined15mm domain; RF performance remains physical test.",
+      "owner": "hardware/integration",
+      "evidence_type": "file",
+      "evidence": [
+        {
+          "path": "verification/h5/main-plus2z-rf-sensitivity.json",
+          "sha256": "92582a89920b1f86050c846036c13734c75bb7c449c912e607f7ac3c9c94525b"
+        },
+        {
+          "path": "verification/h5/history/rf-16ca2e037c58.json",
+          "sha256": "16ca2e037c583ea8b896a74eb6a0c8a14376bbd8ab8877da9b64da858930789d",
+          "original_current_path": "verification/h5/final-native-pose-rf-independent.json"
+        },
+        {
+          "path": "verification/h5/final-native-pose-rf-independent.json",
+          "sha256": "9304a59fa560a0298a03a0d3d6b2c67c82627355cca72a70a154ce29f2676832"
+        }
+      ],
+      "attempts": [
+        {
+          "at_utc": "2026-12-05T18:12:20.689035+00:00",
+          "status": "failed",
+          "scope": "Current RF mate/speakerwire intrusion and proposedMain+2Z Audio conflict; redesignawaiting."
+        },
+        {
+          "at_utc": "2026-12-05T19:16:42.491457+00:00",
+          "status": "passed",
+          "scope": "Current MainZ87/AudioZ106 external conductor subset clear of15mm domain. Native all-layer Main copper/return and physical RF performance remain pending.",
+          "evidence": [
+            {
+              "path": "verification/h5/final-native-pose-rf-independent.json",
+              "sha256": "16ca2e037c583ea8b896a74eb6a0c8a14376bbd8ab8877da9b64da858930789d"
+            }
+          ]
+        },
+        {
+          "at_utc": "2026-12-05T19:56:14.548754+00:00",
+          "status": "passed",
+          "scope": "Finalplacementexternal15mmboxconductor0intrusion; ownMain copper/RFmeasurement separate."
+        }
+      ]
+    },
+    {
+      "id": "H5-STABILITY-01",
+      "title": "新质量稳定性",
+      "status": "passed",
+      "pass_criteria": "Recompute actual part mass/COM and declared uncertainty; four-foot R0 worst-case worldZ300 tipping>=1.2N. Missing-foot, sliding and unsupported mass assumptions separately reported.",
+      "owner": "integration",
+      "evidence_type": "file",
+      "evidence": [
+        {
+          "path": "verification/h5/history/current-stability-26be075cbed1.json",
+          "sha256": "26be075cbed1ed4e6574c18cb64148def72c6c249ee3174bfa9b1c6ab78d9107",
+          "original_current_path": "verification/h5/h5-current-stability-independent.json"
+        },
+        {
+          "path": "verification/h5/history/current-stability-9348cb94a1f8.json",
+          "sha256": "9348cb94a1f8205d85adb3018fbe18a9cbd9de6e362bff35b870d762532d2e87",
+          "original_current_path": "verification/h5/h5-current-stability-independent.json"
+        },
+        {
+          "path": "verification/h5/h5-current-stability-independent.json",
+          "sha256": "05befdcb2d504523b31a03997df5368eefa6dbffe26362e12be32dd90b900d5b"
+        },
+        {
+          "path": "verification/h5/h5-current-stability-independent.json",
+          "sha256": "05befdcb2d504523b31a03997df5368eefa6dbffe26362e12be32dd90b900d5b"
+        }
+      ],
+      "attempts": [
+        {
+          "at_utc": "2026-12-05T18:45:40.821426+00:00",
+          "status": "in_progress",
+          "scope": "Recomputed realfiveclosedparts+newS5 withunclosedpartuncertainty; all20% R0F3001.3689N and zero-unweighedlowercredits1.20744N. Finalsmallgeometrychanges to rebind; missingfoot/friction separate.",
+          "evidence": "verification/h5/h5-current-stability-independent.json"
+        },
+        {
+          "at_utc": "2026-12-05T19:16:42.491457+00:00",
+          "status": "passed",
+          "scope": "Final declared CADmass980.5020g. Four-foot all20% Fworld300=1.367592N; zeroallunweighedlowercredit sensitivity1.204929N barely exceeds1.2N. Missingfoot fails, friction/strength/actualmass remain unmeasured.",
+          "evidence": [
+            {
+              "path": "verification/h5/h5-current-stability-independent.json",
+              "sha256": "9348cb94a1f8205d85adb3018fbe18a9cbd9de6e362bff35b870d762532d2e87"
+            }
+          ]
+        },
+        {
+          "at_utc": "2026-12-05T19:56:14.548754+00:00",
+          "status": "passed",
+          "scope": "Recomputedfinalplacement;all20headtop1.367592N,zero-unweighedcredit1.204929N;missingfootfailure/unknownfriction retained."
+        },
+        {
+          "at_utc": "2026-12-05T20:10:13.344106+00:00",
+          "status": "passed",
+          "scope": "PASS declaredidealstaticfourfootmodelonly: all20headZ3001.367592N; zeroallunweighedlowercredit1.204929N only0.004929Nabove1.2target. Missingfoot/sliding/strength/prototype remainunpassed."
+        }
+      ]
+    },
+    {
+      "id": "H5-THERMAL-01",
+      "title": "功耗热声隔离设计",
+      "status": "in_progress",
+      "pass_criteria": "Current corner power/heat budget plus electronic ventilation and isolated speaker rear cavity/front duct checked; no reliance on unimplemented limiter.",
+      "owner": "root/integration",
+      "evidence_type": "file",
+      "evidence": [
+        {
+          "path": "verification/h5/thermal-boundary-independent.json",
+          "sha256": "ef6eebc708e46f9909f5d24d96f3f3b5750f76f559159d5a393277a4298c96ce"
+        }
+      ],
+      "attempts": [
+        {
+          "at_utc": "2026-12-05T17:45:31.140674+00:00",
+          "status": "passed",
+          "scope": "DCwholeinput accounting15 scenarios; 4.1197W atPA80% and4.4133W atPA65%/4.7V selectedcontinuouscorner. Not a measuredmax/temperature or validatedventarea."
+        }
+      ]
+    },
+    {
+      "id": "H5-VIS-01",
+      "title": "外观人工核对",
+      "status": "pending",
+      "pass_criteria": "Actual updated whole-product views supplied; user explicitly approves. Authorization to continue is not appearance acceptance.",
+      "owner": "user",
+      "evidence_type": "manual",
+      "evidence": [],
+      "attempts": []
+    },
+    {
+      "id": "H5-PHYS-01",
+      "title": "实物声学热射频与力学",
+      "status": "pending",
+      "pass_criteria": "Measured prototype evidence with named setup and limits; remains pending until actual hardware exists and tests run.",
+      "owner": "engineering",
+      "evidence_type": "physical",
+      "evidence": [],
+      "attempts": []
+    },
+    {
+      "id": "H5-DELIVERY-01",
+      "title": "交付回读与边界",
+      "status": "in_progress",
+      "pass_criteria": "Editable H1D and complete declared mechanical artifacts independently reopen/read back; manifests and final checks bound; unresolved items honestly listed and prior evidence retained.",
+      "owner": "root/integration",
+      "evidence_type": "file",
+      "evidence": [
+        {
+          "path": "verification/h5/final-scene-manifest-independent.json",
+          "sha256": "434e232e862062073aa93aab615ca6332842ab6a97cec185bcde8315490b407a"
+        },
+        {
+          "path": "verification/h5/final-scene-manifest-independent.json",
+          "sha256": "434e232e862062073aa93aab615ca6332842ab6a97cec185bcde8315490b407a"
+        },
+        {
+          "path": "verification/h5/final-independent-review.md",
+          "sha256": "a742f47ab4b5e313885225cb57216e73218570bff2e74aa0b1cd6ea74cf94fd5"
+        }
+      ],
+      "attempts": [
+        {
+          "at_utc": "2026-12-05T20:10:13.344106+00:00",
+          "status": "passed",
+          "scope": "65scene/currentinterfacehashchecks pass; ZIPCRCbyrootlaterinverification/H5-delivery.json, no selfreferentialpackagematrixpass."
+        },
+        {
+          "at_utc": "2026-12-05T20:20:45.485316+00:00",
+          "status": "passed",
+          "scope": "Current64skinfiles+interface65hashchecks pass; finalouterZIPCRC/SHApendingrootverification/H5-delivery.json; nofactoryrelease."
+        },
+        {
+          "at_utc": "2026-12-05T20:23:12.762360+00:00",
+          "status": "passed",
+          "scope": "Finalboundedreviewwritten; externalpackageCRC/SHApendingrootH5-delivery.json."
+        }
+      ]
+    }
+  ],
+  "current_evidence_resolution": {
+    "at_utc": "2026-12-05T19:16:42.491457+00:00",
+    "resolved_historical_bindings": [
+      [
+        "H5-AIR-01",
+        "verification/h5/history/segmented-air-2558d86cc6a9.json"
+      ],
+      [
+        "H5-FIT-01",
+        "verification/h5/history/closed-assembly-586ae41c1e0c.json"
+      ],
+      [
+        "H5-SERVICE-01",
+        "verification/h5/history/complete-service-c1c7b1ee6464.json"
+      ],
+      [
+        "H5-STABILITY-01",
+        "verification/h5/history/current-stability-26be075cbed1.json"
+      ]
+    ],
+    "unresolved_historical_bindings": []
+  },
+  "current_summary": {
+    "passed_ids": [
+      "H5-NET-01",
+      "H5-DRC-01",
+      "H5-MICPOSE-01",
+      "H5-STABILITY-01"
+    ],
+    "manufacturing_release": false,
+    "whole_character_printable": false,
+    "user_appearance_approved": false,
+    "physical_tests_passed": false,
+    "packaging_verification_external": "verification/H5-delivery.json (root-produced after this matrix freezes)"
+  }
+}

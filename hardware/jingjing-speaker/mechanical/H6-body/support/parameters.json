@@ -1,0 +1,84 @@
+{
+  "revision": "S6-three-fixed-point-03-OD8-bearing",
+  "units": "mm",
+  "base": {
+    "width": 160,
+    "depth": 150,
+    "center_y": 10,
+    "corner_radius": 18,
+    "top_z": 0,
+    "shell_bottom_z": -17,
+    "cover_bottom_z": -19,
+    "ground_z": -23
+  },
+  "ballast": {
+    "width": 146,
+    "depth": 136,
+    "thickness": 12,
+    "bottom_z": -16,
+    "center_y": 10,
+    "corner_radius": 12
+  },
+  "feet_xy": [
+    [
+      -67,
+      -30
+    ],
+    [
+      67,
+      -30
+    ],
+    [
+      0,
+      73.5
+    ]
+  ],
+  "cover_fix_xy": [
+    [
+      -62,
+      -53
+    ],
+    [
+      62,
+      -53
+    ],
+    [
+      -62,
+      73
+    ],
+    [
+      62,
+      73
+    ]
+  ],
+  "root_holes_xy": [
+    [
+      -5,
+      36
+    ],
+    [
+      5,
+      36
+    ],
+    [
+      -5,
+      48
+    ],
+    [
+      5,
+      48
+    ]
+  ],
+  "minimum_tipping_threshold_N": 1.5,
+  "force_world_z_mm": 300,
+  "minimum_incline_deg": 10,
+  "density_interval_fraction": 0.2,
+  "notes": [
+    "Three specified contact centres form the support polygon; do not promise stability after losing one of three feet.",
+    "Steel insert carries the three captive foot nuts directly; printed cover is not the ballast-to-foot load path.",
+    "Keep the complete character and upper fork at their frozen H5 world coordinates.",
+    "Only the base grows from130x120x16 to160x150x19mm; ground moves from-19 to-23.",
+    "Density, material and thread envelopes are design assumptions; purchase tolerances, torque, friction and testing pending.",
+    "Three fixed-height feet, not adjustable studs. Each clamp uses3mm steel spacer and external-hex M3x12 bolt with supplier pre-applied locking patch; torque and tolerance still require validation."
+  ]
+}

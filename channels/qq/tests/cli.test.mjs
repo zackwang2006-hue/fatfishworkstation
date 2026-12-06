@@ -1,0 +1,30 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {spawnSync,spawn} from 'node:child_process';import {mkdtempSync,mkdirSync,writeFileSync,readFileSync,existsSync,copyFileSync,unlinkSync} from 'node:fs';import {join,resolve} from 'node:path';import {fileURLToPath} from 'node:url';import {createServer} from 'node:http';import {createHmac} from 'node:crypto';import {once} from 'node:events';import {setTimeout as delay} from 'node:timers/promises';
+import {Gateway,hash} from '../gateway.mjs';import {fixture,config} from './helpers.mjs';
+const cli=fileURLToPath(new URL('../cli.mjs',import.meta.url));
+function directory(){const root=resolve('evidence/private');mkdirSync(root,{recursive:true});return mkdtempSync(join(root,'cli-'));}
+const run=(dir,args)=>spawnSync(process.execPath,[cli,...args],{encoding:'utf8',env:{...process.env,JINGJING_QQ_DATA:dir}});
+test('separate process: initialize without overwriting secrets and respect directory lock',()=>{const dir=directory();assert.equal(run(dir,['init']).status,0);assert.equal(run(dir,['init']).status,1);writeFileSync(join(dir,'gateway.lock'),'fixture');assert.equal(run(dir,['status']).status,1);assert.equal(readFileSync(join(dir,'gateway.lock'),'utf8'),'fixture');});
+test('separate process: verified backup/restore quarantines pending events, reviews and sends',()=>{
+ const dir=directory(),cfg=join(dir,'qq.credentials.local.json');writeFileSync(cfg,JSON.stringify(config));let g=new Gateway(join(dir,'gateway.sqlite'),config);
+ g.put('event','old',{id:'old',status:'queued'});g.put('review','old',{id:'old',used:false});g.enqueue('pending','sensitive fixture');g.put('meta','rules',{event:{enabled:true,since:0}});g.close();
+ const backup=join(dir,'backup.sqlite');assert.equal(run(dir,['backup',backup]).status,0);const manifest=JSON.parse(readFileSync(backup+'.manifest.json','utf8'));assert.equal(manifest.sha256,hash(readFileSync(backup)));
+ const target=directory();copyFileSync(cfg,join(target,'qq.credentials.local.json'));assert.equal(run(target,['restore',backup]).status,0);g=new Gateway(join(target,'gateway.sqlite'),config);assert.equal(g.get('event','old').status,'failed');assert.equal(g.get('review','old').used,true);assert.equal(g.all('outbox')[0].state,'uncertain');assert.equal(g.get('meta','rules').event.enabled,false);g.close();assert.equal(run(target,['restore',backup]).status,1);
+ const tampered=directory();copyFileSync(cfg,join(tampered,'qq.credentials.local.json'));writeFileSync(backup,'corrupted');assert.equal(run(tampered,['restore',backup]).status,1);assert(!existsSync(join(tampered,'gateway.sqlite')));
+});
+test('separate process: rotation preserves dedupe, invalidates reviews, rejects identity change',()=>{const dir=directory(),cfg=join(dir,'qq.credentials.local.json');writeFileSync(cfg,JSON.stringify(config));let g=new Gateway(join(dir,'gateway.sqlite'),config);g.put('event','old',{id:'old',status:'done'});g.put('review','old',{id:'old',used:false});g.close();const next={...config,webhookSecret:'n'.repeat(32)},candidate=join(dir,'next.credentials.local.json');writeFileSync(candidate,JSON.stringify(next));assert.equal(run(dir,['rotate',candidate]).status,0);g=new Gateway(join(dir,'gateway.sqlite'),next);assert.equal(g.get('event','old').status,'done');assert.equal(g.get('review','old').used,true);g.close();writeFileSync(candidate,JSON.stringify({...next,ownerQQ:'1111111'}));assert.equal(run(dir,['rotate',candidate]).status,1);});
+test('persisted outbound pacing prevents restart burst',async t=>{const f=fixture(t,{sendIntervalMs:1000});f.g.enqueue('a','first');f.g.enqueue('b','second');await f.g.tick();assert.equal(f.sent.length,1);f.reopen();await f.g.tick();assert.equal(f.sent.length,1);f.advance(1000);await f.g.tick();assert.equal(f.sent.length,2);});
+test('actual gateway process crash during HTTP send recovers uncertain without automatic resend',async t=>{
+ const dir=directory();let reached=false;
+ const backend=createServer((req,res)=>{res.setHeader('Content-Type','application/json');res.end(JSON.stringify({epoch:config.epoch,device_id:'actor'}));});
+ const bot=createServer(async(req,res)=>{for await(const chunk of req){}if(req.url==='/send_private_msg'){reached=true;return;}res.setHeader('Content-Type','application/json');res.end(JSON.stringify({status:'ok',retcode:0,data:{user_id:Number(config.selfQQ)}}));});
+ for(const s of [backend,bot])await new Promise(r=>s.listen(0,'127.0.0.1',r));
+ const cfg={...config,backendUrl:'http://127.0.0.1:'+backend.address().port,onebotUrl:'http://127.0.0.1:'+bot.address().port};writeFileSync(join(dir,'qq.credentials.local.json'),JSON.stringify(cfg));
+ const child=spawn(process.execPath,[cli,'start'],{windowsHide:true,stdio:['ignore','pipe','pipe'],env:{...process.env,JINGJING_QQ_DATA:dir}});let output='';child.stdout.on('data',x=>output+=x);child.stderr.on('data',()=>{});
+ t.after(async()=>{if(child.exitCode===null&&child.signalCode===null){const stopped=once(child,'exit');child.kill('SIGKILL');await stopped;}for(const s of [backend,bot]){s.closeAllConnections();await new Promise(r=>s.close(r));}});
+ for(let i=0;i<100&&!output.includes('4192');i++)await delay(50);assert.match(output,/4192/);
+ const raw=JSON.stringify({post_type:'message',message_type:'private',sub_type:'friend',self_id:Number(cfg.selfQQ),user_id:Number(cfg.ownerQQ),message_id:1,time:Math.floor(Date.now()/1000),message:'/帮助'});
+ const result=await fetch('http://127.0.0.1:4192/onebot/events',{method:'POST',headers:{'X-Self-ID':cfg.selfQQ,'X-Signature':'sha1='+createHmac('sha1',cfg.webhookSecret).update(raw).digest('hex')},body:raw});assert.equal(result.status,204);
+ for(let i=0;i<100&&!reached;i++)await delay(50);assert(reached);const stopped=once(child,'exit');child.kill('SIGKILL');await stopped;
+ const lock=join(dir,'gateway.lock');assert.equal(readFileSync(lock,'utf8'),String(child.pid));unlinkSync(lock);
+ const status=run(dir,['status']);assert.equal(status.status,0);const state=JSON.parse(status.stdout);assert.equal(state.outbox[0].state,'uncertain');assert.equal(state.outbox[0].error,'RESTART_DURING_SEND');
+});

@@ -1,0 +1,30 @@
+"""Author-side bounded shoulder exit channels; original mechanical base protected locally."""
+from pathlib import Path
+import json,hashlib,datetime
+import numpy as np,trimesh,manifold3d as mf
+D=Path(__file__).resolve().parents[1];B=D.parents[1];C=D/'joints/construction';sources=[]
+def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+def load(p):
+ sources.append({'path':p.relative_to(B).as_posix(),'sha256':sha(p)})
+ m=trimesh.load_mesh(p,process=True);assert m.is_volume and len(m.split(only_watertight=False))==1
+ s=mf.Manifold(mf.Mesh64(np.asarray(m.vertices,np.float64),np.asarray(m.faces,np.uint64)));assert s.status()==mf.Error.NoError
+ return m,s
+def export(s,p):
+ z=s.to_mesh64();m=trimesh.Trimesh(np.asarray(z.vert_properties)[:,:3],np.asarray(z.tri_verts),process=False);m.export(p,file_type='stl_ascii');return trimesh.load_mesh(p,process=True)
+fm,front=load(D/'joints/output/H6_front_dressed_roundtrip.stl');assert sha(D/'joints/output/H6_front_dressed_roundtrip.stl')=='376f4de02859c3b006b624657c0db80a8e32278050da37ca0bc8c952b1769a5f'
+_,base=load(D/'arm-joints/output/H6_front_torso_arm_mount.stl')
+diagnosis=B/'verification/h6/reassigned-arm-motion-localization.json';sources.append({'path':diagnosis.relative_to(B).as_posix(),'sha256':sha(diagnosis)})
+checks=[];out=front
+for side,sgn in [('Left',-1),('Right',1)]:
+ for label,lo,hi in [('constant_tab',[19.4,-12.9,187.3],[40,-8.1,199.7]),('sleeve_edge',[25.25,-2.0,190.2],[40,.05,193.5]),('shoulder_edge',[27.5,8.0,203.7],[40,16.5,205.5])]:
+  lo=np.array(lo,float);hi=np.array(hi,float)
+  if sgn<0:lo[0],hi[0]=-hi[0],-lo[0]
+  box=mf.Manifold.cube((hi-lo).tolist()).translate(lo.tolist())
+  # Only a bounded negative is clipped against the base; never split/reunion the entire front/base surface.
+  cutter=box-base
+  removal=abs((out^cutter).volume());protection=abs((base^cutter).volume());out=out-cutter
+  checks.append({'side':side,'feature':label,'bbox_mm':[lo.tolist(),hi.tolist()],'removed_mm3':removal,'cutter_hits_base_mm3':protection})
+  print(checks[-1],flush=True)
+p=C/'H6_front_arm_exit_local_trial.stl';m=export(out,p);parts=m.split(only_watertight=False)
+r={'status':'AUTHOR_LOCAL_CHANNEL_CANDIDATE_NOT_INDEPENDENT_SERVICE_APPROVAL','sources':sources,'operations':checks,'output':{'path':p.relative_to(B).as_posix(),'sha256':sha(p),'faces':len(m.faces),'volume_mm3':float(m.volume),'closed':bool(m.is_volume),'components':len(parts),'component_data':[{'volume_mm3':float(q.volume),'faces':len(q.faces),'closed':bool(q.is_volume),'bounds_mm':q.bounds.tolist()}for q in parts]},'base_missing_before_mm3':abs((base-front).volume()),'base_missing_after_mm3':abs((base-out).volume()),'created_utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'limits':['Constant-section tongue exit is conservatively represented by a finite rectangular channel; sleeve/shoulder channels derive from actual collision bounds.','The original mechanical base is removed only from these bounded negative cutters; no global base/art coplanar reconstruction.','Independent actual-STL/interface/path checks and whole-body static checks remain required.','Clearance is geometric only, not resin shrinkage/tolerance/strength acceptance.']}
+(D/'evidence/front-arm-exit-local-author-trial.json').write_text(json.dumps(r,indent=2)+'\n','utf8');print(json.dumps({k:v for k,v in r['output'].items()if k!='component_data'}),flush=True)

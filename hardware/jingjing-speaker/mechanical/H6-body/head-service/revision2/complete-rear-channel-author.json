@@ -1,0 +1,106 @@
+{
+  "status": "BOUNDED_FULL_PATH_REAR_CHANNEL_CANDIDATE_AWAITING_INDEPENDENT_SERVICE",
+  "sources": [
+    {
+      "path": "mechanical/H6-body/head-service/revision2/H6_rear_hair_hidden_service.stl",
+      "sha256": "a5b263ab29ff1c73afec55534195435c8cb0fab53aa2b56e8ecb9e2efcb90b73"
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_curved_cover_lower_panel_service.stl",
+      "sha256": "c5bfeca4404abdbf187cd4eb52c498ea9664f0e2c5c2c748016d67e387f0279c"
+    }
+  ],
+  "localization_source": {
+    "path": "mechanical/H6-body/head-service/revision2/rear-cover-full-path-diagnostic.json",
+    "sha256": "8cb7cdf2de953fb6beeb9efacc7af90e942db31c40cf465c274b392ea6b4edef"
+  },
+  "windows": [
+    {
+      "window": "left_lower",
+      "bounds_mm": [
+        [
+          -32.75,
+          13.1,
+          145.4
+        ],
+        [
+          -31.0,
+          14.9,
+          147.6
+        ]
+      ],
+      "actual_removed_mm3": 0.2597299822806273,
+      "actual_removed_bounds_mm": [
+        -32.600365166158035,
+        13.223956378795698,
+        145.55938282838423,
+        -31.259149324287804,
+        14.396374890543171,
+        147.09816247817275
+      ],
+      "method": "Actual cover within source window swept continuously-45mmY with0.03mm box clearance, then bounded to the explicit inner-curl window."
+    },
+    {
+      "window": "right_lower",
+      "bounds_mm": [
+        [
+          30.9,
+          13.1,
+          145.4
+        ],
+        [
+          32.1,
+          14.9,
+          147.6
+        ]
+      ],
+      "actual_removed_mm3": 0.14784370145499492,
+      "actual_removed_bounds_mm": [
+        31.09794044494629,
+        13.763768254655606,
+        146.5684841542811,
+        31.964447237328216,
+        14.655573135741445,
+        147.3418731689453
+      ],
+      "method": "Actual cover within source window swept continuously-45mmY with0.03mm box clearance, then bounded to the explicit inner-curl window."
+    },
+    {
+      "window": "left_upper",
+      "bounds_mm": [
+        [
+          -36.85,
+          9.5,
+          149.0
+        ],
+        [
+          -35.5,
+          10.9,
+          150.5
+        ]
+      ],
+      "actual_removed_mm3": 0.14095693552256988,
+      "actual_removed_bounds_mm": [
+        -36.677308349609376,
+        9.57042292950192,
+        149.0714682467908,
+        -35.67619324631715,
+        10.769396915875209,
+        150.3488994238182
+      ],
+      "method": "Actual cover within source window swept continuously-45mmY with0.03mm box clearance, then bounded to the explicit inner-curl window."
+    }
+  ],
+  "explicit_inner_finishing_residues": [],
+  "output": {
+    "path": "mechanical/H6-body/head-service/revision2/H6_rear_hair_hidden_service_complete.stl",
+    "sha256": "bc05db57b5e1f2de7f4e05b4e7f7fa798feb476819fab5ac9a39a2b078f2087c",
+    "faces": 74044,
+    "volume_mm3": 26944.56611042601,
+    "single_closed_all_edges_two": true
+  },
+  "limits": [
+    "Bounded inner-return material removed; actual exterior/strength/printing and full path independent verification remain separate.",
+    "No front module, core, P01/P02/P04 or hardware file edited."
+  ]
+}

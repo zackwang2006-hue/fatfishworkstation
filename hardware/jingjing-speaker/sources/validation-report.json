@@ -1,0 +1,26 @@
+{
+  "checked_at_utc": "2026-12-05T12:49:28.357782+00:00",
+  "status": "PASS_H0_DATA_CHECKS_ONLY",
+  "checks": [
+    "11 PDF signatures, byte lengths and SHA256 hashes valid",
+    "Every evidence reference identifies a downloaded source and an in-range PDF page",
+    "9 component pin lists have unique pads and valid power-domain pad references",
+    "GPIO draft matches module pad mapping, has no duplicate allocation, excludes N16R8 internal PSRAM GPIOs"
+  ],
+  "not_checked": [
+    "Symbol graphics against all pin electrical types",
+    "PCB footprint dimensions/land pattern",
+    "Native EDA ERC/DRC",
+    "Complete netlist and power sequencing",
+    "Driver audio framing",
+    "Electrical/acoustic/thermal measurements"
+  ],
+  "open_gate_ids": [
+    "ELEC-H1-01",
+    "ELEC-H1-02",
+    "ELEC-H1-03",
+    "ELEC-H1-04",
+    "ELEC-H1-05",
+    "ELEC-H1-06"
+  ]
+}

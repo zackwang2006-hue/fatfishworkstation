@@ -1,0 +1,1739 @@
+{
+  "status": "BLANK_NOT_MEASURED",
+  "cases": [
+    {
+      "case_id": "Audio-75x75/A-up",
+      "operator": null,
+      "date": null,
+      "machine": null,
+      "instrument_calibration": null,
+      "rows": [
+        {
+          "id": "lot_material",
+          "instruction": "Certificates, grade/laminate batch, blank thickness; finish/ESD verification",
+          "acceptance_basis": "PENDING_SUPPLIER",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "guide_bore",
+          "instruction": "Measure both guide diameters at mouth and engagement end; cylindricity and axis",
+          "acceptance_basis": "ENGINEERING_CANDIDATE",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "pin_diameter",
+          "instruction": "Stem/tip minimum/maximum along actual guiding length",
+          "acceptance_basis": "1.84..1.86",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "pin_Ap_tip",
+          "instruction": "Flange bottom to tip after deburring",
+          "acceptance_basis": "22.33..22.37",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "flange",
+          "instruction": "OD/thickness/key flats; corner and face condition",
+          "acceptance_basis": "dimensions.json",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "pocket",
+          "instruction": "Depth/OD/key flats at both stations",
+          "acceptance_basis": "dimensions.json",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "local_e",
+          "instruction": "Assembled keeper surface at each locator relative A; do not duplicate flatness term",
+          "acceptance_basis": "-0.02..0.02 sensitivity, not accepted capability",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "axial_float",
+          "instruction": "Measure pin travel at each locator after keeper fully seated",
+          "acceptance_basis": "0.06..0.14",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "guide_pitch",
+          "instruction": "Axis pitch, transverse mismatch, perpendicularity to A",
+          "acceptance_basis": "candidate +/-0.02 pitch/transverse; measured actual fit controls",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "panel_holes",
+          "instruction": "Both actual NPTH diameter/form/centers; no single-hole substitution",
+          "acceptance_basis": "vendor limits unresolved",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "tip_pair",
+          "instruction": "Actual keyed tip pattern at both axial stops, biased toward fit extremes",
+          "acceptance_basis": "functional paired GO/NO-GO plan pending gauge design",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "key_clocking",
+          "instruction": "Measure free rotation and tip flat direction vs Cp",
+          "acceptance_basis": "actual fit; ideal maximum is not certificate",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "panel_seat",
+          "instruction": "Both locators engage; all side stops and lower contact patches clear, no force",
+          "acceptance_basis": "zero-force seating by approved method; force threshold null",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "shim",
+          "instruction": "Select actual two shims from panel/contact maps; do not use only nominal panel thickness",
+          "acceptance_basis": "zero nominal compression formula; preload target null",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "washer",
+          "instruction": "ID/OD/thickness per actual lot",
+          "acceptance_basis": "DIN125 actual official ranges",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "long_screw",
+          "instruction": "Underhead length/head/socket depth; complete threaded region/chamfer",
+          "acceptance_basis": "29.7..30.3 incoming engineering limit",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "short_screw",
+          "instruction": "Underhead length/head/socket depth; complete threaded region",
+          "acceptance_basis": "9.8..10.2 incoming engineering limit",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "nut",
+          "instruction": "AF/across-corners/height/washer face/entry chamfer; seating/no-spin",
+          "acceptance_basis": "catalog plus physical capture check",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "thread_gauge",
+          "instruction": "Confirm RH M3x0.5 class and calibrated GO/NO-GO pairing",
+          "acceptance_basis": "supplier agreement pending",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "thread_engagement",
+          "instruction": "Usable full-flank overlap excluding screw/nut chamfers; actual tip exposure",
+          "acceptance_basis": "required minimum not yet load-qualified",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "real_tool",
+          "instruction": "Purchased HexPlus/ball-end and nutdriver seating, depth and actual same-stack access",
+          "acceptance_basis": "AF2.48 probe cannot certify AF2.5 purchased tool",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "machine_mount",
+          "instruction": "Pattern/fasteners/flat feet/table gap and screw ends",
+          "acceptance_basis": "selected hardware null",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "preload",
+          "instruction": "Clamping force/torque, strain at Mic MLCC, repeated-cycle wear",
+          "acceptance_basis": "null until approved experiment",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "routing",
+          "instruction": "Cutter runout/feed/rpm/flute/shank/collet/extraction vs actual fixture",
+          "acceptance_basis": "nominal H13 only",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "dust",
+          "instruction": "Protect Mic top ports, extraction, cleaning and electrical/voice recheck",
+          "acceptance_basis": "unqualified; no compressed-air recipe invented",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "depanel",
+          "instruction": "Cut sequence0,2,1,3; every freed board and frame retained and lifted",
+          "acceptance_basis": "Mic no hand snapping; A-up only cutting candidate",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "RF_power",
+          "instruction": "Main unpowered during cutter transient RF keepout entry",
+          "acceptance_basis": "mandatory process exception, not RF operation approval",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "CPL_orientation",
+          "instruction": "A/B physical flip and board identity/zero angle against assembly machine",
+          "acceptance_basis": "not approved by drawings",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        }
+      ]
+    },
+    {
+      "case_id": "Audio-75x75/B-up",
+      "operator": null,
+      "date": null,
+      "machine": null,
+      "instrument_calibration": null,
+      "rows": [
+        {
+          "id": "lot_material",
+          "instruction": "Certificates, grade/laminate batch, blank thickness; finish/ESD verification",
+          "acceptance_basis": "PENDING_SUPPLIER",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "guide_bore",
+          "instruction": "Measure both guide diameters at mouth and engagement end; cylindricity and axis",
+          "acceptance_basis": "ENGINEERING_CANDIDATE",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "pin_diameter",
+          "instruction": "Stem/tip minimum/maximum along actual guiding length",
+          "acceptance_basis": "1.84..1.86",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "pin_Ap_tip",
+          "instruction": "Flange bottom to tip after deburring",
+          "acceptance_basis": "22.33..22.37",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "flange",
+          "instruction": "OD/thickness/key flats; corner and face condition",
+          "acceptance_basis": "dimensions.json",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "pocket",
+          "instruction": "Depth/OD/key flats at both stations",
+          "acceptance_basis": "dimensions.json",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "local_e",
+          "instruction": "Assembled keeper surface at each locator relative A; do not duplicate flatness term",
+          "acceptance_basis": "-0.02..0.02 sensitivity, not accepted capability",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "axial_float",
+          "instruction": "Measure pin travel at each locator after keeper fully seated",
+          "acceptance_basis": "0.06..0.14",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "guide_pitch",
+          "instruction": "Axis pitch, transverse mismatch, perpendicularity to A",
+          "acceptance_basis": "candidate +/-0.02 pitch/transverse; measured actual fit controls",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "panel_holes",
+          "instruction": "Both actual NPTH diameter/form/centers; no single-hole substitution",
+          "acceptance_basis": "vendor limits unresolved",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "tip_pair",
+          "instruction": "Actual keyed tip pattern at both axial stops, biased toward fit extremes",
+          "acceptance_basis": "functional paired GO/NO-GO plan pending gauge design",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "key_clocking",
+          "instruction": "Measure free rotation and tip flat direction vs Cp",
+          "acceptance_basis": "actual fit; ideal maximum is not certificate",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "panel_seat",
+          "instruction": "Both locators engage; all side stops and lower contact patches clear, no force",
+          "acceptance_basis": "zero-force seating by approved method; force threshold null",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "shim",
+          "instruction": "Select actual two shims from panel/contact maps; do not use only nominal panel thickness",
+          "acceptance_basis": "zero nominal compression formula; preload target null",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "washer",
+          "instruction": "ID/OD/thickness per actual lot",
+          "acceptance_basis": "DIN125 actual official ranges",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "long_screw",
+          "instruction": "Underhead length/head/socket depth; complete threaded region/chamfer",
+          "acceptance_basis": "29.7..30.3 incoming engineering limit",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "short_screw",
+          "instruction": "Underhead length/head/socket depth; complete threaded region",
+          "acceptance_basis": "9.8..10.2 incoming engineering limit",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "nut",
+          "instruction": "AF/across-corners/height/washer face/entry chamfer; seating/no-spin",
+          "acceptance_basis": "catalog plus physical capture check",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "thread_gauge",
+          "instruction": "Confirm RH M3x0.5 class and calibrated GO/NO-GO pairing",
+          "acceptance_basis": "supplier agreement pending",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "thread_engagement",
+          "instruction": "Usable full-flank overlap excluding screw/nut chamfers; actual tip exposure",
+          "acceptance_basis": "required minimum not yet load-qualified",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "real_tool",
+          "instruction": "Purchased HexPlus/ball-end and nutdriver seating, depth and actual same-stack access",
+          "acceptance_basis": "AF2.48 probe cannot certify AF2.5 purchased tool",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "machine_mount",
+          "instruction": "Pattern/fasteners/flat feet/table gap and screw ends",
+          "acceptance_basis": "selected hardware null",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "preload",
+          "instruction": "Clamping force/torque, strain at Mic MLCC, repeated-cycle wear",
+          "acceptance_basis": "null until approved experiment",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "routing",
+          "instruction": "Cutter runout/feed/rpm/flute/shank/collet/extraction vs actual fixture",
+          "acceptance_basis": "nominal H13 only",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "dust",
+          "instruction": "Protect Mic top ports, extraction, cleaning and electrical/voice recheck",
+          "acceptance_basis": "unqualified; no compressed-air recipe invented",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "depanel",
+          "instruction": "Cut sequence0,2,1,3; every freed board and frame retained and lifted",
+          "acceptance_basis": "Mic no hand snapping; A-up only cutting candidate",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "RF_power",
+          "instruction": "Main unpowered during cutter transient RF keepout entry",
+          "acceptance_basis": "mandatory process exception, not RF operation approval",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "CPL_orientation",
+          "instruction": "A/B physical flip and board identity/zero angle against assembly machine",
+          "acceptance_basis": "not approved by drawings",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        }
+      ]
+    },
+    {
+      "case_id": "Main-90x85/A-up",
+      "operator": null,
+      "date": null,
+      "machine": null,
+      "instrument_calibration": null,
+      "rows": [
+        {
+          "id": "lot_material",
+          "instruction": "Certificates, grade/laminate batch, blank thickness; finish/ESD verification",
+          "acceptance_basis": "PENDING_SUPPLIER",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "guide_bore",
+          "instruction": "Measure both guide diameters at mouth and engagement end; cylindricity and axis",
+          "acceptance_basis": "ENGINEERING_CANDIDATE",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "pin_diameter",
+          "instruction": "Stem/tip minimum/maximum along actual guiding length",
+          "acceptance_basis": "1.84..1.86",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "pin_Ap_tip",
+          "instruction": "Flange bottom to tip after deburring",
+          "acceptance_basis": "22.33..22.37",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "flange",
+          "instruction": "OD/thickness/key flats; corner and face condition",
+          "acceptance_basis": "dimensions.json",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "pocket",
+          "instruction": "Depth/OD/key flats at both stations",
+          "acceptance_basis": "dimensions.json",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "local_e",
+          "instruction": "Assembled keeper surface at each locator relative A; do not duplicate flatness term",
+          "acceptance_basis": "-0.02..0.02 sensitivity, not accepted capability",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "axial_float",
+          "instruction": "Measure pin travel at each locator after keeper fully seated",
+          "acceptance_basis": "0.06..0.14",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "guide_pitch",
+          "instruction": "Axis pitch, transverse mismatch, perpendicularity to A",
+          "acceptance_basis": "candidate +/-0.02 pitch/transverse; measured actual fit controls",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "panel_holes",
+          "instruction": "Both actual NPTH diameter/form/centers; no single-hole substitution",
+          "acceptance_basis": "vendor limits unresolved",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "tip_pair",
+          "instruction": "Actual keyed tip pattern at both axial stops, biased toward fit extremes",
+          "acceptance_basis": "functional paired GO/NO-GO plan pending gauge design",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "key_clocking",
+          "instruction": "Measure free rotation and tip flat direction vs Cp",
+          "acceptance_basis": "actual fit; ideal maximum is not certificate",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "panel_seat",
+          "instruction": "Both locators engage; all side stops and lower contact patches clear, no force",
+          "acceptance_basis": "zero-force seating by approved method; force threshold null",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "shim",
+          "instruction": "Select actual two shims from panel/contact maps; do not use only nominal panel thickness",
+          "acceptance_basis": "zero nominal compression formula; preload target null",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "washer",
+          "instruction": "ID/OD/thickness per actual lot",
+          "acceptance_basis": "DIN125 actual official ranges",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "long_screw",
+          "instruction": "Underhead length/head/socket depth; complete threaded region/chamfer",
+          "acceptance_basis": "29.7..30.3 incoming engineering limit",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "short_screw",
+          "instruction": "Underhead length/head/socket depth; complete threaded region",
+          "acceptance_basis": "9.8..10.2 incoming engineering limit",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "nut",
+          "instruction": "AF/across-corners/height/washer face/entry chamfer; seating/no-spin",
+          "acceptance_basis": "catalog plus physical capture check",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "thread_gauge",
+          "instruction": "Confirm RH M3x0.5 class and calibrated GO/NO-GO pairing",
+          "acceptance_basis": "supplier agreement pending",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "thread_engagement",
+          "instruction": "Usable full-flank overlap excluding screw/nut chamfers; actual tip exposure",
+          "acceptance_basis": "required minimum not yet load-qualified",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "real_tool",
+          "instruction": "Purchased HexPlus/ball-end and nutdriver seating, depth and actual same-stack access",
+          "acceptance_basis": "AF2.48 probe cannot certify AF2.5 purchased tool",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "machine_mount",
+          "instruction": "Pattern/fasteners/flat feet/table gap and screw ends",
+          "acceptance_basis": "selected hardware null",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "preload",
+          "instruction": "Clamping force/torque, strain at Mic MLCC, repeated-cycle wear",
+          "acceptance_basis": "null until approved experiment",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "routing",
+          "instruction": "Cutter runout/feed/rpm/flute/shank/collet/extraction vs actual fixture",
+          "acceptance_basis": "nominal H13 only",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "dust",
+          "instruction": "Protect Mic top ports, extraction, cleaning and electrical/voice recheck",
+          "acceptance_basis": "unqualified; no compressed-air recipe invented",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "depanel",
+          "instruction": "Cut sequence0,2,1,3; every freed board and frame retained and lifted",
+          "acceptance_basis": "Mic no hand snapping; A-up only cutting candidate",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "RF_power",
+          "instruction": "Main unpowered during cutter transient RF keepout entry",
+          "acceptance_basis": "mandatory process exception, not RF operation approval",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "CPL_orientation",
+          "instruction": "A/B physical flip and board identity/zero angle against assembly machine",
+          "acceptance_basis": "not approved by drawings",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        }
+      ]
+    },
+    {
+      "case_id": "Main-90x85/B-up",
+      "operator": null,
+      "date": null,
+      "machine": null,
+      "instrument_calibration": null,
+      "rows": [
+        {
+          "id": "lot_material",
+          "instruction": "Certificates, grade/laminate batch, blank thickness; finish/ESD verification",
+          "acceptance_basis": "PENDING_SUPPLIER",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "guide_bore",
+          "instruction": "Measure both guide diameters at mouth and engagement end; cylindricity and axis",
+          "acceptance_basis": "ENGINEERING_CANDIDATE",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "pin_diameter",
+          "instruction": "Stem/tip minimum/maximum along actual guiding length",
+          "acceptance_basis": "1.84..1.86",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "pin_Ap_tip",
+          "instruction": "Flange bottom to tip after deburring",
+          "acceptance_basis": "22.33..22.37",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "flange",
+          "instruction": "OD/thickness/key flats; corner and face condition",
+          "acceptance_basis": "dimensions.json",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "pocket",
+          "instruction": "Depth/OD/key flats at both stations",
+          "acceptance_basis": "dimensions.json",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "local_e",
+          "instruction": "Assembled keeper surface at each locator relative A; do not duplicate flatness term",
+          "acceptance_basis": "-0.02..0.02 sensitivity, not accepted capability",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "axial_float",
+          "instruction": "Measure pin travel at each locator after keeper fully seated",
+          "acceptance_basis": "0.06..0.14",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "guide_pitch",
+          "instruction": "Axis pitch, transverse mismatch, perpendicularity to A",
+          "acceptance_basis": "candidate +/-0.02 pitch/transverse; measured actual fit controls",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "panel_holes",
+          "instruction": "Both actual NPTH diameter/form/centers; no single-hole substitution",
+          "acceptance_basis": "vendor limits unresolved",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "tip_pair",
+          "instruction": "Actual keyed tip pattern at both axial stops, biased toward fit extremes",
+          "acceptance_basis": "functional paired GO/NO-GO plan pending gauge design",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "key_clocking",
+          "instruction": "Measure free rotation and tip flat direction vs Cp",
+          "acceptance_basis": "actual fit; ideal maximum is not certificate",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "panel_seat",
+          "instruction": "Both locators engage; all side stops and lower contact patches clear, no force",
+          "acceptance_basis": "zero-force seating by approved method; force threshold null",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "shim",
+          "instruction": "Select actual two shims from panel/contact maps; do not use only nominal panel thickness",
+          "acceptance_basis": "zero nominal compression formula; preload target null",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "washer",
+          "instruction": "ID/OD/thickness per actual lot",
+          "acceptance_basis": "DIN125 actual official ranges",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "long_screw",
+          "instruction": "Underhead length/head/socket depth; complete threaded region/chamfer",
+          "acceptance_basis": "29.7..30.3 incoming engineering limit",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "short_screw",
+          "instruction": "Underhead length/head/socket depth; complete threaded region",
+          "acceptance_basis": "9.8..10.2 incoming engineering limit",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "nut",
+          "instruction": "AF/across-corners/height/washer face/entry chamfer; seating/no-spin",
+          "acceptance_basis": "catalog plus physical capture check",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "thread_gauge",
+          "instruction": "Confirm RH M3x0.5 class and calibrated GO/NO-GO pairing",
+          "acceptance_basis": "supplier agreement pending",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "thread_engagement",
+          "instruction": "Usable full-flank overlap excluding screw/nut chamfers; actual tip exposure",
+          "acceptance_basis": "required minimum not yet load-qualified",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "real_tool",
+          "instruction": "Purchased HexPlus/ball-end and nutdriver seating, depth and actual same-stack access",
+          "acceptance_basis": "AF2.48 probe cannot certify AF2.5 purchased tool",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "machine_mount",
+          "instruction": "Pattern/fasteners/flat feet/table gap and screw ends",
+          "acceptance_basis": "selected hardware null",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "preload",
+          "instruction": "Clamping force/torque, strain at Mic MLCC, repeated-cycle wear",
+          "acceptance_basis": "null until approved experiment",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "routing",
+          "instruction": "Cutter runout/feed/rpm/flute/shank/collet/extraction vs actual fixture",
+          "acceptance_basis": "nominal H13 only",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "dust",
+          "instruction": "Protect Mic top ports, extraction, cleaning and electrical/voice recheck",
+          "acceptance_basis": "unqualified; no compressed-air recipe invented",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "depanel",
+          "instruction": "Cut sequence0,2,1,3; every freed board and frame retained and lifted",
+          "acceptance_basis": "Mic no hand snapping; A-up only cutting candidate",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "RF_power",
+          "instruction": "Main unpowered during cutter transient RF keepout entry",
+          "acceptance_basis": "mandatory process exception, not RF operation approval",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "CPL_orientation",
+          "instruction": "A/B physical flip and board identity/zero angle against assembly machine",
+          "acceptance_basis": "not approved by drawings",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        }
+      ]
+    },
+    {
+      "case_id": "MicPair-90x75/A-up",
+      "operator": null,
+      "date": null,
+      "machine": null,
+      "instrument_calibration": null,
+      "rows": [
+        {
+          "id": "lot_material",
+          "instruction": "Certificates, grade/laminate batch, blank thickness; finish/ESD verification",
+          "acceptance_basis": "PENDING_SUPPLIER",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "guide_bore",
+          "instruction": "Measure both guide diameters at mouth and engagement end; cylindricity and axis",
+          "acceptance_basis": "ENGINEERING_CANDIDATE",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "pin_diameter",
+          "instruction": "Stem/tip minimum/maximum along actual guiding length",
+          "acceptance_basis": "1.84..1.86",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "pin_Ap_tip",
+          "instruction": "Flange bottom to tip after deburring",
+          "acceptance_basis": "22.33..22.37",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "flange",
+          "instruction": "OD/thickness/key flats; corner and face condition",
+          "acceptance_basis": "dimensions.json",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "pocket",
+          "instruction": "Depth/OD/key flats at both stations",
+          "acceptance_basis": "dimensions.json",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "local_e",
+          "instruction": "Assembled keeper surface at each locator relative A; do not duplicate flatness term",
+          "acceptance_basis": "-0.02..0.02 sensitivity, not accepted capability",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "axial_float",
+          "instruction": "Measure pin travel at each locator after keeper fully seated",
+          "acceptance_basis": "0.06..0.14",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "guide_pitch",
+          "instruction": "Axis pitch, transverse mismatch, perpendicularity to A",
+          "acceptance_basis": "candidate +/-0.02 pitch/transverse; measured actual fit controls",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "panel_holes",
+          "instruction": "Both actual NPTH diameter/form/centers; no single-hole substitution",
+          "acceptance_basis": "vendor limits unresolved",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "tip_pair",
+          "instruction": "Actual keyed tip pattern at both axial stops, biased toward fit extremes",
+          "acceptance_basis": "functional paired GO/NO-GO plan pending gauge design",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "key_clocking",
+          "instruction": "Measure free rotation and tip flat direction vs Cp",
+          "acceptance_basis": "actual fit; ideal maximum is not certificate",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "panel_seat",
+          "instruction": "Both locators engage; all side stops and lower contact patches clear, no force",
+          "acceptance_basis": "zero-force seating by approved method; force threshold null",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "shim",
+          "instruction": "Select actual two shims from panel/contact maps; do not use only nominal panel thickness",
+          "acceptance_basis": "zero nominal compression formula; preload target null",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "washer",
+          "instruction": "ID/OD/thickness per actual lot",
+          "acceptance_basis": "DIN125 actual official ranges",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "long_screw",
+          "instruction": "Underhead length/head/socket depth; complete threaded region/chamfer",
+          "acceptance_basis": "29.7..30.3 incoming engineering limit",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "short_screw",
+          "instruction": "Underhead length/head/socket depth; complete threaded region",
+          "acceptance_basis": "9.8..10.2 incoming engineering limit",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "nut",
+          "instruction": "AF/across-corners/height/washer face/entry chamfer; seating/no-spin",
+          "acceptance_basis": "catalog plus physical capture check",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "thread_gauge",
+          "instruction": "Confirm RH M3x0.5 class and calibrated GO/NO-GO pairing",
+          "acceptance_basis": "supplier agreement pending",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "thread_engagement",
+          "instruction": "Usable full-flank overlap excluding screw/nut chamfers; actual tip exposure",
+          "acceptance_basis": "required minimum not yet load-qualified",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "real_tool",
+          "instruction": "Purchased HexPlus/ball-end and nutdriver seating, depth and actual same-stack access",
+          "acceptance_basis": "AF2.48 probe cannot certify AF2.5 purchased tool",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "machine_mount",
+          "instruction": "Pattern/fasteners/flat feet/table gap and screw ends",
+          "acceptance_basis": "selected hardware null",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "preload",
+          "instruction": "Clamping force/torque, strain at Mic MLCC, repeated-cycle wear",
+          "acceptance_basis": "null until approved experiment",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "routing",
+          "instruction": "Cutter runout/feed/rpm/flute/shank/collet/extraction vs actual fixture",
+          "acceptance_basis": "nominal H13 only",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "dust",
+          "instruction": "Protect Mic top ports, extraction, cleaning and electrical/voice recheck",
+          "acceptance_basis": "unqualified; no compressed-air recipe invented",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "depanel",
+          "instruction": "Cut sequence0,2,1,3; every freed board and frame retained and lifted",
+          "acceptance_basis": "Mic no hand snapping; A-up only cutting candidate",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "RF_power",
+          "instruction": "Main unpowered during cutter transient RF keepout entry",
+          "acceptance_basis": "mandatory process exception, not RF operation approval",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "CPL_orientation",
+          "instruction": "A/B physical flip and board identity/zero angle against assembly machine",
+          "acceptance_basis": "not approved by drawings",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        }
+      ]
+    },
+    {
+      "case_id": "MicPair-90x75/B-up",
+      "operator": null,
+      "date": null,
+      "machine": null,
+      "instrument_calibration": null,
+      "rows": [
+        {
+          "id": "lot_material",
+          "instruction": "Certificates, grade/laminate batch, blank thickness; finish/ESD verification",
+          "acceptance_basis": "PENDING_SUPPLIER",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "guide_bore",
+          "instruction": "Measure both guide diameters at mouth and engagement end; cylindricity and axis",
+          "acceptance_basis": "ENGINEERING_CANDIDATE",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "pin_diameter",
+          "instruction": "Stem/tip minimum/maximum along actual guiding length",
+          "acceptance_basis": "1.84..1.86",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "pin_Ap_tip",
+          "instruction": "Flange bottom to tip after deburring",
+          "acceptance_basis": "22.33..22.37",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "flange",
+          "instruction": "OD/thickness/key flats; corner and face condition",
+          "acceptance_basis": "dimensions.json",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "pocket",
+          "instruction": "Depth/OD/key flats at both stations",
+          "acceptance_basis": "dimensions.json",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "local_e",
+          "instruction": "Assembled keeper surface at each locator relative A; do not duplicate flatness term",
+          "acceptance_basis": "-0.02..0.02 sensitivity, not accepted capability",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "axial_float",
+          "instruction": "Measure pin travel at each locator after keeper fully seated",
+          "acceptance_basis": "0.06..0.14",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "guide_pitch",
+          "instruction": "Axis pitch, transverse mismatch, perpendicularity to A",
+          "acceptance_basis": "candidate +/-0.02 pitch/transverse; measured actual fit controls",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "panel_holes",
+          "instruction": "Both actual NPTH diameter/form/centers; no single-hole substitution",
+          "acceptance_basis": "vendor limits unresolved",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "tip_pair",
+          "instruction": "Actual keyed tip pattern at both axial stops, biased toward fit extremes",
+          "acceptance_basis": "functional paired GO/NO-GO plan pending gauge design",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "key_clocking",
+          "instruction": "Measure free rotation and tip flat direction vs Cp",
+          "acceptance_basis": "actual fit; ideal maximum is not certificate",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "panel_seat",
+          "instruction": "Both locators engage; all side stops and lower contact patches clear, no force",
+          "acceptance_basis": "zero-force seating by approved method; force threshold null",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "shim",
+          "instruction": "Select actual two shims from panel/contact maps; do not use only nominal panel thickness",
+          "acceptance_basis": "zero nominal compression formula; preload target null",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "washer",
+          "instruction": "ID/OD/thickness per actual lot",
+          "acceptance_basis": "DIN125 actual official ranges",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "long_screw",
+          "instruction": "Underhead length/head/socket depth; complete threaded region/chamfer",
+          "acceptance_basis": "29.7..30.3 incoming engineering limit",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "short_screw",
+          "instruction": "Underhead length/head/socket depth; complete threaded region",
+          "acceptance_basis": "9.8..10.2 incoming engineering limit",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "nut",
+          "instruction": "AF/across-corners/height/washer face/entry chamfer; seating/no-spin",
+          "acceptance_basis": "catalog plus physical capture check",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "thread_gauge",
+          "instruction": "Confirm RH M3x0.5 class and calibrated GO/NO-GO pairing",
+          "acceptance_basis": "supplier agreement pending",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "thread_engagement",
+          "instruction": "Usable full-flank overlap excluding screw/nut chamfers; actual tip exposure",
+          "acceptance_basis": "required minimum not yet load-qualified",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "real_tool",
+          "instruction": "Purchased HexPlus/ball-end and nutdriver seating, depth and actual same-stack access",
+          "acceptance_basis": "AF2.48 probe cannot certify AF2.5 purchased tool",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "machine_mount",
+          "instruction": "Pattern/fasteners/flat feet/table gap and screw ends",
+          "acceptance_basis": "selected hardware null",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "preload",
+          "instruction": "Clamping force/torque, strain at Mic MLCC, repeated-cycle wear",
+          "acceptance_basis": "null until approved experiment",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "routing",
+          "instruction": "Cutter runout/feed/rpm/flute/shank/collet/extraction vs actual fixture",
+          "acceptance_basis": "nominal H13 only",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "dust",
+          "instruction": "Protect Mic top ports, extraction, cleaning and electrical/voice recheck",
+          "acceptance_basis": "unqualified; no compressed-air recipe invented",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "depanel",
+          "instruction": "Cut sequence0,2,1,3; every freed board and frame retained and lifted",
+          "acceptance_basis": "Mic no hand snapping; A-up only cutting candidate",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "RF_power",
+          "instruction": "Main unpowered during cutter transient RF keepout entry",
+          "acceptance_basis": "mandatory process exception, not RF operation approval",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        },
+        {
+          "id": "CPL_orientation",
+          "instruction": "A/B physical flip and board identity/zero angle against assembly machine",
+          "acceptance_basis": "not approved by drawings",
+          "actual": null,
+          "unit": null,
+          "uncertainty": null,
+          "result": "NOT_MEASURED",
+          "evidence": null
+        }
+      ]
+    }
+  ]
+}

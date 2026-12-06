@@ -1,0 +1,102 @@
+{
+  "status": "PROCUREMENT_DRAWINGS_AND_ACTUAL_MEASUREMENTS_PENDING",
+  "metal_items": [
+    {
+      "id": "M2-NUT",
+      "used_by": [
+        "C05"
+      ],
+      "nominal_AF_mm": 4,
+      "nominal_thickness_mm": 1.6
+    },
+    {
+      "id": "M2-SCREW",
+      "used_by": [
+        "C07",
+        "C15"
+      ],
+      "nominal_shank_mm": 2,
+      "nominal_head_OD_mm": 3.8,
+      "nominal_head_height_mm": 2
+    },
+    {
+      "id": "MAGNET-2",
+      "used_by": [
+        "C06"
+      ],
+      "nominal_OD_mm": 2,
+      "nominal_thickness_mm": 1,
+      "reference_SKU": "S-02-01-N"
+    },
+    {
+      "id": "MAGNET-3",
+      "used_by": [
+        "C06"
+      ],
+      "nominal_OD_mm": 3,
+      "nominal_thickness_mm": 1,
+      "reference_SKU": "S-03-01-N"
+    },
+    {
+      "id": "M2P5-NUT",
+      "used_by": [
+        "C16"
+      ],
+      "nominal_AF_mm": 5,
+      "nominal_thickness_mm": 2
+    },
+    {
+      "id": "M2P5-CSK",
+      "used_by": [
+        "C17"
+      ],
+      "nominal_shank_mm": 2.5,
+      "nominal_head_OD_mm": 5,
+      "nominal_cone_angle_deg": 90
+    },
+    {
+      "id": "M3-SCREW",
+      "used_by": [
+        "C18"
+      ],
+      "nominal_shank_mm": 3,
+      "nominal_head_OD_mm": 5.5
+    },
+    {
+      "id": "M3-WASHER",
+      "used_by": [
+        "C18"
+      ],
+      "nominal_ID_mm": 3.2,
+      "nominal_OD_mm": 6,
+      "nominal_thickness_mm": 0.5
+    },
+    {
+      "id": "M3-NUT",
+      "used_by": [
+        "C19"
+      ],
+      "nominal_AF_mm": 5.5,
+      "nominal_thickness_mm": 2.4
+    },
+    {
+      "id": "M3-SPACER",
+      "used_by": [
+        "C20"
+      ],
+      "nominal_OD_mm": 8,
+      "nominal_ID_mm": 3.4,
+      "nominal_length_mm": 3
+    }
+  ],
+  "nominal_warning": "These are current CAD mate dimensions, not a claim that every ISO/commercial fastener has those dimensions. Record actual supplier drawings/lot/threads/head/drive and measure before use.",
+  "metal_sampling": "Record at least three uniquely identified actual pieces per purchased variant as a screening set; use actual min/max plus measurement uncertainty, not nominal dimensions. Not statistical lot certification.",
+  "instruments": [
+    "Calibrated pin gauges for small holes (record passing/failing brackets and depth reached).",
+    "Optical metrology for centres, axes, small slots and cones; no unvalidated phone-image scale.",
+    "Low-force outside measurement and depth instrument with recorded uncertainty.",
+    "Force/torque instrument and supporting fixture, only after allowable loading and stop criteria are approved.",
+    "Measured 0.2mm feeler/foil for C13/C14 shoulder spacing; flat datum stage and non-distorting supports."
+  ],
+  "fixture_boundary": "No new printed fixture is required for the initial workflow. Existing trial shoulders plus a measured independent shim define spacing. Arbitrary hand alignment cannot certify dual-pin residual errors; if metrology cannot observe them, hold selection pending a fixture design."
+}

@@ -1,0 +1,129 @@
+{
+  "status": "LOCAL_NECK_LOCK_PASS",
+  "sources": [
+    {
+      "path": "mechanical/H6-body/joints/output/H6_torso_front_with_neck_keys.stl",
+      "sha256": "f90304cffa21569bc29d9cec8ba0117ce5672f0faa0e8ccfe4ab2e4448863d63"
+    },
+    {
+      "path": "mechanical/H6-body/joints/output/H6_torso_rear_service_slot.stl",
+      "sha256": "56349b96c3f6590afe922369af6562836e5d536f45b7c7820d9f7df6ff768334"
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_face_neck_core.stl",
+      "sha256": "9f2322be155585bb4c4f94dcb14c15109ea4b31b36c246f7acd26bfe2c8a5f8d"
+    }
+  ],
+  "parts": [
+    {
+      "name": "H6_torso_front_with_neck_lock",
+      "path": "mechanical/H6-body/joints/output/H6_torso_front_with_neck_lock.stl",
+      "sha256": "4db4da99fe9a4fca5078f49495fe46f5d85128ccbc36ddda1a267c49aa4ab1bd",
+      "volume_mm3": 17505.94661041605,
+      "com_mm": [
+        -0.028485687542342906,
+        -7.993723605246722,
+        194.11248787294696
+      ],
+      "bounds_mm": [
+        [
+          -27.26161003112793,
+          -27.68178367614746,
+          164.0
+        ],
+        [
+          28.356164932250977,
+          13.5,
+          227.8000030517578
+        ]
+      ],
+      "single_watertight_component": true,
+      "components": 1
+    },
+    {
+      "name": "H6_torso_rear_lock_service_slot",
+      "path": "mechanical/H6-body/joints/output/H6_torso_rear_lock_service_slot.stl",
+      "sha256": "686964b1f9fad3210d56fdab922b8a6d261aa9e26d714e90741ff12fb0771d2a",
+      "volume_mm3": 9047.585706857959,
+      "com_mm": [
+        0.5315766533614141,
+        14.395378085765296,
+        201.80644980338076
+      ],
+      "bounds_mm": [
+        [
+          -28.419445037841797,
+          5.25,
+          164.0
+        ],
+        [
+          29.49684715270996,
+          23.358327865600586,
+          220.0
+        ]
+      ],
+      "single_watertight_component": true,
+      "components": 1
+    }
+  ],
+  "head_negative": {
+    "name": "H6_head_neck_lock_negative",
+    "path": "mechanical/H6-body/joints/construction/H6_head_neck_lock_negative.stl",
+    "sha256": "d491102a53bf40e23b70e8b7d532b579717fc4cb0a287c054972afddbc443a3f",
+    "volume_mm3": 557.113150544851,
+    "com_mm": [
+      0.0,
+      6.79474973237721,
+      223.89296630663432
+    ],
+    "bounds_mm": [
+      [
+        -3.700000047683716,
+        -8.0,
+        219.89999389648438
+      ],
+      [
+        3.700000047683716,
+        14.0,
+        227.8000030517578
+      ]
+    ],
+    "single_watertight_component": true,
+    "components": 1
+  },
+  "head_fit_candidate": {
+    "name": "H6_face_neck_lock_fit_candidate",
+    "path": "mechanical/H6-body/joints/construction/H6_face_neck_lock_fit_candidate.stl",
+    "sha256": "c5aecc6a0294293bd84b4e110565c6c3888cae56ffc3fa26b7907f3abdccdaef",
+    "volume_mm3": 26660.942958958574,
+    "com_mm": [
+      -0.012399699619176812,
+      3.797466825272485,
+      245.99393395701833
+    ],
+    "bounds_mm": [
+      [
+        -45.94186782836914,
+        -18.051883697509766,
+        220.0
+      ],
+      [
+        45.86362838745117,
+        30.521203994750977,
+        267.36541748046875
+      ]
+    ],
+    "single_watertight_component": false,
+    "components": 2,
+    "role": "Two-component anatomy construction subset only; final fused head is the single printable part."
+  },
+  "hardware_report_sha256": "7da9ea833593f40b099c91e9bbbb09c52386cf1800b4a0b32c38cd5498c3aefa",
+  "collisions_over0p01_mm3": [],
+  "tiny_intersections": [],
+  "local_hex_tool_collisions": [],
+  "limits": [
+    "Tool test here includes only cut face/neck, neck shells and hardware, NOT final long hair/cap/sleeves; full-body check still required.",
+    "The negative must be applied to actual final fused head and validated again.",
+    "Nominal contact atpost-frontY7 and under-headY1.5 creates clamp load path; no physical fit/torque certification."
+  ]
+}

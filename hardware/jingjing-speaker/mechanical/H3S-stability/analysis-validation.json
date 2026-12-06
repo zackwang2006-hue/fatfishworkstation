@@ -1,0 +1,37 @@
+{
+  "revision": "S2-final",
+  "status": "CALCULATION_METADATA_AND_INDEPENDENT_ARITHMETIC_VERIFIED_NOT_ASSEMBLY_RELEASE",
+  "source_cad_sha256": "9c69665d232805529db35c8f0314ac583b2d8878a6c44955ea7e1d670e21339c",
+  "analysis_sha256": "567ec735ecd50ddd2a5b5e7c6523d32f2f0f0dac44342e07e45e5547b36261f0",
+  "case_counts": {
+    "four_pad": 9,
+    "three_pad": 24
+  },
+  "analytical_fixture_check_passed": true,
+  "ground_world_z_mm": -13,
+  "force_world_z_mm": 200,
+  "actual_force_height_mm": 213,
+  "head_world_z_mm": 250,
+  "head_force_height_mm": 263,
+  "reviewed_figures": [
+    "cad-stand-overview.png",
+    "stability-overview.png"
+  ],
+  "visual_review": "Labels/axes/legends visually inspected; currentCAD plot primary footprint usesR0; figure is analysis, not a physical-fit render",
+  "independent_review": {
+    "path": "verification/h1r3/stability-independent-review.json",
+    "sha256": "7f1b743b8f9cf2437b76d57f1cb0dcd58bc97e31998cb1692fa2f3bfdc2c854f",
+    "checks_passed": 72,
+    "checks_total": 72,
+    "scope": "Independent arithmetic and assumption review of final S2 source; no source scripts executed/imported, no CAD mutation, no physical stability or strength acceptance."
+  },
+  "physical_tests_performed": false,
+  "strength_verified": false,
+  "fabrication_ready": false,
+  "history_preserved": [
+    "history/initial-ground-model",
+    "history/S1-180g-CAD",
+    "history/S2-before-cover-fasteners"
+  ],
+  "no_gui_or_native_CAD_mutation": true
+}

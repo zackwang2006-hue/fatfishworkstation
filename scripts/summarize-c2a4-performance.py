@@ -1,0 +1,16 @@
+from pathlib import Path
+import json,statistics,math,collections
+root=Path(__file__).resolve().parents[1];ae=root/'apps/android/evidence/0.8C2A4';we=root/'apps/windows/evidence/0.8C2A4'
+def read(p):return json.loads(p.read_text(encoding='utf-8-sig'))
+def summary(rows):
+ groups=collections.defaultdict(list)
+ for r in rows:
+  if 'elapsed_ms' in r:groups[r['stage']].append(r['elapsed_ms'])
+ return {k:{'n':len(v),'first_ms':v[0],'p50_ms':statistics.median(v),'p95_ms':sorted(v)[math.ceil(len(v)*.95)-1],'max_ms':max(v)} for k,v in groups.items()}
+rows=[json.loads(s) for s in (ae/'metrics-final.jsonl').read_text(encoding='utf-8-sig').splitlines() if s.strip()];cold=[r for r in rows if r['stage']=='cold_process_to_ledger_ready'];scale=[r for r in rows if not r['stage'].startswith('cold_')];assert len(cold)==20 and len({r['pid'] for r in cold})==20;assert any(r['stage']=='complete' and r.get('passed') for r in scale)
+launcher=read(ae/'launcher-cold.json');assert launcher['passed'] and len(launcher['samples'])==20
+native=read(we/'native-scale.json');wc=read(we/'cold-start.json');assert native['passed'] and wc['passed'] and len(wc['samples'])==20
+saved=[r['elapsed_ms'] for r in scale if r['stage']=='large_rich_save' and 'elapsed_ms' in r];assert len(saved)==20
+report={'phase':'0.8C2A4','candidate':'0.8.1-alpha.5','windows_benchmark_source_aggregate':native['sourceAggregateSha256'],'android':summary(scale),'android_cold_exclusive':summary(cold),'android_launcher':summary([{'stage':'launcher_to_animation_callback','elapsed_ms':r['phases']['home_animation_frame']} for r in launcher['samples']]),'windows':summary(native['samples']),'windows_cold':summary([dict(r,stage='cold_home') for r in wc['samples']]),'android_scale_ui_passed':True,'android_large_rich_save_rounds':20,'android_large_rich_over_1000ms':sum(v>1000 for v in saved),'android_exclusive_cold_rounds':20,'physical_s23_tested':False,'scope':'Fresh process, OS file cache retained. Separate Android instrumentation ledger and actual launcher samples. Animation callback precedes drawing, not display presentation. No concurrent workload launched by this task during final performance cohorts. Real external services disabled. Not an endurance test.'}
+checks=[report['windows'][k] for k in ['ledger_repeat_open','ledger_next_page','ledger_repeat_search']]+[report['android'][k] for k in ['bill_open','bill_next','bill_previous']];report['list_interactions_passed']=all(r['p95_ms']<=2000 and r['max_ms']<=5000 for r in checks);report['performance_fully_passed']=report['list_interactions_passed'] and not report['android_large_rich_over_1000ms'] and all(r['p95_ms']<=2000 and r['max_ms']<=5000 for r in list(report['android_cold_exclusive'].values())+list(report['android_launcher'].values()))
+(we/'performance.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8');print(json.dumps(report,indent=2))

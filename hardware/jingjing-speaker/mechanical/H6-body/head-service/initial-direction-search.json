@@ -1,0 +1,749 @@
+{
+  "scope": "Initial finite-motion directional diagnostic; no edits and no global assembly certification.",
+  "sources": [
+    {
+      "path": "verification/h6/candidate-static-print-index.json",
+      "sha256": "2a446c394c3add0b4f5b28684215fbb699632801f246d307c8503d90920564d9"
+    },
+    {
+      "path": "mechanical/H6-body/joints/output/H6_front_dressed_service_final.stl",
+      "sha256": "ab155616f37f9b30325c47b0569970b0ee7c40667ec7fdc403a5b31565638047"
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_torso_rear_final.stl",
+      "sha256": "92c28b3d8c35230cac974323d0ee07d78fa2273f6834dbe2e6d54673d3312b81"
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_left_arm_final.stl",
+      "sha256": "4aa105f6ee1832ffc8655a81f883d84f8a7f8744fe053be8d996868c37e8250b"
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_right_arm_final.stl",
+      "sha256": "04d13cf678bc214145d9f9a8d601bdca6d66dbf04a63b2ecfbee263f3346f70e"
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_head_core_final.stl",
+      "sha256": "28b69365e49a93be0279ed18bea054d0e34a57289453ef96f0c2b22e22c19970"
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_front_bang_leftlock_final.stl",
+      "sha256": "9543cfffb1e5fc660a04ca0fa214a48a79840f6f740563c4c10690e9cef9f867"
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_right_frontlock_final.stl",
+      "sha256": "a9d5fa510a3dc5338cb495b6d0f3437341ce9c7efe0ab40ffcbcf1aa9a218868"
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_rear_hair_final.stl",
+      "sha256": "e8a6b0eab4bf5102ef0865e531332e148ed67b76672ed0292267d40196f3eb01"
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_bang_magnet.stl",
+      "sha256": "47b54c58e00525852d1a453bdbcbb2a48f07151911d932e9567c62238ba495fc"
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_head_bang_magnet.stl",
+      "sha256": "d24e25a0071226621513b5c58bd57f5476243aefb9b482d63b3c6c424bf26fb4"
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_rightlock_magnet.stl",
+      "sha256": "68758337322296df679b941339fc9a61a30291486f520bdf6ff3b96385517d82"
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_head_rightlock_magnet.stl",
+      "sha256": "d12008371127a1e067ac6fe3ca6fe10a49191a6c60e3a023b5ad2cddb2c6ab41"
+    }
+  ],
+  "results": [
+    {
+      "side": "Left",
+      "other_front_removed_first": false,
+      "direction_per_mm_negative_Y": [
+        -0.015,
+        -1.0,
+        -0.015
+      ],
+      "initial_poses_passed": [
+        0.05,
+        0.1
+      ],
+      "first_collision": {
+        "distance_Y_mm": 0.25,
+        "moving": "front_bang_leftlock",
+        "fixed": "torso_front",
+        "volume_mm3": 0.03067801667637778
+      }
+    },
+    {
+      "side": "Left",
+      "other_front_removed_first": false,
+      "direction_per_mm_negative_Y": [
+        -0.015,
+        -1.0,
+        0.0
+      ],
+      "initial_poses_passed": [
+        0.05,
+        0.1
+      ],
+      "first_collision": {
+        "distance_Y_mm": 0.25,
+        "moving": "front_bang_leftlock",
+        "fixed": "torso_front",
+        "volume_mm3": 0.03219104725495792
+      }
+    },
+    {
+      "side": "Left",
+      "other_front_removed_first": false,
+      "direction_per_mm_negative_Y": [
+        -0.015,
+        -1.0,
+        0.015
+      ],
+      "initial_poses_passed": [
+        0.05,
+        0.1
+      ],
+      "first_collision": {
+        "distance_Y_mm": 0.25,
+        "moving": "front_bang_leftlock",
+        "fixed": "torso_front",
+        "volume_mm3": 0.03374540308887903
+      }
+    },
+    {
+      "side": "Left",
+      "other_front_removed_first": false,
+      "direction_per_mm_negative_Y": [
+        0.0,
+        -1.0,
+        -0.015
+      ],
+      "initial_poses_passed": [
+        0.05,
+        0.1
+      ],
+      "first_collision": {
+        "distance_Y_mm": 0.25,
+        "moving": "front_bang_leftlock",
+        "fixed": "torso_front",
+        "volume_mm3": 0.030201619325843282
+      }
+    },
+    {
+      "side": "Left",
+      "other_front_removed_first": false,
+      "direction_per_mm_negative_Y": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "initial_poses_passed": [
+        0.05,
+        0.1
+      ],
+      "first_collision": {
+        "distance_Y_mm": 0.25,
+        "moving": "front_bang_leftlock",
+        "fixed": "torso_front",
+        "volume_mm3": 0.03168925057021976
+      }
+    },
+    {
+      "side": "Left",
+      "other_front_removed_first": false,
+      "direction_per_mm_negative_Y": [
+        0.0,
+        -1.0,
+        0.015
+      ],
+      "initial_poses_passed": [
+        0.05,
+        0.1
+      ],
+      "first_collision": {
+        "distance_Y_mm": 0.25,
+        "moving": "front_bang_leftlock",
+        "fixed": "torso_front",
+        "volume_mm3": 0.033223649791307736
+      }
+    },
+    {
+      "side": "Left",
+      "other_front_removed_first": false,
+      "direction_per_mm_negative_Y": [
+        0.015,
+        -1.0,
+        -0.015
+      ],
+      "initial_poses_passed": [
+        0.05,
+        0.1
+      ],
+      "first_collision": {
+        "distance_Y_mm": 0.25,
+        "moving": "front_bang_leftlock",
+        "fixed": "torso_front",
+        "volume_mm3": 0.029741576968505077
+      }
+    },
+    {
+      "side": "Left",
+      "other_front_removed_first": false,
+      "direction_per_mm_negative_Y": [
+        0.015,
+        -1.0,
+        0.0
+      ],
+      "initial_poses_passed": [
+        0.05,
+        0.1
+      ],
+      "first_collision": {
+        "distance_Y_mm": 0.25,
+        "moving": "front_bang_leftlock",
+        "fixed": "torso_front",
+        "volume_mm3": 0.031204143203911162
+      }
+    },
+    {
+      "side": "Left",
+      "other_front_removed_first": false,
+      "direction_per_mm_negative_Y": [
+        0.015,
+        -1.0,
+        0.015
+      ],
+      "initial_poses_passed": [
+        0.05,
+        0.1
+      ],
+      "first_collision": {
+        "distance_Y_mm": 0.25,
+        "moving": "front_bang_leftlock",
+        "fixed": "torso_front",
+        "volume_mm3": 0.03271421469942123
+      }
+    },
+    {
+      "side": "Left",
+      "other_front_removed_first": true,
+      "direction_per_mm_negative_Y": [
+        -0.015,
+        -1.0,
+        -0.015
+      ],
+      "initial_poses_passed": [
+        0.05,
+        0.1
+      ],
+      "first_collision": {
+        "distance_Y_mm": 0.25,
+        "moving": "front_bang_leftlock",
+        "fixed": "torso_front",
+        "volume_mm3": 0.03067801667637778
+      }
+    },
+    {
+      "side": "Left",
+      "other_front_removed_first": true,
+      "direction_per_mm_negative_Y": [
+        -0.015,
+        -1.0,
+        0.0
+      ],
+      "initial_poses_passed": [
+        0.05,
+        0.1
+      ],
+      "first_collision": {
+        "distance_Y_mm": 0.25,
+        "moving": "front_bang_leftlock",
+        "fixed": "torso_front",
+        "volume_mm3": 0.03219104725495792
+      }
+    },
+    {
+      "side": "Left",
+      "other_front_removed_first": true,
+      "direction_per_mm_negative_Y": [
+        -0.015,
+        -1.0,
+        0.015
+      ],
+      "initial_poses_passed": [
+        0.05,
+        0.1
+      ],
+      "first_collision": {
+        "distance_Y_mm": 0.25,
+        "moving": "front_bang_leftlock",
+        "fixed": "torso_front",
+        "volume_mm3": 0.03374540308887903
+      }
+    },
+    {
+      "side": "Left",
+      "other_front_removed_first": true,
+      "direction_per_mm_negative_Y": [
+        0.0,
+        -1.0,
+        -0.015
+      ],
+      "initial_poses_passed": [
+        0.05,
+        0.1
+      ],
+      "first_collision": {
+        "distance_Y_mm": 0.25,
+        "moving": "front_bang_leftlock",
+        "fixed": "torso_front",
+        "volume_mm3": 0.030201619325843282
+      }
+    },
+    {
+      "side": "Left",
+      "other_front_removed_first": true,
+      "direction_per_mm_negative_Y": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "initial_poses_passed": [
+        0.05,
+        0.1
+      ],
+      "first_collision": {
+        "distance_Y_mm": 0.25,
+        "moving": "front_bang_leftlock",
+        "fixed": "torso_front",
+        "volume_mm3": 0.03168925057021976
+      }
+    },
+    {
+      "side": "Left",
+      "other_front_removed_first": true,
+      "direction_per_mm_negative_Y": [
+        0.0,
+        -1.0,
+        0.015
+      ],
+      "initial_poses_passed": [
+        0.05,
+        0.1
+      ],
+      "first_collision": {
+        "distance_Y_mm": 0.25,
+        "moving": "front_bang_leftlock",
+        "fixed": "torso_front",
+        "volume_mm3": 0.033223649791307736
+      }
+    },
+    {
+      "side": "Left",
+      "other_front_removed_first": true,
+      "direction_per_mm_negative_Y": [
+        0.015,
+        -1.0,
+        -0.015
+      ],
+      "initial_poses_passed": [
+        0.05,
+        0.1
+      ],
+      "first_collision": {
+        "distance_Y_mm": 0.25,
+        "moving": "front_bang_leftlock",
+        "fixed": "torso_front",
+        "volume_mm3": 0.029741576968505077
+      }
+    },
+    {
+      "side": "Left",
+      "other_front_removed_first": true,
+      "direction_per_mm_negative_Y": [
+        0.015,
+        -1.0,
+        0.0
+      ],
+      "initial_poses_passed": [
+        0.05,
+        0.1
+      ],
+      "first_collision": {
+        "distance_Y_mm": 0.25,
+        "moving": "front_bang_leftlock",
+        "fixed": "torso_front",
+        "volume_mm3": 0.031204143203911162
+      }
+    },
+    {
+      "side": "Left",
+      "other_front_removed_first": true,
+      "direction_per_mm_negative_Y": [
+        0.015,
+        -1.0,
+        0.015
+      ],
+      "initial_poses_passed": [
+        0.05,
+        0.1
+      ],
+      "first_collision": {
+        "distance_Y_mm": 0.25,
+        "moving": "front_bang_leftlock",
+        "fixed": "torso_front",
+        "volume_mm3": 0.03271421469942123
+      }
+    },
+    {
+      "side": "Right",
+      "other_front_removed_first": false,
+      "direction_per_mm_negative_Y": [
+        -0.015,
+        -1.0,
+        -0.015
+      ],
+      "initial_poses_passed": [
+        0.05,
+        0.1
+      ],
+      "first_collision": {
+        "distance_Y_mm": 0.25,
+        "moving": "right_frontlock",
+        "fixed": "torso_front",
+        "volume_mm3": 0.03505313230074086
+      }
+    },
+    {
+      "side": "Right",
+      "other_front_removed_first": false,
+      "direction_per_mm_negative_Y": [
+        -0.015,
+        -1.0,
+        0.0
+      ],
+      "initial_poses_passed": [
+        0.05,
+        0.1
+      ],
+      "first_collision": {
+        "distance_Y_mm": 0.25,
+        "moving": "right_frontlock",
+        "fixed": "torso_front",
+        "volume_mm3": 0.03693928109763656
+      }
+    },
+    {
+      "side": "Right",
+      "other_front_removed_first": false,
+      "direction_per_mm_negative_Y": [
+        -0.015,
+        -1.0,
+        0.015
+      ],
+      "initial_poses_passed": [
+        0.05,
+        0.1
+      ],
+      "first_collision": {
+        "distance_Y_mm": 0.25,
+        "moving": "right_frontlock",
+        "fixed": "torso_front",
+        "volume_mm3": 0.038843868138292256
+      }
+    },
+    {
+      "side": "Right",
+      "other_front_removed_first": false,
+      "direction_per_mm_negative_Y": [
+        0.0,
+        -1.0,
+        -0.015
+      ],
+      "initial_poses_passed": [
+        0.05,
+        0.1
+      ],
+      "first_collision": {
+        "distance_Y_mm": 0.25,
+        "moving": "right_frontlock",
+        "fixed": "torso_front",
+        "volume_mm3": 0.035719569757713523
+      }
+    },
+    {
+      "side": "Right",
+      "other_front_removed_first": false,
+      "direction_per_mm_negative_Y": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "initial_poses_passed": [
+        0.05,
+        0.1
+      ],
+      "first_collision": {
+        "distance_Y_mm": 0.25,
+        "moving": "right_frontlock",
+        "fixed": "torso_front",
+        "volume_mm3": 0.03761786462320276
+      }
+    },
+    {
+      "side": "Right",
+      "other_front_removed_first": false,
+      "direction_per_mm_negative_Y": [
+        0.0,
+        -1.0,
+        0.015
+      ],
+      "initial_poses_passed": [
+        0.05,
+        0.1
+      ],
+      "first_collision": {
+        "distance_Y_mm": 0.25,
+        "moving": "right_frontlock",
+        "fixed": "torso_front",
+        "volume_mm3": 0.039533697645910325
+      }
+    },
+    {
+      "side": "Right",
+      "other_front_removed_first": false,
+      "direction_per_mm_negative_Y": [
+        0.015,
+        -1.0,
+        -0.015
+      ],
+      "initial_poses_passed": [
+        0.05,
+        0.1
+      ],
+      "first_collision": {
+        "distance_Y_mm": 0.25,
+        "moving": "right_frontlock",
+        "fixed": "torso_front",
+        "volume_mm3": 0.03639554911119892
+      }
+    },
+    {
+      "side": "Right",
+      "other_front_removed_first": false,
+      "direction_per_mm_negative_Y": [
+        0.015,
+        -1.0,
+        0.0
+      ],
+      "initial_poses_passed": [
+        0.05,
+        0.1
+      ],
+      "first_collision": {
+        "distance_Y_mm": 0.25,
+        "moving": "right_frontlock",
+        "fixed": "torso_front",
+        "volume_mm3": 0.03830559227272438
+      }
+    },
+    {
+      "side": "Right",
+      "other_front_removed_first": false,
+      "direction_per_mm_negative_Y": [
+        0.015,
+        -1.0,
+        0.015
+      ],
+      "initial_poses_passed": [
+        0.05,
+        0.1
+      ],
+      "first_collision": {
+        "distance_Y_mm": 0.25,
+        "moving": "right_frontlock",
+        "fixed": "torso_front",
+        "volume_mm3": 0.04023255072296586
+      }
+    },
+    {
+      "side": "Right",
+      "other_front_removed_first": true,
+      "direction_per_mm_negative_Y": [
+        -0.015,
+        -1.0,
+        -0.015
+      ],
+      "initial_poses_passed": [
+        0.05,
+        0.1
+      ],
+      "first_collision": {
+        "distance_Y_mm": 0.25,
+        "moving": "right_frontlock",
+        "fixed": "torso_front",
+        "volume_mm3": 0.03505313230074086
+      }
+    },
+    {
+      "side": "Right",
+      "other_front_removed_first": true,
+      "direction_per_mm_negative_Y": [
+        -0.015,
+        -1.0,
+        0.0
+      ],
+      "initial_poses_passed": [
+        0.05,
+        0.1
+      ],
+      "first_collision": {
+        "distance_Y_mm": 0.25,
+        "moving": "right_frontlock",
+        "fixed": "torso_front",
+        "volume_mm3": 0.03693928109763656
+      }
+    },
+    {
+      "side": "Right",
+      "other_front_removed_first": true,
+      "direction_per_mm_negative_Y": [
+        -0.015,
+        -1.0,
+        0.015
+      ],
+      "initial_poses_passed": [
+        0.05,
+        0.1
+      ],
+      "first_collision": {
+        "distance_Y_mm": 0.25,
+        "moving": "right_frontlock",
+        "fixed": "torso_front",
+        "volume_mm3": 0.038843868138292256
+      }
+    },
+    {
+      "side": "Right",
+      "other_front_removed_first": true,
+      "direction_per_mm_negative_Y": [
+        0.0,
+        -1.0,
+        -0.015
+      ],
+      "initial_poses_passed": [
+        0.05,
+        0.1
+      ],
+      "first_collision": {
+        "distance_Y_mm": 0.25,
+        "moving": "right_frontlock",
+        "fixed": "torso_front",
+        "volume_mm3": 0.035719569757713523
+      }
+    },
+    {
+      "side": "Right",
+      "other_front_removed_first": true,
+      "direction_per_mm_negative_Y": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "initial_poses_passed": [
+        0.05,
+        0.1
+      ],
+      "first_collision": {
+        "distance_Y_mm": 0.25,
+        "moving": "right_frontlock",
+        "fixed": "torso_front",
+        "volume_mm3": 0.03761786462320276
+      }
+    },
+    {
+      "side": "Right",
+      "other_front_removed_first": true,
+      "direction_per_mm_negative_Y": [
+        0.0,
+        -1.0,
+        0.015
+      ],
+      "initial_poses_passed": [
+        0.05,
+        0.1
+      ],
+      "first_collision": {
+        "distance_Y_mm": 0.25,
+        "moving": "right_frontlock",
+        "fixed": "torso_front",
+        "volume_mm3": 0.039533697645910325
+      }
+    },
+    {
+      "side": "Right",
+      "other_front_removed_first": true,
+      "direction_per_mm_negative_Y": [
+        0.015,
+        -1.0,
+        -0.015
+      ],
+      "initial_poses_passed": [
+        0.05,
+        0.1
+      ],
+      "first_collision": {
+        "distance_Y_mm": 0.25,
+        "moving": "right_frontlock",
+        "fixed": "torso_front",
+        "volume_mm3": 0.03639554911119892
+      }
+    },
+    {
+      "side": "Right",
+      "other_front_removed_first": true,
+      "direction_per_mm_negative_Y": [
+        0.015,
+        -1.0,
+        0.0
+      ],
+      "initial_poses_passed": [
+        0.05,
+        0.1
+      ],
+      "first_collision": {
+        "distance_Y_mm": 0.25,
+        "moving": "right_frontlock",
+        "fixed": "torso_front",
+        "volume_mm3": 0.03830559227272438
+      }
+    },
+    {
+      "side": "Right",
+      "other_front_removed_first": true,
+      "direction_per_mm_negative_Y": [
+        0.015,
+        -1.0,
+        0.015
+      ],
+      "initial_poses_passed": [
+        0.05,
+        0.1
+      ],
+      "first_collision": {
+        "distance_Y_mm": 0.25,
+        "moving": "right_frontlock",
+        "fixed": "torso_front",
+        "volume_mm3": 0.04023255072296586
+      }
+    }
+  ],
+  "pin_constraint": "Directions limited to |dx/dy|,|dz/dy|<=.015; two Y-axis round locating pins remain engaged for about6..7mm, so larger transverse motion is not assumed feasible.",
+  "limitations": [
+    "Only physical print parts and four magnets in the frozen index are included; engineering internals must be checked for any successful route.",
+    "Failure of these finite directions does not prove all possible rigid motions impossible.",
+    "No real magnet release force, hand access or print tolerance certification."
+  ]
+}

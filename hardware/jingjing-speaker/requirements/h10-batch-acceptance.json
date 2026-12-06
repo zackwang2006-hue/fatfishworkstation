@@ -1,0 +1,135 @@
+{
+  "revision": "H10-batch-acceptance-01",
+  "client_date": "2026-12-07",
+  "created_utc": "2026-12-06T17:16:43.906565+00:00",
+  "status": "COMPLETE_WITH_OPEN_PRODUCT_ISSUES",
+  "engineering_file_batch_complete": true,
+  "physical_tests_performed": false,
+  "manufacturing_release": false,
+  "criteria": [
+    {
+      "id": "H10-FW-01",
+      "status": "PASS_REAL_LOCAL_XTENSA_BUILD_ONLY",
+      "result": "ESP32-S3 ELF32 Xtensa e_machine94 and ESP image header read back; successful real build log and exported BIN/MAP/bootloader/partition artifacts present. No board, flashing or physical speech pass."
+    },
+    {
+      "id": "H10-MECH-01",
+      "status": "PASS_C21_SAVED_GEOMETRY_SCOPE",
+      "result": "Real AF4.2 R3 region coupon STEP/STL supplied;18/18 independent checks, no added/lost material in representative region, actual nut no overlap. Fixture changes full-carrier restraint; printing/torque/creep pending."
+    },
+    {
+      "id": "H10-THERMAL-01",
+      "status": "INVESTIGATED_UNRESOLVED_CANDIDATE_NOT_PROMOTED",
+      "result": "Subtractive lip candidate removes0.047025mm3 and leaves protected air volume free, but rear+20deg shows452/4096 depth changes. It is not current; old P04 and thin-end issue remain."
+    },
+    {
+      "id": "H10-LOOK-01",
+      "status": "PASS_13_CURRENT_SOURCES_UNCHANGED",
+      "result": "All13 current character STLs and enlarged tail retain baseline SHA; H9 engineering assembly remains current. No replacement appearance or base model is introduced."
+    },
+    {
+      "id": "H10-MFG-01",
+      "status": "PASS_CAM_AND_PANEL_ENGINEERING_CANDIDATES_ONLY",
+      "result": "C13/R19 four Top paste apertures removed;other19 single-board members byte-identical. Three separate layer/thickness panel CAM/CPL candidates delivered.74 geometry and1229 bounded output/inherited-source checks pass;factory signoffs remain open."
+    },
+    {
+      "id": "H10-PROTOCOL-01",
+      "status": "PASS_32_HOST_TESTS_ONLY",
+      "result": "32 real Node tests use current backend validators;three review defects fixed and independently rechecked. No ESP transport, gateway, credentials, AFE/TTS, network or backend writes."
+    },
+    {
+      "id": "H10-HISTORY-01",
+      "status": "FROZEN_BASELINE_FINAL_PACKAGE_CHECK_REQUIRED",
+      "result": "Original34/8MAN IDs and old failures retained.1641 historical hardware inputs must pass before/after package checks; package-validation is the final publication marker."
+    }
+  ],
+  "source_bindings": [
+    {
+      "path": "verification/h10/firmware/delivery-manifest.json",
+      "sha256": "7bf61a42b166518dccfd2ba283451e2ad52a7f7c67a28315f4464f186baa44fd",
+      "bytes": 29633
+    },
+    {
+      "path": "mechanical/H10-r3-coupon/delivery-manifest.json",
+      "sha256": "a570a9f3cb0b3de3122fce43be76c394e2c7e312e68ebe86747efd3529007e95",
+      "bytes": 15990
+    },
+    {
+      "path": "verification/h10/manufacturing/delivery-manifest.json",
+      "sha256": "2a507522c2d5bbd0a70afee50362b99a372d5b53b67a162f767c35317a955d40",
+      "bytes": 48732
+    },
+    {
+      "path": "verification/h10/protocol/delivery-manifest.json",
+      "sha256": "b1153d063907ba4e96fa6184d958a267ba805e66c0bc0d0acdf23517e283d20e",
+      "bytes": 7110
+    },
+    {
+      "path": "verification/h10/firmware/20261206T171023Z-build-result.json",
+      "sha256": "4048f767fa037c9a911967ffe3a8d42558c48cde0832ff8b3234fe51add090ae",
+      "bytes": 24192
+    },
+    {
+      "path": "verification/h10/C21-independent-review.json",
+      "sha256": "acf92100c56439b8c7245709b6bb9dab2efb16697bf24ff8d7987a24287ea3b2",
+      "bytes": 5566
+    },
+    {
+      "path": "requirements/h10-current-delivery-index.json",
+      "sha256": "8e2a67bc419384869ecb586b6fb488749bb7e7956cd26d6ae32d78b8818e4099",
+      "bytes": 7266
+    }
+  ],
+  "original_34_ids_preserved": [
+    "H0-TOOL-01",
+    "H0-SRC-01",
+    "H0-PART-01",
+    "H0-MECH-01",
+    "H0-IF-01",
+    "H1-SCH-01",
+    "H1-PIN-01",
+    "H1-PWR-01",
+    "H1-AUD-01",
+    "H1-ERC-01",
+    "H2-LAY-01",
+    "H2-DRC-01",
+    "H2-MECH-01",
+    "H3-ENG-01",
+    "H3-LIC-01",
+    "H3-MESH-01",
+    "H3-VIS-01",
+    "HW-DES-01",
+    "HW-DES-02",
+    "HW-DES-03",
+    "HW-DES-04",
+    "HW-DES-05",
+    "HW-DES-06",
+    "H4-PKG-01",
+    "H4-JLC-01",
+    "F1-FW-01",
+    "F1-NET-01",
+    "HW-PWR-01",
+    "HW-THM-01",
+    "HW-AUD-01",
+    "HW-WAKE-01",
+    "HW-LAT-01",
+    "HW-MECH-01",
+    "HW-SYS-01"
+  ],
+  "original_manual_ids_preserved": [
+    "MAN-AI-03",
+    "MAN-AI-06",
+    "MAN-AI-07",
+    "MAN-AI-09",
+    "MAN-OPS-01",
+    "MAN-OPS-02",
+    "MAN-OPS-05",
+    "MAN-VIS-04"
+  ],
+  "open_items": [
+    "Thermal lip printability and visible redesign decision remain unresolved.",
+    "Material/slicing, C01-C21 measurements, torque/creep/base stability and all21 inherited physical/service checks are pending.",
+    "Panel fixtures, pick center/zero angle,stackup90ohm/POFV/stencil/reflow and factory approval are pending.",
+    "Device AFE/AEC/wakeword, secure gateway/pairing and ASR/TTS end-to-end behavior are not implemented or validated."
+  ]
+}

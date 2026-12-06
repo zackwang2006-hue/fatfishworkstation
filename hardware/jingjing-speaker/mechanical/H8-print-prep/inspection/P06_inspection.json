@@ -1,0 +1,351 @@
+{
+  "id": "P06",
+  "name_zh": "左臂袖/手",
+  "source": {
+    "path_from_project_root": "mechanical/H6-body/skin/output/parts/H6_left_arm_final.stl",
+    "sha256": "4aa105f6ee1832ffc8655a81f883d84f8a7f8744fe053be8d996868c37e8250b"
+  },
+  "datum_scheme": {
+    "type": "three non-collinear actual source-surface registration witness patches; not a fabricated plane or full ISO datum fixture",
+    "witnesses": [
+      {
+        "planned_target_world_mm": [
+          -19.5,
+          -10.5,
+          189
+        ],
+        "actual_surface_point_world_mm": [
+          -19.5,
+          -10.124784288450474,
+          187.86042135152152
+        ],
+        "source_triangle_index": 47024,
+        "source_triangle_vertices_world_mm": [
+          [
+            -19.5,
+            -10.147379875183105,
+            187.8529815673828
+          ],
+          [
+            -19.5,
+            -8.199999809265137,
+            187.39999389648438
+          ],
+          [
+            -19.5,
+            -10.102056503295898,
+            187.86790466308594
+          ]
+        ],
+        "normal": [
+          1.0,
+          -0.0,
+          -0.0
+        ],
+        "distance_to_planned_target_mm": 1.1997609454644071,
+        "method": "point on closest among64 centroid-neighbour triangles; actual point, not a global proximity certificate"
+      },
+      {
+        "planned_target_world_mm": [
+          -19.5,
+          -10.5,
+          198
+        ],
+        "actual_surface_point_world_mm": [
+          -19.5,
+          -10.875215711549526,
+          199.13957864847848
+        ],
+        "source_triangle_index": 52551,
+        "source_triangle_vertices_world_mm": [
+          [
+            -19.5,
+            -12.800000190734863,
+            199.60000610351562
+          ],
+          [
+            -19.5,
+            -10.897943496704102,
+            199.13209533691406
+          ],
+          [
+            -19.5,
+            -10.852620124816895,
+            199.1470184326172
+          ]
+        ],
+        "normal": [
+          1.0,
+          -0.0,
+          0.0
+        ],
+        "distance_to_planned_target_mm": 1.1997609454644071,
+        "method": "point on closest among64 centroid-neighbour triangles; actual point, not a global proximity certificate"
+      },
+      {
+        "planned_target_world_mm": [
+          -37,
+          5,
+          155
+        ],
+        "actual_surface_point_world_mm": [
+          -36.53206608386147,
+          5.088602395690579,
+          154.9099193498615
+        ],
+        "source_triangle_index": 12099,
+        "source_triangle_vertices_world_mm": [
+          [
+            -36.18573760986328,
+            3.587707757949829,
+            155.23269653320312
+          ],
+          [
+            -36.47866439819336,
+            5.25,
+            155.3460693359375
+          ],
+          [
+            -36.606075286865234,
+            5.25,
+            154.68421936035156
+          ]
+        ],
+        "normal": [
+          -0.9654238073513809,
+          -0.18280115896264648,
+          0.18585103841807563
+        ],
+        "distance_to_planned_target_mm": 0.48469274589601974,
+        "method": "point on closest among64 centroid-neighbour triangles; actual point, not a global proximity certificate"
+      }
+    ],
+    "rank": 2,
+    "fixture_or_scan_registration_validation": null
+  },
+  "features": [
+    {
+      "id": "P06-M01",
+      "name": "double arm male keys",
+      "design_reference_coordinates_mm": [
+        [
+          -18,
+          -10.5,
+          189
+        ],
+        [
+          -18,
+          -10.5,
+          198
+        ]
+      ],
+      "actual_local_surface_witnesses": [
+        {
+          "planned_target_world_mm": [
+            -18,
+            -10.5,
+            189
+          ],
+          "actual_surface_point_world_mm": [
+            -18.0,
+            -10.875215711549526,
+            190.13957864847848
+          ],
+          "source_triangle_index": 47154,
+          "source_triangle_vertices_world_mm": [
+            [
+              -19.5,
+              -10.897943496704102,
+              190.13209533691406
+            ],
+            [
+              -15.800000190734863,
+              -10.852620124816895,
+              190.1470184326172
+            ],
+            [
+              -19.5,
+              -10.852620124816895,
+              190.1470184326172
+            ]
+          ],
+          "normal": [
+            0.0,
+            -0.31274206163152435,
+            0.9498380929855698
+          ],
+          "distance_to_planned_target_mm": 1.1997609454644071,
+          "method": "point on closest among64 centroid-neighbour triangles; actual point, not a global proximity certificate"
+        },
+        {
+          "planned_target_world_mm": [
+            -18,
+            -10.5,
+            198
+          ],
+          "actual_surface_point_world_mm": [
+            -18.0,
+            -10.875215711549526,
+            199.13957864847848
+          ],
+          "source_triangle_index": 53299,
+          "source_triangle_vertices_world_mm": [
+            [
+              -19.5,
+              -10.897943496704102,
+              199.13209533691406
+            ],
+            [
+              -15.800000190734863,
+              -10.852620124816895,
+              199.1470184326172
+            ],
+            [
+              -19.5,
+              -10.852620124816895,
+              199.1470184326172
+            ]
+          ],
+          "normal": [
+            0.0,
+            -0.31274206163152435,
+            0.9498380929855698
+          ],
+          "distance_to_planned_target_mm": 1.1997609454644071,
+          "method": "point on closest among64 centroid-neighbour triangles; actual point, not a global proximity certificate"
+        }
+      ],
+      "inspection_method": "Register on declared datum surface patches; fit actual bore/pin/seat/section. Coordinates identify the specific interface, not overall bbox. Do not interpret a point at a hole axis as a material point.",
+      "nominal_and_function": "Ø2.4 male keys, pitch9; female Ø2.7 sockets belong to P02. Actual key axis X, tip absX15.8/root20.5. Measure both pin axes and paired insertion, mask key/bearing paint.",
+      "measured_values": null,
+      "production_acceptance": null
+    }
+  ],
+  "sections": [
+    {
+      "axis": "X",
+      "coordinate_mm": -18,
+      "purpose": "male arm keys cross-section",
+      "segment_count": 632,
+      "file": "inspection/P06_section_01.npz",
+      "sha256": "9cd0972be0f12ed0a32b3936367f7974501fcb970db7f125914949bf4992b2c4",
+      "meaning": "Exact plane/triangle intersection of source STL; not a slicer layer or proof of global wall thickness."
+    },
+    {
+      "axis": "Z",
+      "coordinate_mm": 193.5,
+      "purpose": "arm M2 bearing",
+      "segment_count": 543,
+      "file": "inspection/P06_section_02.npz",
+      "sha256": "f2f6ccfcb7557faafe19d94fc73e6eb26407565c5d4c603159d323de9fa58ddc",
+      "meaning": "Exact plane/triangle intersection of source STL; not a slicer layer or proof of global wall thickness."
+    },
+    {
+      "axis": "Z",
+      "coordinate_mm": 130,
+      "purpose": "hand/skirt mating region",
+      "segment_count": 1057,
+      "file": "inspection/P06_section_03.npz",
+      "sha256": "56e80788d60b085ae11b061bb391258169594798e7f508550414ce53f7157eac",
+      "meaning": "Exact plane/triangle intersection of source STL; not a slicer layer or proof of global wall thickness."
+    }
+  ],
+  "section_image": {
+    "path": "inspection/P06_actual_sections.png",
+    "sha256": "67bced8b648a78a21573f31266f6b193d4c58a3173d965a1d43d51a77c01775b"
+  },
+  "cleaning_entries": [
+    {
+      "name": "hidden sleeve root",
+      "planned_coordinate_mm": [
+        -19.5,
+        -10.5,
+        193.5
+      ],
+      "direction": [
+        -1,
+        0,
+        0
+      ],
+      "current_status": "identified design access; connected drain/vent under final build orientation NOT yet slicer-proven"
+    }
+  ],
+  "source_boundary_mesh": {
+    "watertight": true,
+    "winding_consistent": true,
+    "surface_connected_components": 1
+  },
+  "candidate_limits": {
+    "supplier_size_reference": "JLC generic +/-0.2mm below100mm, +/-0.3% above100mm; holes separately +/-0.3mm. These are supplier references, NOT functional fit approval.",
+    "CAD_variant_clearance_mm": [
+      0.15,
+      0.2,
+      0.25,
+      0.3,
+      0.4
+    ],
+    "CAD_variant_definition": "Nominal radial or per-side CAD allowance; actual baseline variants are separately identified in each coupon manifest. This is NOT measured or required operating clearance.",
+    "selected_CAD_variant_clearance_mm": null,
+    "measured_trial_clearance_mm": null,
+    "required_min_operating_gap_mm": null,
+    "allowed_max_operating_gap_mm": null,
+    "functional_limit_rule": "Measure same-process male/female specimens and actual purchased metal parts. For a circular pair report measured radial gap=(female_min_diameter-male_max_diameter)/2, separately from selected CAD variant. Approve operating min/max only after insertion/retention/bearing/seal/adhesive tests, aging and coating. A passing nominal variant does not numerically define production minimum clearance.",
+    "multi_pin_budget": "For paired pins/holes also measure both centre patterns and axis direction/straightness over full engagement. After best permissible rigid alignment, the residual centre/axis offset at EACH pin and depth consumes its measured radial gap. Pitch mismatch, angular error, profile and coating allowances must be budgeted without double counting; simultaneous paired insertion is required. Diameter subtraction alone is insufficient.",
+    "additional_required_test_limits": [
+      "insertion and removal force",
+      "retention or anti-rotation under intended load",
+      "remaining wall and bearing area",
+      "seal or adhesive gap where applicable",
+      "paint/cure/time dimensional change"
+    ],
+    "current_nominal_interface_is_not_a_production_pass": true,
+    "profile_trial_review_trigger_mm": 0.2,
+    "profile_limit_basis": "Generic JLC small-feature dimensional reference used only to trigger supplier discussion at local surface targets; it is not a specified form tolerance or production acceptance band.",
+    "final_profile_limit_supplier_confirmation": null,
+    "test_material_SKU_and_process": null,
+    "final_production_numeric_limits": null
+  },
+  "coupon_refs": [
+    "C03",
+    "C04",
+    "C05",
+    "C07",
+    "C11",
+    "C12"
+  ],
+  "paint_mask": "双定位孔、M2袋/内承压面及贴裙配合面禁漆；手套颜色用独立遮蔽。",
+  "orientation_candidate": {
+    "assembled_world_to_build_rotation_deg_extrinsic_XYZ": [
+      -30,
+      20,
+      0
+    ],
+    "rotation_matrix": [
+      [
+        0.9396926207859084,
+        -0.17101007166283433,
+        0.29619813272602386
+      ],
+      [
+        0.0,
+        0.8660254037844387,
+        0.49999999999999994
+      ],
+      [
+        -0.3420201433256687,
+        -0.46984631039295416,
+        0.8137976813493738
+      ]
+    ],
+    "translation": null,
+    "meaning": "Rz*Ry*Rx applies to frozen world coordinates, then slicer lifts above platform. Proposal only; no supports generated, no slicer collision/peel simulation."
+  },
+  "support_candidate": "袖外面和手指向上，支点在袖根隐藏面；不夹碎肩花边，不触手指外形。",
+  "new_drains_authorized": false,
+  "speaker_chamber_drain_prohibition": false,
+  "actual_inspection_results": null,
+  "interface_role_correction": {
+    "source": "requirements/h6-arm-mount-interface.json",
+    "reason": "Actual solid probes and original build_arm_joints.py show arm owns male pins; front owns female bores. Geometry unchanged."
+  }
+}

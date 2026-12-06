@@ -1,0 +1,437 @@
+{
+  "revision": "H7-coupon-addendum-01",
+  "status": "CAD_AND_FILE_READBACK_PASS_NOT_PRINTED",
+  "created_utc": "2026-12-06T12:17:37.418158+00:00",
+  "base_manifest_sha256": "e873445db1d4471792cf62dde320cbaf11f41ac2c17101d0c15480094d2c64bd",
+  "generator_sha256": "acaee7eb0d6bd74a5cf14079a430cafa1bbca4aaaec75447aea36244a3ec14bf",
+  "count": 3,
+  "units": "mm",
+  "parts": [
+    {
+      "id": "C13",
+      "name": "dual_leg_hole_ladder",
+      "step": {
+        "path": "output/C13_dual_leg_hole_ladder.step",
+        "sha256": "083a13c6add2f676ef73195c45d833546731bdb0744ecc05e9685e0ac5fce3d1"
+      },
+      "stl": {
+        "path": "output/C13_dual_leg_hole_ladder.stl",
+        "sha256": "a01b78edc54e6ab5adf1b33833a8827dd398299eb134df0e749d67d02c47f2e6"
+      },
+      "volume_cad_mm3": 26377.92128863623,
+      "volume_stl_mm3": 26378.163900328105,
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          90.0,
+          30.0,
+          10.0
+        ]
+      ],
+      "STEP_valid": true,
+      "STEP_solids": 1,
+      "STL_watertight": true,
+      "STL_connected_components": 1,
+      "features": [
+        {
+          "id": "C13-F01",
+          "kind": "actual_leg_dual_round_sockets",
+          "pair_centre_top_mm": [
+            16,
+            19,
+            10
+          ],
+          "axis_into_part": [
+            0,
+            0,
+            -1
+          ],
+          "pitch_Y_mm": 5,
+          "diameter_mm": 3.3,
+          "radial_clearance_mm": 0.15,
+          "short_hole_top_centre_mm": [
+            16,
+            16.5,
+            10
+          ],
+          "short_depth_mm": 4,
+          "long_hole_top_centre_mm": [
+            16,
+            21.5,
+            10
+          ],
+          "long_depth_mm": 8,
+          "web_between_holes_mm": 1.7000000000000002,
+          "assembly_C14_rotation_matrix": [
+            [
+              -1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ]
+          ],
+          "assembly_C14_translation_mm": [
+            32,
+            3,
+            13.2
+          ],
+          "intended_endface_gap_mm": 0.2,
+          "intended_tip_bottom_gap_mm": 0.2,
+          "spacer": "Use separately measured 0.2 mm feeler/foil at shoulder; no fragile integral printed spacer."
+        },
+        {
+          "id": "C13-F02",
+          "kind": "actual_leg_dual_round_sockets",
+          "pair_centre_top_mm": [
+            32,
+            19,
+            10
+          ],
+          "axis_into_part": [
+            0,
+            0,
+            -1
+          ],
+          "pitch_Y_mm": 5,
+          "diameter_mm": 3.4,
+          "radial_clearance_mm": 0.2,
+          "short_hole_top_centre_mm": [
+            32,
+            16.5,
+            10
+          ],
+          "short_depth_mm": 4,
+          "long_hole_top_centre_mm": [
+            32,
+            21.5,
+            10
+          ],
+          "long_depth_mm": 8,
+          "web_between_holes_mm": 1.6,
+          "assembly_C14_rotation_matrix": [
+            [
+              -1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ]
+          ],
+          "assembly_C14_translation_mm": [
+            48,
+            3,
+            13.2
+          ],
+          "intended_endface_gap_mm": 0.2,
+          "intended_tip_bottom_gap_mm": 0.2,
+          "spacer": "Use separately measured 0.2 mm feeler/foil at shoulder; no fragile integral printed spacer."
+        },
+        {
+          "id": "C13-F03",
+          "kind": "actual_leg_dual_round_sockets",
+          "pair_centre_top_mm": [
+            48,
+            19,
+            10
+          ],
+          "axis_into_part": [
+            0,
+            0,
+            -1
+          ],
+          "pitch_Y_mm": 5,
+          "diameter_mm": 3.5,
+          "radial_clearance_mm": 0.25,
+          "short_hole_top_centre_mm": [
+            48,
+            16.5,
+            10
+          ],
+          "short_depth_mm": 4,
+          "long_hole_top_centre_mm": [
+            48,
+            21.5,
+            10
+          ],
+          "long_depth_mm": 8,
+          "web_between_holes_mm": 1.5,
+          "assembly_C14_rotation_matrix": [
+            [
+              -1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ]
+          ],
+          "assembly_C14_translation_mm": [
+            64,
+            3,
+            13.2
+          ],
+          "intended_endface_gap_mm": 0.2,
+          "intended_tip_bottom_gap_mm": 0.2,
+          "spacer": "Use separately measured 0.2 mm feeler/foil at shoulder; no fragile integral printed spacer."
+        },
+        {
+          "id": "C13-F04",
+          "kind": "actual_leg_dual_round_sockets",
+          "pair_centre_top_mm": [
+            64,
+            19,
+            10
+          ],
+          "axis_into_part": [
+            0,
+            0,
+            -1
+          ],
+          "pitch_Y_mm": 5,
+          "diameter_mm": 3.6,
+          "radial_clearance_mm": 0.3,
+          "short_hole_top_centre_mm": [
+            64,
+            16.5,
+            10
+          ],
+          "short_depth_mm": 4,
+          "long_hole_top_centre_mm": [
+            64,
+            21.5,
+            10
+          ],
+          "long_depth_mm": 8,
+          "web_between_holes_mm": 1.4,
+          "assembly_C14_rotation_matrix": [
+            [
+              -1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ]
+          ],
+          "assembly_C14_translation_mm": [
+            80,
+            3,
+            13.2
+          ],
+          "intended_endface_gap_mm": 0.2,
+          "intended_tip_bottom_gap_mm": 0.2,
+          "spacer": "Use separately measured 0.2 mm feeler/foil at shoulder; no fragile integral printed spacer."
+        },
+        {
+          "id": "C13-F05",
+          "kind": "actual_leg_dual_round_sockets",
+          "pair_centre_top_mm": [
+            80,
+            19,
+            10
+          ],
+          "axis_into_part": [
+            0,
+            0,
+            -1
+          ],
+          "pitch_Y_mm": 5,
+          "diameter_mm": 3.8,
+          "radial_clearance_mm": 0.4,
+          "short_hole_top_centre_mm": [
+            80,
+            16.5,
+            10
+          ],
+          "short_depth_mm": 4,
+          "long_hole_top_centre_mm": [
+            80,
+            21.5,
+            10
+          ],
+          "long_depth_mm": 8,
+          "web_between_holes_mm": 1.2000000000000002,
+          "assembly_C14_rotation_matrix": [
+            [
+              -1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              -1
+            ]
+          ],
+          "assembly_C14_translation_mm": [
+            96,
+            3,
+            13.2
+          ],
+          "intended_endface_gap_mm": 0.2,
+          "intended_tip_bottom_gap_mm": 0.2,
+          "spacer": "Use separately measured 0.2 mm feeler/foil at shoulder; no fragile integral printed spacer."
+        }
+      ],
+      "build_note": "Actual five-millimetre pitch and front-short/rear-long depths from H6 leg interface. .40 radial leaves 1.2 mm web: challenge, not approved production geometry. Nominal tip gap assumes actual measured shoulder separation .2 mm."
+    },
+    {
+      "id": "C14",
+      "name": "dual_leg_pin_key",
+      "step": {
+        "path": "output/C14_dual_leg_pin_key.step",
+        "sha256": "b9e52c6e74cbceb94edd2d1c64c567f79f6b7352dd73e36b1364c62488d47204"
+      },
+      "stl": {
+        "path": "output/C14_dual_leg_pin_key.stl",
+        "sha256": "a431a2f90dab46f4053ef122c80dfae926f24edb1df42499b656d9443e9250be"
+      },
+      "volume_cad_mm3": 1866.8230016469236,
+      "volume_stl_mm3": 1866.7878573757444,
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          24.0,
+          25.0,
+          11.0
+        ]
+      ],
+      "STEP_valid": true,
+      "STEP_solids": 1,
+      "STL_watertight": true,
+      "STL_connected_components": 1,
+      "features": [
+        {
+          "id": "C14-F01",
+          "kind": "actual_leg_dual_printed_pins",
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "diameter_mm": 3,
+          "pitch_Y_mm": 5,
+          "short_base_centre_mm": [
+            16,
+            13.5,
+            3
+          ],
+          "long_base_centre_mm": [
+            16,
+            18.5,
+            3
+          ],
+          "short_length_mm": 4,
+          "long_length_mm": 8,
+          "assembly_endface_gap_mm": 0.2,
+          "source_note": "H6 pins actually span76.2..80.2 /72.2..80.2; paired leg top80 and holes76/72. This local rigid pair reproduces those relative depths."
+        }
+      ],
+      "build_note": "Two pins are fixed on one rigid body to expose real pitch/alignment binding; test each C13 pair separately. Measure axes/pitch, not only diameters."
+    },
+    {
+      "id": "C15",
+      "name": "current_neck_M2_baseline",
+      "step": {
+        "path": "output/C15_current_neck_M2_baseline.step",
+        "sha256": "e72fdbd6435d222afa253b1544aec62f6b8029ba9c54f8e98334bbf06f2cb820"
+      },
+      "stl": {
+        "path": "output/C15_current_neck_M2_baseline.stl",
+        "sha256": "f7918adc205ce1acec0600cf755c71a5a11260621a237f8a013272e4fdbade9a"
+      },
+      "volume_cad_mm3": 4138.950667474189,
+      "volume_stl_mm3": 4138.9690005201155,
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          26.0,
+          27.0,
+          6.0
+        ]
+      ],
+      "STEP_valid": true,
+      "STEP_solids": 1,
+      "STL_watertight": true,
+      "STL_connected_components": 1,
+      "features": [
+        {
+          "id": "C15-F01",
+          "kind": "current_neck_screw_baseline",
+          "centre_top_mm": [
+            18,
+            19,
+            6
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "through_diameter_mm": 2.2,
+          "head_counterbore_diameter_mm": 4.3,
+          "counterbore_depth_mm": 2,
+          "nominal_head_diameter_mm": 3.8,
+          "nominal_head_height_mm": 2,
+          "body_radial_clearance_mm": 0.1,
+          "head_radial_clearance_mm": 0.25,
+          "purpose": "Current throat/head diameter control, NOT a new enlarged choice. 2 mm local counterbore reproduces nominal metal head height; original neck front access length is curved and not reproduced."
+        }
+      ],
+      "build_note": "Current Ø2.2/Ø4.3 neck combination; deliberately tighter throat than C07. No printed thread. Real neck tool passage and bearing are still separate final-part checks."
+    }
+  ],
+  "limits": [
+    "Addendum does not change C01-C12.",
+    "Blind two-pin depths/pitch are actual interface analogues; endface gap requires separate measured shim.",
+    "No compensation applied to frozen character/engineering files."
+  ]
+}

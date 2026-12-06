@@ -1,0 +1,35 @@
+{
+  "checked_utc": "2026-12-06T18:04:27.433576+00:00",
+  "sources": [
+    {
+      "url": "https://help.prusa3d.com/article/drying-filament_332086",
+      "final_url": "https://help.prusa3d.com/article/drying-filament_332086",
+      "http_status": 200,
+      "path": "mechanical/H12-process-plan/sources/prusa-drying-filament.html",
+      "sha256": "1d7fffd2d3d1bf13e7514e00866672765e03e2c74a49d7bca688b5dff0681e68",
+      "bytes": 1273563
+    },
+    {
+      "url": "https://help.prusa3d.com/article/support-material_1698",
+      "cache_status": "FAILED",
+      "error": "IncompleteRead(1056080 bytes read)"
+    },
+    {
+      "url": "https://formlabs.com/support/Cleaning-Internal-Cavities-and-Channels/",
+      "final_url": "https://formlabs.com/support/Cleaning-Internal-Cavities-and-Channels/",
+      "http_status": 200,
+      "path": "mechanical/H12-process-plan/sources/formlabs-cleaning-channels.html",
+      "sha256": "b55e93a18d4676bdf25d70a62aa43ca4b14cb8b80b82ea70a38aa5079413c331",
+      "bytes": 205225
+    },
+    {
+      "url": "https://formlabs.com/support/Using-Form-Cure/",
+      "final_url": "https://formlabs.com/support/Using-Form-Cure/",
+      "http_status": 200,
+      "path": "mechanical/H12-process-plan/sources/formlabs-form-cure.html",
+      "sha256": "cdfbda65520489d7e371d3b0936898e89cd080340a3ddfa74731bf56e78306f1",
+      "bytes": 224409
+    }
+  ],
+  "use_limit": "Process-family distinctions only. These are not approval of any material, print settings, universal wash/cure time or functional acceptance limit."
+}

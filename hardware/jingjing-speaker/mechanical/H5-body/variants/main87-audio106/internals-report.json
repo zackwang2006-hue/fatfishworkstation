@@ -1,0 +1,5844 @@
+{
+  "revision": "H5-P0",
+  "native_source": "mechanical\\H5-body\\variants\\main87-audio106\\interface-probe.json",
+  "native_source_sha256": "418965fb0ce1f4a84dfc3c17edb54c43b6cc95a1fe73445e917c3e056e016df6",
+  "parts": [
+    {
+      "name": "PCB_MainPower",
+      "kind": "FR4",
+      "role": "physical",
+      "density": 1.85,
+      "volume_mm3": 3156.9564632885254,
+      "mass_g": 5.8403694570837725,
+      "com_mm": [
+        -3.2410378520986026e-16,
+        4.960806132497481,
+        86.20000000000002
+      ],
+      "bounds_mm": [
+        [
+          -25.00000010000003,
+          -15.000000100000028,
+          85.39958029570109
+        ],
+        [
+          25.00000010000003,
+          25.00000010000003,
+          87.00041970429889
+        ]
+      ],
+      "color": [
+        0.025,
+        0.22,
+        0.12
+      ],
+      "note": "Native revisionH1D-R0-wirepad-mic-native-size-world-pose-candidate; real outline/holes; copper and routing not represented."
+    },
+    {
+      "name": "ENV_MainPower_U1",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1590.316000000003,
+      "mass_g": 3.021600400000006,
+      "com_mm": [
+        7.339123078497425e-17,
+        -1.9449635000000018,
+        88.69999999999999
+      ],
+      "bounds_mm": [
+        [
+          -9.100000100000015,
+          -14.794963600000015,
+          86.99999989999999
+        ],
+        [
+          9.100000100000015,
+          10.905036600000011,
+          90.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C2913202; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_J2",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 216.57599999999948,
+      "mass_g": 0.41149439999999904,
+      "com_mm": [
+        -1.6665320292663064e-15,
+        15.678000000000003,
+        88.175
+      ],
+      "bounds_mm": [
+        [
+          -7.200000100000017,
+          12.477999899999988,
+          86.99999989999999
+        ],
+        [
+          7.200000100000014,
+          18.878000100000015,
+          89.3500001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C596730; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_J1",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 277.6814260000001,
+      "mass_g": 0.5275947094000002,
+      "com_mm": [
+        12.68,
+        22.6,
+        81.495
+      ],
+      "bounds_mm": [
+        [
+          8.109999899999986,
+          20.654999899999986,
+          77.58999990000001
+        ],
+        [
+          17.250000100000015,
+          24.545000100000017,
+          85.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C5291559; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_J3",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 229.6565813709189,
+      "mass_g": 0.4363475046047459,
+      "com_mm": [
+        12.9999873,
+        19.050001100000003,
+        91.325
+      ],
+      "bounds_mm": [
+        [
+          10.049993099999986,
+          16.800005499999983,
+          86.99999989999999
+        ],
+        [
+          15.949981500000016,
+          21.299996700000015,
+          95.65000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C131337; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_U5",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 55.86074999999986,
+      "mass_g": 0.10613542499999973,
+      "com_mm": [
+        16.999961899999995,
+        12.800088899999999,
+        87.92499999999998
+      ],
+      "bounds_mm": [
+        [
+          14.524961799999982,
+          9.750088799999986,
+          86.99999989999999
+        ],
+        [
+          19.474962000000016,
+          15.850089000000018,
+          88.8500001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C112137; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_U2",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 14.639999999999935,
+      "mass_g": 0.027815999999999876,
+      "com_mm": [
+        -17.000076200000002,
+        2.000076199999999,
+        87.79999999999997
+      ],
+      "bounds_mm": [
+        [
+          -18.525076300000016,
+          0.5000760999999846,
+          86.99999989999999
+        ],
+        [
+          -15.47507609999999,
+          3.500076300000013,
+          88.6000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C141836; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_L1",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 41.60249999999994,
+      "mass_g": 0.07904474999999989,
+      "com_mm": [
+        -16.999999999999996,
+        -3.0,
+        88.125
+      ],
+      "bounds_mm": [
+        [
+          -19.1500001,
+          -5.150000099999999,
+          86.9999999
+        ],
+        [
+          -14.8499999,
+          -0.849999900000001,
+          89.2500001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C3039735; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_U6",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 5.071500000000031,
+      "mass_g": 0.00963585000000006,
+      "com_mm": [
+        17.000000000000004,
+        9.0,
+        84.82500000000002
+      ],
+      "bounds_mm": [
+        [
+          15.949999899999984,
+          7.949999899999985,
+          84.24999989999999
+        ],
+        [
+          18.050000100000016,
+          10.050000100000016,
+          85.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C3662807; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_U7",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 14.64000000000021,
+      "mass_g": 0.027816000000000396,
+      "com_mm": [
+        -7.620000000053368e-05,
+        6.999923800000001,
+        84.6
+      ],
+      "bounds_mm": [
+        [
+          -1.5250763000000152,
+          5.499923699999987,
+          83.79999989999997
+        ],
+        [
+          1.524923900000014,
+          8.499923900000015,
+          85.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C80670; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_U4",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.4973750000000325,
+      "mass_g": 0.002845012500000062,
+      "com_mm": [
+        2.0000634999999996,
+        17.000025400000002,
+        85.125
+      ],
+      "bounds_mm": [
+        [
+          1.175063399999986,
+          16.17502529999998,
+          84.84999989999999
+        ],
+        [
+          2.825063600000013,
+          17.825025500000017,
+          85.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C132554; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_D1",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 14.64000000000021,
+      "mass_g": 0.027816000000000396,
+      "com_mm": [
+        8.0000254,
+        7.000025399999999,
+        84.6
+      ],
+      "bounds_mm": [
+        [
+          6.475025299999985,
+          5.500025299999984,
+          83.79999989999997
+        ],
+        [
+          9.525025500000014,
+          8.500025500000012,
+          85.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C7519; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_D4",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 61.93600000000029,
+      "mass_g": 0.11767840000000054,
+      "com_mm": [
+        20.200000000000003,
+        14.000000000000002,
+        84.0
+      ],
+      "bounds_mm": [
+        [
+          18.224999899999986,
+          11.199999899999984,
+          82.59999989999999
+        ],
+        [
+          22.17500010000002,
+          16.800000100000016,
+          85.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C84316; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_FB1",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 3.827999999999955,
+      "mass_g": 0.007273199999999914,
+      "com_mm": [
+        -10.999961899999999,
+        17.0,
+        87.6
+      ],
+      "bounds_mm": [
+        [
+          -11.724961999999996,
+          15.8999999,
+          86.9999999
+        ],
+        [
+          -10.274961800000002,
+          18.100000100000003,
+          88.20000009999998
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C79382; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_SW4",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 318.78000000000065,
+      "mass_g": 0.6056820000000013,
+      "com_mm": [
+        -12.300025399999997,
+        22.399999999999995,
+        81.37499999999999
+      ],
+      "bounds_mm": [
+        [
+          -16.700025500000017,
+          20.149999899999983,
+          77.34999989999999
+        ],
+        [
+          -7.9000252999999825,
+          24.650000100000014,
+          85.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C2939725; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_SW1",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 59.09624999999963,
+      "mass_g": 0.1122828749999993,
+      "com_mm": [
+        15.0,
+        -5.5000254,
+        84.55
+      ],
+      "bounds_mm": [
+        [
+          11.624999899999986,
+          -8.075025500000015,
+          83.69999990000002
+        ],
+        [
+          18.375000100000015,
+          -2.925025299999985,
+          85.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C318884; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_SW2",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 59.09624999999963,
+      "mass_g": 0.1122828749999993,
+      "com_mm": [
+        -15.0,
+        -4.0000254,
+        84.55
+      ],
+      "bounds_mm": [
+        [
+          -18.375000100000015,
+          -6.575025500000016,
+          83.69999990000002
+        ],
+        [
+          -11.624999899999986,
+          -1.4250252999999848,
+          85.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C318884; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_SW3",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 59.09624999999963,
+      "mass_g": 0.1122828749999993,
+      "com_mm": [
+        -15.0,
+        14.9999746,
+        84.55000000000001
+      ],
+      "bounds_mm": [
+        [
+          -18.375000100000015,
+          12.424974499999985,
+          83.69999990000001
+        ],
+        [
+          -11.624999899999986,
+          17.574974700000016,
+          85.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C318884; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_Q1",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 9.945000000000075,
+      "mass_g": 0.01889550000000014,
+      "com_mm": [
+        5.0,
+        17.0,
+        84.75
+      ],
+      "bounds_mm": [
+        [
+          3.7249998999999874,
+          15.499999899999986,
+          84.0999999
+        ],
+        [
+          6.275000100000013,
+          18.500000100000015,
+          85.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C20526; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_Q2",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 9.945000000000075,
+      "mass_g": 0.01889550000000014,
+      "com_mm": [
+        -1.0,
+        17.0,
+        84.75
+      ],
+      "bounds_mm": [
+        [
+          -2.2750001000000126,
+          15.499999899999986,
+          84.0999999
+        ],
+        [
+          0.2750001000000128,
+          18.500000100000015,
+          85.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C20526; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_C9",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 4.66550000000005,
+      "mass_g": 0.008864450000000095,
+      "com_mm": [
+        -14.0,
+        3.5,
+        87.77499999999999
+      ],
+      "bounds_mm": [
+        [
+          -14.700000100000016,
+          2.4249998999999867,
+          86.99999989999999
+        ],
+        [
+          -13.299999899999984,
+          4.575000100000014,
+          88.55000010000002
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C86039; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_C11",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 4.665500000000053,
+      "mass_g": 0.008864450000000102,
+      "com_mm": [
+        -17.0,
+        -7.000000000000002,
+        87.77500000000002
+      ],
+      "bounds_mm": [
+        [
+          -18.075000100000018,
+          -7.700000100000017,
+          86.99999989999999
+        ],
+        [
+          -15.924999899999984,
+          -6.299999899999986,
+          88.55000010000002
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C86038; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_C12",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 4.6655000000000655,
+      "mass_g": 0.008864450000000124,
+      "com_mm": [
+        -16.0,
+        -9.0,
+        87.775
+      ],
+      "bounds_mm": [
+        [
+          -17.075000100000018,
+          -9.700000100000016,
+          86.99999989999999
+        ],
+        [
+          -14.924999899999984,
+          -8.299999899999984,
+          88.55000010000002
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C86038; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_C14",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 4.6655000000000495,
+      "mass_g": 0.008864450000000093,
+      "com_mm": [
+        -9.0,
+        16.999999999999996,
+        87.77500000000002
+      ],
+      "bounds_mm": [
+        [
+          -9.700000100000016,
+          15.924999899999987,
+          86.99999989999999
+        ],
+        [
+          -8.299999899999984,
+          18.075000100000015,
+          88.55000010000002
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C86038; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_C17",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 4.665500000000026,
+      "mass_g": 0.00886445000000005,
+      "com_mm": [
+        12.0,
+        -4.999999999999999,
+        87.775
+      ],
+      "bounds_mm": [
+        [
+          10.924999899999987,
+          -5.700000100000014,
+          86.99999989999999
+        ],
+        [
+          13.075000100000013,
+          -4.299999899999986,
+          88.55000010000002
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C86038; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_C24",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 4.665500000000026,
+      "mass_g": 0.00886445000000005,
+      "com_mm": [
+        13.5,
+        14.999999999999998,
+        87.775
+      ],
+      "bounds_mm": [
+        [
+          12.799999899999987,
+          13.924999899999987,
+          86.99999989999999
+        ],
+        [
+          14.200000100000013,
+          16.075000100000015,
+          88.55000010000002
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C86038; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_LED1",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 3.1185000000000587,
+      "mass_g": 0.005925150000000112,
+      "com_mm": [
+        2.0,
+        19.499987300000004,
+        84.85
+      ],
+      "bounds_mm": [
+        [
+          0.949999899999985,
+          18.82498719999999,
+          84.29999989999997
+        ],
+        [
+          3.0500001000000148,
+          20.174987400000013,
+          85.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C2296; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_D2",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 4.5562499999999995,
+      "mass_g": 0.008656875,
+      "com_mm": [
+        9.000025399999998,
+        13.000152400000001,
+        84.77499999999999
+      ],
+      "bounds_mm": [
+        [
+          7.650025299999986,
+          12.325152299999987,
+          84.1499999
+        ],
+        [
+          10.350025500000013,
+          13.675152500000015,
+          85.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C19224; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_D3",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 4.5562499999999995,
+      "mass_g": 0.008656875,
+      "com_mm": [
+        9.0000254,
+        15.000152400000001,
+        84.77500000000002
+      ],
+      "bounds_mm": [
+        [
+          7.650025299999986,
+          14.325152299999987,
+          84.1499999
+        ],
+        [
+          10.350025500000013,
+          15.675152500000015,
+          85.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C19224; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_R3",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.070999999999982,
+      "mass_g": 0.002034899999999966,
+      "com_mm": [
+        19.0,
+        9.0,
+        85.05000000000003
+      ],
+      "bounds_mm": [
+        [
+          18.549999899999985,
+          8.149999899999983,
+          84.69999990000001
+        ],
+        [
+          19.450000100000015,
+          9.850000100000017,
+          85.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C25962; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_R4",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.070999999999982,
+      "mass_g": 0.002034899999999966,
+      "com_mm": [
+        15.000000000000002,
+        9.0,
+        85.05000000000003
+      ],
+      "bounds_mm": [
+        [
+          14.549999899999987,
+          8.149999899999985,
+          84.69999990000001
+        ],
+        [
+          15.450000100000013,
+          9.850000100000015,
+          85.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C25804; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_R5",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.0709999999999826,
+      "mass_g": 0.002034899999999967,
+      "com_mm": [
+        21.000000000000004,
+        7.0,
+        85.05000000000003
+      ],
+      "bounds_mm": [
+        [
+          20.549999899999985,
+          6.149999899999984,
+          84.69999990000001
+        ],
+        [
+          21.450000100000015,
+          7.850000100000016,
+          85.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C861338; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_R6",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.0709999999999826,
+      "mass_g": 0.002034899999999967,
+      "com_mm": [
+        13.0,
+        7.0,
+        85.05000000000003
+      ],
+      "bounds_mm": [
+        [
+          12.549999899999987,
+          6.149999899999984,
+          84.69999990000001
+        ],
+        [
+          13.450000100000013,
+          7.850000100000016,
+          85.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C95204; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_R7",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.0709999999999824,
+      "mass_g": 0.0020348999999999667,
+      "com_mm": [
+        16.499999999999996,
+        10.999999999999998,
+        85.04999999999998
+      ],
+      "bounds_mm": [
+        [
+          15.649999899999983,
+          10.549999899999985,
+          84.69999990000001
+        ],
+        [
+          17.350000100000017,
+          11.450000100000015,
+          85.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C23345; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_R8",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.0709999999999829,
+      "mass_g": 0.0020348999999999676,
+      "com_mm": [
+        21.0,
+        9.0,
+        85.05000000000001
+      ],
+      "bounds_mm": [
+        [
+          20.149999899999983,
+          8.549999899999987,
+          84.69999990000001
+        ],
+        [
+          21.850000100000017,
+          9.450000100000013,
+          85.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C22845; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_R9",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.0709999999999829,
+      "mass_g": 0.0020348999999999676,
+      "com_mm": [
+        2.0,
+        15.0,
+        85.05000000000001
+      ],
+      "bounds_mm": [
+        [
+          1.1499998999999843,
+          14.549999899999987,
+          84.69999990000001
+        ],
+        [
+          2.850000100000016,
+          15.450000100000013,
+          85.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C407504; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_R10",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.0709999999999826,
+      "mass_g": 0.002034899999999967,
+      "com_mm": [
+        2.0,
+        13.499999999999998,
+        85.05000000000003
+      ],
+      "bounds_mm": [
+        [
+          1.1499998999999843,
+          13.049999899999987,
+          84.69999990000001
+        ],
+        [
+          2.850000100000016,
+          13.950000100000013,
+          85.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C25804; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_R11",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.0709999999999804,
+      "mass_g": 0.0020348999999999628,
+      "com_mm": [
+        4.0,
+        14.0,
+        85.05000000000001
+      ],
+      "bounds_mm": [
+        [
+          3.5499998999999867,
+          13.149999899999987,
+          84.69999990000001
+        ],
+        [
+          4.450000100000014,
+          14.850000100000013,
+          85.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C31850; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_R12",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.0709999999999806,
+      "mass_g": 0.002034899999999963,
+      "com_mm": [
+        6.425492286936257e-18,
+        13.999999999999998,
+        85.05
+      ],
+      "bounds_mm": [
+        [
+          -0.4500001000000135,
+          13.149999899999987,
+          84.69999990000001
+        ],
+        [
+          0.4500001000000135,
+          14.850000100000013,
+          85.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C25803; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_R13",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.0709999999999826,
+      "mass_g": 0.002034899999999967,
+      "com_mm": [
+        4.999999999999999,
+        19.499999999999996,
+        85.05000000000003
+      ],
+      "bounds_mm": [
+        [
+          4.149999899999984,
+          19.049999899999985,
+          84.69999990000001
+        ],
+        [
+          5.850000100000016,
+          19.950000100000015,
+          85.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C25804; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_R14",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.0709999999999826,
+      "mass_g": 0.002034899999999967,
+      "com_mm": [
+        -0.5,
+        20.000000000000007,
+        85.05000000000003
+      ],
+      "bounds_mm": [
+        [
+          -0.9500001000000134,
+          19.149999899999983,
+          84.69999990000001
+        ],
+        [
+          -0.0499998999999865,
+          20.850000100000017,
+          85.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C25803; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_R15",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.0709999999999826,
+      "mass_g": 0.002034899999999967,
+      "com_mm": [
+        2.0,
+        21.000000000000004,
+        85.05000000000003
+      ],
+      "bounds_mm": [
+        [
+          1.1499998999999839,
+          20.549999899999985,
+          84.69999990000001
+        ],
+        [
+          2.850000100000016,
+          21.450000100000015,
+          85.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C4190; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_R16",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.0709999999999829,
+      "mass_g": 0.0020348999999999676,
+      "com_mm": [
+        -13.5,
+        1.0,
+        87.34999999999998
+      ],
+      "bounds_mm": [
+        [
+          -14.350000100000015,
+          0.5499998999999866,
+          86.99999989999999
+        ],
+        [
+          -12.649999899999985,
+          1.4500001000000136,
+          87.7000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C23137; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_R17",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.0709999999999829,
+      "mass_g": 0.0020348999999999676,
+      "com_mm": [
+        -12.999999999999998,
+        -0.5,
+        87.34999999999998
+      ],
+      "bounds_mm": [
+        [
+          -13.850000100000015,
+          -0.9500001000000134,
+          86.99999989999999
+        ],
+        [
+          -12.149999899999985,
+          -0.0499998999999865,
+          87.7000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C25808; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_R18",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.0709999999999913,
+      "mass_g": 0.0020348999999999836,
+      "com_mm": [
+        -20.0,
+        0.9999999999999998,
+        87.34999999999998
+      ],
+      "bounds_mm": [
+        [
+          -20.450000100000018,
+          0.14999989999998437,
+          86.99999989999999
+        ],
+        [
+          -19.549999899999982,
+          1.8500001000000157,
+          87.7000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C25803; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_R21",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.0709999999999829,
+      "mass_g": 0.0020348999999999676,
+      "com_mm": [
+        -1.4783010574048633e-17,
+        1.0,
+        85.05000000000001
+      ],
+      "bounds_mm": [
+        [
+          -0.8500001000000156,
+          0.5499998999999866,
+          84.69999990000001
+        ],
+        [
+          0.8500001000000156,
+          1.4500001000000136,
+          85.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C25804; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_R22",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.0709999999999829,
+      "mass_g": 0.0020348999999999676,
+      "com_mm": [
+        -1.4783010574048633e-17,
+        2.4999999999999996,
+        85.05000000000001
+      ],
+      "bounds_mm": [
+        [
+          -0.8500001000000156,
+          2.0499998999999867,
+          84.69999990000001
+        ],
+        [
+          0.8500001000000156,
+          2.9500001000000133,
+          85.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C25804; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_R23",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.0709999999999829,
+      "mass_g": 0.0020348999999999676,
+      "com_mm": [
+        -1.4783010574048633e-17,
+        -0.5,
+        85.05000000000001
+      ],
+      "bounds_mm": [
+        [
+          -0.8500001000000156,
+          -0.9500001000000134,
+          84.69999990000001
+        ],
+        [
+          0.8500001000000156,
+          -0.0499998999999865,
+          85.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C25804; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_R24",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.0709999999999826,
+      "mass_g": 0.002034899999999967,
+      "com_mm": [
+        2.0,
+        1.0,
+        85.05000000000003
+      ],
+      "bounds_mm": [
+        [
+          1.5499998999999864,
+          0.14999989999998437,
+          84.69999990000001
+        ],
+        [
+          2.4500001000000133,
+          1.8500001000000157,
+          85.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C25804; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_R25",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.0709999999999826,
+      "mass_g": 0.002034899999999967,
+      "com_mm": [
+        -2.0,
+        1.0,
+        85.05000000000003
+      ],
+      "bounds_mm": [
+        [
+          -2.4500001000000133,
+          0.14999989999998437,
+          84.69999990000001
+        ],
+        [
+          -1.5499998999999864,
+          1.8500001000000157,
+          85.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C25804; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_R32",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.0709999999999829,
+      "mass_g": 0.0020348999999999676,
+      "com_mm": [
+        -12.999999999999998,
+        18.999999999999996,
+        85.05000000000001
+      ],
+      "bounds_mm": [
+        [
+          -13.850000100000017,
+          18.549999899999985,
+          84.69999990000001
+        ],
+        [
+          -12.149999899999983,
+          19.450000100000015,
+          85.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C21190; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_R33",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.0709999999999829,
+      "mass_g": 0.0020348999999999676,
+      "com_mm": [
+        -16.0,
+        18.999999999999996,
+        85.05000000000001
+      ],
+      "bounds_mm": [
+        [
+          -16.850000100000017,
+          18.549999899999985,
+          84.69999990000001
+        ],
+        [
+          -15.149999899999983,
+          19.450000100000015,
+          85.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C25819; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_R34",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.0709999999999806,
+      "mass_g": 0.002034899999999963,
+      "com_mm": [
+        20.499999999999996,
+        12.999999999999996,
+        87.35
+      ],
+      "bounds_mm": [
+        [
+          20.049999899999985,
+          12.149999899999985,
+          86.99999989999999
+        ],
+        [
+          20.950000100000015,
+          13.850000100000015,
+          87.7000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C21190; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_R35",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.0709999999999806,
+      "mass_g": 0.002034899999999963,
+      "com_mm": [
+        13.499999999999998,
+        11.499999999999996,
+        87.35
+      ],
+      "bounds_mm": [
+        [
+          13.049999899999987,
+          10.649999899999987,
+          86.99999989999999
+        ],
+        [
+          13.950000100000013,
+          12.350000100000013,
+          87.7000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C25804; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_R36",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.0709999999999824,
+      "mass_g": 0.0020348999999999667,
+      "com_mm": [
+        16.0,
+        8.0,
+        87.35
+      ],
+      "bounds_mm": [
+        [
+          15.149999899999985,
+          7.549999899999986,
+          86.99999989999999
+        ],
+        [
+          16.850000100000017,
+          8.450000100000013,
+          87.7000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C22807; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_R37",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.0709999999999806,
+      "mass_g": 0.002034899999999963,
+      "com_mm": [
+        13.0,
+        9.0,
+        87.35
+      ],
+      "bounds_mm": [
+        [
+          12.149999899999987,
+          8.549999899999987,
+          86.99999989999999
+        ],
+        [
+          13.850000100000013,
+          9.450000100000013,
+          87.7000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C22807; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_R38",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.0709999999999829,
+      "mass_g": 0.0020348999999999676,
+      "com_mm": [
+        21.0,
+        15.0,
+        87.34999999999998
+      ],
+      "bounds_mm": [
+        [
+          20.149999899999983,
+          14.549999899999987,
+          86.99999989999999
+        ],
+        [
+          21.850000100000017,
+          15.450000100000013,
+          87.7000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C21189; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_R39",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.0709999999999826,
+      "mass_g": 0.002034899999999967,
+      "com_mm": [
+        21.000000000000004,
+        11.000000000000002,
+        87.35
+      ],
+      "bounds_mm": [
+        [
+          20.149999899999983,
+          10.549999899999987,
+          86.99999989999999
+        ],
+        [
+          21.850000100000017,
+          11.450000100000013,
+          87.7000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C21189; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_R42",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.0709999999999804,
+      "mass_g": 0.0020348999999999628,
+      "com_mm": [
+        5.500000000000001,
+        14.0,
+        85.05000000000001
+      ],
+      "bounds_mm": [
+        [
+          5.049999899999986,
+          13.149999899999987,
+          84.69999990000001
+        ],
+        [
+          5.950000100000014,
+          14.850000100000013,
+          85.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C25804; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_R43",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.0709999999999806,
+      "mass_g": 0.002034899999999963,
+      "com_mm": [
+        -1.4999999999999996,
+        13.999999999999998,
+        85.05
+      ],
+      "bounds_mm": [
+        [
+          -1.9500001000000136,
+          13.149999899999987,
+          84.69999990000001
+        ],
+        [
+          -1.0499998999999864,
+          14.850000100000013,
+          85.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C31850; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_R44",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.0709999999999826,
+      "mass_g": 0.002034899999999967,
+      "com_mm": [
+        4.999999999999999,
+        21.000000000000004,
+        85.05000000000003
+      ],
+      "bounds_mm": [
+        [
+          4.149999899999984,
+          20.549999899999985,
+          84.69999990000001
+        ],
+        [
+          5.850000100000016,
+          21.450000100000015,
+          85.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C25803; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_R1",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.0709999999999822,
+      "mass_g": 0.0020348999999999662,
+      "com_mm": [
+        9.000000000000002,
+        11.5,
+        85.05000000000003
+      ],
+      "bounds_mm": [
+        [
+          8.149999899999985,
+          11.049999899999987,
+          84.69999990000001
+        ],
+        [
+          9.850000100000015,
+          11.950000100000013,
+          85.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C23345; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_R2",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.0709999999999806,
+      "mass_g": 0.002034899999999963,
+      "com_mm": [
+        11.499999999999998,
+        12.999999999999998,
+        85.05
+      ],
+      "bounds_mm": [
+        [
+          11.049999899999987,
+          12.149999899999987,
+          84.69999990000001
+        ],
+        [
+          11.950000100000013,
+          13.850000100000013,
+          85.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C23345; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_R26",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.0709999999999826,
+      "mass_g": 0.002034899999999967,
+      "com_mm": [
+        -5.0,
+        5.0,
+        85.05000000000003
+      ],
+      "bounds_mm": [
+        [
+          -5.850000100000016,
+          4.549999899999986,
+          84.69999990000001
+        ],
+        [
+          -4.149999899999984,
+          5.450000100000014,
+          85.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C23197; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_R27",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.0709999999999826,
+      "mass_g": 0.002034899999999967,
+      "com_mm": [
+        -4.999999999999999,
+        6.5,
+        85.05000000000003
+      ],
+      "bounds_mm": [
+        [
+          -5.850000100000016,
+          6.049999899999986,
+          84.69999990000001
+        ],
+        [
+          -4.149999899999984,
+          6.950000100000014,
+          85.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C23197; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_R28",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.0709999999999826,
+      "mass_g": 0.002034899999999967,
+      "com_mm": [
+        -4.999999999999999,
+        3.5000000000000004,
+        85.05000000000003
+      ],
+      "bounds_mm": [
+        [
+          -5.850000100000016,
+          3.0499998999999867,
+          84.69999990000001
+        ],
+        [
+          -4.149999899999984,
+          3.9500001000000133,
+          85.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C23197; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_R29",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.0709999999999826,
+      "mass_g": 0.002034899999999967,
+      "com_mm": [
+        -3.0000000000000004,
+        5.0,
+        85.05000000000003
+      ],
+      "bounds_mm": [
+        [
+          -3.4500001000000133,
+          4.149999899999984,
+          84.69999990000001
+        ],
+        [
+          -2.5499998999999867,
+          5.850000100000016,
+          85.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C23197; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_R30",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.0709999999999869,
+      "mass_g": 0.002034899999999975,
+      "com_mm": [
+        -7.000000000000002,
+        5.0,
+        85.05000000000003
+      ],
+      "bounds_mm": [
+        [
+          -7.450000100000017,
+          4.149999899999984,
+          84.69999990000001
+        ],
+        [
+          -6.549999899999986,
+          5.850000100000016,
+          85.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C23197; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_R31",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.0709999999999829,
+      "mass_g": 0.0020348999999999676,
+      "com_mm": [
+        -4.999999999999999,
+        7.999999999999998,
+        85.05000000000001
+      ],
+      "bounds_mm": [
+        [
+          -5.850000100000016,
+          7.549999899999986,
+          84.69999990000001
+        ],
+        [
+          -4.149999899999984,
+          8.450000100000013,
+          85.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C23197; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_R40",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.0709999999999826,
+      "mass_g": 0.002034899999999967,
+      "com_mm": [
+        -4.45727559799603e-18,
+        4.5,
+        85.05000000000003
+      ],
+      "bounds_mm": [
+        [
+          -0.8500001000000156,
+          4.049999899999986,
+          84.69999990000001
+        ],
+        [
+          0.8500001000000156,
+          4.950000100000014,
+          85.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C4190; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_R41",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.0709999999999826,
+      "mass_g": 0.002034899999999967,
+      "com_mm": [
+        2.0,
+        4.0,
+        85.05000000000003
+      ],
+      "bounds_mm": [
+        [
+          1.5499998999999864,
+          3.1499998999999845,
+          84.69999990000001
+        ],
+        [
+          2.4500001000000133,
+          4.850000100000016,
+          85.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C4190; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_C1",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.6065000000000142,
+      "mass_g": 0.0030523500000000266,
+      "com_mm": [
+        12.999999999999996,
+        8.999999999999998,
+        84.87499999999999
+      ],
+      "bounds_mm": [
+        [
+          12.149999899999987,
+          8.549999899999987,
+          84.3499999
+        ],
+        [
+          13.850000100000013,
+          9.450000100000013,
+          85.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C14663; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_C2",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.6065000000000178,
+      "mass_g": 0.003052350000000034,
+      "com_mm": [
+        21.499999999999996,
+        5.0,
+        84.875
+      ],
+      "bounds_mm": [
+        [
+          20.649999899999983,
+          4.549999899999986,
+          84.34999989999999
+        ],
+        [
+          22.350000100000017,
+          5.450000100000014,
+          85.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C1621; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_C3",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.6065000000000142,
+      "mass_g": 0.0030523500000000266,
+      "com_mm": [
+        12.5,
+        4.999999999999999,
+        84.87499999999999
+      ],
+      "bounds_mm": [
+        [
+          11.649999899999987,
+          4.549999899999986,
+          84.3499999
+        ],
+        [
+          13.350000100000013,
+          5.450000100000014,
+          85.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C15849; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_C4",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.6065000000000178,
+      "mass_g": 0.003052350000000034,
+      "com_mm": [
+        -7.400110066170828e-18,
+        9.5,
+        84.875
+      ],
+      "bounds_mm": [
+        [
+          -0.8500001000000156,
+          9.049999899999987,
+          84.3499999
+        ],
+        [
+          0.8500001000000156,
+          9.950000100000013,
+          85.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C15849; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_C5",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.6065000000000178,
+      "mass_g": 0.003052350000000034,
+      "com_mm": [
+        2.9999999999999996,
+        7.0,
+        84.875
+      ],
+      "bounds_mm": [
+        [
+          2.5499998999999867,
+          6.149999899999984,
+          84.3499999
+        ],
+        [
+          3.4500001000000133,
+          7.850000100000016,
+          85.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C15849; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_C6",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.6065000000000178,
+      "mass_g": 0.003052350000000034,
+      "com_mm": [
+        -2.9999999999999996,
+        8.0,
+        84.875
+      ],
+      "bounds_mm": [
+        [
+          -3.4500001000000133,
+          7.149999899999984,
+          84.3499999
+        ],
+        [
+          -2.5499998999999867,
+          8.850000100000015,
+          85.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C14663; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_C7",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.6065000000000178,
+      "mass_g": 0.003052350000000034,
+      "com_mm": [
+        2.0,
+        11.999999999999998,
+        84.875
+      ],
+      "bounds_mm": [
+        [
+          1.1499998999999843,
+          11.549999899999987,
+          84.34999989999999
+        ],
+        [
+          2.8500001000000155,
+          12.450000100000013,
+          85.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C14663; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_C8",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.6065000000000178,
+      "mass_g": 0.003052350000000034,
+      "com_mm": [
+        -2.0,
+        20.0,
+        84.875
+      ],
+      "bounds_mm": [
+        [
+          -2.4500001000000133,
+          19.149999899999983,
+          84.3499999
+        ],
+        [
+          -1.5499998999999864,
+          20.850000100000017,
+          85.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C14663; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_C10",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.6065000000000302,
+      "mass_g": 0.0030523500000000574,
+      "com_mm": [
+        -12.500000000000002,
+        3.5000000000000004,
+        87.525
+      ],
+      "bounds_mm": [
+        [
+          -12.950000100000016,
+          2.6499998999999845,
+          86.99999989999999
+        ],
+        [
+          -12.049999899999984,
+          4.350000100000016,
+          88.05000010000002
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C14663; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_C15",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.6065000000000178,
+      "mass_g": 0.003052350000000034,
+      "com_mm": [
+        -15.0,
+        17.999999999999996,
+        87.52499999999999
+      ],
+      "bounds_mm": [
+        [
+          -15.850000100000015,
+          17.549999899999985,
+          86.99999989999999
+        ],
+        [
+          -14.149999899999985,
+          18.450000100000015,
+          88.05000010000002
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C14663; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_C18",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.6065000000000142,
+      "mass_g": 0.0030523500000000266,
+      "com_mm": [
+        11.999999999999998,
+        -3.5,
+        87.52499999999999
+      ],
+      "bounds_mm": [
+        [
+          11.149999899999987,
+          -3.9500001000000133,
+          86.99999989999999
+        ],
+        [
+          12.850000100000013,
+          -3.0499998999999867,
+          88.05000010000002
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C14663; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_C19",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.6065000000000178,
+      "mass_g": 0.003052350000000034,
+      "com_mm": [
+        -7.400110066170828e-18,
+        -2.0,
+        84.875
+      ],
+      "bounds_mm": [
+        [
+          -0.8500001000000156,
+          -2.4500001000000133,
+          84.3499999
+        ],
+        [
+          0.8500001000000156,
+          -1.5499998999999864,
+          85.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C15849; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_C20",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.6065000000000178,
+      "mass_g": 0.003052350000000034,
+      "com_mm": [
+        3.5,
+        1.0,
+        84.875
+      ],
+      "bounds_mm": [
+        [
+          3.0499998999999867,
+          0.14999989999998437,
+          84.3499999
+        ],
+        [
+          3.9500001000000133,
+          1.8500001000000157,
+          85.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C14663; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_C21",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.6065000000000178,
+      "mass_g": 0.003052350000000034,
+      "com_mm": [
+        19.0,
+        8.0,
+        87.52499999999999
+      ],
+      "bounds_mm": [
+        [
+          18.149999899999983,
+          7.549999899999986,
+          86.99999989999999
+        ],
+        [
+          19.850000100000017,
+          8.450000100000013,
+          88.05000010000002
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C14663; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_C22",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.6065000000000174,
+      "mass_g": 0.003052350000000033,
+      "com_mm": [
+        13.0,
+        6.999999999999999,
+        87.52499999999999
+      ],
+      "bounds_mm": [
+        [
+          12.549999899999987,
+          6.149999899999984,
+          86.99999989999999
+        ],
+        [
+          13.450000100000013,
+          7.850000100000016,
+          88.05000010000002
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C14663; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_MainPower_C23",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.6065000000000142,
+      "mass_g": 0.0030523500000000266,
+      "com_mm": [
+        12.000000000000002,
+        15.0,
+        87.525
+      ],
+      "bounds_mm": [
+        [
+          11.549999899999987,
+          14.149999899999987,
+          86.99999989999999
+        ],
+        [
+          12.450000100000013,
+          15.850000100000013,
+          88.05000010000002
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C15849; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "PCB_AudioFrontEnd",
+      "kind": "FR4",
+      "role": "physical",
+      "density": 1.85,
+      "volume_mm3": 1255.6715064905998,
+      "mass_g": 2.32299228700761,
+      "com_mm": [
+        -6.507467453871324e-16,
+        0.4999999999999997,
+        105.2
+      ],
+      "bounds_mm": [
+        [
+          -16.000000100000015,
+          -12.000000100000015,
+          104.3996580002009
+        ],
+        [
+          16.000000100000015,
+          13.000000100000015,
+          106.0003419997991
+        ]
+      ],
+      "color": [
+        0.025,
+        0.22,
+        0.12
+      ],
+      "note": "Native revisionH1D-R0-wirepad-mic-native-size-world-pose-candidate; real outline/holes; copper and routing not represented."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_U101",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 15.19993920006061,
+      "mass_g": 0.028879884480115157,
+      "com_mm": [
+        -6.0,
+        -0.9999999999999999,
+        106.47499999999998
+      ],
+      "bounds_mm": [
+        [
+          -7.999996100000001,
+          -2.9999961,
+          105.9999999
+        ],
+        [
+          -4.000003899999999,
+          0.9999961000000003,
+          106.95000009999998
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C365743; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_U102",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 6.749973000027001,
+      "mass_g": 0.0128249487000513,
+      "com_mm": [
+        7.0001524,
+        -0.9998983999999997,
+        106.37499999999996
+      ],
+      "bounds_mm": [
+        [
+          5.5001553,
+          -2.4998954999999996,
+          105.9999999
+        ],
+        [
+          8.500149500000001,
+          0.5000986999999993,
+          106.7500001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C962342; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_U103",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 6.449999999999996,
+      "mass_g": 0.012254999999999992,
+      "com_mm": [
+        -8.000050800000004,
+        -5.999923800000002,
+        106.625
+      ],
+      "bounds_mm": [
+        [
+          -9.075050899999999,
+          -7.199923900000001,
+          105.9999999
+        ],
+        [
+          -6.925050700000001,
+          -4.7999237,
+          107.2500001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C2149796; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_U104",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 19.56875000000001,
+      "mass_g": 0.037180625000000016,
+      "com_mm": [
+        1.0000000000000002,
+        -6.000000000000001,
+        106.62500000000001
+      ],
+      "bounds_mm": [
+        [
+          -0.5500001000000017,
+          -8.525000100000002,
+          105.9999999
+        ],
+        [
+          2.5500001000000014,
+          -3.474999899999999,
+          107.2500001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C11133; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_J101",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 216.57599999999957,
+      "mass_g": 0.41149439999999915,
+      "com_mm": [
+        1.7081489886852493e-15,
+        9.278000000000002,
+        107.175
+      ],
+      "bounds_mm": [
+        [
+          -7.200000100000014,
+          6.077999899999985,
+          105.99999989999999
+        ],
+        [
+          7.200000100000017,
+          12.478000100000015,
+          108.3500001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C596730; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_J102",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 85.42491356983103,
+      "mass_g": 0.16230733578267897,
+      "com_mm": [
+        -12.2449955,
+        1.1436894553770146e-16,
+        107.675
+      ],
+      "bounds_mm": [
+        [
+          -14.369997700000015,
+          -2.9999941000000154,
+          105.99999989999999
+        ],
+        [
+          -10.119993299999988,
+          2.9999941000000154,
+          109.3500001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C160404; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_J103",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 85.424913569831,
+      "mass_g": 0.16230733578267892,
+      "com_mm": [
+        12.2449955,
+        3.1191485231667523e-17,
+        107.67500000000001
+      ],
+      "bounds_mm": [
+        [
+          10.119993299999985,
+          -2.999994100000015,
+          105.99999989999999
+        ],
+        [
+          14.369997700000011,
+          2.999994100000015,
+          109.3500001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C160404; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R101",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.070999999999981,
+      "mass_g": 0.002034899999999964,
+      "com_mm": [
+        -6.000000000000002,
+        -4.0,
+        106.35000000000001
+      ],
+      "bounds_mm": [
+        [
+          -6.850000100000014,
+          -4.450000100000014,
+          105.99999989999999
+        ],
+        [
+          -5.149999899999986,
+          -3.549999899999986,
+          106.7000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C25804; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R102",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.0709999999999806,
+      "mass_g": 0.002034899999999963,
+      "com_mm": [
+        -5.999999999999999,
+        2.0,
+        106.34999999999998
+      ],
+      "bounds_mm": [
+        [
+          -6.850000100000014,
+          1.5499998999999864,
+          105.99999989999999
+        ],
+        [
+          -5.149999899999986,
+          2.4500001000000133,
+          106.7000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C25804; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R103",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.0709999999999806,
+      "mass_g": 0.002034899999999963,
+      "com_mm": [
+        4.0,
+        -1.0,
+        106.34999999999998
+      ],
+      "bounds_mm": [
+        [
+          3.5499998999999867,
+          -1.850000100000014,
+          105.99999989999999
+        ],
+        [
+          4.450000100000014,
+          -0.14999989999998614,
+          106.7000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C25804; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R104",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.0709999999999806,
+      "mass_g": 0.002034899999999963,
+      "com_mm": [
+        -2.9999999999999996,
+        -1.0,
+        106.34999999999998
+      ],
+      "bounds_mm": [
+        [
+          -3.4500001000000133,
+          -1.850000100000014,
+          105.99999989999999
+        ],
+        [
+          -2.5499998999999867,
+          -0.14999989999998614,
+          106.7000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C23197; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R105",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.0709999999999849,
+      "mass_g": 0.002034899999999971,
+      "com_mm": [
+        1.0,
+        -5.999999999999999,
+        104.05
+      ],
+      "bounds_mm": [
+        [
+          0.14999989999998434,
+          -6.450000100000015,
+          103.69999990000001
+        ],
+        [
+          1.8500001000000157,
+          -5.549999899999985,
+          104.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C25804; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R109",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.0709999999999826,
+      "mass_g": 0.002034899999999967,
+      "com_mm": [
+        -6.0,
+        -7.0,
+        104.05
+      ],
+      "bounds_mm": [
+        [
+          -6.850000100000014,
+          -7.450000100000015,
+          103.69999990000001
+        ],
+        [
+          -5.149999899999986,
+          -6.549999899999985,
+          104.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C25803; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R110",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.0709999999999835,
+      "mass_g": 0.0020348999999999684,
+      "com_mm": [
+        7.000000000000001,
+        -3.999999999999999,
+        106.34999999999998
+      ],
+      "bounds_mm": [
+        [
+          6.149999899999984,
+          -4.450000100000014,
+          105.99999989999999
+        ],
+        [
+          7.850000100000016,
+          -3.549999899999986,
+          106.7000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C21189; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R111",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.0709999999999829,
+      "mass_g": 0.0020348999999999676,
+      "com_mm": [
+        1.0,
+        2.0,
+        104.05000000000001
+      ],
+      "bounds_mm": [
+        [
+          0.14999989999998437,
+          1.5499998999999864,
+          103.69999990000001
+        ],
+        [
+          1.8500001000000157,
+          2.4500001000000133,
+          104.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C21189; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R112",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.0709999999999829,
+      "mass_g": 0.0020348999999999676,
+      "com_mm": [
+        1.0,
+        0.5,
+        104.05000000000001
+      ],
+      "bounds_mm": [
+        [
+          0.14999989999998437,
+          0.0499998999999865,
+          103.69999990000001
+        ],
+        [
+          1.8500001000000157,
+          0.9500001000000134,
+          104.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C4190; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R113",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.0709999999999826,
+      "mass_g": 0.002034899999999967,
+      "com_mm": [
+        1.0,
+        3.5000000000000004,
+        104.05000000000001
+      ],
+      "bounds_mm": [
+        [
+          0.14999989999998437,
+          3.0499998999999867,
+          103.69999990000001
+        ],
+        [
+          1.8500001000000157,
+          3.9500001000000133,
+          104.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C25804; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R114",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.0709999999999806,
+      "mass_g": 0.002034899999999963,
+      "com_mm": [
+        -1.0,
+        2.0,
+        104.04999999999998
+      ],
+      "bounds_mm": [
+        [
+          -1.4500001000000136,
+          1.149999899999986,
+          103.69999990000001
+        ],
+        [
+          -0.5499998999999866,
+          2.8500001000000137,
+          104.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C4184; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R115",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.0709999999999806,
+      "mass_g": 0.002034899999999963,
+      "com_mm": [
+        2.999999999999999,
+        2.0,
+        104.04999999999998
+      ],
+      "bounds_mm": [
+        [
+          2.5499998999999867,
+          1.149999899999986,
+          103.69999990000001
+        ],
+        [
+          3.4500001000000133,
+          2.8500001000000137,
+          104.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C21189; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R116",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.0709999999999829,
+      "mass_g": 0.0020348999999999676,
+      "com_mm": [
+        6.999999999999999,
+        2.0,
+        106.34999999999998
+      ],
+      "bounds_mm": [
+        [
+          6.149999899999984,
+          1.5499998999999864,
+          105.99999989999999
+        ],
+        [
+          7.850000100000016,
+          2.4500001000000133,
+          106.7000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C21189; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R117",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.0709999999999829,
+      "mass_g": 0.0020348999999999676,
+      "com_mm": [
+        1.0,
+        -1.0,
+        104.05000000000001
+      ],
+      "bounds_mm": [
+        [
+          0.14999989999998437,
+          -1.4500001000000136,
+          103.69999990000001
+        ],
+        [
+          1.8500001000000157,
+          -0.5499998999999866,
+          104.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C21189; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R118",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.0709999999999826,
+      "mass_g": 0.002034899999999967,
+      "com_mm": [
+        1.0,
+        5.0,
+        104.05000000000001
+      ],
+      "bounds_mm": [
+        [
+          0.14999989999998437,
+          4.549999899999986,
+          103.69999990000001
+        ],
+        [
+          1.8500001000000157,
+          5.450000100000014,
+          104.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C4190; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R119",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.0709999999999804,
+      "mass_g": 0.0020348999999999628,
+      "com_mm": [
+        -2.5,
+        2.0,
+        104.05000000000001
+      ],
+      "bounds_mm": [
+        [
+          -2.9500001000000133,
+          1.149999899999986,
+          103.69999990000001
+        ],
+        [
+          -2.0499998999999867,
+          2.8500001000000137,
+          104.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C25804; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R120",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.0709999999999804,
+      "mass_g": 0.0020348999999999628,
+      "com_mm": [
+        4.499999999999999,
+        2.0,
+        104.05000000000001
+      ],
+      "bounds_mm": [
+        [
+          4.049999899999986,
+          1.149999899999986,
+          103.69999990000001
+        ],
+        [
+          4.950000100000014,
+          2.8500001000000137,
+          104.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C4184; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R121",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.0709999999999804,
+      "mass_g": 0.0020348999999999628,
+      "com_mm": [
+        -2.0,
+        6.478892533993795e-18,
+        104.05000000000001
+      ],
+      "bounds_mm": [
+        [
+          -2.8500001000000137,
+          -0.4500001000000135,
+          103.69999990000001
+        ],
+        [
+          -1.149999899999986,
+          0.4500001000000135,
+          104.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C21189; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R122",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.0709999999999804,
+      "mass_g": 0.0020348999999999628,
+      "com_mm": [
+        -2.0,
+        4.0,
+        104.05000000000001
+      ],
+      "bounds_mm": [
+        [
+          -2.8500001000000137,
+          3.5499998999999867,
+          103.69999990000001
+        ],
+        [
+          -1.149999899999986,
+          4.450000100000014,
+          104.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C23159; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R106",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.0709999999999804,
+      "mass_g": 0.0020348999999999628,
+      "com_mm": [
+        -6.000000000000001,
+        -8.499999999999998,
+        104.05000000000001
+      ],
+      "bounds_mm": [
+        [
+          -6.850000100000014,
+          -8.950000100000013,
+          103.69999990000001
+        ],
+        [
+          -5.149999899999986,
+          -8.049999899999987,
+          104.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C22775; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R107",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.0709999999999826,
+      "mass_g": 0.002034899999999967,
+      "com_mm": [
+        -6.0,
+        -5.499999999999999,
+        104.05
+      ],
+      "bounds_mm": [
+        [
+          -6.850000100000014,
+          -5.950000100000015,
+          103.69999990000001
+        ],
+        [
+          -5.149999899999986,
+          -5.049999899999985,
+          104.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C25803; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R108",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.0709999999999806,
+      "mass_g": 0.002034899999999963,
+      "com_mm": [
+        -8.0,
+        -7.0,
+        104.05
+      ],
+      "bounds_mm": [
+        [
+          -8.450000100000013,
+          -7.850000100000014,
+          103.69999990000001
+        ],
+        [
+          -7.549999899999986,
+          -6.149999899999986,
+          104.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C22775; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C101",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.6065000000000156,
+      "mass_g": 0.0030523500000000296,
+      "com_mm": [
+        -3.0,
+        -3.999999999999999,
+        106.525
+      ],
+      "bounds_mm": [
+        [
+          -3.8500001000000137,
+          -4.450000100000014,
+          105.99999989999999
+        ],
+        [
+          -2.1499998999999863,
+          -3.549999899999986,
+          107.05000010000002
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C14663; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C102",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.6065000000000142,
+      "mass_g": 0.0030523500000000266,
+      "com_mm": [
+        -2.9999999999999996,
+        2.0,
+        106.525
+      ],
+      "bounds_mm": [
+        [
+          -3.8500001000000137,
+          1.5499998999999864,
+          105.99999989999999
+        ],
+        [
+          -2.1499998999999863,
+          2.4500001000000133,
+          107.05000010000002
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C14663; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C103",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.6065000000000142,
+      "mass_g": 0.0030523500000000266,
+      "com_mm": [
+        -8.0,
+        2.9999999999999996,
+        106.525
+      ],
+      "bounds_mm": [
+        [
+          -8.450000100000013,
+          2.1499998999999863,
+          105.99999989999999
+        ],
+        [
+          -7.549999899999986,
+          3.8500001000000137,
+          107.05000010000002
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C15849; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C104",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.6065000000000142,
+      "mass_g": 0.0030523500000000266,
+      "com_mm": [
+        -5.999999999999999,
+        3.5,
+        106.525
+      ],
+      "bounds_mm": [
+        [
+          -6.850000100000014,
+          3.0499998999999867,
+          105.99999989999999
+        ],
+        [
+          -5.149999899999986,
+          3.9500001000000133,
+          107.05000010000002
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C15849; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C105",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.6065000000000174,
+      "mass_g": 0.003052350000000033,
+      "com_mm": [
+        3.5000000000000004,
+        1.0,
+        106.52500000000002
+      ],
+      "bounds_mm": [
+        [
+          2.6499998999999845,
+          0.5499998999999864,
+          105.99999989999999
+        ],
+        [
+          4.350000100000016,
+          1.4500001000000136,
+          107.05000010000002
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C14663; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C106",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.6065000000000142,
+      "mass_g": 0.0030523500000000266,
+      "com_mm": [
+        4.999999999999999,
+        -4.499999999999999,
+        106.52499999999999
+      ],
+      "bounds_mm": [
+        [
+          4.549999899999986,
+          -5.350000100000014,
+          105.99999989999999
+        ],
+        [
+          5.450000100000014,
+          -3.6499998999999863,
+          107.05000010000002
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C14663; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C107",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.6065000000000142,
+      "mass_g": 0.0030523500000000266,
+      "com_mm": [
+        4.999999999999999,
+        2.999999999999999,
+        106.52499999999999
+      ],
+      "bounds_mm": [
+        [
+          4.549999899999986,
+          2.1499998999999863,
+          105.99999989999999
+        ],
+        [
+          5.450000100000014,
+          3.8500001000000137,
+          107.05000010000002
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C15849; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C108",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.6065000000000207,
+      "mass_g": 0.003052350000000039,
+      "com_mm": [
+        1.0,
+        -7.500000000000001,
+        103.875
+      ],
+      "bounds_mm": [
+        [
+          0.14999989999998434,
+          -7.950000100000015,
+          103.34999989999999
+        ],
+        [
+          1.8500001000000157,
+          -7.049999899999985,
+          104.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C15849; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C109",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.6065000000000207,
+      "mass_g": 0.003052350000000039,
+      "com_mm": [
+        1.0,
+        -4.499999999999999,
+        103.87500000000001
+      ],
+      "bounds_mm": [
+        [
+          0.14999989999998434,
+          -4.950000100000015,
+          103.34999989999999
+        ],
+        [
+          1.8500001000000157,
+          -4.049999899999985,
+          104.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C14663; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C110",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.6065000000000142,
+      "mass_g": 0.0030523500000000266,
+      "com_mm": [
+        -1.0,
+        -5.999999999999999,
+        103.875
+      ],
+      "bounds_mm": [
+        [
+          -1.4500001000000136,
+          -6.850000100000014,
+          103.34999989999999
+        ],
+        [
+          -0.5499998999999864,
+          -5.149999899999986,
+          104.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C15849; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C115",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.606500000000014,
+      "mass_g": 0.003052350000000026,
+      "com_mm": [
+        -4.0,
+        -7.0,
+        103.875
+      ],
+      "bounds_mm": [
+        [
+          -4.450000100000014,
+          -7.850000100000014,
+          103.34999989999999
+        ],
+        [
+          -3.5499998999999867,
+          -6.149999899999986,
+          104.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C15849; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C116",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.6065000000000142,
+      "mass_g": 0.0030523500000000266,
+      "com_mm": [
+        -5.999999999999999,
+        -10.0,
+        103.875
+      ],
+      "bounds_mm": [
+        [
+          -6.850000100000014,
+          -10.450000100000013,
+          103.34999989999999
+        ],
+        [
+          -5.149999899999986,
+          -9.549999899999987,
+          104.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C15849; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C117",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.6065000000000142,
+      "mass_g": 0.0030523500000000266,
+      "com_mm": [
+        -1.4999999999999998,
+        -1.0,
+        106.525
+      ],
+      "bounds_mm": [
+        [
+          -1.9500001000000136,
+          -1.850000100000014,
+          105.99999989999999
+        ],
+        [
+          -1.0499998999999864,
+          -0.14999989999998614,
+          107.05000010000002
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C15849; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C118",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.6065000000000174,
+      "mass_g": 0.003052350000000033,
+      "com_mm": [
+        -5.000000000000001,
+        -5.500000000000001,
+        106.52499999999999
+      ],
+      "bounds_mm": [
+        [
+          -5.850000100000014,
+          -5.950000100000015,
+          105.99999989999999
+        ],
+        [
+          -4.149999899999986,
+          -5.049999899999985,
+          107.05000010000002
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C15849; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C119",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.6065000000000142,
+      "mass_g": 0.0030523500000000266,
+      "com_mm": [
+        -5.999999999999999,
+        -1.0,
+        103.875
+      ],
+      "bounds_mm": [
+        [
+          -6.850000100000014,
+          -1.4500001000000136,
+          103.34999989999999
+        ],
+        [
+          -5.149999899999986,
+          -0.5499998999999864,
+          104.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C15849; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C120",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.6065000000000142,
+      "mass_g": 0.0030523500000000266,
+      "com_mm": [
+        -3.5,
+        3.5,
+        106.525
+      ],
+      "bounds_mm": [
+        [
+          -4.350000100000014,
+          3.0499998999999867,
+          105.99999989999999
+        ],
+        [
+          -2.6499998999999863,
+          3.9500001000000133,
+          107.05000010000002
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C15849; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C121",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.6065000000000142,
+      "mass_g": 0.0030523500000000266,
+      "com_mm": [
+        -5.999999999999999,
+        -2.5,
+        103.875
+      ],
+      "bounds_mm": [
+        [
+          -6.850000100000014,
+          -2.9500001000000133,
+          103.34999989999999
+        ],
+        [
+          -5.149999899999986,
+          -2.0499998999999867,
+          104.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C15849; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C122",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.6065000000000142,
+      "mass_g": 0.0030523500000000266,
+      "com_mm": [
+        -5.999999999999999,
+        0.5,
+        103.875
+      ],
+      "bounds_mm": [
+        [
+          -6.850000100000014,
+          0.04999989999998647,
+          103.34999989999999
+        ],
+        [
+          -5.149999899999986,
+          0.9500001000000136,
+          104.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C15849; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C123",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.6065000000000142,
+      "mass_g": 0.0030523500000000266,
+      "com_mm": [
+        -8.0,
+        -1.0,
+        103.875
+      ],
+      "bounds_mm": [
+        [
+          -8.450000100000013,
+          -1.850000100000014,
+          103.34999989999999
+        ],
+        [
+          -7.549999899999986,
+          -0.14999989999998614,
+          104.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C15849; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C124",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.6065000000000142,
+      "mass_g": 0.0030523500000000266,
+      "com_mm": [
+        -4.0,
+        -0.9999999999999999,
+        103.875
+      ],
+      "bounds_mm": [
+        [
+          -4.450000100000014,
+          -1.850000100000014,
+          103.34999989999999
+        ],
+        [
+          -3.5499998999999867,
+          -0.14999989999998614,
+          104.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C15849; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C125",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.6065000000000142,
+      "mass_g": 0.0030523500000000266,
+      "com_mm": [
+        -1.0,
+        1.4999999999999998,
+        106.525
+      ],
+      "bounds_mm": [
+        [
+          -1.4500001000000136,
+          0.6499998999999862,
+          105.99999989999999
+        ],
+        [
+          -0.5499998999999866,
+          2.3500001000000137,
+          107.05000010000002
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C15849; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C126",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.6065000000000142,
+      "mass_g": 0.0030523500000000266,
+      "com_mm": [
+        8.999999999999998,
+        -5.0,
+        106.525
+      ],
+      "bounds_mm": [
+        [
+          8.549999899999987,
+          -5.850000100000014,
+          105.99999989999999
+        ],
+        [
+          9.450000100000013,
+          -4.149999899999986,
+          107.05000010000002
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C15849; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C127",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.6065000000000142,
+      "mass_g": 0.0030523500000000266,
+      "com_mm": [
+        2.5,
+        -1.0,
+        106.525
+      ],
+      "bounds_mm": [
+        [
+          2.0499998999999867,
+          -1.850000100000014,
+          105.99999989999999
+        ],
+        [
+          2.9500001000000133,
+          -0.14999989999998614,
+          107.05000010000002
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C15849; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C128",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.6065000000000207,
+      "mass_g": 0.003052350000000039,
+      "com_mm": [
+        6.999999999999999,
+        -5.500000000000001,
+        106.525
+      ],
+      "bounds_mm": [
+        [
+          6.149999899999984,
+          -5.950000100000015,
+          105.99999989999999
+        ],
+        [
+          7.850000100000016,
+          -5.049999899999985,
+          107.05000010000002
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C15849; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C129",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.6065000000000174,
+      "mass_g": 0.003052350000000033,
+      "com_mm": [
+        7.000000000000001,
+        3.5000000000000004,
+        106.525
+      ],
+      "bounds_mm": [
+        [
+          6.149999899999984,
+          3.0499998999999867,
+          105.99999989999999
+        ],
+        [
+          7.850000100000016,
+          3.9500001000000133,
+          107.05000010000002
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C15849; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C130",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.6065000000000142,
+      "mass_g": 0.0030523500000000266,
+      "com_mm": [
+        2.9999999999999996,
+        -1.0,
+        103.875
+      ],
+      "bounds_mm": [
+        [
+          2.5499998999999867,
+          -1.850000100000014,
+          103.34999989999999
+        ],
+        [
+          3.4500001000000133,
+          -0.14999989999998614,
+          104.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C1623; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C131",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.6065000000000176,
+      "mass_g": 0.0030523500000000335,
+      "com_mm": [
+        3.0,
+        5.0,
+        103.875
+      ],
+      "bounds_mm": [
+        [
+          2.5499998999999867,
+          4.149999899999984,
+          103.34999989999999
+        ],
+        [
+          3.4500001000000133,
+          5.850000100000016,
+          104.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C21120; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C132",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.6065000000000142,
+      "mass_g": 0.0030523500000000266,
+      "com_mm": [
+        -1.0,
+        -2.0,
+        103.875
+      ],
+      "bounds_mm": [
+        [
+          -1.4500001000000136,
+          -2.8500001000000137,
+          103.34999989999999
+        ],
+        [
+          -0.5499998999999866,
+          -1.149999899999986,
+          104.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C15849; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C133",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.6065000000000142,
+      "mass_g": 0.0030523500000000266,
+      "com_mm": [
+        3.5,
+        -4.000000000000001,
+        106.525
+      ],
+      "bounds_mm": [
+        [
+          3.0499998999999867,
+          -4.850000100000014,
+          105.99999989999999
+        ],
+        [
+          3.9500001000000133,
+          -3.1499998999999863,
+          107.05000010000002
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C15849; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C134",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.6065000000000176,
+      "mass_g": 0.0030523500000000335,
+      "com_mm": [
+        -1.0,
+        6.0,
+        103.875
+      ],
+      "bounds_mm": [
+        [
+          -1.4500001000000136,
+          5.149999899999984,
+          103.34999989999999
+        ],
+        [
+          -0.5499998999999866,
+          6.850000100000016,
+          104.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C1623; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C135",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.6065000000000174,
+      "mass_g": 0.003052350000000033,
+      "com_mm": [
+        5.000000000000001,
+        -1.943667760198079e-18,
+        103.87500000000001
+      ],
+      "bounds_mm": [
+        [
+          4.149999899999984,
+          -0.4500001000000135,
+          103.34999989999999
+        ],
+        [
+          5.850000100000016,
+          0.4500001000000135,
+          104.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C21120; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C136",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.6065000000000174,
+      "mass_g": 0.003052350000000033,
+      "com_mm": [
+        5.000000000000001,
+        4.0,
+        103.87500000000001
+      ],
+      "bounds_mm": [
+        [
+          4.149999899999984,
+          3.5499998999999867,
+          103.34999989999999
+        ],
+        [
+          5.850000100000016,
+          4.450000100000014,
+          104.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C15849; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C137",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.6065000000000174,
+      "mass_g": 0.003052350000000033,
+      "com_mm": [
+        1.0,
+        -2.5000000000000004,
+        103.87500000000001
+      ],
+      "bounds_mm": [
+        [
+          0.14999989999998437,
+          -2.9500001000000133,
+          103.34999989999999
+        ],
+        [
+          1.8500001000000157,
+          -2.0499998999999867,
+          104.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C57112; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C138",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.6065000000000174,
+      "mass_g": 0.003052350000000033,
+      "com_mm": [
+        1.0,
+        6.5,
+        103.87500000000001
+      ],
+      "bounds_mm": [
+        [
+          0.14999989999998437,
+          6.049999899999986,
+          103.34999989999999
+        ],
+        [
+          1.8500001000000157,
+          6.950000100000014,
+          104.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C1604; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C139",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.6065000000000142,
+      "mass_g": 0.0030523500000000266,
+      "com_mm": [
+        -4.0,
+        2.0,
+        103.875
+      ],
+      "bounds_mm": [
+        [
+          -4.450000100000014,
+          1.149999899999986,
+          103.34999989999999
+        ],
+        [
+          -3.5499998999999867,
+          2.8500001000000137,
+          104.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C14858; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C112",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.6065000000000156,
+      "mass_g": 0.0030523500000000296,
+      "com_mm": [
+        -6.0,
+        -3.9999999999999982,
+        103.87499999999999
+      ],
+      "bounds_mm": [
+        [
+          -6.850000100000014,
+          -4.450000100000014,
+          103.34999989999999
+        ],
+        [
+          -5.149999899999986,
+          -3.549999899999986,
+          104.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C15849; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C113",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "density": 1.9,
+      "volume_mm3": 1.6065000000000142,
+      "mass_g": 0.0030523500000000266,
+      "com_mm": [
+        -4.0,
+        -9.499999999999998,
+        103.875
+      ],
+      "bounds_mm": [
+        [
+          -4.450000100000014,
+          -10.350000100000013,
+          103.34999989999999
+        ],
+        [
+          -3.5499998999999867,
+          -8.649999899999987,
+          104.40000010000001
+        ]
+      ],
+      "color": [
+        0.12,
+        0.14,
+        0.18
+      ],
+      "note": "C15849; exact native placement; box footprint + individual allocated height. Not a certified vendor3D model."
+    },
+    {
+      "name": "H4_01_fixed_inner_carrier_cup",
+      "kind": "polymer",
+      "role": "physical",
+      "density": 1.15,
+      "volume_mm3": 14915.466858850274,
+      "mass_g": 17.152786887677813,
+      "com_mm": [
+        -0.037951375141347596,
+        -2.360116163876417,
+        124.42938515190414
+      ],
+      "bounds_mm": [
+        [
+          -33.0009092107329,
+          -14.20000010000005,
+          79.9990052824026
+        ],
+        [
+          33.0009092107329,
+          27.5009092107329,
+          166.00193491510538
+        ]
+      ],
+      "color": [
+        0.025,
+        0.055,
+        0.11
+      ],
+      "note": "Load path: stand -> removable rear cradle -> fourM2 -> side rails -> board/cup/cover. Requires source skin-to-fixed-lip joining. Acoustic cup terminal gland and driver rim seals conditional."
+    },
+    {
+      "name": "H4_02_removable_audio_stand_cradle",
+      "kind": "polymer",
+      "role": "physical",
+      "density": 1.15,
+      "volume_mm3": 4430.540956161544,
+      "mass_g": 5.095122099585776,
+      "com_mm": [
+        -0.06398552955858003,
+        9.514072602429902,
+        100.1719545276202
+      ],
+      "bounds_mm": [
+        [
+          -31.502494837006672,
+          -13.000000100000113,
+          87.99999989999995
+        ],
+        [
+          31.50249483700645,
+          18.002494837006672,
+          110.00000010000005
+        ]
+      ],
+      "color": [
+        0.025,
+        0.055,
+        0.11
+      ],
+      "note": "Detach stand and fourM2 cradle screws; withdraw this entire Audio tray/ear unit rearward. Main cannot lift with this installed."
+    },
+    {
+      "name": "H5_16_torso_M2nut_-8",
+      "kind": "steel",
+      "role": "physical",
+      "density": 7.9,
+      "volume_mm3": 17.143702091138202,
+      "mass_g": 0.1354352465199918,
+      "com_mm": [
+        -8.0,
+        -6.000000000000001,
+        163.0000000000001
+      ],
+      "bounds_mm": [
+        [
+          -10.30940117675853,
+          -8.000000100000028,
+          162.19968908200084
+        ],
+        [
+          -5.690598823241468,
+          -3.9999998999999717,
+          163.8003109179992
+        ]
+      ],
+      "color": [
+        0.42,
+        0.45,
+        0.5
+      ],
+      "note": "AF4x1.6 capturednut inserted fromrear+Y beforefronttorso tab seating; exactgrade/stock pending."
+    },
+    {
+      "name": "H5_17_torso_M2x6_-8",
+      "kind": "steel",
+      "role": "physical",
+      "density": 7.9,
+      "volume_mm3": 39.19358629023906,
+      "mass_g": 0.3096293316928886,
+      "com_mm": [
+        -7.999999999999998,
+        -5.999999999999999,
+        167.05239738571072
+      ],
+      "bounds_mm": [
+        [
+          -9.900590654198451,
+          -7.9000001000000015,
+          161.99968908200083
+        ],
+        [
+          -6.099409345801549,
+          -4.0999998999999985,
+          170.00059065419845
+        ]
+      ],
+      "color": [
+        0.42,
+        0.45,
+        0.5
+      ],
+      "note": "Torso tab166..168 seats onpost166. M2x6 tip162 gives full1.6mm nut engagement, clear of oldcoverYaxis158. Preplacehead beforetorso closure;3.2mm uppertoolpass permits1.5mm hexrod but NOT3.8mm screwhead. Removehead via separated rear torso; physical torque/strength unknown."
+    },
+    {
+      "name": "H5_16_torso_M2nut_8",
+      "kind": "steel",
+      "role": "physical",
+      "density": 7.9,
+      "volume_mm3": 17.14370209113821,
+      "mass_g": 0.13543524651999186,
+      "com_mm": [
+        8.0,
+        -6.0,
+        163.00000000000006
+      ],
+      "bounds_mm": [
+        [
+          5.690598823241468,
+          -8.000000100000028,
+          162.19968908200084
+        ],
+        [
+          10.30940117675853,
+          -3.9999998999999713,
+          163.8003109179992
+        ]
+      ],
+      "color": [
+        0.42,
+        0.45,
+        0.5
+      ],
+      "note": "AF4x1.6 capturednut inserted fromrear+Y beforefronttorso tab seating; exactgrade/stock pending."
+    },
+    {
+      "name": "H5_17_torso_M2x6_8",
+      "kind": "steel",
+      "role": "physical",
+      "density": 7.9,
+      "volume_mm3": 39.193586290239075,
+      "mass_g": 0.3096293316928887,
+      "com_mm": [
+        7.999999999999998,
+        -5.999999999999999,
+        167.05239738571072
+      ],
+      "bounds_mm": [
+        [
+          6.099409345801549,
+          -7.9000001000000015,
+          161.99968908200083
+        ],
+        [
+          9.900590654198451,
+          -4.0999998999999985,
+          170.00059065419845
+        ]
+      ],
+      "color": [
+        0.42,
+        0.45,
+        0.5
+      ],
+      "note": "Torso tab166..168 seats onpost166. M2x6 tip162 gives full1.6mm nut engagement, clear of oldcoverYaxis158. Preplacehead beforetorso closure;3.2mm uppertoolpass permits1.5mm hexrod but NOT3.8mm screwhead. Removehead via separated rear torso; physical torque/strength unknown."
+    },
+    {
+      "name": "H4_10_main_nylon_nut_-1_-11",
+      "kind": "nylon",
+      "role": "physical",
+      "density": 1.15,
+      "volume_mm3": 33.48379314675381,
+      "mass_g": 0.03850636211876688,
+      "com_mm": [
+        -21.0,
+        -11.000000000000002,
+        82.09999999999998
+      ],
+      "bounds_mm": [
+        [
+          -23.886751445948136,
+          -13.500000100000006,
+          81.099611377501
+        ],
+        [
+          -18.113248554051864,
+          -8.499999899999994,
+          83.10038862249898
+        ]
+      ],
+      "color": [
+        0.72,
+        0.74,
+        0.76
+      ],
+      "note": "M2.5 nylon nut allocation; material/grade unqualified."
+    },
+    {
+      "name": "H4_11_main_nylon_screw_-1_-11",
+      "kind": "nylon",
+      "role": "physical",
+      "density": 1.15,
+      "volume_mm3": 62.20700883729005,
+      "mass_g": 0.07153806016288355,
+      "com_mm": [
+        -20.999999999999996,
+        -10.999999999999998,
+        84.75372784051213
+      ],
+      "bounds_mm": [
+        [
+          -23.25069620153794,
+          -13.250003331443423,
+          78.99961137750101
+        ],
+        [
+          -18.74930379846206,
+          -8.749996668556577,
+          88.60069620153794
+        ]
+      ],
+      "color": [
+        0.72,
+        0.74,
+        0.76
+      ],
+      "note": "M2.5x8 nylon; named AccuSFP-M2.5-8-V2-N head4.5x1.6 slot0.7x0.8 reference. Nominal nut overlap2mm, actual threaded length/grade and stock not confirmed. Offset slotted tool required at front pair."
+    },
+    {
+      "name": "H4_10_main_nylon_nut_-1_21",
+      "kind": "nylon",
+      "role": "physical",
+      "density": 1.15,
+      "volume_mm3": 33.48379314675382,
+      "mass_g": 0.03850636211876689,
+      "com_mm": [
+        -21.0,
+        20.999999999999996,
+        82.09999999999997
+      ],
+      "bounds_mm": [
+        [
+          -23.886751445948136,
+          18.49999989999999,
+          81.099611377501
+        ],
+        [
+          -18.113248554051864,
+          23.50000010000001,
+          83.10038862249898
+        ]
+      ],
+      "color": [
+        0.72,
+        0.74,
+        0.76
+      ],
+      "note": "M2.5 nylon nut allocation; material/grade unqualified."
+    },
+    {
+      "name": "H4_11_main_nylon_screw_-1_21",
+      "kind": "nylon",
+      "role": "physical",
+      "density": 1.15,
+      "volume_mm3": 62.207008837290005,
+      "mass_g": 0.0715380601628835,
+      "com_mm": [
+        -21.000000000000004,
+        20.999999999999996,
+        84.75372784051214
+      ],
+      "bounds_mm": [
+        [
+          -23.25069620153794,
+          18.749996668556577,
+          78.99961137750101
+        ],
+        [
+          -18.74930379846206,
+          23.250003331443423,
+          88.60069620153794
+        ]
+      ],
+      "color": [
+        0.72,
+        0.74,
+        0.76
+      ],
+      "note": "M2.5x8 nylon; named AccuSFP-M2.5-8-V2-N head4.5x1.6 slot0.7x0.8 reference. Nominal nut overlap2mm, actual threaded length/grade and stock not confirmed. Offset slotted tool required at front pair."
+    },
+    {
+      "name": "H4_12_cradle_nut_-1_91",
+      "kind": "steel",
+      "role": "physical",
+      "density": 7.9,
+      "volume_mm3": 17.143702091137964,
+      "mass_g": 0.13543524651998992,
+      "com_mm": [
+        -28.000000000000004,
+        8.900000000000002,
+        91.00000000000001
+      ],
+      "bounds_mm": [
+        [
+          -30.30940117675852,
+          8.099689082000806,
+          88.99999989999999
+        ],
+        [
+          -25.69059882324148,
+          9.700310917999193,
+          93.00000010000001
+        ]
+      ],
+      "color": [
+        0.42,
+        0.45,
+        0.5
+      ],
+      "note": ""
+    },
+    {
+      "name": "H4_13_cradle_M2x10_-1_91",
+      "kind": "steel",
+      "role": "physical",
+      "density": 7.9,
+      "volume_mm3": 54.0982254948162,
+      "mass_g": 0.427375981409048,
+      "com_mm": [
+        -27.999999999999996,
+        15.515679442508707,
+        91.0
+      ],
+      "bounds_mm": [
+        [
+          -29.900590654198464,
+          7.999689082000805,
+          89.09999989999999
+        ],
+        [
+          -26.099409345801536,
+          20.000590654198465,
+          92.90000010000001
+        ]
+      ],
+      "color": [
+        0.42,
+        0.45,
+        0.5
+      ],
+      "note": "Allocated socket screw head3.8x2, exact SKU not purchased."
+    },
+    {
+      "name": "H4_12_cradle_nut_-1_107",
+      "kind": "steel",
+      "role": "physical",
+      "density": 7.9,
+      "volume_mm3": 17.143702091137964,
+      "mass_g": 0.13543524651998992,
+      "com_mm": [
+        -28.000000000000004,
+        8.900000000000002,
+        107.0
+      ],
+      "bounds_mm": [
+        [
+          -30.30940117675852,
+          8.099689082000806,
+          104.99999989999999
+        ],
+        [
+          -25.69059882324148,
+          9.700310917999193,
+          109.00000010000001
+        ]
+      ],
+      "color": [
+        0.42,
+        0.45,
+        0.5
+      ],
+      "note": ""
+    },
+    {
+      "name": "H4_13_cradle_M2x10_-1_107",
+      "kind": "steel",
+      "role": "physical",
+      "density": 7.9,
+      "volume_mm3": 54.0982254948162,
+      "mass_g": 0.427375981409048,
+      "com_mm": [
+        -27.999999999999996,
+        15.515679442508707,
+        106.99999999999997
+      ],
+      "bounds_mm": [
+        [
+          -29.900590654198464,
+          7.999689082000805,
+          105.09999989999999
+        ],
+        [
+          -26.099409345801536,
+          20.000590654198465,
+          108.90000010000001
+        ]
+      ],
+      "color": [
+        0.42,
+        0.45,
+        0.5
+      ],
+      "note": "Allocated socket screw head3.8x2, exact SKU not purchased."
+    },
+    {
+      "name": "H4_10_main_nylon_nut_1_-11",
+      "kind": "nylon",
+      "role": "physical",
+      "density": 1.15,
+      "volume_mm3": 33.48379314675381,
+      "mass_g": 0.03850636211876688,
+      "com_mm": [
+        21.0,
+        -11.000000000000002,
+        82.09999999999998
+      ],
+      "bounds_mm": [
+        [
+          18.113248554051868,
+          -13.500000100000005,
+          81.099611377501
+        ],
+        [
+          23.886751445948132,
+          -8.499999899999995,
+          83.10038862249898
+        ]
+      ],
+      "color": [
+        0.72,
+        0.74,
+        0.76
+      ],
+      "note": "M2.5 nylon nut allocation; material/grade unqualified."
+    },
+    {
+      "name": "H4_11_main_nylon_screw_1_-11",
+      "kind": "nylon",
+      "role": "physical",
+      "density": 1.15,
+      "volume_mm3": 62.20700883729003,
+      "mass_g": 0.07153806016288354,
+      "com_mm": [
+        20.999999999999993,
+        -10.999999999999998,
+        84.75372784051216
+      ],
+      "bounds_mm": [
+        [
+          18.74930379846206,
+          -13.250003331443423,
+          78.99961137750101
+        ],
+        [
+          23.25069620153794,
+          -8.749996668556577,
+          88.60069620153794
+        ]
+      ],
+      "color": [
+        0.72,
+        0.74,
+        0.76
+      ],
+      "note": "M2.5x8 nylon; named AccuSFP-M2.5-8-V2-N head4.5x1.6 slot0.7x0.8 reference. Nominal nut overlap2mm, actual threaded length/grade and stock not confirmed. Offset slotted tool required at front pair."
+    },
+    {
+      "name": "H4_10_main_nylon_nut_1_21",
+      "kind": "nylon",
+      "role": "physical",
+      "density": 1.15,
+      "volume_mm3": 33.48379314675382,
+      "mass_g": 0.03850636211876689,
+      "com_mm": [
+        20.999999999999996,
+        20.999999999999996,
+        82.09999999999997
+      ],
+      "bounds_mm": [
+        [
+          18.113248554051868,
+          18.499999899999995,
+          81.099611377501
+        ],
+        [
+          23.886751445948132,
+          23.500000100000005,
+          83.10038862249898
+        ]
+      ],
+      "color": [
+        0.72,
+        0.74,
+        0.76
+      ],
+      "note": "M2.5 nylon nut allocation; material/grade unqualified."
+    },
+    {
+      "name": "H4_11_main_nylon_screw_1_21",
+      "kind": "nylon",
+      "role": "physical",
+      "density": 1.15,
+      "volume_mm3": 62.207008837290005,
+      "mass_g": 0.0715380601628835,
+      "com_mm": [
+        21.0,
+        20.999999999999996,
+        84.75372784051214
+      ],
+      "bounds_mm": [
+        [
+          18.74930379846206,
+          18.749996668556577,
+          78.99961137750101
+        ],
+        [
+          23.25069620153794,
+          23.250003331443423,
+          88.60069620153794
+        ]
+      ],
+      "color": [
+        0.72,
+        0.74,
+        0.76
+      ],
+      "note": "M2.5x8 nylon; named AccuSFP-M2.5-8-V2-N head4.5x1.6 slot0.7x0.8 reference. Nominal nut overlap2mm, actual threaded length/grade and stock not confirmed. Offset slotted tool required at front pair."
+    },
+    {
+      "name": "H4_12_cradle_nut_1_91",
+      "kind": "steel",
+      "role": "physical",
+      "density": 7.9,
+      "volume_mm3": 17.143702091137964,
+      "mass_g": 0.13543524651998992,
+      "com_mm": [
+        28.000000000000004,
+        8.900000000000002,
+        91.00000000000001
+      ],
+      "bounds_mm": [
+        [
+          25.69059882324148,
+          8.099689082000806,
+          88.99999989999999
+        ],
+        [
+          30.30940117675852,
+          9.700310917999193,
+          93.00000010000001
+        ]
+      ],
+      "color": [
+        0.42,
+        0.45,
+        0.5
+      ],
+      "note": ""
+    },
+    {
+      "name": "H4_13_cradle_M2x10_1_91",
+      "kind": "steel",
+      "role": "physical",
+      "density": 7.9,
+      "volume_mm3": 54.0982254948162,
+      "mass_g": 0.427375981409048,
+      "com_mm": [
+        27.999999999999996,
+        15.515679442508707,
+        91.0
+      ],
+      "bounds_mm": [
+        [
+          26.099409345801536,
+          7.999689082000805,
+          89.09999989999999
+        ],
+        [
+          29.900590654198464,
+          20.000590654198465,
+          92.90000010000001
+        ]
+      ],
+      "color": [
+        0.42,
+        0.45,
+        0.5
+      ],
+      "note": "Allocated socket screw head3.8x2, exact SKU not purchased."
+    },
+    {
+      "name": "H4_12_cradle_nut_1_107",
+      "kind": "steel",
+      "role": "physical",
+      "density": 7.9,
+      "volume_mm3": 17.143702091137964,
+      "mass_g": 0.13543524651998992,
+      "com_mm": [
+        28.000000000000004,
+        8.900000000000002,
+        107.0
+      ],
+      "bounds_mm": [
+        [
+          25.69059882324148,
+          8.099689082000806,
+          104.99999989999999
+        ],
+        [
+          30.30940117675852,
+          9.700310917999193,
+          109.00000010000001
+        ]
+      ],
+      "color": [
+        0.42,
+        0.45,
+        0.5
+      ],
+      "note": ""
+    },
+    {
+      "name": "H4_13_cradle_M2x10_1_107",
+      "kind": "steel",
+      "role": "physical",
+      "density": 7.9,
+      "volume_mm3": 54.0982254948162,
+      "mass_g": 0.427375981409048,
+      "com_mm": [
+        27.999999999999996,
+        15.515679442508707,
+        106.99999999999997
+      ],
+      "bounds_mm": [
+        [
+          26.099409345801536,
+          7.999689082000805,
+          105.09999989999999
+        ],
+        [
+          29.900590654198464,
+          20.000590654198465,
+          108.90000010000001
+        ]
+      ],
+      "color": [
+        0.42,
+        0.45,
+        0.5
+      ],
+      "note": "Allocated socket screw head3.8x2, exact SKU not purchased."
+    },
+    {
+      "name": "H4_14_audio_nut_-13_-9",
+      "kind": "nylon",
+      "role": "physical",
+      "density": 1.15,
+      "volume_mm3": 17.143702091137904,
+      "mass_g": 0.019715257404808586,
+      "com_mm": [
+        -12.999999999999998,
+        -9.0,
+        101.49999999999999
+      ],
+      "bounds_mm": [
+        [
+          -15.309401176758506,
+          -11.000000100000003,
+          100.69968908200082
+        ],
+        [
+          -10.690598823241494,
+          -6.999999899999997,
+          102.30031091799918
+        ]
+      ],
+      "color": [
+        0.72,
+        0.74,
+        0.76
+      ],
+      "note": "Nonmetallic allocation to avoid nearby antenna. Exact item and retention strength unqualified."
+    },
+    {
+      "name": "H4_15_audio_M2x6_-13_-9",
+      "kind": "nylon",
+      "role": "physical",
+      "density": 1.15,
+      "volume_mm3": 41.53185488045705,
+      "mass_g": 0.0477616331125256,
+      "com_mm": [
+        -13.000000000000002,
+        -9.0,
+        105.18456883509833
+      ],
+      "bounds_mm": [
+        [
+          -14.900590654198451,
+          -10.900000100000002,
+          99.99968908200081
+        ],
+        [
+          -11.099409345801549,
+          -7.0999998999999985,
+          108.00059065419845
+        ]
+      ],
+      "color": [
+        0.72,
+        0.74,
+        0.76
+      ],
+      "note": "M2x6 nylon allocated geometry; actual head,drive,thread length andgrade not frozen."
+    },
+    {
+      "name": "H4_14_audio_nut_-13_10",
+      "kind": "nylon",
+      "role": "physical",
+      "density": 1.15,
+      "volume_mm3": 17.143702091137904,
+      "mass_g": 0.019715257404808586,
+      "com_mm": [
+        -12.999999999999998,
+        10.0,
+        101.49999999999999
+      ],
+      "bounds_mm": [
+        [
+          -15.309401176758506,
+          7.999999899999996,
+          100.69968908200082
+        ],
+        [
+          -10.690598823241494,
+          12.000000100000003,
+          102.30031091799918
+        ]
+      ],
+      "color": [
+        0.72,
+        0.74,
+        0.76
+      ],
+      "note": "Nonmetallic allocation to avoid nearby antenna. Exact item and retention strength unqualified."
+    },
+    {
+      "name": "H4_15_audio_M2x6_-13_10",
+      "kind": "nylon",
+      "role": "physical",
+      "density": 1.15,
+      "volume_mm3": 41.53185488045705,
+      "mass_g": 0.0477616331125256,
+      "com_mm": [
+        -13.000000000000002,
+        10.000000000000002,
+        105.18456883509833
+      ],
+      "bounds_mm": [
+        [
+          -14.900590654198451,
+          8.099999899999998,
+          99.99968908200081
+        ],
+        [
+          -11.099409345801549,
+          11.900000100000002,
+          108.00059065419845
+        ]
+      ],
+      "color": [
+        0.72,
+        0.74,
+        0.76
+      ],
+      "note": "M2x6 nylon allocated geometry; actual head,drive,thread length andgrade not frozen."
+    },
+    {
+      "name": "H4_14_audio_nut_13_-9",
+      "kind": "nylon",
+      "role": "physical",
+      "density": 1.15,
+      "volume_mm3": 17.143702091137904,
+      "mass_g": 0.019715257404808586,
+      "com_mm": [
+        13.0,
+        -9.0,
+        101.49999999999999
+      ],
+      "bounds_mm": [
+        [
+          10.690598823241494,
+          -11.000000100000003,
+          100.69968908200082
+        ],
+        [
+          15.309401176758506,
+          -6.999999899999997,
+          102.30031091799918
+        ]
+      ],
+      "color": [
+        0.72,
+        0.74,
+        0.76
+      ],
+      "note": "Nonmetallic allocation to avoid nearby antenna. Exact item and retention strength unqualified."
+    },
+    {
+      "name": "H4_15_audio_M2x6_13_-9",
+      "kind": "nylon",
+      "role": "physical",
+      "density": 1.15,
+      "volume_mm3": 41.53185488045705,
+      "mass_g": 0.0477616331125256,
+      "com_mm": [
+        13.000000000000002,
+        -9.0,
+        105.18456883509833
+      ],
+      "bounds_mm": [
+        [
+          11.099409345801549,
+          -10.900000100000002,
+          99.99968908200081
+        ],
+        [
+          14.900590654198451,
+          -7.0999998999999985,
+          108.00059065419845
+        ]
+      ],
+      "color": [
+        0.72,
+        0.74,
+        0.76
+      ],
+      "note": "M2x6 nylon allocated geometry; actual head,drive,thread length andgrade not frozen."
+    },
+    {
+      "name": "H4_14_audio_nut_13_10",
+      "kind": "nylon",
+      "role": "physical",
+      "density": 1.15,
+      "volume_mm3": 17.143702091137904,
+      "mass_g": 0.019715257404808586,
+      "com_mm": [
+        13.0,
+        10.0,
+        101.49999999999999
+      ],
+      "bounds_mm": [
+        [
+          10.690598823241494,
+          7.999999899999996,
+          100.69968908200082
+        ],
+        [
+          15.309401176758506,
+          12.000000100000003,
+          102.30031091799918
+        ]
+      ],
+      "color": [
+        0.72,
+        0.74,
+        0.76
+      ],
+      "note": "Nonmetallic allocation to avoid nearby antenna. Exact item and retention strength unqualified."
+    },
+    {
+      "name": "H4_15_audio_M2x6_13_10",
+      "kind": "nylon",
+      "role": "physical",
+      "density": 1.15,
+      "volume_mm3": 41.53185488045705,
+      "mass_g": 0.0477616331125256,
+      "com_mm": [
+        13.000000000000002,
+        10.000000000000002,
+        105.18456883509833
+      ],
+      "bounds_mm": [
+        [
+          11.099409345801549,
+          8.099999899999998,
+          99.99968908200081
+        ],
+        [
+          14.900590654198451,
+          11.900000100000002,
+          108.00059065419845
+        ]
+      ],
+      "color": [
+        0.72,
+        0.74,
+        0.76
+      ],
+      "note": "M2x6 nylon allocated geometry; actual head,drive,thread length andgrade not frozen."
+    },
+    {
+      "name": "REF_H4_speaker_max_envelope",
+      "kind": "driver_proxy",
+      "role": "allocated_driver_envelope",
+      "density": 1.5,
+      "volume_mm3": 8250.02651184928,
+      "mass_g": 12.37503976777392,
+      "com_mm": [
+        -8.378348510209651e-15,
+        7.75,
+        130.99999999999997
+      ],
+      "bounds_mm": [
+        [
+          -20.106247541783617,
+          4.493752458216385,
+          110.89999989999998
+        ],
+        [
+          20.106247541783617,
+          11.006247541783615,
+          151.10000010000002
+        ]
+      ],
+      "color": [
+        0.18,
+        0.18,
+        0.19
+      ],
+      "note": "Maximum40.2x6.5; actual basket, contact rim, terminal bend andT/S unknown. Use as collision envelope, not validated mount."
+    },
+    {
+      "name": "H4_30_driver_front_gasket",
+      "kind": "silicone",
+      "role": "physical",
+      "density": 1.15,
+      "volume_mm3": 57.905835790967046,
+      "mass_g": 0.0665917111596121,
+      "com_mm": [
+        -2.355966430713717e-14,
+        11.199999999999985,
+        131.0
+      ],
+      "bounds_mm": [
+        [
+          -19.806154296383877,
+          10.993845703616126,
+          111.19999989999997
+        ],
+        [
+          19.806154296383877,
+          11.406154296383875,
+          150.80000010000003
+        ]
+      ],
+      "color": [
+        0.12,
+        0.12,
+        0.14
+      ],
+      "note": "Compressed0.4mm face seal; safe rim contact conditional on actual driver."
+    },
+    {
+      "name": "H4_32_driver_radial_sleeve",
+      "kind": "silicone",
+      "role": "physical",
+      "density": 1.15,
+      "volume_mm3": 204.07785877719243,
+      "mass_g": 0.23468953759377129,
+      "com_mm": [
+        -1.0695855480521017e-13,
+        6.4999999999999964,
+        131.00000000000057
+      ],
+      "bounds_mm": [
+        [
+          -20.506371868983297,
+          4.493628131016702,
+          110.49999989999998
+        ],
+        [
+          20.506371868983297,
+          8.506371868983297,
+          151.50000010000005
+        ]
+      ],
+      "color": [
+        0.12,
+        0.12,
+        0.14
+      ],
+      "note": "0.4mm radial sleeve; cup minimum side wall1.5mm. Actual driver frame geometry/seal retention remains unverified."
+    },
+    {
+      "name": "H5_31_speaker_two_wire_gland",
+      "kind": "silicone",
+      "role": "physical",
+      "density": 1.15,
+      "volume_mm3": 40.0584479259234,
+      "mass_g": 0.04606721511481191,
+      "com_mm": [
+        20.349999999999998,
+        1.9999999999999993,
+        124.99999999999997
+      ],
+      "bounds_mm": [
+        [
+          18.299409345801536,
+          0.09940934580153624,
+          123.09999989999999
+        ],
+        [
+          22.400590654198464,
+          3.9005906541984636,
+          126.90000010000001
+        ]
+      ],
+      "color": [
+        0.1,
+        0.1,
+        0.1
+      ],
+      "note": "H5 side-entry cup glandOD3.8,axis+X,centreY2/Z125,two1.0mm bores1.4mm apart;matchesAWG28 maxOD1.0 pair. Frontcupwall restored. Silicone web0.4mm and exact compression/material/airtightness require prototype;not an acoustic seal pass."
+    }
+  ],
+  "nominal_intersections": [],
+  "status": "CANDIDATE_NOT_FAB_RELEASE",
+  "limits": [
+    "RetainedH4 partIDs preserve mechanical identity;H5 carrier has new side-entry2-wire gland and2verticaltorso fixingposts.",
+    "Component envelopes include individually stated allocations; not certified vendor solids.",
+    "Source character skin and microphone mounts validated separately.",
+    "No physical acoustic/thermal/RF/strength or tolerance approval.",
+    "Removable rear cradle must come out before Main service."
+  ]
+}

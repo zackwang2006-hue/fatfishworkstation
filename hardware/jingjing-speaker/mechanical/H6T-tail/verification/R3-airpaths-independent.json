@@ -1,0 +1,881 @@
+{
+  "scope": "New tail/P04 only; all unchanged physical parts keep frozen H6 air-ray evidence",
+  "source_bindings": [
+    {
+      "path": "mechanical/H6T-tail/output/H6T_P04_tail_enlarged_R3.stl",
+      "sha256": "e8651a873f695132b6832d728b39f3f87c666f40f895f979c2d7e883d82a7db9"
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_rear_cover_final.stl",
+      "sha256": "c5bfeca4404abdbf187cd4eb52c498ea9664f0e2c5c2c748016d67e387f0279c"
+    },
+    {
+      "path": "mechanical/H5-body/skin/evidence/finished-cover-parts-report.json",
+      "sha256": "0149562be495d6c3c53e47ea951bd470aaaa3960b8e821832cead84d8c1e2948"
+    },
+    {
+      "path": "mechanical/H4-slim/skin/output/SKIN_H4_curved_cover_closed_blank.stl",
+      "sha256": "61bb3a46ee119c174158be96086d15a13645417c88667cdb5dbc49438b139d81"
+    },
+    {
+      "path": "mechanical/H4-slim/skin/evidence/curved-cover-closed-blank.npz",
+      "sha256": "448a7671a16479b29baa7ab5c55c80c9edeaab9ad3621c9684ff19f9a662f653"
+    },
+    {
+      "path": "mechanical/H6-body/skin/evidence/thermal-side-channel-independent-review.json",
+      "sha256": "2309b128474a7fd4d1ac3e84b9f4301813055208e7d7c3bb5d5783947d1966cc"
+    },
+    {
+      "path": "mechanical/H6T-tail/evidence/P04-vertex-warp-R3.npz",
+      "sha256": "9f02803932c6b0d3bf9aaa200dc64e32a76d7c6ffb19b96b5fa2e55f7ea1fdde"
+    }
+  ],
+  "grille": {
+    "frozen_P04": {
+      "wall_blocked_samples": 0,
+      "first5mm_blocked_samples": 0,
+      "wall_holes": [],
+      "near_holes": []
+    },
+    "H6T_R3": {
+      "wall_blocked_samples": 0,
+      "first5mm_blocked_samples": 0,
+      "wall_holes": [],
+      "near_holes": []
+    }
+  },
+  "grille_holes": 81,
+  "grille_samples_per_hole": 192,
+  "vents": [
+    {
+      "vent": 0,
+      "definition": {
+        "zone": "lower",
+        "x": -16,
+        "z": 101.5,
+        "width": 5,
+        "height": 1.8
+      },
+      "samples": 119,
+      "old_wall_blocked_samples": [],
+      "new_wall_blocked_samples": [],
+      "no_new_wall_blockage": true
+    },
+    {
+      "vent": 1,
+      "definition": {
+        "zone": "lower",
+        "x": -8,
+        "z": 101.5,
+        "width": 5,
+        "height": 1.8
+      },
+      "samples": 119,
+      "old_wall_blocked_samples": [],
+      "new_wall_blocked_samples": [],
+      "no_new_wall_blockage": true
+    },
+    {
+      "vent": 2,
+      "definition": {
+        "zone": "lower",
+        "x": 0,
+        "z": 101.5,
+        "width": 5,
+        "height": 1.8
+      },
+      "samples": 119,
+      "old_wall_blocked_samples": [],
+      "new_wall_blocked_samples": [],
+      "no_new_wall_blockage": true
+    },
+    {
+      "vent": 3,
+      "definition": {
+        "zone": "lower",
+        "x": 8,
+        "z": 101.5,
+        "width": 5,
+        "height": 1.8
+      },
+      "samples": 119,
+      "old_wall_blocked_samples": [],
+      "new_wall_blocked_samples": [],
+      "no_new_wall_blockage": true
+    },
+    {
+      "vent": 4,
+      "definition": {
+        "zone": "lower",
+        "x": 16,
+        "z": 101.5,
+        "width": 5,
+        "height": 1.8
+      },
+      "samples": 119,
+      "old_wall_blocked_samples": [],
+      "new_wall_blocked_samples": [],
+      "no_new_wall_blockage": true
+    },
+    {
+      "vent": 5,
+      "definition": {
+        "zone": "lower",
+        "x": -16,
+        "z": 105,
+        "width": 5,
+        "height": 1.8
+      },
+      "samples": 119,
+      "old_wall_blocked_samples": [],
+      "new_wall_blocked_samples": [],
+      "no_new_wall_blockage": true
+    },
+    {
+      "vent": 6,
+      "definition": {
+        "zone": "lower",
+        "x": -8,
+        "z": 105,
+        "width": 5,
+        "height": 1.8
+      },
+      "samples": 119,
+      "old_wall_blocked_samples": [],
+      "new_wall_blocked_samples": [],
+      "no_new_wall_blockage": true
+    },
+    {
+      "vent": 7,
+      "definition": {
+        "zone": "lower",
+        "x": 0,
+        "z": 105,
+        "width": 5,
+        "height": 1.8
+      },
+      "samples": 119,
+      "old_wall_blocked_samples": [],
+      "new_wall_blocked_samples": [],
+      "no_new_wall_blockage": true
+    },
+    {
+      "vent": 8,
+      "definition": {
+        "zone": "lower",
+        "x": 8,
+        "z": 105,
+        "width": 5,
+        "height": 1.8
+      },
+      "samples": 119,
+      "old_wall_blocked_samples": [],
+      "new_wall_blocked_samples": [],
+      "no_new_wall_blockage": true
+    },
+    {
+      "vent": 9,
+      "definition": {
+        "zone": "lower",
+        "x": 16,
+        "z": 105,
+        "width": 5,
+        "height": 1.8
+      },
+      "samples": 119,
+      "old_wall_blocked_samples": [],
+      "new_wall_blocked_samples": [],
+      "no_new_wall_blockage": true
+    },
+    {
+      "vent": 10,
+      "definition": {
+        "zone": "upper",
+        "x": -7,
+        "z": 151.8,
+        "width": 5,
+        "height": 1.5
+      },
+      "samples": 119,
+      "old_wall_blocked_samples": [],
+      "new_wall_blocked_samples": [],
+      "no_new_wall_blockage": true
+    },
+    {
+      "vent": 11,
+      "definition": {
+        "zone": "upper",
+        "x": 0,
+        "z": 151.8,
+        "width": 5,
+        "height": 1.5
+      },
+      "samples": 119,
+      "old_wall_blocked_samples": [],
+      "new_wall_blocked_samples": [],
+      "no_new_wall_blockage": true
+    },
+    {
+      "vent": 12,
+      "definition": {
+        "zone": "upper",
+        "x": 7,
+        "z": 151.8,
+        "width": 5,
+        "height": 1.5
+      },
+      "samples": 119,
+      "old_wall_blocked_samples": [],
+      "new_wall_blocked_samples": [],
+      "no_new_wall_blockage": true
+    },
+    {
+      "vent": 13,
+      "definition": {
+        "zone": "upper",
+        "x": -7,
+        "z": 154.5,
+        "width": 5,
+        "height": 1.5
+      },
+      "samples": 119,
+      "old_wall_blocked_samples": [],
+      "new_wall_blocked_samples": [],
+      "no_new_wall_blockage": true
+    },
+    {
+      "vent": 14,
+      "definition": {
+        "zone": "upper",
+        "x": 0,
+        "z": 154.5,
+        "width": 5,
+        "height": 1.5
+      },
+      "samples": 119,
+      "old_wall_blocked_samples": [],
+      "new_wall_blocked_samples": [],
+      "no_new_wall_blockage": true
+    },
+    {
+      "vent": 15,
+      "definition": {
+        "zone": "upper",
+        "x": 7,
+        "z": 154.5,
+        "width": 5,
+        "height": 1.5
+      },
+      "samples": 119,
+      "old_wall_blocked_samples": [],
+      "new_wall_blocked_samples": [],
+      "no_new_wall_blockage": true
+    }
+  ],
+  "thermal_side_paths": [
+    {
+      "vent": 12,
+      "air_tube_diameter_mm": 0.6,
+      "intersection_mm3": 0.0
+    },
+    {
+      "vent": 15,
+      "air_tube_diameter_mm": 0.6,
+      "intersection_mm3": 0.0
+    }
+  ],
+  "protected_local_face_screen": [
+    {
+      "kind": "grille",
+      "index": 0,
+      "near_faces": 926,
+      "changed_near_faces": 702
+    },
+    {
+      "kind": "grille",
+      "index": 1,
+      "near_faces": 663,
+      "changed_near_faces": 94
+    },
+    {
+      "kind": "grille",
+      "index": 2,
+      "near_faces": 577,
+      "changed_near_faces": 4
+    },
+    {
+      "kind": "grille",
+      "index": 3,
+      "near_faces": 532,
+      "changed_near_faces": 42
+    },
+    {
+      "kind": "grille",
+      "index": 4,
+      "near_faces": 887,
+      "changed_near_faces": 244
+    },
+    {
+      "kind": "grille",
+      "index": 5,
+      "near_faces": 1046,
+      "changed_near_faces": 33
+    },
+    {
+      "kind": "grille",
+      "index": 6,
+      "near_faces": 955,
+      "changed_near_faces": 21
+    },
+    {
+      "kind": "grille",
+      "index": 7,
+      "near_faces": 594,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 8,
+      "near_faces": 533,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 9,
+      "near_faces": 889,
+      "changed_near_faces": 454
+    },
+    {
+      "kind": "grille",
+      "index": 10,
+      "near_faces": 1001,
+      "changed_near_faces": 24
+    },
+    {
+      "kind": "grille",
+      "index": 11,
+      "near_faces": 836,
+      "changed_near_faces": 17
+    },
+    {
+      "kind": "grille",
+      "index": 12,
+      "near_faces": 931,
+      "changed_near_faces": 6
+    },
+    {
+      "kind": "grille",
+      "index": 13,
+      "near_faces": 521,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 14,
+      "near_faces": 577,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 15,
+      "near_faces": 595,
+      "changed_near_faces": 3
+    },
+    {
+      "kind": "grille",
+      "index": 16,
+      "near_faces": 1041,
+      "changed_near_faces": 101
+    },
+    {
+      "kind": "grille",
+      "index": 17,
+      "near_faces": 844,
+      "changed_near_faces": 11
+    },
+    {
+      "kind": "grille",
+      "index": 18,
+      "near_faces": 536,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 19,
+      "near_faces": 586,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 20,
+      "near_faces": 602,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 21,
+      "near_faces": 609,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 22,
+      "near_faces": 569,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 23,
+      "near_faces": 1024,
+      "changed_near_faces": 63
+    },
+    {
+      "kind": "grille",
+      "index": 24,
+      "near_faces": 933,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 25,
+      "near_faces": 547,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 26,
+      "near_faces": 587,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 27,
+      "near_faces": 513,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 28,
+      "near_faces": 610,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 29,
+      "near_faces": 705,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 30,
+      "near_faces": 583,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 31,
+      "near_faces": 901,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 32,
+      "near_faces": 540,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 33,
+      "near_faces": 720,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 34,
+      "near_faces": 560,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 35,
+      "near_faces": 619,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 36,
+      "near_faces": 558,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 37,
+      "near_faces": 621,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 38,
+      "near_faces": 936,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 39,
+      "near_faces": 631,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 40,
+      "near_faces": 669,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 41,
+      "near_faces": 558,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 42,
+      "near_faces": 683,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 43,
+      "near_faces": 657,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 44,
+      "near_faces": 491,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 45,
+      "near_faces": 651,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 46,
+      "near_faces": 1089,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 47,
+      "near_faces": 1027,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 48,
+      "near_faces": 650,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 49,
+      "near_faces": 570,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 50,
+      "near_faces": 702,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 51,
+      "near_faces": 662,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 52,
+      "near_faces": 525,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 53,
+      "near_faces": 709,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 54,
+      "near_faces": 953,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 55,
+      "near_faces": 1156,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 56,
+      "near_faces": 1210,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 57,
+      "near_faces": 1196,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 58,
+      "near_faces": 1084,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 59,
+      "near_faces": 565,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 60,
+      "near_faces": 703,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 61,
+      "near_faces": 521,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 62,
+      "near_faces": 532,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 63,
+      "near_faces": 605,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 64,
+      "near_faces": 890,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 65,
+      "near_faces": 1280,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 66,
+      "near_faces": 1262,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 67,
+      "near_faces": 1141,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 68,
+      "near_faces": 595,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 69,
+      "near_faces": 653,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 70,
+      "near_faces": 573,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 71,
+      "near_faces": 664,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 72,
+      "near_faces": 638,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 73,
+      "near_faces": 630,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 74,
+      "near_faces": 978,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 75,
+      "near_faces": 1098,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 76,
+      "near_faces": 606,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 77,
+      "near_faces": 557,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 78,
+      "near_faces": 654,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 79,
+      "near_faces": 508,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "grille",
+      "index": 80,
+      "near_faces": 511,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "vent",
+      "index": 0,
+      "near_faces": 54,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "vent",
+      "index": 1,
+      "near_faces": 37,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "vent",
+      "index": 2,
+      "near_faces": 54,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "vent",
+      "index": 3,
+      "near_faces": 59,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "vent",
+      "index": 4,
+      "near_faces": 48,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "vent",
+      "index": 5,
+      "near_faces": 41,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "vent",
+      "index": 6,
+      "near_faces": 44,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "vent",
+      "index": 7,
+      "near_faces": 38,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "vent",
+      "index": 8,
+      "near_faces": 47,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "vent",
+      "index": 9,
+      "near_faces": 40,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "vent",
+      "index": 10,
+      "near_faces": 274,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "vent",
+      "index": 11,
+      "near_faces": 433,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "vent",
+      "index": 12,
+      "near_faces": 521,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "vent",
+      "index": 13,
+      "near_faces": 221,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "vent",
+      "index": 14,
+      "near_faces": 286,
+      "changed_near_faces": 0
+    },
+    {
+      "kind": "vent",
+      "index": 15,
+      "near_faces": 747,
+      "changed_near_faces": 0
+    }
+  ],
+  "passed_sampled_grille": true,
+  "passed_vents_no_new_blockage": true,
+  "limits": [
+    "Hole near-face bounding boxes conservatively include remote tail/art; exact changed face counts are not automatically bore changes. Actual ray and side-tube checks govern declared passage scope.",
+    "Finite192points/hole and119points/vent do not prove full manufactured aperture area.",
+    "Two upper vents preserve a roof and use the existing0.6mm side-air path; no all-vent5mm axial-clearance claim.",
+    "No acoustics,thermal flow,noise,seal or physical performance approval; H6 inherited limits remain."
+  ],
+  "all_sources_stable": true,
+  "created_utc": "2026-12-06T11:21:25.475013+00:00"
+}

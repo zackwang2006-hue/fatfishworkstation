@@ -1,0 +1,317 @@
+{
+  "status": "DOCUMENTATION_COMPLETE_WITH_BLOCKED_ASSEMBLY_INTERFACES",
+  "CAD_changed": false,
+  "PCB_changed": false,
+  "appearance_changed": false,
+  "source_bindings": [
+    {
+      "path": "mechanical/H11-panel-fixtures/current-index.json",
+      "sha256": "eb7f710b193e890a4996d44be858f6770716a8cbdc9adf30a0e0f098583e7472",
+      "bytes": 77825
+    },
+    {
+      "path": "verification/h12/fixtures/saved-interface-audit.json",
+      "sha256": "75d2f14210c49e34693994742b416adff575ae6f9622c0dc4dce6fd8d00b9220",
+      "bytes": 107530
+    },
+    {
+      "path": "requirements/h11-manufacturing-fixtures.json",
+      "sha256": "0b39318f736484037fe6c8d41ed99bf2a7a13284a516748d9ef6561c6c00850e",
+      "bytes": 4379
+    }
+  ],
+  "cases": [
+    {
+      "case_id": "Audio-75x75/A-up",
+      "file": {
+        "path": "mechanical/H12-fixture-assembly/cases/Audio-75x75__A-up.json",
+        "sha256": "d03815660114807a64ab7c7692e7837b54f8d2fffdeeecdbf892de2212ac0cb6",
+        "bytes": 15858
+      }
+    },
+    {
+      "case_id": "Audio-75x75/B-up",
+      "file": {
+        "path": "mechanical/H12-fixture-assembly/cases/Audio-75x75__B-up.json",
+        "sha256": "7bb0c6c3845360705031aba37688119cef3c6e3a17183d68d74a0178f5a134f9",
+        "bytes": 15895
+      }
+    },
+    {
+      "case_id": "Main-90x85/A-up",
+      "file": {
+        "path": "mechanical/H12-fixture-assembly/cases/Main-90x85__A-up.json",
+        "sha256": "aa41100fa1dd5b78d36b2422bc4eb56751d93581ce23c376e8a4207970a68f99",
+        "bytes": 15822
+      }
+    },
+    {
+      "case_id": "Main-90x85/B-up",
+      "file": {
+        "path": "mechanical/H12-fixture-assembly/cases/Main-90x85__B-up.json",
+        "sha256": "3bba1ea9f8b49e6f44dd50ecbf176e54e1f1aefd13ad734694afcc831bffccf4",
+        "bytes": 15912
+      }
+    },
+    {
+      "case_id": "MicPair-90x75/A-up",
+      "file": {
+        "path": "mechanical/H12-fixture-assembly/cases/MicPair-90x75__A-up.json",
+        "sha256": "b8d4e3f0f8f2061a1a398db926d9eda31786fe23428163087d443ca35d01e6b1",
+        "bytes": 15419
+      }
+    },
+    {
+      "case_id": "MicPair-90x75/B-up",
+      "file": {
+        "path": "mechanical/H12-fixture-assembly/cases/MicPair-90x75__B-up.json",
+        "sha256": "5668f164845e41d62696b0b8f3d81ae09b2c73879a8819467a9601d13f0fc1d9",
+        "bytes": 15471
+      }
+    }
+  ],
+  "blank_forms": [
+    {
+      "case_id": "Audio-75x75/A-up",
+      "file": {
+        "path": "mechanical/H12-fixture-assembly/blank-forms/Audio-75x75__A-up.json",
+        "sha256": "249c1b54bbb5617fbcaafece24428bf53d31ada8f3851e55c99cc14eee5c2862",
+        "bytes": 22800
+      }
+    },
+    {
+      "case_id": "Audio-75x75/B-up",
+      "file": {
+        "path": "mechanical/H12-fixture-assembly/blank-forms/Audio-75x75__B-up.json",
+        "sha256": "becb4a39353da1fea4f59ddd6637cd2b256744a250bb1d5aff46a5c330f48675",
+        "bytes": 22800
+      }
+    },
+    {
+      "case_id": "Main-90x85/A-up",
+      "file": {
+        "path": "mechanical/H12-fixture-assembly/blank-forms/Main-90x85__A-up.json",
+        "sha256": "515ee1cf09d3f720ec39a1c9ff10d36155cbc413467f7998b00a247a45feaeb8",
+        "bytes": 22733
+      }
+    },
+    {
+      "case_id": "Main-90x85/B-up",
+      "file": {
+        "path": "mechanical/H12-fixture-assembly/blank-forms/Main-90x85__B-up.json",
+        "sha256": "45726bb5c887f175c11d5df5ee9e3587107c8413f2430e92afcbf6501bde9b1a",
+        "bytes": 22785
+      }
+    },
+    {
+      "case_id": "MicPair-90x75/A-up",
+      "file": {
+        "path": "mechanical/H12-fixture-assembly/blank-forms/MicPair-90x75__A-up.json",
+        "sha256": "90c04d06a7e8fb175359bea507d4b048d65b2a450213f133154f8406867ac039",
+        "bytes": 21464
+      }
+    },
+    {
+      "case_id": "MicPair-90x75/B-up",
+      "file": {
+        "path": "mechanical/H12-fixture-assembly/blank-forms/MicPair-90x75__B-up.json",
+        "sha256": "561cadd28361ea7c49af0703361810aa4dd575ead787de5edb21b6f5c5d5400e",
+        "bytes": 21479
+      }
+    }
+  ],
+  "gates": [
+    {
+      "id": "H12-IF-01",
+      "status": "BLOCKED",
+      "issue": "Upper-comb intended3.4mm holes partly re-filled by later root fusion; present reference fastener intersects actual saved material.",
+      "H13_action": [
+        "Perform final clearance-hole cut after every comb union, maintaining current hole axes and contact geometry.",
+        "Select actual head/washer/driver access and clearance tolerances using purchased fastener drawing; bind selected source.",
+        "Re-export and check full fastener insertion/removal envelope and every hole cross-section through plate thickness."
+      ],
+      "acceptance": [
+        "No unintended fastener-shank/clearance-hole material intersection over complete assembly path.",
+        "All saved STEP/STL remain valid single bodies; no loss of loaded contact patches; no new tool/component overlap."
+      ],
+      "numeric_limits_not_yet_approved": null
+    },
+    {
+      "id": "H12-IF-02",
+      "status": "BLOCKED",
+      "issue": "Locator seats were partly re-filled by frame-support union; reference pins intersect seats. No axial retention is defined even after clearing intended bore.",
+      "H13_action": [
+        "Re-cut full intended seat after all lower-nest support unions and examine section over depth.",
+        "Select a shouldered/captured round locator and relieved second locator with actual axial stop/retainer; do not depend on the current clearance cylinder for press fit.",
+        "Determine seat and effective engagement using chosen material, loads and supplier drawing. Current intended3mm depth/current0.5mm engagement are observations, not qualified engagement targets."
+      ],
+      "acceptance": [
+        "Seated pin geometry and insertion/removal paths free of unintended interference.",
+        "Axial retention present and measurable, with defined pull-out/load/cycle acceptance; orientation and relieved-axis function checked.",
+        "Panel tooling holes, pin axes and matched contact geometry remain compatible without overconstraint."
+      ],
+      "numeric_limits_not_yet_approved": null
+    },
+    {
+      "id": "H12-IF-03",
+      "status": "BLOCKED",
+      "issue": "Lower2.5mm pilots and Ø3 solid reference rods do not define a threaded joint or selected fastener.",
+      "H13_action": [
+        "Choose direct-machined thread or a specific retained insert after fixture material is selected; bind its official hole/installation drawing.",
+        "Specify thread/pitch/tolerance, effective engagement after shim extremes, real shaft/head/washer and locking method; confirm screw cannot bottom out.",
+        "Validate specified preload/torque and strip/pull-out margin on an appropriate material coupon; no value inferred from reference cylinder."
+      ],
+      "acceptance": [
+        "Actual approved threaded/insert mating dimensions and engagement recorded.",
+        "Driver access and assembly sequence verified; no self-tapping or friction-only assumption.",
+        "Preload/strain and repeatability limits established and measured before depaneling."
+      ],
+      "numeric_limits_not_yet_approved": null
+    }
+  ],
+  "assembly_steps": [
+    {
+      "id": "S00",
+      "action": "STOP at present hardware gates: upper-hole re-fill, locator-seat re-fill/retention and unapproved thread/fastener. The following is a conditional assembly procedure, not authorization to clamp or cut.",
+      "requires": [
+        "H12-IF-01",
+        "H12-IF-02",
+        "H12-IF-03"
+      ]
+    },
+    {
+      "id": "S01",
+      "action": "Identify panel and A-up/B-up nest; disconnect power and all USB/FFC/PH/SH mates. Mic hand-wires absent. FFC latch closed. Record real machine/tool, cleanliness, material and PCB thickness/warp."
+    },
+    {
+      "id": "S02",
+      "action": "After local H13 interface fixes/approval, mount lower nest using the actual four5.5mm base bores; verify table pattern, hardware and spindle envelope. Present bores do not identify a machine bolt or T-slot interface."
+    },
+    {
+      "id": "S03",
+      "action": "Install retained round/relieved locators only after their chosen stop, seat and engagement have been validated. Third panel hole is a visual orientation check; no third anti-error pin exists."
+    },
+    {
+      "id": "S04",
+      "action": "Remove upper comb; lower panel vertically from+Z into supported bare-board patches. Never seat on MLCC/MIC/connector. Inspect both unit and frame contact locations."
+    },
+    {
+      "id": "S05",
+      "action": "Measure local thickness/coplanarity. Start with0.5+(actual thickness−nominal thickness) shim arithmetic only. Choose corrected common hard-stop height and independently confirm all contacts. No torque-based flattening or hidden spring assumption."
+    },
+    {
+      "id": "S06",
+      "action": "Install comb/shims and approved real fasteners. Apply only a measured/approved preload procedure; record force distribution and board strain. All frame and unit patches must remain held before any bridge is cut."
+    },
+    {
+      "id": "S07",
+      "action": "Confirm no-contact Mic shield and approved dust controls; existing hood is not sealed. Verify actual cutter/transition/shaft/extractor/collet and tool offsets, then perform guarded dry clearance review. No G-code or feeds are supplied."
+    },
+    {
+      "id": "S08",
+      "action": "Only after all process gates close, execute the listed alternating-side bridge sequence. Keep shared comb and frame clamped throughout; a released unit remains under its own matched patches."
+    },
+    {
+      "id": "S09",
+      "action": "Stop/retract spindle and finish approved dust removal before touching fasteners. Do not open the shared comb between cuts or let released pieces fall or hand-snap remaining bridges."
+    },
+    {
+      "id": "S10",
+      "action": "Remove two approved comb fasteners; lift comb+Z, capture each unit, lift units+Z one at a time, then lift the remaining frame. H11 proves25mm vertical geometry only, not real hands/tools/machine service access."
+    },
+    {
+      "id": "S11",
+      "action": "For B-up review, fully unload then physically turn the intact panel about Y and use the separate B-up nest. Never flip a clamped fixture or use this transform as a CPL machine mirror. B-up is not a qualified reflow or milling process."
+    }
+  ],
+  "measurement_policy": "Every actual_measurement/review_result/approval field is null until real evidence exists.",
+  "original_34_ids_unchanged": [
+    "H0-TOOL-01",
+    "H0-SRC-01",
+    "H0-PART-01",
+    "H0-MECH-01",
+    "H0-IF-01",
+    "H1-SCH-01",
+    "H1-PIN-01",
+    "H1-PWR-01",
+    "H1-AUD-01",
+    "H1-ERC-01",
+    "H2-LAY-01",
+    "H2-DRC-01",
+    "H2-MECH-01",
+    "H3-ENG-01",
+    "H3-LIC-01",
+    "H3-MESH-01",
+    "H3-VIS-01",
+    "HW-DES-01",
+    "HW-DES-02",
+    "HW-DES-03",
+    "HW-DES-04",
+    "HW-DES-05",
+    "HW-DES-06",
+    "H4-PKG-01",
+    "H4-JLC-01",
+    "F1-FW-01",
+    "F1-NET-01",
+    "HW-PWR-01",
+    "HW-THM-01",
+    "HW-AUD-01",
+    "HW-WAKE-01",
+    "HW-LAT-01",
+    "HW-MECH-01",
+    "HW-SYS-01"
+  ],
+  "original_8_manual_ids_unchanged": [
+    "MAN-AI-03",
+    "MAN-AI-06",
+    "MAN-AI-07",
+    "MAN-AI-09",
+    "MAN-OPS-01",
+    "MAN-OPS-02",
+    "MAN-OPS-05",
+    "MAN-VIS-04"
+  ],
+  "warnings_retained": {
+    "MainPower": [
+      {
+        "type": "warn",
+        "rule": "ATTRMATCHCODE",
+        "primitives": [
+          {
+            "primitiveId": "08ab8a225fccfcfc",
+            "sheet": "73a86dbe8b4f1e6a",
+            "name": "J1($1I49)"
+          }
+        ]
+      }
+    ],
+    "AudioFrontEnd": [],
+    "MicLeft_inherited": [
+      {
+        "type": "warn",
+        "rule": "ATTRMATCHCODE",
+        "primitives": [
+          {
+            "primitiveId": "3952f0c77e71dda8",
+            "sheet": "d3f9292078e8b449",
+            "name": "MIC101($1I1)"
+          }
+        ]
+      }
+    ],
+    "MicRight_inherited": [
+      {
+        "type": "warn",
+        "rule": "ATTRMATCHCODE",
+        "primitives": [
+          {
+            "primitiveId": "c4290d300ffb523b",
+            "sheet": "290698c2beb1cc57",
+            "name": "MIC102($1I1)"
+          }
+        ]
+      }
+    ]
+  },
+  "next_batch": "H13: only local final-hole operations and a selected retained locator/thread/insert system, then affected saved-geometry and hardware-path checks. Current CAD remains frozen; no machining or clamping authorization."
+}

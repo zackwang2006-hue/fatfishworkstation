@@ -1,0 +1,222 @@
+{
+  "status": "C22_GEOMETRY_COUPON_NOT_PRINT_OR_THERMAL_RELEASE",
+  "source_path_base": "project-relative",
+  "source": {
+    "path": "mechanical/H6T-tail/output/H6T_P04_tail_enlarged_R4.stl",
+    "sha256": "f4593dfa64da7642cf94018b377c9024fcd2ecc273470383999d1e817eea25f7",
+    "bytes": 45827537
+  },
+  "id": "C22",
+  "files": [
+    {
+      "path": "mechanical/H11-thermal-coupon/output/C22_formal_P04_thermal_channel.stl",
+      "sha256": "01ffa782af4d3caf1f8a88e64f24a8bc1acd75a4e88db4d960dcd3a215ba7c13",
+      "bytes": 1004452
+    },
+    {
+      "path": "mechanical/H11-thermal-coupon/output/C22_formal_P04_thermal_channel.step",
+      "sha256": "eb8f0284287127f0650cc444ef13a5e528c13b5615e4bbd5d90cbb322e7ace28",
+      "bytes": 10215536
+    }
+  ],
+  "world_to_coupon_matrix": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      -3.5
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      -8.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      -148.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "source_ROI_world_mm": [
+    [
+      3.5,
+      8.0,
+      149.5
+    ],
+    [
+      10.5,
+      26.0,
+      157.0
+    ]
+  ],
+  "representative_ROI_coupon_mm": [
+    [
+      0.0,
+      0.0,
+      1.5
+    ],
+    [
+      7.0,
+      18.0,
+      9.0
+    ]
+  ],
+  "source_region_volume_mm3": 182.42911005244173,
+  "representative_material_removed_mm3": 0.0,
+  "representative_material_added_mm3": 0.0,
+  "coupon_volume_mm3": 589.6486195787566,
+  "coupon_bounds_mm": [
+    [
+      -8.0,
+      0.0,
+      0.0
+    ],
+    [
+      7.0,
+      18.0,
+      9.0
+    ]
+  ],
+  "STL_single_closed_body": true,
+  "STL_faces": 4214,
+  "STEP_readback": {
+    "valid": true,
+    "solids": 1,
+    "faces": 4214,
+    "volume_mm3": 589.6486195808318,
+    "bounds_mm": [
+      [
+        -8.000000000004896,
+        -2.575717417130363e-12,
+        -3.197442310920451e-14
+      ],
+      [
+        7.000000000002294,
+        18.000000000001457,
+        9.000000000000886
+      ]
+    ],
+    "volume_difference_to_STL_mm3": 2.075239535770379e-09
+  },
+  "model_precision": {
+    "representation": "Piecewise-planar BREP sewn from actual source-derived STL triangles. Not recovered analytic/NURBS surfaces.",
+    "source_tessellation_accuracy_mm": null,
+    "source_tessellation_accuracy_status": "Unknown; cannot infer physical accuracy from tight sewing tolerance.",
+    "sewing_tolerance_mm": 1e-07,
+    "generated_triangle_faces": 4214,
+    "remeshing_smoothing_or_surface_fit_applied": false
+  },
+  "nonrepresentative_fixture": {
+    "coupon_bounds_mm": [
+      [
+        -8,
+        0,
+        0
+      ],
+      [
+        0,
+        18,
+        3
+      ]
+    ],
+    "grip_hole": {
+      "center_XY_mm": [
+        -4,
+        12
+      ],
+      "diameter_mm": 3,
+      "axis": [
+        0,
+        0,
+        1
+      ]
+    },
+    "ID_marks": "2x2 blind dots \u00d81.2/depth0.8 atX\u22126/\u22123,Y3/6; mark meansC22.",
+    "restraint_limit": "Hold only fixture. It changes global part restraint and heat transfer; do not extrapolate to full cover thermal or structural ratings."
+  },
+  "crop_boundary_warning": "Planar caps on ROI cuts are newly exposed cut faces, not original external P04 surfaces. Material inside ROI equals formal P04; whole-part thermal surroundings are not reproduced.",
+  "features": [
+    {
+      "id": "C22-V12",
+      "type": "upper_vent",
+      "world_center_XZ_mm": [
+        7,
+        151.8
+      ],
+      "nominal_opening_width_height_mm": [
+        5,
+        1.5
+      ]
+    },
+    {
+      "id": "C22-V15",
+      "type": "upper_vent",
+      "world_center_XZ_mm": [
+        7,
+        154.5
+      ],
+      "nominal_opening_width_height_mm": [
+        5,
+        1.5
+      ]
+    },
+    {
+      "id": "C22-E01",
+      "type": "retained_formal_thin_terminal",
+      "world_point_mm": [
+        7.8157868944172515,
+        15.345382358231952,
+        155.25
+      ],
+      "coupon_point_mm": [
+        4.3157868944172515,
+        7.3453823582319515,
+        7.25
+      ],
+      "probe_direction": [
+        0,
+        0,
+        1
+      ],
+      "source_and_coupon_directional_chord_mm": 0.008574449759033875,
+      "warning": "Directional chord, not global minimum wall or accepted SLA limit."
+    }
+  ],
+  "continuous_air_routes": [
+    {
+      "vent_index": 12,
+      "source": {
+        "path": "mechanical/H6-body/skin/construction/thermal-side-channel-review/vent12_continuous_0p5mm_air_tube.stl",
+        "sha256": "65ff3e877f1d7e27ba307331412ff9e5565ddc31bdaa9be5dda48615f6bdce59",
+        "bytes": 545984
+      },
+      "tube_diameter_mm": 0.5,
+      "intersection_mm3": 0.0
+    },
+    {
+      "vent_index": 15,
+      "source": {
+        "path": "mechanical/H6-body/skin/construction/thermal-side-channel-review/vent15_continuous_0p5mm_air_tube.stl",
+        "sha256": "e715a6120218de7073477814ebae26a486d526b361c33d0d753b4a77ba47498b",
+        "bytes": 570584
+      },
+      "tube_diameter_mm": 0.5,
+      "intersection_mm3": 0.0
+    }
+  ],
+  "formal_source_modified": false,
+  "H10_trim_candidate_used": false,
+  "limits": [
+    "Actual slicing/material/support-removal not done.",
+    "Original thin tip intentionally retained for empirical process testing.",
+    "No sealed speaker cup occurs in this ROI; never use this coupon as permission to drill the real sound chamber."
+  ]
+}

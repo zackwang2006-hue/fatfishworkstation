@@ -1,0 +1,532 @@
+{
+  "scope": "Actual triangle set equality plus coplanar polygon coverage for protected regions, avoiding known unstable global 3D coincident subtraction. Actual magnet backing section is measured separately.",
+  "sources": [
+    {
+      "path": "mechanical/H6-body/hair-joints/output/H6_face_core_with_rear_hair_lock.stl",
+      "sha256": "28b69365e49a93be0279ed18bea054d0e34a57289453ef96f0c2b22e22c19970"
+    },
+    {
+      "path": "mechanical/H6-body/head-service/revision2/H6_head_core_hidden_service.stl",
+      "sha256": "f91ec86062be9b2294d7f27806aee70ada5869bb0e645364647470f8c8e2affc"
+    },
+    {
+      "path": "mechanical/H6-body/hair-joints/output/H6_rear_hair_keyed_M2.stl",
+      "sha256": "e8a6b0eab4bf5102ef0865e531332e148ed67b76672ed0292267d40196f3eb01"
+    },
+    {
+      "path": "mechanical/H6-body/head-service/revision2/H6_rear_hair_hidden_service_complete.stl",
+      "sha256": "bc05db57b5e1f2de7f4e05b4e7f7fa798feb476819fab5ac9a39a2b078f2087c"
+    }
+  ],
+  "surface_checks": [
+    {
+      "id": "neck",
+      "bounds_mm": [
+        [
+          -12,
+          -25,
+          219
+        ],
+        [
+          12,
+          18,
+          233
+        ]
+      ],
+      "old_to_new": {
+        "intersecting_triangles": 68344,
+        "exact_triangle_matches_rounded1e_8mm": 68344,
+        "remaining_faces_planar_checked": [],
+        "uncovered_area_mm2": 0
+      },
+      "new_to_old": {
+        "intersecting_triangles": 68344,
+        "exact_triangle_matches_rounded1e_8mm": 68344,
+        "remaining_faces_planar_checked": [],
+        "uncovered_area_mm2": 0
+      },
+      "passed_surface_area_tolerance_1e_7_mm2": true
+    },
+    {
+      "id": "core_rear_joint",
+      "bounds_mm": [
+        [
+          -18,
+          20,
+          246
+        ],
+        [
+          18,
+          80,
+          261
+        ]
+      ],
+      "old_to_new": {
+        "intersecting_triangles": 3290,
+        "exact_triangle_matches_rounded1e_8mm": 3290,
+        "remaining_faces_planar_checked": [],
+        "uncovered_area_mm2": 0
+      },
+      "new_to_old": {
+        "intersecting_triangles": 3290,
+        "exact_triangle_matches_rounded1e_8mm": 3290,
+        "remaining_faces_planar_checked": [],
+        "uncovered_area_mm2": 0
+      },
+      "passed_surface_area_tolerance_1e_7_mm2": true
+    },
+    {
+      "id": "lower_face",
+      "bounds_mm": [
+        [
+          -70,
+          -80,
+          219
+        ],
+        [
+          70,
+          20,
+          246.95
+        ]
+      ],
+      "old_to_new": {
+        "intersecting_triangles": 92395,
+        "exact_triangle_matches_rounded1e_8mm": 92395,
+        "remaining_faces_planar_checked": [],
+        "uncovered_area_mm2": 0
+      },
+      "new_to_old": {
+        "intersecting_triangles": 92395,
+        "exact_triangle_matches_rounded1e_8mm": 92395,
+        "remaining_faces_planar_checked": [],
+        "uncovered_area_mm2": 0
+      },
+      "passed_surface_area_tolerance_1e_7_mm2": true
+    },
+    {
+      "id": "front_face",
+      "bounds_mm": [
+        [
+          -70,
+          -80,
+          219
+        ],
+        [
+          70,
+          -9.05,
+          280
+        ]
+      ],
+      "old_to_new": {
+        "intersecting_triangles": 6883,
+        "exact_triangle_matches_rounded1e_8mm": 6872,
+        "remaining_faces_planar_checked": [
+          {
+            "triangle": 26007,
+            "clipped_area_mm2": 0.03958201147599801,
+            "uncovered_area_mm2": 0.0,
+            "candidate_triangles": 1
+          },
+          {
+            "triangle": 26008,
+            "clipped_area_mm2": 0.3803943006920136,
+            "uncovered_area_mm2": 3.3423689660469365e-15,
+            "candidate_triangles": 3
+          },
+          {
+            "triangle": 26010,
+            "clipped_area_mm2": 0.05462268374853889,
+            "uncovered_area_mm2": 0.0,
+            "candidate_triangles": 3
+          },
+          {
+            "triangle": 26011,
+            "clipped_area_mm2": 0.0076670086261969245,
+            "uncovered_area_mm2": 5.675795487314432e-16,
+            "candidate_triangles": 10
+          },
+          {
+            "triangle": 75923,
+            "clipped_area_mm2": 0.08095340623635212,
+            "uncovered_area_mm2": 0.0,
+            "candidate_triangles": 4
+          },
+          {
+            "triangle": 75924,
+            "clipped_area_mm2": 0.00897567883219291,
+            "uncovered_area_mm2": 2.464327551151604e-16,
+            "candidate_triangles": 2
+          },
+          {
+            "triangle": 75925,
+            "clipped_area_mm2": 0.31671337665616933,
+            "uncovered_area_mm2": 2.289365437154159e-16,
+            "candidate_triangles": 9
+          },
+          {
+            "triangle": 75928,
+            "clipped_area_mm2": 0.4684168140286822,
+            "uncovered_area_mm2": 1.1172756994774837e-15,
+            "candidate_triangles": 9
+          },
+          {
+            "triangle": 75929,
+            "clipped_area_mm2": 0.040710219107865445,
+            "uncovered_area_mm2": 4.582651418382942e-16,
+            "candidate_triangles": 1
+          },
+          {
+            "triangle": 76501,
+            "clipped_area_mm2": 0.0549166553588672,
+            "uncovered_area_mm2": 5.939251231876455e-17,
+            "candidate_triangles": 2
+          },
+          {
+            "triangle": 76502,
+            "clipped_area_mm2": 0.007994133974501641,
+            "uncovered_area_mm2": 1.7586546250001414e-15,
+            "candidate_triangles": 1
+          }
+        ],
+        "uncovered_area_mm2": 7.77890579224364e-15
+      },
+      "new_to_old": {
+        "intersecting_triangles": 6917,
+        "exact_triangle_matches_rounded1e_8mm": 6872,
+        "remaining_faces_planar_checked": [
+          {
+            "triangle": 27107,
+            "clipped_area_mm2": 0.039582011475998005,
+            "uncovered_area_mm2": 0.0,
+            "candidate_triangles": 1
+          },
+          {
+            "triangle": 27108,
+            "clipped_area_mm2": 0.0002983655592334371,
+            "uncovered_area_mm2": 0.0,
+            "candidate_triangles": 1
+          },
+          {
+            "triangle": 27109,
+            "clipped_area_mm2": 0.0006410485289883553,
+            "uncovered_area_mm2": 2.635677632750473e-15,
+            "candidate_triangles": 1
+          },
+          {
+            "triangle": 27110,
+            "clipped_area_mm2": 0.37945488660379173,
+            "uncovered_area_mm2": 0.0,
+            "candidate_triangles": 1
+          },
+          {
+            "triangle": 27111,
+            "clipped_area_mm2": 0.0004926594055072626,
+            "uncovered_area_mm2": 6.74043853869012e-16,
+            "candidate_triangles": 1
+          },
+          {
+            "triangle": 27112,
+            "clipped_area_mm2": 0.00032538532021603086,
+            "uncovered_area_mm2": 0.0,
+            "candidate_triangles": 1
+          },
+          {
+            "triangle": 27113,
+            "clipped_area_mm2": 2.2450792425016718e-05,
+            "uncovered_area_mm2": 0.0,
+            "candidate_triangles": 1
+          },
+          {
+            "triangle": 27114,
+            "clipped_area_mm2": 0.00017455493892973978,
+            "uncovered_area_mm2": 0.0,
+            "candidate_triangles": 1
+          },
+          {
+            "triangle": 27115,
+            "clipped_area_mm2": 0.0003488609100293118,
+            "uncovered_area_mm2": 0.0,
+            "candidate_triangles": 1
+          },
+          {
+            "triangle": 27119,
+            "clipped_area_mm2": 0.0007567451978749227,
+            "uncovered_area_mm2": 0.0,
+            "candidate_triangles": 1
+          },
+          {
+            "triangle": 27120,
+            "clipped_area_mm2": 0.0023768586656436968,
+            "uncovered_area_mm2": 0.0,
+            "candidate_triangles": 1
+          },
+          {
+            "triangle": 27121,
+            "clipped_area_mm2": 0.0014865568243670143,
+            "uncovered_area_mm2": 0.0,
+            "candidate_triangles": 1
+          },
+          {
+            "triangle": 27122,
+            "clipped_area_mm2": 0.0010038615028442714,
+            "uncovered_area_mm2": 0.0,
+            "candidate_triangles": 1
+          },
+          {
+            "triangle": 27123,
+            "clipped_area_mm2": 0.0006790750683596638,
+            "uncovered_area_mm2": 5.160067382609245e-17,
+            "candidate_triangles": 1
+          },
+          {
+            "triangle": 27124,
+            "clipped_area_mm2": 0.051838031425748214,
+            "uncovered_area_mm2": 0.0,
+            "candidate_triangles": 1
+          },
+          {
+            "triangle": 27125,
+            "clipped_area_mm2": 7.78764883604273e-05,
+            "uncovered_area_mm2": 0.0,
+            "candidate_triangles": 1
+          },
+          {
+            "triangle": 27126,
+            "clipped_area_mm2": 0.0027067758344301905,
+            "uncovered_area_mm2": 0.0,
+            "candidate_triangles": 1
+          },
+          {
+            "triangle": 80459,
+            "clipped_area_mm2": 0.07965689211302056,
+            "uncovered_area_mm2": 0.0,
+            "candidate_triangles": 1
+          },
+          {
+            "triangle": 80466,
+            "clipped_area_mm2": 0.2520769082992558,
+            "uncovered_area_mm2": 1.1681926646034726e-15,
+            "candidate_triangles": 1
+          },
+          {
+            "triangle": 80467,
+            "clipped_area_mm2": 0.0003183833203313684,
+            "uncovered_area_mm2": 0.0,
+            "candidate_triangles": 1
+          },
+          {
+            "triangle": 80468,
+            "clipped_area_mm2": 0.014055275523997018,
+            "uncovered_area_mm2": 0.0,
+            "candidate_triangles": 1
+          },
+          {
+            "triangle": 80469,
+            "clipped_area_mm2": 0.010993901497390563,
+            "uncovered_area_mm2": 0.0,
+            "candidate_triangles": 1
+          },
+          {
+            "triangle": 80470,
+            "clipped_area_mm2": 0.031836800424081775,
+            "uncovered_area_mm2": 0.0,
+            "candidate_triangles": 1
+          },
+          {
+            "triangle": 80471,
+            "clipped_area_mm2": 0.00038088385795312385,
+            "uncovered_area_mm2": 0.0,
+            "candidate_triangles": 1
+          },
+          {
+            "triangle": 80472,
+            "clipped_area_mm2": 0.0006392973415938183,
+            "uncovered_area_mm2": 0.0,
+            "candidate_triangles": 1
+          },
+          {
+            "triangle": 80473,
+            "clipped_area_mm2": 0.000276332923784949,
+            "uncovered_area_mm2": 0.0,
+            "candidate_triangles": 1
+          },
+          {
+            "triangle": 80474,
+            "clipped_area_mm2": 0.008914341516939182,
+            "uncovered_area_mm2": 2.2072622261212285e-16,
+            "candidate_triangles": 1
+          },
+          {
+            "triangle": 80475,
+            "clipped_area_mm2": 0.0006582428618249967,
+            "uncovered_area_mm2": 3.0742636287816223e-16,
+            "candidate_triangles": 1
+          },
+          {
+            "triangle": 80476,
+            "clipped_area_mm2": 0.0006683161247530562,
+            "uncovered_area_mm2": 0.0,
+            "candidate_triangles": 1
+          },
+          {
+            "triangle": 80477,
+            "clipped_area_mm2": 0.005205744770433421,
+            "uncovered_area_mm2": 0.0,
+            "candidate_triangles": 1
+          },
+          {
+            "triangle": 80478,
+            "clipped_area_mm2": 0.0008998038341012485,
+            "uncovered_area_mm2": 0.0,
+            "candidate_triangles": 1
+          },
+          {
+            "triangle": 80479,
+            "clipped_area_mm2": 6.133731525378953e-05,
+            "uncovered_area_mm2": 0.0,
+            "candidate_triangles": 1
+          },
+          {
+            "triangle": 80486,
+            "clipped_area_mm2": 0.04071021910786545,
+            "uncovered_area_mm2": 0.0,
+            "candidate_triangles": 1
+          },
+          {
+            "triangle": 80487,
+            "clipped_area_mm2": 0.037663608565567046,
+            "uncovered_area_mm2": 1.7457985810670152e-15,
+            "candidate_triangles": 1
+          },
+          {
+            "triangle": 80488,
+            "clipped_area_mm2": 0.2941231335468643,
+            "uncovered_area_mm2": 0.0,
+            "candidate_triangles": 1
+          },
+          {
+            "triangle": 80489,
+            "clipped_area_mm2": 0.04626719227189725,
+            "uncovered_area_mm2": 0.0,
+            "candidate_triangles": 1
+          },
+          {
+            "triangle": 80506,
+            "clipped_area_mm2": 0.03270524129253418,
+            "uncovered_area_mm2": 0.0,
+            "candidate_triangles": 1
+          },
+          {
+            "triangle": 80507,
+            "clipped_area_mm2": 0.0017271101871569317,
+            "uncovered_area_mm2": 0.0,
+            "candidate_triangles": 1
+          },
+          {
+            "triangle": 80508,
+            "clipped_area_mm2": 0.016958023077105255,
+            "uncovered_area_mm2": 0.0,
+            "candidate_triangles": 1
+          },
+          {
+            "triangle": 80509,
+            "clipped_area_mm2": 0.011718512908673373,
+            "uncovered_area_mm2": 0.0,
+            "candidate_triangles": 1
+          },
+          {
+            "triangle": 80510,
+            "clipped_area_mm2": 0.010111738282939594,
+            "uncovered_area_mm2": 0.0,
+            "candidate_triangles": 1
+          },
+          {
+            "triangle": 80511,
+            "clipped_area_mm2": 0.017142253895944103,
+            "uncovered_area_mm2": 1.1216144171871264e-15,
+            "candidate_triangles": 1
+          },
+          {
+            "triangle": 81096,
+            "clipped_area_mm2": 0.007994133974501641,
+            "uncovered_area_mm2": 1.8271902603579397e-15,
+            "candidate_triangles": 1
+          },
+          {
+            "triangle": 81097,
+            "clipped_area_mm2": 0.051963078195496365,
+            "uncovered_area_mm2": 0.0,
+            "candidate_triangles": 1
+          },
+          {
+            "triangle": 81098,
+            "clipped_area_mm2": 0.0029535771633709506,
+            "uncovered_area_mm2": 0.0,
+            "candidate_triangles": 1
+          }
+        ],
+        "uncovered_area_mm2": 9.752270669151417e-15
+      },
+      "passed_surface_area_tolerance_1e_7_mm2": true
+    },
+    {
+      "id": "rear_joint",
+      "bounds_mm": [
+        [
+          -18,
+          20,
+          246
+        ],
+        [
+          18,
+          80,
+          261
+        ]
+      ],
+      "old_to_new": {
+        "intersecting_triangles": 10582,
+        "exact_triangle_matches_rounded1e_8mm": 10582,
+        "remaining_faces_planar_checked": [],
+        "uncovered_area_mm2": 0
+      },
+      "new_to_old": {
+        "intersecting_triangles": 10582,
+        "exact_triangle_matches_rounded1e_8mm": 10582,
+        "remaining_faces_planar_checked": [],
+        "uncovered_area_mm2": 0
+      },
+      "passed_surface_area_tolerance_1e_7_mm2": true
+    }
+  ],
+  "right_magnet_backing_sections": [
+    {
+      "magnet_or_pocket_radius_mm": 1.0,
+      "plane_Y_mm": 1.6005,
+      "prior_backing_area_mm2": 3.141452472285465,
+      "new_backing_area_mm2": 3.141452472285465,
+      "support_change_mm2": 0.0,
+      "full_disk_area_mm2": 3.1414524722854646
+    },
+    {
+      "magnet_or_pocket_radius_mm": 1.05,
+      "plane_Y_mm": 1.6005,
+      "prior_backing_area_mm2": 3.4634513506947306,
+      "new_backing_area_mm2": 3.4634513506947306,
+      "support_change_mm2": 0.0,
+      "full_disk_area_mm2": 3.4634513506947275
+    },
+    {
+      "magnet_or_pocket_radius_mm": 1.2,
+      "plane_Y_mm": 1.6005,
+      "prior_backing_area_mm2": 4.5236915600910725,
+      "new_backing_area_mm2": 4.5236915600910725,
+      "support_change_mm2": 0.0,
+      "full_disk_area_mm2": 4.523691560091069
+    }
+  ],
+  "limits": [
+    "Rounded1e-8mm triangle keys; unmatched clipped triangles require <=1e-6mm coplanarity and1e-7mm2 total missing-area tolerance.",
+    "The whole artistic Head surface is changed only within the bound high hair-root region; no global identity assertion.",
+    "Backing area is geometry only, not adhesive force, peel safety or resin/torque qualification."
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "status": "DESIGN_PROCESS_REQUIREMENT_NOT_FAB_APPROVAL",
+  "main": {
+    "layers": 6,
+    "nominal_thickness_mm": 1.6,
+    "stack": "JLC06161H-3313",
+    "physical_sequence_mm": [
+      0.035,
+      0.0994,
+      0.0152,
+      0.55,
+      0.0152,
+      0.1088,
+      0.0152,
+      0.55,
+      0.0152,
+      0.0994,
+      0.035
+    ],
+    "layer_roles": [
+      "L1 signal",
+      "L2 continuous GND",
+      "L3 signal",
+      "L4 signal",
+      "L5 continuous GND",
+      "L6 signal"
+    ],
+    "official_table_note": "Official table repeats .55mm with copper core yet lists copper separately; selected nominal build is1.6mm; do not manufacture from thickness arithmetic alone. Fabricator stack confirmation required.",
+    "reference": "L2/L5 actual GND fills; L3/L4 signals; RF copper excluded above local v33.2. Return integrity and thermal/EMI validation remain pending."
+  },
+  "audio": {
+    "layers": 6,
+    "nominal_thickness_mm": 1.6,
+    "stack": "JLC06161H-3313",
+    "physical_sequence_mm": [
+      0.035,
+      0.0994,
+      0.0152,
+      0.55,
+      0.0152,
+      0.1088,
+      0.0152,
+      0.55,
+      0.0152,
+      0.0994,
+      0.035
+    ],
+    "layer_roles": [
+      "L1 signal",
+      "L2 continuous GND",
+      "L3 signal",
+      "L4 signal",
+      "L5 continuous GND",
+      "L6 signal"
+    ],
+    "official_table_note": "Official table repeats .55mm with copper core yet lists copper separately; selected nominal build is1.6mm; do not manufacture from thickness arithmetic alone. Fabricator stack confirmation required."
+  },
+  "pofv": {
+    "required_for_boards": [
+      "MainPower",
+      "AudioFrontEnd"
+    ],
+    "process": "Non-conductive epoxy filled, planarized, electroplated copper capped; soldermask tenting alone is insufficient.",
+    "selection": "BothMain/Audio6layer require epoxyfilled and coppercapped via-in-pad, not mere tenting. Manufacturer confirmation and order options remain pending.",
+    "through_via_nominal_drill_mm": [
+      0.2,
+      0.2032
+    ],
+    "signal_land_diameter_mm": [
+      0.4064,
+      0.5,
+      0.508
+    ],
+    "power_through_via_nominal_drill_mm": [
+      0.3,
+      0.3048
+    ],
+    "power_land_diameter_mm": [
+      0.508,
+      0.6,
+      0.6096
+    ],
+    "exact_via_coordinates": "requirements/h1d-via-manufacturing-map.json derived from final actual native capture; compare actual CAM drill, not API truncation alone.",
+    "restrictions": [
+      "Do not place via into a narrowQFNpad without adequate annulus and foreign-pad clearance.",
+      "A same-net pad via on one surface must also avoid all foreign copper/pads on the opposite surface.",
+      "ComponentPTH andNPTH must NOT be resin plugged; provide explicit via drill map and fabrication confirmation.",
+      "Manufacturer final accepted aperture/drill/filled-via list and controlled-impedance quote remain pending."
+    ]
+  },
+  "sources": [
+    {
+      "path": "verification/h1d/sources/JLC-impedance-stackup.html",
+      "url": "https://cart.jlcpcb.com/client/template/placeOrder/impedance.html",
+      "sha256": "c9ad456a0a0d3e67156588bb13c58894dc2306d8ea5750114f93d96682f0275d"
+    },
+    {
+      "path": "verification/h1d/sources/JLC-via-filled-capped.html",
+      "url": "https://jlcpcb.com/blog/five-via-finishes",
+      "sha256": "f572f3762e8e1dacd05943f1a0e5f62d5784add7734e8c82922d2d37fbd66ecf"
+    }
+  ],
+  "mic": {
+    "layers": 2,
+    "nominal_thickness_mm": 1.0,
+    "thickness_tolerance_pct": 10,
+    "board_shape_mm": [
+      6,
+      8
+    ],
+    "copper_reference": "Top/Bottom actual grounded fills; no acoustic through-hole"
+  },
+  "design_rules": {
+    "common_copper_clearance_mm": 0.1016,
+    "minimum_trace_mm": 0.1016,
+    "revision_reason": "4mil generic signal clearance explicitly adopted for compact QFN routing, replacing original global6mil. NativeDRC0doesnotcertifyUSB/power6mil requirements.",
+    "USB": {
+      "width_mm": 0.127,
+      "nominal_edge_gap_mm": 0.1524,
+      "differential_target_ohm": 90,
+      "tolerance_pct": 10,
+      "status": "Independent field estimate only; final controlledimpedance stack/coupon and uncoupledbranch routing assessment pending"
+    },
+    "power": "Actual main-trunk widths .8/.6mm; short .25/.3/.45mm input escape necks and .3mm speaker/3V3 links explicitly profiled. LowcurrentVBUSsense/ESDreference6milbranches separate. No implicit2Athrough6mil claim."
+  },
+  "via_rule_distinction": "Signalvias.4064/.2032 have .1016ring allowed under JLC via-specific diameter-minus-hole rule; ordinary componentPTH retain separate ring rules. Minimum .2mm drill-to-foreign-copper and hole-to-hole need per-layer CAM audit; .0032mm nominal margin at4mil copperclearance is not fabrication approval.",
+  "CAM": "Native real4board CAM exported; draftonly, no supplierDFM approval. 1umzero-padflash sentinel whollyinsiderealNPTH remains documented exportquirk."
+}

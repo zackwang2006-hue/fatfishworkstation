@@ -1,0 +1,23 @@
+{
+  "status": "NONEMPTY_CLOSED_ADAPTER_USB_CSG_READBACK_PASS_NOT_FULL_SKIN_JOIN_RELEASE",
+  "failed_Blender_boolean": "I2 produced zero polygons; retained in output-I2 and failed inspection log.",
+  "engine": "manifold3d 3.5.5",
+  "tool_install_scope": "existing workspace .venv; background pip, no UI/system install",
+  "source_sha256": "0e30f95ff20e161aa8a3ec20ed6708ed70c6df29e609dc580d61467a3fdd6526",
+  "units": "mm",
+  "original_volume_mm3": 2017.5832272551154,
+  "removed_USB_intersection_mm3": 23.443497378160988,
+  "result_volume_mm3": 1994.577103099634,
+  "CSG_volume_balance_error_mm3": 0.43737322267975287,
+  "CSG_balance_tolerance_mm3": 2.0175832272551153,
+  "result_faces": 3104,
+  "result_watertight": true,
+  "result_connected_components": 1,
+  "USB_solid_remaining_intersection_mm3": 0.0,
+  "output_sha256": "d61e32da1ae2ae6908d7414117df2ada3576d43d492e7fb7931d57ae978364ea",
+  "limitations": [
+    "Closed adapter does not weld the open author skin.",
+    "Upper-waist anchor mismatch and decorative skin DFM remain pending.",
+    "USB plug outer envelope and current blocked native connector are not released."
+  ]
+}

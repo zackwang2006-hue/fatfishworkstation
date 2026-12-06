@@ -1,0 +1,83 @@
+{
+  "status": "NOMINAL_HARD_BODY_CLEARANCE_FOUND_WIRE_AND_ASSEMBLY_PENDING",
+  "original_collision_preserved": {
+    "source": "H3I-I1 CAD collision report",
+    "J2_female_conservative_local_uv": [
+      23.35,
+      0.527,
+      54.65,
+      12.527
+    ],
+    "J3_original_all_in_mate_wire_reservation_local_uv": [
+      12,
+      1,
+      24,
+      10
+    ],
+    "overlap_width_u_mm": 0.65,
+    "classification": "Intersection of conservative lead/access envelopes, not demonstrated interference of nominal rigid connector bodies"
+  },
+  "source": {
+    "path": "sources/pdf/jst-ph.pdf",
+    "sha256": "53d4704a03e4fc2bf756a24d6c0dfaa80e9ef3a41ed28621a4eeba632967e8b9",
+    "url": "https://www.lcsc.com/datasheet/C131337.pdf",
+    "author": "JST original PH catalog via LCSC mirror",
+    "pages": [
+      1,
+      2
+    ],
+    "image_evidence": "mechanical/H3I-enclosure/engineering/pdf-evidence/jst-ph-p2.png"
+  },
+  "nominal_catalog_dimensions_mm": {
+    "B2B_PH_K_S_header": [
+      5.9,
+      4.5,
+      6.0
+    ],
+    "PHR_2_housing": [
+      5.8,
+      4.5,
+      6.35
+    ],
+    "series_mated_height": 8.0,
+    "header_tail_from_board_front": 3.4,
+    "maximum_dimensions_guaranteed": false,
+    "note": "Catalog does not supply a complete outer-body dimensional tolerance stack; do not call these maximums"
+  },
+  "current_native_J3": {
+    "origin_uv": [
+      18,
+      5.5
+    ],
+    "rotation_deg": 0,
+    "side": "A",
+    "header_body_bbox_uv": [
+      15.05,
+      3.8,
+      20.95,
+      8.3
+    ],
+    "nominal_u_gap_to_J2_female_conservative_bbox_mm": 2.4
+  },
+  "separated_design_allocations": {
+    "fixed_mated_body_local_uvw_min": [
+      14.8,
+      3.5,
+      0
+    ],
+    "fixed_mated_body_local_uvw_max": [
+      21.2,
+      8.6,
+      8.5
+    ],
+    "status": "Nominal catalog geometry plus engineering margin, not a manufacturer maximum or fitted assembly",
+    "lead_exit": "Initially+w withinu<=22.5 before any bend, so it does not enterJ2 reservedvolume; exact wire diameter/bend stiffness/crimp SKU still pending",
+    "insertion_removal": "Requires vertical access before final board stack assembly; no complete service sequence proven"
+  },
+  "layout_fallback": {
+    "proposal_only": "Move J3 native origin fromu18 tou16 if cable/access cannot staywithin corridor",
+    "native_changed": false,
+    "requires": "Redo electrical routing/nativeplacement/structure/assembly verification before accepting relocation"
+  },
+  "no_native_PCB_modified": true
+}

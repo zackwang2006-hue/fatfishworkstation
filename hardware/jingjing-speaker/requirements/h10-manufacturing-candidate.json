@@ -1,0 +1,476 @@
+{
+  "revision": "H10-MFG-CANDIDATE-01",
+  "status": "REVIEWABLE_DERIVED_OUTPUTS_FACTORY_APPROVAL_PENDING",
+  "native_modified": false,
+  "old_CAM_modified": false,
+  "factory_contacted": false,
+  "ordered": false,
+  "entry_document": "requirements/h10-manufacturing-candidate.md",
+  "DNP_overlay": {
+    "path": "verification/h10/manufacturing/dnp-overlay/MainPower-H10-DNP-no-paste-candidate.zip",
+    "sha256": "cb110b6f6a45a8cd97dce915d1bf20ea84036be951a989f08e341d8a0234e187",
+    "bytes": 401957
+  },
+  "DNP_removed_pins": [
+    "R19.2",
+    "R19.1",
+    "C13.2",
+    "C13.1"
+  ],
+  "DNP_removed_area_mm2": 2.533245649349996,
+  "panel_outputs": [
+    {
+      "name": "Main-90x85",
+      "report": {
+        "path": "verification/h10/manufacturing/panels/Main-90x85/review/panel-validation.json",
+        "sha256": "48bacc0ef17331079ec131d7ce49d02c39e50dcd91773a9979e168d806a51b0b",
+        "bytes": 18136
+      },
+      "zip": {
+        "path": "verification/h10/manufacturing/panels/Main-90x85/Main-90x85-fabrication-candidate.zip",
+        "sha256": "cdef4c5dfba9ddc1c8f932b0b072a78cd2e5575384018836b75974d501b7152d",
+        "bytes": 361226
+      },
+      "all_checks_pass": true,
+      "failed_checks": []
+    },
+    {
+      "name": "Audio-75x75",
+      "report": {
+        "path": "verification/h10/manufacturing/panels/Audio-75x75/review/panel-validation.json",
+        "sha256": "9435aec7eac97d8536e21695b682eb063b46631bddd7185e6f8b93a3e428f5b8",
+        "bytes": 18046
+      },
+      "zip": {
+        "path": "verification/h10/manufacturing/panels/Audio-75x75/Audio-75x75-fabrication-candidate.zip",
+        "sha256": "3719c756e33fdf93b2d77d5e563b1bdfc5dcf0a70a9d6327532b5974edd3faa5",
+        "bytes": 242208
+      },
+      "all_checks_pass": true,
+      "failed_checks": []
+    },
+    {
+      "name": "MicPair-90x75",
+      "report": {
+        "path": "verification/h10/manufacturing/panels/MicPair-90x75/review/panel-validation.json",
+        "sha256": "0d71b83bfa7fb8b291fb9fd52f675d5c74c6040d6158e1e6454cad04638d2334",
+        "bytes": 15266
+      },
+      "zip": {
+        "path": "verification/h10/manufacturing/panels/MicPair-90x75/MicPair-90x75-fabrication-candidate.zip",
+        "sha256": "38e5094a1b21d1d378c78268d825de29c87f9b133f6b09de61da899bd712a474",
+        "bytes": 16061
+      },
+      "all_checks_pass": true,
+      "failed_checks": []
+    }
+  ],
+  "consistency_report": {
+    "path": "verification/h10/manufacturing/output-consistency-review.json",
+    "sha256": "b7f85fbae0556d10106c6012838520af7a97e0d30c481c8ace920d3d95127e21",
+    "bytes": 138788
+  },
+  "assembly_instance_contract": {
+    "registered": 164,
+    "default_assembled": 156,
+    "DNP": 2,
+    "copper_testpoints": 4,
+    "nonpurchased_wirepad_components": 2,
+    "default_actual_paste_windows": 525,
+    "native_pickup_centers_approved": false,
+    "machine_zero_angles_approved": false
+  },
+  "stack_inherited": {
+    "MainPower": [
+      {
+        "native_id": 1,
+        "thickness_mm": 0.035,
+        "material": null,
+        "er": null
+      },
+      {
+        "native_id": 361,
+        "thickness_mm": 0.0994,
+        "material": "3313 / JLC06161H-3313",
+        "er": null
+      },
+      {
+        "native_id": 15,
+        "thickness_mm": 0.0152,
+        "material": null,
+        "er": null
+      },
+      {
+        "native_id": 362,
+        "thickness_mm": 0.55,
+        "material": "FR4 core / JLC06161H-3313",
+        "er": null
+      },
+      {
+        "native_id": 16,
+        "thickness_mm": 0.0152,
+        "material": null,
+        "er": null
+      },
+      {
+        "native_id": 363,
+        "thickness_mm": 0.10879999999999998,
+        "material": "2116 / JLC06161H-3313",
+        "er": null
+      },
+      {
+        "native_id": 17,
+        "thickness_mm": 0.0152,
+        "material": null,
+        "er": null
+      },
+      {
+        "native_id": 364,
+        "thickness_mm": 0.55,
+        "material": "FR4 core / JLC06161H-3313",
+        "er": null
+      },
+      {
+        "native_id": 18,
+        "thickness_mm": 0.0152,
+        "material": null,
+        "er": null
+      },
+      {
+        "native_id": 365,
+        "thickness_mm": 0.0994,
+        "material": "3313 / JLC06161H-3313",
+        "er": null
+      },
+      {
+        "native_id": 2,
+        "thickness_mm": 0.035,
+        "material": null,
+        "er": null
+      }
+    ],
+    "AudioFrontEnd": [
+      {
+        "native_id": 1,
+        "thickness_mm": 0.035,
+        "material": null,
+        "er": null
+      },
+      {
+        "native_id": 361,
+        "thickness_mm": 0.0994,
+        "material": "3313 / JLC06161H-3313",
+        "er": null
+      },
+      {
+        "native_id": 15,
+        "thickness_mm": 0.0152,
+        "material": null,
+        "er": null
+      },
+      {
+        "native_id": 362,
+        "thickness_mm": 0.55,
+        "material": "FR4 core / JLC06161H-3313",
+        "er": null
+      },
+      {
+        "native_id": 16,
+        "thickness_mm": 0.0152,
+        "material": null,
+        "er": null
+      },
+      {
+        "native_id": 363,
+        "thickness_mm": 0.10879999999999998,
+        "material": "2116 / JLC06161H-3313",
+        "er": null
+      },
+      {
+        "native_id": 17,
+        "thickness_mm": 0.0152,
+        "material": null,
+        "er": null
+      },
+      {
+        "native_id": 364,
+        "thickness_mm": 0.55,
+        "material": "FR4 core / JLC06161H-3313",
+        "er": null
+      },
+      {
+        "native_id": 18,
+        "thickness_mm": 0.0152,
+        "material": null,
+        "er": null
+      },
+      {
+        "native_id": 365,
+        "thickness_mm": 0.0994,
+        "material": "3313 / JLC06161H-3313",
+        "er": null
+      },
+      {
+        "native_id": 2,
+        "thickness_mm": 0.035,
+        "material": null,
+        "er": null
+      }
+    ],
+    "MicLeft": [
+      {
+        "native_id": 5,
+        "thickness_mm": 0.0100076,
+        "material": ""
+      },
+      {
+        "native_id": 1,
+        "thickness_mm": 0.0350266,
+        "material": null
+      },
+      {
+        "native_id": 361,
+        "thickness_mm": 0.9099569999999999,
+        "material": "FR4"
+      },
+      {
+        "native_id": 2,
+        "thickness_mm": 0.035001199999999996,
+        "material": null
+      },
+      {
+        "native_id": 6,
+        "thickness_mm": 0.0100076,
+        "material": ""
+      }
+    ],
+    "MicRight": [
+      {
+        "native_id": 5,
+        "thickness_mm": 0.0100076,
+        "material": ""
+      },
+      {
+        "native_id": 1,
+        "thickness_mm": 0.0350266,
+        "material": null
+      },
+      {
+        "native_id": 361,
+        "thickness_mm": 0.9099569999999999,
+        "material": "FR4"
+      },
+      {
+        "native_id": 2,
+        "thickness_mm": 0.035001199999999996,
+        "material": null
+      },
+      {
+        "native_id": 6,
+        "thickness_mm": 0.0100076,
+        "material": ""
+      }
+    ]
+  },
+  "board_transforms": {
+    "MainPower": {
+      "panel": "Main-90x85",
+      "dx_mm": 20,
+      "dy_mm": 15,
+      "rotation_deg": 0
+    },
+    "AudioFrontEnd": {
+      "panel": "Audio-75x75",
+      "dx_mm": 21.5,
+      "dy_mm": 25,
+      "rotation_deg": 0
+    },
+    "MicLeft": {
+      "panel": "MicPair-90x75",
+      "dx_mm": 30,
+      "dy_mm": 34,
+      "rotation_deg": 0
+    },
+    "MicRight": {
+      "panel": "MicPair-90x75",
+      "dx_mm": 54,
+      "dy_mm": 34,
+      "rotation_deg": 0
+    }
+  },
+  "coordinate_contract": "All fabrication/CPL use top-view common XY, mm, no bottom reflection. Mirrored Bottom drawing is visualization only. Native origin and angle remain candidates, not supplier-approved machine parameters.",
+  "panel_process": "4mm solid tabs; no mousebite; no manual snap. Supported fixture/CNC trim after assembly, with dust protection. Nominal tool diameter1mm is a geometric allocation, actual tool/holder/clamping/order require factory review.",
+  "author_geometry_checks": 74,
+  "output_and_inheritance_checks": 1229,
+  "old_source_468_SHA_preserved": true,
+  "official_support": "See cached official-source-index; capability is not a quotation, setup acceptance or approval.",
+  "open_manufacturing_items": [
+    "Factory acceptance of plain CNC tabs and supported double-sided fixtures, particularly Mic C0G 0.665mm from edge",
+    "CNC compensation, corner radius, bridge sequencing, trim tolerance, cleanliness and stress",
+    "Machine pickup centroids/zero angles/pin polarity and double-sided reflow retention",
+    "Actual Standard order minimum, two-design Mic panel acceptance and sourcing",
+    "Stack/controlled impedance90ohm±10% and coupon; POFV filled/capped; stencil thickness/EP transfer efficiency",
+    "Unit FlyingProbeTesting.json is not transformed into a panel netlist and is excluded from fabrication ZIP; factory must derive or approve corresponding electrical test data"
+  ],
+  "warnings_retained": {
+    "MainPower": [
+      {
+        "type": "warn",
+        "rule": "ATTRMATCHCODE",
+        "primitives": [
+          {
+            "primitiveId": "08ab8a225fccfcfc",
+            "sheet": "73a86dbe8b4f1e6a",
+            "name": "J1($1I49)"
+          }
+        ]
+      }
+    ],
+    "AudioFrontEnd": [],
+    "MicLeft_inherited": [
+      {
+        "type": "warn",
+        "rule": "ATTRMATCHCODE",
+        "primitives": [
+          {
+            "primitiveId": "3952f0c77e71dda8",
+            "sheet": "d3f9292078e8b449",
+            "name": "MIC101($1I1)"
+          }
+        ]
+      }
+    ],
+    "MicRight_inherited": [
+      {
+        "type": "warn",
+        "rule": "ATTRMATCHCODE",
+        "primitives": [
+          {
+            "primitiveId": "c4290d300ffb523b",
+            "sheet": "290698c2beb1cc57",
+            "name": "MIC102($1I1)"
+          }
+        ]
+      }
+    ]
+  },
+  "original_34_ids_unchanged": [
+    "H0-TOOL-01",
+    "H0-SRC-01",
+    "H0-PART-01",
+    "H0-MECH-01",
+    "H0-IF-01",
+    "H1-SCH-01",
+    "H1-PIN-01",
+    "H1-PWR-01",
+    "H1-AUD-01",
+    "H1-ERC-01",
+    "H2-LAY-01",
+    "H2-DRC-01",
+    "H2-MECH-01",
+    "H3-ENG-01",
+    "H3-LIC-01",
+    "H3-MESH-01",
+    "H3-VIS-01",
+    "HW-DES-01",
+    "HW-DES-02",
+    "HW-DES-03",
+    "HW-DES-04",
+    "HW-DES-05",
+    "HW-DES-06",
+    "H4-PKG-01",
+    "H4-JLC-01",
+    "F1-FW-01",
+    "F1-NET-01",
+    "HW-PWR-01",
+    "HW-THM-01",
+    "HW-AUD-01",
+    "HW-WAKE-01",
+    "HW-LAT-01",
+    "HW-MECH-01",
+    "HW-SYS-01"
+  ],
+  "original_8_manual_ids_unchanged": [
+    "MAN-AI-03",
+    "MAN-AI-06",
+    "MAN-AI-07",
+    "MAN-AI-09",
+    "MAN-OPS-01",
+    "MAN-OPS-02",
+    "MAN-OPS-05",
+    "MAN-VIS-04"
+  ],
+  "source_bindings": [
+    {
+      "path": "verification/h1g/H1G-delivery-manifest.json",
+      "sha256": "fba381abb557756e2166e718c0b4af5722b2c7767888cff832a36860c1e2ed3e",
+      "bytes": 126996
+    },
+    {
+      "path": "requirements/h9-manufacturing-specification.json",
+      "sha256": "20e742379afe95371415cdb5a79f51fbb93c41df4cf2582e82f4671ba5286209",
+      "bytes": 36743
+    },
+    {
+      "path": "requirements/h1g-mechanical-interface.json",
+      "sha256": "b4b4cd369443c22ac06a8cc59d5e23fa81644263b57ce9c917cbbbe499e90f3d",
+      "bytes": 163028
+    },
+    {
+      "path": "verification/h9/manufacturing/manufacturer-intake-index.json",
+      "sha256": "64ee8299ba0e1cc007ec666fc586c54af5929999914bf2e4461b3a9747cad8c2",
+      "bytes": 20127
+    },
+    {
+      "path": "verification/h1g/manufacturing/H1G-derived-BOM.csv",
+      "sha256": "60aee6073ff5bef4d7349763e34b5dcd5c8ca16a11e8d79f935cc764cfab2ea3",
+      "bytes": 14186
+    },
+    {
+      "path": "verification/h1g/manufacturing/H1G-derived-native-placement.csv",
+      "sha256": "fe4e63815fd26f34f906a03af80178a5e12c1041b00863330e1e5795b12fd389",
+      "bytes": 12788
+    },
+    {
+      "path": "verification/h9/manufacturing/assembly-origin-pin1-review.csv",
+      "sha256": "d684ec0f1411ab691b55b24a337a24602472499185c9c7e8d5b4d9324392947f",
+      "bytes": 16641
+    },
+    {
+      "path": "verification/cli/20261206T144148694383Z_h1g-final-reopened-affected-capture.json",
+      "sha256": "362de5c123c62cbaadeefbc1cf50e2c953a9c2192f38b29398fd2d97977e6296",
+      "bytes": 3812893
+    },
+    {
+      "path": "verification/h8/signal/H1G-final-affected-paste-mask-independent.json",
+      "sha256": "048b349c6b09543d70e85302c41f1d1de4abe0d36253fa0ec0fdfb660b11305c",
+      "bytes": 275183
+    },
+    {
+      "path": "verification/h6/manufacturing/native_gerber.py",
+      "sha256": "9b47b14c69ae12c88cb3470b645cde1168c2024e8da2f3d2161fbc73003d5d2c",
+      "bytes": 8404
+    },
+    {
+      "path": "verification/h1g/cam/normalized-final/MainPower-H1G-normalized-Gerber.zip",
+      "sha256": "1815ebb0139e901cb6f0876e65c85e33a6f3c20203c9b17b80a9ed2569b1a4f4",
+      "bytes": 400574
+    },
+    {
+      "path": "verification/h1g/cam/normalized-final/AudioFrontEnd-H1G-normalized-Gerber.zip",
+      "sha256": "d75c44610cfcc73791e0587ffabc7c1349f29100e403df61689409f6428e19cf",
+      "bytes": 257469
+    },
+    {
+      "path": "verification/h1e/cam/normalized-final-v4/MicLeft-H1E-normalized-Gerber.zip",
+      "sha256": "5b42f481e8182e4fcce6a92ee944fb7d9f244c9777f067825ee24b91adf4d6f5",
+      "bytes": 23439
+    },
+    {
+      "path": "verification/h1e/cam/normalized-final-v4/MicRight-H1E-normalized-Gerber.zip",
+      "sha256": "9df39a3a0a5802f4731a44ddd87bdb24707ed1c43dbeddbd945a3e784b3d50c1",
+      "bytes": 23501
+    }
+  ],
+  "next_batch": "Compare actual factory engineering response against frozen candidates; resolve fixture/CPL/stencil details before approving fabrication; physical power/audio/thermal/acoustic tests remain unperformed."
+}

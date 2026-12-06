@@ -1,0 +1,17 @@
+{
+  "client_date": "2026-12-07",
+  "user_request_verbatim": "好，按照下一批方案继续推进，优先建立可编译的 ESP32 板级固件，制作 R3 局部试片文件，完善 DNP 去膏窗和拼板候选，继续处理热槽薄端问题，保持现在的外观和尾巴。完成后汇报验收结果和下一步计划。",
+  "authorized": [
+    "Create and actually headless-compile a separate ESP32 board project with local official portable dependencies if needed.",
+    "R3 source-bound local coupon; internal thermal-edge candidates preserving appearance/tail.",
+    "Explicit DNP stencil and panel/CPL candidates, no old native/CAM overwrite.",
+    "Offline device/backend protocol preparation and meaningful bounded tests."
+  ],
+  "constraints": [
+    "No GUI/focus theft/application installers/global environment changes.",
+    "No flashing/physical device tests or real accounts/services.",
+    "No factory messages/orders.",
+    "Preserve original34/8IDs and failure evidence; physical and host/build evidence remain distinct."
+  ],
+  "baseline_sha256": "e3716bf997c39c002534864bd78ca444afa7f086ec7cfee9cc520c7bd45de7cf"
+}

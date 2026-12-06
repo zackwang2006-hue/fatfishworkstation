@@ -1,0 +1,966 @@
+{
+  "status": "FILE_HASH_MANIFEST_NOT_GEOMETRY_APPROVAL",
+  "created_utc": "2026-12-05T17:06:02.450567+00:00",
+  "files": [
+    {
+      "path": "acoustic_curve_interface.py",
+      "bytes": 1498,
+      "sha256": "c4172b278b3ed84f233fb3dd8a0006eb15873819b67d39955461e72e7c18913a",
+      "historical_or_construction": false
+    },
+    {
+      "path": "assemble_H4.py",
+      "bytes": 13686,
+      "sha256": "ed997fd38b05e8bc893eb1909ad738649d44e1a7f46b3e72f9e9fd9ee561e198",
+      "historical_or_construction": false
+    },
+    {
+      "path": "build_curved_cover_blank.py",
+      "bytes": 3490,
+      "sha256": "1a53982fc0bf8670466bc489747b6927137cf3cf362ceb94c141ad9fb8f80d35",
+      "historical_or_construction": false
+    },
+    {
+      "path": "build_curved_cover_eroded.py",
+      "bytes": 5539,
+      "sha256": "161cfab7069b58596723f8adcc0ab6113e783cf9c362e7fa35a75972a6a72a6e",
+      "historical_or_construction": false
+    },
+    {
+      "path": "build_fixed_lip_blank.py",
+      "bytes": 3112,
+      "sha256": "d07d9bb3093975ddbd73b3eab327c6cb0c0860d3a4b505d6c9e4ad8f1367448e",
+      "historical_or_construction": false
+    },
+    {
+      "path": "check_cover_wall_samples.py",
+      "bytes": 1590,
+      "sha256": "00dce6cad7f6094f21c4fced01563b3c7d38e44b8b7d263279476e2540d7e03d",
+      "historical_or_construction": false
+    },
+    {
+      "path": "check_support_and_driver.py",
+      "bytes": 1861,
+      "sha256": "015c7ae505d4760e2c7fdbeac3eeb9ce06e33098ac7cc9ef5346f4e7b610ab7b",
+      "historical_or_construction": false
+    },
+    {
+      "path": "check_USB_and_cover_width.py",
+      "bytes": 1548,
+      "sha256": "3bf22f01dc3eee624cffbffc5f059bcf2440524bb549d8ca72b0b806b7ff8e72",
+      "historical_or_construction": false
+    },
+    {
+      "path": "clean_exported_parts.py",
+      "bytes": 2706,
+      "sha256": "5404962245bdd7d86054e582946d0a3ca2c459f2fccff81808e62e90396c8fc3",
+      "historical_or_construction": false
+    },
+    {
+      "path": "cover_mount_interfaces.py",
+      "bytes": 2142,
+      "sha256": "0d498e6199abe8af36a947612eb5fd221ff6a9a98d02b2dd8252ae890703d83c",
+      "historical_or_construction": false
+    },
+    {
+      "path": "cover_surface_candidate.py",
+      "bytes": 3942,
+      "sha256": "80c64659e38a052f6d5f270c2a866f98391907a7ea769f87ec60fdad6330ed6b",
+      "historical_or_construction": false
+    },
+    {
+      "path": "delivery-manifest.json",
+      "bytes": 4081,
+      "sha256": "39cd09be6f8246244492f51b4b9b3f6f97c20027a58781d3ddcd14773aeb0f5d",
+      "historical_or_construction": false
+    },
+    {
+      "path": "evidence/acoustic-curve-interface.json",
+      "bytes": 160305,
+      "sha256": "0430d77ff92add8085ba6db4021c1d3f0c85a297dfa78592f818a4bae18df5a0",
+      "historical_or_construction": false
+    },
+    {
+      "path": "evidence/assemble-H4.log",
+      "bytes": 37377,
+      "sha256": "2d8f1133a2bfdde2f56b6b8a4ac7a61574c418765468d33e414f52c18212364e",
+      "historical_or_construction": false
+    },
+    {
+      "path": "evidence/compact-section-screen.json",
+      "bytes": 301441,
+      "sha256": "34e99a2e5071cbfef5417f65f47a12f374fa4895cf1f5acb02c9d9deedb431a3",
+      "historical_or_construction": false
+    },
+    {
+      "path": "evidence/cover-mount-interfaces.json",
+      "bytes": 3914,
+      "sha256": "600b8af832253d71bc3ebe13dc0d716af6db11b68e8d6f3bc3804936f5e09eb3",
+      "historical_or_construction": false
+    },
+    {
+      "path": "evidence/curved-cover-blank-report.json",
+      "bytes": 2020,
+      "sha256": "1b152bc400b403fcc717814d4af11dead84e33b79a8b670fa79f9f63b2d1eb3b",
+      "historical_or_construction": false
+    },
+    {
+      "path": "evidence/curved-cover-blank.npz",
+      "bytes": 378864,
+      "sha256": "392f45db71cf0421212095af65b0567b688db8c6aaad1a78d91eb11964f590f1",
+      "historical_or_construction": false
+    },
+    {
+      "path": "evidence/curved-cover-closed-blank-report.json",
+      "bytes": 2787,
+      "sha256": "f5d7fb6f9c070fa78c5024583443edab0bd664161621f2f1f5f075f61dd7973b",
+      "historical_or_construction": false
+    },
+    {
+      "path": "evidence/curved-cover-closed-blank.npz",
+      "bytes": 280340,
+      "sha256": "448a7671a16479b29baa7ab5c55c80c9edeaab9ad3621c9684ff19f9a662f653",
+      "historical_or_construction": false
+    },
+    {
+      "path": "evidence/curved-cover-dense-wall-screen.json",
+      "bytes": 3519,
+      "sha256": "b50e4bb449d7eeb4c68c360e615cffca57fb8c7ca99340db9deaaf14dbe81e93",
+      "historical_or_construction": false
+    },
+    {
+      "path": "evidence/curved-cover-surface-candidate.json",
+      "bytes": 1101392,
+      "sha256": "391136c34956e27a89d22a757188b0d74eb5a03a413385ab980eda2c7035f082",
+      "historical_or_construction": false
+    },
+    {
+      "path": "evidence/curved-cover-surface-candidate.npz",
+      "bytes": 127559,
+      "sha256": "e5c6b1263afd3155a3dfa3ab25c7ade4dda39477f18be28b6f0461c160a52fe3",
+      "historical_or_construction": false
+    },
+    {
+      "path": "evidence/exported-parts-readback.json",
+      "bytes": 1402,
+      "sha256": "a0079a0dcebaeb09f4bb657ed55f779c5e16fbb6112db5afa1de32c34fd6cb65",
+      "historical_or_construction": false
+    },
+    {
+      "path": "evidence/final-H4-readback.json",
+      "bytes": 16202,
+      "sha256": "5c95e21230ebf8df23c1989ab888d52ecd9189fc98259c1823ad84822302c9cd",
+      "historical_or_construction": false
+    },
+    {
+      "path": "evidence/final_H4_source_meshes_mm.npz",
+      "bytes": 3352495,
+      "sha256": "dae77d2d80c5c3deee53b24c6ea3677f936074b02b5083cd0477df77a43a4887",
+      "historical_or_construction": false
+    },
+    {
+      "path": "evidence/finish-cover-parts.log",
+      "bytes": 2888,
+      "sha256": "561660c032d97c44c43f5c4d187b11babc3fab5b1a53556b3ca7adedc51d350c",
+      "historical_or_construction": false
+    },
+    {
+      "path": "evidence/finished-cover-parts-report.json",
+      "bytes": 13199,
+      "sha256": "f3d4cfa797ada6e0fa3a0454fe7575f5b633301a4ac85fe4cbc92fe86d3cbec3",
+      "historical_or_construction": false
+    },
+    {
+      "path": "evidence/fixed-curved-lip-blank-report.json",
+      "bytes": 844,
+      "sha256": "9e32b2430546baaac2a1c6e0d77037efae152e987bda0cd190cd5054f0430931",
+      "historical_or_construction": false
+    },
+    {
+      "path": "evidence/fixed-curved-lip-blank.npz",
+      "bytes": 43735,
+      "sha256": "ab262561bdd1a0f09488e06ceb3a7ed030def3d3883f2cedff999b66b71f4fb8",
+      "historical_or_construction": false
+    },
+    {
+      "path": "evidence/front-mic-probes.json",
+      "bytes": 16943,
+      "sha256": "5bda1178992ba94b3f102d8ebe25591fa6515fb4bbdda1d18880392e59389e7c",
+      "historical_or_construction": false
+    },
+    {
+      "path": "evidence/frozen-stack-and-spine-screen.json",
+      "bytes": 375575,
+      "sha256": "99f5388f71e1385be6f31fe80ebee07cf660b59bee2ffea4ba12cbfbee8a2542",
+      "historical_or_construction": false
+    },
+    {
+      "path": "evidence/H4-source-assembly.json",
+      "bytes": 30396,
+      "sha256": "5498886c44c2e4e48d77aeb1bddf71fbced5256d0a87ed66830dea34df3a8971",
+      "historical_or_construction": false
+    },
+    {
+      "path": "evidence/history-before-lower-width66/cover-mount-interfaces.json",
+      "bytes": 3913,
+      "sha256": "9b965b90ea10470e716e3ddbe1ac8a83627846aa0afbb91c7e32e2159b4f814d",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-before-lower-width66/curved-cover-closed-blank-report.json",
+      "bytes": 2907,
+      "sha256": "c5b69f2e9d821744224de70f101baa140c072089633bd93eeb44a7ca71873ef2",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-before-lower-width66/curved-cover-closed-blank.npz",
+      "bytes": 276674,
+      "sha256": "9731e74571f3f36af563c3e143038480fe686c01fe15f911fe3a5882fd290d64",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-before-lower-width66/curved-cover-surface-candidate.npz",
+      "bytes": 126783,
+      "sha256": "976c7599b2ca8475b5ec681b1777e1e0e650af7503a66b7d2125b03912801ad1",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-before-lower-width66/fixed-curved-lip-blank-report.json",
+      "bytes": 844,
+      "sha256": "79e82617878b0fcbaf14325a27168e8e1116c09af6f9a2b39968e17be87327bd",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-before-lower-width66/SKIN_H4_curved_cover_closed_blank.stl",
+      "bytes": 890484,
+      "sha256": "872a133f227ed2cc876f696f2955ed198d1760df5a4cd5784e584036477b6103",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-before-lower-width66/SKIN_H4_fixed_curved_lip_blank.stl",
+      "bytes": 278684,
+      "sha256": "facd3013f21e3a5e84906d18fb53c870a0dbd9ec13e477b7b44fff6521c362d1",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-before-top-extension/curved-cover-blank-report.json",
+      "bytes": 2015,
+      "sha256": "c5a4599b10dac183f03c53b667518ae9b66adfdca5ad707f0c01c4baa59a1b99",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-before-top-extension/curved-cover-blank.npz",
+      "bytes": 336307,
+      "sha256": "4e5a970ce2995d7482c616e1253a2a89f5f8314dd9aa1780a8e2cbc9eee83f23",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-before-top-extension/curved-cover-closed-blank-report.json",
+      "bytes": 2784,
+      "sha256": "d61bace729fb9eef2b4da688a83fc58a46b3630ce5f1e9445139d9f502674c3f",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-before-top-extension/curved-cover-closed-blank.npz",
+      "bytes": 246339,
+      "sha256": "5ef124efc83b0ff4d79f92dd9d640bf88e6a2870e795108b545daaddb94a13a1",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-before-top-extension/curved-cover-dense-wall-screen.json",
+      "bytes": 3516,
+      "sha256": "2cdb3e6f433f006ff459d875d9bff7d9b16606c62d4dba5524c42777cc58b24c",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-before-top-extension/curved-cover-surface-candidate.json",
+      "bytes": 995303,
+      "sha256": "7a193812379e3f1bcb76203301c6d4bdc119e60c1edb872b04b07ad65b29bcf8",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-before-top-extension/curved-cover-surface-candidate.npz",
+      "bytes": 114990,
+      "sha256": "33511e9f16441c71498c260c8815cd91fbb26f083c57c5990fd0df2a23d42a99",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-before-top-extension/H4_curved_blank_rear_3quarter_low.png",
+      "bytes": 473172,
+      "sha256": "f4e78369af8c8e41d7cd389679f05b3d7e6241b60f45b12fa96d38040b0ae238",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-before-top-extension/SKIN_H4_curved_cover_closed_blank.stl",
+      "bytes": 792884,
+      "sha256": "df5a58700b333138a0730e5729e1fa0667b6f9c215b400fff4f11ccf93d8f970",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-cover-blank/curved-cover-closed-blank-report.json",
+      "bytes": 2220,
+      "sha256": "e084b02b45882d825e55b64a197f0126d078b2e8fce425dac5e52204138260f4",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-cover-blank/curved-cover-closed-blank.npz",
+      "bytes": 246338,
+      "sha256": "5be21ecbb030660d784cc8c1f15525b01535663b706c91d9bbb7deebeae7101e",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-cover-blank/SKIN_H4_curved_cover_closed_blank.stl",
+      "bytes": 792884,
+      "sha256": "91ab7ce8a936a344b58b54a808d67ac9defab853da6b264d3e510b425bbc67a8",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-exposed-microphone/assemble-H4.log",
+      "bytes": 37377,
+      "sha256": "deedb7fe4bff77beca1f10bd4113fc39ba3a77511b326ba880194428c62052c6",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-exposed-microphone/H4-source-assembly.json",
+      "bytes": 6744,
+      "sha256": "fec67927153a9b0247ed197747d19c6b71506766ac5c18aa535a158af03b9e58",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-exposed-microphone/H4_curved_blank_rear_3quarter_low.png",
+      "bytes": 473172,
+      "sha256": "f4e78369af8c8e41d7cd389679f05b3d7e6241b60f45b12fa96d38040b0ae238",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-exposed-microphone/H4_front.png",
+      "bytes": 1026673,
+      "sha256": "ecfcb33716bb9e96d667a0b56588356ac4a3fdd3d888da955f6455fff1791fca",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-exposed-microphone/H4_internal.png",
+      "bytes": 779031,
+      "sha256": "68d033b5f4105b39001557aae6087f81eb5a5c3531de25a23130e61043973b4e",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-exposed-microphone/H4_rear.png",
+      "bytes": 990982,
+      "sha256": "405769bc12bc6f95a1fe0b9e80da69e260136faf216b54c6bcc4e66844cf8cf0",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-exposed-microphone/H4_side.png",
+      "bytes": 987211,
+      "sha256": "ca8d2181dce9a9a530676d4867fd2816e5fcf30c639ca896cb93127a02a9d4e8",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-exposed-microphone/Jingjing_H4_slim_review_candidate.blend",
+      "bytes": 41723549,
+      "sha256": "a843b41b8cf9e046328b9a8e72f50956310d8edf9c8bd2de706d2909c3c49e15",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-exposed-microphone/Jingjing_H4_slim_review_candidate.glb",
+      "bytes": 113997396,
+      "sha256": "569c450a260e606f80a6ce235fb82ba86612c994e182a045be354df0f805c38f",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-exposed-microphone/microphone-front-pair-interface.json",
+      "bytes": 7275,
+      "sha256": "0b30f5fd1b2ccbe4cbe8dd87399696fd80063762bc530a07ed6d7f22811f0a69",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-first-perforated/cover_before_tiny_internal_void_fill.stl",
+      "bytes": 2717884,
+      "sha256": "5d32448ad7e5488b06efc20fd34c20a1b50bd1c7606a405eb99205fec77e455f",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-first-perforated/lip_after_true_cover_clearance.stl",
+      "bytes": 575884,
+      "sha256": "5e7d847a17134492d235bca1009a3d7de33675ee9cc4bbec5b481a2f2c9bd61f",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-first-perforated/lip_before_cover_clearance.stl",
+      "bytes": 487784,
+      "sha256": "e3277090724c39a5ff026fd9a2d0f11e02b53026a7b3ceec423d9b8a587049f6",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-fixed-lip-service-failure/finished-cover-parts-report.json",
+      "bytes": 13129,
+      "sha256": "9fa97009e358a6774e37909a6fbd6ba53d3f6c00035534b9e7291515d95f1cbd",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-fixed-lip-service-failure/SKIN_H4_curved_perforated_cover_with_duct.stl",
+      "bytes": 2716884,
+      "sha256": "fa54e4f1e58a0cea60f941faa6e4473b6cdc413fff124769bff1689076022656",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-fixed-lip-service-failure/SKIN_H4_fixed_curved_lip_with_seats.stl",
+      "bytes": 571784,
+      "sha256": "06f8f54a9b863db9f89c4a8b484524d201854eea52373e21c74b84c76090b205",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-stl-roundtrip/finished-cover-parts-before-readback.json",
+      "bytes": 12415,
+      "sha256": "c68c0eed0c2e16b5f1678ce102ebfb85cd988bd088369e276c137c4beb2c5ec7",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-stl-roundtrip/lip_zero_residue_000.stl",
+      "bytes": 184,
+      "sha256": "de82c5450b4fd6e3d5ec9021d6a0d256603c183852cdfba50a9aa849569f497e",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-stl-roundtrip/lip_zero_residue_001.stl",
+      "bytes": 184,
+      "sha256": "526a5daab9a5b222c28708a53976be0d9fc9dfef43fa780150d0d9e9a5d7f805",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-stl-roundtrip/lip_zero_residue_002.stl",
+      "bytes": 184,
+      "sha256": "f62745e46077b6ab2abd204e1c0190aea27e21525cf963a8fddce9181332bf35",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-stl-roundtrip/lip_zero_residue_003.stl",
+      "bytes": 184,
+      "sha256": "b0a1687046f2b434792dce89391ad525e85d391418e8a54894af0fcbefd539e8",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-stl-roundtrip/lip_zero_residue_004.stl",
+      "bytes": 184,
+      "sha256": "642a369354b0bd0e7f68bb068aeb645a78e9470b0d3ecf11e82023835a4154a3",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-stl-roundtrip/lip_zero_residue_005.stl",
+      "bytes": 134,
+      "sha256": "12d40c29695ca675ff8087563c3d92ef323b22b94fe53e55de1b0a9c50956b7d",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-stl-roundtrip/lip_zero_residue_006.stl",
+      "bytes": 184,
+      "sha256": "ef4ba980f2185b8f0a81f212aa8df86b94795cabed0c02def55dbd7e0ba67329",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-stl-roundtrip/lip_zero_residue_007.stl",
+      "bytes": 134,
+      "sha256": "bdde8ef261058e4e573f8deab44d8d6519b4c0698cfa61836541e5a9f68f610a",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-stl-roundtrip/lip_zero_residue_008.stl",
+      "bytes": 184,
+      "sha256": "8b3b74bf331ce703300cc9432fc4bcd3536a31b4a348491a7575ab2b2fc019ca",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-stl-roundtrip/lip_zero_residue_009.stl",
+      "bytes": 184,
+      "sha256": "a3b4f8309284c8f1ae3a4defb041167d5329235a9f8cb1f98c26790ac6a3fc0c",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-stl-roundtrip/lip_zero_residue_010.stl",
+      "bytes": 184,
+      "sha256": "12b2a2e0ecd91e09cd4b95c50c8e9e8a0435d0f15c63d87a8fc443a3c283607a",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-stl-roundtrip/lip_zero_residue_011.stl",
+      "bytes": 184,
+      "sha256": "3c8e0adfa82d46d8f226920731cbae36e8ec389a02722c4afe1a18062015b5d4",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-stl-roundtrip/lip_zero_residue_012.stl",
+      "bytes": 184,
+      "sha256": "71b70a868189eedf8fd7d090d8665f5f8c5231ee68ddc04a984208c3a1260a1f",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-stl-roundtrip/lip_zero_residue_013.stl",
+      "bytes": 184,
+      "sha256": "7c167d26d947f28c234c9a587d41eddfbba314a67a4c6fdc0f8e1a8fe4a9b963",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-stl-roundtrip/lip_zero_residue_014.stl",
+      "bytes": 184,
+      "sha256": "14e57247bf3b292749ee48630758f3e905062bbc2b0aa0bd0ef420c4033e836b",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-stl-roundtrip/lip_zero_residue_015.stl",
+      "bytes": 184,
+      "sha256": "1c419c7afce9b9d6550ff0428485426bf54d5de3d202a7b1e058026d6d0ad8e1",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-stl-roundtrip/lip_zero_residue_016.stl",
+      "bytes": 184,
+      "sha256": "4ecb78449049c65175a951d1f5d86090f18021bf782f47e6d83d28767a390f80",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-stl-roundtrip/lip_zero_residue_017.stl",
+      "bytes": 134,
+      "sha256": "ae23138a6f8185cabb3944f327943327621ed512a5fd775efdec40e7c6de3df9",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-stl-roundtrip/lip_zero_residue_018.stl",
+      "bytes": 134,
+      "sha256": "9e4bc59306588034b53d573400bf364dce9434b81dbd9125e967d3a7bc92d7d2",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-stl-roundtrip/lip_zero_residue_019.stl",
+      "bytes": 184,
+      "sha256": "f93656a01b48d88f5d43279d501c2aa7c940aa02040ead17aaf75d75b22866d1",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-stl-roundtrip/lip_zero_residue_020.stl",
+      "bytes": 184,
+      "sha256": "54e2a042a9b325ddc6e710277091a53122077db4f4930be9df29035c57e6f78a",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-stl-roundtrip/lip_zero_residue_021.stl",
+      "bytes": 184,
+      "sha256": "9f6d399563b00768cd76864042554d61e9aa3abc14aabae2614a871637203f33",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-stl-roundtrip/lip_zero_residue_022.stl",
+      "bytes": 134,
+      "sha256": "751618367c9d3861e7255f8c48c8adba582992e1e682f672010a834e542b856b",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-stl-roundtrip/lip_zero_residue_023.stl",
+      "bytes": 184,
+      "sha256": "af50872ecffb3555a25f7aa5b1fc3d5f0251e5155af733e35aff252caeafe918",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-stl-roundtrip/lip_zero_residue_024.stl",
+      "bytes": 184,
+      "sha256": "a83c4d0deb21dce2aa0c10e12f354ce90a39bcf7cad75bdf8efea396ed192f94",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-stl-roundtrip/lip_zero_residue_025.stl",
+      "bytes": 134,
+      "sha256": "70bb1ac9d011115187e768c8ccbd0b8a4b0c610eb4b222257206f7e916ea5523",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-stl-roundtrip/lip_zero_residue_026.stl",
+      "bytes": 184,
+      "sha256": "c887ec5313ac7637a69a6dc619b2439d0981f23bbc5c1d4faf2f8525f3c64f1f",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-stl-roundtrip/lip_zero_residue_027.stl",
+      "bytes": 184,
+      "sha256": "cf3a4b4232b034be10e36fc50c178cf0346a0c982d9e7be7ffa5790950c62d23",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-stl-roundtrip/lip_zero_residue_028.stl",
+      "bytes": 184,
+      "sha256": "ac8a9b2907b416cc868c4c354d723ffa488bef447890ae3d90aaa21f30778c2e",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-stl-roundtrip/lip_zero_residue_029.stl",
+      "bytes": 184,
+      "sha256": "4eac87ee36b4f9074f8c166ddc2fd8ca1ec8cb0ee2d8c142b63538b22ba77f9a",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-stl-roundtrip/lip_zero_residue_030.stl",
+      "bytes": 184,
+      "sha256": "b6d94b3c68939eb69c55a8cd71f675192f39569741d1e8d3d2d63f5caf495cda",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-stl-roundtrip/lip_zero_residue_031.stl",
+      "bytes": 184,
+      "sha256": "2fdf89001015f4fac1a3d91116786fb7e682364f02828cc36c8bcc03558e17be",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-stl-roundtrip/lip_zero_residue_032.stl",
+      "bytes": 134,
+      "sha256": "0626e66a5d50367f018010a3dd6efad2695b463fa79fee0d529ecabdb4ae1148",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-stl-roundtrip/lip_zero_residue_033.stl",
+      "bytes": 134,
+      "sha256": "10b7d4ebbefa326b0137b96d20641eb2386fd6f0af4688475e703aaa408f6d83",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-stl-roundtrip/lip_zero_residue_034.stl",
+      "bytes": 134,
+      "sha256": "215f3e28b5868d92dd7016c53aed092efe0f72cccda6e3255d48b5d1a3cef498",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-stl-roundtrip/lip_zero_residue_035.stl",
+      "bytes": 134,
+      "sha256": "7a7a1519ef99a0a22f45b5d268217ba963cdec8a9a181ccd906be79127db093d",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-stl-roundtrip/lip_zero_residue_036.stl",
+      "bytes": 134,
+      "sha256": "02697af275210b47c4567184a3568da555001ec34f216276cb37e2c1e55ea8b0",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-stl-roundtrip/lip_zero_residue_037.stl",
+      "bytes": 134,
+      "sha256": "22fe7c1acc2ae4fa4f4084df379a5496ca3a2bf273e3d398e66c13d5adc99b4f",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-stl-roundtrip/SKIN_H4_curved_perforated_cover_with_duct.stl",
+      "bytes": 2716284,
+      "sha256": "c433898b4e2dd53f0a2c4fb7af634d757b248723803f4d24f38b2847cbc38e98",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/history-stl-roundtrip/SKIN_H4_fixed_curved_lip_with_seats.stl",
+      "bytes": 574984,
+      "sha256": "3f985a1dca4341487d88194a43c717834a0ed48578ab92a1d685103b6dfbf066",
+      "historical_or_construction": true
+    },
+    {
+      "path": "evidence/horizontal-full-clip-probes.json",
+      "bytes": 196816,
+      "sha256": "538a317afab4baee05ad7418f9acfda538624c56307f26cddd55bf3b638a2789",
+      "historical_or_construction": false
+    },
+    {
+      "path": "evidence/inboard-full-clip-probes.json",
+      "bytes": 28266,
+      "sha256": "251046a2e3a7857ed90b3b44546b280a5aec1d6ea942b0397e7478bafdb9b5f1",
+      "historical_or_construction": false
+    },
+    {
+      "path": "evidence/mic-candidate-preview-raychecks.json",
+      "bytes": 3091,
+      "sha256": "ee702f62f234c477ec339eb737c2d537426e7a4d3de0df437d6d48c9016582a2",
+      "historical_or_construction": false
+    },
+    {
+      "path": "evidence/mic-front-pair-debug.log",
+      "bytes": 7277,
+      "sha256": "68fb90d825fe6044f33dba094ec470b2c99450d3b6c61ee291286932f557778c",
+      "historical_or_construction": false
+    },
+    {
+      "path": "evidence/mic-fullfit-sweep.json",
+      "bytes": 1329714,
+      "sha256": "c67173e83bb133c03dd90fad164c4eee537df56be6d75a28fbaae2b186666597",
+      "historical_or_construction": false
+    },
+    {
+      "path": "evidence/mic-inboard-preview.log",
+      "bytes": 1102,
+      "sha256": "4f8a7e144f1f2e1097ae206684d79b7ac9699f67ace47656d5d9e6778506e712",
+      "historical_or_construction": false
+    },
+    {
+      "path": "evidence/microphone-front-pair-interface.json",
+      "bytes": 4127,
+      "sha256": "be5ea459140833970ab5f1f866cfcef56d9f55620e9ca99dd989e2c550875b3a",
+      "historical_or_construction": false
+    },
+    {
+      "path": "evidence/microphone-front-pair-left22-failed.json",
+      "bytes": 3491,
+      "sha256": "4383dfba9d480337cf0a0de4693334ff91b9c0f1aef364afbfb757aecbf3d891",
+      "historical_or_construction": false
+    },
+    {
+      "path": "evidence/microphone-island-probes.json",
+      "bytes": 31160,
+      "sha256": "3e15c0c3066edb1fa1f95944029e95fd0b368b6decd72270669f90c68fd88704",
+      "historical_or_construction": false
+    },
+    {
+      "path": "evidence/microphone-pair-interface.json",
+      "bytes": 3065,
+      "sha256": "9b364ea7a306f6fcf1294625980f94ebc44320718033ecd7b08317044e74a7e6",
+      "historical_or_construction": false
+    },
+    {
+      "path": "evidence/preview-curved-blank.log",
+      "bytes": 810,
+      "sha256": "b079f8e1ea9bcf3493447c00c9b0b22bcda3ef51fc0e26b75e479ad781f73441",
+      "historical_or_construction": false
+    },
+    {
+      "path": "evidence/readback-final.log",
+      "bytes": 274,
+      "sha256": "45ae01033b8279d5d829cd8bf7f04021c78c6a5f19902ee4232ed295b81c535f",
+      "historical_or_construction": false
+    },
+    {
+      "path": "evidence/removable-frame-clearance-repair.json",
+      "bytes": 1608,
+      "sha256": "735ca3ee9576a33892b92f4093a649aa160b5d0a167979d49754b536b6a6e857",
+      "historical_or_construction": false
+    },
+    {
+      "path": "evidence/support-and-driver-screen.json",
+      "bytes": 3271,
+      "sha256": "5b7c403751f99604fd763bd6524450728cbe30cdb3d98dd25dfb913be4342a71",
+      "historical_or_construction": false
+    },
+    {
+      "path": "evidence/USB-and-cover-width-screen.json",
+      "bytes": 23228,
+      "sha256": "5467ab9486c9aeb3c22a4b9078d8eed67833ba1c484e0be0c2bdba0f718aa768",
+      "historical_or_construction": false
+    },
+    {
+      "path": "finish_cover_parts.py",
+      "bytes": 7466,
+      "sha256": "038863693c20b3b896901bd988c7c9ecdde271d5a41e4ae92a42620ebfa533d9",
+      "historical_or_construction": false
+    },
+    {
+      "path": "freeze_manifest.py",
+      "bytes": 2565,
+      "sha256": "ee91c75a091226f48546c38098384648c63cd6fce0ec958aeb27d07e3b8ef84e",
+      "historical_or_construction": false
+    },
+    {
+      "path": "input/R3e_actual_meshes.json",
+      "bytes": 26014,
+      "sha256": "b34788399751abfc37f9db5ad46e8c21e68962dad59bc645c3bcb5e7c55293e2",
+      "historical_or_construction": false
+    },
+    {
+      "path": "input/R3e_actual_meshes.npz",
+      "bytes": 964085,
+      "sha256": "b09a4147d770fb062fc917bd4dc51699721e29a28745c374c1abbf08cef37ef7",
+      "historical_or_construction": false
+    },
+    {
+      "path": "microphone_front_pair_interface.py",
+      "bytes": 2741,
+      "sha256": "dacadc554e615a9b5eadf0eb8a518780d6a04e65e9f33c7b5d3197678d01f635",
+      "historical_or_construction": false
+    },
+    {
+      "path": "microphone_pair_interface.py",
+      "bytes": 1952,
+      "sha256": "7a22c1d4db29532165162dcbfcdd100631c62097970278d5fe350a4b4aa4bd66",
+      "historical_or_construction": false
+    },
+    {
+      "path": "output/Jingjing_H4_slim_review_candidate.blend",
+      "bytes": 41231110,
+      "sha256": "390cd7949458fe62fb5e5dff0e913cca08af51dd17c3aec54ba142f436e6ba38",
+      "historical_or_construction": false
+    },
+    {
+      "path": "output/Jingjing_H4_slim_review_candidate.glb",
+      "bytes": 113824864,
+      "sha256": "30fdf87d643bcc8eeb98c4e0e683e95770cd8ca1aa9db58f2d843df13abece53",
+      "historical_or_construction": false
+    },
+    {
+      "path": "output/SKIN_H4_curved_cover_blank_normal1p8.stl",
+      "bytes": 890484,
+      "sha256": "154c6945c8135d3f7868e41f717dc078876747a12783ed092252fd798ae163d4",
+      "historical_or_construction": false
+    },
+    {
+      "path": "output/SKIN_H4_curved_cover_closed_blank.stl",
+      "bytes": 890484,
+      "sha256": "61bb3a46ee119c174158be96086d15a13645417c88667cdb5dbc49438b139d81",
+      "historical_or_construction": false
+    },
+    {
+      "path": "output/SKIN_H4_curved_perforated_cover_with_duct.stl",
+      "bytes": 2753684,
+      "sha256": "70419caa4cbe116d135c461044d87bab202023dc414cf3e55785d75a0272f47a",
+      "historical_or_construction": false
+    },
+    {
+      "path": "output/SKIN_H4_fixed_curved_lip_blank.stl",
+      "bytes": 264884,
+      "sha256": "f2719af39f0daec0a54da8ccbf046a213fbbef24ac27a73819352e1968b596d0",
+      "historical_or_construction": false
+    },
+    {
+      "path": "output/SKIN_H4_fixed_curved_lip_with_seats.stl",
+      "bytes": 673284,
+      "sha256": "ae237ae45b6bc82bfc9441e4a8f95670f5fe61bb527c9c51fb1099d5cb4d680f",
+      "historical_or_construction": false
+    },
+    {
+      "path": "output/SKIN_H4_short_curved_sound_duct_construction.stl",
+      "bytes": 96084,
+      "sha256": "af9b3ef9d1b5a044e4ec66b23d60db99809820965e4b2b1568fa5ca18df42518",
+      "historical_or_construction": true
+    },
+    {
+      "path": "preview/actual-compact-sections.png",
+      "bytes": 203472,
+      "sha256": "0398578efdb8d270f31615f21da9b25c257a60c157dae48074d99908aa76a2be",
+      "historical_or_construction": false
+    },
+    {
+      "path": "preview/curved-cover-boundary-candidate.png",
+      "bytes": 331191,
+      "sha256": "0da2ea5a9d7b50413b2841d78d31fb77b2b119348f425c3dbcd37cafac52dfb3",
+      "historical_or_construction": false
+    },
+    {
+      "path": "preview/H4_front.png",
+      "bytes": 1025772,
+      "sha256": "50d1880fdad29cf26a830b2ed2de1313645bde2cbe6ff2454209ca4615ee6b94",
+      "historical_or_construction": false
+    },
+    {
+      "path": "preview/H4_internal.png",
+      "bytes": 777105,
+      "sha256": "fb776aaa197763da55f628b14ca67aa5e1029855749c331f27e820c39b6a64e8",
+      "historical_or_construction": false
+    },
+    {
+      "path": "preview/H4_rear.png",
+      "bytes": 991304,
+      "sha256": "5bc68cb7b665abfb8f40a0afa5f095be94df6d8cd659f464725269800fb03534",
+      "historical_or_construction": false
+    },
+    {
+      "path": "preview/H4_side.png",
+      "bytes": 987239,
+      "sha256": "3f38675daef1685031145ba07986f2bf69f520b1be72dc73431f862696dd73e8",
+      "historical_or_construction": false
+    },
+    {
+      "path": "preview/mic_inboard_front.png",
+      "bytes": 796369,
+      "sha256": "82b1ab3f5cd227f870dacf2cacf5172d8bbb11c6b6a28c53886e917b4739e774",
+      "historical_or_construction": false
+    },
+    {
+      "path": "preview/mic_inboard_side.png",
+      "bytes": 735282,
+      "sha256": "5d9b31d935afcd02fefd41ab20b8d8b80960a38d038b8e7292632558918d8be2",
+      "historical_or_construction": false
+    },
+    {
+      "path": "preview/mic_inboard_threequarter.png",
+      "bytes": 765519,
+      "sha256": "3f3750f1d80d6264f36eac48eab5e29849b223419d2c43116fd7005ade2d6b07",
+      "historical_or_construction": false
+    },
+    {
+      "path": "preview_curved_blank.py",
+      "bytes": 3288,
+      "sha256": "4d47bd5b11bce198547a84c0185bb7feeeda89f02f07a2e7135a7b17790e0d96",
+      "historical_or_construction": false
+    },
+    {
+      "path": "preview_mic_candidate.py",
+      "bytes": 3747,
+      "sha256": "5074dc8455d09b08ef3e352c6a113f2914865b67e274d971657f4760ecce8106",
+      "historical_or_construction": false
+    },
+    {
+      "path": "probe_compact.py",
+      "bytes": 5344,
+      "sha256": "64e22fe1976dd09425415eee5fd8f4e3afca1038bc7271b94159543f4cd1284d",
+      "historical_or_construction": false
+    },
+    {
+      "path": "probe_front_mic.py",
+      "bytes": 1228,
+      "sha256": "2f3fee3aac4990d9db88c72cd8b4a642f1440fa658ed8356a3f653ceab020fcd",
+      "historical_or_construction": false
+    },
+    {
+      "path": "probe_frozen_stack.py",
+      "bytes": 2692,
+      "sha256": "ca5d575910ed393a211387f176aa16bf79295b41d4a0b921b0b4a83e879fb3fa",
+      "historical_or_construction": false
+    },
+    {
+      "path": "probe_horizontal_microphones.py",
+      "bytes": 1988,
+      "sha256": "d729d8ed85856fb0d3f0f0981955fa0788ab88b4fab90e017f35ab05b0ecb5d8",
+      "historical_or_construction": false
+    },
+    {
+      "path": "probe_inboard_microphones.py",
+      "bytes": 1536,
+      "sha256": "f0188f0749f036516320f6aa0838e6df85d5d9fa698c42fac440b18441593ac7",
+      "historical_or_construction": false
+    },
+    {
+      "path": "probe_mic_fullfit.py",
+      "bytes": 2117,
+      "sha256": "e87b666329b5b04e6d8037f7fb43ac6a9b9b465f2c49e7847460e3082a346b6b",
+      "historical_or_construction": false
+    },
+    {
+      "path": "probe_microphone_islands.py",
+      "bytes": 2376,
+      "sha256": "b41bca6a5f66d9778504a9c53ba45b6681f9fd40e388152dcbf683052ecea86d",
+      "historical_or_construction": false
+    },
+    {
+      "path": "readback_final.py",
+      "bytes": 3955,
+      "sha256": "d72ff0d75061e5c9a9947416a11c26b8268a696a1407c09cb77da0579780e746",
+      "historical_or_construction": false
+    },
+    {
+      "path": "README.md",
+      "bytes": 5192,
+      "sha256": "65f063a073b9b394abe5dc127988a7e5f25ae98f8755276c4dd193cfd82e6f17",
+      "historical_or_construction": false
+    },
+    {
+      "path": "repair_removable_lip.py",
+      "bytes": 3195,
+      "sha256": "57fd62e4466b8811a25c7977787655aac8d0a03d902c30c65732d70c9bf2f178",
+      "historical_or_construction": false
+    },
+    {
+      "path": "sync_finished_metadata.py",
+      "bytes": 981,
+      "sha256": "b75a0fe2049cf24f701c7ae03928b57c47185909786ed68fe7d5c180f5ca16b9",
+      "historical_or_construction": false
+    }
+  ]
+}

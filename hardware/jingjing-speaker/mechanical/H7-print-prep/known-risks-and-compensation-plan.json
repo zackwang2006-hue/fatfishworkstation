@@ -1,0 +1,49 @@
+{
+  "status": "PLAN_ONLY_NO_ROLE_PART_COMPENSATION_APPLIED",
+  "risks": [
+    {
+      "id": "R01",
+      "risk": "名义孔销间隙不足以覆盖一般工艺误差",
+      "scope": "Ø3/Ø3.3与Ø2.4/Ø2.7",
+      "basis": "JLC总尺寸±.2与孔径±.3的保守筛；径向合并扣.25，原.15可到−.10。不是该机台统计能力。",
+      "next": "同SKU同批次打印孔销、记录1/3/7天，按实测拟合隐藏配合面；不扩大脸/裙轮廓。",
+      "implemented": false
+    },
+    {
+      "id": "R02",
+      "risk": "旧服务负模常为精确实体差集，未分配可证明的生产裕量",
+      "scope": "后肩/边框/裙内静音通道/前发销口/后发服务槽",
+      "next": "冻结件保持；实测后仅隐藏配合面局部补偿并重新核移动路径、壁厚、承压面积。",
+      "implemented": false
+    },
+    {
+      "id": "R03",
+      "risk": "发尖/饰片/热槽收尖边可能过薄",
+      "source": {
+        "path_from_project_root": "mechanical/H6-body/skin/evidence/actual-print-feature-screen.json",
+        "sha256": "b7e8b456510d40d87f3c75426cdefac636d1e9d160a0f7ac2110e34aad9d317c"
+      },
+      "method_limit": "旧面积随机法向弦长筛不是最小壁厚认证；H6T放大尾部也不等于排除了所有薄尖。",
+      "next": "C12 + 实际小模块首件 + 切片逐层检查；不足处仅内侧增厚或小修尖，先记录外形差再审批候选。",
+      "implemented": false
+    },
+    {
+      "id": "R04",
+      "risk": "两上热槽侧导气通道局部薄边",
+      "next": "供应商评审实际切片和清洗可达性，不用漆/腻子封孔；低风险修补必须保持声热通道。",
+      "implemented": false
+    },
+    {
+      "id": "R05",
+      "risk": "承载树脂长期蠕变/温升/预紧与磁吸保持未实测",
+      "next": "采购SKU确认后做实际内架和Mic小总成；金属承重路径与磁体/胶实测，不能靠C12弯折替代。",
+      "implemented": false
+    },
+    {
+      "id": "R06",
+      "risk": "大底座/曲壳翘曲与全孔距不能由小试片外推",
+      "next": "供应商先审摆放/支撑/固化治具，再大件首件尺寸复核，不统一比例补偿整机。",
+      "implemented": false
+    }
+  ]
+}

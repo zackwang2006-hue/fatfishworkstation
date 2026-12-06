@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; object-src 'none'; frame-src about: data:; base-uri 'none'; form-action 'none'">
+  <title>鲸鲸工作台</title><link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="bills.css"><link rel="stylesheet" href="chat.css"><link rel="stylesheet" href="agent.css"><link rel="stylesheet" href="memory.css"><link rel="stylesheet" href="voice.css"></head>
+<body>
+  <iframe id="wallpaper" hidden sandbox="" aria-hidden="true" tabindex="-1" title="隔离背景"></iframe>
+  <div class="orb orb-one"></div><div class="orb orb-two"></div>
+  <aside class="sidebar">
+    <div class="brand"><img src="../assets/icon.png" width="42" height="42" alt="鲸鲸"><div><strong>鲸鲸工作台</strong><span>JINGJING WORKSTATION</span></div></div>
+    <nav id="navigation" aria-label="主导航"></nav>
+    <div class="sidebar-foot"><div class="version">WINDOWS · 候选版 0.8C2A7</div><p>先把每一次改变<br>稳稳地记下来。</p><span id="connection" class="connection">尚未同步</span></div>
+  </aside>
+  <main>
+    <header><div><span class="eyebrow">YOUR PERSONAL WORKSPACE</span><h1 id="page-title">首页</h1></div><div class="header-actions"><button id="companion-show">显示数字人</button><span id="credential-label">未导入设备</span><button id="sync-button" class="primary">↻ 手动同步</button></div></header>
+    <div id="subnav" class="subnav" aria-label="子导航"></div>
+    <div id="notice" class="notice" role="status" hidden></div>
+    <section id="content"></section>
+    <footer>候选版 0.8C2A7 · 固定人格、长期记忆与 Skills · 业务 Agent 确认执行 · 账单导入与开销分析 · 人生地图与成就 · 富文本资料 · 应用运行时持续同步</footer>
+  </main>
+  <dialog id="editor"><form id="editor-form"><span class="eyebrow" id="editor-label">示例记录</span><h2 id="editor-title">添加记录</h2><p id="editor-description"></p><label for="record-title">标题</label><textarea id="record-title" rows="4" maxlength="500" required placeholder="写下需要保存的内容…"></textarea><div class="dialog-actions"><button type="button" id="editor-cancel">取消</button><button type="submit" class="primary" id="editor-save">保存到本机</button></div></form></dialog>
+  <dialog id="confirm"><div><span class="eyebrow">请确认</span><h2 id="confirm-title"></h2><p id="confirm-body"></p><div class="dialog-actions"><button id="confirm-cancel">取消</button><button id="confirm-ok" class="primary">确认</button></div></div></dialog>
+  <script src="rich.js"></script><script src="schedule.js"></script><script src="notes.js"></script><script src="life.js"></script><script src="bills.js"></script><script src="agent.js"></script><script type="module" src="voice.js"></script><script type="module" src="wake.js"></script><script src="chat.js"></script><script src="memory.js"></script><script src="app.js"></script>
+</body>
+</html>

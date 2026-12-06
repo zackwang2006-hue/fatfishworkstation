@@ -1,0 +1,2544 @@
+{
+  "scope": "Only changed P04 and directly affected rear-hair/P04 path; no unchanged330-pair,PCB or full-head rerun",
+  "source_bindings": [
+    {
+      "path": "mechanical/H6-body/skin/current-print-parts.json",
+      "sha256": "ab0076978dc566fcb5305fade1106c725efea4db4d25e5463081364c71e2c282"
+    },
+    {
+      "path": "mechanical/H6-body/internals-report.json",
+      "sha256": "1a5d7052b24f7896d8d4146896a0d339bcae83fdceaef4a871e753be26e59dc0"
+    },
+    {
+      "path": "mechanical/H6-body/harness-report.json",
+      "sha256": "777b3f86f5809d52eb19afa4cf2ca949d61a50aa13cf7138b9cf0ee9bca41733"
+    },
+    {
+      "path": "mechanical/H6-body/support/cad-report.json",
+      "sha256": "7eb8bb5116e6f0f0e73e17c4761f74efef6d52ac3886bfee198ab112ca481d52"
+    },
+    {
+      "path": "mechanical/H6-body/neck-hardware-report.json",
+      "sha256": "5e577aa834c827883e2d66f07346fdf0a7a583615361777c445e2372a993dedf"
+    },
+    {
+      "path": "mechanical/H6-body/arm-hardware-report.json",
+      "sha256": "3a4e784b3c8410ea68c77a8501dced58a2fdab745f0489dbd28f0bf52a48856f"
+    },
+    {
+      "path": "mechanical/H6-body/hair-hardware-report.json",
+      "sha256": "bb1cb8d5522db7f1b1a624880761550f45ff610e85ac5f18e62eff5f2222b075"
+    },
+    {
+      "path": "mechanical/H6-body/torso-hardware-report.json",
+      "sha256": "ae7bef58ef7f78d454a6eb239aa915c8d82fb25558a6a040c97a72fce3b28a8f"
+    },
+    {
+      "path": "mechanical/H6-body/cover-hardware-report.json",
+      "sha256": "14a0226622cb0edfe10fbf666fda3e45400f0899b5846b23b48e4f947a454b83"
+    },
+    {
+      "path": "mechanical/H6T-tail/output/H6T_P04_tail_enlarged_R4.stl",
+      "sha256": "f4593dfa64da7642cf94018b377c9024fcd2ecc273470383999d1e817eea25f7"
+    },
+    {
+      "path": "mechanical/H6-body/internals/PCB_MainPower.stl",
+      "sha256": "c40e305666196dfdd8a041410896580310660b92674af7b80500253aa7f05350"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_U1.stl",
+      "sha256": "1d69b0773f31bcf92bcfc1851a6e583c4d566b96076085a1d116c34b31763651"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_J2.stl",
+      "sha256": "cbc5dfac719165089b60780d279a7115716e113daf395c0f44843c5acc2321fc"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_J1.stl",
+      "sha256": "980a0518f84a93fae3da76a788e6e6986219f5bf1f4b4e322746c15ff439fe9f"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_J3.stl",
+      "sha256": "ddfae0a5c2954abc2945c64ee83f72b07889f234b5e877d787bf385d1c7dbc58"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_U5.stl",
+      "sha256": "72d2ab5a5846086193b67b60218878604a80b4ecb0669f30d813cdf1e415571d"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_U2.stl",
+      "sha256": "4ae9e0cae5d3bd3b65aea010ea3c93b6da6b7a8400672c5941388b9e127d1610"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_L1.stl",
+      "sha256": "5a48fd624fd60a8277f911194ed69b570d6dc1180333e8d4b9c992f3a9ed5671"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_U6.stl",
+      "sha256": "97caf7151c1734b9e243a0fb576bae6fbab8e5ec7bfc7e2285cab361a796ba8a"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_U7.stl",
+      "sha256": "6baed1a97ec5f55a4383ca7d6574341c2d8b6c2d0ddde37a088a8c4fe6b81ea9"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_U4.stl",
+      "sha256": "ba199d42d2bf620a918e117be62321158429ee504851c02731d2bce2fe1b5ca2"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_D1.stl",
+      "sha256": "8a77377d3491ae285ae15868a9c4784f2f9f50692de7fed3add3dce4e1f5de01"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_D4.stl",
+      "sha256": "c79ebe56d0e309e21ecef0bf4d543ece14b2acad7dcd4a98700c6a02e7f5d25a"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_FB1.stl",
+      "sha256": "04ecff450497da0f7fe0903aa7590a3ff76de0bfb783b0ae70121def534c0937"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_SW4.stl",
+      "sha256": "107dc6bfe7b4185605a32ddfa3774b7b702bfacebe1bcf4144e5bb453a9a51df"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_SW3.stl",
+      "sha256": "6e9095e6f3dd197a9dc30f7bd09118211283e47907abd70066611eb23f91e846"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_Q1.stl",
+      "sha256": "68cc9420f76267fe50a7c584fcb7f21d2d8138c71245d5e1f5784b3f609486d2"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_Q2.stl",
+      "sha256": "c77b69dc2ba8b768c5aa743673c7a9b70877554aed550dab745e6811593ab413"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_C9.stl",
+      "sha256": "9fff56a85c1f65fbeefc73fd4a1b70fc2d76b9fd3bf258fe0cf2ff5ce37aba55"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_C14.stl",
+      "sha256": "940cd4f5a56adc93c98bbdecbf84c5a3ff9146763c54e69fc83c2bbd8322613b"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_C24.stl",
+      "sha256": "b67b14339435e94888ce9dae366a37f5d1ccc0032d6c7b85c4d6811add6aed3e"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_LED1.stl",
+      "sha256": "42dcd9aa384181dccdf2b2e2b51c9a3a3ddb650c39a3c5fee8d7cfad999e8c58"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_D2.stl",
+      "sha256": "42153acfdb67c8af40ef66c4f49c17ac8ad5ca5da9de40a9b59f314ab11a392b"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_D3.stl",
+      "sha256": "689759305972051aa94f1ba7a5686f25988e0f768894d593dc22d54635d960aa"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R3.stl",
+      "sha256": "dfcfbc3a1d74b7404575823ebc307dc1a27d718bde4615f17a2bb5014e467016"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R4.stl",
+      "sha256": "ce6df8fa32e45bdf32e52d75d4262413588c19ba2f08fb13b6eaedc48174a844"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R5.stl",
+      "sha256": "d45fa78a470db4374538204260bab64cc63540348f51507170ee744d052b0be4"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R6.stl",
+      "sha256": "dc43df4db7ec10f25490693cc4af2eaeb0cf42f76cdb79d9554cee83b3e0d356"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R7.stl",
+      "sha256": "181212e9a7f1dbda52eb98d161f9ac133d162bbc7f180e89328b4a877b72143a"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R8.stl",
+      "sha256": "51dd2e7def47b0fb2eceb1f7685777147cacd121c651f877169309ff15461a00"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R9.stl",
+      "sha256": "c1ebc593d3ee63cc716324238d0244dd83378930b7b77640084248e6bdfe1769"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R10.stl",
+      "sha256": "4dff9bb35abb4c4538821c9ec113cdc4aa102a66f4533a5079d0e92c5717eb27"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R11.stl",
+      "sha256": "00ef81088fab6ea4f23d2d8029d4d4b70cd9af7dd3b980caa773405dd17b3169"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R12.stl",
+      "sha256": "a8d4f9506a372cbf45586b4b4adf3e1aea37744abd55f668d3d60e90bc47f3e9"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R13.stl",
+      "sha256": "e91bfe291e213478bc36188ec2c47edc3b738f7ad27e75af1aabacc53124181f"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R14.stl",
+      "sha256": "dfba6727c0ff8228f8fc00106e127af9d946287be1bd209b3767ace69adcf994"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R15.stl",
+      "sha256": "893a80dbef9e0dc9955741b9828d4c13976a327c97a59c81f50b16b3e94f115f"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R16.stl",
+      "sha256": "c35698e4e87ee9fc49e705c91a916bbd95076d0adb2e6eecf7059f2eaa00d1eb"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R17.stl",
+      "sha256": "513efc6b32a022aaf37761864a57a563d50064c26ee416cf9a1036de5013f8e3"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R18.stl",
+      "sha256": "948435e00bd20d51ddc394dff38d193f5cd48f70ce8dfe98c0c44f3bac14a940"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R21.stl",
+      "sha256": "0b055ada3eef6a275a879f0af2b5048128490164e15e62fb87821791bb0413bf"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R22.stl",
+      "sha256": "eac5e2a674ba60cca01e5b9c92185eb85a11fcc2fb5b9bbfe6cfd3645dec7275"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R23.stl",
+      "sha256": "729437568ea3a7554d3cc08a0636140e0416e384a6d4425200172120c1d4bc86"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R24.stl",
+      "sha256": "5ac23062e63e7c949748d18662e5b122ac1144863e557347277ab3dc00940835"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R25.stl",
+      "sha256": "d5d058979a4afe2e35ba0d11567b90503a2eea2aac1559f5355cbf421391fcad"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R32.stl",
+      "sha256": "1a87feb632aa062ebb212757a0195e0f8e1b88ef6f6d961df099e7d5482dc7fd"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R33.stl",
+      "sha256": "f381587aa1224d0af15d1df4d5c145bf5ab3bbc9f04f4e74b398a510ba11ebe8"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R34.stl",
+      "sha256": "4760d9cbfc8200fb81b12085e04301e19ab798f8b2861bfa1e7a8722349fd54d"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R35.stl",
+      "sha256": "672b7e41da5211d9b7705a578397f7241ad2113e583943c0f42abfeaf682d138"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R36.stl",
+      "sha256": "78e2c8b82fbbafc74f0bea61579dbcd9692b56a7f7f966ea9f914c4e9c313efe"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R37.stl",
+      "sha256": "6122e255372d057a070407092b3f9c35aa06714ff4d814eb0b0b3adee8344313"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R38.stl",
+      "sha256": "58f72e2c3081af8b5c4986835e2d7d6d22f612a88bebcc6df9beb6e6ec00942c"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R39.stl",
+      "sha256": "c05b0acd059878b613350e0cfe3b232c7564304abfc64a2a75f2dbf74b925fde"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R42.stl",
+      "sha256": "0d2459bfe56b71eea5469e98a7c46cfbb5337f3f3341b562a680ce319d94f128"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R43.stl",
+      "sha256": "5e98409161389a5c38da90f75439dbc18ac4172586dad54a1aaaf9cbedaec784"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R44.stl",
+      "sha256": "cb775cb0b16a636bb999409b0e751b62e540c225e078d71810c02893b90618cf"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R1.stl",
+      "sha256": "308159b64697aaca7054a71e8f4ba4954b9824844a05e566a6bf0b72e5af38af"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R2.stl",
+      "sha256": "b83b34e63082dce492aadcdfe3bbfef141177eecc0f3b13ce0827523cae648b9"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R26.stl",
+      "sha256": "67944a4638217b8950f7c3f2acdb74bee16145553850b6f3312512c173868c5f"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R27.stl",
+      "sha256": "4cbab69a726d1265475996ca9f287ceffdb8539dce09981543a8dfe1da5dec7b"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R28.stl",
+      "sha256": "7adc0f8961b45e30913e138079158a96c144028f34f4053d7dd837f6b1c861a1"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R29.stl",
+      "sha256": "919876aed8af95f56246c2f9d36a3a37929000a6ba862b1d75cdc82b0230d70c"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R30.stl",
+      "sha256": "f77498cd82af6b6c019edfb19f09a27b4e8f9eabfc1576983946321c784b0ab9"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R31.stl",
+      "sha256": "850e24141a21714d0bea317ddc88e95427576906d47f7919a7ba372ad8aa06ec"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R40.stl",
+      "sha256": "0f5703c6cb010a5516baa65958bf999077653367692a5af4c88c5a5403f8ae65"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R41.stl",
+      "sha256": "1268fac90a13feda9e7b33a6c340b64d42ef9dff87ad55eb0de8ca2550bbc8af"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_C1.stl",
+      "sha256": "1b90480fea46c4343f2a6daae172b1f7b976ea039de56810316d6de81961dea9"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_C2.stl",
+      "sha256": "e031a9091be7742a120a98cab95273773c123ece311a73f9c1a96f6f131be703"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_C3.stl",
+      "sha256": "032820cb8c0f92b802c70672c7d1224b7f574a5f8922907e39a2659e4fe55f93"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_C4.stl",
+      "sha256": "bf0d816eaa5afcf63e5872d339acf3f2af78745113936a0086a65b6331228da1"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_C5.stl",
+      "sha256": "064f8e3649dd2bbaf0e5dbee7c66d0fa5c4fcef97441b1414dd46742487b6a62"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_C6.stl",
+      "sha256": "3301f6e489bcb1f61d433bfdc54d14598fbb029e222a7a38bebaf745338996ac"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_C7.stl",
+      "sha256": "8c836f9582311acd5312b440e65a7a2c777e692dd3aac0c6d6b0f90379ef5b8e"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_C8.stl",
+      "sha256": "c8bd383d9b4287b635752f0cc3839e4f137dbf46cfebc88a9f29097a6a330fc3"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_C10.stl",
+      "sha256": "fb29aff2fae68a57bd61d1380875d750c4ecc629982a1f2f3346db0d722d59dc"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_C15.stl",
+      "sha256": "2955da61c2caad5dc112ee4df90798d84e9492de5b5a500e09aa1731479f8f63"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_C20.stl",
+      "sha256": "db044064e092096f7fff17e1243a692ddb6333f7b8ff50a2e2b2cd9bc9c088ac"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_C21.stl",
+      "sha256": "90868fe6e71ddb39dc5749f77b17d891dec17e654895db797e4406f189e5d1bf"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_C22.stl",
+      "sha256": "5b6ff9d28bc87f3de054ae83e4875822b6ea585513f2d1f25ccaa5fb7ed1a994"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_C23.stl",
+      "sha256": "8ff17417dae660c4fb28b7282121192f4d7ebfadd8b577339d8a2e76ff19e88d"
+    },
+    {
+      "path": "mechanical/H6-body/internals/PCB_AudioFrontEnd.stl",
+      "sha256": "39899072ee0cc9cb4993689284cb81260ff33cb4bd5588740d173de56b8a566a"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_U101.stl",
+      "sha256": "7700cb4a55e03b8ed8b2365afe687beaf7927f2901ffb1621ca65d01dd2cc5b0"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_U102.stl",
+      "sha256": "10ec673b8cfb44fb85b294db357e624eabfbc4d3ba76e9381d6c1e0610a94b5b"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_J101.stl",
+      "sha256": "49077a0d5930eacf0c90a30d22c4afa2e7b5304b1a09c9f48530b3db3ce7faaf"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_J102.stl",
+      "sha256": "20493ce1b418309a285f73641939dbb2576f0cde734630e5c90fcfddc97ed3ee"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_J103.stl",
+      "sha256": "ef120e1b8d58dc603e42de2ee32cc2982860fdf8c19995e0858346bae2fcb037"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_R103.stl",
+      "sha256": "4cc46cfe07e73342b6c1b1023ec9506d8961adaf5f684c58d39a9ce7b0da7574"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_R111.stl",
+      "sha256": "d2090c4ee3b5f710eafea536fb1e2bc924664511ecffbd73cb7969b218e8d15d"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_R112.stl",
+      "sha256": "32bb428526eb4dd4b79b473aeabe91514ac3cb9a2df1837149aba59ce7a96d37"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_R113.stl",
+      "sha256": "0d8d5b99f65cf5957fa520699e2467cc1c2bfc8fd48cc54eace26ecf0696b558"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_R114.stl",
+      "sha256": "6943f4872e55adb8e5b8817d5b73ee19316fff1ebb71df93d98e7d723554818b"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_R115.stl",
+      "sha256": "567e1dc60fcc58e0edd2c94356edd7516740b24f91f32da93d36b00a2dfeb714"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_R116.stl",
+      "sha256": "b6279e060a58857ef31c4ba8963840542c1187876c5519e81eebf574c31483cd"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_R118.stl",
+      "sha256": "fcf3224a25c6278dcd8cd0b5ecc699299f10c12f8cce9fb3c54adfed365e5c68"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_R119.stl",
+      "sha256": "c160e91e62673cb20a12389f14e4d059d31f81a5b4c5faaa76418aa5e507cf64"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_R120.stl",
+      "sha256": "9f150af3b0573fcb3e69a72d99b892100abe2c01dad0e931c61300389b4e1826"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_R121.stl",
+      "sha256": "6a1240b0ae1971d74ca864c2cae021213b6760b2c74dc706ef889cbc8e0a27fe"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_R122.stl",
+      "sha256": "7493be9668e0644492201c3d807a85c76aa7cdc51272416749a207011c9d2e26"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_C103.stl",
+      "sha256": "1328ab74181a37ca8d69ef8a47ed0269814254214478f2b5c94b9ca0a4ba35d0"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_C104.stl",
+      "sha256": "ba23f5d3d02778944bd31543b8ac5dcea9a38e78417fd6a76a95feb63ba2615e"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_C105.stl",
+      "sha256": "9d5fd807b020a5bd59f5247e5b52fcf676fa28467e04584aa30cd4b9f40b4b7b"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_C107.stl",
+      "sha256": "74ffb902b847a4a04fe201386fe283fad92fcc518dcb38b442f9175007a356a0"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_C117.stl",
+      "sha256": "e288536b71491f4b0eefee92711285fd862ba45183ab43bef3a306b099944da1"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_C120.stl",
+      "sha256": "f40b90de012e29d6b3b0fc9e9467d4a83d04914d07d51a0f60bd32922d7e87c4"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_C122.stl",
+      "sha256": "6dc98c6df2ebf64fd660a156928cea5d4fd253679cf18fb02a90695dd0df82c1"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_C123.stl",
+      "sha256": "440f32ef1d53dddc4ee97c0b62edc63dd636d25017bf23d0d6077b20efdc0917"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_C124.stl",
+      "sha256": "597b52325126674ff7d7d1e3cb96022497ecf6d83b4737a100814e969837e955"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_C125.stl",
+      "sha256": "5d78de5fa41106c9953b3df376bc96e041d97e4392a56483191c4387d229f613"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_C128.stl",
+      "sha256": "7c5a6b2ec8699565b42156901f0138b6371003e9f3b96ec9ef5e95156969c5d8"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_C130.stl",
+      "sha256": "8af2e93b7ecb9f1bc315600c1df16083d901ded2aadfdf3b9cc4dd69e991f099"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_C131.stl",
+      "sha256": "83622cec02c847fd6ffda4655b395fb8d34a819b12f0075a8ba6ac8731f176df"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_C133.stl",
+      "sha256": "9e1808fa68621a5c2632011b12b82e9a0059cfe5dad344498272391a257f7077"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_C134.stl",
+      "sha256": "ae7bb28a611b4917aa7516af59f757c77768cd0c9119e28a50ebfc48e5ae4d9e"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_C135.stl",
+      "sha256": "3c192521fb329296ae2508262c2ec4bf985ca1b5d0b17e7f168f58d03b1a82ee"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_C136.stl",
+      "sha256": "6bccb4db8d26160629118af1d28678d31a2fb4fde42c894fa919558f1efa10df"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_C138.stl",
+      "sha256": "6a1b8c8d9ef2b42d669fbd2f15940d329d5b4ad7645ffdde69c9b76830d82591"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_C139.stl",
+      "sha256": "4ef6be3e440cf7f77ba925d9c3b63d1e5e4133812588314c2bc593b29ba359b5"
+    },
+    {
+      "path": "mechanical/H6-body/internals/H6_01_carrier_with_leg_keys.stl",
+      "sha256": "97750ad19d61ff6e7acfbf18854f3f32b64ccf0b67efcc1d94319df484b63fc5"
+    },
+    {
+      "path": "mechanical/H6-body/internals/H4_02_removable_audio_stand_cradle.stl",
+      "sha256": "7f7bfb92261feabb3a4ecbc5cbc788353ea3370b0af3760622ba4dc2abd7cade"
+    },
+    {
+      "path": "mechanical/H6-body/internals/H4_10_main_nylon_nut_-1_21.stl",
+      "sha256": "0ffad2223e75047060092027e364af58d0eee9ad067913eeab4236bdc7832e8c"
+    },
+    {
+      "path": "mechanical/H6-body/internals/H4_11_main_nylon_screw_-1_21.stl",
+      "sha256": "30a182ee14cf8aa3ca7c8ef8ddd899fee75f707266205c303a25876b10050a0a"
+    },
+    {
+      "path": "mechanical/H6-body/internals/H4_12_cradle_nut_-1_91.stl",
+      "sha256": "e40742b524ebadab1dd19fdb1cde2482000742422f4a1c593c5b32488c0cc17c"
+    },
+    {
+      "path": "mechanical/H6-body/internals/H4_13_cradle_M2x10_-1_91.stl",
+      "sha256": "e2b3ccf6dc932cf98f1996e7f258dbe6f57cfeb0f990a82c450b0a46e1af025b"
+    },
+    {
+      "path": "mechanical/H6-body/internals/H4_12_cradle_nut_-1_107.stl",
+      "sha256": "b76484a0edf37574eac1fb5499377b5a3c2cd23f1cd995b9c61108fe299df112"
+    },
+    {
+      "path": "mechanical/H6-body/internals/H4_13_cradle_M2x10_-1_107.stl",
+      "sha256": "674a1dbc011cb76c8b2bf5326d22733a2aa3c7ecc06a323b718a972dec0e2163"
+    },
+    {
+      "path": "mechanical/H6-body/internals/H4_10_main_nylon_nut_1_21.stl",
+      "sha256": "471e27b8df7f34ab26f6399fa208cbfcd68bfcc23de3d342067c215221ef47c8"
+    },
+    {
+      "path": "mechanical/H6-body/internals/H4_11_main_nylon_screw_1_21.stl",
+      "sha256": "a010984f708e76913588c1e272ed284dbeda13a7728b9c7d18ea2be2f6b5639e"
+    },
+    {
+      "path": "mechanical/H6-body/internals/H4_12_cradle_nut_1_91.stl",
+      "sha256": "16ed8ccf51d46230d7248418d2ecb59314dfd9cee0231a0e74481717b24aa42b"
+    },
+    {
+      "path": "mechanical/H6-body/internals/H4_13_cradle_M2x10_1_91.stl",
+      "sha256": "07f79fe36f64f42d3de1805be1be462a54fb902f6f02160810477e163fb2d87e"
+    },
+    {
+      "path": "mechanical/H6-body/internals/H4_12_cradle_nut_1_107.stl",
+      "sha256": "f50a5e578f93429c4745daa31c44c04c8b4be5ce0836c85aecb7e7cfa50fe89e"
+    },
+    {
+      "path": "mechanical/H6-body/internals/H4_13_cradle_M2x10_1_107.stl",
+      "sha256": "74e6a905cf0b90a35b9ce6cd7558f1496054106ed2f93a08055d1bfe95c3701e"
+    },
+    {
+      "path": "mechanical/H6-body/internals/H4_14_audio_nut_-13_10.stl",
+      "sha256": "d408114cb662b18ce799cb0db9f6eb6dfd885b40e6bd0445674b1d8ab7f5cfea"
+    },
+    {
+      "path": "mechanical/H6-body/internals/H4_15_audio_M2x6_-13_10.stl",
+      "sha256": "08763a9fa0348b2190bca3c76f89ee85b92c7e9f1d5cd63010d62d9b6e509f02"
+    },
+    {
+      "path": "mechanical/H6-body/internals/H4_14_audio_nut_13_10.stl",
+      "sha256": "9e0f7161fcaa11d2274ba44e4d907b8b60a7ce5c06d72b0bfce94d34f9e3e7c6"
+    },
+    {
+      "path": "mechanical/H6-body/internals/H4_15_audio_M2x6_13_10.stl",
+      "sha256": "800c04c7962fa2a60d7262e3277d5ba773fa8cc929b65b6f0b7e6b6f7d21f147"
+    },
+    {
+      "path": "mechanical/H6-body/internals/REF_H4_speaker_max_envelope.stl",
+      "sha256": "d82ba77d35cae8350ce3ee52170493577eec14a816300cb2741e2660bf2bd537"
+    },
+    {
+      "path": "mechanical/H6-body/internals/H4_30_driver_front_gasket.stl",
+      "sha256": "e785c471b76ee598c27f3df41e2ca717fb59fcb1de1df65fe862c9e1180a6e86"
+    },
+    {
+      "path": "mechanical/H6-body/internals/H4_32_driver_radial_sleeve.stl",
+      "sha256": "a55b0877ea3bc93e6c87160ae3a709141fe14979150b59f51f8fcb206a38d8f4"
+    },
+    {
+      "path": "mechanical/H6-body/internals/H5_31_speaker_two_wire_gland.stl",
+      "sha256": "410b067684dcb0ced90c67174f38578684b0ed83a26a35aea9595bf7fc15587f"
+    },
+    {
+      "path": "mechanical/H6-body/harness/H5_FFC_20way_fold_envelope.stl",
+      "sha256": "1ca7a2279d5c68acbf23e723e6b7091b29b41d56e4e24ba56d1cf04eba53161c"
+    },
+    {
+      "path": "mechanical/H6-body/harness/H5_MicLeft_SH_wire_fan.stl",
+      "sha256": "2c95dea0da97fe029e63839a5162800e362d5dcb5c41377cd5888325dce1425b"
+    },
+    {
+      "path": "mechanical/H6-body/harness/H5_MicLeft_four_wire_bundle.stl",
+      "sha256": "04a7385690a55c1c69c309e360c84cfe8c7329c2a3a8ea42ef87caa316fafd2b"
+    },
+    {
+      "path": "mechanical/H6-body/harness/H5_MicRight_SH_wire_fan.stl",
+      "sha256": "1105367e612107517ab469e381d9044ef87f6b4a99a8de02de76184e92168003"
+    },
+    {
+      "path": "mechanical/H6-body/harness/H5_MicRight_four_wire_bundle.stl",
+      "sha256": "cbe926b0adfbaab8f705d15c32bc190f076f135674ae4154290ddda6f1ee517e"
+    },
+    {
+      "path": "mechanical/H6-body/harness/MATED_AudioFrontEnd_J102.stl",
+      "sha256": "866bafb3b38fa01f562379748948ce8d13e8738e7717d793de788954b1f6b624"
+    },
+    {
+      "path": "mechanical/H6-body/harness/MATED_AudioFrontEnd_J103.stl",
+      "sha256": "0213f4bbcaf584e982bea9222a0f08f79b716309d8a9c13fe43b328c6586bb91"
+    },
+    {
+      "path": "mechanical/H6-body/harness/MATED_MainPower_J3.stl",
+      "sha256": "3b3c2d171df623dcc1c509c5a6ce6b92e665df6dcecbb6e7f58f40fc668f113c"
+    },
+    {
+      "path": "mechanical/H6-body/harness/H5_speaker_PH_wire_fan.stl",
+      "sha256": "d26ff9d3906b9be3077d44b035f4f118b187e5172994f1a3bda2ce9dfd8bbf8c"
+    },
+    {
+      "path": "mechanical/H6-body/harness/H5_speaker_BTL_pair_to_gland.stl",
+      "sha256": "2f48931d19d2a14c69069a6a8287090aab07565fe8b1de3259961b52b95e0c47"
+    },
+    {
+      "path": "mechanical/H6-body/harness/H5_speaker_gland_lead_1.stl",
+      "sha256": "e91f364faf574234f0baafa59cffa5564ac5ec5e8e332fef036948a886ad96a2"
+    },
+    {
+      "path": "mechanical/H6-body/harness/H5_speaker_gland_lead_2.stl",
+      "sha256": "d86730028091dae6479626be822e17f9777d6c28b3c683fa8db49789984b28d7"
+    },
+    {
+      "path": "mechanical/H6-body/support/output/S4_05_hidden_upper_fork.stl",
+      "sha256": "e25d81f1495d333bd5e271fc6ee89940c624789f570f5583a72db4fde3ef1743"
+    },
+    {
+      "path": "mechanical/H6-body/support/output/S4_20_upper_spacer_1.stl",
+      "sha256": "1fb891f347765e5a17f01a05ce44893feee4bacadb0d7af23d370e4d16439137"
+    },
+    {
+      "path": "mechanical/H6-body/support/output/S4_21_upper_M3_nut_1.stl",
+      "sha256": "549b7abcc41df30efb2963d3b0c741eebc2ca49c967d0ea4e94ed3838ea010ed"
+    },
+    {
+      "path": "mechanical/H6-body/support/output/S4_22_M3x12_upper_screw_1.stl",
+      "sha256": "11c062443a9e01a0f812326b4341684210147941c483529d361de3605c280c02"
+    },
+    {
+      "path": "mechanical/H6-body/support/output/S4_20_upper_spacer_2.stl",
+      "sha256": "06fb1a6595903e58aca7e0d6696be8a596bbb0374bf20b6a58ee194a23d95cc2"
+    },
+    {
+      "path": "mechanical/H6-body/support/output/S4_21_upper_M3_nut_2.stl",
+      "sha256": "24117275ec0d1e3bca22ca4506a86b56a528d79de90ccf5480a396995786565e"
+    },
+    {
+      "path": "mechanical/H6-body/support/output/S4_22_M3x12_upper_screw_2.stl",
+      "sha256": "05e451d64ff085d0030de0636c465901b8393323d8ce27cbdece281f96a12469"
+    },
+    {
+      "path": "mechanical/H6-body/support/output/S4_20_upper_spacer_3.stl",
+      "sha256": "33e287a57278ec2bf9b241bcff3a36a9bf6d8d98d6fd4360ac03bfc8c7f6cb9e"
+    },
+    {
+      "path": "mechanical/H6-body/support/output/S4_21_upper_M3_nut_3.stl",
+      "sha256": "8a77b6373d56ce21cb7cd831ec1af40c302afab073a113ca0c88e1f81d62cda1"
+    },
+    {
+      "path": "mechanical/H6-body/support/output/S4_22_M3x12_upper_screw_3.stl",
+      "sha256": "1ca1df069fa8b8a6f8943f8014f913eed35d3db211201a0cf5290666a87cc07c"
+    },
+    {
+      "path": "mechanical/H6-body/support/output/S4_20_upper_spacer_4.stl",
+      "sha256": "6266b7eddaa6f063dcaf5248e33894bf2ca60de2f710c01102401998f9f00e9e"
+    },
+    {
+      "path": "mechanical/H6-body/support/output/S4_21_upper_M3_nut_4.stl",
+      "sha256": "b064379bef143c23278ad6ae27853090e3a8f484bacc202f6082d5d37f16425a"
+    },
+    {
+      "path": "mechanical/H6-body/support/output/S4_22_M3x12_upper_screw_4.stl",
+      "sha256": "0d99a74a9044dd7b4632a9831d415a2314c31c962c6b94bb8c40e418b4c1f8df"
+    },
+    {
+      "path": "mechanical/H6-body/cover-hardware/H4_cover_M2x8_1.stl",
+      "sha256": "a04019e65e7726b18d558298e3836124b4ea10060174721b484703b4095f01fd"
+    },
+    {
+      "path": "mechanical/H6-body/cover-hardware/H4_cover_M2nut_1.stl",
+      "sha256": "f9cda417a8d790cbbef537a1b368d1593cfc68c3ae1a67f3b77eac23bb7cd8e3"
+    },
+    {
+      "path": "mechanical/H6-body/cover-hardware/H4_cover_M2x8_2.stl",
+      "sha256": "2d4c5d8254be9694690706af4cdc35408df82714a1d0b64035615e08f58534c6"
+    },
+    {
+      "path": "mechanical/H6-body/cover-hardware/H4_cover_M2nut_2.stl",
+      "sha256": "db9c3d609306613559313bd8efda84a2fb586267389b868d3f5653c30d9b4c30"
+    },
+    {
+      "path": "mechanical/H6-body/cover-hardware/H4_cover_M2x10_3.stl",
+      "sha256": "451f75daa165f0c2d69d9e4df9481163d3c5ec9abb5f569543f0db9a6246d620"
+    },
+    {
+      "path": "mechanical/H6-body/cover-hardware/H4_cover_M2nut_3.stl",
+      "sha256": "753fe6b44d1c2b0f8b6252fa6fa6cde82f4359ecbddf3fd938e17558ea82be3c"
+    },
+    {
+      "path": "mechanical/H6-body/cover-hardware/H4_cover_M2x10_4.stl",
+      "sha256": "c1a3257e53c29add2505b174c7c47b30cae4c9b655a24d77fd6e691e9ae7833e"
+    },
+    {
+      "path": "mechanical/H6-body/cover-hardware/H4_cover_M2nut_4.stl",
+      "sha256": "592ceaa41394f656b181bd3ab2894cbc74950b0e8376f4d3e0cbecabac71b573"
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_skirt_final.stl",
+      "sha256": "2112cc6a7916b7f99a4747bff1abb1f2835d5eaccfe4f842eac64d55f6863dee"
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_removable_bezel_final.stl",
+      "sha256": "704a14aaa1559ac82d9e9ce735d6e5a89693c5bed14355e39704b71414795fa3"
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_left_arm_final.stl",
+      "sha256": "4aa105f6ee1832ffc8655a81f883d84f8a7f8744fe053be8d996868c37e8250b"
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_right_arm_final.stl",
+      "sha256": "04d13cf678bc214145d9f9a8d601bdca6d66dbf04a63b2ecfbee263f3346f70e"
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_left_leg_shoe_final.stl",
+      "sha256": "ef8eb5b04daa5364f50600764812a05f6ecaf79fab12e4dbe4d424f2a6141db9"
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_right_leg_shoe_final.stl",
+      "sha256": "120bcfdd07d20df7c54d7449442d09ca6accce6e4159923f18db0eb4247183dc"
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_rear_hair_final.stl",
+      "sha256": "bc05db57b5e1f2de7f4e05b4e7f7fa798feb476819fab5ac9a39a2b078f2087c"
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_bang_magnet.stl",
+      "sha256": "47b54c58e00525852d1a453bdbcbb2a48f07151911d932e9567c62238ba495fc"
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_head_bang_magnet.stl",
+      "sha256": "d24e25a0071226621513b5c58bd57f5476243aefb9b482d63b3c6c424bf26fb4"
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_rightlock_magnet.stl",
+      "sha256": "68758337322296df679b941339fc9a61a30291486f520bdf6ff3b96385517d82"
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_head_rightlock_magnet.stl",
+      "sha256": "d12008371127a1e067ac6fe3ca6fe10a49191a6c60e3a023b5ad2cddb2c6ab41"
+    }
+  ],
+  "registered_objects": 330,
+  "loaded_nearby_objects": 184,
+  "P04_static_near_obstacles": [
+    "PCB_MainPower",
+    "ENV_MainPower_U1",
+    "ENV_MainPower_J2",
+    "ENV_MainPower_J1",
+    "ENV_MainPower_J3",
+    "ENV_MainPower_U5",
+    "ENV_MainPower_U2",
+    "ENV_MainPower_L1",
+    "ENV_MainPower_U6",
+    "ENV_MainPower_U7",
+    "ENV_MainPower_U4",
+    "ENV_MainPower_D1",
+    "ENV_MainPower_D4",
+    "ENV_MainPower_FB1",
+    "ENV_MainPower_SW4",
+    "ENV_MainPower_SW3",
+    "ENV_MainPower_Q1",
+    "ENV_MainPower_Q2",
+    "ENV_MainPower_C9",
+    "ENV_MainPower_C14",
+    "ENV_MainPower_C24",
+    "ENV_MainPower_LED1",
+    "ENV_MainPower_D2",
+    "ENV_MainPower_D3",
+    "ENV_MainPower_R3",
+    "ENV_MainPower_R4",
+    "ENV_MainPower_R5",
+    "ENV_MainPower_R6",
+    "ENV_MainPower_R7",
+    "ENV_MainPower_R8",
+    "ENV_MainPower_R9",
+    "ENV_MainPower_R10",
+    "ENV_MainPower_R11",
+    "ENV_MainPower_R12",
+    "ENV_MainPower_R13",
+    "ENV_MainPower_R14",
+    "ENV_MainPower_R15",
+    "ENV_MainPower_R16",
+    "ENV_MainPower_R17",
+    "ENV_MainPower_R18",
+    "ENV_MainPower_R21",
+    "ENV_MainPower_R22",
+    "ENV_MainPower_R23",
+    "ENV_MainPower_R24",
+    "ENV_MainPower_R25",
+    "ENV_MainPower_R32",
+    "ENV_MainPower_R33",
+    "ENV_MainPower_R34",
+    "ENV_MainPower_R35",
+    "ENV_MainPower_R36",
+    "ENV_MainPower_R37",
+    "ENV_MainPower_R38",
+    "ENV_MainPower_R39",
+    "ENV_MainPower_R42",
+    "ENV_MainPower_R43",
+    "ENV_MainPower_R44",
+    "ENV_MainPower_R1",
+    "ENV_MainPower_R2",
+    "ENV_MainPower_R26",
+    "ENV_MainPower_R27",
+    "ENV_MainPower_R28",
+    "ENV_MainPower_R29",
+    "ENV_MainPower_R30",
+    "ENV_MainPower_R31",
+    "ENV_MainPower_R40",
+    "ENV_MainPower_R41",
+    "ENV_MainPower_C1",
+    "ENV_MainPower_C2",
+    "ENV_MainPower_C3",
+    "ENV_MainPower_C4",
+    "ENV_MainPower_C5",
+    "ENV_MainPower_C6",
+    "ENV_MainPower_C7",
+    "ENV_MainPower_C8",
+    "ENV_MainPower_C10",
+    "ENV_MainPower_C15",
+    "ENV_MainPower_C20",
+    "ENV_MainPower_C21",
+    "ENV_MainPower_C22",
+    "ENV_MainPower_C23",
+    "PCB_AudioFrontEnd",
+    "ENV_AudioFrontEnd_U101",
+    "ENV_AudioFrontEnd_U102",
+    "ENV_AudioFrontEnd_J101",
+    "ENV_AudioFrontEnd_J102",
+    "ENV_AudioFrontEnd_J103",
+    "ENV_AudioFrontEnd_R103",
+    "ENV_AudioFrontEnd_R111",
+    "ENV_AudioFrontEnd_R112",
+    "ENV_AudioFrontEnd_R113",
+    "ENV_AudioFrontEnd_R114",
+    "ENV_AudioFrontEnd_R115",
+    "ENV_AudioFrontEnd_R116",
+    "ENV_AudioFrontEnd_R118",
+    "ENV_AudioFrontEnd_R119",
+    "ENV_AudioFrontEnd_R120",
+    "ENV_AudioFrontEnd_R121",
+    "ENV_AudioFrontEnd_R122",
+    "ENV_AudioFrontEnd_C103",
+    "ENV_AudioFrontEnd_C104",
+    "ENV_AudioFrontEnd_C105",
+    "ENV_AudioFrontEnd_C107",
+    "ENV_AudioFrontEnd_C117",
+    "ENV_AudioFrontEnd_C120",
+    "ENV_AudioFrontEnd_C122",
+    "ENV_AudioFrontEnd_C123",
+    "ENV_AudioFrontEnd_C124",
+    "ENV_AudioFrontEnd_C125",
+    "ENV_AudioFrontEnd_C128",
+    "ENV_AudioFrontEnd_C130",
+    "ENV_AudioFrontEnd_C131",
+    "ENV_AudioFrontEnd_C133",
+    "ENV_AudioFrontEnd_C134",
+    "ENV_AudioFrontEnd_C135",
+    "ENV_AudioFrontEnd_C136",
+    "ENV_AudioFrontEnd_C138",
+    "ENV_AudioFrontEnd_C139",
+    "H6_01_carrier_with_leg_keys",
+    "H4_02_removable_audio_stand_cradle",
+    "H4_10_main_nylon_nut_-1_21",
+    "H4_11_main_nylon_screw_-1_21",
+    "H4_12_cradle_nut_-1_91",
+    "H4_13_cradle_M2x10_-1_91",
+    "H4_12_cradle_nut_-1_107",
+    "H4_13_cradle_M2x10_-1_107",
+    "H4_10_main_nylon_nut_1_21",
+    "H4_11_main_nylon_screw_1_21",
+    "H4_12_cradle_nut_1_91",
+    "H4_13_cradle_M2x10_1_91",
+    "H4_12_cradle_nut_1_107",
+    "H4_13_cradle_M2x10_1_107",
+    "H4_14_audio_nut_-13_10",
+    "H4_15_audio_M2x6_-13_10",
+    "H4_14_audio_nut_13_10",
+    "H4_15_audio_M2x6_13_10",
+    "REF_H4_speaker_max_envelope",
+    "H4_30_driver_front_gasket",
+    "H4_32_driver_radial_sleeve",
+    "H5_31_speaker_two_wire_gland",
+    "H5_FFC_20way_fold_envelope",
+    "H5_MicLeft_SH_wire_fan",
+    "H5_MicLeft_four_wire_bundle",
+    "H5_MicRight_SH_wire_fan",
+    "H5_MicRight_four_wire_bundle",
+    "MATED_AudioFrontEnd_J102",
+    "MATED_AudioFrontEnd_J103",
+    "MATED_MainPower_J3",
+    "H5_speaker_PH_wire_fan",
+    "H5_speaker_BTL_pair_to_gland",
+    "H5_speaker_gland_lead_1",
+    "H5_speaker_gland_lead_2",
+    "S4_05_hidden_upper_fork",
+    "S4_20_upper_spacer_1",
+    "S4_21_upper_M3_nut_1",
+    "S4_22_M3x12_upper_screw_1",
+    "S4_20_upper_spacer_2",
+    "S4_21_upper_M3_nut_2",
+    "S4_22_M3x12_upper_screw_2",
+    "S4_20_upper_spacer_3",
+    "S4_21_upper_M3_nut_3",
+    "S4_22_M3x12_upper_screw_3",
+    "S4_20_upper_spacer_4",
+    "S4_21_upper_M3_nut_4",
+    "S4_22_M3x12_upper_screw_4",
+    "H4_cover_M2x8_1",
+    "H4_cover_M2nut_1",
+    "H4_cover_M2x8_2",
+    "H4_cover_M2nut_2",
+    "H4_cover_M2x10_3",
+    "H4_cover_M2nut_3",
+    "H4_cover_M2x10_4",
+    "H4_cover_M2nut_4",
+    "H6_skirt_final",
+    "H6_removable_bezel_final",
+    "H6_left_arm_final",
+    "H6_right_arm_final",
+    "H6_left_leg_shoe_final",
+    "H6_right_leg_shoe_final",
+    "H6_rear_hair_final"
+  ],
+  "static_hits_over0p01": [],
+  "static_small_intersections": [
+    {
+      "obstacle": "H6_removable_bezel_final",
+      "intersection_mm3": 1.9890704299011472e-07,
+      "bounds_mm": null
+    }
+  ],
+  "paths": [
+    {
+      "id": "P04_COVER_AFTER_HEAD_REAR_TORSO_AND_FOUR_COVER_SCREWS",
+      "moving": "H6_rear_cover_final",
+      "distance_plusY_mm": 50.0,
+      "step_mm": 0.25,
+      "total_nominal_poses": 201,
+      "retained_names": [
+        "ENV_AudioFrontEnd_C101",
+        "ENV_AudioFrontEnd_C102",
+        "ENV_AudioFrontEnd_C103",
+        "ENV_AudioFrontEnd_C104",
+        "ENV_AudioFrontEnd_C105",
+        "ENV_AudioFrontEnd_C106",
+        "ENV_AudioFrontEnd_C107",
+        "ENV_AudioFrontEnd_C108",
+        "ENV_AudioFrontEnd_C109",
+        "ENV_AudioFrontEnd_C110",
+        "ENV_AudioFrontEnd_C112",
+        "ENV_AudioFrontEnd_C113",
+        "ENV_AudioFrontEnd_C115",
+        "ENV_AudioFrontEnd_C116",
+        "ENV_AudioFrontEnd_C117",
+        "ENV_AudioFrontEnd_C118",
+        "ENV_AudioFrontEnd_C119",
+        "ENV_AudioFrontEnd_C120",
+        "ENV_AudioFrontEnd_C121",
+        "ENV_AudioFrontEnd_C122",
+        "ENV_AudioFrontEnd_C123",
+        "ENV_AudioFrontEnd_C124",
+        "ENV_AudioFrontEnd_C125",
+        "ENV_AudioFrontEnd_C126",
+        "ENV_AudioFrontEnd_C127",
+        "ENV_AudioFrontEnd_C128",
+        "ENV_AudioFrontEnd_C129",
+        "ENV_AudioFrontEnd_C130",
+        "ENV_AudioFrontEnd_C131",
+        "ENV_AudioFrontEnd_C132",
+        "ENV_AudioFrontEnd_C133",
+        "ENV_AudioFrontEnd_C134",
+        "ENV_AudioFrontEnd_C135",
+        "ENV_AudioFrontEnd_C136",
+        "ENV_AudioFrontEnd_C137",
+        "ENV_AudioFrontEnd_C138",
+        "ENV_AudioFrontEnd_C139",
+        "ENV_AudioFrontEnd_J101",
+        "ENV_AudioFrontEnd_J102",
+        "ENV_AudioFrontEnd_J103",
+        "ENV_AudioFrontEnd_R101",
+        "ENV_AudioFrontEnd_R102",
+        "ENV_AudioFrontEnd_R103",
+        "ENV_AudioFrontEnd_R104",
+        "ENV_AudioFrontEnd_R105",
+        "ENV_AudioFrontEnd_R106",
+        "ENV_AudioFrontEnd_R107",
+        "ENV_AudioFrontEnd_R108",
+        "ENV_AudioFrontEnd_R109",
+        "ENV_AudioFrontEnd_R110",
+        "ENV_AudioFrontEnd_R111",
+        "ENV_AudioFrontEnd_R112",
+        "ENV_AudioFrontEnd_R113",
+        "ENV_AudioFrontEnd_R114",
+        "ENV_AudioFrontEnd_R115",
+        "ENV_AudioFrontEnd_R116",
+        "ENV_AudioFrontEnd_R117",
+        "ENV_AudioFrontEnd_R118",
+        "ENV_AudioFrontEnd_R119",
+        "ENV_AudioFrontEnd_R120",
+        "ENV_AudioFrontEnd_R121",
+        "ENV_AudioFrontEnd_R122",
+        "ENV_AudioFrontEnd_U101",
+        "ENV_AudioFrontEnd_U102",
+        "ENV_AudioFrontEnd_U103",
+        "ENV_AudioFrontEnd_U104",
+        "ENV_MainPower_C1",
+        "ENV_MainPower_C10",
+        "ENV_MainPower_C11",
+        "ENV_MainPower_C12",
+        "ENV_MainPower_C14",
+        "ENV_MainPower_C15",
+        "ENV_MainPower_C17",
+        "ENV_MainPower_C18",
+        "ENV_MainPower_C19",
+        "ENV_MainPower_C2",
+        "ENV_MainPower_C20",
+        "ENV_MainPower_C21",
+        "ENV_MainPower_C22",
+        "ENV_MainPower_C23",
+        "ENV_MainPower_C24",
+        "ENV_MainPower_C3",
+        "ENV_MainPower_C4",
+        "ENV_MainPower_C5",
+        "ENV_MainPower_C6",
+        "ENV_MainPower_C7",
+        "ENV_MainPower_C8",
+        "ENV_MainPower_C9",
+        "ENV_MainPower_D1",
+        "ENV_MainPower_D2",
+        "ENV_MainPower_D3",
+        "ENV_MainPower_D4",
+        "ENV_MainPower_FB1",
+        "ENV_MainPower_J1",
+        "ENV_MainPower_J2",
+        "ENV_MainPower_J3",
+        "ENV_MainPower_L1",
+        "ENV_MainPower_LED1",
+        "ENV_MainPower_Q1",
+        "ENV_MainPower_Q2",
+        "ENV_MainPower_R1",
+        "ENV_MainPower_R10",
+        "ENV_MainPower_R11",
+        "ENV_MainPower_R12",
+        "ENV_MainPower_R13",
+        "ENV_MainPower_R14",
+        "ENV_MainPower_R15",
+        "ENV_MainPower_R16",
+        "ENV_MainPower_R17",
+        "ENV_MainPower_R18",
+        "ENV_MainPower_R2",
+        "ENV_MainPower_R21",
+        "ENV_MainPower_R22",
+        "ENV_MainPower_R23",
+        "ENV_MainPower_R24",
+        "ENV_MainPower_R25",
+        "ENV_MainPower_R26",
+        "ENV_MainPower_R27",
+        "ENV_MainPower_R28",
+        "ENV_MainPower_R29",
+        "ENV_MainPower_R3",
+        "ENV_MainPower_R30",
+        "ENV_MainPower_R31",
+        "ENV_MainPower_R32",
+        "ENV_MainPower_R33",
+        "ENV_MainPower_R34",
+        "ENV_MainPower_R35",
+        "ENV_MainPower_R36",
+        "ENV_MainPower_R37",
+        "ENV_MainPower_R38",
+        "ENV_MainPower_R39",
+        "ENV_MainPower_R4",
+        "ENV_MainPower_R40",
+        "ENV_MainPower_R41",
+        "ENV_MainPower_R42",
+        "ENV_MainPower_R43",
+        "ENV_MainPower_R44",
+        "ENV_MainPower_R5",
+        "ENV_MainPower_R6",
+        "ENV_MainPower_R7",
+        "ENV_MainPower_R8",
+        "ENV_MainPower_R9",
+        "ENV_MainPower_SW1",
+        "ENV_MainPower_SW2",
+        "ENV_MainPower_SW3",
+        "ENV_MainPower_SW4",
+        "ENV_MainPower_U1",
+        "ENV_MainPower_U2",
+        "ENV_MainPower_U4",
+        "ENV_MainPower_U5",
+        "ENV_MainPower_U6",
+        "ENV_MainPower_U7",
+        "ENV_MicLeft_C111",
+        "ENV_MicLeft_MIC101",
+        "ENV_MicRight_C114",
+        "ENV_MicRight_MIC102",
+        "H4_02_removable_audio_stand_cradle",
+        "H4_10_main_nylon_nut_-1_-11",
+        "H4_10_main_nylon_nut_-1_21",
+        "H4_10_main_nylon_nut_1_-11",
+        "H4_10_main_nylon_nut_1_21",
+        "H4_11_main_nylon_screw_-1_-11",
+        "H4_11_main_nylon_screw_-1_21",
+        "H4_11_main_nylon_screw_1_-11",
+        "H4_11_main_nylon_screw_1_21",
+        "H4_12_cradle_nut_-1_107",
+        "H4_12_cradle_nut_-1_91",
+        "H4_12_cradle_nut_1_107",
+        "H4_12_cradle_nut_1_91",
+        "H4_13_cradle_M2x10_-1_107",
+        "H4_13_cradle_M2x10_-1_91",
+        "H4_13_cradle_M2x10_1_107",
+        "H4_13_cradle_M2x10_1_91",
+        "H4_14_audio_nut_-13_-9",
+        "H4_14_audio_nut_-13_10",
+        "H4_14_audio_nut_13_-9",
+        "H4_14_audio_nut_13_10",
+        "H4_15_audio_M2x6_-13_-9",
+        "H4_15_audio_M2x6_-13_10",
+        "H4_15_audio_M2x6_13_-9",
+        "H4_15_audio_M2x6_13_10",
+        "H4_30_driver_front_gasket",
+        "H4_32_driver_radial_sleeve",
+        "H4_cover_M2nut_1",
+        "H4_cover_M2nut_2",
+        "H4_cover_M2nut_3",
+        "H4_cover_M2nut_4",
+        "H5_16_torso_M2nut_-8",
+        "H5_16_torso_M2nut_8",
+        "H5_17_torso_M2x6_-8",
+        "H5_17_torso_M2x6_8",
+        "H5_31_speaker_two_wire_gland",
+        "H5_FFC_20way_fold_envelope",
+        "H5_MicLeft_CHECK_solder_A_1",
+        "H5_MicLeft_CHECK_solder_A_2",
+        "H5_MicLeft_CHECK_solder_A_3",
+        "H5_MicLeft_CHECK_solder_A_4",
+        "H5_MicLeft_CHECK_solder_B_1",
+        "H5_MicLeft_CHECK_solder_B_2",
+        "H5_MicLeft_CHECK_solder_B_3",
+        "H5_MicLeft_CHECK_solder_B_4",
+        "H5_MicLeft_MIC_M2_nut",
+        "H5_MicLeft_MIC_M2x5_rear_screw",
+        "H5_MicLeft_MIC_edge_pad_L",
+        "H5_MicLeft_MIC_edge_pad_R",
+        "H5_MicLeft_MIC_rear_pressure_plate",
+        "H5_MicLeft_SH_wire_fan",
+        "H5_MicLeft_bonded_wire_relief_1",
+        "H5_MicLeft_bonded_wire_relief_2",
+        "H5_MicLeft_four_wire_bundle",
+        "H5_MicLeft_sealed_port_boot",
+        "H5_MicLeft_solder_tail_1",
+        "H5_MicLeft_solder_tail_2",
+        "H5_MicLeft_solder_tail_3",
+        "H5_MicLeft_solder_tail_4",
+        "H5_MicRight_CHECK_solder_A_1",
+        "H5_MicRight_CHECK_solder_A_2",
+        "H5_MicRight_CHECK_solder_A_3",
+        "H5_MicRight_CHECK_solder_A_4",
+        "H5_MicRight_CHECK_solder_B_1",
+        "H5_MicRight_CHECK_solder_B_2",
+        "H5_MicRight_CHECK_solder_B_3",
+        "H5_MicRight_CHECK_solder_B_4",
+        "H5_MicRight_MIC_M2_nut",
+        "H5_MicRight_MIC_M2x5_rear_screw",
+        "H5_MicRight_MIC_edge_pad_L",
+        "H5_MicRight_MIC_edge_pad_R",
+        "H5_MicRight_MIC_rear_pressure_plate",
+        "H5_MicRight_SH_wire_fan",
+        "H5_MicRight_bonded_wire_relief_1",
+        "H5_MicRight_bonded_wire_relief_2",
+        "H5_MicRight_four_wire_bundle",
+        "H5_MicRight_sealed_port_boot",
+        "H5_MicRight_solder_tail_1",
+        "H5_MicRight_solder_tail_2",
+        "H5_MicRight_solder_tail_3",
+        "H5_MicRight_solder_tail_4",
+        "H5_speaker_BTL_pair_to_gland",
+        "H5_speaker_PH_wire_fan",
+        "H5_speaker_gland_lead_1",
+        "H5_speaker_gland_lead_2",
+        "H5_torso_rear_M2nut_1",
+        "H5_torso_rear_M2nut_2",
+        "H6_01_carrier_with_leg_keys",
+        "H6_Left_arm_M2_nut",
+        "H6_Left_arm_M2x6_screw",
+        "H6_Right_arm_M2_nut",
+        "H6_Right_arm_M2x6_screw",
+        "H6_left_arm_final",
+        "H6_left_leg_shoe_final",
+        "H6_neck_M2_captive_nut",
+        "H6_removable_bezel_final",
+        "H6_right_arm_final",
+        "H6_right_leg_shoe_final",
+        "H6_skirt_final",
+        "H6_torso_front_final",
+        "MATED_AudioFrontEnd_J102",
+        "MATED_AudioFrontEnd_J103",
+        "MATED_MainPower_J3",
+        "PCB_AudioFrontEnd",
+        "PCB_MainPower",
+        "PCB_MicLeft",
+        "PCB_MicRight",
+        "REF_H4_speaker_max_envelope",
+        "S4_04_rear_angle",
+        "S4_05_hidden_upper_fork",
+        "S4_12_M3x10_root_countersunk_1",
+        "S4_12_M3x10_root_countersunk_2",
+        "S4_20_upper_spacer_1",
+        "S4_20_upper_spacer_2",
+        "S4_20_upper_spacer_3",
+        "S4_20_upper_spacer_4",
+        "S4_21_upper_M3_nut_1",
+        "S4_21_upper_M3_nut_2",
+        "S4_21_upper_M3_nut_3",
+        "S4_21_upper_M3_nut_4",
+        "S4_22_M3x12_upper_screw_1",
+        "S4_22_M3x12_upper_screw_2",
+        "S4_22_M3x12_upper_screw_3",
+        "S4_22_M3x12_upper_screw_4",
+        "S6_01_upper_case",
+        "S6_02_bottom_cover",
+        "S6_03_steel_ballast_12mm",
+        "S6_06_foot_pad_1",
+        "S6_06_foot_pad_2",
+        "S6_06_foot_pad_3",
+        "S6_07_M3x12_hex_foot_bolt_1",
+        "S6_07_M3x12_hex_foot_bolt_2",
+        "S6_07_M3x12_hex_foot_bolt_3",
+        "S6_08_level_nut_1",
+        "S6_08_level_nut_2",
+        "S6_08_level_nut_3",
+        "S6_09_foot_spacer_1",
+        "S6_09_foot_spacer_2",
+        "S6_09_foot_spacer_3",
+        "S6_10_root_washer_1",
+        "S6_10_root_washer_2",
+        "S6_10_root_washer_3",
+        "S6_10_root_washer_4",
+        "S6_11_M3x18_root_screw_1",
+        "S6_11_M3x18_root_screw_2",
+        "S6_11_M3x18_root_screw_3",
+        "S6_11_M3x18_root_screw_4",
+        "S6_13_cover_nut_1",
+        "S6_13_cover_nut_2",
+        "S6_13_cover_nut_3",
+        "S6_13_cover_nut_4",
+        "S6_14_M2p5x6_cover_screw_1",
+        "S6_14_M2p5x6_cover_screw_2",
+        "S6_14_M2p5x6_cover_screw_3",
+        "S6_14_M2p5x6_cover_screw_4"
+      ],
+      "near_obstacles": [
+        "ENV_AudioFrontEnd_C103",
+        "ENV_AudioFrontEnd_C104",
+        "ENV_AudioFrontEnd_C105",
+        "ENV_AudioFrontEnd_C107",
+        "ENV_AudioFrontEnd_C117",
+        "ENV_AudioFrontEnd_C120",
+        "ENV_AudioFrontEnd_C122",
+        "ENV_AudioFrontEnd_C123",
+        "ENV_AudioFrontEnd_C124",
+        "ENV_AudioFrontEnd_C125",
+        "ENV_AudioFrontEnd_C128",
+        "ENV_AudioFrontEnd_C130",
+        "ENV_AudioFrontEnd_C131",
+        "ENV_AudioFrontEnd_C133",
+        "ENV_AudioFrontEnd_C134",
+        "ENV_AudioFrontEnd_C135",
+        "ENV_AudioFrontEnd_C136",
+        "ENV_AudioFrontEnd_C138",
+        "ENV_AudioFrontEnd_C139",
+        "ENV_AudioFrontEnd_J101",
+        "ENV_AudioFrontEnd_J102",
+        "ENV_AudioFrontEnd_J103",
+        "ENV_AudioFrontEnd_R103",
+        "ENV_AudioFrontEnd_R111",
+        "ENV_AudioFrontEnd_R112",
+        "ENV_AudioFrontEnd_R113",
+        "ENV_AudioFrontEnd_R114",
+        "ENV_AudioFrontEnd_R115",
+        "ENV_AudioFrontEnd_R116",
+        "ENV_AudioFrontEnd_R118",
+        "ENV_AudioFrontEnd_R119",
+        "ENV_AudioFrontEnd_R120",
+        "ENV_AudioFrontEnd_R121",
+        "ENV_AudioFrontEnd_R122",
+        "ENV_AudioFrontEnd_U101",
+        "ENV_AudioFrontEnd_U102",
+        "ENV_MainPower_C1",
+        "ENV_MainPower_C10",
+        "ENV_MainPower_C14",
+        "ENV_MainPower_C15",
+        "ENV_MainPower_C2",
+        "ENV_MainPower_C20",
+        "ENV_MainPower_C21",
+        "ENV_MainPower_C22",
+        "ENV_MainPower_C23",
+        "ENV_MainPower_C24",
+        "ENV_MainPower_C3",
+        "ENV_MainPower_C4",
+        "ENV_MainPower_C5",
+        "ENV_MainPower_C6",
+        "ENV_MainPower_C7",
+        "ENV_MainPower_C8",
+        "ENV_MainPower_C9",
+        "ENV_MainPower_D1",
+        "ENV_MainPower_D2",
+        "ENV_MainPower_D3",
+        "ENV_MainPower_D4",
+        "ENV_MainPower_FB1",
+        "ENV_MainPower_J1",
+        "ENV_MainPower_J2",
+        "ENV_MainPower_J3",
+        "ENV_MainPower_L1",
+        "ENV_MainPower_LED1",
+        "ENV_MainPower_Q1",
+        "ENV_MainPower_Q2",
+        "ENV_MainPower_R1",
+        "ENV_MainPower_R10",
+        "ENV_MainPower_R11",
+        "ENV_MainPower_R12",
+        "ENV_MainPower_R13",
+        "ENV_MainPower_R14",
+        "ENV_MainPower_R15",
+        "ENV_MainPower_R16",
+        "ENV_MainPower_R17",
+        "ENV_MainPower_R18",
+        "ENV_MainPower_R2",
+        "ENV_MainPower_R21",
+        "ENV_MainPower_R22",
+        "ENV_MainPower_R23",
+        "ENV_MainPower_R24",
+        "ENV_MainPower_R25",
+        "ENV_MainPower_R26",
+        "ENV_MainPower_R27",
+        "ENV_MainPower_R28",
+        "ENV_MainPower_R29",
+        "ENV_MainPower_R3",
+        "ENV_MainPower_R30",
+        "ENV_MainPower_R31",
+        "ENV_MainPower_R32",
+        "ENV_MainPower_R33",
+        "ENV_MainPower_R34",
+        "ENV_MainPower_R35",
+        "ENV_MainPower_R36",
+        "ENV_MainPower_R37",
+        "ENV_MainPower_R38",
+        "ENV_MainPower_R39",
+        "ENV_MainPower_R4",
+        "ENV_MainPower_R40",
+        "ENV_MainPower_R41",
+        "ENV_MainPower_R42",
+        "ENV_MainPower_R43",
+        "ENV_MainPower_R44",
+        "ENV_MainPower_R5",
+        "ENV_MainPower_R6",
+        "ENV_MainPower_R7",
+        "ENV_MainPower_R8",
+        "ENV_MainPower_R9",
+        "ENV_MainPower_SW3",
+        "ENV_MainPower_SW4",
+        "ENV_MainPower_U1",
+        "ENV_MainPower_U2",
+        "ENV_MainPower_U4",
+        "ENV_MainPower_U5",
+        "ENV_MainPower_U6",
+        "ENV_MainPower_U7",
+        "H4_02_removable_audio_stand_cradle",
+        "H4_10_main_nylon_nut_-1_21",
+        "H4_10_main_nylon_nut_1_21",
+        "H4_11_main_nylon_screw_-1_21",
+        "H4_11_main_nylon_screw_1_21",
+        "H4_12_cradle_nut_-1_107",
+        "H4_12_cradle_nut_-1_91",
+        "H4_12_cradle_nut_1_107",
+        "H4_12_cradle_nut_1_91",
+        "H4_13_cradle_M2x10_-1_107",
+        "H4_13_cradle_M2x10_-1_91",
+        "H4_13_cradle_M2x10_1_107",
+        "H4_13_cradle_M2x10_1_91",
+        "H4_14_audio_nut_-13_10",
+        "H4_14_audio_nut_13_10",
+        "H4_15_audio_M2x6_-13_10",
+        "H4_15_audio_M2x6_13_10",
+        "H4_30_driver_front_gasket",
+        "H4_32_driver_radial_sleeve",
+        "H4_cover_M2nut_1",
+        "H4_cover_M2nut_2",
+        "H4_cover_M2nut_3",
+        "H4_cover_M2nut_4",
+        "H5_31_speaker_two_wire_gland",
+        "H5_FFC_20way_fold_envelope",
+        "H5_MicLeft_SH_wire_fan",
+        "H5_MicLeft_four_wire_bundle",
+        "H5_MicRight_SH_wire_fan",
+        "H5_MicRight_four_wire_bundle",
+        "H5_speaker_BTL_pair_to_gland",
+        "H5_speaker_PH_wire_fan",
+        "H5_speaker_gland_lead_1",
+        "H5_speaker_gland_lead_2",
+        "H6_01_carrier_with_leg_keys",
+        "H6_left_arm_final",
+        "H6_left_leg_shoe_final",
+        "H6_removable_bezel_final",
+        "H6_right_arm_final",
+        "H6_right_leg_shoe_final",
+        "H6_skirt_final",
+        "MATED_AudioFrontEnd_J102",
+        "MATED_AudioFrontEnd_J103",
+        "MATED_MainPower_J3",
+        "PCB_AudioFrontEnd",
+        "PCB_MainPower",
+        "REF_H4_speaker_max_envelope",
+        "S4_05_hidden_upper_fork",
+        "S4_20_upper_spacer_1",
+        "S4_20_upper_spacer_2",
+        "S4_20_upper_spacer_3",
+        "S4_20_upper_spacer_4",
+        "S4_21_upper_M3_nut_1",
+        "S4_21_upper_M3_nut_2",
+        "S4_21_upper_M3_nut_3",
+        "S4_21_upper_M3_nut_4",
+        "S4_22_M3x12_upper_screw_1",
+        "S4_22_M3x12_upper_screw_2",
+        "S4_22_M3x12_upper_screw_3",
+        "S4_22_M3x12_upper_screw_4"
+      ],
+      "pairs": [
+        {
+          "obstacle": "ENV_AudioFrontEnd_C103",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_AudioFrontEnd_C104",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_AudioFrontEnd_C105",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_AudioFrontEnd_C107",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_AudioFrontEnd_C117",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_AudioFrontEnd_C120",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_AudioFrontEnd_C122",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_AudioFrontEnd_C123",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_AudioFrontEnd_C124",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_AudioFrontEnd_C125",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_AudioFrontEnd_C128",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_AudioFrontEnd_C130",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_AudioFrontEnd_C131",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_AudioFrontEnd_C133",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_AudioFrontEnd_C134",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_AudioFrontEnd_C135",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_AudioFrontEnd_C136",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_AudioFrontEnd_C138",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_AudioFrontEnd_C139",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_AudioFrontEnd_J101",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_AudioFrontEnd_J102",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_AudioFrontEnd_J103",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_AudioFrontEnd_R103",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_AudioFrontEnd_R111",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_AudioFrontEnd_R112",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_AudioFrontEnd_R113",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_AudioFrontEnd_R114",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_AudioFrontEnd_R115",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_AudioFrontEnd_R116",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_AudioFrontEnd_R118",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_AudioFrontEnd_R119",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_AudioFrontEnd_R120",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_AudioFrontEnd_R121",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_AudioFrontEnd_R122",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_AudioFrontEnd_U101",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_AudioFrontEnd_U102",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_C1",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_C10",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_C14",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_C15",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_C2",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_C20",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_C21",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_C22",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_C23",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_C24",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_C3",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_C4",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_C5",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_C6",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_C7",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_C8",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_C9",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_D1",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_D2",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_D3",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_D4",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_FB1",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_J1",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_J2",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_J3",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_L1",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_LED1",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_Q1",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_Q2",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_R1",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_R10",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_R11",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_R12",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_R13",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_R14",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_R15",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_R16",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_R17",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_R18",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_R2",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_R21",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_R22",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_R23",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_R24",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_R25",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_R26",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_R27",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_R28",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_R29",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_R3",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_R30",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_R31",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_R32",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_R33",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_R34",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_R35",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_R36",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_R37",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_R38",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_R39",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_R4",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_R40",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_R41",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_R42",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_R43",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_R44",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_R5",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_R6",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_R7",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_R8",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_R9",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_SW3",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_SW4",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_U1",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_U2",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_U4",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_U5",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_U6",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "ENV_MainPower_U7",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "H4_02_removable_audio_stand_cradle",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "H4_10_main_nylon_nut_-1_21",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "H4_10_main_nylon_nut_1_21",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "H4_11_main_nylon_screw_-1_21",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "H4_11_main_nylon_screw_1_21",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "H4_12_cradle_nut_-1_107",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "H4_12_cradle_nut_-1_91",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "H4_12_cradle_nut_1_107",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "H4_12_cradle_nut_1_91",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "H4_13_cradle_M2x10_-1_107",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "H4_13_cradle_M2x10_-1_91",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "H4_13_cradle_M2x10_1_107",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "H4_13_cradle_M2x10_1_91",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "H4_14_audio_nut_-13_10",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "H4_14_audio_nut_13_10",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "H4_15_audio_M2x6_-13_10",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "H4_15_audio_M2x6_13_10",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "H4_30_driver_front_gasket",
+          "maximum_intersection_mm3": 1.2153652243678328e-17,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "H4_32_driver_radial_sleeve",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "H4_cover_M2nut_1",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "H4_cover_M2nut_2",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "H4_cover_M2nut_3",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "H4_cover_M2nut_4",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "H5_31_speaker_two_wire_gland",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "H5_FFC_20way_fold_envelope",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "H5_MicLeft_SH_wire_fan",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "H5_MicLeft_four_wire_bundle",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "H5_MicRight_SH_wire_fan",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "H5_MicRight_four_wire_bundle",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "H5_speaker_BTL_pair_to_gland",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "H5_speaker_PH_wire_fan",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "H5_speaker_gland_lead_1",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "H5_speaker_gland_lead_2",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "H6_01_carrier_with_leg_keys",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "H6_left_arm_final",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "H6_left_leg_shoe_final",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "H6_removable_bezel_final",
+          "maximum_intersection_mm3": 1.9890704299011472e-07,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "H6_right_arm_final",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "H6_right_leg_shoe_final",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "H6_skirt_final",
+          "maximum_intersection_mm3": 9.390096471871314e-08,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "MATED_AudioFrontEnd_J102",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "MATED_AudioFrontEnd_J103",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "MATED_MainPower_J3",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "PCB_AudioFrontEnd",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "PCB_MainPower",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "REF_H4_speaker_max_envelope",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "S4_05_hidden_upper_fork",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "S4_20_upper_spacer_1",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "S4_20_upper_spacer_2",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "S4_20_upper_spacer_3",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "S4_20_upper_spacer_4",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "S4_21_upper_M3_nut_1",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "S4_21_upper_M3_nut_2",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "S4_21_upper_M3_nut_3",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "S4_21_upper_M3_nut_4",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "S4_22_M3x12_upper_screw_1",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "S4_22_M3x12_upper_screw_2",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "S4_22_M3x12_upper_screw_3",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        },
+        {
+          "obstacle": "S4_22_M3x12_upper_screw_4",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        }
+      ],
+      "passed": true
+    },
+    {
+      "id": "UNCHANGED_REAR_HAIR_WITH_NEW_P04_ONLY",
+      "moving": "H6_rear_hair_final",
+      "distance_plusY_mm": 45.0,
+      "step_mm": 0.25,
+      "total_nominal_poses": 181,
+      "retained_names": [
+        "H6_rear_cover_final"
+      ],
+      "near_obstacles": [
+        "H6_rear_cover_final"
+      ],
+      "pairs": [
+        {
+          "obstacle": "H6_rear_cover_final",
+          "maximum_intersection_mm3": 0.0,
+          "at_plusY_mm": 0.0,
+          "fails_over0p01": []
+        }
+      ],
+      "passed": true
+    }
+  ],
+  "passed_local_static_and_paths": true,
+  "limits": [
+    "Actual STL finite0.25mm translations, not continuous/tolerance-aware or hand/fixture proof.",
+    "Cover stage follows frozen H6 sequence: head and rear torso/four cover screws removed; bezel/support remain.",
+    "Only rear hair versus changed P04 is recomputed; other unchanged pairs retain the H6 evidence.",
+    "All original H6 glue,tool,flexible-wire,print and physical test restrictions remain."
+  ],
+  "all_sources_stable": true,
+  "created_utc": "2026-12-06T11:28:38.837311+00:00"
+}

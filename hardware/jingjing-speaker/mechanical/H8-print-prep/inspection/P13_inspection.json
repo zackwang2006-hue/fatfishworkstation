@@ -1,0 +1,424 @@
+{
+  "id": "P13",
+  "name_zh": "可拆后长发",
+  "source": {
+    "path_from_project_root": "mechanical/H6-body/skin/output/parts/H6_rear_hair_final.stl",
+    "sha256": "bc05db57b5e1f2de7f4e05b4e7f7fa798feb476819fab5ac9a39a2b078f2087c"
+  },
+  "datum_scheme": {
+    "type": "three non-collinear actual source-surface registration witness patches; not a fabricated plane or full ISO datum fixture",
+    "witnesses": [
+      {
+        "planned_target_world_mm": [
+          -9,
+          31.5,
+          252
+        ],
+        "actual_surface_point_world_mm": [
+          -9.757712638235201,
+          31.5,
+          253.46535869455158
+        ],
+        "source_triangle_index": 24199,
+        "source_triangle_vertices_world_mm": [
+          [
+            -10.0,
+            31.5,
+            253.5
+          ],
+          [
+            -9.78683090209961,
+            31.5,
+            253.45030212402344
+          ],
+          [
+            -9.72854995727539,
+            31.5,
+            253.48043823242188
+          ]
+        ],
+        "normal": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "distance_to_planned_target_mm": 1.6496680107946773,
+        "method": "point on closest among64 centroid-neighbour triangles; actual point, not a global proximity certificate"
+      },
+      {
+        "planned_target_world_mm": [
+          9,
+          31.5,
+          252
+        ],
+        "actual_surface_point_world_mm": [
+          9.757712638235201,
+          31.5,
+          253.46535869455158
+        ],
+        "source_triangle_index": 60258,
+        "source_triangle_vertices_world_mm": [
+          [
+            9.72854995727539,
+            31.5,
+            253.48043823242188
+          ],
+          [
+            9.78683090209961,
+            31.5,
+            253.45030212402344
+          ],
+          [
+            10.0,
+            31.5,
+            253.5
+          ]
+        ],
+        "normal": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "distance_to_planned_target_mm": 1.6496680107946773,
+        "method": "point on closest among64 centroid-neighbour triangles; actual point, not a global proximity certificate"
+      },
+      {
+        "planned_target_world_mm": [
+          0,
+          45,
+          230
+        ],
+        "actual_surface_point_world_mm": [
+          -0.02086427878011854,
+          44.92962614674474,
+          229.89743922465772
+        ],
+        "source_triangle_index": 35858,
+        "source_triangle_vertices_world_mm": [
+          [
+            -1.8963488340377808,
+            42.09738540649414,
+            232.2223663330078
+          ],
+          [
+            -2.4296281337738037,
+            46.34945297241211,
+            229.41322326660156
+          ],
+          [
+            1.3526625633239746,
+            45.19782257080078,
+            229.43399047851562
+          ]
+        ],
+        "normal": [
+          -0.16543063077382525,
+          -0.5579867416791404,
+          -0.8131933979761952
+        ],
+        "distance_to_planned_target_mm": 0.12612101327621006,
+        "method": "point on closest among64 centroid-neighbour triangles; actual point, not a global proximity certificate"
+      }
+    ],
+    "rank": 2,
+    "fixture_or_scan_registration_validation": null
+  },
+  "features": [
+    {
+      "id": "P13-M01",
+      "name": "rear hair sockets",
+      "design_reference_coordinates_mm": [
+        [
+          -9,
+          33,
+          252
+        ],
+        [
+          9,
+          33,
+          252
+        ]
+      ],
+      "actual_local_surface_witnesses": [
+        {
+          "planned_target_world_mm": [
+            -9,
+            33,
+            252
+          ],
+          "actual_surface_point_world_mm": [
+            -9.0,
+            34.599998474121094,
+            252.0
+          ],
+          "source_triangle_index": 24511,
+          "source_triangle_vertices_world_mm": [
+            [
+              -9.421767234802246,
+              34.599998474121094,
+              250.40481567382812
+            ],
+            [
+              -9.293696403503418,
+              34.599998474121094,
+              250.3763427734375
+            ],
+            [
+              -8.706303596496582,
+              34.599998474121094,
+              253.6236572265625
+            ]
+          ],
+          "normal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "distance_to_planned_target_mm": 1.5999984741210938,
+          "method": "point on closest among64 centroid-neighbour triangles; actual point, not a global proximity certificate"
+        },
+        {
+          "planned_target_world_mm": [
+            9,
+            33,
+            252
+          ],
+          "actual_surface_point_world_mm": [
+            9.0,
+            34.599998474121094,
+            252.0
+          ],
+          "source_triangle_index": 60441,
+          "source_triangle_vertices_world_mm": [
+            [
+              8.967194557189941,
+              34.599998474121094,
+              250.35032653808594
+            ],
+            [
+              9.293696403503418,
+              34.599998474121094,
+              253.6236572265625
+            ],
+            [
+              8.641984939575195,
+              34.599998474121094,
+              253.61068725585938
+            ]
+          ],
+          "normal": [
+            -0.0,
+            -1.0,
+            0.0
+          ],
+          "distance_to_planned_target_mm": 1.5999984741210938,
+          "method": "point on closest among64 centroid-neighbour triangles; actual point, not a global proximity certificate"
+        }
+      ],
+      "inspection_method": "Register on declared datum surface patches; fit actual bore/pin/seat/section. Coordinates identify the specific interface, not overall bbox. Do not interpret a point at a hole axis as a material point.",
+      "nominal_and_function": "Ø3.3, pitch18, pocketY31.3..34.6; nominal blind wall1.1 is not certified global minimum.",
+      "measured_values": null,
+      "production_acceptance": null
+    },
+    {
+      "id": "P13-M02",
+      "name": "rear M2 tool line",
+      "design_reference_coordinates_mm": [
+        [
+          0,
+          37.7,
+          252
+        ]
+      ],
+      "actual_local_surface_witnesses": [
+        {
+          "planned_target_world_mm": [
+            0,
+            37.7,
+            252
+          ],
+          "actual_surface_point_world_mm": [
+            0.3408271172264864,
+            37.69998681555007,
+            249.87762009236494
+          ],
+          "source_triangle_index": 59308,
+          "source_triangle_vertices_world_mm": [
+            [
+              0.29828140139579773,
+              37.57432174682617,
+              249.87078857421875
+            ],
+            [
+              0.35795241594314575,
+              37.55558395385742,
+              249.88037109375
+            ],
+            [
+              0.3826954662799835,
+              38.542823791503906,
+              249.88433837890625
+            ]
+          ],
+          "normal": [
+            -0.1585558074432029,
+            6.1335234170582e-06,
+            0.9873500169080942
+          ],
+          "distance_to_planned_target_mm": 2.149571956540132,
+          "method": "point on closest among64 centroid-neighbour triangles; actual point, not a global proximity certificate"
+        }
+      ],
+      "inspection_method": "Register on declared datum surface patches; fit actual bore/pin/seat/section. Coordinates identify the specific interface, not overall bbox. Do not interpret a point at a hole axis as a material point.",
+      "nominal_and_function": "Ø4.3 tool/head entry, Ø2.2 shaft; maintain actual annular bearing.",
+      "measured_values": null,
+      "production_acceptance": null
+    }
+  ],
+  "sections": [
+    {
+      "axis": "Y",
+      "coordinate_mm": 33,
+      "purpose": "rear hair sockets",
+      "segment_count": 2509,
+      "file": "inspection/P13_section_01.npz",
+      "sha256": "0e86986718994c17ef2623a5469f6a1b21c2a33cc1c8fbc9a69eb440367f51f2",
+      "meaning": "Exact plane/triangle intersection of source STL; not a slicer layer or proof of global wall thickness."
+    },
+    {
+      "axis": "Z",
+      "coordinate_mm": 252,
+      "purpose": "M2 tool corridor",
+      "segment_count": 1008,
+      "file": "inspection/P13_section_02.npz",
+      "sha256": "034f14da8aad59454cbf6e2f6e618864722c7d2da83b914d1236e7da3b06b24f",
+      "meaning": "Exact plane/triangle intersection of source STL; not a slicer layer or proof of global wall thickness."
+    },
+    {
+      "axis": "Z",
+      "coordinate_mm": 144,
+      "purpose": "rear hair low tip",
+      "segment_count": 60,
+      "file": "inspection/P13_section_03.npz",
+      "sha256": "54954f9a124712e9307cad494ddf2f8e2532fcd72e0dca6993a8557d8e9a2990",
+      "meaning": "Exact plane/triangle intersection of source STL; not a slicer layer or proof of global wall thickness."
+    },
+    {
+      "axis": "Z",
+      "coordinate_mm": 150,
+      "purpose": "rear hair distal thin zone",
+      "segment_count": 117,
+      "file": "inspection/P13_section_04.npz",
+      "sha256": "775b27be22fd3a61c5a97ec4e661c39d25b666e62f5b44a68a785e4cf1804247",
+      "meaning": "Exact plane/triangle intersection of source STL; not a slicer layer or proof of global wall thickness."
+    }
+  ],
+  "section_image": {
+    "path": "inspection/P13_actual_sections.png",
+    "sha256": "8e3d5bec56f372cf94a39eeaa924ad5bfc317251dc773ca42147265972d9f6ba"
+  },
+  "cleaning_entries": [
+    {
+      "name": "inner rear-hair open side",
+      "planned_coordinate_mm": [
+        0,
+        31,
+        252
+      ],
+      "direction": [
+        0,
+        1,
+        0
+      ],
+      "current_status": "identified design access; connected drain/vent under final build orientation NOT yet slicer-proven"
+    },
+    {
+      "name": "rear tool outlet",
+      "planned_coordinate_mm": [
+        0,
+        80,
+        252
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "current_status": "identified design access; connected drain/vent under final build orientation NOT yet slicer-proven"
+    }
+  ],
+  "source_boundary_mesh": {
+    "watertight": true,
+    "winding_consistent": true,
+    "surface_connected_components": 1
+  },
+  "candidate_limits": {
+    "supplier_size_reference": "JLC generic +/-0.2mm below100mm, +/-0.3% above100mm; holes separately +/-0.3mm. These are supplier references, NOT functional fit approval.",
+    "CAD_variant_clearance_mm": [
+      0.15,
+      0.2,
+      0.25,
+      0.3,
+      0.4
+    ],
+    "CAD_variant_definition": "Nominal radial or per-side CAD allowance; actual baseline variants are separately identified in each coupon manifest. This is NOT measured or required operating clearance.",
+    "selected_CAD_variant_clearance_mm": null,
+    "measured_trial_clearance_mm": null,
+    "required_min_operating_gap_mm": null,
+    "allowed_max_operating_gap_mm": null,
+    "functional_limit_rule": "Measure same-process male/female specimens and actual purchased metal parts. For a circular pair report measured radial gap=(female_min_diameter-male_max_diameter)/2, separately from selected CAD variant. Approve operating min/max only after insertion/retention/bearing/seal/adhesive tests, aging and coating. A passing nominal variant does not numerically define production minimum clearance.",
+    "multi_pin_budget": "For paired pins/holes also measure both centre patterns and axis direction/straightness over full engagement. After best permissible rigid alignment, the residual centre/axis offset at EACH pin and depth consumes its measured radial gap. Pitch mismatch, angular error, profile and coating allowances must be budgeted without double counting; simultaneous paired insertion is required. Diameter subtraction alone is insufficient.",
+    "additional_required_test_limits": [
+      "insertion and removal force",
+      "retention or anti-rotation under intended load",
+      "remaining wall and bearing area",
+      "seal or adhesive gap where applicable",
+      "paint/cure/time dimensional change"
+    ],
+    "current_nominal_interface_is_not_a_production_pass": true,
+    "profile_trial_review_trigger_mm": 0.2,
+    "profile_limit_basis": "Generic JLC small-feature dimensional reference used only to trigger supplier discussion at local surface targets; it is not a specified form tolerance or production acceptance band.",
+    "final_profile_limit_supplier_confirmation": null,
+    "test_material_SKU_and_process": null,
+    "final_production_numeric_limits": null
+  },
+  "coupon_refs": [
+    "C01",
+    "C05",
+    "C07",
+    "C10",
+    "C11",
+    "C12"
+  ],
+  "paint_mask": "后发双键孔、M2口和磁体/发根拼面禁漆；黑色凹入螺头保持真实。",
+  "orientation_candidate": {
+    "assembled_world_to_build_rotation_deg_extrinsic_XYZ": [
+      35,
+      10,
+      0
+    ],
+    "rotation_matrix": [
+      [
+        0.984807753012208,
+        0.0996005029250512,
+        0.14224425972292404
+      ],
+      [
+        0.0,
+        0.8191520442889918,
+        -0.573576436351046
+      ],
+      [
+        -0.17364817766693033,
+        0.5648625214636234,
+        0.8067072841115988
+      ]
+    ],
+    "translation": null,
+    "meaning": "Rz*Ry*Rx applies to frozen world coordinates, then slicer lifts above platform. Proposal only; no supports generated, no slicer collision/peel simulation."
+  },
+  "support_candidate": "后发外面向上，支撑隐藏内侧/粗发根；多层发尖分别轻支撑。",
+  "new_drains_authorized": false,
+  "speaker_chamber_drain_prohibition": false,
+  "actual_inspection_results": null
+}

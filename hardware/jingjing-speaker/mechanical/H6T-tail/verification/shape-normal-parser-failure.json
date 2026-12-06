@@ -1,0 +1,1 @@
+{"status":"CHECKER_IMPLEMENTATION_FAILURE_RETAINED","message":"Initial trimesh.triangles.normals call removes degenerate rows, yielding164056 target and164055 prior normals and failing index-wise comparison. No shape result was produced. Replaced by explicit full-index cross products and guarded normalization; no mesh edited."}

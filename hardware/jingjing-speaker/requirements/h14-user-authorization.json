@@ -1,0 +1,17 @@
+{
+  "client_date": "2026-12-07",
+  "user_request_verbatim": "好，按照下一批方案继续推进，完善夹具加工和采购公差资料，接入 ESP32 有界网络发送层，验证连续多次证书轮换和连接回收，保持现在的外观和尾巴。完成后汇报验收结果和下一步计划。",
+  "baseline_sha256": "2a7ee78ca0bcc785a761a8314b25c630e560ca5a902a345957e10f785239d271",
+  "plan": "requirements/h13-next-batch-plan.md",
+  "authorized": [
+    "Manufacturing drawings, procurement tolerances and first-article measurement instructions derived from frozen H13 fixtures.",
+    "ESP32 bounded asynchronous network sender integrated with real AFE path and headless compile.",
+    "Repeated certificate rotation and retired connection reclamation in isolated real mTLS loopback tests, synthetic voice only."
+  ],
+  "constraints": [
+    "Headless only; no foreground apps, installers, hardware connection or flashing.",
+    "No real ASR/TTS, production credentials/config, business writes or factory contact/orders.",
+    "No character/tail/PCB/H13 fixture CAD or historical evidence changes.",
+    "Preserve34 original and8 MAN IDs; physical tests remain pending."
+  ]
+}

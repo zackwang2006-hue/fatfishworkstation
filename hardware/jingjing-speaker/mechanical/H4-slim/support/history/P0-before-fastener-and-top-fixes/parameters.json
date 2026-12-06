@@ -1,0 +1,13 @@
+{
+ "revision":"S4-P0",
+ "units":"mm",
+ "base":{"width":130,"depth":120,"center_y":10,"corner_radius":12,"top_z":0,"shell_bottom_z":-14,"cover_bottom_z":-16,"ground_z":-19},
+ "ballast":{"width":106,"depth":86,"thickness":9,"bottom_z":-13,"center_y":10},
+ "feet_xy":[[-55,-40],[55,-40],[-55,60],[55,60]],
+ "spine":{"front_y":20,"lower_front_y":27.8,"thickness":3,"lower_width":16,"fork_centres_x":[-21,21],"fork_width":7,"fork_start_z":76,"fork_join_z":90,"top_z":110,"upper_holes_xz":[[-21,94],[21,94],[-21,104],[21,104]],"root_holes_z":[8,20],"manufacturing":"Stepped solid machined-steel prototype candidate; not described as a simple flat laser-cut/bent plate."},
+ "angle":{"front_y":30.8,"thickness_y":6,"bottom_z":-4,"top_z":24,"foot_depth_y":22,"foot_height":6,"root_holes_xy":[[-5,36],[5,36],[-5,48],[5,48]]},
+ "cover_fix_xy":[[-58,10],[58,10],[0,-43],[0,63]],
+ "fasteners":{"root_spine":"M3x10 DIN7991/BN20 head6x1.7 reference,1021184","upper_spine":"M3x12 DIN7991/BN20 reference,1021192","angle_to_ballast":"M3x16 socket head,4.5mm minimum aluminium engagement plus protrusion; explicit geometry determines final","bottom_cover":"M2.5x6 with captive hex nut; no self-tapping plastic thread assumed","source":"https://www.tme.com/Document/db6dcae0cdbf486096b548bdb2ca1e3b/BN20-EN.pdf","source_note":"Named DIN7991 manufacturer geometry, not interchangeable with generic ISO10642 heads up to6.72mm. Stock and grade not purchased."},
+ "stability_target":{"force_world_z":300,"horizontal_force_N":1,"design_factor":1.2,"minimum_calculated_tipping_threshold_N":1.2,"independent_incline_target_deg":10,"loaded_foot_model":"four adjusted pad centres; missing contact and sliding separately evaluated"},
+ "limits":["No physical strength, tipping, slip or friction approval.","Unbuilt outer-skin mass is an engineering interval, not a measured bound.","Threads are represented by nominal cylinders; procurement/preload/tolerance still untested."]
+}

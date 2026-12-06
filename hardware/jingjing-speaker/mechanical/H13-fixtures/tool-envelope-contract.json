@@ -1,0 +1,41 @@
+{
+  "status": "GEOMETRY_REPRESENTATION_ADDENDUM_NOT_ACTUAL_TOOL_APPROVAL",
+  "physical_fixture_CAD_changed": false,
+  "existing_export_preserved": true,
+  "reason": "Independent service checking deliberately included the screw itself and found the diameter3 outer L-key allocation intersects its own AF2.5 drive. That allocation combines all shim/washer stack extrema; it is not a complete physical HexPlus tip or one simultaneously assembled tool pose.",
+  "comb_stack_correlation_mm": {
+    "shim_delta": "measured shim minus0.5",
+    "washer_thickness_range": [0.45, 0.55],
+    "screw_underhead": "7 + shim_delta + washer_thickness",
+    "screw_head_top": "10 + shim_delta + washer_thickness (maximum head height3)",
+    "outer_rod_start": "at or above the SAME state's actual screw head top; do not compare lowest-state rod start with nominal/highest-state screw head",
+    "nominal_head_top": 10.5,
+    "Main_Audio_head_top_extrema": [10.29, 10.71],
+    "Mic_head_top_extrema": [10.35, 10.65]
+  },
+  "drive_interface": {
+    "screw_catalog_AF_mm": 2.5,
+    "screw_catalog_depth_mm": 1.3,
+    "nominal_probe_AF_mm": 2.48,
+    "nominal_probe_depth_mm": 1.25,
+    "probe_is_manufacturer_HexPlus_model": false,
+    "scope": "The probe only demonstrates the matching nominal drive allocation has access. Real HexPlus profile, ball end, exact dimensions, torque and hand reach require the actual selected tool. No manufacturer shape was replaced by a smaller claimed equivalent."
+  },
+  "outer_tool_reference": {
+    "MPN": "Wera 05027103001",
+    "overall_mm": [112, 18, 3],
+    "long_axial_end": "ball end, manufacturer-specific drive profile not modeled",
+    "normal_short_end_torque_configuration": "not this long-axial allocation; needs machine workspace review before use",
+    "assembly_interference_claim": "Only external fixture/component access, plus nominal socket probe; not real purchased tool mating certification."
+  },
+  "nutdriver": {
+    "MPN": "Wera 05028230001",
+    "shaft_diameter_length_mm": [8.1, 125],
+    "handle_diameter_length_mm": [33, 98],
+    "nominal_AF_mm": 5.5,
+    "actual_socket_depth_mm": null,
+    "bolt_end_allowance_requires_actual_depth_check": true,
+    "use": "off-machine retaining plate assembly only"
+  },
+  "failure_policy": "Keep the original36 own-drive outer-envelope intersections and198/234 result as failed representation checks. Any subsequent probe/correlated-stack pass has narrower declared scope; it does not erase the first failure or approve physical tools."
+}

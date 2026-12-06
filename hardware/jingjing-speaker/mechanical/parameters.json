@@ -1,0 +1,17 @@
+{
+  "revision": "H0-2026-12-05",
+  "status": "PRELIMINARY_UNPRINTED_NOT_FOR_MANUFACTURE",
+  "units": "mm",
+  "coordinate_system": {"x": "right", "y": "rear", "z": "up", "front": "-Y", "origin": "desk plane below body centre"},
+  "envelope": {"nominal_total_height": 220, "skirt_bottom_width": 120, "skirt_bottom_depth": 95, "skirt_top_width": 85, "skirt_top_depth": 68, "skirt_z_min": 15, "skirt_z_max": 105, "shell_wall": 2.4},
+  "head": {"centre": [0, 0, 170], "radii": [55, 45, 47], "wall": 2.4, "note": "Simplified Q-volume, not approved character sculpture"},
+  "main_pcb": {"width": 65, "height": 55, "thickness": 1.6, "local_origin_world": [-32.5, 27, 35], "local_u_axis": "+X", "local_v_axis": "+Z", "thickness_axis": "+Y", "component_side": "-Y", "mount_holes_uv": [[5, 5], [60, 5], [5, 50], [60, 50]], "mount_hole_diameter": 2.7, "fastener": "M2.5 candidate; hardware and tolerances unconfirmed", "component_clearance_front": 10, "component_clearance_back": 5, "antenna_module_uv": [23.5, 40, 41.5, 55], "antenna_keepout_uv": [8.5, 40, 56.5, 70], "antenna_clearance_world": {"min": [-24, 12, 75], "max": [24, 44, 105]}, "note": "Centred top-edge provisional antenna; screw holes outside exclusion. All distances must be replaced by selected module datasheet requirements"},
+  "audio_pcb": {"width": 60, "height": 25, "thickness": 1.6, "local_origin_world": [-30, -24, 100], "mount_holes_uv": [[4, 4], [56, 4], [4, 21], [56, 21]], "mount_hole_diameter": 2.7, "microphone_centres_world": [[-22, -24, 116], [22, -24, 116]], "sound_port_diameter": 2.4, "note": "Mic positions provisional; move enclosure ports to actual board, do not extend microphone wiring by default"},
+  "speaker": {"nominal_driver_diameter": 40, "cutout_diameter": 41, "centre_world": [0, -40, 61], "depth": 18, "axis": "+Y", "note": "Driver envelope only; basket, flange, gasket and screw pattern not selected"},
+  "acoustic_chamber": {"centre": [0, -8, 58], "outer_xyz": [62, 48, 78], "inner_xyz": [56, 42, 72], "nominal_rectangular_inner_volume_litre": 0.169344, "net_volume": "TBD after driver and fillets; target 0.15-0.25 L", "rear_cable_feedthrough_diameter": 3, "feedthrough_sealing": "Grommet plus sealant, separate from electronic ventilation"},
+  "body_split": {"plane": "Y=0", "fastener_axis": "+Y", "screw_xz": [[-53.5, 28], [53.5, 28], [-42.5, 85], [42.5, 85]], "boss_outer_diameter": 8, "front_pilot_diameter": 2.4, "rear_clearance_diameter": 3.2, "note": "Prototype pilot-hole fastening; screw specification and print tolerance not frozen"},
+  "usb_c": {"opening_centre": [0, 43, 32], "opening_xyz": [12, 20, 7], "note": "Panel opening envelope for USB-C pigtail or daughterboard; final connector and retention bracket TBD"},
+  "service": {"rear_shell_removes_toward": "+Y", "minimum_free_service_depth": 55, "chamber_removes_after_rear_shell": true, "no_external_speaker_base": true},
+  "materials": {"structure": "PETG/ABS candidate, not qualified", "hair": "blue", "apron": "white", "gasket": "closed-cell foam candidate"},
+  "open_items": ["Q-model download package and internal licence", "approved Q proportions and expression", "speaker actual flange and net cavity tuning", "connector pinout and panel retention", "thermal and RF clearance verification", "print tolerance and fastener qualification", "sound-port positions from selected audio board", "assembled fit and real audio tests"]
+}

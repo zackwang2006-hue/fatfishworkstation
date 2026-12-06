@@ -1,0 +1,414 @@
+{
+  "name": "Jingjing-Speaker-H1G",
+  "owner_uuid": "4aa6945f10a04c0da2f0e914f556ff68",
+  "creator_uuid": "4aa6945f10a04c0da2f0e914f556ff68",
+  "created_at": "2026-12-05 21:04:25",
+  "updated_at": "2026-12-05 21:04:25",
+  "modifier_uuid": "4aa6945f10a04c0da2f0e914f556ff68",
+  "content": "H1G USB paired corridor and Audio signal isolation derivative of frozen H1F; candidate pending saved native and CAM review",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "f3a8e892ef170341",
+  "branch_uuid": "",
+  "pcb_count": 0,
+  "format": "folder",
+  "profile": {
+    "boards": {
+      "1af7d76295d7569c": {
+        "uuid": "1af7d76295d7569c",
+        "title": "MainPower",
+        "zIndex": 1
+      },
+      "9483fb4f74ed2cf8": {
+        "uuid": "9483fb4f74ed2cf8",
+        "title": "AudioFrontEnd",
+        "zIndex": 2
+      },
+      "067ca792e13c243e": {
+        "uuid": "067ca792e13c243e",
+        "title": "MicLeft",
+        "zIndex": 3
+      },
+      "51485b7ab1c0b84a": {
+        "uuid": "51485b7ab1c0b84a",
+        "title": "MicRight",
+        "zIndex": 4
+      }
+    },
+    "schematics": {
+      "f994d90c43b9530f": {
+        "uuid": "f994d90c43b9530f",
+        "name": "Schematic1",
+        "board": "1af7d76295d7569c",
+        "source": "",
+        "version": "1796487556274",
+        "updateTime": 1796487556274
+      },
+      "c2d7783e4762c2cb": {
+        "uuid": "c2d7783e4762c2cb",
+        "name": "Schematic2",
+        "board": "9483fb4f74ed2cf8",
+        "source": "",
+        "version": "1796487563515",
+        "updateTime": 1796487563515
+      },
+      "5e08a889ce970a5c": {
+        "uuid": "5e08a889ce970a5c",
+        "name": "Schematic3",
+        "board": "067ca792e13c243e",
+        "source": "",
+        "version": "1796492010186",
+        "updateTime": 1796492010186
+      },
+      "69cca304f4584dbb": {
+        "uuid": "69cca304f4584dbb",
+        "name": "Schematic4",
+        "board": "51485b7ab1c0b84a",
+        "source": "",
+        "version": "1796492019420",
+        "updateTime": 1796492019420
+      }
+    },
+    "sheets": {
+      "7306193f52490846": {
+        "uuid": "7306193f52490846",
+        "title": "MainPower_AlwaysOn_01",
+        "schematic_uuid": "f994d90c43b9530f",
+        "zIndex": 4,
+        "source": "",
+        "version": "1796478642112",
+        "updateTime": 1796478642112
+      },
+      "ae381954b1ff33e2": {
+        "uuid": "ae381954b1ff33e2",
+        "title": "MainPower_AudioInterface_01",
+        "schematic_uuid": "f994d90c43b9530f",
+        "zIndex": 12,
+        "source": "",
+        "version": "1796487556274",
+        "updateTime": 1796487556274
+      },
+      "db15eb70665ab94b": {
+        "uuid": "db15eb70665ab94b",
+        "title": "MainPower_AudioPower_01",
+        "schematic_uuid": "f994d90c43b9530f",
+        "zIndex": 9,
+        "source": "",
+        "version": "1796478683313",
+        "updateTime": 1796478683313
+      },
+      "5feb94c19f001e24": {
+        "uuid": "5feb94c19f001e24",
+        "title": "MainPower_Buck_01",
+        "schematic_uuid": "f994d90c43b9530f",
+        "zIndex": 7,
+        "source": "",
+        "version": "1796478667291",
+        "updateTime": 1796478667291
+      },
+      "e6933427b1934c4d": {
+        "uuid": "e6933427b1934c4d",
+        "title": "MainPower_Buck_02",
+        "schematic_uuid": "f994d90c43b9530f",
+        "zIndex": 8,
+        "source": "",
+        "version": "1796478675272",
+        "updateTime": 1796478675272
+      },
+      "79013ab9efd95ce7": {
+        "uuid": "79013ab9efd95ce7",
+        "title": "MainPower_Debug_01",
+        "schematic_uuid": "f994d90c43b9530f",
+        "zIndex": 16,
+        "source": "",
+        "version": "1796478982725",
+        "updateTime": 1796478982725
+      },
+      "989a427eebd2b4d4": {
+        "uuid": "989a427eebd2b4d4",
+        "title": "MainPower_InputProtection_01",
+        "schematic_uuid": "f994d90c43b9530f",
+        "zIndex": 2,
+        "source": "",
+        "version": "1796478888098",
+        "updateTime": 1796478888098
+      },
+      "08fdc78cf25c41ca": {
+        "uuid": "08fdc78cf25c41ca",
+        "title": "MainPower_InputProtection_02",
+        "schematic_uuid": "f994d90c43b9530f",
+        "zIndex": 3,
+        "source": "",
+        "version": "1796478634078",
+        "updateTime": 1796478634078
+      },
+      "e580ee6b79da5c80": {
+        "uuid": "e580ee6b79da5c80",
+        "title": "MainPower_MCU_01",
+        "schematic_uuid": "f994d90c43b9530f",
+        "zIndex": 10,
+        "source": "",
+        "version": "1796479545643",
+        "updateTime": 1796479545643
+      },
+      "15528f8714788be4": {
+        "uuid": "15528f8714788be4",
+        "title": "MainPower_MCU_02",
+        "schematic_uuid": "f994d90c43b9530f",
+        "zIndex": 11,
+        "source": "",
+        "version": "1796478700442",
+        "updateTime": 1796478700442
+      },
+      "09c72fa42c76fd78": {
+        "uuid": "09c72fa42c76fd78",
+        "title": "MainPower_PowerAmplifier_01",
+        "schematic_uuid": "f994d90c43b9530f",
+        "zIndex": 14,
+        "source": "",
+        "version": "1796478724555",
+        "updateTime": 1796478724555
+      },
+      "fefe8275e6d5fa1b": {
+        "uuid": "fefe8275e6d5fa1b",
+        "title": "MainPower_PowerAmplifier_02",
+        "schematic_uuid": "f994d90c43b9530f",
+        "zIndex": 15,
+        "source": "",
+        "version": "1796478732593",
+        "updateTime": 1796478732593
+      },
+      "3ae3b98e9bca6ab1": {
+        "uuid": "3ae3b98e9bca6ab1",
+        "title": "MainPower_Privacy_01",
+        "schematic_uuid": "f994d90c43b9530f",
+        "zIndex": 13,
+        "source": "",
+        "version": "1796479623494",
+        "updateTime": 1796479623494
+      },
+      "2caefe249003cd48": {
+        "uuid": "2caefe249003cd48",
+        "title": "MainPower_TypeC_01",
+        "schematic_uuid": "f994d90c43b9530f",
+        "zIndex": 5,
+        "source": "",
+        "version": "1796478898049",
+        "updateTime": 1796478898049
+      },
+      "d1302ed52334a2c4": {
+        "uuid": "d1302ed52334a2c4",
+        "title": "MainPower_TypeC_02",
+        "schematic_uuid": "f994d90c43b9530f",
+        "zIndex": 6,
+        "source": "",
+        "version": "1796478906999",
+        "updateTime": 1796478906999
+      },
+      "73a86dbe8b4f1e6a": {
+        "uuid": "73a86dbe8b4f1e6a",
+        "title": "MainPower_USB_01",
+        "schematic_uuid": "f994d90c43b9530f",
+        "zIndex": 1,
+        "source": "",
+        "version": "1796487555584",
+        "updateTime": 1796487555584
+      },
+      "335595aebc25d063": {
+        "uuid": "335595aebc25d063",
+        "title": "AudioFrontEnd_ADC_01",
+        "schematic_uuid": "c2d7783e4762c2cb",
+        "zIndex": 1,
+        "source": "",
+        "version": "1796478036515",
+        "updateTime": 1796478036515
+      },
+      "ec494718566a1f61": {
+        "uuid": "ec494718566a1f61",
+        "title": "AudioFrontEnd_ADC_02",
+        "schematic_uuid": "c2d7783e4762c2cb",
+        "zIndex": 2,
+        "source": "",
+        "version": "1796478043558",
+        "updateTime": 1796478043558
+      },
+      "efbcbb5f2acfb329": {
+        "uuid": "efbcbb5f2acfb329",
+        "title": "AudioFrontEnd_AEC_01",
+        "schematic_uuid": "c2d7783e4762c2cb",
+        "zIndex": 9,
+        "source": "",
+        "version": "1796478095053",
+        "updateTime": 1796478095053
+      },
+      "a39aa26161adeaeb": {
+        "uuid": "a39aa26161adeaeb",
+        "title": "AudioFrontEnd_AEC_02",
+        "schematic_uuid": "c2d7783e4762c2cb",
+        "zIndex": 10,
+        "source": "",
+        "version": "1796478102145",
+        "updateTime": 1796478102145
+      },
+      "7c2eddbfabb3eab6": {
+        "uuid": "7c2eddbfabb3eab6",
+        "title": "AudioFrontEnd_AEC_03",
+        "schematic_uuid": "c2d7783e4762c2cb",
+        "zIndex": 11,
+        "source": "",
+        "version": "1796478110076",
+        "updateTime": 1796478110076
+      },
+      "5f3ed999b4ab4cc1": {
+        "uuid": "5f3ed999b4ab4cc1",
+        "title": "AudioFrontEnd_DAC_01",
+        "schematic_uuid": "c2d7783e4762c2cb",
+        "zIndex": 3,
+        "source": "",
+        "version": "1796478050935",
+        "updateTime": 1796478050935
+      },
+      "1359468de8fabb4e": {
+        "uuid": "1359468de8fabb4e",
+        "title": "AudioFrontEnd_DAC_02",
+        "schematic_uuid": "c2d7783e4762c2cb",
+        "zIndex": 4,
+        "source": "",
+        "version": "1796478057973",
+        "updateTime": 1796478057973
+      },
+      "f50dc901be0f566f": {
+        "uuid": "f50dc901be0f566f",
+        "title": "AudioFrontEnd_INTERCONNECT_01",
+        "schematic_uuid": "c2d7783e4762c2cb",
+        "zIndex": 8,
+        "source": "",
+        "version": "1796487563095",
+        "updateTime": 1796487563095
+      },
+      "1d3390a622c8e816": {
+        "uuid": "1d3390a622c8e816",
+        "title": "AudioFrontEnd_MIC_01",
+        "schematic_uuid": "c2d7783e4762c2cb",
+        "zIndex": 6,
+        "source": "",
+        "version": "1796487563515",
+        "updateTime": 1796487563515
+      },
+      "9e71a67371060cba": {
+        "uuid": "9e71a67371060cba",
+        "title": "AudioFrontEnd_MIC_02",
+        "schematic_uuid": "c2d7783e4762c2cb",
+        "zIndex": 7,
+        "source": "",
+        "version": "1796478079321",
+        "updateTime": 1796478079321
+      },
+      "d99f9290732c26fc": {
+        "uuid": "d99f9290732c26fc",
+        "title": "AudioFrontEnd_MUTE_01",
+        "schematic_uuid": "c2d7783e4762c2cb",
+        "zIndex": 5,
+        "source": "",
+        "version": "1796478065098",
+        "updateTime": 1796478065098
+      },
+      "d3f9292078e8b449": {
+        "uuid": "d3f9292078e8b449",
+        "title": "MicLeft_IO",
+        "schematic_uuid": "5e08a889ce970a5c",
+        "zIndex": 1,
+        "source": "",
+        "version": "1796492010186",
+        "updateTime": 1796492010186
+      },
+      "290698c2beb1cc57": {
+        "uuid": "290698c2beb1cc57",
+        "title": "MicRight_IO",
+        "schematic_uuid": "69cca304f4584dbb",
+        "zIndex": 1,
+        "source": "",
+        "version": "1796492019420",
+        "updateTime": 1796492019420
+      }
+    },
+    "pcbs": {
+      "6e16a9c6a5577985": {
+        "uuid": "6e16a9c6a5577985",
+        "title": "PCB1",
+        "board": "1af7d76295d7569c",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1796567690307",
+        "updateTime": 1796567690307
+      },
+      "1b052ae156104bf6": {
+        "uuid": "1b052ae156104bf6",
+        "title": "PCB2",
+        "board": "9483fb4f74ed2cf8",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1796567977049",
+        "updateTime": 1796567977049
+      },
+      "f69a5a347f7d25da": {
+        "uuid": "f69a5a347f7d25da",
+        "title": "PCB3",
+        "board": "067ca792e13c243e",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1796500890434",
+        "updateTime": 1796500890434
+      },
+      "82d03d87419ba457": {
+        "uuid": "82d03d87419ba457",
+        "title": "PCB4",
+        "board": "51485b7ab1c0b84a",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1796500893772",
+        "updateTime": 1796500893772
+      }
+    },
+    "panels": {
+      "c3324c62a8b2e31f": {
+        "uuid": "c3324c62a8b2e31f",
+        "title": "Panel1",
+        "zIndex": null
+      }
+    },
+    "blockSymbols": {},
+    "owner": {
+      "uuid": "4aa6945f10a04c0da2f0e914f556ff68"
+    },
+    "simSchematics": {},
+    "simulations": {}
+  },
+  "config": {
+    "defaultSheet": "f3a8e892ef170341",
+    "settings": {
+      "UNIVERSAL": {
+        "dataType": "UNIVERSAL",
+        "data": {
+          "allowLibRename": true,
+          "defaultNetName": true,
+          "wireMultipleNet": true,
+          "netFlagCrossLayerConnection": true,
+          "netLabelCrossPageConnection": true,
+          "busGenerateNetClass": true,
+          "relevanceDisplayRow": "SINGLE",
+          "relevanceBelongSchPage": "NAME",
+          "relevanceLocation": "ZONE",
+          "multipartCrossLayer": true,
+          "nonElectronicAddIntoBom": false,
+          "nonElectronicUpdatePcb": false
+        }
+      }
+    }
+  }
+}

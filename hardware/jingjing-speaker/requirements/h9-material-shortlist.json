@@ -1,0 +1,119 @@
+{
+  "status": "TWO_OFFICIAL_PLATFORM_CANDIDATES__SUPPLIER_PROCESS_AND_PHYSICAL_QUALIFICATION_PENDING",
+  "client_date": "2026-12-06",
+  "platform": "JLC3DP",
+  "process": "SLA",
+  "catalogue_listing_not_quote_or_stock_reservation": true,
+  "candidates": [
+    {
+      "platform_name": "8228",
+      "source_id": "8228",
+      "candidate_scope": "E01 R3 internal carrier/nut-slot posts, first-article evaluation only",
+      "selection_is_engineering_inference": true,
+      "HDT": {
+        "value": 56.4,
+        "unit": "degC",
+        "method_as_published": "ASTM D648-18",
+        "specimen_process_and_orientation_complete": false,
+        "load_MPa": null
+      },
+      "notched_Izod": {
+        "value": 42,
+        "unit": "J/m",
+        "method_as_published": "ASTM D256-10(2018)",
+        "specimen_process_and_orientation_complete": false
+      },
+      "tensile_strength": {
+        "value": 62.4,
+        "unit": "MPa",
+        "method_as_published": "ASTM D638-14",
+        "specimen_process_and_orientation_complete": false
+      },
+      "elongation_break": {
+        "value": 6.8,
+        "unit": "percent",
+        "method_as_published": "ASTM D638-14",
+        "specimen_process_and_orientation_complete": false
+      },
+      "tensile_modulus": {
+        "value": 3200,
+        "unit": "MPa",
+        "method_as_published": "ASTM D638-14",
+        "specimen_process_and_orientation_complete": false
+      },
+      "printed_part_approved": false
+    },
+    {
+      "platform_name": "LEDO 6060",
+      "source_id": "ledo6060",
+      "candidate_scope": "Appearance shell/clothing/hair first articles; no blanket approval of structural shell, thin details or magnetic seats",
+      "selection_is_engineering_inference": true,
+      "HDT": {
+        "value": 56,
+        "unit": "degC",
+        "method_as_published": "ASTM D648 @ 0.46 MPa (66 psi)",
+        "specimen_process_and_orientation_complete": false,
+        "load_MPa": 0.46
+      },
+      "notched_Izod": {
+        "value": 45,
+        "unit": "J/m",
+        "method_as_published": "ASTM D256A",
+        "specimen_process_and_orientation_complete": false
+      },
+      "tensile_strength": {
+        "value": 50,
+        "unit": "MPa",
+        "method_as_published": "ASTM D638M",
+        "specimen_process_and_orientation_complete": false
+      },
+      "elongation_break": {
+        "value": 10,
+        "unit": "percent",
+        "method_as_published": "ASTM D638M",
+        "specimen_process_and_orientation_complete": false
+      },
+      "tensile_modulus": {
+        "value": 2450,
+        "unit": "MPa",
+        "method_as_published": "ASTM D638M",
+        "specimen_process_and_orientation_complete": false
+      },
+      "printed_part_approved": false
+    }
+  ],
+  "official_source_index": {
+    "path": "verification/h9/material-sources/source-index.json",
+    "sha256": "35f42f6a0ddfc9f33fec979837c8d52f49e8288e722897e1231e3ace95dca353",
+    "bytes": 2616
+  },
+  "pending_supplier_confirmation": [
+    "Exact resin manufacturer/SKU/version/lot/colour for the platform name",
+    "Actual machine, layer height, orientation/support and shrink compensation",
+    "Part-specific wash/dry/post-cure equipment, wavelength, time and temperature; no numerical recipe specified here",
+    "Dimensional limits after conditioning, internal resin removal and acceptance",
+    "Primer/paint/adhesive compatibility and permitted functional-surface masking"
+  ],
+  "pending_physical_checks": [
+    "Separate recipe IDs and measured H9 calibration per material/process",
+    "E01 nut insertion, antirotation, contact, torque, cracking, creep and repeated assembly",
+    "Enclosure thermal exposure with preload and operating electronics; HDT is not continuous allowable temperature",
+    "Appearance, detail survival, long-hair handling and coating/fit after finishing"
+  ],
+  "not_selected": [
+    "Formlabs materials are process examples only; no JLC availability inferred",
+    "9000R not selected: English direct-page retrieval failed; shortlist uses two directly cached accessible material pages"
+  ],
+  "limits": [
+    "No assertion that 8228 is tougher than LEDO6060; the published impact/elongation values do not establish that ordering.",
+    "No cross-material certification from unmatched specimens/processes.",
+    "General 0.8mm wall guidance cannot qualify the specific E01 ~0.819mm terminal section or a complete part.",
+    "No outdoor/high-temperature/UV suitability is established.",
+    "No manufacturing approval, procurement, contact or change to geometry."
+  ],
+  "manufacturer_contacted": false,
+  "order_placed": false,
+  "physical_tests_done": false,
+  "manufacturing_release": false,
+  "frozen_models_modified": false
+}

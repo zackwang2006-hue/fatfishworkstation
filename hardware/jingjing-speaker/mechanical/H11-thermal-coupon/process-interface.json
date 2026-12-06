@@ -1,0 +1,243 @@
+{
+  "status": "PROCESS_PREPARATION_ONLY_NOT_SLICED_NOT_PRINTED",
+  "source_path_base": "project-relative",
+  "coupon_id": "C22",
+  "authoritative_STL": {
+    "path": "mechanical/H11-thermal-coupon/output/C22_formal_P04_thermal_channel.stl",
+    "sha256": "01ffa782af4d3caf1f8a88e64f24a8bc1acd75a4e88db4d960dcd3a215ba7c13",
+    "bytes": 1004452
+  },
+  "faceted_companion_STEP": {
+    "path": "mechanical/H11-thermal-coupon/output/C22_formal_P04_thermal_channel.step",
+    "sha256": "eb8f0284287127f0650cc444ef13a5e528c13b5615e4bbd5d90cbb322e7ace28",
+    "bytes": 10215536
+  },
+  "precision_diagnostic": "evidence/STEP-representation-diagnostic.json",
+  "source_ROI_world_mm": [
+    [
+      3.5,
+      8.0,
+      149.5
+    ],
+    [
+      10.5,
+      26.0,
+      157.0
+    ]
+  ],
+  "world_to_coupon_matrix": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      -3.5
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      -8.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      -148.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "datum_system": {
+    "A": "Fixture underside couponZ0, not a formalP04 face",
+    "B": "Fixture outside edge couponX\u22128",
+    "C": "Fixture end couponY0",
+    "handling": "Hold onlyX<0 nonrepresentative ear. Do not grip or pry the thin source region."
+  },
+  "nonrepresentative_ID": "2x2 blind-dot mark in fixture; external sample ID label goes on fixture only.",
+  "candidate_material": "Tough SLA direction only; actual materialSKU, machine, layer and shrinkage compensation not selected.",
+  "build_orientation_matrix": null,
+  "support_map": null,
+  "no_support_no_paint_regions": [
+    {
+      "type": "box",
+      "coupon_bounds_mm": [
+        [
+          0.9,
+          0,
+          3
+        ],
+        [
+          6.1,
+          24,
+          7.3
+        ]
+      ],
+      "purpose": "Includes original H8 thermal thin-edge review region clipped to this coupon; no supports or paint on terminal lips/vent edges."
+    },
+    {
+      "type": "actual_air_route",
+      "ids": [
+        "C22-V12",
+        "C22-V15"
+      ],
+      "purpose": "No support struts, plugs, paint, glue or cleanup debris inside real air channels or their entry/exit."
+    }
+  ],
+  "possible_support_region": "Nonrepresentative fixture. Any use of a crop cap must be identified in the slicer and shown clear of the original vent walls and thin witnesses; not preapproved.",
+  "cleaning_cavities": [
+    {
+      "id": "C22-V12",
+      "zone": "lower of the two retained upper vents",
+      "entry_exit": {
+        "id": "C22-V12",
+        "electronics_inlet_witness_coupon_mm": [
+          5.65,
+          5.840264356072694,
+          3.8000000000000114
+        ],
+        "free_exit_witness_coupon_mm": [
+          1.3499999999999996,
+          19.144872150405085,
+          3.8000000000000114
+        ],
+        "note": "Last point can lie outside the cropped specimen in free air; not a new hole. No bulk-flow/washability guarantee."
+      },
+      "method": "Supplier-approved wash fluid flushed in both directions through the pre-existing opening; orient exits downward in turn, dry fully, inspect before cure.",
+      "limits": "A continuous0.5mm geometric witness is not a gravity-drain or resin-removal guarantee. No bulk-flow result."
+    },
+    {
+      "id": "C22-V15",
+      "zone": "upper retained vent and critical terminal lip",
+      "entry_exit": {
+        "id": "C22-V15",
+        "electronics_inlet_witness_coupon_mm": [
+          5.65,
+          4.387126310230862,
+          6.5
+        ],
+        "free_exit_witness_coupon_mm": [
+          1.3499999999999996,
+          17.28294681257954,
+          6.5
+        ],
+        "note": "Last point can lie outside the cropped specimen in free air; not a new hole. No bulk-flow/washability guarantee."
+      },
+      "method": "Same process; avoid mechanical probing of the terminal lip. Observe from both sides and record inaccessible zones.",
+      "limits": "Partly hidden cavity cannot be called clean just because an exterior photo looks clean."
+    }
+  ],
+  "drying_and_cure": "Use the selected material/version/equipment official process. Do not assign wash/cure durations before selection. Retained liquid/resin or inaccessible inspection remains a hold point.",
+  "sound_chamber": "No sealed speaker rear cavity belongs to this coupon ROI. Existing source sound chamber stays unchanged; this test authorizes no extra hole in it.",
+  "measurement_points": [
+    {
+      "id": "C22-E01",
+      "source_triangle": 127525,
+      "source_point_world_mm": [
+        7.8157868944172515,
+        15.345382358231952,
+        155.25
+      ],
+      "coupon_point_mm": [
+        4.3157868944172515,
+        7.3453823582319515,
+        7.25
+      ],
+      "source_exit_world_mm": [
+        7.8157868944172515,
+        15.345382358231952,
+        155.25857444975904
+      ],
+      "direction": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "nominal_directional_chord_mm": 0.008574449759038316,
+      "interpretation": "Finite directional witness; not a global minimum-wall claim or finished-part acceptance limit."
+    },
+    {
+      "id": "C22-E02",
+      "source_triangle": 123653,
+      "source_point_world_mm": [
+        6.185222796503136,
+        16.914170911108272,
+        151.03333333333333
+      ],
+      "coupon_point_mm": [
+        2.685222796503136,
+        8.914170911108272,
+        3.0333333333333314
+      ],
+      "source_exit_world_mm": [
+        6.20329053503369,
+        16.933471991843888,
+        151.05
+      ],
+      "direction": [
+        0.5781113464461376,
+        0.6175744547698488,
+        0.5332814115698746
+      ],
+      "nominal_directional_chord_mm": 0.031253042587074044,
+      "interpretation": "Finite directional witness; not a global minimum-wall claim or finished-part acceptance limit."
+    },
+    {
+      "id": "C22-E03",
+      "source_triangle": 125724,
+      "source_point_world_mm": [
+        8.634821075490068,
+        13.420181542286281,
+        153.71856689453125
+      ],
+      "coupon_point_mm": [
+        5.134821075490068,
+        5.420181542286281,
+        5.71856689453125
+      ],
+      "source_exit_world_mm": [
+        8.65003006927497,
+        13.440338251963981,
+        153.75
+      ],
+      "direction": [
+        0.37721366591098016,
+        0.4999269812165957,
+        0.779604299437645
+      ],
+      "nominal_directional_chord_mm": 0.0403193074889667,
+      "interpretation": "Finite directional witness; not a global minimum-wall claim or finished-part acceptance limit."
+    },
+    {
+      "id": "C22-E04",
+      "source_triangle": 123617,
+      "source_point_world_mm": [
+        7.381470412459156,
+        15.84998685923901,
+        151.03333333333333
+      ],
+      "coupon_point_mm": [
+        3.881470412459156,
+        7.84998685923901,
+        3.0333333333333314
+      ],
+      "source_exit_world_mm": [
+        7.40332048700908,
+        15.881592399285037,
+        151.05
+      ],
+      "direction": [
+        0.5217038637936872,
+        0.7546304852015014,
+        0.3979420929071019
+      ],
+      "nominal_directional_chord_mm": 0.04188214055198761,
+      "interpretation": "Finite directional witness; not a global minimum-wall claim or finished-part acceptance limit."
+    }
+  ],
+  "acceptance_logic": "Record survival, edge loss, channel condition and measured geometry with instrument resolution/uncertainty. Nominal chord is a reference, not a preset process tolerance or required measured minimum. Supplier and project must approve actual acceptance limits before PASS.",
+  "unchanged_scope": "Formal13 character parts, accepted tail, H9 engineering assembly, original34/8 acceptance IDs and all old failed files remain unchanged."
+}

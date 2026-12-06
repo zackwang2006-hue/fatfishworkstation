@@ -1,0 +1,172 @@
+{
+  "schema": "H12-process-batch-01",
+  "phase": "PREPARATION",
+  "data_origin": "UNMEASURED",
+  "recipe": {
+    "recipe_id": null,
+    "process_family": null,
+    "supplier": null,
+    "material_full_SKU": null,
+    "material_lot": null,
+    "machine_id": null,
+    "layer_height_mm": null,
+    "manufacturer_process_document": null,
+    "environment_record": null,
+    "slicer_version": null,
+    "slicer_project": null,
+    "toolpath_file": null,
+    "support_map": null
+  },
+  "SLA": {
+    "resin_version": null,
+    "wash": {
+      "applicability": null,
+      "basis_document": null,
+      "procedure_record": null,
+      "completed": null,
+      "observations": null,
+      "not_applicable_reason": null,
+      "actual_evidence": null
+    },
+    "dry": {
+      "applicability": null,
+      "basis_document": null,
+      "procedure_record": null,
+      "completed": null,
+      "observations": null,
+      "not_applicable_reason": null,
+      "actual_evidence": null
+    },
+    "post_cure": {
+      "applicability": null,
+      "basis_document": null,
+      "procedure_record": null,
+      "completed": null,
+      "observations": null,
+      "not_applicable_reason": null,
+      "actual_evidence": null
+    },
+    "support_removal": {
+      "applicability": null,
+      "basis_document": null,
+      "procedure_record": null,
+      "completed": null,
+      "observations": null,
+      "not_applicable_reason": null,
+      "actual_evidence": null
+    },
+    "drain_and_channel_inspection": {
+      "applicability": null,
+      "basis_document": null,
+      "procedure_record": null,
+      "completed": null,
+      "observations": null,
+      "not_applicable_reason": null,
+      "actual_evidence": null
+    }
+  },
+  "FDM": {
+    "nozzle_diameter_mm": null,
+    "extrusion_width_mm": null,
+    "nozzle_bed_chamber_profile": null,
+    "perimeter_infill_and_raster": null,
+    "filament_conditioning": {
+      "applicability": null,
+      "basis_document": null,
+      "procedure_record": null,
+      "completed": null,
+      "observations": null,
+      "not_applicable_reason": null,
+      "actual_evidence": null
+    },
+    "cooling": {
+      "applicability": null,
+      "basis_document": null,
+      "procedure_record": null,
+      "completed": null,
+      "observations": null,
+      "not_applicable_reason": null,
+      "actual_evidence": null
+    },
+    "support_removal": {
+      "applicability": null,
+      "basis_document": null,
+      "procedure_record": null,
+      "completed": null,
+      "observations": null,
+      "not_applicable_reason": null,
+      "actual_evidence": null
+    },
+    "soluble_support_cleaning": {
+      "applicability": null,
+      "basis_document": null,
+      "procedure_record": null,
+      "completed": null,
+      "observations": null,
+      "not_applicable_reason": null,
+      "actual_evidence": null
+    },
+    "annealing": {
+      "applicability": null,
+      "basis_document": null,
+      "procedure_record": null,
+      "completed": null,
+      "observations": null,
+      "not_applicable_reason": null,
+      "actual_evidence": null
+    }
+  },
+  "specimens": [],
+  "blank_specimen": {
+    "specimen_id": null,
+    "coupon_id": null,
+    "source_STL_sha256": null,
+    "recipe_id": null,
+    "print_job_id": null,
+    "platform_position_mm": null,
+    "orientation_matrix": null,
+    "state": "PLANNED_NOT_PRINTED",
+    "instrument_record": null,
+    "stage_evidence": [],
+    "measurement_form_record": null,
+    "acceptance_profile_ref": null,
+    "functional_result": "NOT_MEASURED",
+    "destructive_or_glued_history": [],
+    "replacement_of": null,
+    "replacement_reason": null
+  },
+  "acceptance_profile": {
+    "profile_id": null,
+    "recipe_id": null,
+    "process_family": null,
+    "material_full_SKU": null,
+    "machine_id": null,
+    "approved_by": null,
+    "approval_document": null,
+    "approved_limits": [],
+    "blank_limit": {
+      "feature_id": null,
+      "metric": null,
+      "unit": null,
+      "minimum": null,
+      "maximum": null,
+      "allowable_condition": null,
+      "basis_document": null
+    },
+    "clearance_budget_template": {
+      "CAD_variant_clearance_mm": null,
+      "clearance_definition": null,
+      "measured_trial_clearance_mm": null,
+      "required_min_operating_gap_mm": null,
+      "allowed_max_operating_gap_mm": null,
+      "same_rigid_alignment_residual_mm": null,
+      "combined_radial_uncertainty_mm": null,
+      "unmodelled_allowance_mm": null,
+      "coating_included_in_measurements": null,
+      "additional_coating_closure_mm": null,
+      "basis_document": null
+    }
+  },
+  "deviations": [],
+  "result": "NOT_MEASURED"
+}

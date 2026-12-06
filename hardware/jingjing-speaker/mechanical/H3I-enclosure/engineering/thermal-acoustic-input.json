@@ -1,0 +1,275 @@
+{
+  "revision": "H3I-engineering-1",
+  "status": "DESIGN_ESTIMATES_AND_GEOMETRIC_TARGETS_NOT_TESTED",
+  "frozen_CAD_evidence": {
+    "path": "mechanical/H3I-enclosure/cad-report.json",
+    "sha256": "1276f1df867b2cb2372fb2f803aade4fa1bdb9067774b67e23248a13651e5900",
+    "CAD_part_count": 62,
+    "scope": "Listed ideal-solid geometry only; not complete160-featurePCB, decorative skin, cable path or tested assembly"
+  },
+  "electrical_baseline": {
+    "supply": "USB-C CC 3A advertisement required, 5V, no PD negotiation",
+    "nominal_amp_gain": 0.9375,
+    "DAC_diff_full_scale_assumption_Vrms": 1.8,
+    "nominal_speaker_output_W_at_4ohm": 0.7119140625,
+    "minus3dB_output_W_at_4ohm_if_implemented": 0.356802239564728,
+    "firmware_minus3dB_implemented": false,
+    "DAC_plus5pct_Rminus1pct_3p2ohm_output_W_estimate": 0.9997642776821343,
+    "warning": "3W is the driver label, not current default amplifier output. Internal PA resistance tolerance, DAC gain, clipping and actual THD remain unmeasured."
+  },
+  "power_and_heat_scenarios": [
+    {
+      "name": "listening_assumption_PA_shutdown",
+      "assumptions": {
+        "3V3_current_A": 0.15,
+        "buck_efficiency": 0.9,
+        "PA_effective_efficiency": null,
+        "PA_enabled": false,
+        "AON_other_allocation_W": 0.125,
+        "input_voltage_V": 5,
+        "efuse_R_estimate_ohm": 0.045
+      },
+      "speaker_electrical_power_W": 0,
+      "buck_output_W": 0.49499999999999994,
+      "buck_conversion_loss_W": 0.05499999999999999,
+      "PA_input_W": 5e-06,
+      "PA_chip_loss_W": 5e-06,
+      "efuse_loss_W": 0.000822136172376577,
+      "USB_average_power_estimate_W": 0.6758271361723766,
+      "USB_average_current_estimate_A": 0.13516542723447994,
+      "electronics_heat_estimate_W": 0.6758271361723766,
+      "speaker_coil_plus_acoustic_energy_W": 0,
+      "conservative_total_heat_for_enclosure_design_W": 0.6758271361723766,
+      "required_total_effective_thermal_resistance_for_15K_rise_K_per_W": 22.19502472918474,
+      "not_a_measured_state_or_guaranteed_bound": true
+    },
+    {
+      "name": "speech_continuous_reference_if_minus3dB_is_implemented",
+      "assumptions": {
+        "3V3_current_A": 0.3,
+        "buck_efficiency": 0.9,
+        "PA_effective_efficiency": 0.75,
+        "PA_enabled": true,
+        "AON_other_allocation_W": 0.125,
+        "input_voltage_V": 5,
+        "efuse_R_estimate_ohm": 0.045
+      },
+      "speaker_electrical_power_W": 0.356802239564728,
+      "buck_output_W": 0.9899999999999999,
+      "buck_conversion_loss_W": 0.10999999999999999,
+      "PA_input_W": 0.47573631941963734,
+      "PA_chip_loss_W": 0.11893407985490934,
+      "efuse_loss_W": 0.005238630956358594,
+      "USB_average_power_estimate_W": 1.7059749503759958,
+      "USB_average_current_estimate_A": 0.34119499007519616,
+      "electronics_heat_estimate_W": 1.3491727108112679,
+      "speaker_coil_plus_acoustic_energy_W": 0.356802239564728,
+      "conservative_total_heat_for_enclosure_design_W": 1.7059749503759958,
+      "required_total_effective_thermal_resistance_for_15K_rise_K_per_W": 8.79262617349335,
+      "not_a_measured_state_or_guaranteed_bound": true
+    },
+    {
+      "name": "nominal_full_scale_continuous_reference",
+      "assumptions": {
+        "3V3_current_A": 0.3,
+        "buck_efficiency": 0.9,
+        "PA_effective_efficiency": 0.75,
+        "PA_enabled": true,
+        "AON_other_allocation_W": 0.125,
+        "input_voltage_V": 5,
+        "efuse_R_estimate_ohm": 0.045
+      },
+      "speaker_electrical_power_W": 0.7119140625,
+      "buck_output_W": 0.9899999999999999,
+      "buck_conversion_loss_W": 0.10999999999999999,
+      "PA_input_W": 0.94921875,
+      "PA_chip_loss_W": 0.2373046875,
+      "efuse_loss_W": 0.008576269373886263,
+      "USB_average_power_estimate_W": 2.182795019373886,
+      "USB_average_current_estimate_A": 0.43655900387477886,
+      "electronics_heat_estimate_W": 1.470880956873886,
+      "speaker_coil_plus_acoustic_energy_W": 0.7119140625,
+      "conservative_total_heat_for_enclosure_design_W": 2.182795019373886,
+      "required_total_effective_thermal_resistance_for_15K_rise_K_per_W": 6.871923321642271,
+      "not_a_measured_state_or_guaranteed_bound": true
+    },
+    {
+      "name": "continuous_stress_sensitivity_not_firmware_guarantee",
+      "assumptions": {
+        "3V3_current_A": 0.7,
+        "buck_efficiency": 0.85,
+        "PA_effective_efficiency": 0.65,
+        "PA_enabled": true,
+        "AON_other_allocation_W": 0.125,
+        "input_voltage_V": 5,
+        "efuse_R_estimate_ohm": 0.045
+      },
+      "speaker_electrical_power_W": 0.9997642776821343,
+      "buck_output_W": 2.3099999999999996,
+      "buck_conversion_loss_W": 0.4076470588235295,
+      "PA_input_W": 1.538098888741745,
+      "PA_chip_loss_W": 0.5383346110596108,
+      "efuse_loss_W": 0.03509944292285125,
+      "USB_average_power_estimate_W": 4.415845390488125,
+      "USB_average_current_estimate_A": 0.8831690780976231,
+      "electronics_heat_estimate_W": 3.4160811128059914,
+      "speaker_coil_plus_acoustic_energy_W": 0.9997642776821343,
+      "conservative_total_heat_for_enclosure_design_W": 4.415845390488125,
+      "required_total_effective_thermal_resistance_for_15K_rise_K_per_W": 3.3968580585521604,
+      "not_a_measured_state_or_guaranteed_bound": true
+    }
+  ],
+  "instantaneous_current_is_not_continuous_heat": {
+    "previous_peak_budget_note": "3V3 0.70A; PA80% and buck85% were design assumptions for current peak planning, not guaranteed efficiency",
+    "USB_peak_at_SYS4p7_estimate_A": 1.1351376720901125,
+    "USB_peak_at_SYS3p75_estimate_A": 1.4163725490196077,
+    "meaning_of_factor2": "sinusoidal load instantaneous power peak, not 2x continuous PA chip dissipation",
+    "all_values_are_design_estimates": true
+  },
+  "thermal_contract": {
+    "self_selected_not_certification": true,
+    "prototype_ambient_test_C": [
+      25,
+      35
+    ],
+    "provisional_local_air_goal_C": 50,
+    "why_50": "Driver datasheet p2 operating maximum 50C; ESP32 N16R8 default ambient maximum65C also needs headroom. This does not establish safe winding or silicon junction temperature.",
+    "ESP32_evidence": "datasheet p28: Wi-Fi TX355mA @3.3V25C 802.11b100%duty; RX95-97mA CPUidle. These are not whole voice firmware measurements.",
+    "PAM_evidence": "p3 SO8 thetaJA115K/W, peak efficiency85typ88max and IQ4typ8max mA; actualPCB affects temperature. ThetaJA must not be treated as enclosure thermal resistance.",
+    "vent_free_area_initial_target_each_inlet_outlet_mm2": [
+      150,
+      200
+    ],
+    "frozen_CAD_inlet_area_mm2": 172.22229473870885,
+    "frozen_CAD_outlet_area_mm2": 118.47504079052372,
+    "vent_target_status": "Engineering starting geometry allocation, not an airflow or temperature proof",
+    "separation": "Low inlet and high outlet must connect through electronics corridor; never open sealed speaker chamber or mic tubes as ventilation.",
+    "required_tests": [
+      "RF transmit plus streaming audio sustained at35C ambient",
+      "Buck/inductor/PA/eFuse/module hot spot temperatures",
+      "Speaker frame and chamber air temperatures",
+      "Input power logging and brownout/thermal throttling",
+      "Noise/AEC tests while thermal/RF loads active"
+    ],
+    "no_CFD_or_temperature_pass": true
+  },
+  "acoustics": {
+    "driver": {
+      "code": "C50387224",
+      "max_envelope_mm": [
+        40.2,
+        40.2,
+        6.5
+      ],
+      "nominal_impedance_ohm": 4,
+      "impedance_tolerance_percent": 20,
+      "Fs_Hz": 400,
+      "Fs_tolerance_percent": 20,
+      "operating_range_C": [
+        -25,
+        50
+      ],
+      "missing": [
+        "Vas",
+        "Qts",
+        "Sd",
+        "Xmax",
+        "validated clamp land and gasket compression"
+      ]
+    },
+    "orientation": "Speaker front wave +worldY through rear cover; sealed rear wave volume lies toward-worldY. Rear-facing output is not a vented rear chamber.",
+    "root_I1_geometric_rear_volume_lower_bound_ml": 32.063977767637255,
+    "volume_status": "CAD subtracts entire driver envelope and1mL wire allowance; actual seal/gasket/clamp/displacement may change. No acoustic optimum claimed.",
+    "front_plenum_root_pose_y_mm": [
+      34,
+      44
+    ],
+    "grille_starting_target_net_free_mm2": 600,
+    "target_rationale": "Engineering trial target about half of a38mm nominal outlet area1134mm2, not a manufacturer mandated value or proven response criterion.",
+    "I1_latest_observed_holes": 109,
+    "I1_observed_hole_diameter_mm": 2.4,
+    "I1_observed_geometric_open_area_mm2": 493.1043829074539,
+    "I1_observed_fraction_of_38mm_outlet": 0.434792243767313,
+    "I1_status": "Geometry candidate below600mm2 starting allocation; not automatically a functional failure. Needs test of insertion loss, resonance, flow noise, rear-wall placement sensitivity.",
+    "central_spine": "SpineworldX±8,Y50..53 may shadow rear grille; side exits/plenum must be checked for minimum throat and clearance. Do not subtract a single projected strip as a complete acoustic model.",
+    "gaskets": "Separate front plenum, sealed rear cup and electronics. Seal speaker rim and cable feedthrough; do not seal across moving diaphragm/suspension.",
+    "tests": [
+      "Leak/rattle check at operating output",
+      "Sweep through voiceband with and without grille",
+      "Compare proposed rear volume and driver frequency response",
+      "AEC during near/far speech and speaker playback",
+      "Rear-wall distance sensitivity"
+    ]
+  },
+  "mic_and_ribbon_open_items": {
+    "mic_ports_world_mm": [
+      [
+        -22,
+        7.375,
+        117
+      ],
+      [
+        22,
+        7.375,
+        117
+      ]
+    ],
+    "mic_path_status": "No proven short matched path through current enlarged waist. Side micdaughterboards or new cutout remains a design change, not implemented.",
+    "ribbon_crosssection_reserve_mm": [
+      27,
+      1.2
+    ],
+    "ribbon_length_status": "Old200mm candidate belongs to prior pose; new horizontal stack needs fresh path, twist, insertion and bend validation. Minimum bend radius not verified.",
+    "I2C": "Start100kHz. Existing2.2k pullups at120pF estimated tr226ns; 400k requires measured bus rise/capacitance.",
+    "I2S": "Keep shared4.096MHzMCLK, ADC16kTDM4x16 and DAC16kstd2x16; source51ohm resistors remain. Ribbon routing and waveform integrity untested."
+  },
+  "source_evidence": [
+    {
+      "id": "esp32-s3-wroom-1-datasheet",
+      "url": "https://documentation.espressif.com/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf",
+      "path": "sources/pdf/esp32-s3-wroom-1-datasheet.pdf",
+      "sha256": "27d71971da07c280c6068d08c74720d1a25b8f20cf8494dc1765bdd28d40d435",
+      "original_manifest_sha_matches": true
+    },
+    {
+      "id": "tlv62569-datasheet",
+      "url": "https://www.ti.com/lit/ds/symlink/tlv62569.pdf",
+      "path": "sources/pdf/tlv62569-datasheet.pdf",
+      "sha256": "1ba6f55dfe678d06d563acd6632f1f950a497d812270806021097b55cd81d3c4",
+      "original_manifest_sha_matches": true
+    },
+    {
+      "id": "pam8302a-datasheet",
+      "url": "https://www.diodes.com/datasheet/download/PAM8302A.pdf",
+      "path": "sources/pdf/pam8302a-datasheet.pdf",
+      "sha256": "fb2ab762c31b5fd45f352b116a5e528fa434e9f46aebbee2582e362fc64ef516",
+      "original_manifest_sha_matches": true
+    },
+    {
+      "id": "speaker-40mm-c50387224",
+      "url": "https://atta.szlcsc.com/upload/public/pdf/source/20250826/BB70CACD412CAC152322E5AE610C206F.pdf",
+      "path": "sources/pdf/speaker-40mm-c50387224.pdf",
+      "sha256": "d5919187482c27333c063302cc12393306448ec1537223bb7dc559fbf107a0d5",
+      "original_manifest_sha_matches": true
+    },
+    {
+      "id": "jst-ph",
+      "url": "https://www.lcsc.com/datasheet/C131337.pdf",
+      "path": "sources/pdf/jst-ph.pdf",
+      "sha256": "53d4704a03e4fc2bf756a24d6c0dfaa80e9ef3a41ed28621a4eeba632967e8b9",
+      "original_manifest_sha_matches": true
+    },
+    {
+      "id": "PUI_sealed_speaker_enclosure_guidance",
+      "url": "https://puiaudio.com/resource/speaker-enclosure-design-guide/",
+      "access_date": "2026-12-05",
+      "scope": "Sealed rear volume and volume tradeoffs only; not a 32mL design validation"
+    },
+    {
+      "id": "Coilcraft_XAL40xx",
+      "url": "https://www.coilcraft.com/getmedia/6adcb47d-8b55-416c-976e-1e22e0d2848c/xal4000.pdf",
+      "access_date": "2026-12-05",
+      "scope": "XAL4020 mechanical max 4.3x4.3x2.1mm; application temperature rise requires verification"
+    }
+  ]
+}

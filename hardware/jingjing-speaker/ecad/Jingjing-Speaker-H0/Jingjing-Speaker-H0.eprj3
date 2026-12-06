@@ -1,0 +1,127 @@
+{
+  "name": "Jingjing-Speaker-H0",
+  "owner_uuid": "4aa6945f10a04c0da2f0e914f556ff68",
+  "creator_uuid": "4aa6945f10a04c0da2f0e914f556ff68",
+  "created_at": "2026-12-05 20:43:41",
+  "updated_at": "2026-12-05 20:43:41",
+  "modifier_uuid": "4aa6945f10a04c0da2f0e914f556ff68",
+  "content": "H0 engineering baseline; NOT FABRICATION READY; Q-version character speaker",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "8e9fc8ccbcb4c7bc",
+  "branch_uuid": "",
+  "pcb_count": 0,
+  "format": "folder",
+  "profile": {
+    "boards": {
+      "62b8ea8ad0bdea7b": {
+        "uuid": "62b8ea8ad0bdea7b",
+        "title": "MainPower",
+        "zIndex": 1
+      },
+      "574d6739c41ae18d": {
+        "uuid": "574d6739c41ae18d",
+        "title": "AudioFrontEnd",
+        "zIndex": 2
+      }
+    },
+    "schematics": {
+      "243b9550421701b5": {
+        "uuid": "243b9550421701b5",
+        "name": "Schematic1",
+        "board": "62b8ea8ad0bdea7b",
+        "source": "",
+        "version": "1796474842885",
+        "updateTime": 1796474842885
+      },
+      "60083d8172cbf5f5": {
+        "uuid": "60083d8172cbf5f5",
+        "name": "Schematic2",
+        "board": "574d6739c41ae18d",
+        "source": "",
+        "version": "1796474870915",
+        "updateTime": 1796474870915
+      }
+    },
+    "sheets": {
+      "b2b5025f143af000": {
+        "uuid": "b2b5025f143af000",
+        "title": "P1",
+        "schematic_uuid": "243b9550421701b5",
+        "zIndex": 1,
+        "source": "",
+        "version": "1796474842885",
+        "updateTime": 1796474842885
+      },
+      "5c10e81ba75fc2d7": {
+        "uuid": "5c10e81ba75fc2d7",
+        "title": "P1",
+        "schematic_uuid": "60083d8172cbf5f5",
+        "zIndex": 1,
+        "source": "",
+        "version": "1796474870915",
+        "updateTime": 1796474870915
+      }
+    },
+    "pcbs": {
+      "591e754ba450f7ec": {
+        "uuid": "591e754ba450f7ec",
+        "title": "PCB1",
+        "board": "62b8ea8ad0bdea7b",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1796474844818",
+        "updateTime": 1796474844818
+      },
+      "3ed38d5815bf3a2d": {
+        "uuid": "3ed38d5815bf3a2d",
+        "title": "PCB2",
+        "board": "574d6739c41ae18d",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1796475047346",
+        "updateTime": 1796475047346
+      }
+    },
+    "panels": {
+      "693af544e25619aa": {
+        "uuid": "693af544e25619aa",
+        "title": "Panel1",
+        "zIndex": null
+      }
+    },
+    "blockSymbols": {},
+    "owner": {
+      "uuid": "4aa6945f10a04c0da2f0e914f556ff68"
+    },
+    "simSchematics": {},
+    "simulations": {}
+  },
+  "config": {
+    "defaultSheet": "8e9fc8ccbcb4c7bc",
+    "settings": {
+      "UNIVERSAL": {
+        "dataType": "UNIVERSAL",
+        "data": {
+          "allowLibRename": true,
+          "defaultNetName": true,
+          "wireMultipleNet": true,
+          "netFlagCrossLayerConnection": true,
+          "netLabelCrossPageConnection": true,
+          "busGenerateNetClass": true,
+          "relevanceDisplayRow": "SINGLE",
+          "relevanceBelongSchPage": "NAME",
+          "relevanceLocation": "ZONE",
+          "multipartCrossLayer": true,
+          "nonElectronicAddIntoBom": false,
+          "nonElectronicUpdatePcb": false
+        }
+      }
+    }
+  }
+}

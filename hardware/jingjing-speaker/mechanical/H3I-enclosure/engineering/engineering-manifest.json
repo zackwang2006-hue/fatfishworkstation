@@ -1,0 +1,157 @@
+{
+  "scope": "H3Iengineeringonly; no nativePCBmutation; finalCADsourcebound",
+  "files": [
+    {
+      "path": "all-pcb-instance-envelope-register.json",
+      "bytes": 115098,
+      "sha256": "140f40e104c40488d10062c3f6b970763fb6a7a031ef656f5fbd105b990b04dd"
+    },
+    {
+      "path": "analyze_s3_stability.py",
+      "bytes": 13792,
+      "sha256": "57c3bf43f164f31ab6444fd6a30c01d880a58b4f614ab940b003f040ad7efffb"
+    },
+    {
+      "path": "compact-pcb-next-revision.md",
+      "bytes": 2480,
+      "sha256": "265962af718e04584d6676d2bdafcc1255a414065e586a4da510fc19e229c744"
+    },
+    {
+      "path": "component-envelopes.json",
+      "bytes": 33663,
+      "sha256": "56d79a82e73d54bf619158312ab1fc1a42ad52ab5c45d3e12e691fdf377c80d7"
+    },
+    {
+      "path": "derive_ribbon_probe.py",
+      "bytes": 3740,
+      "sha256": "23cd9e916bc07a09faba72f3f72b4fa0535b3d41972176d3be817efe40da79f9"
+    },
+    {
+      "path": "derive_thermal_acoustic.py",
+      "bytes": 11213,
+      "sha256": "5a3beb0e31388a059618f769fc760ea8ef2a8c73752c59d109a1036397005872"
+    },
+    {
+      "path": "engineering-review.md",
+      "bytes": 5742,
+      "sha256": "88c07074fd84a29eac99b4d7c45f5b7049e6d7898ef0348ebfc7ed1919d11988"
+    },
+    {
+      "path": "engineering-validation.json",
+      "bytes": 1718,
+      "sha256": "5dcb52ccad32aed4a31526770d1fa3875a18914143b1575d37796bdb63e6281a"
+    },
+    {
+      "path": "history/s3-spine-hole-correction.json",
+      "bytes": 763,
+      "sha256": "47be58f47eedfe8ecc3f62dd5b3709d13a1232a2950ba8e5184f67eb7d0fec4b"
+    },
+    {
+      "path": "input-snapshots/1276f1df867b2cb2372fb2f803aade4fa1bdb9067774b67e23248a13651e5900.json",
+      "bytes": 54178,
+      "sha256": "1276f1df867b2cb2372fb2f803aade4fa1bdb9067774b67e23248a13651e5900"
+    },
+    {
+      "path": "input-snapshots/479ee8321316040284e1584910ccf6fd02dc6c201bcbdb9de1f1fc7a975b9f4f.json",
+      "bytes": 48205,
+      "sha256": "479ee8321316040284e1584910ccf6fd02dc6c201bcbdb9de1f1fc7a975b9f4f"
+    },
+    {
+      "path": "J2-J3-envelope-review.json",
+      "bytes": 2573,
+      "sha256": "40aba982d976942d28bb1176457e5739f01c4800e749640514fad211ecbd6557"
+    },
+    {
+      "path": "microphone-interface-next-revision.md",
+      "bytes": 2298,
+      "sha256": "0ac2d120a1b13219f2918626b8bce5415970a477a1d11db780e339d8b9baa9c2"
+    },
+    {
+      "path": "pdf-evidence/es7210-rev22-datasheet-p10.png",
+      "bytes": 127409,
+      "sha256": "b45f46bca0e34b90c13672d85308868f259ef19b7d94f31a77faf5e32ed9c0b9"
+    },
+    {
+      "path": "pdf-evidence/es8311-rev10-datasheet-p30.png",
+      "bytes": 119844,
+      "sha256": "8668f71cb1613e765852b8bda74ba4102a483872d07a2e58c5c26b5327386f04"
+    },
+    {
+      "path": "pdf-evidence/esp32-s3-wroom-1-datasheet-p42.png",
+      "bytes": 154209,
+      "sha256": "63b548a90cdb42a123ffd6e52a7298ed8f260ca515983939a7d54a12e4921710"
+    },
+    {
+      "path": "pdf-evidence/idc-c9144-p1.png",
+      "bytes": 231701,
+      "sha256": "7bd2567ced11e683b9f93058b26462bfcefd9d7f739eb2b54667c3947dd1061d"
+    },
+    {
+      "path": "pdf-evidence/jst-ph-p2.png",
+      "bytes": 365408,
+      "sha256": "824727380b4e74069fe72dd9a0600a6b9e586dcdb6dfc25b185cdeb102d2d04a"
+    },
+    {
+      "path": "pdf-evidence/pam8302a-datasheet-p10.png",
+      "bytes": 166178,
+      "sha256": "a4575b4dc6e4dcc5ac2171df61c59ee8ee3341dca23f6d45d531354781bb1ee9"
+    },
+    {
+      "path": "pdf-evidence/ss12d07vg3-c2939725-p1.png",
+      "bytes": 198492,
+      "sha256": "277c8a7d87c0e20720984477333f7332584b8a31055523b18ee58aba222f7095"
+    },
+    {
+      "path": "pdf-evidence/tactile-c318884-p1.png",
+      "bytes": 377708,
+      "sha256": "d57b47dfaa9cb0bd389cf87abcf9ab86134a8f33157239ca3093e422c37e25a8"
+    },
+    {
+      "path": "pdf-evidence/tlv62569-datasheet-p21.png",
+      "bytes": 138698,
+      "sha256": "ac18ee9ddfea5a2f396718f16b71382169838741dbb46d559f4ce30e07e236ca"
+    },
+    {
+      "path": "pdf-evidence/tps25947-datasheet-p72.png",
+      "bytes": 105839,
+      "sha256": "deb07c5918a2747c4e0793db7299f1f16d62f06992410ec921f0c64b10f1adb7"
+    },
+    {
+      "path": "pdf-evidence/tusb320lai-datasheet-p35.png",
+      "bytes": 93639,
+      "sha256": "0a56c8863174dabd866401609f3040a12cf14bea1eb636edce183a295f344b78"
+    },
+    {
+      "path": "ribbon-route-probe.json",
+      "bytes": 171701,
+      "sha256": "092c2ede272c498646c9c1c9b7c6d9e73c1900aa65d0e5ddbce7d1e08dc1ad86"
+    },
+    {
+      "path": "ribbon-route-probe.npz",
+      "bytes": 28912,
+      "sha256": "daa75981992e0fadecb9107650646474541462faec3b32a62e1c8cdd926f9179"
+    },
+    {
+      "path": "s3-stability-overview.png",
+      "bytes": 174178,
+      "sha256": "d6338e1eb0473d19a650a896aa6e455ae777c9cc28cc114b0a27e03227089a8f"
+    },
+    {
+      "path": "s3-stability-review.md",
+      "bytes": 3688,
+      "sha256": "0a4c164d2bd4d543c69f0a77891f61d565b0dcc336539cfb27c7de4d301571ec"
+    },
+    {
+      "path": "s3-stability.json",
+      "bytes": 321839,
+      "sha256": "ab634a929361ec207f0fe1497515fcf0b940b6ff3b1d8ed06774d955e953c2a0"
+    },
+    {
+      "path": "thermal-acoustic-input.json",
+      "bytes": 12790,
+      "sha256": "84fcac7ee80ef3c1fb4ef6b58a10b7412a6089dfbb046a3dbe657a29d67784d3"
+    }
+  ],
+  "total_bytes": 3087696,
+  "limits": "Envelope estimates, assumed mass/thermal budgets and geometry probes are not manufacturing or assembledproduct qualification."
+}

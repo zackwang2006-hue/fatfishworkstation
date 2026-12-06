@@ -1,0 +1,20 @@
+{
+  "source_sha256": "d9fd69835e22a114345e494da0e6bd8aa2d97898f0601167c842b854a5d60895",
+  "receiver_sha256": "095fa88d8f9a1366f8d844c039ad7e00d007b6f6d6c647383605b248ba03986b",
+  "samples": 6321,
+  "failed_outside_first_shell_interval": [
+    {
+      "x": -8.744531250000001,
+      "z": 248.01,
+      "inner_y": 35.75684385017959,
+      "outer_y": 35.87146366468336,
+      "receiver_back_y": 35.900001525878906,
+      "outside_first_material_mm": 0.028537861195545133,
+      "burial_mm": -0.028537861195545133,
+      "no_contact_gap_mm": 0.0
+    }
+  ],
+  "minimum_backface_burial_mm": -0.028537861195545133,
+  "max_no_contact_gap_mm": 3.3556427275992675,
+  "scope": "Dense pointwise inner/outer cap interval test of sampled receiver backface, not mathematical continuous surface containment proof. Gaps to cap allowed where internal frame bridges between actual side attachments."
+}

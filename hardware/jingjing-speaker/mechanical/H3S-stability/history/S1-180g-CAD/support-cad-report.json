@@ -1,0 +1,341 @@
+{
+  "status": "VALID_CAD_CONCEPT_NOT_ASSEMBLY_OR_MANUFACTURING_APPROVAL",
+  "source_parameters_sha256": "eeda2b13104a8c44c5d61e322de86df65ed57c651be8ca9e756a7aac83f04f85",
+  "parts": [
+    {
+      "name": "01_base_upper_shell",
+      "kind": "polymer_shell",
+      "density_g_cm3": 1.15,
+      "volume_mm3": 44791.817970061136,
+      "mass_g_estimate": 51.5105906655703,
+      "centroid_mm": [
+        8.094052483794256e-15,
+        9.365419817990013,
+        -2.370410443479272
+      ],
+      "bounds_mm": [
+        [
+          -65.0,
+          -50.0,
+          -8.0
+        ],
+        [
+          65.0,
+          70.0,
+          0.0
+        ]
+      ],
+      "color": [
+        0.07,
+        0.2,
+        0.42
+      ],
+      "note": "Provisional polymer; underside pocket and four blind pilot posts. No mould/print process frozen."
+    },
+    {
+      "name": "02_base_bottom_cover",
+      "kind": "polymer_cover",
+      "density_g_cm3": 1.15,
+      "volume_mm3": 31223.178693880054,
+      "mass_g_estimate": 35.906655497962056,
+      "centroid_mm": [
+        2.6070303926048365e-15,
+        9.967029715621807,
+        -8.980023009734012
+      ],
+      "bounds_mm": [
+        [
+          -65.0,
+          -50.0,
+          -10.0
+        ],
+        [
+          65.0,
+          70.0,
+          -6.5
+        ]
+      ],
+      "color": [
+        0.08,
+        0.14,
+        0.24
+      ],
+      "note": "Four internal ballast ledges; cover attachment must be reviewed with actual screws."
+    },
+    {
+      "name": "03_steel_ballast_plate",
+      "kind": "steel_plate",
+      "density_g_cm3": 7.9,
+      "volume_mm3": 22664.871678454845,
+      "mass_g_estimate": 179.05248625979328,
+      "centroid_mm": [
+        -1.087843482225105e-15,
+        9.93590643425523,
+        -5.25
+      ],
+      "bounds_mm": [
+        [
+          -53.0,
+          -33.0,
+          -6.5
+        ],
+        [
+          53.0,
+          53.0,
+          -4.0
+        ]
+      ],
+      "color": [
+        0.55,
+        0.58,
+        0.62
+      ],
+      "note": "Approx180g steel plate. Four M3 clearance holes; nominal304 property assumption only."
+    },
+    {
+      "name": "04_rear_angle_mount",
+      "kind": "aluminium_reference",
+      "density_g_cm3": 2.7,
+      "volume_mm3": 4042.190275490384,
+      "mass_g_estimate": 10.913913743824038,
+      "centroid_mm": [
+        -4.746103611660214e-16,
+        33.7409075657196,
+        3.519430014667038
+      ],
+      "bounds_mm": [
+        [
+          -10.0,
+          14.0,
+          -4.0
+        ],
+        [
+          10.0,
+          44.0,
+          22.0
+        ]
+      ],
+      "color": [
+        0.4,
+        0.44,
+        0.5
+      ],
+      "note": "M3 pilot/tap concept: two spine fasteners and four ballast fasteners. Threads and torque unmodelled."
+    },
+    {
+      "name": "05_rear_steel_spine",
+      "kind": "steel_spine",
+      "density_g_cm3": 7.9,
+      "volume_mm3": 3511.3663778490045,
+      "mass_g_estimate": 27.739794385007134,
+      "centroid_mm": [
+        1.7775626843776295e-16,
+        42.99999999999999,
+        55.99482867818855
+      ],
+      "bounds_mm": [
+        [
+          -8.0,
+          42.0,
+          0.0
+        ],
+        [
+          8.0,
+          44.0,
+          112.0
+        ]
+      ],
+      "color": [
+        0.07,
+        0.14,
+        0.25
+      ],
+      "note": "16x2mm rear spine; two upper M3 positions are proposed internal-frame interfaces, not skin attachments."
+    },
+    {
+      "name": "06_foot_pad_1",
+      "kind": "rubber_pad",
+      "density_g_cm3": 1.15,
+      "volume_mm3": 157.07963267948966,
+      "mass_g_estimate": 0.18064157758141308,
+      "centroid_mm": [
+        -55.0,
+        -39.99999999999999,
+        -11.000000000000002
+      ],
+      "bounds_mm": [
+        [
+          -60.0,
+          -45.0,
+          -12.0
+        ],
+        [
+          -50.0,
+          -35.0,
+          -10.0
+        ]
+      ],
+      "color": [
+        0.12,
+        0.13,
+        0.14
+      ],
+      "note": "Actual nominal ground support disk. Material/friction/compression and four-pad contact untested."
+    },
+    {
+      "name": "06_foot_pad_2",
+      "kind": "rubber_pad",
+      "density_g_cm3": 1.15,
+      "volume_mm3": 157.07963267948966,
+      "mass_g_estimate": 0.18064157758141308,
+      "centroid_mm": [
+        55.0,
+        -39.99999999999999,
+        -11.000000000000002
+      ],
+      "bounds_mm": [
+        [
+          50.0,
+          -45.0,
+          -12.0
+        ],
+        [
+          60.0,
+          -35.0,
+          -10.0
+        ]
+      ],
+      "color": [
+        0.12,
+        0.13,
+        0.14
+      ],
+      "note": "Actual nominal ground support disk. Material/friction/compression and four-pad contact untested."
+    },
+    {
+      "name": "06_foot_pad_3",
+      "kind": "rubber_pad",
+      "density_g_cm3": 1.15,
+      "volume_mm3": 157.07963267948966,
+      "mass_g_estimate": 0.18064157758141308,
+      "centroid_mm": [
+        -55.0,
+        59.99999999999999,
+        -11.000000000000002
+      ],
+      "bounds_mm": [
+        [
+          -60.0,
+          55.0,
+          -12.0
+        ],
+        [
+          -50.0,
+          65.0,
+          -10.0
+        ]
+      ],
+      "color": [
+        0.12,
+        0.13,
+        0.14
+      ],
+      "note": "Actual nominal ground support disk. Material/friction/compression and four-pad contact untested."
+    },
+    {
+      "name": "06_foot_pad_4",
+      "kind": "rubber_pad",
+      "density_g_cm3": 1.15,
+      "volume_mm3": 157.07963267948966,
+      "mass_g_estimate": 0.18064157758141308,
+      "centroid_mm": [
+        55.0,
+        59.99999999999999,
+        -11.000000000000002
+      ],
+      "bounds_mm": [
+        [
+          50.0,
+          55.0,
+          -12.0
+        ],
+        [
+          60.0,
+          65.0,
+          -10.0
+        ]
+      ],
+      "color": [
+        0.12,
+        0.13,
+        0.14
+      ],
+      "note": "Actual nominal ground support disk. Material/friction/compression and four-pad contact untested."
+    },
+    {
+      "name": "07_low_cable_tie_bridge",
+      "kind": "polymer_cable_guide",
+      "density_g_cm3": 1.15,
+      "volume_mm3": 254.0,
+      "mass_g_estimate": 0.29209999999999997,
+      "centroid_mm": [
+        23.0,
+        52.0,
+        2.537795275590551
+      ],
+      "bounds_mm": [
+        [
+          16.0,
+          49.5,
+          0.0
+        ],
+        [
+          30.0,
+          54.5,
+          5.0
+        ]
+      ],
+      "color": [
+        0.07,
+        0.2,
+        0.42
+      ],
+      "note": "Cable tie loop concept. Mechanical attachment to top shell and tie SKU remain to be detailed."
+    }
+  ],
+  "assembly_mass_estimate_g": 306.13810686248246,
+  "assembly_com_mm": [
+    0.021945324183435228,
+    13.728513509256267,
+    0.6530368430700277
+  ],
+  "ground_z_mm": -12,
+  "footpad_centres_mm": [
+    [
+      -55,
+      -40
+    ],
+    [
+      55,
+      -40
+    ],
+    [
+      -55,
+      60
+    ],
+    [
+      55,
+      60
+    ]
+  ],
+  "independent_step_reread": true,
+  "rigid_overlap_pairs": [],
+  "missing_mass_items": [
+    "Screws, cable tie, adhesive and future character internal attachment not included"
+  ],
+  "limits": [
+    "User has authorized evaluation of a support stand; the speaker remains inside the character body.",
+    "S1 is an actual CAD concept, not a completed tested assembly.",
+    "Screw threads, compliant pads, tolerance stack, vibration, cosmetics and final internal chassis remain to be verified."
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "visible_character_sources": [
+    {
+      "id": "P01",
+      "logical_id": "skirt",
+      "path": "mechanical/H6-body/skin/output/parts/H6_skirt_final.stl",
+      "sha256": "2112cc6a7916b7f99a4747bff1abb1f2835d5eaccfe4f842eac64d55f6863dee"
+    },
+    {
+      "id": "P02",
+      "logical_id": "torso_front",
+      "path": "mechanical/H6-body/skin/output/parts/H6_torso_front_final.stl",
+      "sha256": "ab155616f37f9b30325c47b0569970b0ee7c40667ec7fdc403a5b31565638047"
+    },
+    {
+      "id": "P03",
+      "logical_id": "torso_rear",
+      "path": "mechanical/H6-body/skin/output/parts/H6_torso_rear_final.stl",
+      "sha256": "a2f1e95f3d497b31a0084f7044b097ae8f041e0077e8f886ed7d60d8a896c6c2"
+    },
+    {
+      "id": "P04",
+      "logical_id": "rear_cover",
+      "path": "mechanical/H6T-tail/output/H6T_P04_tail_enlarged_R4.stl",
+      "sha256": "f4593dfa64da7642cf94018b377c9024fcd2ecc273470383999d1e817eea25f7"
+    },
+    {
+      "id": "P05",
+      "logical_id": "bezel",
+      "path": "mechanical/H6-body/skin/output/parts/H6_removable_bezel_final.stl",
+      "sha256": "704a14aaa1559ac82d9e9ce735d6e5a89693c5bed14355e39704b71414795fa3"
+    },
+    {
+      "id": "P06",
+      "logical_id": "left_arm",
+      "path": "mechanical/H6-body/skin/output/parts/H6_left_arm_final.stl",
+      "sha256": "4aa105f6ee1832ffc8655a81f883d84f8a7f8744fe053be8d996868c37e8250b"
+    },
+    {
+      "id": "P07",
+      "logical_id": "right_arm",
+      "path": "mechanical/H6-body/skin/output/parts/H6_right_arm_final.stl",
+      "sha256": "04d13cf678bc214145d9f9a8d601bdca6d66dbf04a63b2ecfbee263f3346f70e"
+    },
+    {
+      "id": "P08",
+      "logical_id": "left_leg_shoe",
+      "path": "mechanical/H6-body/skin/output/parts/H6_left_leg_shoe_final.stl",
+      "sha256": "ef8eb5b04daa5364f50600764812a05f6ecaf79fab12e4dbe4d424f2a6141db9"
+    },
+    {
+      "id": "P09",
+      "logical_id": "right_leg_shoe",
+      "path": "mechanical/H6-body/skin/output/parts/H6_right_leg_shoe_final.stl",
+      "sha256": "120bcfdd07d20df7c54d7449442d09ca6accce6e4159923f18db0eb4247183dc"
+    },
+    {
+      "id": "P10",
+      "logical_id": "head_core",
+      "path": "mechanical/H6-body/skin/output/parts/H6_head_core_final.stl",
+      "sha256": "f91ec86062be9b2294d7f27806aee70ada5869bb0e645364647470f8c8e2affc"
+    },
+    {
+      "id": "P11",
+      "logical_id": "front_bang_leftlock",
+      "path": "mechanical/H6-body/skin/output/parts/H6_front_bang_leftlock_final.stl",
+      "sha256": "f6c3f87c6f051ca496e0f2fcaee43d2b68be3b0347d07ac8934638c3763050a1"
+    },
+    {
+      "id": "P12",
+      "logical_id": "right_frontlock",
+      "path": "mechanical/H6-body/skin/output/parts/H6_right_frontlock_final.stl",
+      "sha256": "2a25c342b3c619e87375f193a4131a7e9022abe20f9a9dbed56de41c289909b6"
+    },
+    {
+      "id": "P13",
+      "logical_id": "rear_hair",
+      "path": "mechanical/H6-body/skin/output/parts/H6_rear_hair_final.stl",
+      "sha256": "bc05db57b5e1f2de7f4e05b4e7f7fa798feb476819fab5ac9a39a2b078f2087c"
+    }
+  ],
+  "accepted_tail": "mechanical/H6T-tail/output/H6T_P04_tail_enlarged_R4.stl",
+  "PCB_native": "ecad/Jingjing-Speaker-H1G/Jingjing-Speaker-H1G.eprj3",
+  "PCB_manifest": "verification/h1g/H1G-delivery-manifest.json",
+  "internal_carrier": {
+    "path_from_project_root": "mechanical/H9-hidden-reinforcement/output/H9_E01_slot_terminal_relief_R3_candidate.step",
+    "sha256": "e0e06a556dc80885f460701b3a52a2b44db2ea2ad5927231b148fbc6192bf842",
+    "bytes": 1301661
+  },
+  "internal_carrier_print_mesh": {
+    "path_from_project_root": "mechanical/H9-hidden-reinforcement/output/H9_E01_slot_terminal_relief_R3_candidate.stl",
+    "sha256": "7c8318e747b3137b8660a7b4ae75e8cdf5ccfb3a1f249c66f682d053897e6050",
+    "bytes": 1805284
+  },
+  "engineering_assembly": {
+    "path": "mechanical/H9-hidden-reinforcement/output/H9_current_engineering_assembly.step",
+    "sha256": "1e1014392d7403c504eec686260f1afa4891fd4dc0753c3688bd9f822cfdf7b3"
+  },
+  "engineering_assembly_scope": "313 designed engineering solids/allocated envelopes; not complete character freeform or vendor component models. H8 final C1 retained; only E01 changed.",
+  "DNP_single_board": "verification/h10/manufacturing/dnp-overlay/MainPower-H10-DNP-no-paste-candidate.zip",
+  "panel_candidates": [
+    "verification/h10/manufacturing/panels/Main-90x85/Main-90x85-fabrication-candidate.zip",
+    "verification/h10/manufacturing/panels/Audio-75x75/Audio-75x75-fabrication-candidate.zip",
+    "verification/h10/manufacturing/panels/MicPair-90x75/MicPair-90x75-fabrication-candidate.zip"
+  ],
+  "board_firmware": "firmware/H14-network",
+  "firmware_readme": "firmware/H14-network/README.md",
+  "firmware_manifest": "verification/h14/firmware/delivery-manifest.json",
+  "firmware_contract": "requirements/h14-firmware-implementation.json",
+  "firmware_artifacts": "verification/h14/firmware/build-artifacts/",
+  "thermal_coupon_manifest": "mechanical/H11-thermal-coupon/delivery-manifest.json",
+  "thermal_coupon": "mechanical/H11-thermal-coupon/coupon-manifest.json",
+  "R3_coupon": "mechanical/H10-r3-coupon/coupon-manifest.json",
+  "calibration_C01_C20": "mechanical/H9-calibration/README.md",
+  "fixture_manifest": "verification/h13/fixtures/delivery-manifest.json",
+  "fixture_current_index": "mechanical/H13-fixtures/release-index.json",
+  "audio_export": "firmware/H11-audio-host/README.md",
+  "audio_manifest": "verification/h11/audio/delivery-manifest.json",
+  "gateway_design": "requirements/h11-device-gateway-design.md",
+  "bringup_baseline": "requirements/h9-bringup-procedure.md",
+  "status": "H14_ENGINEERING_FILES_COMPLETE_WITH_MANUFACTURING_AND_DEVICE_GATES",
+  "client_date": "2026-12-07",
+  "voice_simulation": "firmware/H12-local-voice/README.md",
+  "voice_simulation_manifest": "verification/h12/voice/delivery-manifest.json",
+  "capture_analysis": "firmware/H12-capture-analysis/README.md",
+  "capture_analysis_manifest": "verification/h12/analysis/delivery-manifest.json",
+  "process_plan": "requirements/h12-process-plan.md",
+  "process_manifest": "mechanical/H12-process-plan/delivery-manifest.json",
+  "fixture_assembly": "requirements/h13-fixtures.md",
+  "fixture_assembly_manifest": "verification/h13/fixtures/delivery-manifest.json",
+  "fixture_assembly_index": "mechanical/H13-fixtures/release-index.json",
+  "fixture_assembly_ready": false,
+  "fixture_interface_failure_evidence": "verification/h12/fixtures/saved-interface-audit.json",
+  "next_plan": "requirements/h14-next-batch-plan.md",
+  "not_current": [
+    "R1/R2 additive ribs rejected for real shell interference.",
+    "P04 thermal underside pad rejected because it consumes existing air channel.",
+    "Historical H8 assembly remains archived; do not apply C1 or E01 a second time to H9 assembly.",
+    "H10 thermal lip R1 is review-only: measured visible depth changes; do not substitute for accepted P04.",
+    "C21 is a local qualification coupon, not a replacement full carrier.",
+    "H10 panel/DNP CAM is a separate factory-review derivative; native H1G remains unchanged.",
+    "C22 is a process coupon; it preserves the thin terminal and is not a replacement P04.",
+    "Earlier fixture assumptions including candidate02 long thin neck are rejected; only fixture_current_index selects current geometry.",
+    "H10 firmware is retained history; H11 adds AFE but no network, wake-word or real acoustic qualification.",
+    "H12 voice modules are synthetic host loopback tests, not replacement ESP32 network firmware or real TLS/pairing.",
+    "H11 current04 fixture geometry remains a reference candidate with36 failed interface conditions; H12 documents do not release it for manufacture.",
+    "Process and bench empty records are not measurement results; C22 thin terminal remains unchanged.",
+    "H11/H12 fixture CAD is superseded for these interface repairs by H13 release-index; old failures remain history.",
+    "H13 device framing sink is local diagnostic only. Real host mTLS test does not mean ESP32 TLS/network deployment.",
+    "Raw198/234 tool representation failure is preserved; narrower nominal tool/stack checks do not qualify purchased HexPlus tools or manufacturing tolerances.",
+    "H13 framing-only firmware superseded by H14 compiled bounded HTTPS sender; actual device execution remains pending.",
+    "H14 manufacturing review does not approve worst-case interchangeability, actual tools, blank stock or physical clamping.",
+    "H14 seen-certificate history is bounded64 and not persisted; recycling connection pool2 does not imply unlimited production renewals.",
+    "H14 loopback cannot serve an ESP32 across Wi-Fi; LAN test entry, initial ARMING and physical throughput are next-stage work."
+  ],
+  "source_bindings": [
+    {
+      "path": "verification/h14/manufacturing/delivery-manifest.json",
+      "sha256": "db80555ea2f9b3c4fc142f369f27c25dce1dd91c44ef187cb9b056653c50f1c8",
+      "bytes": 240046
+    },
+    {
+      "path": "verification/h14/independent/independent-review-manifest.json",
+      "sha256": "ab73f6025c1745fe0f7029ff91e73123fc7c5e9d0a6ee339a18bedce26d6487e",
+      "bytes": 97153
+    },
+    {
+      "path": "verification/h14/firmware/delivery-manifest.json",
+      "sha256": "2ce699b3d47bc98147c819ee1c29fabe2d3e47a9a0237e323159b298cdc9555a",
+      "bytes": 229000
+    },
+    {
+      "path": "verification/h14/auth/delivery-manifest.json",
+      "sha256": "6f33197e2e11859524173cff0f545101aa4f4700de8fa8f0800f0081abbeb272",
+      "bytes": 182922
+    },
+    {
+      "path": "verification/h14/firmware/20261206T202143Z-build-result.json",
+      "sha256": "571fde5ac759150419a3a6019fceb5b0f80d7aff7f2c397e03da252eda8d2c54",
+      "bytes": 806283
+    },
+    {
+      "path": "verification/h14/review-recovery/recovery-result.json",
+      "sha256": "a1b095cfe324bb4e32157a269b9756389c7a9126615915dbafc860727e8cd549",
+      "bytes": 1579
+    }
+  ],
+  "previous_board_firmware": "firmware/H13-framing",
+  "historical_H12_fixture_assembly_index": "mechanical/H12-fixture-assembly/current-assembly-index.json",
+  "fixture_geometry_original36_closed": true,
+  "fixture_original36_resolution": "verification/h13/fixture-independent/final-independent-summary.json",
+  "fixture_independent_manifest": "verification/h14/independent/independent-review-manifest.json",
+  "auth_boundary": "firmware/H14-auth-boundary/README.md",
+  "auth_manifest": "verification/h14/auth/delivery-manifest.json",
+  "fixture_manufacturing": "requirements/h14-manufacturing.md",
+  "fixture_manufacturing_manifest": "verification/h14/manufacturing/delivery-manifest.json",
+  "network_protocol": "requirements/h14-firmware-protocol.json"
+}

@@ -1,0 +1,692 @@
+{
+  "status": "UNIQUE_PHYSICAL_PRINT_PARTS_REVIEW_INDEX_NOT_MANUFACTURING_RELEASE",
+  "print_parts": [
+    {
+      "id": "P01",
+      "logical_id": "skirt",
+      "name": "H6_skirt_final",
+      "path": "output/parts/H6_skirt_final.stl",
+      "sha256": "f2f8ea48442d328b6cdce352bd9893712257643b5682ace431854acdc90787f5",
+      "source_path": "C:\\FatFishWorkstation\\hardware\\jingjing-speaker\\mechanical\\H6-body\\joints\\output\\H6_skirt_hand_service_clearance.stl",
+      "source_sha256": "f2f8ea48442d328b6cdce352bd9893712257643b5682ace431854acdc90787f5",
+      "volume_mm3": 74075.498956501,
+      "center_mass_mm": [
+        -0.04572617715662441,
+        -3.7644428976794777,
+        104.04008281703682
+      ],
+      "bounds_mm": [
+        [
+          -55.66114044189453,
+          -35.61122131347656,
+          67.98629760742188
+        ],
+        [
+          55.662330627441406,
+          45.17198944091797,
+          164.39999389648438
+        ]
+      ],
+      "watertight": true,
+      "connected_components": 1,
+      "material_process_candidate": "Tough SLA resin; single-color print plus author-licensed surface paint/decal. Resin SKU/cure/support removal qualification pending.",
+      "density_candidate_g_cm3": 1.15,
+      "density_uncertainty_range_g_cm3": [
+        1.05,
+        1.25
+      ],
+      "mass_estimate_g": 85.18682379997615,
+      "source_art_mass_replaces": "Covered Body/Head/Hair/Skirt/ribbon source regions are retired, never added to this solid mass.",
+      "print_orientation_candidate": "Orient along primary service/opening axis with supported hidden interior; final slicer/coupon still required."
+    },
+    {
+      "id": "P02",
+      "logical_id": "torso_front",
+      "name": "H6_torso_front_final",
+      "path": "output/parts/H6_torso_front_final.stl",
+      "sha256": "9676f4c8df8fd18289ae74a1bf5d051626dd501faeb032fae62b042c1bc2c0f7",
+      "source_path": "C:\\FatFishWorkstation\\hardware\\jingjing-speaker\\mechanical\\H6-body\\joints\\output\\H6_front_dressed_roundtrip.stl",
+      "source_sha256": "9676f4c8df8fd18289ae74a1bf5d051626dd501faeb032fae62b042c1bc2c0f7",
+      "volume_mm3": 27100.016197567526,
+      "center_mass_mm": [
+        0.4349077888133825,
+        -7.631689517615027,
+        194.54664282852366
+      ],
+      "bounds_mm": [
+        [
+          -29.014278411865234,
+          -31.369810104370117,
+          163.99884033203125
+        ],
+        [
+          30.0,
+          25.32639503479004,
+          227.8000030517578
+        ]
+      ],
+      "watertight": true,
+      "connected_components": 1,
+      "material_process_candidate": "Tough SLA resin; single-color print plus author-licensed surface paint/decal. Resin SKU/cure/support removal qualification pending.",
+      "density_candidate_g_cm3": 1.15,
+      "density_uncertainty_range_g_cm3": [
+        1.05,
+        1.25
+      ],
+      "mass_estimate_g": 31.165018627202652,
+      "source_art_mass_replaces": "Covered Body/Head/Hair/Skirt/ribbon source regions are retired, never added to this solid mass.",
+      "print_orientation_candidate": "Orient along primary service/opening axis with supported hidden interior; final slicer/coupon still required."
+    },
+    {
+      "id": "P03",
+      "logical_id": "torso_rear",
+      "name": "H6_torso_rear_final",
+      "path": "output/parts/H6_torso_rear_final.stl",
+      "sha256": "92c28b3d8c35230cac974323d0ee07d78fa2273f6834dbe2e6d54673d3312b81",
+      "source_path": "C:\\FatFishWorkstation\\hardware\\jingjing-speaker\\mechanical\\H6-body\\skin\\output\\parts\\H6_rear_torso_waist_seam_candidate.stl",
+      "source_sha256": "92c28b3d8c35230cac974323d0ee07d78fa2273f6834dbe2e6d54673d3312b81",
+      "volume_mm3": 10086.840633726177,
+      "center_mass_mm": [
+        -0.06989167075139745,
+        15.175436133419916,
+        194.9342474254882
+      ],
+      "bounds_mm": [
+        [
+          -30.842031478881836,
+          5.084702491760254,
+          164.0
+        ],
+        [
+          29.258594512939453,
+          26.305776596069336,
+          220.0
+        ]
+      ],
+      "watertight": true,
+      "connected_components": 1,
+      "material_process_candidate": "Tough SLA resin; single-color print plus author-licensed surface paint/decal. Resin SKU/cure/support removal qualification pending.",
+      "density_candidate_g_cm3": 1.15,
+      "density_uncertainty_range_g_cm3": [
+        1.05,
+        1.25
+      ],
+      "mass_estimate_g": 11.599866728785104,
+      "source_art_mass_replaces": "Covered Body/Head/Hair/Skirt/ribbon source regions are retired, never added to this solid mass.",
+      "print_orientation_candidate": "Orient along primary service/opening axis with supported hidden interior; final slicer/coupon still required."
+    },
+    {
+      "id": "P04",
+      "logical_id": "rear_cover",
+      "name": "H6_rear_cover_final",
+      "path": "output/parts/H6_rear_cover_final.stl",
+      "sha256": "03c08227b32ab848388160db72b0849220aaacde85844f0ca3c6de1e3b7fe8e3",
+      "source_path": "C:\\FatFishWorkstation\\hardware\\jingjing-speaker\\mechanical\\H6-body\\skin\\output\\parts\\H6_curved_cover_waist_seam_candidate.stl",
+      "source_sha256": "03c08227b32ab848388160db72b0849220aaacde85844f0ca3c6de1e3b7fe8e3",
+      "volume_mm3": 19997.170244662677,
+      "center_mass_mm": [
+        3.31443773045217,
+        26.38979966590647,
+        128.49303163475216
+      ],
+      "bounds_mm": [
+        [
+          -45.47844696044922,
+          -0.5183601975440979,
+          86.6512222290039
+        ],
+        [
+          54.75328826904297,
+          74.71043395996094,
+          163.85000610351562
+        ]
+      ],
+      "watertight": true,
+      "connected_components": 1,
+      "material_process_candidate": "Tough SLA resin; single-color print plus author-licensed surface paint/decal. Resin SKU/cure/support removal qualification pending.",
+      "density_candidate_g_cm3": 1.15,
+      "density_uncertainty_range_g_cm3": [
+        1.05,
+        1.25
+      ],
+      "mass_estimate_g": 22.99674578136208,
+      "source_art_mass_replaces": "Covered Body/Head/Hair/Skirt/ribbon source regions are retired, never added to this solid mass.",
+      "print_orientation_candidate": "Orient along primary service/opening axis with supported hidden interior; final slicer/coupon still required."
+    },
+    {
+      "id": "P05",
+      "logical_id": "bezel",
+      "name": "H6_removable_bezel_final",
+      "path": "output/parts/H6_removable_bezel_final.stl",
+      "sha256": "704a14aaa1559ac82d9e9ce735d6e5a89693c5bed14355e39704b71414795fa3",
+      "source_path": "C:\\FatFishWorkstation\\hardware\\jingjing-speaker\\mechanical\\H5-body\\skin\\output\\H5_removable_curved_bezel.stl",
+      "source_sha256": "704a14aaa1559ac82d9e9ce735d6e5a89693c5bed14355e39704b71414795fa3",
+      "volume_mm3": 2206.3683415085266,
+      "center_mass_mm": [
+        -0.03097211148015706,
+        23.53555272571216,
+        115.6293329336943
+      ],
+      "bounds_mm": [
+        [
+          -33.0,
+          -3.5552914142608643,
+          87.5
+        ],
+        [
+          33.0,
+          45.94544428417233,
+          162.0
+        ]
+      ],
+      "watertight": true,
+      "connected_components": 1,
+      "material_process_candidate": "Tough SLA resin; single-color print plus author-licensed surface paint/decal. Resin SKU/cure/support removal qualification pending.",
+      "density_candidate_g_cm3": 1.15,
+      "density_uncertainty_range_g_cm3": [
+        1.05,
+        1.25
+      ],
+      "mass_estimate_g": 2.5373235927348055,
+      "source_art_mass_replaces": "Covered Body/Head/Hair/Skirt/ribbon source regions are retired, never added to this solid mass.",
+      "print_orientation_candidate": "Orient along primary service/opening axis with supported hidden interior; final slicer/coupon still required."
+    },
+    {
+      "id": "P06",
+      "logical_id": "left_arm",
+      "name": "H6_left_arm_final",
+      "path": "output/parts/H6_left_arm_final.stl",
+      "sha256": "d064fde1fded898e9299a3fdfdd30e02e1553ec4dbf097154587667badbac12b",
+      "source_path": "C:\\FatFishWorkstation\\hardware\\jingjing-speaker\\mechanical\\H6-body\\skin\\output\\parts\\H6_Left_arm_dressed_print_candidate.stl",
+      "source_sha256": "d064fde1fded898e9299a3fdfdd30e02e1553ec4dbf097154587667badbac12b",
+      "volume_mm3": 6736.435797532907,
+      "center_mass_mm": [
+        -32.86784602624139,
+        5.259836906358733,
+        162.0691992977577
+      ],
+      "bounds_mm": [
+        [
+          -51.838871002197266,
+          -16.409748077392578,
+          107.67518615722656
+        ],
+        [
+          -15.800000190734863,
+          23.72577476501465,
+          219.2696990966797
+        ]
+      ],
+      "watertight": true,
+      "connected_components": 1,
+      "material_process_candidate": "Tough SLA resin; single-color print plus author-licensed surface paint/decal. Resin SKU/cure/support removal qualification pending.",
+      "density_candidate_g_cm3": 1.15,
+      "density_uncertainty_range_g_cm3": [
+        1.05,
+        1.25
+      ],
+      "mass_estimate_g": 7.746901167162843,
+      "source_art_mass_replaces": "Covered Body/Head/Hair/Skirt/ribbon source regions are retired, never added to this solid mass.",
+      "print_orientation_candidate": "Orient along primary service/opening axis with supported hidden interior; final slicer/coupon still required."
+    },
+    {
+      "id": "P07",
+      "logical_id": "right_arm",
+      "name": "H6_right_arm_final",
+      "path": "output/parts/H6_right_arm_final.stl",
+      "sha256": "84cbe1abc64608db13729701a51ff337da105f46ac9cab9b8d21d9cedcd912c8",
+      "source_path": "C:\\FatFishWorkstation\\hardware\\jingjing-speaker\\mechanical\\H6-body\\skin\\output\\parts\\H6_Right_arm_dressed_print_candidate.stl",
+      "source_sha256": "84cbe1abc64608db13729701a51ff337da105f46ac9cab9b8d21d9cedcd912c8",
+      "volume_mm3": 7089.623018209267,
+      "center_mass_mm": [
+        33.16366964351899,
+        5.2888949770541895,
+        163.9870231994325
+      ],
+      "bounds_mm": [
+        [
+          15.800000190734863,
+          -16.396207809448242,
+          108.56410217285156
+        ],
+        [
+          52.440956115722656,
+          24.778099060058594,
+          220.2689208984375
+        ]
+      ],
+      "watertight": true,
+      "connected_components": 1,
+      "material_process_candidate": "Tough SLA resin; single-color print plus author-licensed surface paint/decal. Resin SKU/cure/support removal qualification pending.",
+      "density_candidate_g_cm3": 1.15,
+      "density_uncertainty_range_g_cm3": [
+        1.05,
+        1.25
+      ],
+      "mass_estimate_g": 8.153066470940656,
+      "source_art_mass_replaces": "Covered Body/Head/Hair/Skirt/ribbon source regions are retired, never added to this solid mass.",
+      "print_orientation_candidate": "Orient along primary service/opening axis with supported hidden interior; final slicer/coupon still required."
+    },
+    {
+      "id": "P08",
+      "logical_id": "left_leg_shoe",
+      "name": "H6_left_leg_shoe_final",
+      "path": "output/parts/H6_left_leg_shoe_final.stl",
+      "sha256": "ef8eb5b04daa5364f50600764812a05f6ecaf79fab12e4dbe4d424f2a6141db9",
+      "source_path": "C:\\FatFishWorkstation\\hardware\\jingjing-speaker\\mechanical\\H6-body\\skin\\output\\parts\\H6_Left_leg_shoe_print_candidate.stl",
+      "source_sha256": "ef8eb5b04daa5364f50600764812a05f6ecaf79fab12e4dbe4d424f2a6141db9",
+      "volume_mm3": 9633.689731495733,
+      "center_mass_mm": [
+        -14.841063617407368,
+        5.597688838998806,
+        37.85395791182088
+      ],
+      "bounds_mm": [
+        [
+          -22.16944122314453,
+          -18.532325744628906,
+          0.11080953478813171
+        ],
+        [
+          -7.343299388885498,
+          17.271940231323242,
+          80.0
+        ]
+      ],
+      "watertight": true,
+      "connected_components": 1,
+      "material_process_candidate": "Tough SLA resin; single-color print plus author-licensed surface paint/decal. Resin SKU/cure/support removal qualification pending.",
+      "density_candidate_g_cm3": 1.15,
+      "density_uncertainty_range_g_cm3": [
+        1.05,
+        1.25
+      ],
+      "mass_estimate_g": 11.078743191220093,
+      "source_art_mass_replaces": "Covered Body/Head/Hair/Skirt/ribbon source regions are retired, never added to this solid mass.",
+      "print_orientation_candidate": "Orient along primary service/opening axis with supported hidden interior; final slicer/coupon still required."
+    },
+    {
+      "id": "P09",
+      "logical_id": "right_leg_shoe",
+      "name": "H6_right_leg_shoe_final",
+      "path": "output/parts/H6_right_leg_shoe_final.stl",
+      "sha256": "120bcfdd07d20df7c54d7449442d09ca6accce6e4159923f18db0eb4247183dc",
+      "source_path": "C:\\FatFishWorkstation\\hardware\\jingjing-speaker\\mechanical\\H6-body\\skin\\output\\parts\\H6_Right_leg_shoe_print_candidate.stl",
+      "source_sha256": "120bcfdd07d20df7c54d7449442d09ca6accce6e4159923f18db0eb4247183dc",
+      "volume_mm3": 9646.482147544053,
+      "center_mass_mm": [
+        15.378926461709225,
+        5.521695864372909,
+        37.796929541274565
+      ],
+      "bounds_mm": [
+        [
+          7.288121223449707,
+          -18.532583236694336,
+          1.1858031939482316e-05
+        ],
+        [
+          22.528060913085938,
+          17.271684646606445,
+          80.0
+        ]
+      ],
+      "watertight": true,
+      "connected_components": 1,
+      "material_process_candidate": "Tough SLA resin; single-color print plus author-licensed surface paint/decal. Resin SKU/cure/support removal qualification pending.",
+      "density_candidate_g_cm3": 1.15,
+      "density_uncertainty_range_g_cm3": [
+        1.05,
+        1.25
+      ],
+      "mass_estimate_g": 11.093454469675661,
+      "source_art_mass_replaces": "Covered Body/Head/Hair/Skirt/ribbon source regions are retired, never added to this solid mass.",
+      "print_orientation_candidate": "Orient along primary service/opening axis with supported hidden interior; final slicer/coupon still required."
+    },
+    {
+      "id": "P10",
+      "logical_id": "head_core",
+      "name": "H6_head_core_final",
+      "path": "output/parts/H6_head_core_final.stl",
+      "sha256": "28b69365e49a93be0279ed18bea054d0e34a57289453ef96f0c2b22e22c19970",
+      "source_path": "C:\\FatFishWorkstation\\hardware\\jingjing-speaker\\mechanical\\H6-body\\hair-joints\\output\\H6_face_core_with_rear_hair_lock.stl",
+      "source_sha256": "28b69365e49a93be0279ed18bea054d0e34a57289453ef96f0c2b22e22c19970",
+      "volume_mm3": 29790.291775524587,
+      "center_mass_mm": [
+        -0.0008064075875103918,
+        4.496339313648027,
+        244.68421399988605
+      ],
+      "bounds_mm": [
+        [
+          -45.94186782836914,
+          -19.75,
+          219.4499969482422
+        ],
+        [
+          45.86362838745117,
+          34.29999923706055,
+          267.36541748046875
+        ]
+      ],
+      "watertight": true,
+      "connected_components": 1,
+      "material_process_candidate": "Tough SLA resin; single-color print plus author-licensed surface paint/decal. Resin SKU/cure/support removal qualification pending.",
+      "density_candidate_g_cm3": 1.15,
+      "density_uncertainty_range_g_cm3": [
+        1.05,
+        1.25
+      ],
+      "mass_estimate_g": 34.25883554185327,
+      "source_art_mass_replaces": "Covered Body/Head/Hair/Skirt/ribbon source regions are retired, never added to this solid mass.",
+      "print_orientation_candidate": "Tilt25-35deg with hidden internal/back supports; facial surface kept free of support tips."
+    },
+    {
+      "id": "P11",
+      "logical_id": "front_bang_leftlock",
+      "name": "H6_front_bang_leftlock_final",
+      "path": "output/parts/H6_front_bang_leftlock_final.stl",
+      "sha256": "9543cfffb1e5fc660a04ca0fa214a48a79840f6f740563c4c10690e9cef9f867",
+      "source_path": "C:\\FatFishWorkstation\\hardware\\jingjing-speaker\\mechanical\\H6-body\\skin\\output\\parts\\H6_bang_leftlock_pair_ready.stl",
+      "source_sha256": "9543cfffb1e5fc660a04ca0fa214a48a79840f6f740563c4c10690e9cef9f867",
+      "volume_mm3": 6508.4825575297555,
+      "center_mass_mm": [
+        -6.785416283247846,
+        -9.477133751405296,
+        250.8742650507657
+      ],
+      "bounds_mm": [
+        [
+          -46.88547134399414,
+          -36.34686279296875,
+          169.48846435546875
+        ],
+        [
+          29.337419509887695,
+          8.954042434692383,
+          299.9547119140625
+        ]
+      ],
+      "watertight": true,
+      "connected_components": 1,
+      "material_process_candidate": "Tough SLA resin; single-color print plus author-licensed surface paint/decal. Resin SKU/cure/support removal qualification pending.",
+      "density_candidate_g_cm3": 1.15,
+      "density_uncertainty_range_g_cm3": [
+        1.05,
+        1.25
+      ],
+      "mass_estimate_g": 7.484754941159219,
+      "source_art_mass_replaces": "Covered Body/Head/Hair/Skirt/ribbon source regions are retired, never added to this solid mass.",
+      "print_orientation_candidate": "Tilt25-35deg with hidden internal/back supports; facial surface kept free of support tips."
+    },
+    {
+      "id": "P12",
+      "logical_id": "right_frontlock",
+      "name": "H6_right_frontlock_final",
+      "path": "output/parts/H6_right_frontlock_final.stl",
+      "sha256": "a9d5fa510a3dc5338cb495b6d0f3437341ce9c7efe0ab40ffcbcf1aa9a218868",
+      "source_path": "C:\\FatFishWorkstation\\hardware\\jingjing-speaker\\mechanical\\H6-body\\skin\\output\\parts\\H6_right_frontlock_pair_ready.stl",
+      "source_sha256": "a9d5fa510a3dc5338cb495b6d0f3437341ce9c7efe0ab40ffcbcf1aa9a218868",
+      "volume_mm3": 1961.1131137401353,
+      "center_mass_mm": [
+        20.922253544502667,
+        -16.148810098019606,
+        216.6480055594709
+      ],
+      "bounds_mm": [
+        [
+          5.611763954162598,
+          -36.34685134887695,
+          169.4891357421875
+        ],
+        [
+          47.75053024291992,
+          5.476032733917236,
+          259.9615783691406
+        ]
+      ],
+      "watertight": true,
+      "connected_components": 1,
+      "material_process_candidate": "Tough SLA resin; single-color print plus author-licensed surface paint/decal. Resin SKU/cure/support removal qualification pending.",
+      "density_candidate_g_cm3": 1.15,
+      "density_uncertainty_range_g_cm3": [
+        1.05,
+        1.25
+      ],
+      "mass_estimate_g": 2.2552800808011555,
+      "source_art_mass_replaces": "Covered Body/Head/Hair/Skirt/ribbon source regions are retired, never added to this solid mass.",
+      "print_orientation_candidate": "Tilt25-35deg with hidden internal/back supports; facial surface kept free of support tips."
+    },
+    {
+      "id": "P13",
+      "logical_id": "rear_hair",
+      "name": "H6_rear_hair_final",
+      "path": "output/parts/H6_rear_hair_final.stl",
+      "sha256": "e8a6b0eab4bf5102ef0865e531332e148ed67b76672ed0292267d40196f3eb01",
+      "source_path": "C:\\FatFishWorkstation\\hardware\\jingjing-speaker\\mechanical\\H6-body\\hair-joints\\output\\H6_rear_hair_keyed_M2.stl",
+      "source_sha256": "e8a6b0eab4bf5102ef0865e531332e148ed67b76672ed0292267d40196f3eb01",
+      "volume_mm3": 26945.495789346707,
+      "center_mass_mm": [
+        0.20427030478050265,
+        35.78136151392835,
+        222.8536954038402
+      ],
+      "bounds_mm": [
+        [
+          -62.782833099365234,
+          -3.1322314739227295,
+          142.95004272460938
+        ],
+        [
+          62.78289031982422,
+          89.12427520751953,
+          283.5039367675781
+        ]
+      ],
+      "watertight": true,
+      "connected_components": 1,
+      "material_process_candidate": "Tough SLA resin; single-color print plus author-licensed surface paint/decal. Resin SKU/cure/support removal qualification pending.",
+      "density_candidate_g_cm3": 1.15,
+      "density_uncertainty_range_g_cm3": [
+        1.05,
+        1.25
+      ],
+      "mass_estimate_g": 30.987320157748712,
+      "source_art_mass_replaces": "Covered Body/Head/Hair/Skirt/ribbon source regions are retired, never added to this solid mass.",
+      "print_orientation_candidate": "Tilt25-35deg with hidden internal/back supports; facial surface kept free of support tips."
+    }
+  ],
+  "magnet_hardware": [
+    {
+      "name": "H6_bang_magnet",
+      "path": "output\\parts\\H6_bang_magnet.stl",
+      "sha256": "47b54c58e00525852d1a453bdbcbb2a48f07151911d932e9567c62238ba495fc",
+      "diameter_mm": 3,
+      "thickness_mm": 1,
+      "manufacturer_dimensional_tolerance_mm": 0.1,
+      "material": "NdFeB N48 nickel coated, supplier candidate",
+      "part_number": "S-03-01-N",
+      "mass_g": 0.0537,
+      "source_url": "https://www.supermagnete.de/eng/eng/data_sheet_S-03-01-N.pdf",
+      "center_mm": [
+        0,
+        -20.45,
+        264
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "polarity": "opposed attracting faces, verify before adhesive cure",
+      "glue_layer_candidate_mm": 0.1,
+      "retention_limit": "Bonded pocket; no certified pull force. Actual magnet-to-magnet gap0.4mm nominal / minimum0.2mm from thickness tolerance, must be measured.",
+      "sku": "S-03-01-N",
+      "datasheet": "https://www.supermagnete.de/data_sheet_S-03-01-N.pdf"
+    },
+    {
+      "name": "H6_head_bang_magnet",
+      "path": "output\\parts\\H6_head_bang_magnet.stl",
+      "sha256": "d24e25a0071226621513b5c58bd57f5476243aefb9b482d63b3c6c424bf26fb4",
+      "diameter_mm": 3,
+      "thickness_mm": 1,
+      "manufacturer_dimensional_tolerance_mm": 0.1,
+      "material": "NdFeB N48 nickel coated, supplier candidate",
+      "part_number": "S-03-01-N",
+      "mass_g": 0.0537,
+      "source_url": "https://www.supermagnete.de/eng/eng/data_sheet_S-03-01-N.pdf",
+      "center_mm": [
+        0,
+        -19.05,
+        264
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "polarity": "opposed attracting faces, verify before adhesive cure",
+      "glue_layer_candidate_mm": 0.1,
+      "retention_limit": "Bonded pocket; no certified pull force. Actual magnet-to-magnet gap0.4mm nominal / minimum0.2mm from thickness tolerance, must be measured.",
+      "sku": "S-03-01-N",
+      "datasheet": "https://www.supermagnete.de/data_sheet_S-03-01-N.pdf"
+    },
+    {
+      "name": "H6_rightlock_magnet",
+      "path": "output\\parts\\H6_rightlock_magnet.stl",
+      "sha256": "68758337322296df679b941339fc9a61a30291486f520bdf6ff3b96385517d82",
+      "diameter_mm": 2,
+      "thickness_mm": 1,
+      "manufacturer_dimensional_tolerance_mm": 0.1,
+      "material": "NdFeB N48 nickel coated, supplier candidate",
+      "part_number": "S-02-01-N",
+      "mass_g": 0.0239,
+      "source_url": "https://www.supermagnete.de/data_sheet_S-02-01-N.pdf",
+      "center_mm": [
+        18,
+        -0.4,
+        250.5
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "polarity": "opposed attracting faces, verify before adhesive cure",
+      "glue_layer_candidate_mm": 0.1,
+      "retention_limit": "Bonded pocket; no certified pull force. Actual magnet-to-magnet gap0.4mm nominal / minimum0.2mm from thickness tolerance, must be measured.",
+      "sku": "S-02-01-N",
+      "datasheet": "https://www.supermagnete.de/data_sheet_S-02-01-N.pdf"
+    },
+    {
+      "name": "H6_head_rightlock_magnet",
+      "path": "output\\parts\\H6_head_rightlock_magnet.stl",
+      "sha256": "d12008371127a1e067ac6fe3ca6fe10a49191a6c60e3a023b5ad2cddb2c6ab41",
+      "diameter_mm": 2,
+      "thickness_mm": 1,
+      "manufacturer_dimensional_tolerance_mm": 0.1,
+      "material": "NdFeB N48 nickel coated, supplier candidate",
+      "part_number": "S-02-01-N",
+      "mass_g": 0.0239,
+      "source_url": "https://www.supermagnete.de/data_sheet_S-02-01-N.pdf",
+      "center_mm": [
+        18,
+        1.0,
+        250.5
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "polarity": "opposed attracting faces, verify before adhesive cure",
+      "glue_layer_candidate_mm": 0.1,
+      "retention_limit": "Bonded pocket; no certified pull force. Actual magnet-to-magnet gap0.4mm nominal / minimum0.2mm from thickness tolerance, must be measured.",
+      "sku": "S-02-01-N",
+      "datasheet": "https://www.supermagnete.de/data_sheet_S-02-01-N.pdf"
+    }
+  ],
+  "engineering_reports": [
+    [
+      "internals-report.json",
+      "internals"
+    ],
+    [
+      "harness-report.json",
+      "harness"
+    ],
+    [
+      "support/cad-report.json",
+      "support/output"
+    ],
+    [
+      "neck-hardware-report.json",
+      "neck-hardware"
+    ],
+    [
+      "arm-hardware-report.json",
+      "arm-hardware"
+    ],
+    [
+      "hair-hardware-report.json",
+      "hair-hardware"
+    ],
+    [
+      "torso-hardware-report.json",
+      "torso-hardware"
+    ],
+    [
+      "cover-hardware-report.json",
+      "cover-hardware"
+    ]
+  ],
+  "engineering_bindings": [
+    {
+      "path": "internals-report.json",
+      "sha256": "1a5d7052b24f7896d8d4146896a0d339bcae83fdceaef4a871e753be26e59dc0"
+    },
+    {
+      "path": "harness-report.json",
+      "sha256": "777b3f86f5809d52eb19afa4cf2ca949d61a50aa13cf7138b9cf0ee9bca41733"
+    },
+    {
+      "path": "support/cad-report.json",
+      "sha256": "7eb8bb5116e6f0f0e73e17c4761f74efef6d52ac3886bfee198ab112ca481d52"
+    },
+    {
+      "path": "neck-hardware-report.json",
+      "sha256": "5e577aa834c827883e2d66f07346fdf0a7a583615361777c445e2372a993dedf"
+    },
+    {
+      "path": "arm-hardware-report.json",
+      "sha256": "3a4e784b3c8410ea68c77a8501dced58a2fdab745f0489dbd28f0bf52a48856f"
+    },
+    {
+      "path": "hair-hardware-report.json",
+      "sha256": "bb1cb8d5522db7f1b1a624880761550f45ff610e85ac5f18e62eff5f2222b075"
+    },
+    {
+      "path": "torso-hardware-report.json",
+      "sha256": "ae7bef58ef7f78d454a6eb239aa915c8d82fb25558a6a040c97a72fce3b28a8f"
+    },
+    {
+      "path": "cover-hardware-report.json",
+      "sha256": "14a0226622cb0edfe10fbf666fda3e45400f0899b5846b23b48e4f947a454b83"
+    }
+  ],
+  "source_coverage_path": "evidence/source-component-coverage.json",
+  "source_coverage_sha256": "e34f52854cf2dc5f25e27f9cc2a7aab01aaf8cdc3a33f7807d3aacd0ac5f6eda",
+  "assembly_order": [
+    "Paint and cure all separate parts; install captured nuts/magnets with checked polarity.",
+    "Fit paired legs to carrier keys with0.2mm end gap; match actual adhesive fit test.",
+    "Attach arm root keys and M2 screws while torso rear is accessible.",
+    "Attach face/neck core on twin locating pins, lock with front-access neck M2.",
+    "Fit independent rear hair on two keys and its rear M2; front modules fit last by locating pins/magnets.",
+    "For electronic service: remove two front hair modules, unlock/withdraw rear hair, unlock/remove head core if needed, remove curve cover and bezel before internal carrier/PCB service. Upper waist bow belongs to rear torso; lower tails/whale belong to cover."
+  ],
+  "limits": [
+    "Thread torque, adhesive/magnet retention, thin-tip handling, supports/cure/shrinkage and first print require actual qualification.",
+    "A single closed connected STL is a geometric check, not a guarantee of printability or acoustic/thermal performance.",
+    "Original source artwork is retained only as disabled reference; rendered solids and exported GLB use this unique index."
+  ]
+}

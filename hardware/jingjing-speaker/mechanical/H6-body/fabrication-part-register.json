@@ -1,0 +1,3737 @@
+{
+  "status": "CURRENT_FILE_ROUTING_NOT_PURCHASE_OR_PRINT_RELEASE",
+  "created_utc": "2026-12-06T00:24:34.431204+00:00",
+  "sources": [
+    {
+      "path": "skin/delivery-manifest.json",
+      "sha256": "d16de464e58e2fffb23da78ef1e4b488ff2451dc08be2cf3a2845fdab2c182ed"
+    },
+    {
+      "path": "skin/current-print-parts.json",
+      "sha256": "ab0076978dc566fcb5305fade1106c725efea4db4d25e5463081364c71e2c282"
+    },
+    {
+      "path": "internals-report.json",
+      "sha256": "1a5d7052b24f7896d8d4146896a0d339bcae83fdceaef4a871e753be26e59dc0"
+    },
+    {
+      "path": "harness-report.json",
+      "sha256": "777b3f86f5809d52eb19afa4cf2ca949d61a50aa13cf7138b9cf0ee9bca41733"
+    },
+    {
+      "path": "support/cad-report.json",
+      "sha256": "7eb8bb5116e6f0f0e73e17c4761f74efef6d52ac3886bfee198ab112ca481d52"
+    },
+    {
+      "path": "neck-hardware-report.json",
+      "sha256": "5e577aa834c827883e2d66f07346fdf0a7a583615361777c445e2372a993dedf"
+    },
+    {
+      "path": "arm-hardware-report.json",
+      "sha256": "3a4e784b3c8410ea68c77a8501dced58a2fdab745f0489dbd28f0bf52a48856f"
+    },
+    {
+      "path": "hair-hardware-report.json",
+      "sha256": "bb1cb8d5522db7f1b1a624880761550f45ff610e85ac5f18e62eff5f2222b075"
+    },
+    {
+      "path": "torso-hardware-report.json",
+      "sha256": "ae7bef58ef7f78d454a6eb239aa915c8d82fb25558a6a040c97a72fce3b28a8f"
+    },
+    {
+      "path": "cover-hardware-report.json",
+      "sha256": "14a0226622cb0edfe10fbf666fda3e45400f0899b5846b23b48e4f947a454b83"
+    }
+  ],
+  "counts_by_route": {
+    "PCB_from_H1E_ECAD_and_CAM": 4,
+    "engineering_polymer_print_candidate": 6,
+    "purchased_metal_fastener_candidate": 68,
+    "purchased_nonmetallic_fastener_candidate": 16,
+    "elastomer_seal_or_pad_candidate": 16,
+    "machined_or_dimension_matched_metal_candidate": 10,
+    "character_print_candidate": 13,
+    "purchased_magnet_candidate": 4
+  },
+  "unique_character_print_candidates": 13,
+  "engineering_polymer_print_candidates": 6,
+  "total_rigid_polymer_print_candidates": 19,
+  "parts": [
+    {
+      "name": "PCB_MainPower",
+      "quantity": 1,
+      "material_class": "FR4",
+      "route": "PCB_from_H1E_ECAD_and_CAM",
+      "report": "internals-report.json",
+      "stl": {
+        "path": "internals/PCB_MainPower.stl",
+        "sha256": "c40e305666196dfdd8a041410896580310660b92674af7b80500253aa7f05350",
+        "bytes": 102684
+      },
+      "step": {
+        "path": "internals/PCB_MainPower.step",
+        "sha256": "d78ca0800a5a53756fe64ffe952e948977d6674a78e899ec0b10860a4f0a30b7",
+        "bytes": 42288
+      },
+      "interface_note": "Original H1D physical outline/holes, verified unchanged against H1E. Copper/mask/paste not represented in this mechanical envelope.",
+      "qualification_note": "Use H1E native/CAM/BOM; this STEP/STL only allocates the board outline and mounting holes. Do not print the PCB proxy."
+    },
+    {
+      "name": "PCB_AudioFrontEnd",
+      "quantity": 1,
+      "material_class": "FR4",
+      "route": "PCB_from_H1E_ECAD_and_CAM",
+      "report": "internals-report.json",
+      "stl": {
+        "path": "internals/PCB_AudioFrontEnd.stl",
+        "sha256": "39899072ee0cc9cb4993689284cb81260ff33cb4bd5588740d173de56b8a566a",
+        "bytes": 102284
+      },
+      "step": {
+        "path": "internals/PCB_AudioFrontEnd.step",
+        "sha256": "1209dc454c64469b33b98bb1dc3e568c05569cbf36b3344d4a6ef2bee3b0d71f",
+        "bytes": 34770
+      },
+      "interface_note": "Original H1D physical outline/holes, verified unchanged against H1E. Copper/mask/paste not represented in this mechanical envelope.",
+      "qualification_note": "Use H1E native/CAM/BOM; this STEP/STL only allocates the board outline and mounting holes. Do not print the PCB proxy."
+    },
+    {
+      "name": "H6_01_carrier_with_leg_keys",
+      "quantity": 1,
+      "material_class": "polymer",
+      "route": "engineering_polymer_print_candidate",
+      "report": "internals-report.json",
+      "stl": {
+        "path": "internals/H6_01_carrier_with_leg_keys.stl",
+        "sha256": "97750ad19d61ff6e7acfbf18854f3f32b64ccf0b67efcc1d94319df484b63fc5",
+        "bytes": 1479584
+      },
+      "step": {
+        "path": "internals/H6_01_carrier_with_leg_keys.step",
+        "sha256": "582a2e91b2cb73a23c2d20e4f55c2130315615b1ece3d78c77de7b1a57d6b964",
+        "bytes": 1289320
+      },
+      "interface_note": "H6 derived fixed carrier with physical side-rail leg bridges and two keys per leg. H5 body / electronics poses unchanged. Full original acoustic cup and PCB mount geometry retained.",
+      "qualification_note": "Prototype polymer part; choose process/material and fit compensation after heat, strength and dimensional review. Not a validated slicing orientation."
+    },
+    {
+      "name": "H4_02_removable_audio_stand_cradle",
+      "quantity": 1,
+      "material_class": "polymer",
+      "route": "engineering_polymer_print_candidate",
+      "report": "internals-report.json",
+      "stl": {
+        "path": "internals/H4_02_removable_audio_stand_cradle.stl",
+        "sha256": "7f7bfb92261feabb3a4ecbc5cbc788353ea3370b0af3760622ba4dc2abd7cade",
+        "bytes": 706984
+      },
+      "step": {
+        "path": "internals/H4_02_removable_audio_stand_cradle.step",
+        "sha256": "13effa0156c4a3bd40fa444dcb3b169c3bb8075c8fcabf545297e262e007ae3d",
+        "bytes": 696440
+      },
+      "interface_note": "Detach stand and fourM2 cradle screws; withdraw this entire Audio tray/ear unit rearward. Continuous underside tracks clear Main rear nylon heads and U5/C23 during withdrawal, not only at installed position. Main cannot lift with this installed. Local material/thread preload and strength remain unqualified.",
+      "qualification_note": "Prototype polymer part; choose process/material and fit compensation after heat, strength and dimensional review. Not a validated slicing orientation."
+    },
+    {
+      "name": "H5_16_torso_M2nut_-8",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "internals-report.json",
+      "stl": {
+        "path": "internals/H5_16_torso_M2nut_-8.stl",
+        "sha256": "bf39649951a36912c35cf6e42bbe618c1a8e6c9b6821bf82dc8a0f1255d084a0",
+        "bytes": 26484
+      },
+      "step": {
+        "path": "internals/H5_16_torso_M2nut_-8.step",
+        "sha256": "8ca607da95abe4cbe8df4e5ee9f3b71e00901dd3fab3115da1a846b61fdbef95",
+        "bytes": 28166
+      },
+      "interface_note": "AF4x1.6 capturednut inserted fromrear+Y beforefronttorso tab seating; exactgrade/stock pending.",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "H5_17_torso_M2x6_-8",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "internals-report.json",
+      "stl": {
+        "path": "internals/H5_17_torso_M2x6_-8.stl",
+        "sha256": "06284422bd7fa6e8f3a24f8daab3e87247b341e57fecb0bb08e2ae96e8f6fcee",
+        "bytes": 51484
+      },
+      "step": {
+        "path": "internals/H5_17_torso_M2x6_-8.step",
+        "sha256": "71016fadcb5a04a90ba1c552ad97d6ef0eca3e1b5ff903dee9c6a8de7299cf1f",
+        "bytes": 32498
+      },
+      "interface_note": "Torso tab166..168 seats onpost166. M2x6 tip162 gives full1.6mm nut engagement, clear of oldcoverYaxis158. Preplacehead beforetorso closure;3.2mm uppertoolpass permits1.5mm hexrod but NOT3.8mm screwhead. Removehead via separated rear torso; physical torque/strength unknown.",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "H5_16_torso_M2nut_8",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "internals-report.json",
+      "stl": {
+        "path": "internals/H5_16_torso_M2nut_8.stl",
+        "sha256": "eed9709a5f5fb6ef2795d2edfaecf2a45a608aef496b51153f9193361a0596f8",
+        "bytes": 26484
+      },
+      "step": {
+        "path": "internals/H5_16_torso_M2nut_8.step",
+        "sha256": "5b64a2c921447b0336e76262f33790bf1b46e117601c5c04855c82d1ae0ac6fb",
+        "bytes": 28238
+      },
+      "interface_note": "AF4x1.6 capturednut inserted fromrear+Y beforefronttorso tab seating; exactgrade/stock pending.",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "H5_17_torso_M2x6_8",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "internals-report.json",
+      "stl": {
+        "path": "internals/H5_17_torso_M2x6_8.stl",
+        "sha256": "11ec7df6b86f33d57e3afa8e503f5286df7406c6296040a1ee1c1632b3700ba3",
+        "bytes": 51484
+      },
+      "step": {
+        "path": "internals/H5_17_torso_M2x6_8.step",
+        "sha256": "57edc2d950995618e33a8c509da2600c622c7075f6de768516501d01393f0b66",
+        "bytes": 32428
+      },
+      "interface_note": "Torso tab166..168 seats onpost166. M2x6 tip162 gives full1.6mm nut engagement, clear of oldcoverYaxis158. Preplacehead beforetorso closure;3.2mm uppertoolpass permits1.5mm hexrod but NOT3.8mm screwhead. Removehead via separated rear torso; physical torque/strength unknown.",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "H4_10_main_nylon_nut_-1_-11",
+      "quantity": 1,
+      "material_class": "nylon",
+      "route": "purchased_nonmetallic_fastener_candidate",
+      "report": "internals-report.json",
+      "stl": {
+        "path": "internals/H4_10_main_nylon_nut_-1_-11.stl",
+        "sha256": "d3cefc326705bb2cb02dc464715e2217474ca85c691fe1d391ee4f96eb5036db",
+        "bytes": 26484
+      },
+      "step": {
+        "path": "internals/H4_10_main_nylon_nut_-1_-11.step",
+        "sha256": "436f77a234b8db6fd8db2dc090e1e6d4318ca49a5fb6aa826fdeb42fa9b036b6",
+        "bytes": 28226
+      },
+      "interface_note": "M2.5 nylon nut allocation; material/grade unqualified.",
+      "qualification_note": "Match actual head, drive, thread length, grade and tolerance to the declared interface. Do not substitute printed fasteners."
+    },
+    {
+      "name": "H4_11_main_nylon_screw_-1_-11",
+      "quantity": 1,
+      "material_class": "nylon",
+      "route": "purchased_nonmetallic_fastener_candidate",
+      "report": "internals-report.json",
+      "stl": {
+        "path": "internals/H4_11_main_nylon_screw_-1_-11.stl",
+        "sha256": "9237f2451c845ffdd0ac3d6cbf3872fde37b0428d4042d42c9418cd47f740668",
+        "bytes": 50984
+      },
+      "step": {
+        "path": "internals/H4_11_main_nylon_screw_-1_-11.step",
+        "sha256": "0dfb61357fc14db19367abe863a15eb09221c04a2b6ced4bfe23b26fc903a5cb",
+        "bytes": 26395
+      },
+      "interface_note": "M2.5x8 nylon; named AccuSFP-M2.5-8-V2-N head4.5x1.6 slot0.7x0.8 reference. Nominal nut overlap2mm, actual threaded length/grade and stock not confirmed. Offset slotted tool required at front pair.",
+      "qualification_note": "Match actual head, drive, thread length, grade and tolerance to the declared interface. Do not substitute printed fasteners."
+    },
+    {
+      "name": "H4_10_main_nylon_nut_-1_21",
+      "quantity": 1,
+      "material_class": "nylon",
+      "route": "purchased_nonmetallic_fastener_candidate",
+      "report": "internals-report.json",
+      "stl": {
+        "path": "internals/H4_10_main_nylon_nut_-1_21.stl",
+        "sha256": "0ffad2223e75047060092027e364af58d0eee9ad067913eeab4236bdc7832e8c",
+        "bytes": 26484
+      },
+      "step": {
+        "path": "internals/H4_10_main_nylon_nut_-1_21.step",
+        "sha256": "5a808ddd6f4b401666da5bb4fca6f6b7a03a34254eef278289f079d4611791de",
+        "bytes": 28194
+      },
+      "interface_note": "M2.5 nylon nut allocation; material/grade unqualified.",
+      "qualification_note": "Match actual head, drive, thread length, grade and tolerance to the declared interface. Do not substitute printed fasteners."
+    },
+    {
+      "name": "H4_11_main_nylon_screw_-1_21",
+      "quantity": 1,
+      "material_class": "nylon",
+      "route": "purchased_nonmetallic_fastener_candidate",
+      "report": "internals-report.json",
+      "stl": {
+        "path": "internals/H4_11_main_nylon_screw_-1_21.stl",
+        "sha256": "30a182ee14cf8aa3ca7c8ef8ddd899fee75f707266205c303a25876b10050a0a",
+        "bytes": 50984
+      },
+      "step": {
+        "path": "internals/H4_11_main_nylon_screw_-1_21.step",
+        "sha256": "b06ada5c1d4f6bfa8ec11f39604b94a8bb5c367eca92d06a52a105ed8bb8b303",
+        "bytes": 26424
+      },
+      "interface_note": "M2.5x8 nylon; named AccuSFP-M2.5-8-V2-N head4.5x1.6 slot0.7x0.8 reference. Nominal nut overlap2mm, actual threaded length/grade and stock not confirmed. Offset slotted tool required at front pair.",
+      "qualification_note": "Match actual head, drive, thread length, grade and tolerance to the declared interface. Do not substitute printed fasteners."
+    },
+    {
+      "name": "H4_12_cradle_nut_-1_91",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "internals-report.json",
+      "stl": {
+        "path": "internals/H4_12_cradle_nut_-1_91.stl",
+        "sha256": "e40742b524ebadab1dd19fdb1cde2482000742422f4a1c593c5b32488c0cc17c",
+        "bytes": 26484
+      },
+      "step": {
+        "path": "internals/H4_12_cradle_nut_-1_91.step",
+        "sha256": "dbdc67e6eab80312a869c47b5916a2b336c0724f2a2ce1d53af87c3bd4d207a9",
+        "bytes": 28085
+      },
+      "interface_note": "",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "H4_13_cradle_M2x10_-1_91",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "internals-report.json",
+      "stl": {
+        "path": "internals/H4_13_cradle_M2x10_-1_91.stl",
+        "sha256": "e2b3ccf6dc932cf98f1996e7f258dbe6f57cfeb0f990a82c450b0a46e1af025b",
+        "bytes": 50284
+      },
+      "step": {
+        "path": "internals/H4_13_cradle_M2x10_-1_91.step",
+        "sha256": "11e89500be8118009706e31336f03cf716a2caf17becd875afcfc00a3a95efc9",
+        "bytes": 9560
+      },
+      "interface_note": "Allocated socket screw head3.8x2, exact SKU not purchased.",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "H4_12_cradle_nut_-1_107",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "internals-report.json",
+      "stl": {
+        "path": "internals/H4_12_cradle_nut_-1_107.stl",
+        "sha256": "b76484a0edf37574eac1fb5499377b5a3c2cd23f1cd995b9c61108fe299df112",
+        "bytes": 26484
+      },
+      "step": {
+        "path": "internals/H4_12_cradle_nut_-1_107.step",
+        "sha256": "40bedf6aca30c63a496293ee7cf18a31d9ecb9a3b3b0f473abfcdccc13bc1e00",
+        "bytes": 28249
+      },
+      "interface_note": "",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "H4_13_cradle_M2x10_-1_107",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "internals-report.json",
+      "stl": {
+        "path": "internals/H4_13_cradle_M2x10_-1_107.stl",
+        "sha256": "674a1dbc011cb76c8b2bf5326d22733a2aa3c7ecc06a323b718a972dec0e2163",
+        "bytes": 50284
+      },
+      "step": {
+        "path": "internals/H4_13_cradle_M2x10_-1_107.step",
+        "sha256": "c58f54b0b2f6a2a1beec514b02e773b01ca7be83b44cfff6796c1938932e6560",
+        "bytes": 9575
+      },
+      "interface_note": "Allocated socket screw head3.8x2, exact SKU not purchased.",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "H4_10_main_nylon_nut_1_-11",
+      "quantity": 1,
+      "material_class": "nylon",
+      "route": "purchased_nonmetallic_fastener_candidate",
+      "report": "internals-report.json",
+      "stl": {
+        "path": "internals/H4_10_main_nylon_nut_1_-11.stl",
+        "sha256": "958b582e7bb53df33c994776eceda43ed990f08b1c8098582142aa1809d50bb3",
+        "bytes": 26484
+      },
+      "step": {
+        "path": "internals/H4_10_main_nylon_nut_1_-11.step",
+        "sha256": "287ed56b093c17e0cd9e335f11d2ff76722d08e76e3f50dcbe1152735b4248b6",
+        "bytes": 28218
+      },
+      "interface_note": "M2.5 nylon nut allocation; material/grade unqualified.",
+      "qualification_note": "Match actual head, drive, thread length, grade and tolerance to the declared interface. Do not substitute printed fasteners."
+    },
+    {
+      "name": "H4_11_main_nylon_screw_1_-11",
+      "quantity": 1,
+      "material_class": "nylon",
+      "route": "purchased_nonmetallic_fastener_candidate",
+      "report": "internals-report.json",
+      "stl": {
+        "path": "internals/H4_11_main_nylon_screw_1_-11.stl",
+        "sha256": "c8d921541a9c2c9c2938944e10a0828a73347717c1f078b09207b81bcb5c70e4",
+        "bytes": 50984
+      },
+      "step": {
+        "path": "internals/H4_11_main_nylon_screw_1_-11.step",
+        "sha256": "35edbb58a89d17d659d9fc1653cc5324725fe81293b1af969c238d71529054e7",
+        "bytes": 26364
+      },
+      "interface_note": "M2.5x8 nylon; named AccuSFP-M2.5-8-V2-N head4.5x1.6 slot0.7x0.8 reference. Nominal nut overlap2mm, actual threaded length/grade and stock not confirmed. Offset slotted tool required at front pair.",
+      "qualification_note": "Match actual head, drive, thread length, grade and tolerance to the declared interface. Do not substitute printed fasteners."
+    },
+    {
+      "name": "H4_10_main_nylon_nut_1_21",
+      "quantity": 1,
+      "material_class": "nylon",
+      "route": "purchased_nonmetallic_fastener_candidate",
+      "report": "internals-report.json",
+      "stl": {
+        "path": "internals/H4_10_main_nylon_nut_1_21.stl",
+        "sha256": "471e27b8df7f34ab26f6399fa208cbfcd68bfcc23de3d342067c215221ef47c8",
+        "bytes": 26484
+      },
+      "step": {
+        "path": "internals/H4_10_main_nylon_nut_1_21.step",
+        "sha256": "75afbaf4ab639252a5e34b2f04b403a7e9107b2b76d503192037c54aeb58a85c",
+        "bytes": 28186
+      },
+      "interface_note": "M2.5 nylon nut allocation; material/grade unqualified.",
+      "qualification_note": "Match actual head, drive, thread length, grade and tolerance to the declared interface. Do not substitute printed fasteners."
+    },
+    {
+      "name": "H4_11_main_nylon_screw_1_21",
+      "quantity": 1,
+      "material_class": "nylon",
+      "route": "purchased_nonmetallic_fastener_candidate",
+      "report": "internals-report.json",
+      "stl": {
+        "path": "internals/H4_11_main_nylon_screw_1_21.stl",
+        "sha256": "a010984f708e76913588c1e272ed284dbeda13a7728b9c7d18ea2be2f6b5639e",
+        "bytes": 50984
+      },
+      "step": {
+        "path": "internals/H4_11_main_nylon_screw_1_21.step",
+        "sha256": "378085df0130dfcab17f73d0dc8ccb0ad61e9df0192e2e010882cd7031d205c9",
+        "bytes": 26393
+      },
+      "interface_note": "M2.5x8 nylon; named AccuSFP-M2.5-8-V2-N head4.5x1.6 slot0.7x0.8 reference. Nominal nut overlap2mm, actual threaded length/grade and stock not confirmed. Offset slotted tool required at front pair.",
+      "qualification_note": "Match actual head, drive, thread length, grade and tolerance to the declared interface. Do not substitute printed fasteners."
+    },
+    {
+      "name": "H4_12_cradle_nut_1_91",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "internals-report.json",
+      "stl": {
+        "path": "internals/H4_12_cradle_nut_1_91.stl",
+        "sha256": "16ed8ccf51d46230d7248418d2ecb59314dfd9cee0231a0e74481717b24aa42b",
+        "bytes": 26484
+      },
+      "step": {
+        "path": "internals/H4_12_cradle_nut_1_91.step",
+        "sha256": "d727973b79e78f2d07cde6ac2d3a7cbe16f3381cfffb23a3ce63fad82cd48004",
+        "bytes": 28077
+      },
+      "interface_note": "",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "H4_13_cradle_M2x10_1_91",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "internals-report.json",
+      "stl": {
+        "path": "internals/H4_13_cradle_M2x10_1_91.stl",
+        "sha256": "07f79fe36f64f42d3de1805be1be462a54fb902f6f02160810477e163fb2d87e",
+        "bytes": 50284
+      },
+      "step": {
+        "path": "internals/H4_13_cradle_M2x10_1_91.step",
+        "sha256": "c5b4693d1c9b3de017bae17a62f8979152c09da13e9657148ec5787994cdfcd8",
+        "bytes": 9545
+      },
+      "interface_note": "Allocated socket screw head3.8x2, exact SKU not purchased.",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "H4_12_cradle_nut_1_107",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "internals-report.json",
+      "stl": {
+        "path": "internals/H4_12_cradle_nut_1_107.stl",
+        "sha256": "f50a5e578f93429c4745daa31c44c04c8b4be5ce0836c85aecb7e7cfa50fe89e",
+        "bytes": 26484
+      },
+      "step": {
+        "path": "internals/H4_12_cradle_nut_1_107.step",
+        "sha256": "eef853b6016e1e147ea4322bc7edadddd5574e54901a760383155cb35e133b84",
+        "bytes": 28241
+      },
+      "interface_note": "",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "H4_13_cradle_M2x10_1_107",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "internals-report.json",
+      "stl": {
+        "path": "internals/H4_13_cradle_M2x10_1_107.stl",
+        "sha256": "74e6a905cf0b90a35b9ce6cd7558f1496054106ed2f93a08055d1bfe95c3701e",
+        "bytes": 50284
+      },
+      "step": {
+        "path": "internals/H4_13_cradle_M2x10_1_107.step",
+        "sha256": "43149f6dde4878c727ee6f7db90b6bad91d46c9a0a125509b083c9c353da6028",
+        "bytes": 9560
+      },
+      "interface_note": "Allocated socket screw head3.8x2, exact SKU not purchased.",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "H4_14_audio_nut_-13_-9",
+      "quantity": 1,
+      "material_class": "nylon",
+      "route": "purchased_nonmetallic_fastener_candidate",
+      "report": "internals-report.json",
+      "stl": {
+        "path": "internals/H4_14_audio_nut_-13_-9.stl",
+        "sha256": "64d16a2168903b5b2eacd2eea3e84ed7e12e15c41f3a554202f2778ebb4b7ee1",
+        "bytes": 26484
+      },
+      "step": {
+        "path": "internals/H4_14_audio_nut_-13_-9.step",
+        "sha256": "2b83cfc403ee0d402346193683cd3c8134b4582e692fb62473f9468806b34a90",
+        "bytes": 28186
+      },
+      "interface_note": "Nonmetallic allocation to avoid nearby antenna. Exact item and retention strength unqualified.",
+      "qualification_note": "Match actual head, drive, thread length, grade and tolerance to the declared interface. Do not substitute printed fasteners."
+    },
+    {
+      "name": "H4_15_audio_M2x6_-13_-9",
+      "quantity": 1,
+      "material_class": "nylon",
+      "route": "purchased_nonmetallic_fastener_candidate",
+      "report": "internals-report.json",
+      "stl": {
+        "path": "internals/H4_15_audio_M2x6_-13_-9.stl",
+        "sha256": "ddb9b45277c35b5dc537365b9ca5fb6d470790af20a109ef4630e8a49947ec79",
+        "bytes": 50284
+      },
+      "step": {
+        "path": "internals/H4_15_audio_M2x6_-13_-9.step",
+        "sha256": "7ca310a66bf0243cd23e610237216620ba00e02224897a22239c69274b354863",
+        "bytes": 9572
+      },
+      "interface_note": "M2x6 nylon allocated geometry; actual head,drive,thread length andgrade not frozen.",
+      "qualification_note": "Match actual head, drive, thread length, grade and tolerance to the declared interface. Do not substitute printed fasteners."
+    },
+    {
+      "name": "H4_14_audio_nut_-13_10",
+      "quantity": 1,
+      "material_class": "nylon",
+      "route": "purchased_nonmetallic_fastener_candidate",
+      "report": "internals-report.json",
+      "stl": {
+        "path": "internals/H4_14_audio_nut_-13_10.stl",
+        "sha256": "d408114cb662b18ce799cb0db9f6eb6dfd885b40e6bd0445674b1d8ab7f5cfea",
+        "bytes": 26484
+      },
+      "step": {
+        "path": "internals/H4_14_audio_nut_-13_10.step",
+        "sha256": "62206d9ecff9770de89c56d966f4af9b4b682592b6de885ce40e43f0d44a1e6b",
+        "bytes": 28162
+      },
+      "interface_note": "Nonmetallic allocation to avoid nearby antenna. Exact item and retention strength unqualified.",
+      "qualification_note": "Match actual head, drive, thread length, grade and tolerance to the declared interface. Do not substitute printed fasteners."
+    },
+    {
+      "name": "H4_15_audio_M2x6_-13_10",
+      "quantity": 1,
+      "material_class": "nylon",
+      "route": "purchased_nonmetallic_fastener_candidate",
+      "report": "internals-report.json",
+      "stl": {
+        "path": "internals/H4_15_audio_M2x6_-13_10.stl",
+        "sha256": "08763a9fa0348b2190bca3c76f89ee85b92c7e9f1d5cd63010d62d9b6e509f02",
+        "bytes": 50284
+      },
+      "step": {
+        "path": "internals/H4_15_audio_M2x6_-13_10.step",
+        "sha256": "2527e10e7869f4b5a114d23d9fd2a4c696d1e8455c7b1633454f9b80080ec860",
+        "bytes": 9614
+      },
+      "interface_note": "M2x6 nylon allocated geometry; actual head,drive,thread length andgrade not frozen.",
+      "qualification_note": "Match actual head, drive, thread length, grade and tolerance to the declared interface. Do not substitute printed fasteners."
+    },
+    {
+      "name": "H4_14_audio_nut_13_-9",
+      "quantity": 1,
+      "material_class": "nylon",
+      "route": "purchased_nonmetallic_fastener_candidate",
+      "report": "internals-report.json",
+      "stl": {
+        "path": "internals/H4_14_audio_nut_13_-9.stl",
+        "sha256": "89ec927f35bda2da385a1bdf748155fc4dfafe123b6039b59ed7a77f5defc52c",
+        "bytes": 26484
+      },
+      "step": {
+        "path": "internals/H4_14_audio_nut_13_-9.step",
+        "sha256": "3d0c5a2059db3b2b9a871dd58873fd7a5fd6d119e919171af5162d07766e0c41",
+        "bytes": 28178
+      },
+      "interface_note": "Nonmetallic allocation to avoid nearby antenna. Exact item and retention strength unqualified.",
+      "qualification_note": "Match actual head, drive, thread length, grade and tolerance to the declared interface. Do not substitute printed fasteners."
+    },
+    {
+      "name": "H4_15_audio_M2x6_13_-9",
+      "quantity": 1,
+      "material_class": "nylon",
+      "route": "purchased_nonmetallic_fastener_candidate",
+      "report": "internals-report.json",
+      "stl": {
+        "path": "internals/H4_15_audio_M2x6_13_-9.stl",
+        "sha256": "5b96224a0b0a3d9693dc3c3b0598d3a59303a5086855ae512a413206c1516f4d",
+        "bytes": 50284
+      },
+      "step": {
+        "path": "internals/H4_15_audio_M2x6_13_-9.step",
+        "sha256": "3aeb21b3037c75b28f26bf7e3a8639ab51ff19e09e1cb23c6303b1e2f0546b49",
+        "bytes": 9561
+      },
+      "interface_note": "M2x6 nylon allocated geometry; actual head,drive,thread length andgrade not frozen.",
+      "qualification_note": "Match actual head, drive, thread length, grade and tolerance to the declared interface. Do not substitute printed fasteners."
+    },
+    {
+      "name": "H4_14_audio_nut_13_10",
+      "quantity": 1,
+      "material_class": "nylon",
+      "route": "purchased_nonmetallic_fastener_candidate",
+      "report": "internals-report.json",
+      "stl": {
+        "path": "internals/H4_14_audio_nut_13_10.stl",
+        "sha256": "9e0f7161fcaa11d2274ba44e4d907b8b60a7ce5c06d72b0bfce94d34f9e3e7c6",
+        "bytes": 26484
+      },
+      "step": {
+        "path": "internals/H4_14_audio_nut_13_10.step",
+        "sha256": "e5791cb47364de5e80c3c650380762956770d057ecfb97e12b445cb026042e3e",
+        "bytes": 28154
+      },
+      "interface_note": "Nonmetallic allocation to avoid nearby antenna. Exact item and retention strength unqualified.",
+      "qualification_note": "Match actual head, drive, thread length, grade and tolerance to the declared interface. Do not substitute printed fasteners."
+    },
+    {
+      "name": "H4_15_audio_M2x6_13_10",
+      "quantity": 1,
+      "material_class": "nylon",
+      "route": "purchased_nonmetallic_fastener_candidate",
+      "report": "internals-report.json",
+      "stl": {
+        "path": "internals/H4_15_audio_M2x6_13_10.stl",
+        "sha256": "800c04c7962fa2a60d7262e3277d5ba773fa8cc929b65b6f0b7e6b6f7d21f147",
+        "bytes": 50284
+      },
+      "step": {
+        "path": "internals/H4_15_audio_M2x6_13_10.step",
+        "sha256": "3105907ac8da8217211b11bc9b0585c7f5c9cda1c490e138a7d2318fb53afbc0",
+        "bytes": 9603
+      },
+      "interface_note": "M2x6 nylon allocated geometry; actual head,drive,thread length andgrade not frozen.",
+      "qualification_note": "Match actual head, drive, thread length, grade and tolerance to the declared interface. Do not substitute printed fasteners."
+    },
+    {
+      "name": "H4_30_driver_front_gasket",
+      "quantity": 1,
+      "material_class": "silicone",
+      "route": "elastomer_seal_or_pad_candidate",
+      "report": "internals-report.json",
+      "stl": {
+        "path": "internals/H4_30_driver_front_gasket.stl",
+        "sha256": "e785c471b76ee598c27f3df41e2ca717fb59fcb1de1df65fe862c9e1180a6e86",
+        "bytes": 50484
+      },
+      "step": {
+        "path": "internals/H4_30_driver_front_gasket.step",
+        "sha256": "2ac289412ba519d68b35ca7d43d9bee486d68b6bcb460c9fced9cf2db51d2958",
+        "bytes": 10525
+      },
+      "interface_note": "Compressed0.4mm face seal; safe rim contact conditional on actual driver.",
+      "qualification_note": "Cut/mould/procure the defined elastomer; hardness, compression, adhesive, sealing and friction remain unqualified."
+    },
+    {
+      "name": "H4_32_driver_radial_sleeve",
+      "quantity": 1,
+      "material_class": "silicone",
+      "route": "elastomer_seal_or_pad_candidate",
+      "report": "internals-report.json",
+      "stl": {
+        "path": "internals/H4_32_driver_radial_sleeve.stl",
+        "sha256": "a55b0877ea3bc93e6c87160ae3a709141fe14979150b59f51f8fcb206a38d8f4",
+        "bytes": 50484
+      },
+      "step": {
+        "path": "internals/H4_32_driver_radial_sleeve.step",
+        "sha256": "c31cae7f4438ebd222b36891dd01cbd4d26f7920ab2ab57dbee7c1f60b0286b8",
+        "bytes": 10521
+      },
+      "interface_note": "0.4mm radial sleeve; cup minimum side wall1.5mm. Actual driver frame geometry/seal retention remains unverified.",
+      "qualification_note": "Cut/mould/procure the defined elastomer; hardness, compression, adhesive, sealing and friction remain unqualified."
+    },
+    {
+      "name": "H5_31_speaker_two_wire_gland",
+      "quantity": 1,
+      "material_class": "silicone",
+      "route": "elastomer_seal_or_pad_candidate",
+      "report": "internals-report.json",
+      "stl": {
+        "path": "internals/H5_31_speaker_two_wire_gland.stl",
+        "sha256": "410b067684dcb0ced90c67174f38578684b0ed83a26a35aea9595bf7fc15587f",
+        "bytes": 75884
+      },
+      "step": {
+        "path": "internals/H5_31_speaker_two_wire_gland.step",
+        "sha256": "428ea1ab63e65d6f4368d354d9474df7dea178b123deaf677abccdc4c352e70d",
+        "bytes": 15219
+      },
+      "interface_note": "H5 side-entry cup glandOD3.8,axis+X,centreY2/Z125,two1.0mm bores1.4mm apart;matchesAWG28 maxOD1.0 pair. Frontcupwall restored. Silicone web0.4mm and exact compression/material/airtightness require prototype;not an acoustic seal pass.",
+      "qualification_note": "Cut/mould/procure the defined elastomer; hardness, compression, adhesive, sealing and friction remain unqualified."
+    },
+    {
+      "name": "PCB_MicLeft",
+      "quantity": 1,
+      "material_class": "FR4",
+      "route": "PCB_from_H1E_ECAD_and_CAM",
+      "report": "harness-report.json",
+      "stl": {
+        "path": "harness/PCB_MicLeft.stl",
+        "sha256": "c3dd06c8d6d4292c88f255473044dcd802a77f55546ed1139beb6eb886455eb6",
+        "bytes": 127884
+      },
+      "step": {
+        "path": "harness/PCB_MicLeft.step",
+        "sha256": "9de924a68004babda2b7a86d38ed6240790e66d3fcc038ab3076a8e86893a598",
+        "bytes": 38095
+      },
+      "interface_note": "Actual6x8x1 native board with four0.50mm PTH. Worst outline/thickness in separate local fit audit.",
+      "qualification_note": "Use H1E native/CAM/BOM; this STEP/STL only allocates the board outline and mounting holes. Do not print the PCB proxy."
+    },
+    {
+      "name": "H5_MicLeft_MIC_rear_pressure_plate",
+      "quantity": 1,
+      "material_class": "polymer",
+      "route": "engineering_polymer_print_candidate",
+      "report": "harness-report.json",
+      "stl": {
+        "path": "harness/H5_MicLeft_MIC_rear_pressure_plate.stl",
+        "sha256": "19dbd6bd2171cae6f628005b7bf283c4443039ae00d33f676ba8685848415db9",
+        "bytes": 53884
+      },
+      "step": {
+        "path": "harness/H5_MicLeft_MIC_rear_pressure_plate.step",
+        "sha256": "4bb15f177e49086ba58ce81b5e1c3a7e6e1c8858a2cbddf120e43806333d5461",
+        "bytes": 61926
+      },
+      "interface_note": "Rear underside -4.3; C0G max -3.05 leaves .25 to plate top -3.3. Edge supports end at -1.25. Upper tongue slides under cradle slot; lower single screw locks the tongue. Motion and retained tolerance require physical fit check.",
+      "qualification_note": "Prototype polymer part; choose process/material and fit compensation after heat, strength and dimensional review. Not a validated slicing orientation."
+    },
+    {
+      "name": "H5_MicLeft_MIC_M2_nut",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "harness-report.json",
+      "stl": {
+        "path": "harness/H5_MicLeft_MIC_M2_nut.stl",
+        "sha256": "755e1a5978825c547104327a23d2c432d7b0a2888099f2b93b10fca348ba8a79",
+        "bytes": 32884
+      },
+      "step": {
+        "path": "harness/H5_MicLeft_MIC_M2_nut.step",
+        "sha256": "e24cd1aa9586fcd3269d2dc5721347760b4e498aadadf4cdbb3310ab128745c4",
+        "bytes": 30557
+      },
+      "interface_note": "AF4x1.6 allocation, exact purchased nut/grade not frozen; no modelled thread.",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "H5_MicLeft_MIC_M2x5_rear_screw",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "harness-report.json",
+      "stl": {
+        "path": "harness/H5_MicLeft_MIC_M2x5_rear_screw.stl",
+        "sha256": "7efb299454032c71d95945b2319e0d74031e365fcca0210196a72e60c536acdf",
+        "bytes": 64284
+      },
+      "step": {
+        "path": "harness/H5_MicLeft_MIC_M2x5_rear_screw.step",
+        "sha256": "f764d627698c584285591e4cbfbbaee6affdb652e5f7ac525c974ce7eb4670fb",
+        "bytes": 34315
+      },
+      "interface_note": "M2x5 screw shaft, allocated3.8x2 socket head; full1.6mm nominal nut engagement, tip+.7, no modelled threads. Driver inserted from negative local w after torso separation.",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "H5_MicLeft_MIC_edge_pad_L",
+      "quantity": 1,
+      "material_class": "silicone",
+      "route": "elastomer_seal_or_pad_candidate",
+      "report": "harness-report.json",
+      "stl": {
+        "path": "harness/H5_MicLeft_MIC_edge_pad_L.stl",
+        "sha256": "da9d976186c1dec24b5415bee6b95afd110a0c0b527df40e998d0a169c49a69c",
+        "bytes": 684
+      },
+      "step": {
+        "path": "harness/H5_MicLeft_MIC_edge_pad_L.step",
+        "sha256": "7b3f72e63072585be8c977cf416cb6185d7fd21813e5f89b1caf4e4e891c6889",
+        "bytes": 17283
+      },
+      "interface_note": "Allocated compressed .15 edge pad ends at worst-case1.1mm PCB bottom; final pad thickness/preload depends on supplied board thickness.",
+      "qualification_note": "Cut/mould/procure the defined elastomer; hardness, compression, adhesive, sealing and friction remain unqualified."
+    },
+    {
+      "name": "H5_MicLeft_MIC_edge_pad_R",
+      "quantity": 1,
+      "material_class": "silicone",
+      "route": "elastomer_seal_or_pad_candidate",
+      "report": "harness-report.json",
+      "stl": {
+        "path": "harness/H5_MicLeft_MIC_edge_pad_R.stl",
+        "sha256": "f2c9b39c3803d0cebe4451d5411dedf341a0eca3521d1cc3c30ae008e2170d56",
+        "bytes": 684
+      },
+      "step": {
+        "path": "harness/H5_MicLeft_MIC_edge_pad_R.step",
+        "sha256": "c41811a595f8922b2e3e410f02bcbdf7d8f0f2d95a1e4189f4e6615ca6c02112",
+        "bytes": 17285
+      },
+      "interface_note": "Allocated compressed .15 edge pad ends at worst-case1.1mm PCB bottom; final pad thickness/preload depends on supplied board thickness.",
+      "qualification_note": "Cut/mould/procure the defined elastomer; hardness, compression, adhesive, sealing and friction remain unqualified."
+    },
+    {
+      "name": "H5_MicLeft_sealed_port_boot",
+      "quantity": 1,
+      "material_class": "silicone",
+      "route": "elastomer_seal_or_pad_candidate",
+      "report": "harness-report.json",
+      "stl": {
+        "path": "harness/H5_MicLeft_sealed_port_boot.stl",
+        "sha256": "fbb4429001f759e43fa66c5c0b01101cf1013107907ad61eb95af880a8aa9a45",
+        "bytes": 95984
+      },
+      "step": {
+        "path": "harness/H5_MicLeft_sealed_port_boot.step",
+        "sha256": "b4236fd6655748f3318312be453c9f6d35708a04020a721658727c6d831408df",
+        "bytes": 40193
+      },
+      "interface_note": "Analytic stepped siliconeboot:actual1.95x2.85 MEMS topseal;offset1.4mm inlet for.4mm then3.2mm bore/4mmOD,ends atw2.9 true curved-skin seat. Skin carries2mm bore with3.6mm nominal axial throat;total variable airpath5.25mm,not a uniform-tube L/D approval. Silicone compression/acoustics untested.",
+      "qualification_note": "Cut/mould/procure the defined elastomer; hardness, compression, adhesive, sealing and friction remain unqualified."
+    },
+    {
+      "name": "H5_MicLeft_bonded_wire_relief_1",
+      "quantity": 1,
+      "material_class": "silicone",
+      "route": "elastomer_seal_or_pad_candidate",
+      "report": "harness-report.json",
+      "stl": {
+        "path": "harness/H5_MicLeft_bonded_wire_relief_1.stl",
+        "sha256": "ea487fcadd7795ec15f0b8c40b06d87f91d581a4d6f79ffedd3fe9cb3bdbfef2",
+        "bytes": 1100684
+      },
+      "step": {
+        "path": "harness/H5_MicLeft_bonded_wire_relief_1.step",
+        "sha256": "6852fdbf63c1ef01f841977b5db408f46010936bb29dbfce53e9576392057cc9",
+        "bytes": 80724
+      },
+      "interface_note": "Neutral-cure silicone fills0.1mm radial groove gap outsidePCB, bonds insulated B-face wires to cradle crossbar. Exact adhesion/cure/strength and pull test unqualified;formed adhesive,not a separately printed0.1mm part. Overlapping adhesive channels are one physicalsolid,all actual wire bores subtracted.",
+      "qualification_note": "Cut/mould/procure the defined elastomer; hardness, compression, adhesive, sealing and friction remain unqualified."
+    },
+    {
+      "name": "H5_MicLeft_bonded_wire_relief_2",
+      "quantity": 1,
+      "material_class": "silicone",
+      "route": "elastomer_seal_or_pad_candidate",
+      "report": "harness-report.json",
+      "stl": {
+        "path": "harness/H5_MicLeft_bonded_wire_relief_2.stl",
+        "sha256": "8d29f7bad550338595f1e3394afae71c6b369d74729fc87ea53d4c3dae9e98fe",
+        "bytes": 949084
+      },
+      "step": {
+        "path": "harness/H5_MicLeft_bonded_wire_relief_2.step",
+        "sha256": "a0357c7da9e0a3aba12b64c059c8b75abf5c6e66541bd130a63ffee51da753b2",
+        "bytes": 112730
+      },
+      "interface_note": "Neutral-cure silicone fills0.1mm radial groove gap outsidePCB, bonds insulated B-face wires to cradle crossbar. Exact adhesion/cure/strength and pull test unqualified;formed adhesive,not a separately printed0.1mm part. Overlapping adhesive channels are one physicalsolid,all actual wire bores subtracted.",
+      "qualification_note": "Cut/mould/procure the defined elastomer; hardness, compression, adhesive, sealing and friction remain unqualified."
+    },
+    {
+      "name": "PCB_MicRight",
+      "quantity": 1,
+      "material_class": "FR4",
+      "route": "PCB_from_H1E_ECAD_and_CAM",
+      "report": "harness-report.json",
+      "stl": {
+        "path": "harness/PCB_MicRight.stl",
+        "sha256": "7bd4c90a4e87f09250829e59223c769da17e81769ae16cfd585f811851a8abbf",
+        "bytes": 127884
+      },
+      "step": {
+        "path": "harness/PCB_MicRight.step",
+        "sha256": "e0790520d303944a5a06f569dbd52a01f2d4490956ba31d1e8c261ceae278800",
+        "bytes": 38087
+      },
+      "interface_note": "Actual6x8x1 native board with four0.50mm PTH. Worst outline/thickness in separate local fit audit.",
+      "qualification_note": "Use H1E native/CAM/BOM; this STEP/STL only allocates the board outline and mounting holes. Do not print the PCB proxy."
+    },
+    {
+      "name": "H5_MicRight_MIC_rear_pressure_plate",
+      "quantity": 1,
+      "material_class": "polymer",
+      "route": "engineering_polymer_print_candidate",
+      "report": "harness-report.json",
+      "stl": {
+        "path": "harness/H5_MicRight_MIC_rear_pressure_plate.stl",
+        "sha256": "e2646275bd0c9cf568d55a01aaaa33b27962930f45363be2bb4f4373dd6a937e",
+        "bytes": 53884
+      },
+      "step": {
+        "path": "harness/H5_MicRight_MIC_rear_pressure_plate.step",
+        "sha256": "bac1621b46095e2d36306b07c114bfcd1897a134b9bf4cd68e69e363b5a11d8f",
+        "bytes": 61842
+      },
+      "interface_note": "Rear underside -4.3; C0G max -3.05 leaves .25 to plate top -3.3. Edge supports end at -1.25. Upper tongue slides under cradle slot; lower single screw locks the tongue. Motion and retained tolerance require physical fit check.",
+      "qualification_note": "Prototype polymer part; choose process/material and fit compensation after heat, strength and dimensional review. Not a validated slicing orientation."
+    },
+    {
+      "name": "H5_MicRight_MIC_M2_nut",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "harness-report.json",
+      "stl": {
+        "path": "harness/H5_MicRight_MIC_M2_nut.stl",
+        "sha256": "df7948d666293a6fabcfcf6f7612df9879a9b2de71fbd81dbee61ae51c808d92",
+        "bytes": 32884
+      },
+      "step": {
+        "path": "harness/H5_MicRight_MIC_M2_nut.step",
+        "sha256": "79a1fcc498df681159351ec7e9a458e4a5712c5b5f0e1dd99cf13a32fbf33b85",
+        "bytes": 30553
+      },
+      "interface_note": "AF4x1.6 allocation, exact purchased nut/grade not frozen; no modelled thread.",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "H5_MicRight_MIC_M2x5_rear_screw",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "harness-report.json",
+      "stl": {
+        "path": "harness/H5_MicRight_MIC_M2x5_rear_screw.stl",
+        "sha256": "ac36f3fc918c36a69c3901cbf294a0de6af2664ca790ab799da22b345591111d",
+        "bytes": 64284
+      },
+      "step": {
+        "path": "harness/H5_MicRight_MIC_M2x5_rear_screw.step",
+        "sha256": "3accd4d5937a859d99ec7d7a543a4612cc920dc6ee9f92ff4db308e7e79915f4",
+        "bytes": 34294
+      },
+      "interface_note": "M2x5 screw shaft, allocated3.8x2 socket head; full1.6mm nominal nut engagement, tip+.7, no modelled threads. Driver inserted from negative local w after torso separation.",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "H5_MicRight_MIC_edge_pad_L",
+      "quantity": 1,
+      "material_class": "silicone",
+      "route": "elastomer_seal_or_pad_candidate",
+      "report": "harness-report.json",
+      "stl": {
+        "path": "harness/H5_MicRight_MIC_edge_pad_L.stl",
+        "sha256": "310d2fd0cbca8e5195829f753fa97d0db1f7536007a9e7b7435688df414f8b2e",
+        "bytes": 684
+      },
+      "step": {
+        "path": "harness/H5_MicRight_MIC_edge_pad_L.step",
+        "sha256": "52d11719b8930d500b8efe5448f53c45b493acddd68089cf24c15f3ac01e0906",
+        "bytes": 17273
+      },
+      "interface_note": "Allocated compressed .15 edge pad ends at worst-case1.1mm PCB bottom; final pad thickness/preload depends on supplied board thickness.",
+      "qualification_note": "Cut/mould/procure the defined elastomer; hardness, compression, adhesive, sealing and friction remain unqualified."
+    },
+    {
+      "name": "H5_MicRight_MIC_edge_pad_R",
+      "quantity": 1,
+      "material_class": "silicone",
+      "route": "elastomer_seal_or_pad_candidate",
+      "report": "harness-report.json",
+      "stl": {
+        "path": "harness/H5_MicRight_MIC_edge_pad_R.stl",
+        "sha256": "f4d46d4f1900708acdbd35c6331349c837f8bcc1a1321e720daddb3a8c3f602c",
+        "bytes": 684
+      },
+      "step": {
+        "path": "harness/H5_MicRight_MIC_edge_pad_R.step",
+        "sha256": "67bc868a919d0b8100609c6129e75fc0213fa786286474ec03ec371082f4fe36",
+        "bytes": 17273
+      },
+      "interface_note": "Allocated compressed .15 edge pad ends at worst-case1.1mm PCB bottom; final pad thickness/preload depends on supplied board thickness.",
+      "qualification_note": "Cut/mould/procure the defined elastomer; hardness, compression, adhesive, sealing and friction remain unqualified."
+    },
+    {
+      "name": "H5_MicRight_sealed_port_boot",
+      "quantity": 1,
+      "material_class": "silicone",
+      "route": "elastomer_seal_or_pad_candidate",
+      "report": "harness-report.json",
+      "stl": {
+        "path": "harness/H5_MicRight_sealed_port_boot.stl",
+        "sha256": "2098bcbb65d4bffc888118541e66f0f31ff51d7381746cba116aa66d916997ec",
+        "bytes": 95984
+      },
+      "step": {
+        "path": "harness/H5_MicRight_sealed_port_boot.step",
+        "sha256": "3c8cd9e30ce1debfe735c586b9440a8d346055aca256c10abffca5cd06e2b723",
+        "bytes": 40171
+      },
+      "interface_note": "Analytic stepped siliconeboot:actual1.95x2.85 MEMS topseal;offset1.4mm inlet for.4mm then3.2mm bore/4mmOD,ends atw2.9 true curved-skin seat. Skin carries2mm bore with3.6mm nominal axial throat;total variable airpath5.25mm,not a uniform-tube L/D approval. Silicone compression/acoustics untested.",
+      "qualification_note": "Cut/mould/procure the defined elastomer; hardness, compression, adhesive, sealing and friction remain unqualified."
+    },
+    {
+      "name": "H5_MicRight_bonded_wire_relief_1",
+      "quantity": 1,
+      "material_class": "silicone",
+      "route": "elastomer_seal_or_pad_candidate",
+      "report": "harness-report.json",
+      "stl": {
+        "path": "harness/H5_MicRight_bonded_wire_relief_1.stl",
+        "sha256": "01e8c0c4ac4dd4651e3f1f1f870400fad58aefd9e6be17d2db87387cba5684c8",
+        "bytes": 1100784
+      },
+      "step": {
+        "path": "harness/H5_MicRight_bonded_wire_relief_1.step",
+        "sha256": "df4056a55e7a135e3ba067f11a815fa4372c10989df13f58ba8f4da27e664be9",
+        "bytes": 80709
+      },
+      "interface_note": "Neutral-cure silicone fills0.1mm radial groove gap outsidePCB, bonds insulated B-face wires to cradle crossbar. Exact adhesion/cure/strength and pull test unqualified;formed adhesive,not a separately printed0.1mm part. Overlapping adhesive channels are one physicalsolid,all actual wire bores subtracted.",
+      "qualification_note": "Cut/mould/procure the defined elastomer; hardness, compression, adhesive, sealing and friction remain unqualified."
+    },
+    {
+      "name": "H5_MicRight_bonded_wire_relief_2",
+      "quantity": 1,
+      "material_class": "silicone",
+      "route": "elastomer_seal_or_pad_candidate",
+      "report": "harness-report.json",
+      "stl": {
+        "path": "harness/H5_MicRight_bonded_wire_relief_2.stl",
+        "sha256": "ab4dd914314670af30cc5fe73ca2e05714e2183cd59407f9fd9b221a2d1e6644",
+        "bytes": 948984
+      },
+      "step": {
+        "path": "harness/H5_MicRight_bonded_wire_relief_2.step",
+        "sha256": "db7a1f920f8f301ec199198eacc5f8d5afb0ae85e4521693bd5183b865ba9f6e",
+        "bytes": 112755
+      },
+      "interface_note": "Neutral-cure silicone fills0.1mm radial groove gap outsidePCB, bonds insulated B-face wires to cradle crossbar. Exact adhesion/cure/strength and pull test unqualified;formed adhesive,not a separately printed0.1mm part. Overlapping adhesive channels are one physicalsolid,all actual wire bores subtracted.",
+      "qualification_note": "Cut/mould/procure the defined elastomer; hardness, compression, adhesive, sealing and friction remain unqualified."
+    },
+    {
+      "name": "S6_01_upper_case",
+      "quantity": 1,
+      "material_class": "polymer",
+      "route": "engineering_polymer_print_candidate",
+      "report": "support/cad-report.json",
+      "stl": {
+        "path": "support/output/S6_01_upper_case.stl",
+        "sha256": "e0d0ca19ecfcaed2f8e025be132fd549ea421bde5ebdbcc969b43feb733572f5",
+        "bytes": 494684
+      },
+      "step": {
+        "path": "support/output/S6_01_upper_case.step",
+        "sha256": "db382dc6047645e124a3bdf99841518a9b36a64a24051e4763c24f8502750cd6",
+        "bytes": 308206
+      },
+      "interface_note": "Flat top z0 unchanged; cavity-side captive nuts loaded before steel.2mm roof,5mm sidewalls; rounded18mm corners.",
+      "qualification_note": "Prototype polymer part; choose process/material and fit compensation after heat, strength and dimensional review. Not a validated slicing orientation."
+    },
+    {
+      "name": "S6_02_bottom_cover",
+      "quantity": 1,
+      "material_class": "polymer",
+      "route": "engineering_polymer_print_candidate",
+      "report": "support/cad-report.json",
+      "stl": {
+        "path": "support/output/S6_02_bottom_cover.stl",
+        "sha256": "e7d7a48b06c7aa6c055449410a09aec6eed235d2fc1f92e1608a4e09f419636f",
+        "bytes": 638484
+      },
+      "step": {
+        "path": "support/output/S6_02_bottom_cover.step",
+        "sha256": "fa0518961ab21797d5cfc7dfbb5a66b777696e5d8e487e94646bd33e1e255c60",
+        "bytes": 164304
+      },
+      "interface_note": "Cover has three8.7mm stud-access openings, root-bolt access, and four captive-nut fixings. Nominal1.17mm radial clearance toAF5.5 hex-head circumcircle.",
+      "qualification_note": "Prototype polymer part; choose process/material and fit compensation after heat, strength and dimensional review. Not a validated slicing orientation."
+    },
+    {
+      "name": "S6_03_steel_ballast_12mm",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "machined_or_dimension_matched_metal_candidate",
+      "report": "support/cad-report.json",
+      "stl": {
+        "path": "support/output/S6_03_steel_ballast_12mm.stl",
+        "sha256": "a04e0ac8516197ccec1198c95093c9a2196b5a61792f88aabdb99371337628f1",
+        "bytes": 386084
+      },
+      "step": {
+        "path": "support/output/S6_03_steel_ballast_12mm.step",
+        "sha256": "f535190c98ae373c2ff1c6b7fe17a1a651e49f194ff4a5312753fc448795638a",
+        "bytes": 157592
+      },
+      "interface_note": "CNC/waterjet outline plus underside milled hex pockets. Nut top bears directly against steel roof atz-12.6; nominal radial nut clearance0.15mm. Flatness and pocket tolerances must be supplied to machinist.",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "S4_04_rear_angle",
+      "quantity": 1,
+      "material_class": "aluminium",
+      "route": "machined_or_dimension_matched_metal_candidate",
+      "report": "support/cad-report.json",
+      "stl": {
+        "path": "support/output/S4_04_rear_angle.stl",
+        "sha256": "2142e031b89398e2a5341edd8ebe32b61d4ea77e5ab041aa0a5154712c9c6123",
+        "bytes": 192484
+      },
+      "step": {
+        "path": "support/output/S4_04_rear_angle.step",
+        "sha256": "d5cd908c3b977d9cabb6e6c759d6600a6bee15280ddfbf7353d15177dbcdc480",
+        "bytes": 64090
+      },
+      "interface_note": "M3 thread-major cylinders for reference; real threaded aluminium engagement must be machined and tested.",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "S4_05_hidden_upper_fork",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "machined_or_dimension_matched_metal_candidate",
+      "report": "support/cad-report.json",
+      "stl": {
+        "path": "support/output/S4_05_hidden_upper_fork.stl",
+        "sha256": "e25d81f1495d333bd5e271fc6ee89940c624789f570f5583a72db4fde3ef1743",
+        "bytes": 617284
+      },
+      "step": {
+        "path": "support/output/S4_05_hidden_upper_fork.step",
+        "sha256": "6c303656fd00526ab42461a19cdcef5f63cbddfde51634269638d91c277ce4c5",
+        "bytes": 228187
+      },
+      "interface_note": "H5derivative ofS4 fork:two2.65R underside shallow pockets for raisedMainM2.5 heads;originalS4axes/material/upperM3 holes unchanged. Machine fromunderside beforeassembly;strength/torque untested.",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "S4_12_M3x10_root_countersunk_1",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "support/cad-report.json",
+      "stl": {
+        "path": "support/output/S4_12_M3x10_root_countersunk_1.stl",
+        "sha256": "d7a5b35caa16173d4f99771f7a335218642f23abe28a5486cfc773109b0ac7fa",
+        "bytes": 103784
+      },
+      "step": {
+        "path": "support/output/S4_12_M3x10_root_countersunk_1.step",
+        "sha256": "6be954dbda6351481e7ddefcc260cc331456ebb5d6840a31fc9f7b753e1f8c2f",
+        "bytes": 34906
+      },
+      "interface_note": "Length includes head; six mm angle engagement, one mm tip protrusion. Actual head per BN20, not genericISO.",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "S4_12_M3x10_root_countersunk_2",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "support/cad-report.json",
+      "stl": {
+        "path": "support/output/S4_12_M3x10_root_countersunk_2.stl",
+        "sha256": "d1692fb6f5d5caa828972663c5a34ca6b62e137b572756e0fe747bd40c593b2d",
+        "bytes": 103784
+      },
+      "step": {
+        "path": "support/output/S4_12_M3x10_root_countersunk_2.step",
+        "sha256": "11e1c53c52cac39e8ccfb1b87907d512b7d4da2c51437f6810384b2815fb462a",
+        "bytes": 34961
+      },
+      "interface_note": "Length includes head; six mm angle engagement, one mm tip protrusion. Actual head per BN20, not genericISO.",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "S4_20_upper_spacer_1",
+      "quantity": 1,
+      "material_class": "aluminium",
+      "route": "machined_or_dimension_matched_metal_candidate",
+      "report": "support/cad-report.json",
+      "stl": {
+        "path": "support/output/S4_20_upper_spacer_1.stl",
+        "sha256": "1fb891f347765e5a17f01a05ce44893feee4bacadb0d7af23d370e4d16439137",
+        "bytes": 63284
+      },
+      "step": {
+        "path": "support/output/S4_20_upper_spacer_1.step",
+        "sha256": "4bd99579c504ae84ad65ed5e346dc7435a96eb422ed71e72cfac45ceb0cd3c33",
+        "bytes": 10484
+      },
+      "interface_note": "OD6 ID3.4 length2; avoids the top forward relief.",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "S4_21_upper_M3_nut_1",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "support/cad-report.json",
+      "stl": {
+        "path": "support/output/S4_21_upper_M3_nut_1.stl",
+        "sha256": "549b7abcc41df30efb2963d3b0c741eebc2ca49c967d0ea4e94ed3838ea010ed",
+        "bytes": 32884
+      },
+      "step": {
+        "path": "support/output/S4_21_upper_M3_nut_1.step",
+        "sha256": "02ebf87bdea69b929abb1fefd44344e0d2d79954554a73ad3f28a1bb005d9b83",
+        "bytes": 28209
+      },
+      "interface_note": "",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "S4_22_M3x12_upper_screw_1",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "support/cad-report.json",
+      "stl": {
+        "path": "support/output/S4_22_M3x12_upper_screw_1.stl",
+        "sha256": "11c062443a9e01a0f812326b4341684210147941c483529d361de3605c280c02",
+        "bytes": 103784
+      },
+      "step": {
+        "path": "support/output/S4_22_M3x12_upper_screw_1.step",
+        "sha256": "a83c6954b1e5548e6a9337fe962e7cea362a1d685d2bf2c8a9054d5ce2cdf20c",
+        "bytes": 34815
+      },
+      "interface_note": "Upper screw length includes6mm head;2.4mm nut engagement and1.3mm front protrusion; load carrier must provide side nut entry.",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "S4_20_upper_spacer_2",
+      "quantity": 1,
+      "material_class": "aluminium",
+      "route": "machined_or_dimension_matched_metal_candidate",
+      "report": "support/cad-report.json",
+      "stl": {
+        "path": "support/output/S4_20_upper_spacer_2.stl",
+        "sha256": "06fb1a6595903e58aca7e0d6696be8a596bbb0374bf20b6a58ee194a23d95cc2",
+        "bytes": 63284
+      },
+      "step": {
+        "path": "support/output/S4_20_upper_spacer_2.step",
+        "sha256": "58588613eb7fe5a558bd0385b5676929bca5b9fa7116aaa90301ac7c9239f0e9",
+        "bytes": 10472
+      },
+      "interface_note": "OD6 ID3.4 length2; avoids the top forward relief.",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "S4_21_upper_M3_nut_2",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "support/cad-report.json",
+      "stl": {
+        "path": "support/output/S4_21_upper_M3_nut_2.stl",
+        "sha256": "24117275ec0d1e3bca22ca4506a86b56a528d79de90ccf5480a396995786565e",
+        "bytes": 32884
+      },
+      "step": {
+        "path": "support/output/S4_21_upper_M3_nut_2.step",
+        "sha256": "e8b4a28e338b49abd43503faaab0c11685c248df9dee271e941f14bac0fa6e2c",
+        "bytes": 28217
+      },
+      "interface_note": "",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "S4_22_M3x12_upper_screw_2",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "support/cad-report.json",
+      "stl": {
+        "path": "support/output/S4_22_M3x12_upper_screw_2.stl",
+        "sha256": "05e451d64ff085d0030de0636c465901b8393323d8ce27cbdece281f96a12469",
+        "bytes": 103784
+      },
+      "step": {
+        "path": "support/output/S4_22_M3x12_upper_screw_2.step",
+        "sha256": "725e1855347d4205f7e7c2ef4d5ec6ab0e6808311c48bf0d470047bce64a350b",
+        "bytes": 34787
+      },
+      "interface_note": "Upper screw length includes6mm head;2.4mm nut engagement and1.3mm front protrusion; load carrier must provide side nut entry.",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "S4_20_upper_spacer_3",
+      "quantity": 1,
+      "material_class": "aluminium",
+      "route": "machined_or_dimension_matched_metal_candidate",
+      "report": "support/cad-report.json",
+      "stl": {
+        "path": "support/output/S4_20_upper_spacer_3.stl",
+        "sha256": "33e287a57278ec2bf9b241bcff3a36a9bf6d8d98d6fd4360ac03bfc8c7f6cb9e",
+        "bytes": 63284
+      },
+      "step": {
+        "path": "support/output/S4_20_upper_spacer_3.step",
+        "sha256": "b4e926cd0ceef1e0aafbc71415c1f928f1233df1dca1e54d7bc342b043517a1e",
+        "bytes": 10500
+      },
+      "interface_note": "OD6 ID3.4 length2; avoids the top forward relief.",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "S4_21_upper_M3_nut_3",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "support/cad-report.json",
+      "stl": {
+        "path": "support/output/S4_21_upper_M3_nut_3.stl",
+        "sha256": "8a77b6373d56ce21cb7cd831ec1af40c302afab073a113ca0c88e1f81d62cda1",
+        "bytes": 32884
+      },
+      "step": {
+        "path": "support/output/S4_21_upper_M3_nut_3.step",
+        "sha256": "cbf29a46c4682f21aec4ec211307944d5c5c3c0cc9e688275113de797bb3cdc3",
+        "bytes": 28255
+      },
+      "interface_note": "",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "S4_22_M3x12_upper_screw_3",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "support/cad-report.json",
+      "stl": {
+        "path": "support/output/S4_22_M3x12_upper_screw_3.stl",
+        "sha256": "1ca1df069fa8b8a6f8943f8014f913eed35d3db211201a0cf5290666a87cc07c",
+        "bytes": 103784
+      },
+      "step": {
+        "path": "support/output/S4_22_M3x12_upper_screw_3.step",
+        "sha256": "2b14b3ca0cc8be54c8a5b5a7c855e8456b8440df2344b0a51297881e3da06f70",
+        "bytes": 34872
+      },
+      "interface_note": "Upper screw length includes6mm head;2.4mm nut engagement and1.3mm front protrusion; load carrier must provide side nut entry.",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "S4_20_upper_spacer_4",
+      "quantity": 1,
+      "material_class": "aluminium",
+      "route": "machined_or_dimension_matched_metal_candidate",
+      "report": "support/cad-report.json",
+      "stl": {
+        "path": "support/output/S4_20_upper_spacer_4.stl",
+        "sha256": "6266b7eddaa6f063dcaf5248e33894bf2ca60de2f710c01102401998f9f00e9e",
+        "bytes": 63284
+      },
+      "step": {
+        "path": "support/output/S4_20_upper_spacer_4.step",
+        "sha256": "a581273fb44d3952159e88072a89f5bd121ffb4b7eede256ee07c1d6781d0b3c",
+        "bytes": 10486
+      },
+      "interface_note": "OD6 ID3.4 length2; avoids the top forward relief.",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "S4_21_upper_M3_nut_4",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "support/cad-report.json",
+      "stl": {
+        "path": "support/output/S4_21_upper_M3_nut_4.stl",
+        "sha256": "b064379bef143c23278ad6ae27853090e3a8f484bacc202f6082d5d37f16425a",
+        "bytes": 32884
+      },
+      "step": {
+        "path": "support/output/S4_21_upper_M3_nut_4.step",
+        "sha256": "3d670512ebe7bad8b67589ba36a27c734b009fade8debfdd1133073a6ce3fa02",
+        "bytes": 28261
+      },
+      "interface_note": "",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "S4_22_M3x12_upper_screw_4",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "support/cad-report.json",
+      "stl": {
+        "path": "support/output/S4_22_M3x12_upper_screw_4.stl",
+        "sha256": "0d99a74a9044dd7b4632a9831d415a2314c31c962c6b94bb8c40e418b4c1f8df",
+        "bytes": 103784
+      },
+      "step": {
+        "path": "support/output/S4_22_M3x12_upper_screw_4.step",
+        "sha256": "84b1180c8f1fe44c31f7b90629b722edf4a365740c5053e1b8dae2d4910dae42",
+        "bytes": 34844
+      },
+      "interface_note": "Upper screw length includes6mm head;2.4mm nut engagement and1.3mm front protrusion; load carrier must provide side nut entry.",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "S6_10_root_washer_1",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "support/cad-report.json",
+      "stl": {
+        "path": "support/output/S6_10_root_washer_1.stl",
+        "sha256": "61a6976c0f90625e275e61fc0b575309561b125b34557373f9ce55181075cb5e",
+        "bytes": 63284
+      },
+      "step": {
+        "path": "support/output/S6_10_root_washer_1.step",
+        "sha256": "223c0739349b987b65c29eb8fab2a4c003aa71da2aa6234e438a946c09c6c83e",
+        "bytes": 10427
+      },
+      "interface_note": "",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "S6_11_M3x18_root_screw_1",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "support/cad-report.json",
+      "stl": {
+        "path": "support/output/S6_11_M3x18_root_screw_1.stl",
+        "sha256": "946a1f8089c563b10287a0328af4b37d31cb8cec88c66701590ae0eed79c4140",
+        "bytes": 64284
+      },
+      "step": {
+        "path": "support/output/S6_11_M3x18_root_screw_1.step",
+        "sha256": "25af086b136b979f0a8a940522468588df7bc83cce59a924866b1854a0b7e33a",
+        "bytes": 32581
+      },
+      "interface_note": "18mm under-head length:0.5 washer+12 steel+5.5 aluminium engagement; tip ends0.5mm below top of6mm angle foot. Nominal lowest headz-19.5 leaves3.5mm ground clearance. M3x18 DIN912 catalog candidate Accu SSC-M3-18-A2, https://www.accu.co.uk/metric-cap-head-screws/2801-SSC-M3-18-A2 ; actual thread/preload/tolerance pending.",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "S6_10_root_washer_2",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "support/cad-report.json",
+      "stl": {
+        "path": "support/output/S6_10_root_washer_2.stl",
+        "sha256": "fa54a5ba894dae7c42b864ec42a3e447e397c8bda9f8df63bfded7705648213d",
+        "bytes": 63284
+      },
+      "step": {
+        "path": "support/output/S6_10_root_washer_2.step",
+        "sha256": "88d46df8eae1609f9dc7a3d7eb358cd5d82c6f0762f627f3ef15c00f85141715",
+        "bytes": 10413
+      },
+      "interface_note": "",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "S6_11_M3x18_root_screw_2",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "support/cad-report.json",
+      "stl": {
+        "path": "support/output/S6_11_M3x18_root_screw_2.stl",
+        "sha256": "654489b5c74b5837c0affefeee69974f01b78b747320c1cc6407179f6e5d4246",
+        "bytes": 64284
+      },
+      "step": {
+        "path": "support/output/S6_11_M3x18_root_screw_2.step",
+        "sha256": "b14249343c3222e041de319cc6a90be37ac57047880f64235649269fef50d0cb",
+        "bytes": 32544
+      },
+      "interface_note": "18mm under-head length:0.5 washer+12 steel+5.5 aluminium engagement; tip ends0.5mm below top of6mm angle foot. Nominal lowest headz-19.5 leaves3.5mm ground clearance. M3x18 DIN912 catalog candidate Accu SSC-M3-18-A2, https://www.accu.co.uk/metric-cap-head-screws/2801-SSC-M3-18-A2 ; actual thread/preload/tolerance pending.",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "S6_10_root_washer_3",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "support/cad-report.json",
+      "stl": {
+        "path": "support/output/S6_10_root_washer_3.stl",
+        "sha256": "fb0dbbd43ecd790175175e9deed45fb1cf529ef9ec692f360e2bc956b91f0a5e",
+        "bytes": 63284
+      },
+      "step": {
+        "path": "support/output/S6_10_root_washer_3.step",
+        "sha256": "941005878e4d49b1e62897cff2689e6a3b9c58b19eedee1c63eb41de8385c1f5",
+        "bytes": 10427
+      },
+      "interface_note": "",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "S6_11_M3x18_root_screw_3",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "support/cad-report.json",
+      "stl": {
+        "path": "support/output/S6_11_M3x18_root_screw_3.stl",
+        "sha256": "6b612d42d35d67a4c4d46e2af5351dfb64dc57c54c1ade49fb5d4c00ec91c7b7",
+        "bytes": 64284
+      },
+      "step": {
+        "path": "support/output/S6_11_M3x18_root_screw_3.step",
+        "sha256": "323d53ad3b699fe4e88da3ae3c4fcc5ede6a7cf987c7cd1a1af42f1cf17103f0",
+        "bytes": 32613
+      },
+      "interface_note": "18mm under-head length:0.5 washer+12 steel+5.5 aluminium engagement; tip ends0.5mm below top of6mm angle foot. Nominal lowest headz-19.5 leaves3.5mm ground clearance. M3x18 DIN912 catalog candidate Accu SSC-M3-18-A2, https://www.accu.co.uk/metric-cap-head-screws/2801-SSC-M3-18-A2 ; actual thread/preload/tolerance pending.",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "S6_10_root_washer_4",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "support/cad-report.json",
+      "stl": {
+        "path": "support/output/S6_10_root_washer_4.stl",
+        "sha256": "4140868c1d116b5b94b8a74b42f2a2d7fec1cfd0a4cfc5e4ba2cff26a8f7316c",
+        "bytes": 63284
+      },
+      "step": {
+        "path": "support/output/S6_10_root_washer_4.step",
+        "sha256": "aaf79a3a3dcea2266cdc234239aac9ea33f3e73ccbef716b64f3980c63924f78",
+        "bytes": 10413
+      },
+      "interface_note": "",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "S6_11_M3x18_root_screw_4",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "support/cad-report.json",
+      "stl": {
+        "path": "support/output/S6_11_M3x18_root_screw_4.stl",
+        "sha256": "de37439bded9be735e29778d9f38698c8aa989880b6c8dca06b45c80525e0c94",
+        "bytes": 64284
+      },
+      "step": {
+        "path": "support/output/S6_11_M3x18_root_screw_4.step",
+        "sha256": "d65e0e79c22ac0fd8e89947309c11ec46d9a980fba542c526fae640372d1f7b0",
+        "bytes": 32542
+      },
+      "interface_note": "18mm under-head length:0.5 washer+12 steel+5.5 aluminium engagement; tip ends0.5mm below top of6mm angle foot. Nominal lowest headz-19.5 leaves3.5mm ground clearance. M3x18 DIN912 catalog candidate Accu SSC-M3-18-A2, https://www.accu.co.uk/metric-cap-head-screws/2801-SSC-M3-18-A2 ; actual thread/preload/tolerance pending.",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "S6_13_cover_nut_1",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "support/cad-report.json",
+      "stl": {
+        "path": "support/output/S6_13_cover_nut_1.stl",
+        "sha256": "7e468483d33f9965b459805015a4c40a0e3278ba93f0bda9999483a5479f251a",
+        "bytes": 32884
+      },
+      "step": {
+        "path": "support/output/S6_13_cover_nut_1.step",
+        "sha256": "edc8b174fa1e936d0f39bd1fb222382bf60052ceca06dc41620a85d21c5a643f",
+        "bytes": 28278
+      },
+      "interface_note": "",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "S6_14_M2p5x6_cover_screw_1",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "support/cad-report.json",
+      "stl": {
+        "path": "support/output/S6_14_M2p5x6_cover_screw_1.stl",
+        "sha256": "f0862af45796e4f8771ff945c0e6e8bdf93f0a2c101129494c3278124559c37f",
+        "bytes": 103784
+      },
+      "step": {
+        "path": "support/output/S6_14_M2p5x6_cover_screw_1.step",
+        "sha256": "e7b39fb79645dbe8d833f9ace6dea43ddfcdacb5053787f8bc97495acf2f93eb",
+        "bytes": 33732
+      },
+      "interface_note": "Original nominal BN20-style head envelope translated3mm down; flush with bottom cover,4mm above floor.",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "S6_13_cover_nut_2",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "support/cad-report.json",
+      "stl": {
+        "path": "support/output/S6_13_cover_nut_2.stl",
+        "sha256": "762eba07fed859eda763c4ee5db15030016fb08f586e2eaac0b42fd4c9d7dfdd",
+        "bytes": 32884
+      },
+      "step": {
+        "path": "support/output/S6_13_cover_nut_2.step",
+        "sha256": "f5843737e3372f861b8c3d34eb2b5f71c0e1e9d954d87d75663b759a2508652c",
+        "bytes": 28270
+      },
+      "interface_note": "",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "S6_14_M2p5x6_cover_screw_2",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "support/cad-report.json",
+      "stl": {
+        "path": "support/output/S6_14_M2p5x6_cover_screw_2.stl",
+        "sha256": "00057eb47de2b6af0e66caf8c6e123bfe130ad341754f3a98ec84fcdce608305",
+        "bytes": 103784
+      },
+      "step": {
+        "path": "support/output/S6_14_M2p5x6_cover_screw_2.step",
+        "sha256": "6f92b99ca401121f530b79841adf10d5f45c2bb295cb1c9bc8be777042aa1b3f",
+        "bytes": 33694
+      },
+      "interface_note": "Original nominal BN20-style head envelope translated3mm down; flush with bottom cover,4mm above floor.",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "S6_13_cover_nut_3",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "support/cad-report.json",
+      "stl": {
+        "path": "support/output/S6_13_cover_nut_3.stl",
+        "sha256": "ba7f8dd6db78946efd1a35ed9f2edfadd28ae2e1e32daf92f423fa814228095c",
+        "bytes": 32884
+      },
+      "step": {
+        "path": "support/output/S6_13_cover_nut_3.step",
+        "sha256": "3558d74ae4a6139d8a026d95bc07ab867b255bb7ea8d5f429d5dcab54d1d4333",
+        "bytes": 28362
+      },
+      "interface_note": "",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "S6_14_M2p5x6_cover_screw_3",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "support/cad-report.json",
+      "stl": {
+        "path": "support/output/S6_14_M2p5x6_cover_screw_3.stl",
+        "sha256": "e622bd1ad2d7151d9f63e3a5514a09f1636b6db8c4db47f83fbc3132c5788c69",
+        "bytes": 103784
+      },
+      "step": {
+        "path": "support/output/S6_14_M2p5x6_cover_screw_3.step",
+        "sha256": "7eadc1016b88e9dab3452acb7408d515f3bcd864ae330ce22030c69909a051f1",
+        "bytes": 33679
+      },
+      "interface_note": "Original nominal BN20-style head envelope translated3mm down; flush with bottom cover,4mm above floor.",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "S6_13_cover_nut_4",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "support/cad-report.json",
+      "stl": {
+        "path": "support/output/S6_13_cover_nut_4.stl",
+        "sha256": "c868cbc4e076fa4e0bc94a10e0701627b587b4c1f43a17dce340f3455af80a04",
+        "bytes": 32884
+      },
+      "step": {
+        "path": "support/output/S6_13_cover_nut_4.step",
+        "sha256": "0cceeff5d5408cc33333f5f45756e58ac5aa5c997d12bb8c11329af9801e8ea8",
+        "bytes": 28354
+      },
+      "interface_note": "",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "S6_14_M2p5x6_cover_screw_4",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "support/cad-report.json",
+      "stl": {
+        "path": "support/output/S6_14_M2p5x6_cover_screw_4.stl",
+        "sha256": "8ecff4cca5c096fea9c9673ab4651390c5bc179815b6ebe12b6e215e762e9d7f",
+        "bytes": 103784
+      },
+      "step": {
+        "path": "support/output/S6_14_M2p5x6_cover_screw_4.step",
+        "sha256": "458e63b9558280c73e7b148c5921b6fd5714edee4d8d6f5d7ee8235096dd59e5",
+        "bytes": 33656
+      },
+      "interface_note": "Original nominal BN20-style head envelope translated3mm down; flush with bottom cover,4mm above floor.",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "S6_06_foot_pad_1",
+      "quantity": 1,
+      "material_class": "rubber",
+      "route": "elastomer_seal_or_pad_candidate",
+      "report": "support/cad-report.json",
+      "stl": {
+        "path": "support/output/S6_06_foot_pad_1.stl",
+        "sha256": "04f2a3c4bd795d59f6589629cc863f15b652d793dbde3807871b4424348406f7",
+        "bytes": 31484
+      },
+      "step": {
+        "path": "support/output/S6_06_foot_pad_1.step",
+        "sha256": "d5f5371dcee08f6a852ec8009f23d5f5b7ec71b9cfb6d73eab2bb7e116b0cfc3",
+        "bytes": 5690
+      },
+      "interface_note": "Bonded6mm contact pad; three centres define conservative polygon. Material friction, adhesive and compression are untested.",
+      "qualification_note": "Cut/mould/procure the defined elastomer; hardness, compression, adhesive, sealing and friction remain unqualified."
+    },
+    {
+      "name": "S6_07_M3x12_hex_foot_bolt_1",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "support/cad-report.json",
+      "stl": {
+        "path": "support/output/S6_07_M3x12_hex_foot_bolt_1.stl",
+        "sha256": "8f0be527f384b141712839218794ca44f8de254f6f24e669dce418e0c51b9193",
+        "bytes": 32684
+      },
+      "step": {
+        "path": "support/output/S6_07_M3x12_hex_foot_bolt_1.step",
+        "sha256": "9580956335fbfd046bac2a62e290fd1a98e5ccc3d47f522e45056b4196c339de",
+        "bytes": 27348
+      },
+      "interface_note": "M3x12 DIN933 AF5.5 nominal2mm-high external hex. Candidate Accu SEBF-M3-12-A2-P80, https://www.accu.co.uk/full-thread-hexagon-bolts/801155-SEBF-M3-12-A2-P80 ; pre-applied threadlocking patch, tightening torque/reuse/purchase tolerance pending. Fixed shoulder height, not a loose adjustable stud.",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "S6_09_foot_spacer_1",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "machined_or_dimension_matched_metal_candidate",
+      "report": "support/cad-report.json",
+      "stl": {
+        "path": "support/output/S6_09_foot_spacer_1.stl",
+        "sha256": "4a6f03e786b80b8906171b09a9711980b204bc94201ebf48f4123865e88f0410",
+        "bytes": 63284
+      },
+      "step": {
+        "path": "support/output/S6_09_foot_spacer_1.step",
+        "sha256": "5ee3e5964626fe9ded4376c12c4c5ff47fc01cf00b3afc26348a96d2607477b4",
+        "bytes": 10458
+      },
+      "interface_note": "OD8 ID3.4 length3 fixed spacer. Top face spans beyond5.8AF nut pocket for broad steel contact. Clamp path head to spacer to steel plate is independent of printed bottom cover. Rear foot has0.5mm nominal edge land.",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "S6_08_level_nut_1",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "support/cad-report.json",
+      "stl": {
+        "path": "support/output/S6_08_level_nut_1.stl",
+        "sha256": "5b424d7f87c27fe83ca48641e6768a8816fe2d2ba85246493dfac47800217630",
+        "bytes": 32884
+      },
+      "step": {
+        "path": "support/output/S6_08_level_nut_1.step",
+        "sha256": "c8e2ce0a99571a26e7706dd8adb094f654cefb68913fe022a36adb999bfcb5e7",
+        "bytes": 28268
+      },
+      "interface_note": "M3 nominal thread envelope; nut inserted from below before stud. Top face contacts steel pocket roof and transfers vertical load directly into ballast.",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "S6_06_foot_pad_2",
+      "quantity": 1,
+      "material_class": "rubber",
+      "route": "elastomer_seal_or_pad_candidate",
+      "report": "support/cad-report.json",
+      "stl": {
+        "path": "support/output/S6_06_foot_pad_2.stl",
+        "sha256": "a6b64b67cf28b10baa918bd05d9eeaa5fc50d32f565d1bb418f3d5b6b9559c8c",
+        "bytes": 31484
+      },
+      "step": {
+        "path": "support/output/S6_06_foot_pad_2.step",
+        "sha256": "f91ad65bb1138d47226fde258fe488f234f5f5d0e0244b59a031c57f136df9fd",
+        "bytes": 5684
+      },
+      "interface_note": "Bonded6mm contact pad; three centres define conservative polygon. Material friction, adhesive and compression are untested.",
+      "qualification_note": "Cut/mould/procure the defined elastomer; hardness, compression, adhesive, sealing and friction remain unqualified."
+    },
+    {
+      "name": "S6_07_M3x12_hex_foot_bolt_2",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "support/cad-report.json",
+      "stl": {
+        "path": "support/output/S6_07_M3x12_hex_foot_bolt_2.stl",
+        "sha256": "589f95976f02134045c19830f5a8ae31ef912d93003456a6b1d4d43b715e0dc3",
+        "bytes": 32684
+      },
+      "step": {
+        "path": "support/output/S6_07_M3x12_hex_foot_bolt_2.step",
+        "sha256": "5b5581a7fd43bf47e323286c75ae60a6c9dcfeb5441277a4dd23114741b2f713",
+        "bytes": 27340
+      },
+      "interface_note": "M3x12 DIN933 AF5.5 nominal2mm-high external hex. Candidate Accu SEBF-M3-12-A2-P80, https://www.accu.co.uk/full-thread-hexagon-bolts/801155-SEBF-M3-12-A2-P80 ; pre-applied threadlocking patch, tightening torque/reuse/purchase tolerance pending. Fixed shoulder height, not a loose adjustable stud.",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "S6_09_foot_spacer_2",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "machined_or_dimension_matched_metal_candidate",
+      "report": "support/cad-report.json",
+      "stl": {
+        "path": "support/output/S6_09_foot_spacer_2.stl",
+        "sha256": "b595ca3321026ea0703d5ab5b38af931e847e251cabcb6818f54d65c6486d7cd",
+        "bytes": 63284
+      },
+      "step": {
+        "path": "support/output/S6_09_foot_spacer_2.step",
+        "sha256": "a6e323198efdb6b3fd657229afea984df2a7621eca876912001c5b89a6d613d7",
+        "bytes": 10476
+      },
+      "interface_note": "OD8 ID3.4 length3 fixed spacer. Top face spans beyond5.8AF nut pocket for broad steel contact. Clamp path head to spacer to steel plate is independent of printed bottom cover. Rear foot has0.5mm nominal edge land.",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "S6_08_level_nut_2",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "support/cad-report.json",
+      "stl": {
+        "path": "support/output/S6_08_level_nut_2.stl",
+        "sha256": "4820b3f776112b4a8107199b661040d9b0c9194973464923589e77f2a29f5b5c",
+        "bytes": 32884
+      },
+      "step": {
+        "path": "support/output/S6_08_level_nut_2.step",
+        "sha256": "871dcbf5bddcab1f81f7de4b4c70b9b620dc7d489bc57f5162faa228e87692ca",
+        "bytes": 28260
+      },
+      "interface_note": "M3 nominal thread envelope; nut inserted from below before stud. Top face contacts steel pocket roof and transfers vertical load directly into ballast.",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "S6_06_foot_pad_3",
+      "quantity": 1,
+      "material_class": "rubber",
+      "route": "elastomer_seal_or_pad_candidate",
+      "report": "support/cad-report.json",
+      "stl": {
+        "path": "support/output/S6_06_foot_pad_3.stl",
+        "sha256": "f4eec5815c2cf684f1b56fecba73639a3dc2128af85f1101b0f27c8d934fb6fa",
+        "bytes": 31484
+      },
+      "step": {
+        "path": "support/output/S6_06_foot_pad_3.step",
+        "sha256": "f4e70b2f86a97b89c97d83557a70507839e0811944ed02c0a687b3b258329565",
+        "bytes": 5710
+      },
+      "interface_note": "Bonded6mm contact pad; three centres define conservative polygon. Material friction, adhesive and compression are untested.",
+      "qualification_note": "Cut/mould/procure the defined elastomer; hardness, compression, adhesive, sealing and friction remain unqualified."
+    },
+    {
+      "name": "S6_07_M3x12_hex_foot_bolt_3",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "support/cad-report.json",
+      "stl": {
+        "path": "support/output/S6_07_M3x12_hex_foot_bolt_3.stl",
+        "sha256": "970488ddd7783ce5818e5c850cc84ee9257ad722cd0ade150252adec1d251f0d",
+        "bytes": 32684
+      },
+      "step": {
+        "path": "support/output/S6_07_M3x12_hex_foot_bolt_3.step",
+        "sha256": "7971fe4d5db6509029af7b7ccce249c4403cfc8779793ef8154dcfa513c0dd60",
+        "bytes": 27412
+      },
+      "interface_note": "M3x12 DIN933 AF5.5 nominal2mm-high external hex. Candidate Accu SEBF-M3-12-A2-P80, https://www.accu.co.uk/full-thread-hexagon-bolts/801155-SEBF-M3-12-A2-P80 ; pre-applied threadlocking patch, tightening torque/reuse/purchase tolerance pending. Fixed shoulder height, not a loose adjustable stud.",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "S6_09_foot_spacer_3",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "machined_or_dimension_matched_metal_candidate",
+      "report": "support/cad-report.json",
+      "stl": {
+        "path": "support/output/S6_09_foot_spacer_3.stl",
+        "sha256": "faa7baa2a16827c909575e3759428cc81851d1b70ae585c30095189cd7bd6a09",
+        "bytes": 63284
+      },
+      "step": {
+        "path": "support/output/S6_09_foot_spacer_3.step",
+        "sha256": "84639414bc152faf15ca8fe973632570a00f67d163af25c72c357f9924ec6067",
+        "bytes": 10496
+      },
+      "interface_note": "OD8 ID3.4 length3 fixed spacer. Top face spans beyond5.8AF nut pocket for broad steel contact. Clamp path head to spacer to steel plate is independent of printed bottom cover. Rear foot has0.5mm nominal edge land.",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "S6_08_level_nut_3",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "support/cad-report.json",
+      "stl": {
+        "path": "support/output/S6_08_level_nut_3.stl",
+        "sha256": "1870bfd95f9cfa2099c7f323fe6bec94f83566826313c9c67ed91903ed911541",
+        "bytes": 32884
+      },
+      "step": {
+        "path": "support/output/S6_08_level_nut_3.step",
+        "sha256": "b6489cd0b7da12c983a188e488ff5b1a85bb8db687fd6f51cab774486cbf120b",
+        "bytes": 28357
+      },
+      "interface_note": "M3 nominal thread envelope; nut inserted from below before stud. Top face contacts steel pocket roof and transfers vertical load directly into ballast.",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "H6_neck_M2_captive_nut",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "neck-hardware-report.json",
+      "stl": {
+        "path": "neck-hardware/H6_neck_M2_captive_nut.stl",
+        "sha256": "70bbb4d686c869942bd0bbdb2c0416f4bc4eab2c1404dca4d1f97dce43474b66",
+        "bytes": 32884
+      },
+      "step": {
+        "path": "neck-hardware/H6_neck_M2_captive_nut.step",
+        "sha256": "af3e2c71397284c34cf7b66b0d8aa1913461c48630702e3660b8f8fe31c62594",
+        "bytes": 28296
+      },
+      "interface_note": "NominalM2 DIN934 AF4 x1.6, loaded from rear before head fitting. Thread envelope, not helical geometry.",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "H6_neck_M2x12_socket_screw",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "neck-hardware-report.json",
+      "stl": {
+        "path": "neck-hardware/H6_neck_M2x12_socket_screw.stl",
+        "sha256": "88dd3806dcee1cf89469086a37f64f3b0cda31b449a5bfed3dbf30ff41db691e",
+        "bytes": 64284
+      },
+      "step": {
+        "path": "neck-hardware/H6_neck_M2x12_socket_screw.step",
+        "sha256": "8c81d412043a4c29da740035c152f73b41bba19101689fc841aff95a88aa816e",
+        "bytes": 32572
+      },
+      "interface_note": "NominalDIN912 M2x12, headOD3.8/high2, AF1.5/depth1. Black catalog candidate Accu SSCF-M2-12-A2-BL; underhead bearing atY2.2 to reach beyond real curved neck surfaceYmax1.797. Actual tolerance and torque to be qualified.",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "H6_Left_arm_M2_nut",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "arm-hardware-report.json",
+      "stl": {
+        "path": "arm-hardware/H6_Left_arm_M2_nut.stl",
+        "sha256": "6e530fb6b7a699d550d5cdba82c1dd555c6caec9bac03b2d6e033e75686b6f89",
+        "bytes": 32884
+      },
+      "step": {
+        "path": "arm-hardware/H6_Left_arm_M2_nut.step",
+        "sha256": "06187b9288df5d12e9a0a9d0484d4ae8b631f07ffbe9c74c4477a7c26397450e",
+        "bytes": 28450
+      },
+      "interface_note": "Nominal M2 AF4x1.6 nut or ISO4762-like M2x6 OD3.8 head2 AF1.5; no helical thread, actual tolerance/torque/procurement pending.",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "H6_Left_arm_M2x6_screw",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "arm-hardware-report.json",
+      "stl": {
+        "path": "arm-hardware/H6_Left_arm_M2x6_screw.stl",
+        "sha256": "e02de6304e6d8abe3bad989ee85d14dccf0d380bd3684f093d795f083c881d71",
+        "bytes": 64284
+      },
+      "step": {
+        "path": "arm-hardware/H6_Left_arm_M2x6_screw.step",
+        "sha256": "76dff62e79156da57447295ef788283bfba0523039522246d1d7db8468116cbf",
+        "bytes": 32673
+      },
+      "interface_note": "Nominal M2 AF4x1.6 nut or ISO4762-like M2x6 OD3.8 head2 AF1.5; no helical thread, actual tolerance/torque/procurement pending.",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "H6_Right_arm_M2_nut",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "arm-hardware-report.json",
+      "stl": {
+        "path": "arm-hardware/H6_Right_arm_M2_nut.stl",
+        "sha256": "ff7241252ab2c11e83a2f2d0bedf396c61e54b9ba56e48091113477312155751",
+        "bytes": 32884
+      },
+      "step": {
+        "path": "arm-hardware/H6_Right_arm_M2_nut.step",
+        "sha256": "ec4a8991a732d3581beedc96283998f77f4e4561533d975383396596a93b5c42",
+        "bytes": 28385
+      },
+      "interface_note": "Nominal M2 AF4x1.6 nut or ISO4762-like M2x6 OD3.8 head2 AF1.5; no helical thread, actual tolerance/torque/procurement pending.",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "H6_Right_arm_M2x6_screw",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "arm-hardware-report.json",
+      "stl": {
+        "path": "arm-hardware/H6_Right_arm_M2x6_screw.stl",
+        "sha256": "ae388385a40a6b6f822fcd18cf5084d1ff5613420e1a325fdbe76b178387a6b0",
+        "bytes": 64284
+      },
+      "step": {
+        "path": "arm-hardware/H6_Right_arm_M2x6_screw.step",
+        "sha256": "0f8e927fad72509dd4e88cf74b4637ead6bc52dfccd5e333277e97cbdc43e6c7",
+        "bytes": 32591
+      },
+      "interface_note": "Nominal M2 AF4x1.6 nut or ISO4762-like M2x6 OD3.8 head2 AF1.5; no helical thread, actual tolerance/torque/procurement pending.",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "H6_hair_M2_nut",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "hair-hardware-report.json",
+      "stl": {
+        "path": "hair-hardware/H6_hair_M2_nut.stl",
+        "sha256": "fe9ec8744105dfc02ac033b61d4ab2f5317ec8fb3b831f4439dcede01545c4cf",
+        "bytes": 32884
+      },
+      "step": {
+        "path": "hair-hardware/H6_hair_M2_nut.step",
+        "sha256": "9070d95d3857f3004aeab1ea1a75c3b3cd58b5bd3001eeb176d7a7ec217b413c",
+        "bytes": 28303
+      },
+      "interface_note": "Nominal M2 AF4x1.6 nut/M2x10 socket head OD3.8x2 AF1.5; nonhelical thread, actual purchase tolerance and resin torque unqualified. Recessed black finish candidate.",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "H6_hair_M2x10_screw",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "hair-hardware-report.json",
+      "stl": {
+        "path": "hair-hardware/H6_hair_M2x10_screw.stl",
+        "sha256": "118c4d03195b62fe4af9bb2479befcc809621de3510c96db1eee119f2c789a9c",
+        "bytes": 64284
+      },
+      "step": {
+        "path": "hair-hardware/H6_hair_M2x10_screw.step",
+        "sha256": "eef02f4cbde2403e8e990137d70eeca600da5033e2d118f86c81145b0db1aa45",
+        "bytes": 32564
+      },
+      "interface_note": "Nominal M2 AF4x1.6 nut/M2x10 socket head OD3.8x2 AF1.5; nonhelical thread, actual purchase tolerance and resin torque unqualified. Recessed black finish candidate.",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "H5_torso_rear_M2x8_1",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "torso-hardware-report.json",
+      "stl": {
+        "path": "torso-hardware/H5_torso_rear_M2x8_1.stl",
+        "sha256": "ca0f3084c8f58e7b1972509862b3fcf4a1c0488d4b02a62dcecf029cec2862f4",
+        "bytes": 64284
+      },
+      "step": {
+        "path": "torso-hardware/H5_torso_rear_M2x8_1.step",
+        "sha256": "c2cc12f4f29a5a2b4d10c54db12b6dd677211e398aaea5543042741bee8f298b",
+        "bytes": 33189
+      },
+      "interface_note": "NominalM2 threaded cylinder,AF4x1.6nut and3.8x2 sockethead;exact purchasedSKU,preload,thread/tolerance and printedboss strength unqualified. Separate rear cosmetic overlay/tool access must follow actual shell service sequence.",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "H5_torso_rear_M2nut_1",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "torso-hardware-report.json",
+      "stl": {
+        "path": "torso-hardware/H5_torso_rear_M2nut_1.stl",
+        "sha256": "09c118f47a62534ceb5dac823cf74140404ed4fff74065eaca0d9a348e292ce8",
+        "bytes": 32884
+      },
+      "step": {
+        "path": "torso-hardware/H5_torso_rear_M2nut_1.step",
+        "sha256": "fde21c3f0e76a5b17e0220819503612a76682dea4b76486a0eb3cab437f9e303",
+        "bytes": 28228
+      },
+      "interface_note": "NominalM2 threaded cylinder,AF4x1.6nut and3.8x2 sockethead;exact purchasedSKU,preload,thread/tolerance and printedboss strength unqualified. Separate rear cosmetic overlay/tool access must follow actual shell service sequence.",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "H5_torso_rear_M2x20_2",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "torso-hardware-report.json",
+      "stl": {
+        "path": "torso-hardware/H5_torso_rear_M2x20_2.stl",
+        "sha256": "20ce486b555af7ec7dadf9a04cd88b93714ca6c8da140d73f55d5897f4176ee0",
+        "bytes": 64284
+      },
+      "step": {
+        "path": "torso-hardware/H5_torso_rear_M2x20_2.step",
+        "sha256": "4056a4f25075ead7fc790f28da71a768ff207eeed4b4301509bb4649a1c702f0",
+        "bytes": 33206
+      },
+      "interface_note": "NominalM2 threaded cylinder,AF4x1.6nut and3.8x2 sockethead;exact purchasedSKU,preload,thread/tolerance and printedboss strength unqualified. Separate rear cosmetic overlay/tool access must follow actual shell service sequence.",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "H5_torso_rear_M2nut_2",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "torso-hardware-report.json",
+      "stl": {
+        "path": "torso-hardware/H5_torso_rear_M2nut_2.stl",
+        "sha256": "0e22bd738ab838b76c071f74d25f6db5b8acfb845c85596fc31cb966f3c59586",
+        "bytes": 32884
+      },
+      "step": {
+        "path": "torso-hardware/H5_torso_rear_M2nut_2.step",
+        "sha256": "7cffb1cd8880af37253b181cb3b0ff08c03fba9ae3d9edfb48703157f1834ac8",
+        "bytes": 28228
+      },
+      "interface_note": "NominalM2 threaded cylinder,AF4x1.6nut and3.8x2 sockethead;exact purchasedSKU,preload,thread/tolerance and printedboss strength unqualified. Separate rear cosmetic overlay/tool access must follow actual shell service sequence.",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "H4_cover_M2x8_1",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "cover-hardware-report.json",
+      "stl": {
+        "path": "cover-hardware/H4_cover_M2x8_1.stl",
+        "sha256": "a04019e65e7726b18d558298e3836124b4ea10060174721b484703b4095f01fd",
+        "bytes": 51484
+      },
+      "step": {
+        "path": "cover-hardware/H4_cover_M2x8_1.step",
+        "sha256": "3677f7442596f600e640278b7476d7a2ed76614acf12f74a603db92ac9031191",
+        "bytes": 33015
+      },
+      "interface_note": "AllocatedM2cap3.8x2/socket1.5 and nutAF4x1.6; actual SKU/grade/thread tolerance pending.",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "H4_cover_M2nut_1",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "cover-hardware-report.json",
+      "stl": {
+        "path": "cover-hardware/H4_cover_M2nut_1.stl",
+        "sha256": "f9cda417a8d790cbbef537a1b368d1593cfc68c3ae1a67f3b77eac23bb7cd8e3",
+        "bytes": 26484
+      },
+      "step": {
+        "path": "cover-hardware/H4_cover_M2nut_1.step",
+        "sha256": "e1f6b0719a0097eb3f3efbbbcbb1d1a12b70fbdb2669b9637e3750362e0aa283",
+        "bytes": 28127
+      },
+      "interface_note": "AllocatedM2cap3.8x2/socket1.5 and nutAF4x1.6; actual SKU/grade/thread tolerance pending.",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "H4_cover_M2x8_2",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "cover-hardware-report.json",
+      "stl": {
+        "path": "cover-hardware/H4_cover_M2x8_2.stl",
+        "sha256": "2d4c5d8254be9694690706af4cdc35408df82714a1d0b64035615e08f58534c6",
+        "bytes": 51484
+      },
+      "step": {
+        "path": "cover-hardware/H4_cover_M2x8_2.step",
+        "sha256": "6ac67b983fcf72afa433e510b60b20220424f96a4f4264b86f1d0db52a7390a7",
+        "bytes": 33008
+      },
+      "interface_note": "AllocatedM2cap3.8x2/socket1.5 and nutAF4x1.6; actual SKU/grade/thread tolerance pending.",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "H4_cover_M2nut_2",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "cover-hardware-report.json",
+      "stl": {
+        "path": "cover-hardware/H4_cover_M2nut_2.stl",
+        "sha256": "db9c3d609306613559313bd8efda84a2fb586267389b868d3f5653c30d9b4c30",
+        "bytes": 26484
+      },
+      "step": {
+        "path": "cover-hardware/H4_cover_M2nut_2.step",
+        "sha256": "eb7bbe0532fda67d0f71c02c97be192554b94f32a49929e079279fef7850f95d",
+        "bytes": 28119
+      },
+      "interface_note": "AllocatedM2cap3.8x2/socket1.5 and nutAF4x1.6; actual SKU/grade/thread tolerance pending.",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "H4_cover_M2x10_3",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "cover-hardware-report.json",
+      "stl": {
+        "path": "cover-hardware/H4_cover_M2x10_3.stl",
+        "sha256": "451f75daa165f0c2d69d9e4df9481163d3c5ec9abb5f569543f0db9a6246d620",
+        "bytes": 51484
+      },
+      "step": {
+        "path": "cover-hardware/H4_cover_M2x10_3.step",
+        "sha256": "ea8ba7f62f95b59e98d10c05f73a79719142f17d077165216aabd76876bda85c",
+        "bytes": 33123
+      },
+      "interface_note": "AllocatedM2cap3.8x2/socket1.5 and nutAF4x1.6; actual SKU/grade/thread tolerance pending.",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "H4_cover_M2nut_3",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "cover-hardware-report.json",
+      "stl": {
+        "path": "cover-hardware/H4_cover_M2nut_3.stl",
+        "sha256": "753fe6b44d1c2b0f8b6252fa6fa6cde82f4359ecbddf3fd938e17558ea82be3c",
+        "bytes": 26484
+      },
+      "step": {
+        "path": "cover-hardware/H4_cover_M2nut_3.step",
+        "sha256": "cdc1decabb4fb5f687f58f4bf03dd727525c6cfe9780388d37c96a96f7c8ca22",
+        "bytes": 28246
+      },
+      "interface_note": "AllocatedM2cap3.8x2/socket1.5 and nutAF4x1.6; actual SKU/grade/thread tolerance pending.",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "H4_cover_M2x10_4",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "cover-hardware-report.json",
+      "stl": {
+        "path": "cover-hardware/H4_cover_M2x10_4.stl",
+        "sha256": "c1a3257e53c29add2505b174c7c47b30cae4c9b655a24d77fd6e691e9ae7833e",
+        "bytes": 51484
+      },
+      "step": {
+        "path": "cover-hardware/H4_cover_M2x10_4.step",
+        "sha256": "15de76a74cf7059f63591c8f34c28dfb0b77ef57c6538382e46981c12181549c",
+        "bytes": 33116
+      },
+      "interface_note": "AllocatedM2cap3.8x2/socket1.5 and nutAF4x1.6; actual SKU/grade/thread tolerance pending.",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "H4_cover_M2nut_4",
+      "quantity": 1,
+      "material_class": "steel",
+      "route": "purchased_metal_fastener_candidate",
+      "report": "cover-hardware-report.json",
+      "stl": {
+        "path": "cover-hardware/H4_cover_M2nut_4.stl",
+        "sha256": "592ceaa41394f656b181bd3ab2894cbc74950b0e8376f4d3e0cbecabac71b573",
+        "bytes": 26484
+      },
+      "step": {
+        "path": "cover-hardware/H4_cover_M2nut_4.step",
+        "sha256": "00fa9315cef4cc1b3e6d323975cbe060e5e3271a6b34ebc4fbe1bcac5ba477ca",
+        "bytes": 28208
+      },
+      "interface_note": "AllocatedM2cap3.8x2/socket1.5 and nutAF4x1.6; actual SKU/grade/thread tolerance pending.",
+      "qualification_note": "Metal construction, never a resin print substitute; actual grade, finish, threads, tolerance and torque still require confirmation."
+    },
+    {
+      "name": "H6_skirt_final",
+      "part_id": "P01",
+      "quantity": 1,
+      "material_class": "candidate_tough_resin",
+      "route": "character_print_candidate",
+      "stl": {
+        "path": "skin/output/parts/H6_skirt_final.stl",
+        "sha256": "2112cc6a7916b7f99a4747bff1abb1f2835d5eaccfe4f842eac64d55f6863dee",
+        "bytes": 72019820
+      },
+      "qualification_note": "Source surface/paint and bounded functional cuts; thin extremities, supports, drainage, cure, shrinkage and strength require process validation. See skin/README.md and skin/evidence/actual-print-feature-screen.json."
+    },
+    {
+      "name": "H6_torso_front_final",
+      "part_id": "P02",
+      "quantity": 1,
+      "material_class": "candidate_tough_resin",
+      "route": "character_print_candidate",
+      "stl": {
+        "path": "skin/output/parts/H6_torso_front_final.stl",
+        "sha256": "ab155616f37f9b30325c47b0569970b0ee7c40667ec7fdc403a5b31565638047",
+        "bytes": 148387910
+      },
+      "qualification_note": "Source surface/paint and bounded functional cuts; thin extremities, supports, drainage, cure, shrinkage and strength require process validation. See skin/README.md and skin/evidence/actual-print-feature-screen.json."
+    },
+    {
+      "name": "H6_torso_rear_final",
+      "part_id": "P03",
+      "quantity": 1,
+      "material_class": "candidate_tough_resin",
+      "route": "character_print_candidate",
+      "stl": {
+        "path": "skin/output/parts/H6_torso_rear_final.stl",
+        "sha256": "a2f1e95f3d497b31a0084f7044b097ae8f041e0077e8f886ed7d60d8a896c6c2",
+        "bytes": 7844024
+      },
+      "qualification_note": "Source surface/paint and bounded functional cuts; thin extremities, supports, drainage, cure, shrinkage and strength require process validation. See skin/README.md and skin/evidence/actual-print-feature-screen.json."
+    },
+    {
+      "name": "H6_rear_cover_final",
+      "part_id": "P04",
+      "quantity": 1,
+      "material_class": "candidate_tough_resin",
+      "route": "character_print_candidate",
+      "stl": {
+        "path": "skin/output/parts/H6_rear_cover_final.stl",
+        "sha256": "c5bfeca4404abdbf187cd4eb52c498ea9664f0e2c5c2c748016d67e387f0279c",
+        "bytes": 45828466
+      },
+      "qualification_note": "Source surface/paint and bounded functional cuts; thin extremities, supports, drainage, cure, shrinkage and strength require process validation. See skin/README.md and skin/evidence/actual-print-feature-screen.json."
+    },
+    {
+      "name": "H6_removable_bezel_final",
+      "part_id": "P05",
+      "quantity": 1,
+      "material_class": "candidate_tough_resin",
+      "route": "character_print_candidate",
+      "stl": {
+        "path": "skin/output/parts/H6_removable_bezel_final.stl",
+        "sha256": "704a14aaa1559ac82d9e9ce735d6e5a89693c5bed14355e39704b71414795fa3",
+        "bytes": 3767086
+      },
+      "qualification_note": "Source surface/paint and bounded functional cuts; thin extremities, supports, drainage, cure, shrinkage and strength require process validation. See skin/README.md and skin/evidence/actual-print-feature-screen.json."
+    },
+    {
+      "name": "H6_left_arm_final",
+      "part_id": "P06",
+      "quantity": 1,
+      "material_class": "candidate_tough_resin",
+      "route": "character_print_candidate",
+      "stl": {
+        "path": "skin/output/parts/H6_left_arm_final.stl",
+        "sha256": "4aa105f6ee1832ffc8655a81f883d84f8a7f8744fe053be8d996868c37e8250b",
+        "bytes": 29439504
+      },
+      "qualification_note": "Source surface/paint and bounded functional cuts; thin extremities, supports, drainage, cure, shrinkage and strength require process validation. See skin/README.md and skin/evidence/actual-print-feature-screen.json."
+    },
+    {
+      "name": "H6_right_arm_final",
+      "part_id": "P07",
+      "quantity": 1,
+      "material_class": "candidate_tough_resin",
+      "route": "character_print_candidate",
+      "stl": {
+        "path": "skin/output/parts/H6_right_arm_final.stl",
+        "sha256": "04d13cf678bc214145d9f9a8d601bdca6d66dbf04a63b2ecfbee263f3346f70e",
+        "bytes": 32957631
+      },
+      "qualification_note": "Source surface/paint and bounded functional cuts; thin extremities, supports, drainage, cure, shrinkage and strength require process validation. See skin/README.md and skin/evidence/actual-print-feature-screen.json."
+    },
+    {
+      "name": "H6_left_leg_shoe_final",
+      "part_id": "P08",
+      "quantity": 1,
+      "material_class": "candidate_tough_resin",
+      "route": "character_print_candidate",
+      "stl": {
+        "path": "skin/output/parts/H6_left_leg_shoe_final.stl",
+        "sha256": "ef8eb5b04daa5364f50600764812a05f6ecaf79fab12e4dbe4d424f2a6141db9",
+        "bytes": 239984
+      },
+      "qualification_note": "Source surface/paint and bounded functional cuts; thin extremities, supports, drainage, cure, shrinkage and strength require process validation. See skin/README.md and skin/evidence/actual-print-feature-screen.json."
+    },
+    {
+      "name": "H6_right_leg_shoe_final",
+      "part_id": "P09",
+      "quantity": 1,
+      "material_class": "candidate_tough_resin",
+      "route": "character_print_candidate",
+      "stl": {
+        "path": "skin/output/parts/H6_right_leg_shoe_final.stl",
+        "sha256": "120bcfdd07d20df7c54d7449442d09ca6accce6e4159923f18db0eb4247183dc",
+        "bytes": 265284
+      },
+      "qualification_note": "Source surface/paint and bounded functional cuts; thin extremities, supports, drainage, cure, shrinkage and strength require process validation. See skin/README.md and skin/evidence/actual-print-feature-screen.json."
+    },
+    {
+      "name": "H6_head_core_final",
+      "part_id": "P10",
+      "quantity": 1,
+      "material_class": "candidate_tough_resin",
+      "route": "character_print_candidate",
+      "stl": {
+        "path": "skin/output/parts/H6_head_core_final.stl",
+        "sha256": "f91ec86062be9b2294d7f27806aee70ada5869bb0e645364647470f8c8e2affc",
+        "bytes": 32179571
+      },
+      "qualification_note": "Source surface/paint and bounded functional cuts; thin extremities, supports, drainage, cure, shrinkage and strength require process validation. See skin/README.md and skin/evidence/actual-print-feature-screen.json."
+    },
+    {
+      "name": "H6_front_bang_leftlock_final",
+      "part_id": "P11",
+      "quantity": 1,
+      "material_class": "candidate_tough_resin",
+      "route": "character_print_candidate",
+      "stl": {
+        "path": "skin/output/parts/H6_front_bang_leftlock_final.stl",
+        "sha256": "f6c3f87c6f051ca496e0f2fcaee43d2b68be3b0347d07ac8934638c3763050a1",
+        "bytes": 14216000
+      },
+      "qualification_note": "Source surface/paint and bounded functional cuts; thin extremities, supports, drainage, cure, shrinkage and strength require process validation. See skin/README.md and skin/evidence/actual-print-feature-screen.json."
+    },
+    {
+      "name": "H6_right_frontlock_final",
+      "part_id": "P12",
+      "quantity": 1,
+      "material_class": "candidate_tough_resin",
+      "route": "character_print_candidate",
+      "stl": {
+        "path": "skin/output/parts/H6_right_frontlock_final.stl",
+        "sha256": "2a25c342b3c619e87375f193a4131a7e9022abe20f9a9dbed56de41c289909b6",
+        "bytes": 5257273
+      },
+      "qualification_note": "Source surface/paint and bounded functional cuts; thin extremities, supports, drainage, cure, shrinkage and strength require process validation. See skin/README.md and skin/evidence/actual-print-feature-screen.json."
+    },
+    {
+      "name": "H6_rear_hair_final",
+      "part_id": "P13",
+      "quantity": 1,
+      "material_class": "candidate_tough_resin",
+      "route": "character_print_candidate",
+      "stl": {
+        "path": "skin/output/parts/H6_rear_hair_final.stl",
+        "sha256": "bc05db57b5e1f2de7f4e05b4e7f7fa798feb476819fab5ac9a39a2b078f2087c",
+        "bytes": 20334784
+      },
+      "qualification_note": "Source surface/paint and bounded functional cuts; thin extremities, supports, drainage, cure, shrinkage and strength require process validation. See skin/README.md and skin/evidence/actual-print-feature-screen.json."
+    },
+    {
+      "name": "H6_bang_magnet",
+      "quantity": 1,
+      "material_class": "purchased_magnet",
+      "route": "purchased_magnet_candidate",
+      "stl": {
+        "path": "skin/output/parts/H6_bang_magnet.stl",
+        "sha256": "47b54c58e00525852d1a453bdbcbb2a48f07151911d932e9567c62238ba495fc",
+        "bytes": 12684
+      },
+      "qualification_note": "Geometry/nominal catalogue mass only. Do not print; actual polarity, gap, adhesive/capture and holding force remain unqualified."
+    },
+    {
+      "name": "H6_head_bang_magnet",
+      "quantity": 1,
+      "material_class": "purchased_magnet",
+      "route": "purchased_magnet_candidate",
+      "stl": {
+        "path": "skin/output/parts/H6_head_bang_magnet.stl",
+        "sha256": "d24e25a0071226621513b5c58bd57f5476243aefb9b482d63b3c6c424bf26fb4",
+        "bytes": 12684
+      },
+      "qualification_note": "Geometry/nominal catalogue mass only. Do not print; actual polarity, gap, adhesive/capture and holding force remain unqualified."
+    },
+    {
+      "name": "H6_rightlock_magnet",
+      "quantity": 1,
+      "material_class": "purchased_magnet",
+      "route": "purchased_magnet_candidate",
+      "stl": {
+        "path": "skin/output/parts/H6_rightlock_magnet.stl",
+        "sha256": "68758337322296df679b941339fc9a61a30291486f520bdf6ff3b96385517d82",
+        "bytes": 12684
+      },
+      "qualification_note": "Geometry/nominal catalogue mass only. Do not print; actual polarity, gap, adhesive/capture and holding force remain unqualified."
+    },
+    {
+      "name": "H6_head_rightlock_magnet",
+      "quantity": 1,
+      "material_class": "purchased_magnet",
+      "route": "purchased_magnet_candidate",
+      "stl": {
+        "path": "skin/output/parts/H6_head_rightlock_magnet.stl",
+        "sha256": "d12008371127a1e067ac6fe3ca6fe10a49191a6c60e3a023b5ad2cddb2c6ab41",
+        "bytes": 12684
+      },
+      "qualification_note": "Geometry/nominal catalogue mass only. Do not print; actual polarity, gap, adhesive/capture and holding force remain unqualified."
+    }
+  ],
+  "excluded_allocations": [
+    {
+      "name": "ENV_MainPower_U1",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_J2",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_J1",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_J3",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_U5",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_U2",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_L1",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_U6",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_U7",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_U4",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_D1",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_D4",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_FB1",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_SW4",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_SW1",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_SW2",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_SW3",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_Q1",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_Q2",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_C9",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_C11",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_C12",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_C14",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_C17",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_C24",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_LED1",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_D2",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_D3",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_R3",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_R4",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_R5",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_R6",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_R7",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_R8",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_R9",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_R10",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_R11",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_R12",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_R13",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_R14",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_R15",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_R16",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_R17",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_R18",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_R21",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_R22",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_R23",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_R24",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_R25",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_R32",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_R33",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_R34",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_R35",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_R36",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_R37",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_R38",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_R39",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_R42",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_R43",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_R44",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_R1",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_R2",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_R26",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_R27",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_R28",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_R29",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_R30",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_R31",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_R40",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_R41",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_C1",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_C2",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_C3",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_C4",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_C5",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_C6",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_C7",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_C8",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_C10",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_C15",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_C18",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_C19",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_C20",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_C21",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_C22",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MainPower_C23",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_U101",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_U102",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_U103",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_U104",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_J101",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_J102",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_J103",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R101",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R102",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R103",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R104",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R105",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R109",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R110",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R111",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R112",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R113",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R114",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R115",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R116",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R117",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R118",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R119",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R120",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R121",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R122",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R106",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R107",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R108",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C101",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C102",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C103",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C104",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C105",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C106",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C107",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C108",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C109",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C110",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C115",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C116",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C117",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C118",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C119",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C120",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C121",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C122",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C123",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C124",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C125",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C126",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C127",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C128",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C129",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C130",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C131",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C132",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C133",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C134",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C135",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C136",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C137",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C138",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C139",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C112",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C113",
+      "role": "allocated_component_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "REF_H4_speaker_max_envelope",
+      "role": "allocated_driver_envelope",
+      "report": "internals-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "H5_FFC_20way_fold_envelope",
+      "role": "allocated_harness_envelope",
+      "report": "harness-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MicLeft_MIC101",
+      "role": "allocated_component_envelope",
+      "report": "harness-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MicLeft_C111",
+      "role": "allocated_component_envelope",
+      "report": "harness-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "H5_MicLeft_MIC_front_cradle",
+      "role": "integrated_shell_construction_feature",
+      "report": "harness-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "H5_MicLeft_CHECK_solder_A_1",
+      "role": "allocated_envelope",
+      "report": "harness-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "H5_MicLeft_CHECK_solder_B_1",
+      "role": "allocated_envelope",
+      "report": "harness-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "H5_MicLeft_CHECK_solder_A_2",
+      "role": "allocated_envelope",
+      "report": "harness-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "H5_MicLeft_CHECK_solder_B_2",
+      "role": "allocated_envelope",
+      "report": "harness-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "H5_MicLeft_CHECK_solder_A_3",
+      "role": "allocated_envelope",
+      "report": "harness-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "H5_MicLeft_CHECK_solder_B_3",
+      "role": "allocated_envelope",
+      "report": "harness-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "H5_MicLeft_CHECK_solder_A_4",
+      "role": "allocated_envelope",
+      "report": "harness-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "H5_MicLeft_CHECK_solder_B_4",
+      "role": "allocated_envelope",
+      "report": "harness-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "H5_MicLeft_solder_tail_1",
+      "role": "allocated_harness_envelope",
+      "report": "harness-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "H5_MicLeft_solder_tail_2",
+      "role": "allocated_harness_envelope",
+      "report": "harness-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "H5_MicLeft_solder_tail_3",
+      "role": "allocated_harness_envelope",
+      "report": "harness-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "H5_MicLeft_solder_tail_4",
+      "role": "allocated_harness_envelope",
+      "report": "harness-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "H5_MicLeft_SH_wire_fan",
+      "role": "allocated_harness_envelope",
+      "report": "harness-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "H5_MicLeft_four_wire_bundle",
+      "role": "allocated_harness_envelope",
+      "report": "harness-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MicRight_MIC102",
+      "role": "allocated_component_envelope",
+      "report": "harness-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "ENV_MicRight_C114",
+      "role": "allocated_component_envelope",
+      "report": "harness-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "H5_MicRight_MIC_front_cradle",
+      "role": "integrated_shell_construction_feature",
+      "report": "harness-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "H5_MicRight_CHECK_solder_A_1",
+      "role": "allocated_envelope",
+      "report": "harness-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "H5_MicRight_CHECK_solder_B_1",
+      "role": "allocated_envelope",
+      "report": "harness-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "H5_MicRight_CHECK_solder_A_2",
+      "role": "allocated_envelope",
+      "report": "harness-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "H5_MicRight_CHECK_solder_B_2",
+      "role": "allocated_envelope",
+      "report": "harness-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "H5_MicRight_CHECK_solder_A_3",
+      "role": "allocated_envelope",
+      "report": "harness-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "H5_MicRight_CHECK_solder_B_3",
+      "role": "allocated_envelope",
+      "report": "harness-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "H5_MicRight_CHECK_solder_A_4",
+      "role": "allocated_envelope",
+      "report": "harness-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "H5_MicRight_CHECK_solder_B_4",
+      "role": "allocated_envelope",
+      "report": "harness-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "H5_MicRight_solder_tail_1",
+      "role": "allocated_harness_envelope",
+      "report": "harness-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "H5_MicRight_solder_tail_2",
+      "role": "allocated_harness_envelope",
+      "report": "harness-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "H5_MicRight_solder_tail_3",
+      "role": "allocated_harness_envelope",
+      "report": "harness-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "H5_MicRight_solder_tail_4",
+      "role": "allocated_harness_envelope",
+      "report": "harness-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "H5_MicRight_SH_wire_fan",
+      "role": "allocated_harness_envelope",
+      "report": "harness-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "H5_MicRight_four_wire_bundle",
+      "role": "allocated_harness_envelope",
+      "report": "harness-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "MATED_AudioFrontEnd_J102",
+      "role": "allocated_mate_envelope",
+      "report": "harness-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "MATED_AudioFrontEnd_J103",
+      "role": "allocated_mate_envelope",
+      "report": "harness-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "MATED_MainPower_J3",
+      "role": "allocated_mate_envelope",
+      "report": "harness-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "H5_speaker_PH_wire_fan",
+      "role": "allocated_harness_envelope",
+      "report": "harness-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "H5_speaker_BTL_pair_to_gland",
+      "role": "allocated_harness_envelope",
+      "report": "harness-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "H5_speaker_gland_lead_1",
+      "role": "allocated_harness_envelope",
+      "report": "harness-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    },
+    {
+      "name": "H5_speaker_gland_lead_2",
+      "role": "allocated_harness_envelope",
+      "report": "harness-report.json",
+      "reason": "Do not print/procure this allocation geometry or count it as an extra solid. Actual speaker, FFC, connectors and wires are still required; select them through the electrical BOM and requirements/h6-wire-mechanical-spec.json."
+    }
+  ],
+  "limits": [
+    "This register describes one assembly, not stock availability or a released BOM.",
+    "H1E electronic BOM/centroids and the harness specification remain separate authoritative electrical inputs.",
+    "ENV/REF/CHECK/MATED/FFC envelopes and integrated microphone front cradles must not become extra prints or duplicate mass.",
+    "All STL files use assembled world coordinates; current slicing orientation and support settings are not certified.",
+    "Use final assembly/service/stability reports for exact inspection scope; this register does not add a pass."
+  ]
+}

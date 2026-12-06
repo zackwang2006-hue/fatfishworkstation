@@ -1,0 +1,48 @@
+{
+  "status": "MATERIAL_AND_PROCESS_REVIEW_CANDIDATES_NOT_ORDERED_OR_APPROVED",
+  "parts": [
+    {
+      "part_family": "upper_comb",
+      "candidate": "Roechling Durostone CAS 761, GFK-EP ESD machining laminate",
+      "official_reference": "verification/h14/manufacturing/sources/Roechling-CAS761.pdf",
+      "official_typical_properties": {"density_g_cm3": 1.85, "flexural_modulus_perpendicular_RT_MPa": 18000, "flexural_strength_perpendicular_RT_MPa": 360, "surface_resistance_ohms_per_square": [100000,100000000]},
+      "nominal_blank": "Saved upper comb maximum7mm; catalog8mm sheet is a dimensional blank candidate, machining allowance/flatness and laminate direction to be approved.",
+      "limitations": "Values are typical, not lot guarantees. p1 prose260C and table300C conflict; no thermal operating limit adopted. Wear, burr/fibre shedding, ESD continuity and PCB contact strain untested."
+    },
+    {
+      "part_family": "monolithic_lower_nest",
+      "candidate": "ESD glass/epoxy machining stock; CAS761 family only if manufacturer supplies suitable monolithic thick blank",
+      "official_reference": "verification/h14/manufacturing/sources/Roechling-CAS761.pdf",
+      "actual_required_nominal_height_mm": 24.5,
+      "catalog_standard_sheet_thicknesses_mm": [3,4,5,6,8,10,12],
+      "status": "BLOCKED_STOCK_FORM_NOT_CONFIRMED",
+      "supplier_questions": ["Can a single blank exceeding24.5mm plus machining allowance be supplied in a qualified ESD grade?", "Provide grade/lot certificate, laminate orientation, thickness/flatness and machining recommendations."],
+      "prohibited_shortcut": "Do not stack/bond standard12mm sheets and claim equivalence to H13 monolithic geometry. Any bonded/split substitute needs a separately approved structural revision."
+    },
+    {
+      "part_family": "bottom_retaining_plate_with_integral_feet",
+      "candidate": "6061-T6 machined aluminum stock; no anodizing thickness assumed",
+      "official_reference": "verification/h14/manufacturing/sources/Hydro-6061.html",
+      "basis": "Hydro describes machinable6061 formulation and plate products. This does not certify a purchased stock form/temper or its residual stress.",
+      "requirements": ["Single blank covering nominal10mm Ak-to-foot height plus allowance; retain integral feet.", "Supplier confirm grade/temper and final flatness after machining; no unmodeled coating buildup on closure/bearing faces.", "ESD bonding and dissimilar-material wear qualification pending."],
+      "verified_strength_or_load_allowable": null
+    },
+    {
+      "part_family": "round_and_relief_locator_and_selected_shims",
+      "candidate": "304 / EN1.4301 stainless machining stock for pins; calibrated stainless shim stock for shims",
+      "official_reference": "verification/h14/manufacturing/sources/official-web-observations.json",
+      "basis": "Outokumpu Core304/4301 confirms grade family and typical7.9g/cm3/200GPa data for flat products. Not a bar-stock certificate or wear proof.",
+      "requirements": ["Machining-stock condition, hardness and lot certificate before ordering.", "Same-axis turn stem/tip; keyed flat clocking measured; remove burrs without changing accepted effective dimensions.", "Surface finish/runout targets in dimensions.json are proposed engineering inspection limits.", "Shim thickness is measured after deburr; no guessed preload or fixed stack of foil layers."],
+      "wear_life_or_galling_approval": null
+    }
+  ],
+  "machining_sequence": [
+    "Confirm material stock and actual machining capability first; retain old source CAD.",
+    "Establish A/B/C datums; rough machine then finish closure/contact/guide faces using supplier-approved sequence.",
+    "After all unions/assembly features, verify the final continuous guide and screw passages. No blind refill after drilling.",
+    "Machine orientation-specific key pocket and matching flats; identify round and relief stations permanently outside PCB/tool contact regions.",
+    "Clean with material/process-compatible method approved by supplier; do not invent solvent/cure timing.",
+    "Measure dimensions and functional fit before installing electronics; then qualify real tool/preload/dust at first article."
+  ],
+  "physical_tests_performed": false
+}

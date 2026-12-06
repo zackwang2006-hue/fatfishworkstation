@@ -1,0 +1,72 @@
+{
+  "results": [
+    {
+      "panel": "Main-90x85",
+      "orientation": "A-up",
+      "path": {
+        "path": "mechanical/H11-panel-fixtures/runs/candidate03/Main-90x85/A-up/fixture-report.json",
+        "sha256": "a7598d730cfebea732afb055803a9ab02efb8000e01cfb62da17a52c2c985dd2",
+        "bytes": 65235
+      },
+      "failures": [],
+      "geometry_checks_pass": true
+    },
+    {
+      "panel": "Main-90x85",
+      "orientation": "B-up",
+      "path": {
+        "path": "mechanical/H11-panel-fixtures/runs/candidate03/Main-90x85/B-up/fixture-report.json",
+        "sha256": "66f8dd15a293c2711c36d281a8bd3015062e9376003c9d73793cba1750860f77",
+        "bytes": 69827
+      },
+      "failures": [],
+      "geometry_checks_pass": true
+    },
+    {
+      "panel": "Audio-75x75",
+      "orientation": "A-up",
+      "path": {
+        "path": "mechanical/H11-panel-fixtures/runs/candidate03/Audio-75x75/A-up/fixture-report.json",
+        "sha256": "0c17352b3ffbe22cbc42b4050495375ce030b2b9607b2bfcd8b5f72690b85203",
+        "bytes": 54590
+      },
+      "failures": [],
+      "geometry_checks_pass": true
+    },
+    {
+      "panel": "Audio-75x75",
+      "orientation": "B-up",
+      "path": {
+        "path": "mechanical/H11-panel-fixtures/runs/candidate03/Audio-75x75/B-up/fixture-report.json",
+        "sha256": "1380729f968cf524006f7d123f55adc462193eda8dea73c16faa6452b4f7030f",
+        "bytes": 62235
+      },
+      "failures": [],
+      "geometry_checks_pass": true
+    },
+    {
+      "panel": "MicPair-90x75",
+      "orientation": "A-up",
+      "path": {
+        "path": "mechanical/H11-panel-fixtures/runs/candidate03/MicPair-90x75/A-up/fixture-report.json",
+        "sha256": "d0beff566c889ddfac98fbd0f89ff187faaf696f02139428bc615ad0f9bf565e",
+        "bytes": 20320
+      },
+      "failures": [],
+      "geometry_checks_pass": true
+    },
+    {
+      "panel": "MicPair-90x75",
+      "orientation": "B-up",
+      "path": {
+        "path": "mechanical/H11-panel-fixtures/runs/candidate03/MicPair-90x75/B-up/fixture-report.json",
+        "sha256": "78324afd716b8efd9788ef90aa82bf6968ccbd916faae063ce83af18f285f471",
+        "bytes": 20005
+      },
+      "failures": [],
+      "geometry_checks_pass": true
+    }
+  ],
+  "all_geometry_pass": true,
+  "not_process_approval": true
+}

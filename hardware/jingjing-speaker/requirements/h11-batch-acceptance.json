@@ -1,0 +1,140 @@
+{
+  "revision": "H11-batch-acceptance-01",
+  "client_date": "2026-12-07",
+  "status": "COMPLETE_WITH_OPEN_PRODUCT_ISSUES",
+  "engineering_file_batch_complete": true,
+  "physical_tests_performed": false,
+  "manufacturing_release": false,
+  "criteria": [
+    {
+      "id": "H11-AFE-01",
+      "status": "PASS_REAL_LOCAL_AFE_BUILD_ONLY",
+      "result": "Real ESP-SR2.6.2 feed/fetch integrated and linked, vadnet1_medium partition delivered;23 source/artifact checks and113 native host C assertions pass.1974 build inputs stable. No device DSP/PSRAM/acoustic test."
+    },
+    {
+      "id": "H11-AUDIO-01",
+      "status": "PASS_18_SYNTHETIC_HOST_TESTS",
+      "result": "RAW4/AFE declared framing parsed to WAV, explicit raw slot/multiple-capture choice, abort/truncation/size limits and actual backend format validation. Null selection bypass fixed and independently rechecked. No upload or authenticating capture."
+    },
+    {
+      "id": "H11-THERMAL-01",
+      "status": "PASS_C22_SAVED_GEOMETRY_SCOPE_PROCESS_PENDING",
+      "result": "Actual formal P04 ROI retained in C22 with separate grip.11 independent saved-file checks pass;STL authoritative, STEP faceted companion with sewing tolerance. Original thin terminal intentionally unchanged; no slicing/printing/heat-flow qualification."
+    },
+    {
+      "id": "H11-FIXTURE-01",
+      "status": "PASS_LIMITED_GEOMETRY_WITH_PROCESS_EXCEPTION_OPEN",
+      "result": "Six panel orientations:1098 bounded geometry/source checks pass. Real4.5mm flute/3.175mm shaft replaces rejected long-neck assumption. Critical Mic A-up savedSTEP independent17 checks pass. Temporary tool/extractor enters Main conservative RF box without physical component collision; powered RF tests excluded and factory review pending. No stress/strain/dust/preload/process approval."
+    },
+    {
+      "id": "H11-LOOK-01",
+      "status": "PASS_FROZEN_APPEARANCE_AND_NATIVE_PCB",
+      "result": "13 accepted character meshes, enlarged tail,H9 assembly,H1G PCB and H10 panel CAM remain frozen. No visible or circuit change introduced."
+    },
+    {
+      "id": "H11-GATEWAY-01",
+      "status": "DESIGN_ONLY_NOT_DEPLOYED",
+      "result": "Existing loopback/owner/voice1 contract mapped to proposed per-device TLS gateway. Pairing, voice-scoped authorization, credentials, real ASR/TTS remain unimplemented."
+    },
+    {
+      "id": "H11-HISTORY-01",
+      "status": "FINAL_PACKAGE_CHECK_REQUIRED",
+      "result": "2070 historical hardware inputs and original34/8MAN IDs retained;final CRC/memberSHA/source-preservation gate recorded by package-validation."
+    }
+  ],
+  "source_bindings": [
+    {
+      "path": "verification/h11/firmware/delivery-manifest.json",
+      "sha256": "f1f975c950d7a393383b204f09a0c4585ead3c07a0f7ede2cd49866d4e31033f",
+      "bytes": 47251
+    },
+    {
+      "path": "mechanical/H11-thermal-coupon/delivery-manifest.json",
+      "sha256": "e9d31ffab765f61501ab4ed1161f82840ed9ee9e195378cd27d75b20c78ba4de",
+      "bytes": 13513
+    },
+    {
+      "path": "verification/h11/manufacturing/delivery-manifest.json",
+      "sha256": "dc7ad90a970ed7084a24203d1b458f23dc35103fa39c5bd910b19c5739b9fc56",
+      "bytes": 107396
+    },
+    {
+      "path": "verification/h11/audio/delivery-manifest.json",
+      "sha256": "ee97bfea288d90f3339f54662323f8c0597133770051c4060232a44d7275ba7a",
+      "bytes": 11841
+    },
+    {
+      "path": "verification/h11/firmware/20261206T174254Z-build-result.json",
+      "sha256": "fd8bcefec8b9f97be18e92d4de052d97f1dbc8cd22ffe78f8fe9e8aa2ab46363",
+      "bytes": 589239
+    },
+    {
+      "path": "verification/h11/C22-independent-review.json",
+      "sha256": "94dcbc0082af3d3590cf71bad6995e370ea3892aff6b00a1e4d9937dc72c9e12",
+      "bytes": 3759
+    },
+    {
+      "path": "verification/h11/Mic-fixture-independent-review.json",
+      "sha256": "423c91a1e23b44c4fc4345d6f6fdc67c75631b62c63c0df0fb92bd9d99dd71e1",
+      "bytes": 5183
+    },
+    {
+      "path": "requirements/h11-current-delivery-index.json",
+      "sha256": "a94b162197bc3bbe7cd3d41f2217688edd920b48d4040d3a479fd84b69be515d",
+      "bytes": 7938
+    }
+  ],
+  "original_34_ids_preserved": [
+    "H0-TOOL-01",
+    "H0-SRC-01",
+    "H0-PART-01",
+    "H0-MECH-01",
+    "H0-IF-01",
+    "H1-SCH-01",
+    "H1-PIN-01",
+    "H1-PWR-01",
+    "H1-AUD-01",
+    "H1-ERC-01",
+    "H2-LAY-01",
+    "H2-DRC-01",
+    "H2-MECH-01",
+    "H3-ENG-01",
+    "H3-LIC-01",
+    "H3-MESH-01",
+    "H3-VIS-01",
+    "HW-DES-01",
+    "HW-DES-02",
+    "HW-DES-03",
+    "HW-DES-04",
+    "HW-DES-05",
+    "HW-DES-06",
+    "H4-PKG-01",
+    "H4-JLC-01",
+    "F1-FW-01",
+    "F1-NET-01",
+    "HW-PWR-01",
+    "HW-THM-01",
+    "HW-AUD-01",
+    "HW-WAKE-01",
+    "HW-LAT-01",
+    "HW-MECH-01",
+    "HW-SYS-01"
+  ],
+  "original_manual_ids_preserved": [
+    "MAN-AI-03",
+    "MAN-AI-06",
+    "MAN-AI-07",
+    "MAN-AI-09",
+    "MAN-OPS-01",
+    "MAN-OPS-02",
+    "MAN-OPS-05",
+    "MAN-VIS-04"
+  ],
+  "open_items": [
+    "Original thermal tip printability and material/process trials pending.",
+    "Actual board slot/reference/PSRAM/AFE scheduling,AEC/VAD/latency/power/temperature remain pending; no simultaneous tone and AFE capture in current diagnostic mode.",
+    "Factory fixture machine dimensions,runout/preload/strain/cleanliness and all previous manufacturing signoffs pending.",
+    "Main transient tool/extractor overlap with conservative15mm RF allocation requires powered-off manufacturing review; no RF qualification claimed.",
+    "Online gateway, trusted pairing, scoped authorization and real speech services not deployed."
+  ]
+}

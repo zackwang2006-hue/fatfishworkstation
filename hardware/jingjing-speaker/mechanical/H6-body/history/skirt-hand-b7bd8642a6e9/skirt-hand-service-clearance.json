@@ -1,0 +1,811 @@
+{
+  "status": "LOCAL_SKIRT_HAND_SERVICE_PASS",
+  "sources": [
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_skirt_art_integrated_candidate.stl",
+      "sha256": "b005fcae7c18dc2c6a622d8de5df727c4c3dd56770256c65731fbd207ad84c74"
+    },
+    {
+      "path": "mechanical/H6-body/arm-joints/output/H6_Left_arm_two_key_M2.stl",
+      "sha256": "af9fdd17d2faff915f6cf5c114bd3c6e523c7f98fe4dfbf2cbf3b30d37779e6c"
+    },
+    {
+      "path": "mechanical/H6-body/arm-joints/output/H6_Right_arm_two_key_M2.stl",
+      "sha256": "5c60f35c812db05377bd68899c3ceed5bc9eb2b30bb66a1d0de1a3d069dec487"
+    }
+  ],
+  "source_files_stable": true,
+  "part": {
+    "path": "mechanical/H6-body/joints/output/H6_skirt_hand_service_clearance.stl",
+    "sha256": "b7bd8642a6e9dad61fe3d6463a05141f9fbb61372a578281020cecb7dfd85a15",
+    "closed": true,
+    "components": 1,
+    "volume_mm3": 74075.49895658965,
+    "com_mm": [
+      -0.04572617712046743,
+      -3.764442897665965,
+      104.04008281706496
+    ],
+    "bounds_mm": [
+      [
+        -55.66114044189453,
+        -35.61122131347656,
+        67.98629760742188
+      ],
+      [
+        55.662330627441406,
+        45.17198944091797,
+        164.39999389648438
+      ]
+    ]
+  },
+  "operations": [
+    {
+      "side": "Left",
+      "exit_axis": [
+        -1,
+        0,
+        0
+      ],
+      "travel_mm": [
+        0,
+        16
+      ],
+      "axis_aligned_allowance_mm": 0.25,
+      "cutter_simplification_tolerance_mm": 0.01,
+      "source_local_triangles": 24104,
+      "cutter_source_triangles": 11376,
+      "cutter": {
+        "path": "mechanical/H6-body/joints/construction/skirt-hand/H6_Left_hand_lateral_clearance_negative.stl",
+        "sha256": "19758d178f37a4ea6b983226e4b310cc14a390e7b8976c75e18f461976d1f77f",
+        "closed": false,
+        "components": 42,
+        "volume_mm3": 19798.85995289841,
+        "com_mm": [
+          -45.23757806381307,
+          5.92946601155208,
+          136.87086605068984
+        ],
+        "bounds_mm": [
+          [
+            -68.0888671875,
+            -7.741768836975098,
+            107.42518615722656
+          ],
+          [
+            -23.75,
+            18.879297256469727,
+            166.25
+          ]
+        ]
+      },
+      "original_rest_intersection_mm3": 158.72332903772735,
+      "cut_volume_inside_original_skirt_mm3": 316.2118969566282
+    },
+    {
+      "side": "Right",
+      "exit_axis": [
+        1,
+        0,
+        0
+      ],
+      "travel_mm": [
+        0,
+        16
+      ],
+      "axis_aligned_allowance_mm": 0.25,
+      "cutter_simplification_tolerance_mm": 0.01,
+      "source_local_triangles": 30552,
+      "cutter_source_triangles": 14622,
+      "cutter": {
+        "path": "mechanical/H6-body/joints/construction/skirt-hand/H6_Right_hand_lateral_clearance_negative.stl",
+        "sha256": "781c6aa7bef53b49d1ceee5dac4897fbe43ebc61a9417eb29d21fcd7a9af5915",
+        "closed": false,
+        "components": 13,
+        "volume_mm3": 19922.81418940112,
+        "com_mm": [
+          45.71353983418154,
+          5.937363943190867,
+          137.78977653904897
+        ],
+        "bounds_mm": [
+          [
+            23.75,
+            -7.739372730255127,
+            108.31410217285156
+          ],
+          [
+            68.69095611572266,
+            18.84323501586914,
+            166.25
+          ]
+        ]
+      },
+      "original_rest_intersection_mm3": 132.57001796487612,
+      "cut_volume_inside_original_skirt_mm3": 240.5437375109333
+    }
+  ],
+  "fragments": [
+    {
+      "path": "mechanical/H6-body/joints/construction/skirt-hand/H6_skirt_hand_relief_fragment_01.stl",
+      "sha256": "444ebf4f44348af562118e48fb5340001770bbc5b85e6c52c1f1bc6b447120a9",
+      "closed": false,
+      "components": 1,
+      "volume_mm3": -0.0017023133459839561,
+      "com_mm": [
+        -9.488097561193802,
+        -17.124999249009722,
+        162.47015596755568
+      ],
+      "bounds_mm": [
+        [
+          -10.55411148071289,
+          -17.913911819458008,
+          162.0
+        ],
+        [
+          -8.233733177185059,
+          -16.245044708251953,
+          163.02069091796875
+        ]
+      ]
+    },
+    {
+      "path": "mechanical/H6-body/joints/construction/skirt-hand/H6_skirt_hand_relief_fragment_02.stl",
+      "sha256": "ed4ab497dfdff9453e19b8c458aacb56fde97c4ebfff289986284fa695221e1b",
+      "closed": false,
+      "components": 1,
+      "volume_mm3": -4.742304023068004e-06,
+      "com_mm": [
+        18.782244500761593,
+        -20.36998495628601,
+        103.29784396258158
+      ],
+      "bounds_mm": [
+        [
+          18.275903701782227,
+          -20.677377700805664,
+          102.0
+        ],
+        [
+          19.30046272277832,
+          -20.028968811035156,
+          104.5
+        ]
+      ]
+    },
+    {
+      "path": "mechanical/H6-body/joints/construction/skirt-hand/H6_skirt_hand_relief_fragment_03.stl",
+      "sha256": "0037799663effefa096be1436555dcb00df0af86fccd6bfdfb2a1220595d4929",
+      "closed": false,
+      "components": 1,
+      "volume_mm3": -3.6063228931367447e-07,
+      "com_mm": [
+        24.875557899493522,
+        -25.718349456880727,
+        90.74815940916554
+      ],
+      "bounds_mm": [
+        [
+          24.81153678894043,
+          -25.796817779541016,
+          90.4953384399414
+        ],
+        [
+          24.94164276123047,
+          -25.64005470275879,
+          91.0
+        ]
+      ]
+    },
+    {
+      "path": "mechanical/H6-body/joints/construction/skirt-hand/H6_skirt_hand_relief_fragment_04.stl",
+      "sha256": "3d1882a7f744c42256e0f5668428402a2e2d43fe6eab2a77f053af39f90623c8",
+      "closed": false,
+      "components": 1,
+      "volume_mm3": -1.4065223534013663e-07,
+      "com_mm": [
+        -19.79216999064429,
+        33.588829741830814,
+        83.06659928082667
+      ],
+      "bounds_mm": [
+        [
+          -23.133852005004883,
+          30.799999237060547,
+          83.02873229980469
+        ],
+        [
+          -17.770225524902344,
+          38.199501037597656,
+          83.09739685058594
+        ]
+      ]
+    },
+    {
+      "path": "mechanical/H6-body/joints/construction/skirt-hand/H6_skirt_hand_relief_fragment_05.stl",
+      "sha256": "fd65a76c1aa691bbbe5662546510962fadff2b6d8d20f4b600dd4ce59f79bb14",
+      "closed": true,
+      "components": 1,
+      "volume_mm3": 8.100847045019084e-08,
+      "com_mm": [
+        -23.408089212381707,
+        38.57838832193377,
+        83.02061485576058
+      ],
+      "bounds_mm": [
+        [
+          -25.882522583007812,
+          32.1329345703125,
+          83.00218200683594
+        ],
+        [
+          -18.73619842529297,
+          41.992515563964844,
+          83.0438003540039
+        ]
+      ]
+    }
+  ],
+  "source_component_volumes_mm3": [
+    74632.25456995916,
+    -0.0017023133459846684,
+    -4.742304022605989e-06,
+    -3.60632289312518e-07,
+    -1.4065223534367836e-07,
+    8.100847060515948e-08
+  ],
+  "residual_handling": "Five pre-existing input float-mesh boundary remnants, all abs<0.002mm3, remain archived. Final STL is the unchanged watertight main surface from raw output; zero-area disconnected facets are not delivered as physical pieces. No smoothing/remeshing.",
+  "removed_volume_mm3": 556.3593859665731,
+  "added_material_mm3": 0.34065784960553913,
+  "local_service_checks": [
+    {
+      "side": "Left",
+      "exit_axis": [
+        -1,
+        0,
+        0
+      ],
+      "samples": [
+        {
+          "distance_mm": 0.0,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 0.25,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 0.5,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 0.75,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 1.0,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 1.25,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 1.5,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 1.75,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 2.0,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 2.25,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 2.5,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 2.75,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 3.0,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 3.25,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 3.5,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 3.75,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 4.0,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 4.25,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 4.5,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 4.75,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 5.0,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 5.25,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 5.5,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 5.75,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 6.0,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 6.25,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 6.5,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 6.75,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 7.0,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 7.25,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 7.5,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 7.75,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 8.0,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 8.25,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 8.5,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 8.75,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 9.0,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 9.25,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 9.5,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 9.75,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 10.0,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 10.25,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 10.5,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 10.75,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 11.0,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 11.25,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 11.5,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 11.75,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 12.0,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 12.25,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 12.5,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 12.75,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 13.0,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 13.25,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 13.5,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 13.75,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 14.0,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 14.25,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 14.5,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 14.75,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 15.0,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 15.25,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 15.5,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 15.75,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 16.0,
+          "intersection_mm3": 0.0
+        }
+      ],
+      "max_intersection_mm3": 0.0
+    },
+    {
+      "side": "Right",
+      "exit_axis": [
+        1,
+        0,
+        0
+      ],
+      "samples": [
+        {
+          "distance_mm": 0.0,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 0.25,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 0.5,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 0.75,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 1.0,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 1.25,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 1.5,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 1.75,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 2.0,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 2.25,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 2.5,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 2.75,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 3.0,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 3.25,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 3.5,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 3.75,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 4.0,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 4.25,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 4.5,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 4.75,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 5.0,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 5.25,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 5.5,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 5.75,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 6.0,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 6.25,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 6.5,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 6.75,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 7.0,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 7.25,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 7.5,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 7.75,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 8.0,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 8.25,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 8.5,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 8.75,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 9.0,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 9.25,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 9.5,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 9.75,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 10.0,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 10.25,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 10.5,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 10.75,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 11.0,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 11.25,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 11.5,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 11.75,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 12.0,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 12.25,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 12.5,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 12.75,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 13.0,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 13.25,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 13.5,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 13.75,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 14.0,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 14.25,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 14.5,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 14.75,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 15.0,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 15.25,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 15.5,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 15.75,
+          "intersection_mm3": 0.0
+        },
+        {
+          "distance_mm": 16.0,
+          "intersection_mm3": 0.0
+        }
+      ],
+      "max_intersection_mm3": 0.0
+    }
+  ],
+  "limits": [
+    "Intended change is hidden skirt relief; actual arms/shoulder keys/screw interfaces remain byte-identical. Numerical boundary cleanup is separately quantified.",
+    "This is clearance from a simplified cutter plus actual-arm sampled recheck, not exact continuous clearance certification.",
+    "Retained original skirt cavity/leg ports except explicitly archived tiny numerical boundaries; final full static, airways and service sequence require independent review.",
+    "Print tolerance, local wall strength and appearance of relieved skirt need final review and physical qualification."
+  ]
+}

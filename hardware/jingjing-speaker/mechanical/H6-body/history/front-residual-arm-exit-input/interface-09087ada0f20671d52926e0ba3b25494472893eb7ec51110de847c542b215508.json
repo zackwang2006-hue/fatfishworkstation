@@ -1,0 +1,298 @@
+{
+  "status": "INDEPENDENT_LOCAL_GEOMETRY_NOT_WHOLE_BODY_RELEASE",
+  "sources": [
+    {
+      "path": "mechanical/H6-body/joints/output/H6_front_dressed_arm_service.stl",
+      "sha256": "29ef3db9fbc856f0652d2f58fabf227f6c73906f2130d4dda43263504f5d6b03",
+      "volume_mm3": 27074.980507493325,
+      "components": 1,
+      "closed": true,
+      "edges_not_two": 0
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_Left_arm_with_shoulder_fragment.stl",
+      "sha256": "4aa105f6ee1832ffc8655a81f883d84f8a7f8744fe053be8d996868c37e8250b",
+      "volume_mm3": 6738.135909871042,
+      "components": 1,
+      "closed": true,
+      "edges_not_two": 0
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_Left_arm_dressed_print_candidate.stl",
+      "sha256": "d064fde1fded898e9299a3fdfdd30e02e1553ec4dbf097154587667badbac12b",
+      "volume_mm3": 6736.435797532907,
+      "components": 1,
+      "closed": true,
+      "edges_not_two": 0
+    },
+    {
+      "path": "mechanical/H6-body/skin/construction/dressed-roundtrip-boundaries/H6_front_torso_print_candidate_boundary0001.stl",
+      "sha256": "f2df827be17c2d8a6b629ca228a6c87cc420c1f4aedba903597abebdf85bd18a",
+      "volume_mm3": 1.7001123285803412,
+      "components": 1,
+      "closed": true,
+      "edges_not_two": 0
+    },
+    {
+      "path": "mechanical/H6-body/arm-hardware/H6_Left_arm_M2_nut.stl",
+      "sha256": "6e530fb6b7a699d550d5cdba82c1dd555c6caec9bac03b2d6e033e75686b6f89",
+      "volume_mm3": 17.145017510173222,
+      "components": 1,
+      "closed": true,
+      "edges_not_two": 0
+    },
+    {
+      "path": "mechanical/H6-body/arm-hardware/H6_Left_arm_M2x6_screw.stl",
+      "sha256": "e02de6304e6d8abe3bad989ee85d14dccf0d380bd3684f093d795f083c881d71",
+      "volume_mm3": 39.572325031796936,
+      "components": 1,
+      "closed": true,
+      "edges_not_two": 0
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_Right_arm_with_shoulder_fragment.stl",
+      "sha256": "04d13cf678bc214145d9f9a8d601bdca6d66dbf04a63b2ecfbee263f3346f70e",
+      "volume_mm3": 7091.256213082554,
+      "components": 1,
+      "closed": true,
+      "edges_not_two": 0
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_Right_arm_dressed_print_candidate.stl",
+      "sha256": "84cbe1abc64608db13729701a51ff337da105f46ac9cab9b8d21d9cedcd912c8",
+      "volume_mm3": 7089.623018209267,
+      "components": 1,
+      "closed": true,
+      "edges_not_two": 0
+    },
+    {
+      "path": "mechanical/H6-body/skin/construction/dressed-roundtrip-boundaries/H6_front_torso_print_candidate_boundary0002.stl",
+      "sha256": "42918c838975f1973df41e1364bd0c4d92cd2a9237177a5d8d394aace4a6cd59",
+      "volume_mm3": 1.6331946852694443,
+      "components": 1,
+      "closed": true,
+      "edges_not_two": 0
+    },
+    {
+      "path": "mechanical/H6-body/arm-hardware/H6_Right_arm_M2_nut.stl",
+      "sha256": "ff7241252ab2c11e83a2f2d0bedf396c61e54b9ba56e48091113477312155751",
+      "volume_mm3": 17.145017510173222,
+      "components": 1,
+      "closed": true,
+      "edges_not_two": 0
+    },
+    {
+      "path": "mechanical/H6-body/arm-hardware/H6_Right_arm_M2x6_screw.stl",
+      "sha256": "ae388385a40a6b6f822fcd18cf5084d1ff5613420e1a325fdbe76b178387a6b0",
+      "volume_mm3": 39.572325031796936,
+      "components": 1,
+      "closed": true,
+      "edges_not_two": 0
+    }
+  ],
+  "arms": [
+    {
+      "side": "Left",
+      "new": {
+        "path": "mechanical/H6-body/skin/output/parts/H6_Left_arm_with_shoulder_fragment.stl",
+        "sha256": "4aa105f6ee1832ffc8655a81f883d84f8a7f8744fe053be8d996868c37e8250b",
+        "volume_mm3": 6738.135909871042,
+        "components": 1,
+        "closed": true,
+        "edges_not_two": 0
+      },
+      "old": {
+        "path": "mechanical/H6-body/skin/output/parts/H6_Left_arm_dressed_print_candidate.stl",
+        "sha256": "d064fde1fded898e9299a3fdfdd30e02e1553ec4dbf097154587667badbac12b",
+        "volume_mm3": 6736.435797532907,
+        "components": 1,
+        "closed": true,
+        "edges_not_two": 0
+      },
+      "original_missing_mm3": 4.5231178633635686e-07,
+      "added_mm3": 1.7001127904449482,
+      "original_fragment_missing_mm3": 4.0303193504329215e-11,
+      "lower_Z166_symmetric_difference_mm3": 1.1277075584690554e-06,
+      "key_M2_region_symmetric_difference_mm3": 0.0,
+      "installed_front_overlap_mm3": 1.761251136492918e-08,
+      "hardware": [
+        {
+          "name": "H6_Left_arm_M2_nut",
+          "intersection_mm3": 0.0
+        },
+        {
+          "name": "H6_Left_arm_M2x6_screw",
+          "intersection_mm3": 0.0
+        }
+      ],
+      "against_fixed_front_withdrawal": {
+        "axis": [
+          -1,
+          0,
+          0
+        ],
+        "samples": 161,
+        "range_mm": [
+          0,
+          16
+        ],
+        "max_intersection_mm3": 0.29614794160375735,
+        "worst_offset_mm": 0.7000000000000001,
+        "hits_over0p001": [
+          {
+            "offset_mm": 0.1,
+            "intersection_mm3": 0.0013490719227698216
+          },
+          {
+            "offset_mm": 0.2,
+            "intersection_mm3": 0.0743082231521134
+          },
+          {
+            "offset_mm": 0.30000000000000004,
+            "intersection_mm3": 0.19381277299968674
+          },
+          {
+            "offset_mm": 0.4,
+            "intersection_mm3": 0.25154637996333346
+          },
+          {
+            "offset_mm": 0.5,
+            "intersection_mm3": 0.25092932939474094
+          },
+          {
+            "offset_mm": 0.6000000000000001,
+            "intersection_mm3": 0.2853128780980587
+          },
+          {
+            "offset_mm": 0.7000000000000001,
+            "intersection_mm3": 0.29614794160375735
+          },
+          {
+            "offset_mm": 0.8,
+            "intersection_mm3": 0.279926736290973
+          },
+          {
+            "offset_mm": 0.9,
+            "intersection_mm3": 0.24150358317069848
+          },
+          {
+            "offset_mm": 1.0,
+            "intersection_mm3": 0.18526978053596885
+          },
+          {
+            "offset_mm": 1.1,
+            "intersection_mm3": 0.11763616486122395
+          },
+          {
+            "offset_mm": 1.2000000000000002,
+            "intersection_mm3": 0.041339871474334995
+          }
+        ]
+      }
+    },
+    {
+      "side": "Right",
+      "new": {
+        "path": "mechanical/H6-body/skin/output/parts/H6_Right_arm_with_shoulder_fragment.stl",
+        "sha256": "04d13cf678bc214145d9f9a8d601bdca6d66dbf04a63b2ecfbee263f3346f70e",
+        "volume_mm3": 7091.256213082554,
+        "components": 1,
+        "closed": true,
+        "edges_not_two": 0
+      },
+      "old": {
+        "path": "mechanical/H6-body/skin/output/parts/H6_Right_arm_dressed_print_candidate.stl",
+        "sha256": "84cbe1abc64608db13729701a51ff337da105f46ac9cab9b8d21d9cedcd912c8",
+        "volume_mm3": 7089.623018209267,
+        "components": 1,
+        "closed": true,
+        "edges_not_two": 0
+      },
+      "original_missing_mm3": 1.2587591937701974e-07,
+      "added_mm3": 1.6331947474102495,
+      "original_fragment_missing_mm3": 3.248069021541421e-11,
+      "lower_Z166_symmetric_difference_mm3": 2.4861928027940694e-13,
+      "key_M2_region_symmetric_difference_mm3": 0.0,
+      "installed_front_overlap_mm3": 8.257933406190929e-08,
+      "hardware": [
+        {
+          "name": "H6_Right_arm_M2_nut",
+          "intersection_mm3": 0.0
+        },
+        {
+          "name": "H6_Right_arm_M2x6_screw",
+          "intersection_mm3": 0.0
+        }
+      ],
+      "against_fixed_front_withdrawal": {
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "samples": 161,
+        "range_mm": [
+          0,
+          16
+        ],
+        "max_intersection_mm3": 0.30819145574724155,
+        "worst_offset_mm": 0.6000000000000001,
+        "hits_over0p001": [
+          {
+            "offset_mm": 0.2,
+            "intersection_mm3": 0.07823704162380407
+          },
+          {
+            "offset_mm": 0.30000000000000004,
+            "intersection_mm3": 0.22006730327350424
+          },
+          {
+            "offset_mm": 0.4,
+            "intersection_mm3": 0.2894203965583158
+          },
+          {
+            "offset_mm": 0.5,
+            "intersection_mm3": 0.29027870846683784
+          },
+          {
+            "offset_mm": 0.6000000000000001,
+            "intersection_mm3": 0.30819145574724155
+          },
+          {
+            "offset_mm": 0.7000000000000001,
+            "intersection_mm3": 0.30598112664757715
+          },
+          {
+            "offset_mm": 0.8,
+            "intersection_mm3": 0.29340708377741753
+          },
+          {
+            "offset_mm": 0.9,
+            "intersection_mm3": 0.2621290515713831
+          },
+          {
+            "offset_mm": 1.0,
+            "intersection_mm3": 0.21035920121074433
+          },
+          {
+            "offset_mm": 1.1,
+            "intersection_mm3": 0.14178262881045905
+          },
+          {
+            "offset_mm": 1.2000000000000002,
+            "intersection_mm3": 0.05200356217975029
+          }
+        ]
+      }
+    }
+  ],
+  "service_preconditions": [
+    "Head modules/core and central rear service shell removed before internal arm M2 tool access. This report checks lateral arms against the fixed front only.",
+    "Full skirt, fixed microphone bundle and tool trajectories are audited separately. Strict unchanged lower arm and key/M2 geometry can bind historical local proofs, not replace final assembly audit."
+  ],
+  "limits": [
+    "Nominal STL geometry and sampled motion only, no printer clearance tolerance, actual screw torque or fracture qualification.",
+    "Small residual intersections are reported numerically, never called exact zero."
+  ],
+  "script_sha256": "c7cc806425bf9c16b8214e215ebde760b085a7f2ee720dcf63ca5d08aef16878"
+}

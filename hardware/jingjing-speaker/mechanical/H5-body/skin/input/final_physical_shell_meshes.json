@@ -1,0 +1,102 @@
+[
+  {
+    "name": "H5_skirt_shell_clearance",
+    "key": "mesh_0",
+    "sha256": "6461c15792fb83f52ff335535feb814faa148888f9a9695abe61d296e934a1a8",
+    "volume_mm3": 66804.05993043487,
+    "bounds_mm": [
+      [
+        -55.07857131958008,
+        -34.234947204589844,
+        76.0
+      ],
+      [
+        55.013511657714844,
+        44.66679000854492,
+        164.0
+      ]
+    ],
+    "role": "physical_print_part_candidate",
+    "source_coverage": "Skirt structural foundation Z76..164"
+  },
+  {
+    "name": "H5_torso_front_integrated_clearance",
+    "key": "mesh_1",
+    "sha256": "a6b77d35bbeeb24096feef31c95ad68f5a2634cffc96d73d40a789b6a45504b5",
+    "volume_mm3": 16887.096256999295,
+    "bounds_mm": [
+      [
+        -27.26161003112793,
+        -27.68178367614746,
+        164.0
+      ],
+      [
+        28.356164932250977,
+        12.544926643371582,
+        220.0
+      ]
+    ],
+    "role": "physical_print_part_candidate",
+    "source_coverage": "central torso structural foundation Z164..220; separate decorative arms and legs excluded"
+  },
+  {
+    "name": "H5_torso_rear_clearance",
+    "key": "mesh_2",
+    "sha256": "b5a4d65c9d24c058a039990fff67c2d92c563baec9606cee66f412027ea874ca",
+    "volume_mm3": 9374.63499603582,
+    "bounds_mm": [
+      [
+        -28.419445037841797,
+        5.25,
+        164.0
+      ],
+      [
+        29.49684715270996,
+        23.358327865600586,
+        220.0
+      ]
+    ],
+    "role": "physical_print_part_candidate",
+    "source_coverage": "central torso structural foundation Z164..220; separate decorative arms and legs excluded"
+  },
+  {
+    "name": "H5_curved_perforated_cover_with_duct",
+    "key": "mesh_3",
+    "sha256": "a66d395e048edecb38a334dca43ed6092546a6a70c1691591d59114d5ec6cea3",
+    "volume_mm3": 9735.007133158655,
+    "bounds_mm": [
+      [
+        -33.1,
+        -0.7552915215492249,
+        87.5
+      ],
+      [
+        33.1,
+        48.369500333136926,
+        162.0
+      ]
+    ],
+    "role": "physical_print_part_candidate",
+    "source_coverage": "rear removable service closure"
+  },
+  {
+    "name": "H5_removable_curved_bezel",
+    "key": "mesh_4",
+    "sha256": "704a14aaa1559ac82d9e9ce735d6e5a89693c5bed14355e39704b71414795fa3",
+    "volume_mm3": 2206.3683415085266,
+    "bounds_mm": [
+      [
+        -33.0,
+        -3.5552914142608643,
+        87.5
+      ],
+      [
+        33.0,
+        45.94544428417233,
+        162.0
+      ]
+    ],
+    "role": "physical_print_part_candidate",
+    "source_coverage": "rear removable service closure"
+  }
+]

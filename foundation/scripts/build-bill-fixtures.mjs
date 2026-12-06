@@ -1,0 +1,19 @@
+import { writeFileSync } from 'node:fs';
+import { billAccountPayload, billEntryPayload } from '../contracts/bill.mjs';
+
+// Synthetic, reviewable ledger evidence. These are not validated bank exports.
+const record=(id,payload)=>({id,version:1,deleted:false,updated_at:1,...payload});
+const account=record('cash',billAccountPayload('现金'));
+const other=record('bank',billAccountPayload('银行卡',{institution:'boc',kind:'bank'}));
+const usd=record('usd',billAccountPayload('美元',{institution:'other',kind:'bank',currency:'USD'}));
+const golden=[];
+for(let i=1;i<=20;i++)golden.push(record(`expense-${i}`,billEntryPayload(`消费 ${i}`,{date:'2026-11-30',amount_minor:i*100,account_id:'cash',category:'生活'})));
+for(let i=1;i<=20;i++)golden.push(record(`income-${i}`,billEntryPayload(`收入 ${i}`,{kind:'income',date:'2026-12-01',amount_minor:i*1000,account_id:'cash',category:'收入'})));
+for(let i=1;i<=20;i++)golden.push(record(`fee-${i}`,billEntryPayload(`手续费 ${i}`,{kind:'fee',date:'2026-12-01',amount_minor:i,account_id:'cash',category:'手续费'})));
+for(let i=1;i<=20;i++)golden.push(record(`transfer-${i}`,billEntryPayload(`本人互转 ${i}`,{kind:'transfer',date:'2026-12-02',amount_minor:i*10000,account_id:'cash',counter_account_id:'bank'})));
+for(let i=1;i<=20;i++)golden.push(record(`refund-${i}`,billEntryPayload(`跨月部分退款 ${i}`,{kind:'refund',date:'2026-12-02',amount_minor:i*50,account_id:'cash',related_entry_id:`expense-${i}`,category:'生活'})));
+const valid=[account,other,usd,...['expense','income','fee','transfer','refund'].map(kind=>golden.find(r=>r.content.kind===kind)),record('jpy',billAccountPayload('日元',{currency:'JPY'}))];
+const invalid=[];
+const wrong=(name,mutate,base=golden[0])=>{const r=structuredClone(base);mutate(r);invalid.push({name,record:r});};
+wrong('fractional amount',r=>r.content.amount_minor=1.1);wrong('zero amount',r=>r.content.amount_minor=0);wrong('negative amount',r=>r.content.amount_minor=-1);wrong('unsafe amount',r=>r.content.amount_minor=9e15+1);wrong('amount limit',r=>r.content.amount_minor=9000000000001);wrong('invalid day',r=>r.content.date='2026-02-30');wrong('year zero',r=>r.content.date='0000-01-01');wrong('unknown currency',r=>r.content.currency='XYZ');wrong('missing field',r=>delete r.content.category);wrong('unexpected field',r=>r.content.balance=1);wrong('unknown kind',r=>r.content.kind='credit');wrong('invalid account id',r=>r.content.account_id='a/b');wrong('expense counter account',r=>r.content.counter_account_id='bank');wrong('expense related entry',r=>r.content.related_entry_id='expense-2');wrong('refund without original',r=>r.content.kind='refund');wrong('transfer without counter',r=>r.content.kind='transfer');wrong('self transfer',r=>{r.content.kind='transfer';r.content.counter_account_id='cash';});wrong('duplicate source',r=>r.content.sources=[{import_id:'import',row_id:'row'},{import_id:'import',row_id:'row'}]);wrong('invalid source',r=>r.content.sources=[{import_id:'import',row_id:'row',extra:1}]);wrong('long category',r=>r.content.category='x'.repeat(101));wrong('account owned type',r=>r.content.owned='true',account);wrong('account missing currency',r=>delete r.content.currency,account);
+writeFileSync(new URL('../contracts/bill-fixtures.json',import.meta.url),JSON.stringify({protocol_version:4,content_version:1,synthetic:true,template_verified:false,valid,invalid,golden:{accounts:[account,other],records:golden,expected:{all:{income_minor:210000,expense_minor:21000,fee_minor:210,refund_minor:10500,net_expense_minor:10710,transfer_minor:2100000,entry_count:100},november:{income_minor:0,expense_minor:21000,fee_minor:0,refund_minor:0,net_expense_minor:21000,transfer_minor:0,entry_count:20},december:{income_minor:210000,expense_minor:0,fee_minor:210,refund_minor:10500,net_expense_minor:-10290,transfer_minor:2100000,entry_count:80}}}},null,2)+'\n');

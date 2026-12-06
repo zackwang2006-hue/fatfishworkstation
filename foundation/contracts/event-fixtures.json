@@ -1,0 +1,1498 @@
+{
+  "schema": 1,
+  "timezone": "Asia/Shanghai",
+  "calendar": "fixed UTC+08:00",
+  "notes": "Timeline intersections and reminder fire times use half-open [from,to). All-day main reminders anchor at 09:00; checkpoint times remain exact. Completed checkpoint flags apply to the series.",
+  "cases": [
+    {
+      "name": "timed_activity_and_deadlines",
+      "records": [
+        {
+          "id": "activity",
+          "version": 3,
+          "title": "activity",
+          "deleted": false,
+          "updated_at": 1796054400000,
+          "event": {
+            "start_at": 1796868000000,
+            "end_at": 1796871600000,
+            "timezone": "Asia/Shanghai",
+            "all_day": false,
+            "description": "公开测试活动",
+            "location": "测试地点",
+            "source_url": "https://example.com/event",
+            "completed": false,
+            "reminder_minutes": [
+              1440,
+              60
+            ],
+            "checkpoints": [
+              {
+                "id": "register",
+                "title": "register",
+                "at": 1796637600000,
+                "kind": "registration_deadline",
+                "completed": false,
+                "reminder_minutes": [
+                  4320,
+                  1440
+                ]
+              },
+              {
+                "id": "prepare",
+                "title": "prepare",
+                "at": 1796781600000,
+                "kind": "milestone",
+                "completed": false,
+                "reminder_minutes": [
+                  60
+                ]
+              },
+              {
+                "id": "submit",
+                "title": "submit",
+                "at": 1797091140000,
+                "kind": "deadline",
+                "completed": false,
+                "reminder_minutes": [
+                  4320,
+                  1440
+                ]
+              }
+            ],
+            "recurrence": null,
+            "exceptions": []
+          }
+        }
+      ],
+      "query": {
+        "from": 1796054400000,
+        "to": 1797696000000,
+        "epoch": "fixture-epoch"
+      },
+      "expected": {
+        "timeline": [
+          {
+            "id": "[\"activity\",null,\"register\"]",
+            "entity_id": "activity",
+            "version": 3,
+            "title": "register",
+            "event_title": "activity",
+            "kind": "registration_deadline",
+            "at": 1796637600000,
+            "start_at": 1796637600000,
+            "end_at": null,
+            "occurrence_at": null,
+            "checkpoint_id": "register",
+            "timezone": "Asia/Shanghai",
+            "all_day": false,
+            "description": "公开测试活动",
+            "location": "测试地点",
+            "source_url": "https://example.com/event",
+            "completed": false,
+            "reminder_minutes": [
+              4320,
+              1440
+            ]
+          },
+          {
+            "id": "[\"activity\",null,\"prepare\"]",
+            "entity_id": "activity",
+            "version": 3,
+            "title": "prepare",
+            "event_title": "activity",
+            "kind": "milestone",
+            "at": 1796781600000,
+            "start_at": 1796781600000,
+            "end_at": null,
+            "occurrence_at": null,
+            "checkpoint_id": "prepare",
+            "timezone": "Asia/Shanghai",
+            "all_day": false,
+            "description": "公开测试活动",
+            "location": "测试地点",
+            "source_url": "https://example.com/event",
+            "completed": false,
+            "reminder_minutes": [
+              60
+            ]
+          },
+          {
+            "id": "[\"activity\",null,null]",
+            "entity_id": "activity",
+            "version": 3,
+            "title": "activity",
+            "event_title": "activity",
+            "kind": "event",
+            "at": 1796868000000,
+            "start_at": 1796868000000,
+            "end_at": 1796871600000,
+            "occurrence_at": null,
+            "checkpoint_id": null,
+            "timezone": "Asia/Shanghai",
+            "all_day": false,
+            "description": "公开测试活动",
+            "location": "测试地点",
+            "source_url": "https://example.com/event",
+            "completed": false,
+            "reminder_minutes": [
+              1440,
+              60
+            ]
+          },
+          {
+            "id": "[\"activity\",null,\"submit\"]",
+            "entity_id": "activity",
+            "version": 3,
+            "title": "submit",
+            "event_title": "activity",
+            "kind": "deadline",
+            "at": 1797091140000,
+            "start_at": 1797091140000,
+            "end_at": null,
+            "occurrence_at": null,
+            "checkpoint_id": "submit",
+            "timezone": "Asia/Shanghai",
+            "all_day": false,
+            "description": "公开测试活动",
+            "location": "测试地点",
+            "source_url": "https://example.com/event",
+            "completed": false,
+            "reminder_minutes": [
+              4320,
+              1440
+            ]
+          }
+        ],
+        "reminders": [
+          {
+            "id": "[\"fixture-epoch\",\"activity\",null,\"register\",4320,1796637600000]",
+            "epoch": "fixture-epoch",
+            "entity_id": "activity",
+            "version": 3,
+            "title": "register",
+            "event_title": "activity",
+            "kind": "registration_deadline",
+            "occurrence_at": null,
+            "checkpoint_id": "register",
+            "timezone": "Asia/Shanghai",
+            "all_day": false,
+            "target_at": 1796637600000,
+            "fire_at": 1796378400000,
+            "minutes": 4320
+          },
+          {
+            "id": "[\"fixture-epoch\",\"activity\",null,\"register\",1440,1796637600000]",
+            "epoch": "fixture-epoch",
+            "entity_id": "activity",
+            "version": 3,
+            "title": "register",
+            "event_title": "activity",
+            "kind": "registration_deadline",
+            "occurrence_at": null,
+            "checkpoint_id": "register",
+            "timezone": "Asia/Shanghai",
+            "all_day": false,
+            "target_at": 1796637600000,
+            "fire_at": 1796551200000,
+            "minutes": 1440
+          },
+          {
+            "id": "[\"fixture-epoch\",\"activity\",null,\"prepare\",60,1796781600000]",
+            "epoch": "fixture-epoch",
+            "entity_id": "activity",
+            "version": 3,
+            "title": "prepare",
+            "event_title": "activity",
+            "kind": "milestone",
+            "occurrence_at": null,
+            "checkpoint_id": "prepare",
+            "timezone": "Asia/Shanghai",
+            "all_day": false,
+            "target_at": 1796781600000,
+            "fire_at": 1796778000000,
+            "minutes": 60
+          },
+          {
+            "id": "[\"fixture-epoch\",\"activity\",null,null,1440,1796868000000]",
+            "epoch": "fixture-epoch",
+            "entity_id": "activity",
+            "version": 3,
+            "title": "activity",
+            "event_title": "activity",
+            "kind": "event",
+            "occurrence_at": null,
+            "checkpoint_id": null,
+            "timezone": "Asia/Shanghai",
+            "all_day": false,
+            "target_at": 1796868000000,
+            "fire_at": 1796781600000,
+            "minutes": 1440
+          },
+          {
+            "id": "[\"fixture-epoch\",\"activity\",null,\"submit\",4320,1797091140000]",
+            "epoch": "fixture-epoch",
+            "entity_id": "activity",
+            "version": 3,
+            "title": "submit",
+            "event_title": "activity",
+            "kind": "deadline",
+            "occurrence_at": null,
+            "checkpoint_id": "submit",
+            "timezone": "Asia/Shanghai",
+            "all_day": false,
+            "target_at": 1797091140000,
+            "fire_at": 1796831940000,
+            "minutes": 4320
+          },
+          {
+            "id": "[\"fixture-epoch\",\"activity\",null,null,60,1796868000000]",
+            "epoch": "fixture-epoch",
+            "entity_id": "activity",
+            "version": 3,
+            "title": "activity",
+            "event_title": "activity",
+            "kind": "event",
+            "occurrence_at": null,
+            "checkpoint_id": null,
+            "timezone": "Asia/Shanghai",
+            "all_day": false,
+            "target_at": 1796868000000,
+            "fire_at": 1796864400000,
+            "minutes": 60
+          },
+          {
+            "id": "[\"fixture-epoch\",\"activity\",null,\"submit\",1440,1797091140000]",
+            "epoch": "fixture-epoch",
+            "entity_id": "activity",
+            "version": 3,
+            "title": "submit",
+            "event_title": "activity",
+            "kind": "deadline",
+            "occurrence_at": null,
+            "checkpoint_id": "submit",
+            "timezone": "Asia/Shanghai",
+            "all_day": false,
+            "target_at": 1797091140000,
+            "fire_at": 1797004740000,
+            "minutes": 1440
+          }
+        ]
+      }
+    },
+    {
+      "name": "all_day_0900_anchor_checkpoint_exact",
+      "records": [
+        {
+          "id": "all-day",
+          "version": 3,
+          "title": "all-day",
+          "deleted": false,
+          "updated_at": 1796054400000,
+          "event": {
+            "start_at": 1797264000000,
+            "end_at": 1797350400000,
+            "timezone": "Asia/Shanghai",
+            "all_day": true,
+            "description": "公开测试活动",
+            "location": "测试地点",
+            "source_url": "https://example.com/event",
+            "completed": false,
+            "reminder_minutes": [
+              1440,
+              60
+            ],
+            "checkpoints": [
+              {
+                "id": "exact-deadline",
+                "title": "exact-deadline",
+                "at": 1797240600000,
+                "kind": "deadline",
+                "completed": false,
+                "reminder_minutes": [
+                  4320,
+                  1440
+                ]
+              }
+            ],
+            "recurrence": null,
+            "exceptions": []
+          }
+        }
+      ],
+      "query": {
+        "from": 1796832000000,
+        "to": 1797436800000,
+        "epoch": "fixture-epoch"
+      },
+      "expected": {
+        "timeline": [
+          {
+            "id": "[\"all-day\",null,\"exact-deadline\"]",
+            "entity_id": "all-day",
+            "version": 3,
+            "title": "exact-deadline",
+            "event_title": "all-day",
+            "kind": "deadline",
+            "at": 1797240600000,
+            "start_at": 1797240600000,
+            "end_at": null,
+            "occurrence_at": null,
+            "checkpoint_id": "exact-deadline",
+            "timezone": "Asia/Shanghai",
+            "all_day": false,
+            "description": "公开测试活动",
+            "location": "测试地点",
+            "source_url": "https://example.com/event",
+            "completed": false,
+            "reminder_minutes": [
+              4320,
+              1440
+            ]
+          },
+          {
+            "id": "[\"all-day\",null,null]",
+            "entity_id": "all-day",
+            "version": 3,
+            "title": "all-day",
+            "event_title": "all-day",
+            "kind": "event",
+            "at": 1797264000000,
+            "start_at": 1797264000000,
+            "end_at": 1797350400000,
+            "occurrence_at": null,
+            "checkpoint_id": null,
+            "timezone": "Asia/Shanghai",
+            "all_day": true,
+            "description": "公开测试活动",
+            "location": "测试地点",
+            "source_url": "https://example.com/event",
+            "completed": false,
+            "reminder_minutes": [
+              1440,
+              60
+            ]
+          }
+        ],
+        "reminders": [
+          {
+            "id": "[\"fixture-epoch\",\"all-day\",null,\"exact-deadline\",4320,1797240600000]",
+            "epoch": "fixture-epoch",
+            "entity_id": "all-day",
+            "version": 3,
+            "title": "exact-deadline",
+            "event_title": "all-day",
+            "kind": "deadline",
+            "occurrence_at": null,
+            "checkpoint_id": "exact-deadline",
+            "timezone": "Asia/Shanghai",
+            "all_day": false,
+            "target_at": 1797240600000,
+            "fire_at": 1796981400000,
+            "minutes": 4320
+          },
+          {
+            "id": "[\"fixture-epoch\",\"all-day\",null,\"exact-deadline\",1440,1797240600000]",
+            "epoch": "fixture-epoch",
+            "entity_id": "all-day",
+            "version": 3,
+            "title": "exact-deadline",
+            "event_title": "all-day",
+            "kind": "deadline",
+            "occurrence_at": null,
+            "checkpoint_id": "exact-deadline",
+            "timezone": "Asia/Shanghai",
+            "all_day": false,
+            "target_at": 1797240600000,
+            "fire_at": 1797154200000,
+            "minutes": 1440
+          },
+          {
+            "id": "[\"fixture-epoch\",\"all-day\",null,null,1440,1797296400000]",
+            "epoch": "fixture-epoch",
+            "entity_id": "all-day",
+            "version": 3,
+            "title": "all-day",
+            "event_title": "all-day",
+            "kind": "event",
+            "occurrence_at": null,
+            "checkpoint_id": null,
+            "timezone": "Asia/Shanghai",
+            "all_day": true,
+            "target_at": 1797296400000,
+            "fire_at": 1797210000000,
+            "minutes": 1440
+          },
+          {
+            "id": "[\"fixture-epoch\",\"all-day\",null,null,60,1797296400000]",
+            "epoch": "fixture-epoch",
+            "entity_id": "all-day",
+            "version": 3,
+            "title": "all-day",
+            "event_title": "all-day",
+            "kind": "event",
+            "occurrence_at": null,
+            "checkpoint_id": null,
+            "timezone": "Asia/Shanghai",
+            "all_day": true,
+            "target_at": 1797296400000,
+            "fire_at": 1797292800000,
+            "minutes": 60
+          }
+        ]
+      }
+    },
+    {
+      "name": "daily_cancel_complete_reschedule_until_inclusive",
+      "records": [
+        {
+          "id": "daily",
+          "version": 3,
+          "title": "daily",
+          "deleted": false,
+          "updated_at": 1796054400000,
+          "event": {
+            "start_at": 1796868000000,
+            "end_at": 1796871600000,
+            "timezone": "Asia/Shanghai",
+            "all_day": false,
+            "description": "公开测试活动",
+            "location": "测试地点",
+            "source_url": "https://example.com/event",
+            "completed": false,
+            "reminder_minutes": [
+              1440,
+              60
+            ],
+            "checkpoints": [
+              {
+                "id": "relative-register",
+                "title": "relative-register",
+                "at": 1796810400000,
+                "kind": "registration_deadline",
+                "completed": false,
+                "reminder_minutes": [
+                  60
+                ]
+              }
+            ],
+            "recurrence": {
+              "frequency": "daily",
+              "interval": 1,
+              "until": 1797213600000
+            },
+            "exceptions": [
+              {
+                "occurrence_at": 1796954400000,
+                "cancelled": true,
+                "completed": false,
+                "start_at": null,
+                "end_at": null
+              },
+              {
+                "occurrence_at": 1797040800000,
+                "cancelled": false,
+                "completed": true,
+                "start_at": null,
+                "end_at": null
+              },
+              {
+                "occurrence_at": 1797127200000,
+                "cancelled": false,
+                "completed": false,
+                "start_at": 1797404400000,
+                "end_at": null
+              }
+            ]
+          }
+        }
+      ],
+      "query": {
+        "from": 1796659200000,
+        "to": 1797523200000,
+        "epoch": "fixture-epoch"
+      },
+      "expected": {
+        "timeline": [
+          {
+            "id": "[\"daily\",1796868000000,\"relative-register\"]",
+            "entity_id": "daily",
+            "version": 3,
+            "title": "relative-register",
+            "event_title": "daily",
+            "kind": "registration_deadline",
+            "at": 1796810400000,
+            "start_at": 1796810400000,
+            "end_at": null,
+            "occurrence_at": 1796868000000,
+            "checkpoint_id": "relative-register",
+            "timezone": "Asia/Shanghai",
+            "all_day": false,
+            "description": "公开测试活动",
+            "location": "测试地点",
+            "source_url": "https://example.com/event",
+            "completed": false,
+            "reminder_minutes": [
+              60
+            ]
+          },
+          {
+            "id": "[\"daily\",1796868000000,null]",
+            "entity_id": "daily",
+            "version": 3,
+            "title": "daily",
+            "event_title": "daily",
+            "kind": "event",
+            "at": 1796868000000,
+            "start_at": 1796868000000,
+            "end_at": 1796871600000,
+            "occurrence_at": 1796868000000,
+            "checkpoint_id": null,
+            "timezone": "Asia/Shanghai",
+            "all_day": false,
+            "description": "公开测试活动",
+            "location": "测试地点",
+            "source_url": "https://example.com/event",
+            "completed": false,
+            "reminder_minutes": [
+              1440,
+              60
+            ]
+          },
+          {
+            "id": "[\"daily\",1797040800000,\"relative-register\"]",
+            "entity_id": "daily",
+            "version": 3,
+            "title": "relative-register",
+            "event_title": "daily",
+            "kind": "registration_deadline",
+            "at": 1796983200000,
+            "start_at": 1796983200000,
+            "end_at": null,
+            "occurrence_at": 1797040800000,
+            "checkpoint_id": "relative-register",
+            "timezone": "Asia/Shanghai",
+            "all_day": false,
+            "description": "公开测试活动",
+            "location": "测试地点",
+            "source_url": "https://example.com/event",
+            "completed": true,
+            "reminder_minutes": [
+              60
+            ]
+          },
+          {
+            "id": "[\"daily\",1797040800000,null]",
+            "entity_id": "daily",
+            "version": 3,
+            "title": "daily",
+            "event_title": "daily",
+            "kind": "event",
+            "at": 1797040800000,
+            "start_at": 1797040800000,
+            "end_at": 1797044400000,
+            "occurrence_at": 1797040800000,
+            "checkpoint_id": null,
+            "timezone": "Asia/Shanghai",
+            "all_day": false,
+            "description": "公开测试活动",
+            "location": "测试地点",
+            "source_url": "https://example.com/event",
+            "completed": true,
+            "reminder_minutes": [
+              1440,
+              60
+            ]
+          },
+          {
+            "id": "[\"daily\",1797213600000,\"relative-register\"]",
+            "entity_id": "daily",
+            "version": 3,
+            "title": "relative-register",
+            "event_title": "daily",
+            "kind": "registration_deadline",
+            "at": 1797156000000,
+            "start_at": 1797156000000,
+            "end_at": null,
+            "occurrence_at": 1797213600000,
+            "checkpoint_id": "relative-register",
+            "timezone": "Asia/Shanghai",
+            "all_day": false,
+            "description": "公开测试活动",
+            "location": "测试地点",
+            "source_url": "https://example.com/event",
+            "completed": false,
+            "reminder_minutes": [
+              60
+            ]
+          },
+          {
+            "id": "[\"daily\",1797213600000,null]",
+            "entity_id": "daily",
+            "version": 3,
+            "title": "daily",
+            "event_title": "daily",
+            "kind": "event",
+            "at": 1797213600000,
+            "start_at": 1797213600000,
+            "end_at": 1797217200000,
+            "occurrence_at": 1797213600000,
+            "checkpoint_id": null,
+            "timezone": "Asia/Shanghai",
+            "all_day": false,
+            "description": "公开测试活动",
+            "location": "测试地点",
+            "source_url": "https://example.com/event",
+            "completed": false,
+            "reminder_minutes": [
+              1440,
+              60
+            ]
+          },
+          {
+            "id": "[\"daily\",1797127200000,\"relative-register\"]",
+            "entity_id": "daily",
+            "version": 3,
+            "title": "relative-register",
+            "event_title": "daily",
+            "kind": "registration_deadline",
+            "at": 1797346800000,
+            "start_at": 1797346800000,
+            "end_at": null,
+            "occurrence_at": 1797127200000,
+            "checkpoint_id": "relative-register",
+            "timezone": "Asia/Shanghai",
+            "all_day": false,
+            "description": "公开测试活动",
+            "location": "测试地点",
+            "source_url": "https://example.com/event",
+            "completed": false,
+            "reminder_minutes": [
+              60
+            ]
+          },
+          {
+            "id": "[\"daily\",1797127200000,null]",
+            "entity_id": "daily",
+            "version": 3,
+            "title": "daily",
+            "event_title": "daily",
+            "kind": "event",
+            "at": 1797404400000,
+            "start_at": 1797404400000,
+            "end_at": 1797408000000,
+            "occurrence_at": 1797127200000,
+            "checkpoint_id": null,
+            "timezone": "Asia/Shanghai",
+            "all_day": false,
+            "description": "公开测试活动",
+            "location": "测试地点",
+            "source_url": "https://example.com/event",
+            "completed": false,
+            "reminder_minutes": [
+              1440,
+              60
+            ]
+          }
+        ],
+        "reminders": [
+          {
+            "id": "[\"fixture-epoch\",\"daily\",1796868000000,null,1440,1796868000000]",
+            "epoch": "fixture-epoch",
+            "entity_id": "daily",
+            "version": 3,
+            "title": "daily",
+            "event_title": "daily",
+            "kind": "event",
+            "occurrence_at": 1796868000000,
+            "checkpoint_id": null,
+            "timezone": "Asia/Shanghai",
+            "all_day": false,
+            "target_at": 1796868000000,
+            "fire_at": 1796781600000,
+            "minutes": 1440
+          },
+          {
+            "id": "[\"fixture-epoch\",\"daily\",1796868000000,\"relative-register\",60,1796810400000]",
+            "epoch": "fixture-epoch",
+            "entity_id": "daily",
+            "version": 3,
+            "title": "relative-register",
+            "event_title": "daily",
+            "kind": "registration_deadline",
+            "occurrence_at": 1796868000000,
+            "checkpoint_id": "relative-register",
+            "timezone": "Asia/Shanghai",
+            "all_day": false,
+            "target_at": 1796810400000,
+            "fire_at": 1796806800000,
+            "minutes": 60
+          },
+          {
+            "id": "[\"fixture-epoch\",\"daily\",1796868000000,null,60,1796868000000]",
+            "epoch": "fixture-epoch",
+            "entity_id": "daily",
+            "version": 3,
+            "title": "daily",
+            "event_title": "daily",
+            "kind": "event",
+            "occurrence_at": 1796868000000,
+            "checkpoint_id": null,
+            "timezone": "Asia/Shanghai",
+            "all_day": false,
+            "target_at": 1796868000000,
+            "fire_at": 1796864400000,
+            "minutes": 60
+          },
+          {
+            "id": "[\"fixture-epoch\",\"daily\",1797213600000,null,1440,1797213600000]",
+            "epoch": "fixture-epoch",
+            "entity_id": "daily",
+            "version": 3,
+            "title": "daily",
+            "event_title": "daily",
+            "kind": "event",
+            "occurrence_at": 1797213600000,
+            "checkpoint_id": null,
+            "timezone": "Asia/Shanghai",
+            "all_day": false,
+            "target_at": 1797213600000,
+            "fire_at": 1797127200000,
+            "minutes": 1440
+          },
+          {
+            "id": "[\"fixture-epoch\",\"daily\",1797213600000,\"relative-register\",60,1797156000000]",
+            "epoch": "fixture-epoch",
+            "entity_id": "daily",
+            "version": 3,
+            "title": "relative-register",
+            "event_title": "daily",
+            "kind": "registration_deadline",
+            "occurrence_at": 1797213600000,
+            "checkpoint_id": "relative-register",
+            "timezone": "Asia/Shanghai",
+            "all_day": false,
+            "target_at": 1797156000000,
+            "fire_at": 1797152400000,
+            "minutes": 60
+          },
+          {
+            "id": "[\"fixture-epoch\",\"daily\",1797213600000,null,60,1797213600000]",
+            "epoch": "fixture-epoch",
+            "entity_id": "daily",
+            "version": 3,
+            "title": "daily",
+            "event_title": "daily",
+            "kind": "event",
+            "occurrence_at": 1797213600000,
+            "checkpoint_id": null,
+            "timezone": "Asia/Shanghai",
+            "all_day": false,
+            "target_at": 1797213600000,
+            "fire_at": 1797210000000,
+            "minutes": 60
+          },
+          {
+            "id": "[\"fixture-epoch\",\"daily\",1797127200000,null,1440,1797404400000]",
+            "epoch": "fixture-epoch",
+            "entity_id": "daily",
+            "version": 3,
+            "title": "daily",
+            "event_title": "daily",
+            "kind": "event",
+            "occurrence_at": 1797127200000,
+            "checkpoint_id": null,
+            "timezone": "Asia/Shanghai",
+            "all_day": false,
+            "target_at": 1797404400000,
+            "fire_at": 1797318000000,
+            "minutes": 1440
+          },
+          {
+            "id": "[\"fixture-epoch\",\"daily\",1797127200000,\"relative-register\",60,1797346800000]",
+            "epoch": "fixture-epoch",
+            "entity_id": "daily",
+            "version": 3,
+            "title": "relative-register",
+            "event_title": "daily",
+            "kind": "registration_deadline",
+            "occurrence_at": 1797127200000,
+            "checkpoint_id": "relative-register",
+            "timezone": "Asia/Shanghai",
+            "all_day": false,
+            "target_at": 1797346800000,
+            "fire_at": 1797343200000,
+            "minutes": 60
+          },
+          {
+            "id": "[\"fixture-epoch\",\"daily\",1797127200000,null,60,1797404400000]",
+            "epoch": "fixture-epoch",
+            "entity_id": "daily",
+            "version": 3,
+            "title": "daily",
+            "event_title": "daily",
+            "kind": "event",
+            "occurrence_at": 1797127200000,
+            "checkpoint_id": null,
+            "timezone": "Asia/Shanghai",
+            "all_day": false,
+            "target_at": 1797404400000,
+            "fire_at": 1797400800000,
+            "minutes": 60
+          }
+        ]
+      }
+    },
+    {
+      "name": "weekly_interval_two_until_inclusive",
+      "records": [
+        {
+          "id": "weekly",
+          "version": 3,
+          "title": "weekly",
+          "deleted": false,
+          "updated_at": 1796054400000,
+          "event": {
+            "start_at": 1796212800000,
+            "end_at": 1796218200000,
+            "timezone": "Asia/Shanghai",
+            "all_day": false,
+            "description": "公开测试活动",
+            "location": "测试地点",
+            "source_url": "https://example.com/event",
+            "completed": false,
+            "reminder_minutes": [
+              1440,
+              60
+            ],
+            "checkpoints": [
+              {
+                "id": "relative-deadline",
+                "title": "relative-deadline",
+                "at": 1796126400000,
+                "kind": "deadline",
+                "completed": false,
+                "reminder_minutes": [
+                  4320,
+                  1440
+                ]
+              }
+            ],
+            "recurrence": {
+              "frequency": "weekly",
+              "interval": 2,
+              "until": 1798632000000
+            },
+            "exceptions": []
+          }
+        }
+      ],
+      "query": {
+        "from": 1796054400000,
+        "to": 1799510400000,
+        "epoch": "fixture-epoch"
+      },
+      "expected": {
+        "timeline": [
+          {
+            "id": "[\"weekly\",1796212800000,\"relative-deadline\"]",
+            "entity_id": "weekly",
+            "version": 3,
+            "title": "relative-deadline",
+            "event_title": "weekly",
+            "kind": "deadline",
+            "at": 1796126400000,
+            "start_at": 1796126400000,
+            "end_at": null,
+            "occurrence_at": 1796212800000,
+            "checkpoint_id": "relative-deadline",
+            "timezone": "Asia/Shanghai",
+            "all_day": false,
+            "description": "公开测试活动",
+            "location": "测试地点",
+            "source_url": "https://example.com/event",
+            "completed": false,
+            "reminder_minutes": [
+              4320,
+              1440
+            ]
+          },
+          {
+            "id": "[\"weekly\",1796212800000,null]",
+            "entity_id": "weekly",
+            "version": 3,
+            "title": "weekly",
+            "event_title": "weekly",
+            "kind": "event",
+            "at": 1796212800000,
+            "start_at": 1796212800000,
+            "end_at": 1796218200000,
+            "occurrence_at": 1796212800000,
+            "checkpoint_id": null,
+            "timezone": "Asia/Shanghai",
+            "all_day": false,
+            "description": "公开测试活动",
+            "location": "测试地点",
+            "source_url": "https://example.com/event",
+            "completed": false,
+            "reminder_minutes": [
+              1440,
+              60
+            ]
+          },
+          {
+            "id": "[\"weekly\",1797422400000,\"relative-deadline\"]",
+            "entity_id": "weekly",
+            "version": 3,
+            "title": "relative-deadline",
+            "event_title": "weekly",
+            "kind": "deadline",
+            "at": 1797336000000,
+            "start_at": 1797336000000,
+            "end_at": null,
+            "occurrence_at": 1797422400000,
+            "checkpoint_id": "relative-deadline",
+            "timezone": "Asia/Shanghai",
+            "all_day": false,
+            "description": "公开测试活动",
+            "location": "测试地点",
+            "source_url": "https://example.com/event",
+            "completed": false,
+            "reminder_minutes": [
+              4320,
+              1440
+            ]
+          },
+          {
+            "id": "[\"weekly\",1797422400000,null]",
+            "entity_id": "weekly",
+            "version": 3,
+            "title": "weekly",
+            "event_title": "weekly",
+            "kind": "event",
+            "at": 1797422400000,
+            "start_at": 1797422400000,
+            "end_at": 1797427800000,
+            "occurrence_at": 1797422400000,
+            "checkpoint_id": null,
+            "timezone": "Asia/Shanghai",
+            "all_day": false,
+            "description": "公开测试活动",
+            "location": "测试地点",
+            "source_url": "https://example.com/event",
+            "completed": false,
+            "reminder_minutes": [
+              1440,
+              60
+            ]
+          },
+          {
+            "id": "[\"weekly\",1798632000000,\"relative-deadline\"]",
+            "entity_id": "weekly",
+            "version": 3,
+            "title": "relative-deadline",
+            "event_title": "weekly",
+            "kind": "deadline",
+            "at": 1798545600000,
+            "start_at": 1798545600000,
+            "end_at": null,
+            "occurrence_at": 1798632000000,
+            "checkpoint_id": "relative-deadline",
+            "timezone": "Asia/Shanghai",
+            "all_day": false,
+            "description": "公开测试活动",
+            "location": "测试地点",
+            "source_url": "https://example.com/event",
+            "completed": false,
+            "reminder_minutes": [
+              4320,
+              1440
+            ]
+          },
+          {
+            "id": "[\"weekly\",1798632000000,null]",
+            "entity_id": "weekly",
+            "version": 3,
+            "title": "weekly",
+            "event_title": "weekly",
+            "kind": "event",
+            "at": 1798632000000,
+            "start_at": 1798632000000,
+            "end_at": 1798637400000,
+            "occurrence_at": 1798632000000,
+            "checkpoint_id": null,
+            "timezone": "Asia/Shanghai",
+            "all_day": false,
+            "description": "公开测试活动",
+            "location": "测试地点",
+            "source_url": "https://example.com/event",
+            "completed": false,
+            "reminder_minutes": [
+              1440,
+              60
+            ]
+          }
+        ],
+        "reminders": [
+          {
+            "id": "[\"fixture-epoch\",\"weekly\",1796212800000,null,1440,1796212800000]",
+            "epoch": "fixture-epoch",
+            "entity_id": "weekly",
+            "version": 3,
+            "title": "weekly",
+            "event_title": "weekly",
+            "kind": "event",
+            "occurrence_at": 1796212800000,
+            "checkpoint_id": null,
+            "timezone": "Asia/Shanghai",
+            "all_day": false,
+            "target_at": 1796212800000,
+            "fire_at": 1796126400000,
+            "minutes": 1440
+          },
+          {
+            "id": "[\"fixture-epoch\",\"weekly\",1796212800000,null,60,1796212800000]",
+            "epoch": "fixture-epoch",
+            "entity_id": "weekly",
+            "version": 3,
+            "title": "weekly",
+            "event_title": "weekly",
+            "kind": "event",
+            "occurrence_at": 1796212800000,
+            "checkpoint_id": null,
+            "timezone": "Asia/Shanghai",
+            "all_day": false,
+            "target_at": 1796212800000,
+            "fire_at": 1796209200000,
+            "minutes": 60
+          },
+          {
+            "id": "[\"fixture-epoch\",\"weekly\",1797422400000,\"relative-deadline\",4320,1797336000000]",
+            "epoch": "fixture-epoch",
+            "entity_id": "weekly",
+            "version": 3,
+            "title": "relative-deadline",
+            "event_title": "weekly",
+            "kind": "deadline",
+            "occurrence_at": 1797422400000,
+            "checkpoint_id": "relative-deadline",
+            "timezone": "Asia/Shanghai",
+            "all_day": false,
+            "target_at": 1797336000000,
+            "fire_at": 1797076800000,
+            "minutes": 4320
+          },
+          {
+            "id": "[\"fixture-epoch\",\"weekly\",1797422400000,\"relative-deadline\",1440,1797336000000]",
+            "epoch": "fixture-epoch",
+            "entity_id": "weekly",
+            "version": 3,
+            "title": "relative-deadline",
+            "event_title": "weekly",
+            "kind": "deadline",
+            "occurrence_at": 1797422400000,
+            "checkpoint_id": "relative-deadline",
+            "timezone": "Asia/Shanghai",
+            "all_day": false,
+            "target_at": 1797336000000,
+            "fire_at": 1797249600000,
+            "minutes": 1440
+          },
+          {
+            "id": "[\"fixture-epoch\",\"weekly\",1797422400000,null,1440,1797422400000]",
+            "epoch": "fixture-epoch",
+            "entity_id": "weekly",
+            "version": 3,
+            "title": "weekly",
+            "event_title": "weekly",
+            "kind": "event",
+            "occurrence_at": 1797422400000,
+            "checkpoint_id": null,
+            "timezone": "Asia/Shanghai",
+            "all_day": false,
+            "target_at": 1797422400000,
+            "fire_at": 1797336000000,
+            "minutes": 1440
+          },
+          {
+            "id": "[\"fixture-epoch\",\"weekly\",1797422400000,null,60,1797422400000]",
+            "epoch": "fixture-epoch",
+            "entity_id": "weekly",
+            "version": 3,
+            "title": "weekly",
+            "event_title": "weekly",
+            "kind": "event",
+            "occurrence_at": 1797422400000,
+            "checkpoint_id": null,
+            "timezone": "Asia/Shanghai",
+            "all_day": false,
+            "target_at": 1797422400000,
+            "fire_at": 1797418800000,
+            "minutes": 60
+          },
+          {
+            "id": "[\"fixture-epoch\",\"weekly\",1798632000000,\"relative-deadline\",4320,1798545600000]",
+            "epoch": "fixture-epoch",
+            "entity_id": "weekly",
+            "version": 3,
+            "title": "relative-deadline",
+            "event_title": "weekly",
+            "kind": "deadline",
+            "occurrence_at": 1798632000000,
+            "checkpoint_id": "relative-deadline",
+            "timezone": "Asia/Shanghai",
+            "all_day": false,
+            "target_at": 1798545600000,
+            "fire_at": 1798286400000,
+            "minutes": 4320
+          },
+          {
+            "id": "[\"fixture-epoch\",\"weekly\",1798632000000,\"relative-deadline\",1440,1798545600000]",
+            "epoch": "fixture-epoch",
+            "entity_id": "weekly",
+            "version": 3,
+            "title": "relative-deadline",
+            "event_title": "weekly",
+            "kind": "deadline",
+            "occurrence_at": 1798632000000,
+            "checkpoint_id": "relative-deadline",
+            "timezone": "Asia/Shanghai",
+            "all_day": false,
+            "target_at": 1798545600000,
+            "fire_at": 1798459200000,
+            "minutes": 1440
+          },
+          {
+            "id": "[\"fixture-epoch\",\"weekly\",1798632000000,null,1440,1798632000000]",
+            "epoch": "fixture-epoch",
+            "entity_id": "weekly",
+            "version": 3,
+            "title": "weekly",
+            "event_title": "weekly",
+            "kind": "event",
+            "occurrence_at": 1798632000000,
+            "checkpoint_id": null,
+            "timezone": "Asia/Shanghai",
+            "all_day": false,
+            "target_at": 1798632000000,
+            "fire_at": 1798545600000,
+            "minutes": 1440
+          },
+          {
+            "id": "[\"fixture-epoch\",\"weekly\",1798632000000,null,60,1798632000000]",
+            "epoch": "fixture-epoch",
+            "entity_id": "weekly",
+            "version": 3,
+            "title": "weekly",
+            "event_title": "weekly",
+            "kind": "event",
+            "occurrence_at": 1798632000000,
+            "checkpoint_id": null,
+            "timezone": "Asia/Shanghai",
+            "all_day": false,
+            "target_at": 1798632000000,
+            "fire_at": 1798628400000,
+            "minutes": 60
+          }
+        ]
+      }
+    },
+    {
+      "name": "unknown_activity_time_checkpoint_only",
+      "records": [
+        {
+          "id": "deadline-only",
+          "version": 3,
+          "title": "deadline-only",
+          "deleted": false,
+          "updated_at": 1796054400000,
+          "event": {
+            "start_at": null,
+            "end_at": null,
+            "timezone": "Asia/Shanghai",
+            "all_day": false,
+            "description": "公开测试活动",
+            "location": "测试地点",
+            "source_url": "https://example.com/event",
+            "completed": false,
+            "reminder_minutes": [],
+            "checkpoints": [
+              {
+                "id": "known-deadline",
+                "title": "known-deadline",
+                "at": 1796572740000,
+                "kind": "deadline",
+                "completed": false,
+                "reminder_minutes": [
+                  4320,
+                  1440
+                ]
+              }
+            ],
+            "recurrence": null,
+            "exceptions": []
+          }
+        }
+      ],
+      "query": {
+        "from": 1796054400000,
+        "to": 1796659200000,
+        "epoch": "fixture-epoch"
+      },
+      "expected": {
+        "timeline": [
+          {
+            "id": "[\"deadline-only\",null,\"known-deadline\"]",
+            "entity_id": "deadline-only",
+            "version": 3,
+            "title": "known-deadline",
+            "event_title": "deadline-only",
+            "kind": "deadline",
+            "at": 1796572740000,
+            "start_at": 1796572740000,
+            "end_at": null,
+            "occurrence_at": null,
+            "checkpoint_id": "known-deadline",
+            "timezone": "Asia/Shanghai",
+            "all_day": false,
+            "description": "公开测试活动",
+            "location": "测试地点",
+            "source_url": "https://example.com/event",
+            "completed": false,
+            "reminder_minutes": [
+              4320,
+              1440
+            ]
+          }
+        ],
+        "reminders": [
+          {
+            "id": "[\"fixture-epoch\",\"deadline-only\",null,\"known-deadline\",4320,1796572740000]",
+            "epoch": "fixture-epoch",
+            "entity_id": "deadline-only",
+            "version": 3,
+            "title": "known-deadline",
+            "event_title": "deadline-only",
+            "kind": "deadline",
+            "occurrence_at": null,
+            "checkpoint_id": "known-deadline",
+            "timezone": "Asia/Shanghai",
+            "all_day": false,
+            "target_at": 1796572740000,
+            "fire_at": 1796313540000,
+            "minutes": 4320
+          },
+          {
+            "id": "[\"fixture-epoch\",\"deadline-only\",null,\"known-deadline\",1440,1796572740000]",
+            "epoch": "fixture-epoch",
+            "entity_id": "deadline-only",
+            "version": 3,
+            "title": "known-deadline",
+            "event_title": "deadline-only",
+            "kind": "deadline",
+            "occurrence_at": null,
+            "checkpoint_id": "known-deadline",
+            "timezone": "Asia/Shanghai",
+            "all_day": false,
+            "target_at": 1796572740000,
+            "fire_at": 1796486340000,
+            "minutes": 1440
+          }
+        ]
+      }
+    },
+    {
+      "name": "completed_and_deleted_have_no_reminders",
+      "records": [
+        {
+          "id": "completed",
+          "version": 3,
+          "title": "completed",
+          "deleted": false,
+          "updated_at": 1796054400000,
+          "event": {
+            "start_at": 1796868000000,
+            "end_at": 1796871600000,
+            "timezone": "Asia/Shanghai",
+            "all_day": false,
+            "description": "公开测试活动",
+            "location": "测试地点",
+            "source_url": "https://example.com/event",
+            "completed": true,
+            "reminder_minutes": [
+              1440,
+              60
+            ],
+            "checkpoints": [],
+            "recurrence": null,
+            "exceptions": []
+          }
+        },
+        {
+          "id": "deleted",
+          "version": 3,
+          "title": "deleted",
+          "deleted": true,
+          "updated_at": 1796054400000,
+          "event": {
+            "start_at": 1796868000000,
+            "end_at": 1796871600000,
+            "timezone": "Asia/Shanghai",
+            "all_day": false,
+            "description": "公开测试活动",
+            "location": "测试地点",
+            "source_url": "https://example.com/event",
+            "completed": false,
+            "reminder_minutes": [
+              1440,
+              60
+            ],
+            "checkpoints": [],
+            "recurrence": null,
+            "exceptions": []
+          }
+        }
+      ],
+      "query": {
+        "from": 1796659200000,
+        "to": 1797004800000,
+        "epoch": "fixture-epoch"
+      },
+      "expected": {
+        "timeline": [
+          {
+            "id": "[\"completed\",null,null]",
+            "entity_id": "completed",
+            "version": 3,
+            "title": "completed",
+            "event_title": "completed",
+            "kind": "event",
+            "at": 1796868000000,
+            "start_at": 1796868000000,
+            "end_at": 1796871600000,
+            "occurrence_at": null,
+            "checkpoint_id": null,
+            "timezone": "Asia/Shanghai",
+            "all_day": false,
+            "description": "公开测试活动",
+            "location": "测试地点",
+            "source_url": "https://example.com/event",
+            "completed": true,
+            "reminder_minutes": [
+              1440,
+              60
+            ]
+          }
+        ],
+        "reminders": []
+      }
+    },
+    {
+      "name": "exception_moves_into_window_from_old_anchor",
+      "records": [
+        {
+          "id": "moved",
+          "version": 3,
+          "title": "moved",
+          "deleted": false,
+          "updated_at": 1796054400000,
+          "event": {
+            "start_at": 1796090400000,
+            "end_at": 1796094000000,
+            "timezone": "Asia/Shanghai",
+            "all_day": false,
+            "description": "公开测试活动",
+            "location": "测试地点",
+            "source_url": "https://example.com/event",
+            "completed": false,
+            "reminder_minutes": [
+              1440,
+              60
+            ],
+            "checkpoints": [],
+            "recurrence": {
+              "frequency": "daily",
+              "interval": 1,
+              "until": 1796176800000
+            },
+            "exceptions": [
+              {
+                "occurrence_at": 1796090400000,
+                "cancelled": false,
+                "completed": false,
+                "start_at": 1797750000000,
+                "end_at": null
+              }
+            ]
+          }
+        }
+      ],
+      "query": {
+        "from": 1797609600000,
+        "to": 1797868800000,
+        "epoch": "fixture-epoch"
+      },
+      "expected": {
+        "timeline": [
+          {
+            "id": "[\"moved\",1796090400000,null]",
+            "entity_id": "moved",
+            "version": 3,
+            "title": "moved",
+            "event_title": "moved",
+            "kind": "event",
+            "at": 1797750000000,
+            "start_at": 1797750000000,
+            "end_at": 1797753600000,
+            "occurrence_at": 1796090400000,
+            "checkpoint_id": null,
+            "timezone": "Asia/Shanghai",
+            "all_day": false,
+            "description": "公开测试活动",
+            "location": "测试地点",
+            "source_url": "https://example.com/event",
+            "completed": false,
+            "reminder_minutes": [
+              1440,
+              60
+            ]
+          }
+        ],
+        "reminders": [
+          {
+            "id": "[\"fixture-epoch\",\"moved\",1796090400000,null,1440,1797750000000]",
+            "epoch": "fixture-epoch",
+            "entity_id": "moved",
+            "version": 3,
+            "title": "moved",
+            "event_title": "moved",
+            "kind": "event",
+            "occurrence_at": 1796090400000,
+            "checkpoint_id": null,
+            "timezone": "Asia/Shanghai",
+            "all_day": false,
+            "target_at": 1797750000000,
+            "fire_at": 1797663600000,
+            "minutes": 1440
+          },
+          {
+            "id": "[\"fixture-epoch\",\"moved\",1796090400000,null,60,1797750000000]",
+            "epoch": "fixture-epoch",
+            "entity_id": "moved",
+            "version": 3,
+            "title": "moved",
+            "event_title": "moved",
+            "kind": "event",
+            "occurrence_at": 1796090400000,
+            "checkpoint_id": null,
+            "timezone": "Asia/Shanghai",
+            "all_day": false,
+            "target_at": 1797750000000,
+            "fire_at": 1797746400000,
+            "minutes": 60
+          }
+        ]
+      }
+    }
+  ]
+}

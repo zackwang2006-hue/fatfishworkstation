@@ -1,0 +1,10 @@
+$ErrorActionPreference='Stop'
+1..20 | ForEach-Object { & apps/android/scripts/verify-c2a5.ps1 -Suites scale_cold -EvidenceLabel "cold-exclusive-$_" }
+& apps/android/scripts/verify-c2a5.ps1 -Suites scale_ui -EvidenceLabel scale-final
+python scripts/capture-c2a5-android.py
+if($LASTEXITCODE -ne 0){throw 'Capture failed'}
+& apps/android/scripts/verify-c2a5.ps1 -Suites @('scale_lifecycle','scale_mixed') -EvidenceLabel advanced-final
+& "$env:LOCALAPPDATA/Android/Sdk/platform-tools/adb.exe" -s emulator-5556 pull /sdcard/Android/data/cn.jingjing.workstation.dev/files/c2a5-scale/metrics.jsonl apps/android/evidence/0.8C2A5/advanced-metrics.jsonl
+& apps/android/scripts/verify-c2a5.ps1 -Suites @('foundation','schedule','billing_contract','billing_ui','billing_reopen','billing_pagination','draft_rich','draft_rich_reopen','life_scene') -EvidenceLabel regression
+& apps/android/scripts/verify-c2a5-network.ps1
+& "$env:LOCALAPPDATA/Android/Sdk/platform-tools/adb.exe" -s emulator-5556 emu kill

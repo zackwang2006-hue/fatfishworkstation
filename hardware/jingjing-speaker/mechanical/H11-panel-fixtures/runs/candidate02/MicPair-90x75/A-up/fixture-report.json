@@ -1,0 +1,687 @@
+{
+  "status": "GEOMETRY_CANDIDATE_NOT_PROCESS_QUALIFIED",
+  "panel": "MicPair-90x75",
+  "orientation": "A-up",
+  "source_bindings": [
+    {
+      "path": "verification/h10/manufacturing/panels/MicPair-90x75/review/panel-validation.json",
+      "sha256": "0d71b83bfa7fb8b291fb9fd52f675d5c74c6040d6158e1e6454cad04638d2334",
+      "bytes": 15266
+    },
+    {
+      "path": "verification/h10/manufacturing/panels/MicPair-90x75/fabrication/Gerber_BoardOutlineLayer.GKO",
+      "sha256": "aafc6143b892e4c4151e04114e082f7a2440b922147b22438c71e790d413f2ad",
+      "bytes": 1119
+    },
+    {
+      "path": "requirements/h1g-mechanical-interface.json",
+      "sha256": "b4b4cd369443c22ac06a8cc59d5e23fa81644263b57ce9c917cbbbe499e90f3d",
+      "bytes": 163028
+    }
+  ],
+  "panel_size_mm": [
+    90,
+    75,
+    1.0
+  ],
+  "population": {
+    "registered": 6,
+    "dnp": [],
+    "copper_only": [
+      "MicLeft:J201",
+      "MicRight:J301"
+    ],
+    "physical": 4
+  },
+  "component_envelopes": [
+    {
+      "ref": "MicLeft:MIC101",
+      "bbox_mm": [
+        32.025,
+        38.325003175,
+        0,
+        33.975,
+        41.175003175,
+        1.25
+      ],
+      "side_native": "A",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MicLeft:C111",
+      "bbox_mm": [
+        30.664914500000002,
+        38.6,
+        -3.05,
+        35.3350855,
+        40.4,
+        -1.0
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MicRight:MIC102",
+      "bbox_mm": [
+        56.025,
+        38.325003175,
+        0,
+        57.975,
+        41.175003175,
+        1.25
+      ],
+      "side_native": "A",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    },
+    {
+      "ref": "MicRight:C114",
+      "bbox_mm": [
+        54.6649145,
+        38.6,
+        -3.05,
+        59.3350855,
+        40.4,
+        -1.0
+      ],
+      "side_native": "B",
+      "height_type": "allocated envelope; unknown manufacturer tolerances remain explicit in H1G"
+    }
+  ],
+  "contacts": [
+    {
+      "board": "panel_frame",
+      "patch_panel_xy_mm": [
+        16.0,
+        1.5,
+        20.0,
+        5
+      ],
+      "upper_plane_z_mm": 0,
+      "lower_plane_z_mm": -1.0,
+      "area_mm2": 14,
+      "paired_support": true
+    },
+    {
+      "board": "panel_frame",
+      "patch_panel_xy_mm": [
+        70.0,
+        1.5,
+        74.0,
+        5
+      ],
+      "upper_plane_z_mm": 0,
+      "lower_plane_z_mm": -1.0,
+      "area_mm2": 14,
+      "paired_support": true
+    },
+    {
+      "board": "MicLeft",
+      "patch_panel_xy_mm": [
+        30.8,
+        36.2,
+        35.2,
+        37.7
+      ],
+      "upper_plane_z_mm": 0,
+      "lower_plane_z_mm": -1.0,
+      "area_mm2": 6.600000000000003,
+      "paired_support": true
+    },
+    {
+      "board": "MicRight",
+      "patch_panel_xy_mm": [
+        54.8,
+        36.2,
+        59.2,
+        37.7
+      ],
+      "upper_plane_z_mm": 0,
+      "lower_plane_z_mm": -1.0,
+      "area_mm2": 6.6000000000000085,
+      "paired_support": true
+    }
+  ],
+  "keepouts": [
+    {
+      "name": "MicLeft:unsoldered_wire_pad_no_contact",
+      "bbox_mm": [
+        30.595,
+        34.75,
+        -3.5,
+        35.405,
+        35.75,
+        2
+      ]
+    },
+    {
+      "name": "MicRight:unsoldered_wire_pad_no_contact",
+      "bbox_mm": [
+        54.595,
+        34.75,
+        -3.5,
+        59.405,
+        35.75,
+        2
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "MicLeft:MIC101",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "removable_upper_comb",
+      "component": "MicRight:MIC102",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_keepout",
+      "fixture": "removable_upper_comb",
+      "keepout": "MicLeft:unsoldered_wire_pad_no_contact",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_keepout",
+      "fixture": "removable_upper_comb",
+      "keepout": "MicRight:unsoldered_wire_pad_no_contact",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MicLeft:MIC101",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MicLeft:C111",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MicRight:MIC102",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_component",
+      "fixture": "monolithic_lower_nest",
+      "component": "MicRight:C114",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_keepout",
+      "fixture": "monolithic_lower_nest",
+      "keepout": "MicLeft:unsoldered_wire_pad_no_contact",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "fixture_keepout",
+      "fixture": "monolithic_lower_nest",
+      "keepout": "MicRight:unsoldered_wire_pad_no_contact",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "tool_fixture",
+      "tool": "tab0_cutting_bit",
+      "fixture": "removable_upper_comb",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "tool_fixture",
+      "tool": "tab0_cutting_bit",
+      "fixture": "monolithic_lower_nest",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "tool_fixture",
+      "tool": "tab1_cutting_bit",
+      "fixture": "removable_upper_comb",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "tool_fixture",
+      "tool": "tab1_cutting_bit",
+      "fixture": "monolithic_lower_nest",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "tool_fixture",
+      "tool": "tab2_cutting_bit",
+      "fixture": "removable_upper_comb",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "tool_fixture",
+      "tool": "tab2_cutting_bit",
+      "fixture": "monolithic_lower_nest",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "tool_fixture",
+      "tool": "tab3_cutting_bit",
+      "fixture": "removable_upper_comb",
+      "overlap_mm3": 0.0,
+      "pass": true
+    },
+    {
+      "kind": "tool_fixture",
+      "tool": "tab3_cutting_bit",
+      "fixture": "monolithic_lower_nest",
+      "overlap_mm3": 0.0,
+      "pass": true
+    }
+  ],
+  "contact_checks": [
+    {
+      "board": "panel_frame",
+      "patch": [
+        16.0,
+        1.5,
+        20.0,
+        5
+      ],
+      "outside_laminate_mm2": 0.0,
+      "pass": true
+    },
+    {
+      "board": "panel_frame",
+      "patch": [
+        70.0,
+        1.5,
+        74.0,
+        5
+      ],
+      "outside_laminate_mm2": 0.0,
+      "pass": true
+    },
+    {
+      "board": "MicLeft",
+      "patch": [
+        30.8,
+        36.2,
+        35.2,
+        37.7
+      ],
+      "outside_laminate_mm2": 0.0,
+      "pass": true
+    },
+    {
+      "board": "MicRight",
+      "patch": [
+        54.8,
+        36.2,
+        59.2,
+        37.7
+      ],
+      "outside_laminate_mm2": 0.0,
+      "pass": true
+    }
+  ],
+  "failures": [],
+  "geometry_checks_pass": true,
+  "exports": [
+    {
+      "step": {
+        "path": "mechanical/H11-panel-fixtures/runs/candidate02/MicPair-90x75/A-up/locating_pin_0.step",
+        "sha256": "acaf7fd3e637f51834c46b3d8a2b6079ecd99bc3b985b971dbe3d624aa2e1c56",
+        "bytes": 5738
+      },
+      "stl": {
+        "path": "mechanical/H11-panel-fixtures/runs/candidate02/MicPair-90x75/A-up/locating_pin_0.stl",
+        "sha256": "02a52f90bcccf03b97c351a75c12afcfaa550104916cd6e6c2ae96b2e3d1cff1",
+        "bytes": 25084
+      },
+      "valid_STEP": true,
+      "solid_count": 1,
+      "volume_mm3": 5.107247907032759,
+      "bounds_mm": [
+        9.075,
+        2.925,
+        -1.5,
+        10.925,
+        4.775,
+        0.4
+      ],
+      "STL_is_volume": true,
+      "name": "locating_pin_0",
+      "role": "locator",
+      "note": "Nominal 1.85 mm round / 1.4 x 1.85 relieved pin in H10 2 mm tooling hole. Actual fits require metrology."
+    },
+    {
+      "step": {
+        "path": "mechanical/H11-panel-fixtures/runs/candidate02/MicPair-90x75/A-up/locating_pin_1.step",
+        "sha256": "c595a63a2a87c0b81884128d3cba922c9649fd671276c2d31f5e825cbd123500",
+        "bytes": 17892
+      },
+      "stl": {
+        "path": "mechanical/H11-panel-fixtures/runs/candidate02/MicPair-90x75/A-up/locating_pin_1.stl",
+        "sha256": "8f7b194077d44befcba6a5f5e3b27634dbed969760941f92db2145cd82b68070",
+        "bytes": 14284
+      },
+      "valid_STEP": true,
+      "solid_count": 1,
+      "volume_mm3": 4.399197101770419,
+      "bounds_mm": [
+        79.2999999999998,
+        2.925,
+        -1.5,
+        80.7000000000002,
+        4.775,
+        0.4
+      ],
+      "STL_is_volume": true,
+      "name": "locating_pin_1",
+      "role": "locator",
+      "note": "Nominal 1.85 mm round / 1.4 x 1.85 relieved pin in H10 2 mm tooling hole. Actual fits require metrology."
+    },
+    {
+      "step": {
+        "path": "mechanical/H11-panel-fixtures/runs/candidate02/MicPair-90x75/A-up/comb_M3_reference_18.0.step",
+        "sha256": "6b6c5f434acd5c6b67bbcc859438bd21022739a8cf6fea4c35dc097d81dca85a",
+        "bytes": 9480
+      },
+      "stl": {
+        "path": "mechanical/H11-panel-fixtures/runs/candidate02/MicPair-90x75/A-up/comb_M3_reference_18.0.stl",
+        "sha256": "251a7f7d3ed1d207b55d1be3a3211ba871a131d76d62c521aae0a4c64d1ec2b2",
+        "bytes": 50284
+      },
+      "valid_STEP": true,
+      "solid_count": 1,
+      "volume_mm3": 240.33183799961574,
+      "bounds_mm": [
+        15.0,
+        -8.0,
+        -21.0,
+        21.0,
+        -2.0,
+        7.0
+      ],
+      "STL_is_volume": true,
+      "name": "comb_M3_reference_18.0",
+      "role": "hardware",
+      "note": "Non-threaded allocated fastener; actual thread, washer, preload and torque pending."
+    },
+    {
+      "step": {
+        "path": "mechanical/H11-panel-fixtures/runs/candidate02/MicPair-90x75/A-up/comb_M3_reference_72.0.step",
+        "sha256": "769db4f248ab69767b837af291c7cd4b871e6549d13775d4950653ab46b8b694",
+        "bytes": 9480
+      },
+      "stl": {
+        "path": "mechanical/H11-panel-fixtures/runs/candidate02/MicPair-90x75/A-up/comb_M3_reference_72.0.stl",
+        "sha256": "90bed26617a8b3eb21fdda20b7eec54bd36b33b57f6221b3eb6a9999f8c3e53e",
+        "bytes": 50284
+      },
+      "valid_STEP": true,
+      "solid_count": 1,
+      "volume_mm3": 240.33183799961574,
+      "bounds_mm": [
+        69.0,
+        -8.0,
+        -21.0,
+        75.0,
+        -2.0,
+        7.0
+      ],
+      "STL_is_volume": true,
+      "name": "comb_M3_reference_72.0",
+      "role": "hardware",
+      "note": "Non-threaded allocated fastener; actual thread, washer, preload and torque pending."
+    },
+    {
+      "step": {
+        "path": "mechanical/H11-panel-fixtures/runs/candidate02/MicPair-90x75/A-up/removable_upper_comb.step",
+        "sha256": "38e9ff931c79b56208721ad5e87412237a3b09f8e1af96e9fd5e0d2a03fd81d0",
+        "bytes": 209542
+      },
+      "stl": {
+        "path": "mechanical/H11-panel-fixtures/runs/candidate02/MicPair-90x75/A-up/removable_upper_comb.stl",
+        "sha256": "08768b7ffe98f936f7a309b823dc5893498c966090bbbf9507cc7cc2cf976ffc",
+        "bytes": 54284
+      },
+      "valid_STEP": true,
+      "solid_count": 1,
+      "volume_mm3": 1277.752949207032,
+      "bounds_mm": [
+        15.0,
+        -8.0,
+        0.0,
+        75.0,
+        41.7,
+        5.0
+      ],
+      "STL_is_volume": true,
+      "name": "removable_upper_comb",
+      "role": "fixture",
+      "note": "Explicit allocated comb; stiffness/preload is not qualified. Lift fully before loading/flipping."
+    },
+    {
+      "step": {
+        "path": "mechanical/H11-panel-fixtures/runs/candidate02/MicPair-90x75/A-up/monolithic_lower_nest.step",
+        "sha256": "f615e20a49044a616609293687e03172fcf305e47d1a025d728b4d5a234c9a3f",
+        "bytes": 270547
+      },
+      "stl": {
+        "path": "mechanical/H11-panel-fixtures/runs/candidate02/MicPair-90x75/A-up/monolithic_lower_nest.stl",
+        "sha256": "a43d4b1068d836ab516f03c316502b9ee650d154b847a80f9ec302f34e9457fb",
+        "bytes": 271484
+      },
+      "valid_STEP": true,
+      "solid_count": 1,
+      "volume_mm3": 58233.20262246782,
+      "bounds_mm": [
+        -12.0,
+        -12.0,
+        -22.0,
+        102.0,
+        87.0,
+        3.0
+      ],
+      "STL_is_volume": true,
+      "name": "monolithic_lower_nest",
+      "role": "fixture",
+      "note": "All support roots, edge stops, frame rails and comb mounts are connected to the base; machining/material/ESD grade pending."
+    },
+    {
+      "step": {
+        "path": "mechanical/H11-panel-fixtures/runs/candidate02/MicPair-90x75/A-up/H10_panel_reference.step",
+        "sha256": "5b361be5bf42e1eda6ae7f0880f26eb5647c602dcd6759a91c845a4f6bdf1470",
+        "bytes": 147405
+      },
+      "stl": {
+        "path": "mechanical/H11-panel-fixtures/runs/candidate02/MicPair-90x75/A-up/H10_panel_reference.stl",
+        "sha256": "58da4af5586067afd846b608e6afe36b411b2318024173c497ef10e9cb5defd9",
+        "bytes": 84084
+      },
+      "valid_STEP": true,
+      "solid_count": 1,
+      "volume_mm3": 6628.575222039235,
+      "bounds_mm": [
+        0.0,
+        0.0,
+        -1.0,
+        90.0,
+        75.0,
+        0.0
+      ],
+      "STL_is_volume": true,
+      "name": "H10_panel_reference",
+      "role": "reference",
+      "note": "Exact H10 GKO and three tooling holes; component PTH/NPTH holes omitted from laminate solid except tooling. Not new fabrication CAM."
+    },
+    {
+      "step": {
+        "path": "mechanical/H11-panel-fixtures/runs/candidate02/MicPair-90x75/A-up/assembled_component_clearance_envelopes.step",
+        "sha256": "b31c50aec6f004cb2d06c6eb3defc26abbfd69169c6e7159dd3e01363ceeb525",
+        "bytes": 65875
+      },
+      "stl": {
+        "path": "mechanical/H11-panel-fixtures/runs/candidate02/MicPair-90x75/A-up/assembled_component_clearance_envelopes.stl",
+        "sha256": "cdaa9c7744a41074b9df43e32bee2106364a198cf73dbdd28800744688ed7d42",
+        "bytes": 2484
+      },
+      "valid_STEP": true,
+      "solid_count": 4,
+      "volume_mm3": 48.359611979999954,
+      "bounds_mm": [
+        30.6649145,
+        38.325003175,
+        -3.05,
+        59.3350855,
+        41.175003175,
+        1.25
+      ],
+      "STL_is_volume": true,
+      "name": "assembled_component_clearance_envelopes",
+      "role": "reference",
+      "note": "Conservative occupied XY with allocated Z; not vendor component STEP."
+    },
+    {
+      "name": "continuous_tool_sweeps",
+      "role": "check_only",
+      "step": {
+        "path": "mechanical/H11-panel-fixtures/runs/candidate02/MicPair-90x75/A-up/continuous_tool_sweeps.step",
+        "sha256": "1b35e65f49120eb03ee112877a226601ed7c1d1ea76a03380d1569f5d159e6f7",
+        "bytes": 6351278
+      },
+      "stl": {
+        "path": "mechanical/H11-panel-fixtures/runs/candidate02/MicPair-90x75/A-up/continuous_tool_sweeps.stl",
+        "sha256": "1711ce4e0cfc973aca253f2d38857d1be11d1c8e8127488b04ee5ebbc726754f",
+        "bytes": 310484
+      },
+      "valid_STEP": true,
+      "solid_count": 16,
+      "volume_mm3": 19597.002883063928,
+      "bounds_mm": [
+        23.49999999999961,
+        29.89999999999961,
+        -1.6,
+        66.5000000000004,
+        47.100000000000385,
+        45.0
+      ],
+      "STL_is_volume": true
+    }
+  ],
+  "tool_allocation": {
+    "cutter_diameter_mm": 1,
+    "cutter_z_mm": [
+      -1.6,
+      8
+    ],
+    "shaft_diameter_mm": 3.175,
+    "shaft_z_mm": [
+      8,
+      25
+    ],
+    "coaxial_extractor_outer_diameter_mm": 8,
+    "extractor_z_mm": [
+      8,
+      18
+    ],
+    "collet_diameter_mm": 12,
+    "collet_z_mm": [
+      25,
+      45
+    ],
+    "selected_tool": null,
+    "spindle_feed_runout_vacuum": null,
+    "continuous_sweep": true,
+    "nominal_cut_paths": [
+      {
+        "tab": 0,
+        "points_mm": [
+          [
+            29.5,
+            35.9
+          ],
+          [
+            29.5,
+            41.1
+          ]
+        ]
+      },
+      {
+        "tab": 1,
+        "points_mm": [
+          [
+            36.5,
+            35.9
+          ],
+          [
+            36.5,
+            41.1
+          ]
+        ]
+      },
+      {
+        "tab": 2,
+        "points_mm": [
+          [
+            53.5,
+            35.9
+          ],
+          [
+            53.5,
+            41.1
+          ]
+        ]
+      },
+      {
+        "tab": 3,
+        "points_mm": [
+          [
+            60.5,
+            35.9
+          ],
+          [
+            60.5,
+            41.1
+          ]
+        ]
+      }
+    ]
+  },
+  "flip_contract": {
+    "operation": "Physical 180 degree rotation about Y through (W/2,0,-t/2), after unclamping and removing tooling pins. Do not flip the clamped fixture.",
+    "point_map": [
+      "W-x",
+      "y",
+      "-t-z"
+    ],
+    "CPL_rewrite": false,
+    "A_up": "depanel candidate",
+    "B_up": "clamped visual/second-side geometry review only; not approved reflow/printing carrier"
+  },
+  "limitations": [
+    "Contact force, flatness, dynamic deflection and MLCC strain untested.",
+    "Nonsealed no-contact microphone shield is not validated against fine particles.",
+    "Thread/spring/shim details, machining tolerance and actual router assembly not selected.",
+    "Panel frame contact supports are not proof of stencil/reflow/placement carrier qualification.",
+    "All external USB/FFC/PH/SH mates and microphone wires absent while depaneling.",
+    "DNP lands and copper test points remain excluded from contact despite zero body height.",
+    "No machine coordinates, pick-up center, zero angle or clamp preload approved."
+  ]
+}

@@ -1,0 +1,471 @@
+{
+  "status": "H5_STRUCTURAL_SHELL_AND_VISUAL_REVIEW_CANDIDATE_NOT_MANUFACTURING_RELEASE",
+  "created_utc": "2026-12-05T19:55:57.992112+00:00",
+  "current_files": [
+    {
+      "path": "README.md",
+      "bytes": 6573,
+      "sha256": "267ff9613673579c24ea48526fe92fe718b5bac293e8ad63b4c97b51f282edc5"
+    },
+    {
+      "path": "output/Jingjing_H5_closed_body_review_candidate.blend",
+      "bytes": 65976144,
+      "sha256": "a288b10496e71054e4a8cb6510d542b95ad86dbb9793214088a5a94be57c5a4e"
+    },
+    {
+      "path": "output/Jingjing_H5_closed_body_review_candidate.glb",
+      "bytes": 180305296,
+      "sha256": "26a17fc3fc6bf29e5e2814889d3973625a4f51fe4c4794b2180ea36021370037"
+    },
+    {
+      "path": "preview/H5_front.png",
+      "bytes": 1027504,
+      "sha256": "de3fe9dcb14d4f2d18bc877351f055d418934c6f322e663104aacaebbef4160a"
+    },
+    {
+      "path": "preview/H5_rear.png",
+      "bytes": 994057,
+      "sha256": "5fafc30476d05b9a74b632473f888f407662c414d44258add836e684c38af8fc"
+    },
+    {
+      "path": "preview/H5_side.png",
+      "bytes": 988413,
+      "sha256": "bd0187889eb1706afad0b2175ede5382084eff4fd099ac553c4599bf937910f5"
+    },
+    {
+      "path": "preview/H5_internal.png",
+      "bytes": 801922,
+      "sha256": "d62ce2c8eb8db8da625aef83dd5104f5271664db27998af122f04dbe52256895"
+    },
+    {
+      "path": "preview/H5_grille_revision_review.png",
+      "bytes": 311059,
+      "sha256": "1d22f29f1d03f047204ab0b6cc23cd9fd345eeeba212d6b6bfb7fa8849c237a0"
+    },
+    {
+      "path": "evidence/final-H5-readback.json",
+      "bytes": 24300,
+      "sha256": "929d04ba77f8ecb582ab7ccdc6c88aa6b316b163b863f87ab1edce75ad8e800b"
+    },
+    {
+      "path": "evidence/H5-source-assembly.json",
+      "bytes": 42922,
+      "sha256": "59a8f666cdfe133871237bbddeb6265a9f8c87aec41be848277dcb858a4d3abb"
+    },
+    {
+      "path": "evidence/continuous-mic-airways-repair.json",
+      "bytes": 1424,
+      "sha256": "4cc92349d415f018b64131846a615bf5e67149d690970c75487b9d61f1b3223a"
+    },
+    {
+      "path": "evidence/finished-cover-parts-report.json",
+      "bytes": 14757,
+      "sha256": "0149562be495d6c3c53e47ea951bd470aaaa3960b8e821832cead84d8c1e2948"
+    },
+    {
+      "path": "evidence/thermal-vent-source-occlusion.json",
+      "bytes": 984493,
+      "sha256": "cce5f18db6583cdd63dbee67dc666a6421ec4803ae9762a96acc09bcb2b1e142"
+    },
+    {
+      "path": "evidence/speaker-grille-source-occlusion-new.json",
+      "bytes": 3703087,
+      "sha256": "7fbbe95855cc4b1ea07cb5e9e157cab0d940069ad8aa16e43731cd8d9d8690d3"
+    },
+    {
+      "path": "evidence/preserved-mic-bearing-and-seal-interfaces.json",
+      "bytes": 2288,
+      "sha256": "fe3177ff85df9ab7e98f95f30576980246767a750b743d9425b6ad9220878712"
+    },
+    {
+      "path": "evidence/skirt-final-clearance-report.json",
+      "bytes": 9269,
+      "sha256": "af139a2d92db9f28372307a68e8fa9e69f91b8e55c52bec6411311742cc379a3"
+    },
+    {
+      "path": "evidence/torso-assembly-interfaces.json",
+      "bytes": 11840,
+      "sha256": "a2c7421e5d24b71a2fccabd3484d6bc10ab71abc747501d2041f5b0532dad031"
+    },
+    {
+      "path": "evidence/H5-microphone-interface-tight.json",
+      "bytes": 29392,
+      "sha256": "8ff8f607977ca55f103a34471bf8c622788bc30ac81e47343d01de97351df2d2"
+    },
+    {
+      "path": "input/final_physical_shell_meshes.json",
+      "bytes": 2626,
+      "sha256": "7269eff243352861881a7547eebc299458fea23459f46b6c64cf6bea827484bf"
+    },
+    {
+      "path": "input/final_physical_shell_meshes.npz",
+      "bytes": 3479847,
+      "sha256": "6b06f83d732c42b3a1fc24b217ccf22dc24b460e4adaf747a963e5694be3b947"
+    },
+    {
+      "path": "assemble_H5.py",
+      "bytes": 16231,
+      "sha256": "2f36f61a4dbbdd412cc940eeb78fc11b838f7deb4c337e3e3eefb5c8ae66528b"
+    },
+    {
+      "path": "readback_H5.py",
+      "bytes": 5045,
+      "sha256": "00fc0dbd12c0323d9c27f37145c9356d0784321c2edcf87581ee5a5bd32ba0c2"
+    },
+    {
+      "path": "prepare_H5_assembly.py",
+      "bytes": 8392,
+      "sha256": "d6cdb960d9cd08bed5337ba0a85b8dac57366625b08b06372c367f13b3e32f06"
+    },
+    {
+      "path": "finish_skirt_interfaces.py",
+      "bytes": 4388,
+      "sha256": "d6c495e1537e4ea6b8ffc65256b3eb222080d789795f403029e5f9e5b183bc5b"
+    },
+    {
+      "path": "finish_torso_interfaces.py",
+      "bytes": 7477,
+      "sha256": "552f9313a0dcdc0e58b90f7cde87faa6c0eebaba9bdd62ba88935da9b4ba5b59"
+    },
+    {
+      "path": "open_continuous_mic_airways.py",
+      "bytes": 2356,
+      "sha256": "5aa9c7a7de38ad78686212ba7d19b079f76b58237756bb7e296465557435f0d3"
+    },
+    {
+      "path": "rebuild_grille_cover_clean.py",
+      "bytes": 5021,
+      "sha256": "b600c2974432acca39df4090e37923d2172c2fce5b1e795106641d0a0a6de5b7"
+    },
+    {
+      "path": "evidence/current-shell-parts.json",
+      "bytes": 3789,
+      "sha256": "6ee3c4e48c7b37de95b1f9bff21ac36fec4ccdb130e6c4d89b25c5950297898a"
+    },
+    {
+      "path": "evidence/final_H5_source_meshes_mm.npz",
+      "bytes": 5693944,
+      "sha256": "476fecf763d8126858730adca554dde6347e105e11ad89c3403042d2817dcf6e"
+    },
+    {
+      "path": "assembly-preview.log",
+      "bytes": 43366,
+      "sha256": "492b9c822bc010fa95fbfe67712f683eab3b14bcbe29429155d79be34b84cf21"
+    },
+    {
+      "path": "readback.log",
+      "bytes": 281,
+      "sha256": "37b37fb5cdc14c2e9d35eeec9f3f22bfb8837a355e63880c7f2a108fd34e1165"
+    },
+    {
+      "path": "evidence/bonded-relief-local-clearance-repair.json",
+      "bytes": 608,
+      "sha256": "2f8017dc10234acbeefc58ba4051f0f461ab8b2c47faa3b8ce892af3d471a88d"
+    },
+    {
+      "path": "evidence/bezel-service-path-repair.json",
+      "bytes": 13688,
+      "sha256": "d9c3ee57db94d01916f76c79ae0494ebef98bb2bb543739498f64cb88bc09803"
+    },
+    {
+      "path": "evidence/mute-nudge-access-repair.json",
+      "bytes": 663,
+      "sha256": "3887ae94a21a9448559ada5e25870e9ea21c6c69da8536b407d92ffb3c5761a7"
+    },
+    {
+      "path": "evidence/rear-torso-service-path-repair.json",
+      "bytes": 19278,
+      "sha256": "cd5c40d1bd242a6800773d053e2c6baf6ea94880b9d24d3390563e85f774e562"
+    },
+    {
+      "path": "evidence/lower-service-extension.json",
+      "bytes": 1902,
+      "sha256": "a8ab455c25ac1bcdf192ffe0e3a0cffef0a09143bd41b146cdb73e419a397e80"
+    },
+    {
+      "path": "evidence/tray-ear-cover-extension.json",
+      "bytes": 3588,
+      "sha256": "1b4a0ea263fd76f6a7ffa1c604411a647eca0facabe229872159152bc87f3a01"
+    },
+    {
+      "path": "evidence/audio-service-path-repair.json",
+      "bytes": 3187,
+      "sha256": "576e702303677cf8d63af20ada8ef5bc55eaa146e68ff948076b7b3b5a03cc29"
+    },
+    {
+      "path": "evidence/extended-closure-joints-repair.json",
+      "bytes": 1425,
+      "sha256": "3d8275b99b41c7c4bc682a3af9373730dddb74d46354bbb1802816a682731ffc"
+    },
+    {
+      "path": "evidence/extended-closures-static-review.json",
+      "bytes": 861,
+      "sha256": "f1b4b09b5f47bffdc223cab95dfac007f09d119f99449045d161f6203ad549d0"
+    },
+    {
+      "path": "clear_local_bonded_relief.py",
+      "bytes": 2086,
+      "sha256": "fa3b71f71ecd9b70519e903f470600203c94b127793d09216a6ef7bc48d140a5"
+    },
+    {
+      "path": "clear_removable_bezel_path.py",
+      "bytes": 3496,
+      "sha256": "025cf6c078f6742ea1d3909cb66c650149a6bd0dec4143de23c5e8c4ebb52c19"
+    },
+    {
+      "path": "clear_mute_nudge_access.py",
+      "bytes": 1803,
+      "sha256": "db8b568efb5de9e1b1d8bdcd41cf5d56ba3191edbc4d01adca63387ca8d2e112"
+    },
+    {
+      "path": "clear_rear_torso_service_path.py",
+      "bytes": 2863,
+      "sha256": "fca543faa81f225438926ebc18a3ea3afb6218abc6309e25e94c2203cbec8ecb"
+    },
+    {
+      "path": "extend_lower_service_cover.py",
+      "bytes": 4689,
+      "sha256": "6ae9dd326df980357e26d930c5638d0ddfbc9e3df089f5a63d04684d0cc008aa"
+    },
+    {
+      "path": "close_tray_ear_service_edges.py",
+      "bytes": 4149,
+      "sha256": "47e7d83aba90f314dc63ee1af72b6ed57f625b8c4dc131a51a8a20ef2c6562b0"
+    },
+    {
+      "path": "clear_audio_service_path.py",
+      "bytes": 3824,
+      "sha256": "d9611f5be168457604ddf8cdde0141b777ba8578d12a79c90688597d5f0e4b48"
+    },
+    {
+      "path": "clear_extended_closure_joints.py",
+      "bytes": 3264,
+      "sha256": "ce7db2616c89b12418427a65274ee736bfe72fc74b08a96e9bbc6cfea0358538"
+    },
+    {
+      "path": "check_extended_closures.py",
+      "bytes": 1725,
+      "sha256": "118fce6cdca711af922d0e25d3a8ea6858010d0d239079e95d4c138252033596"
+    },
+    {
+      "path": "sync_final_shell_metadata.py",
+      "bytes": 2208,
+      "sha256": "6fb6064be6d4707138ea7ad5410c797c915f4cd27acbc5bb6ed4933169cd7b18"
+    },
+    {
+      "path": "check_speaker_grille_occlusion.py",
+      "bytes": 4400,
+      "sha256": "0635f108c2f223781a554e211439934d00938411d1dcddb0b9cfc53259eb5900"
+    },
+    {
+      "path": "check_vent_occlusion.py",
+      "bytes": 2669,
+      "sha256": "85ba9b2cdddbc83a20516b1c0c2c715354646e602da1aa088fb8b934c0be0877"
+    },
+    {
+      "path": "check_preserved_mic_interfaces.py",
+      "bytes": 1723,
+      "sha256": "352d526dd0937065f0379abed2c36081bbf453df289fa71d73e1825947dd75fa"
+    },
+    {
+      "path": "freeze_delivery.py",
+      "bytes": 5728,
+      "sha256": "8978559a4f4013c8c18d7ca51487f1344fdf7bd17cb00beeb9d6c1f7accc69bc"
+    },
+    {
+      "path": "sync_final_four_low_parts.py",
+      "bytes": 9202,
+      "sha256": "cbc3af576b169298294b7d1e73c273401e7238be92f751872674ade9b2227ff3"
+    },
+    {
+      "path": "readback_final_four_low_parts.py",
+      "bytes": 3573,
+      "sha256": "6a194690549d0ed7e16405a7286a9041e4aa71a3d012628a104c75203a9b4e83"
+    },
+    {
+      "path": "evidence/final-four-low-parts-scene-sync.json",
+      "bytes": 109332,
+      "sha256": "bef09b4b43d000414e9d6de5580096c5c12daee78f01ce0ed9e3fb6f21d13e3b"
+    },
+    {
+      "path": "final-four-low-parts-sync.log",
+      "bytes": 43135,
+      "sha256": "875c3be614751598305c010bfd20619eb00369f8b17889d773d2d16687bb649e"
+    },
+    {
+      "path": "final-four-low-parts-readback.log",
+      "bytes": 288,
+      "sha256": "77dfb83e74bd9723e772f20a35097e69718916d3e87602f8276bf7f767a02907"
+    },
+    {
+      "path": "output/H5_skirt_shell_clearance.stl",
+      "bytes": 42854986,
+      "sha256": "6461c15792fb83f52ff335535feb814faa148888f9a9695abe61d296e934a1a8"
+    },
+    {
+      "path": "output/H5_torso_front_integrated_clearance.stl",
+      "bytes": 29896322,
+      "sha256": "a6b77d35bbeeb24096feef31c95ad68f5a2634cffc96d73d40a789b6a45504b5"
+    },
+    {
+      "path": "output/H5_torso_rear_clearance.stl",
+      "bytes": 8570053,
+      "sha256": "b5a4d65c9d24c058a039990fff67c2d92c563baec9606cee66f412027ea874ca"
+    },
+    {
+      "path": "output/H5_curved_perforated_cover_with_duct.stl",
+      "bytes": 12412098,
+      "sha256": "a66d395e048edecb38a334dca43ed6092546a6a70c1691591d59114d5ec6cea3"
+    },
+    {
+      "path": "output/H5_removable_curved_bezel.stl",
+      "bytes": 3767086,
+      "sha256": "704a14aaa1559ac82d9e9ce735d6e5a89693c5bed14355e39704b71414795fa3"
+    }
+  ],
+  "physical_print_parts": [
+    {
+      "path": "output/H5_skirt_shell_clearance.stl",
+      "bytes": 42854986,
+      "sha256": "6461c15792fb83f52ff335535feb814faa148888f9a9695abe61d296e934a1a8",
+      "name": "H5_skirt_shell_clearance",
+      "role": "physical_print_part_candidate",
+      "volume_mm3": 66804.05993043487,
+      "center_mass_mm": [
+        -0.16361469821310676,
+        -3.41099926307998,
+        104.17072650504043
+      ],
+      "source_coverage": "Skirt structural foundation Z76..164",
+      "closed_connected_solids": 1
+    },
+    {
+      "path": "output/H5_torso_front_integrated_clearance.stl",
+      "bytes": 29896322,
+      "sha256": "a6b77d35bbeeb24096feef31c95ad68f5a2634cffc96d73d40a789b6a45504b5",
+      "name": "H5_torso_front_integrated_clearance",
+      "role": "physical_print_part_candidate",
+      "volume_mm3": 16887.096256999295,
+      "center_mass_mm": [
+        -0.029529560297575645,
+        -8.632653137738634,
+        193.1033404051684
+      ],
+      "source_coverage": "central torso structural foundation Z164..220; separate decorative arms and legs excluded",
+      "closed_connected_solids": 1
+    },
+    {
+      "path": "output/H5_torso_rear_clearance.stl",
+      "bytes": 8570053,
+      "sha256": "b5a4d65c9d24c058a039990fff67c2d92c563baec9606cee66f412027ea874ca",
+      "name": "H5_torso_rear_clearance",
+      "role": "physical_print_part_candidate",
+      "volume_mm3": 9374.63499603582,
+      "center_mass_mm": [
+        0.5130316029557486,
+        14.234653173803396,
+        202.40321801612393
+      ],
+      "source_coverage": "central torso structural foundation Z164..220; separate decorative arms and legs excluded",
+      "closed_connected_solids": 1
+    },
+    {
+      "path": "output/H5_curved_perforated_cover_with_duct.stl",
+      "bytes": 12412098,
+      "sha256": "a66d395e048edecb38a334dca43ed6092546a6a70c1691591d59114d5ec6cea3",
+      "name": "H5_curved_perforated_cover_with_duct",
+      "role": "physical_print_part_candidate",
+      "volume_mm3": 9735.007133158655,
+      "center_mass_mm": [
+        0.19574486208940586,
+        24.988017177874074,
+        118.40408480147012
+      ],
+      "source_coverage": "rear removable service closure",
+      "closed_connected_solids": 1
+    },
+    {
+      "path": "output/H5_removable_curved_bezel.stl",
+      "bytes": 3767086,
+      "sha256": "704a14aaa1559ac82d9e9ce735d6e5a89693c5bed14355e39704b71414795fa3",
+      "name": "H5_removable_curved_bezel",
+      "role": "physical_print_part_candidate",
+      "volume_mm3": 2206.3683415085266,
+      "center_mass_mm": [
+        -0.03097211148015706,
+        23.53555272571216,
+        115.6293329336943
+      ],
+      "source_coverage": "rear removable service closure",
+      "closed_connected_solids": 1
+    }
+  ],
+  "source_reference_groups": [
+    {
+      "role": "decorative_unclosed_reference",
+      "sources": "Head, hair, clothing trim, ribbons, whale tail and other original non-Body/Skirt meshes",
+      "identity": "64 geometry/topology/UV hashes unchanged after uniform1.20 scale"
+    },
+    {
+      "role": "decorative_unclosed_reference",
+      "sources": "Remaining Body including arms, hands, legs, shoes plus separated rear Body decoration; remaining Skirt apron/ruffles",
+      "coverage_limit": "Central structural torso Z164..220 and skirt foundation Z76..164 already counted as physical parts; do not add the former entire Body/Skirt mass again."
+    }
+  ],
+  "integrated_construction_not_counted_twice": [
+    "H5_MicLeft_MIC_front_cradle",
+    "H5_MicRight_MIC_front_cradle"
+  ],
+  "grille": {
+    "holes": 81,
+    "diameter_mm": 2.4,
+    "projected_area_mm2": 365.3898014531235,
+    "old_area_reduction_fraction": 0.25688073394495414,
+    "min_nominal_web_mm": 0.8,
+    "sampled_5mm_projection_clear": true,
+    "sound_pressure_or_tone_verified": false
+  },
+  "limits": [
+    "Whole character decoration not fully thickened/printable.",
+    "Closed-part validation is not assembly, material, strength, acoustic, thermal, RF or manufacturing release.",
+    "Actual upper thermal slots retain local near-decoration obstruction, recorded separately.",
+    "Source license remainsCCBY-NC-SA4.0;commercial use not authorized by this deliverable."
+  ],
+  "dependency_note": "Packed blend/GLB are self-contained viewing/editing artifacts; full regeneration also uses original H1R3e and H4 construction inputs retained in this workspace/prior project packages.",
+  "final_native_source_sync": {
+    "interface_sha256": "dc8457a65326a19d177f0a5e289afb9e985900c66fc465b3cef719b7e1673a76",
+    "root_report_inputs": [
+      {
+        "path": "internals-report.json",
+        "sha256": "59d483a30d10f05bf85ecb4d678e58ce6df5893d7a06c05a6af85cc246990c47",
+        "count": 188
+      },
+      {
+        "path": "support/cad-report.json",
+        "sha256": "38c8560eba42a7cf63fdb0ef2006b5a1b199720ab14b0b9d553dbd5147454785",
+        "count": 47
+      },
+      {
+        "path": "harness-report.json",
+        "sha256": "65c72ff8bbf270f753fc82e3f7015477b8dec457380f9b208ab0140e49f28322",
+        "count": 60
+      },
+      {
+        "path": "cover-hardware-report.json",
+        "sha256": "14a0226622cb0edfe10fbf666fda3e45400f0899b5846b23b48e4f947a454b83",
+        "count": 8
+      },
+      {
+        "path": "torso-hardware-report.json",
+        "sha256": "ae7bef58ef7f78d454a6eb239aa915c8d82fb25558a6a040c97a72fce3b28a8f",
+        "count": 4
+      }
+    ],
+    "real_relocations": 4,
+    "API_quantized_envelopes": 4,
+    "five_shell_STLs_unchanged": true,
+    "all_role_artwork_geometry_UV_matrix_materials_unchanged": true,
+    "report": "evidence/final-four-low-parts-scene-sync.json",
+    "historical_artifacts": "evidence\\history-final-native-four-low-parts-before-sync"
+  }
+}

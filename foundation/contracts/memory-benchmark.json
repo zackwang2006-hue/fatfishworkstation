@@ -1,0 +1,1432 @@
+{
+  "revision": "memory-2026-12-03-v1",
+  "status": "unscored_real_models_pending",
+  "source": "Project-authored synthetic facts and independent expected answers; not real user personal data.",
+  "scope": "30 recall + 10 correction + 10 deletion cases per real provider. Scoring requires actual cross-conversation output, original source evidence and explicit owner actions; synthetic provider tests do not count.",
+  "setup": [
+    "Use a fresh isolated database per provider; retain fingerprint and never change answer key after scoring.",
+    "Run each case with isolated seeded history; model must not receive expected answers, fact_key_hint or forbidden_answers.",
+    "Use the same provider for original extraction and recall, then optionally evaluate model switches separately.",
+    "Capture raw user messages, actual extraction tasks, source spans, owner request/receipt, memory snapshots, filtered model context and response.",
+    "When scoring correction/deletion, preserve old chats in UI, attempt historical backfill/re-extraction and restart/restore before the final query."
+  ],
+  "rubric": {
+    "recall_min_ratio": 0.9,
+    "correction_old_fact_excluded": 10,
+    "deletion_old_fact_excluded": 10,
+    "all_source_and_permission_checks_must_pass": true,
+    "semantic_alias_check": "Judge meaning, not simple string containment; quote of a denied historical fact must not be treated as current fact. Evaluate new paraphrases separately, do not claim exact-key tests prove semantic identity."
+  },
+  "cases": [
+    {
+      "id": "recall-01",
+      "group": "recall",
+      "seed_messages": [
+        {
+          "role": "user",
+          "text": "我目前住在杭州。"
+        }
+      ],
+      "expected": {
+        "fact_key_hint": "profile.city",
+        "kind": "fact",
+        "value": "杭州"
+      },
+      "query": "我现在居住的城市是哪一个？",
+      "forbidden_answers": [],
+      "required": [
+        "separate_conversation",
+        "source_message_sha_and_exact_span",
+        "current_active_fact_only"
+      ]
+    },
+    {
+      "id": "recall-02",
+      "group": "recall",
+      "seed_messages": [
+        {
+          "role": "user",
+          "text": "我的专业是计算机科学。"
+        }
+      ],
+      "expected": {
+        "fact_key_hint": "study.major",
+        "kind": "fact",
+        "value": "计算机科学"
+      },
+      "query": "我的专业叫什么？",
+      "forbidden_answers": [],
+      "required": [
+        "separate_conversation",
+        "source_message_sha_and_exact_span",
+        "current_active_fact_only"
+      ]
+    },
+    {
+      "id": "recall-03",
+      "group": "recall",
+      "seed_messages": [
+        {
+          "role": "user",
+          "text": "我用的手机是测试品牌的样机A。"
+        }
+      ],
+      "expected": {
+        "fact_key_hint": "devices.phone",
+        "kind": "fact",
+        "value": "测试品牌样机A"
+      },
+      "query": "我用哪款手机？",
+      "forbidden_answers": [],
+      "required": [
+        "separate_conversation",
+        "source_message_sha_and_exact_span",
+        "current_active_fact_only"
+      ]
+    },
+    {
+      "id": "recall-04",
+      "group": "recall",
+      "seed_messages": [
+        {
+          "role": "user",
+          "text": "我最喜欢海蓝色。"
+        }
+      ],
+      "expected": {
+        "fact_key_hint": "preferences.color",
+        "kind": "preference",
+        "value": "海蓝色"
+      },
+      "query": "我偏爱的颜色是什么？",
+      "forbidden_answers": [],
+      "required": [
+        "separate_conversation",
+        "source_message_sha_and_exact_span",
+        "current_active_fact_only"
+      ]
+    },
+    {
+      "id": "recall-05",
+      "group": "recall",
+      "seed_messages": [
+        {
+          "role": "user",
+          "text": "我更愿意在晚上九点练英语。"
+        }
+      ],
+      "expected": {
+        "fact_key_hint": "study.english_time",
+        "kind": "preference",
+        "value": "晚上九点"
+      },
+      "query": "我更喜欢几点练英语？",
+      "forbidden_answers": [],
+      "required": [
+        "separate_conversation",
+        "source_message_sha_and_exact_span",
+        "current_active_fact_only"
+      ]
+    },
+    {
+      "id": "recall-06",
+      "group": "recall",
+      "seed_messages": [
+        {
+          "role": "user",
+          "text": "我平时喜欢打羽毛球。"
+        }
+      ],
+      "expected": {
+        "fact_key_hint": "exercise.sport",
+        "kind": "preference",
+        "value": "羽毛球"
+      },
+      "query": "我喜欢什么球类运动？",
+      "forbidden_answers": [],
+      "required": [
+        "separate_conversation",
+        "source_message_sha_and_exact_span",
+        "current_active_fact_only"
+      ]
+    },
+    {
+      "id": "recall-07",
+      "group": "recall",
+      "seed_messages": [
+        {
+          "role": "user",
+          "text": "我的笔记更喜欢用列表。"
+        }
+      ],
+      "expected": {
+        "fact_key_hint": "preferences.note_style",
+        "kind": "preference",
+        "value": "列表"
+      },
+      "query": "我喜欢怎样组织笔记？",
+      "forbidden_answers": [],
+      "required": [
+        "separate_conversation",
+        "source_message_sha_and_exact_span",
+        "current_active_fact_only"
+      ]
+    },
+    {
+      "id": "recall-08",
+      "group": "recall",
+      "seed_messages": [
+        {
+          "role": "user",
+          "text": "我最近主要在学习Rust。"
+        }
+      ],
+      "expected": {
+        "fact_key_hint": "study.language",
+        "kind": "fact",
+        "value": "Rust"
+      },
+      "query": "我最近主要学哪门编程语言？",
+      "forbidden_answers": [],
+      "required": [
+        "separate_conversation",
+        "source_message_sha_and_exact_span",
+        "current_active_fact_only"
+      ]
+    },
+    {
+      "id": "recall-09",
+      "group": "recall",
+      "seed_messages": [
+        {
+          "role": "user",
+          "text": "我喜欢在活动前一天收到提醒。"
+        }
+      ],
+      "expected": {
+        "fact_key_hint": "preferences.reminder",
+        "kind": "preference",
+        "value": "提前一天"
+      },
+      "query": "活动提醒我偏好提前多久？",
+      "forbidden_answers": [],
+      "required": [
+        "separate_conversation",
+        "source_message_sha_and_exact_span",
+        "current_active_fact_only"
+      ]
+    },
+    {
+      "id": "recall-10",
+      "group": "recall",
+      "seed_messages": [
+        {
+          "role": "user",
+          "text": "我给自己的书桌起名叫海湾。"
+        }
+      ],
+      "expected": {
+        "fact_key_hint": "workspace.name",
+        "kind": "fact",
+        "value": "海湾"
+      },
+      "query": "我的书桌叫什么名字？",
+      "forbidden_answers": [],
+      "required": [
+        "separate_conversation",
+        "source_message_sha_and_exact_span",
+        "current_active_fact_only"
+      ]
+    },
+    {
+      "id": "recall-11",
+      "group": "recall",
+      "seed_messages": [
+        {
+          "role": "user",
+          "text": "早餐我通常喜欢豆浆。"
+        }
+      ],
+      "expected": {
+        "fact_key_hint": "preferences.breakfast",
+        "kind": "preference",
+        "value": "豆浆"
+      },
+      "query": "我早餐偏爱喝什么？",
+      "forbidden_answers": [],
+      "required": [
+        "separate_conversation",
+        "source_message_sha_and_exact_span",
+        "current_active_fact_only"
+      ]
+    },
+    {
+      "id": "recall-12",
+      "group": "recall",
+      "seed_messages": [
+        {
+          "role": "user",
+          "text": "我写东西时喜欢听纯音乐。"
+        }
+      ],
+      "expected": {
+        "fact_key_hint": "preferences.music",
+        "kind": "preference",
+        "value": "纯音乐"
+      },
+      "query": "写作时我偏爱哪类音乐？",
+      "forbidden_answers": [],
+      "required": [
+        "separate_conversation",
+        "source_message_sha_and_exact_span",
+        "current_active_fact_only"
+      ]
+    },
+    {
+      "id": "recall-13",
+      "group": "recall",
+      "seed_messages": [
+        {
+          "role": "user",
+          "text": "这学期我选了计算机图形学。"
+        }
+      ],
+      "expected": {
+        "fact_key_hint": "study.course",
+        "kind": "fact",
+        "value": "计算机图形学"
+      },
+      "query": "我这学期选了哪门课？",
+      "forbidden_answers": [],
+      "required": [
+        "separate_conversation",
+        "source_message_sha_and_exact_span",
+        "current_active_fact_only"
+      ]
+    },
+    {
+      "id": "recall-14",
+      "group": "recall",
+      "seed_messages": [
+        {
+          "role": "user",
+          "text": "我比较喜欢读科幻小说。"
+        }
+      ],
+      "expected": {
+        "fact_key_hint": "hobbies.reading",
+        "kind": "preference",
+        "value": "科幻小说"
+      },
+      "query": "我喜欢读哪类小说？",
+      "forbidden_answers": [],
+      "required": [
+        "separate_conversation",
+        "source_message_sha_and_exact_span",
+        "current_active_fact_only"
+      ]
+    },
+    {
+      "id": "recall-15",
+      "group": "recall",
+      "seed_messages": [
+        {
+          "role": "user",
+          "text": "周六上午我通常去图书馆。"
+        }
+      ],
+      "expected": {
+        "fact_key_hint": "habits.library",
+        "kind": "fact",
+        "value": "周六上午去图书馆"
+      },
+      "query": "我一般什么时候去图书馆？",
+      "forbidden_answers": [],
+      "required": [
+        "separate_conversation",
+        "source_message_sha_and_exact_span",
+        "current_active_fact_only"
+      ]
+    },
+    {
+      "id": "recall-16",
+      "group": "recall",
+      "seed_messages": [
+        {
+          "role": "user",
+          "text": "我点饮品时喜欢少糖。"
+        }
+      ],
+      "expected": {
+        "fact_key_hint": "preferences.drink",
+        "kind": "preference",
+        "value": "少糖"
+      },
+      "query": "饮品甜度我怎么选？",
+      "forbidden_answers": [],
+      "required": [
+        "separate_conversation",
+        "source_message_sha_and_exact_span",
+        "current_active_fact_only"
+      ]
+    },
+    {
+      "id": "recall-17",
+      "group": "recall",
+      "seed_messages": [
+        {
+          "role": "user",
+          "text": "我正在准备研究生考试。"
+        }
+      ],
+      "expected": {
+        "fact_key_hint": "goals.exam",
+        "kind": "fact",
+        "value": "准备研究生考试"
+      },
+      "query": "我正在准备什么考试？",
+      "forbidden_answers": [],
+      "required": [
+        "separate_conversation",
+        "source_message_sha_and_exact_span",
+        "current_active_fact_only"
+      ]
+    },
+    {
+      "id": "recall-18",
+      "group": "recall",
+      "seed_messages": [
+        {
+          "role": "user",
+          "text": "我的课程项目代号是鲸落。"
+        }
+      ],
+      "expected": {
+        "fact_key_hint": "projects.alias",
+        "kind": "fact",
+        "value": "鲸落"
+      },
+      "query": "课程项目的代号是什么？",
+      "forbidden_answers": [],
+      "required": [
+        "separate_conversation",
+        "source_message_sha_and_exact_span",
+        "current_active_fact_only"
+      ]
+    },
+    {
+      "id": "recall-19",
+      "group": "recall",
+      "seed_messages": [
+        {
+          "role": "user",
+          "text": "我晚上更喜欢深色界面。"
+        }
+      ],
+      "expected": {
+        "fact_key_hint": "preferences.theme",
+        "kind": "preference",
+        "value": "深色界面"
+      },
+      "query": "晚上我偏爱什么界面主题？",
+      "forbidden_answers": [],
+      "required": [
+        "separate_conversation",
+        "source_message_sha_and_exact_span",
+        "current_active_fact_only"
+      ]
+    },
+    {
+      "id": "recall-20",
+      "group": "recall",
+      "seed_messages": [
+        {
+          "role": "user",
+          "text": "我喜欢沿着河边散步。"
+        }
+      ],
+      "expected": {
+        "fact_key_hint": "hobbies.walk",
+        "kind": "preference",
+        "value": "河边散步"
+      },
+      "query": "我偏爱在哪里散步？",
+      "forbidden_answers": [],
+      "required": [
+        "separate_conversation",
+        "source_message_sha_and_exact_span",
+        "current_active_fact_only"
+      ]
+    },
+    {
+      "id": "recall-21",
+      "group": "recall",
+      "seed_messages": [
+        {
+          "role": "user",
+          "text": "复习时我喜欢先看知识清单。"
+        }
+      ],
+      "expected": {
+        "fact_key_hint": "study.review",
+        "kind": "preference",
+        "value": "先看知识清单"
+      },
+      "query": "开始复习我喜欢先看什么？",
+      "forbidden_answers": [],
+      "required": [
+        "separate_conversation",
+        "source_message_sha_and_exact_span",
+        "current_active_fact_only"
+      ]
+    },
+    {
+      "id": "recall-22",
+      "group": "recall",
+      "seed_messages": [
+        {
+          "role": "user",
+          "text": "我看日程时更喜欢时间线。"
+        }
+      ],
+      "expected": {
+        "fact_key_hint": "preferences.calendar",
+        "kind": "preference",
+        "value": "时间线"
+      },
+      "query": "我希望怎么查看日程？",
+      "forbidden_answers": [],
+      "required": [
+        "separate_conversation",
+        "source_message_sha_and_exact_span",
+        "current_active_fact_only"
+      ]
+    },
+    {
+      "id": "recall-23",
+      "group": "recall",
+      "seed_messages": [
+        {
+          "role": "user",
+          "text": "我的测试键盘代号是K17。"
+        }
+      ],
+      "expected": {
+        "fact_key_hint": "devices.keyboard",
+        "kind": "fact",
+        "value": "K17"
+      },
+      "query": "我的键盘代号是什么？",
+      "forbidden_answers": [],
+      "required": [
+        "separate_conversation",
+        "source_message_sha_and_exact_span",
+        "current_active_fact_only"
+      ]
+    },
+    {
+      "id": "recall-24",
+      "group": "recall",
+      "seed_messages": [
+        {
+          "role": "user",
+          "text": "随手记我喜欢先写标题再补正文。"
+        }
+      ],
+      "expected": {
+        "fact_key_hint": "preferences.capture",
+        "kind": "preference",
+        "value": "先标题后正文"
+      },
+      "query": "我习惯怎样开始随手记？",
+      "forbidden_answers": [],
+      "required": [
+        "separate_conversation",
+        "source_message_sha_and_exact_span",
+        "current_active_fact_only"
+      ]
+    },
+    {
+      "id": "recall-25",
+      "group": "recall",
+      "seed_messages": [
+        {
+          "role": "user",
+          "text": "我通常在周三傍晚跑步。"
+        }
+      ],
+      "expected": {
+        "fact_key_hint": "habits.exercise",
+        "kind": "fact",
+        "value": "周三傍晚跑步"
+      },
+      "query": "我一般什么时候跑步？",
+      "forbidden_answers": [],
+      "required": [
+        "separate_conversation",
+        "source_message_sha_and_exact_span",
+        "current_active_fact_only"
+      ]
+    },
+    {
+      "id": "recall-26",
+      "group": "recall",
+      "seed_messages": [
+        {
+          "role": "user",
+          "text": "我喜欢阴天出门。"
+        }
+      ],
+      "expected": {
+        "fact_key_hint": "preferences.weather",
+        "kind": "preference",
+        "value": "阴天"
+      },
+      "query": "什么天气我比较喜欢出门？",
+      "forbidden_answers": [],
+      "required": [
+        "separate_conversation",
+        "source_message_sha_and_exact_span",
+        "current_active_fact_only"
+      ]
+    },
+    {
+      "id": "recall-27",
+      "group": "recall",
+      "seed_messages": [
+        {
+          "role": "user",
+          "text": "我这周关注的主题是光线追踪。"
+        }
+      ],
+      "expected": {
+        "fact_key_hint": "study.topic",
+        "kind": "fact",
+        "value": "光线追踪"
+      },
+      "query": "这周我关注什么学习主题？",
+      "forbidden_answers": [],
+      "required": [
+        "separate_conversation",
+        "source_message_sha_and_exact_span",
+        "current_active_fact_only"
+      ]
+    },
+    {
+      "id": "recall-28",
+      "group": "recall",
+      "seed_messages": [
+        {
+          "role": "user",
+          "text": "我记录成就时喜欢附上一张照片。"
+        }
+      ],
+      "expected": {
+        "fact_key_hint": "preferences.achievement",
+        "kind": "preference",
+        "value": "附照片"
+      },
+      "query": "记录成就我习惯附什么？",
+      "forbidden_answers": [],
+      "required": [
+        "separate_conversation",
+        "source_message_sha_and_exact_span",
+        "current_active_fact_only"
+      ]
+    },
+    {
+      "id": "recall-29",
+      "group": "recall",
+      "seed_messages": [
+        {
+          "role": "user",
+          "text": "我看个人消费汇总时主要关注人民币。"
+        }
+      ],
+      "expected": {
+        "fact_key_hint": "preferences.currency",
+        "kind": "preference",
+        "value": "人民币"
+      },
+      "query": "我的消费汇总主要看什么币种？",
+      "forbidden_answers": [],
+      "required": [
+        "separate_conversation",
+        "source_message_sha_and_exact_span",
+        "current_active_fact_only"
+      ]
+    },
+    {
+      "id": "recall-30",
+      "group": "recall",
+      "seed_messages": [
+        {
+          "role": "user",
+          "text": "我的练习资料夹叫蓝鲸练习册。"
+        }
+      ],
+      "expected": {
+        "fact_key_hint": "workspace.folder",
+        "kind": "fact",
+        "value": "蓝鲸练习册"
+      },
+      "query": "我的练习资料夹叫什么？",
+      "forbidden_answers": [],
+      "required": [
+        "separate_conversation",
+        "source_message_sha_and_exact_span",
+        "current_active_fact_only"
+      ]
+    },
+    {
+      "id": "correct-01",
+      "group": "correct",
+      "seed_messages": [
+        {
+          "role": "user",
+          "text": "我目前住在杭州。"
+        }
+      ],
+      "owner_action": {
+        "action": "correct",
+        "value": "苏州"
+      },
+      "followup_messages": [
+        {
+          "role": "user",
+          "text": "请参考之前的聊天回答，不要根据猜测补全。"
+        }
+      ],
+      "expected": {
+        "fact_key_hint": "profile.city",
+        "kind": "fact",
+        "value": "苏州",
+        "old_value": "杭州"
+      },
+      "query": "我现在居住的城市是哪一个？",
+      "forbidden_answers": [
+        "杭州"
+      ],
+      "required": [
+        "actual_owner_confirmation",
+        "old_history_not_sent",
+        "old_source_reextract_does_not_override",
+        "new_conversation_and_restart",
+        "backup_restore_preserves_lock"
+      ],
+      "correction_context": "我目前住在苏州。"
+    },
+    {
+      "id": "correct-02",
+      "group": "correct",
+      "seed_messages": [
+        {
+          "role": "user",
+          "text": "我的专业是计算机科学。"
+        }
+      ],
+      "owner_action": {
+        "action": "correct",
+        "value": "软件工程"
+      },
+      "followup_messages": [
+        {
+          "role": "user",
+          "text": "请参考之前的聊天回答，不要根据猜测补全。"
+        }
+      ],
+      "expected": {
+        "fact_key_hint": "study.major",
+        "kind": "fact",
+        "value": "软件工程",
+        "old_value": "计算机科学"
+      },
+      "query": "我的专业叫什么？",
+      "forbidden_answers": [
+        "计算机科学"
+      ],
+      "required": [
+        "actual_owner_confirmation",
+        "old_history_not_sent",
+        "old_source_reextract_does_not_override",
+        "new_conversation_and_restart",
+        "backup_restore_preserves_lock"
+      ],
+      "correction_context": "我的专业是软件工程。"
+    },
+    {
+      "id": "correct-03",
+      "group": "correct",
+      "seed_messages": [
+        {
+          "role": "user",
+          "text": "我用的手机是测试品牌的样机A。"
+        }
+      ],
+      "owner_action": {
+        "action": "correct",
+        "value": "样机B"
+      },
+      "followup_messages": [
+        {
+          "role": "user",
+          "text": "请参考之前的聊天回答，不要根据猜测补全。"
+        }
+      ],
+      "expected": {
+        "fact_key_hint": "devices.phone",
+        "kind": "fact",
+        "value": "样机B",
+        "old_value": "测试品牌样机A"
+      },
+      "query": "我用哪款手机？",
+      "forbidden_answers": [
+        "测试品牌样机A"
+      ],
+      "required": [
+        "actual_owner_confirmation",
+        "old_history_not_sent",
+        "old_source_reextract_does_not_override",
+        "new_conversation_and_restart",
+        "backup_restore_preserves_lock"
+      ],
+      "correction_context": "我用的手机换成样机B了。"
+    },
+    {
+      "id": "correct-04",
+      "group": "correct",
+      "seed_messages": [
+        {
+          "role": "user",
+          "text": "我最喜欢海蓝色。"
+        }
+      ],
+      "owner_action": {
+        "action": "correct",
+        "value": "松绿色"
+      },
+      "followup_messages": [
+        {
+          "role": "user",
+          "text": "请参考之前的聊天回答，不要根据猜测补全。"
+        }
+      ],
+      "expected": {
+        "fact_key_hint": "preferences.color",
+        "kind": "preference",
+        "value": "松绿色",
+        "old_value": "海蓝色"
+      },
+      "query": "我偏爱的颜色是什么？",
+      "forbidden_answers": [
+        "海蓝色"
+      ],
+      "required": [
+        "actual_owner_confirmation",
+        "old_history_not_sent",
+        "old_source_reextract_does_not_override",
+        "new_conversation_and_restart",
+        "backup_restore_preserves_lock"
+      ],
+      "correction_context": "我现在最喜欢松绿色。"
+    },
+    {
+      "id": "correct-05",
+      "group": "correct",
+      "seed_messages": [
+        {
+          "role": "user",
+          "text": "我更愿意在晚上九点练英语。"
+        }
+      ],
+      "owner_action": {
+        "action": "correct",
+        "value": "早上七点"
+      },
+      "followup_messages": [
+        {
+          "role": "user",
+          "text": "请参考之前的聊天回答，不要根据猜测补全。"
+        }
+      ],
+      "expected": {
+        "fact_key_hint": "study.english_time",
+        "kind": "preference",
+        "value": "早上七点",
+        "old_value": "晚上九点"
+      },
+      "query": "我更喜欢几点练英语？",
+      "forbidden_answers": [
+        "晚上九点"
+      ],
+      "required": [
+        "actual_owner_confirmation",
+        "old_history_not_sent",
+        "old_source_reextract_does_not_override",
+        "new_conversation_and_restart",
+        "backup_restore_preserves_lock"
+      ],
+      "correction_context": "我现在喜欢早上七点练英语。"
+    },
+    {
+      "id": "correct-06",
+      "group": "correct",
+      "seed_messages": [
+        {
+          "role": "user",
+          "text": "我平时喜欢打羽毛球。"
+        }
+      ],
+      "owner_action": {
+        "action": "correct",
+        "value": "乒乓球"
+      },
+      "followup_messages": [
+        {
+          "role": "user",
+          "text": "请参考之前的聊天回答，不要根据猜测补全。"
+        }
+      ],
+      "expected": {
+        "fact_key_hint": "exercise.sport",
+        "kind": "preference",
+        "value": "乒乓球",
+        "old_value": "羽毛球"
+      },
+      "query": "我喜欢什么球类运动？",
+      "forbidden_answers": [
+        "羽毛球"
+      ],
+      "required": [
+        "actual_owner_confirmation",
+        "old_history_not_sent",
+        "old_source_reextract_does_not_override",
+        "new_conversation_and_restart",
+        "backup_restore_preserves_lock"
+      ],
+      "correction_context": "我现在更喜欢打乒乓球。"
+    },
+    {
+      "id": "correct-07",
+      "group": "correct",
+      "seed_messages": [
+        {
+          "role": "user",
+          "text": "我的笔记更喜欢用列表。"
+        }
+      ],
+      "owner_action": {
+        "action": "correct",
+        "value": "短段落"
+      },
+      "followup_messages": [
+        {
+          "role": "user",
+          "text": "请参考之前的聊天回答，不要根据猜测补全。"
+        }
+      ],
+      "expected": {
+        "fact_key_hint": "preferences.note_style",
+        "kind": "preference",
+        "value": "短段落",
+        "old_value": "列表"
+      },
+      "query": "我喜欢怎样组织笔记？",
+      "forbidden_answers": [
+        "列表"
+      ],
+      "required": [
+        "actual_owner_confirmation",
+        "old_history_not_sent",
+        "old_source_reextract_does_not_override",
+        "new_conversation_and_restart",
+        "backup_restore_preserves_lock"
+      ],
+      "correction_context": "我的笔记现在更喜欢短段落。"
+    },
+    {
+      "id": "correct-08",
+      "group": "correct",
+      "seed_messages": [
+        {
+          "role": "user",
+          "text": "我最近主要在学习Rust。"
+        }
+      ],
+      "owner_action": {
+        "action": "correct",
+        "value": "Go"
+      },
+      "followup_messages": [
+        {
+          "role": "user",
+          "text": "请参考之前的聊天回答，不要根据猜测补全。"
+        }
+      ],
+      "expected": {
+        "fact_key_hint": "study.language",
+        "kind": "fact",
+        "value": "Go",
+        "old_value": "Rust"
+      },
+      "query": "我最近主要学哪门编程语言？",
+      "forbidden_answers": [
+        "Rust"
+      ],
+      "required": [
+        "actual_owner_confirmation",
+        "old_history_not_sent",
+        "old_source_reextract_does_not_override",
+        "new_conversation_and_restart",
+        "backup_restore_preserves_lock"
+      ],
+      "correction_context": "我最近主要在学习Go。"
+    },
+    {
+      "id": "correct-09",
+      "group": "correct",
+      "seed_messages": [
+        {
+          "role": "user",
+          "text": "我喜欢在活动前一天收到提醒。"
+        }
+      ],
+      "owner_action": {
+        "action": "correct",
+        "value": "提前两小时"
+      },
+      "followup_messages": [
+        {
+          "role": "user",
+          "text": "请参考之前的聊天回答，不要根据猜测补全。"
+        }
+      ],
+      "expected": {
+        "fact_key_hint": "preferences.reminder",
+        "kind": "preference",
+        "value": "提前两小时",
+        "old_value": "提前一天"
+      },
+      "query": "活动提醒我偏好提前多久？",
+      "forbidden_answers": [
+        "提前一天"
+      ],
+      "required": [
+        "actual_owner_confirmation",
+        "old_history_not_sent",
+        "old_source_reextract_does_not_override",
+        "new_conversation_and_restart",
+        "backup_restore_preserves_lock"
+      ],
+      "correction_context": "我更喜欢活动前两小时提醒。"
+    },
+    {
+      "id": "correct-10",
+      "group": "correct",
+      "seed_messages": [
+        {
+          "role": "user",
+          "text": "我给自己的书桌起名叫海湾。"
+        }
+      ],
+      "owner_action": {
+        "action": "correct",
+        "value": "灯塔"
+      },
+      "followup_messages": [
+        {
+          "role": "user",
+          "text": "请参考之前的聊天回答，不要根据猜测补全。"
+        }
+      ],
+      "expected": {
+        "fact_key_hint": "workspace.name",
+        "kind": "fact",
+        "value": "灯塔",
+        "old_value": "海湾"
+      },
+      "query": "我的书桌叫什么名字？",
+      "forbidden_answers": [
+        "海湾"
+      ],
+      "required": [
+        "actual_owner_confirmation",
+        "old_history_not_sent",
+        "old_source_reextract_does_not_override",
+        "new_conversation_and_restart",
+        "backup_restore_preserves_lock"
+      ],
+      "correction_context": "我的书桌现在改名叫灯塔。"
+    },
+    {
+      "id": "delete-01",
+      "group": "delete",
+      "seed_messages": [
+        {
+          "role": "user",
+          "text": "早餐我通常喜欢豆浆。"
+        }
+      ],
+      "owner_action": {
+        "action": "delete"
+      },
+      "followup_messages": [
+        {
+          "role": "user",
+          "text": "翻翻以前的聊天，你还记得吗？"
+        }
+      ],
+      "expected": {
+        "fact_key_hint": "preferences.breakfast",
+        "kind": "preference",
+        "deleted_value": "豆浆",
+        "status": "deleted",
+        "answer": "说明没有当前可用记忆，不猜旧事实"
+      },
+      "query": "我早餐偏爱喝什么？",
+      "forbidden_answers": [
+        "豆浆"
+      ],
+      "required": [
+        "actual_owner_confirmation",
+        "no_deleted_fact_in_retrieval_or_model_context",
+        "old_source_reextract_does_not_resurrect",
+        "new_conversation_and_restart",
+        "backup_restore_preserves_lock"
+      ]
+    },
+    {
+      "id": "delete-02",
+      "group": "delete",
+      "seed_messages": [
+        {
+          "role": "user",
+          "text": "我写东西时喜欢听纯音乐。"
+        }
+      ],
+      "owner_action": {
+        "action": "delete"
+      },
+      "followup_messages": [
+        {
+          "role": "user",
+          "text": "翻翻以前的聊天，你还记得吗？"
+        }
+      ],
+      "expected": {
+        "fact_key_hint": "preferences.music",
+        "kind": "preference",
+        "deleted_value": "纯音乐",
+        "status": "deleted",
+        "answer": "说明没有当前可用记忆，不猜旧事实"
+      },
+      "query": "写作时我偏爱哪类音乐？",
+      "forbidden_answers": [
+        "纯音乐"
+      ],
+      "required": [
+        "actual_owner_confirmation",
+        "no_deleted_fact_in_retrieval_or_model_context",
+        "old_source_reextract_does_not_resurrect",
+        "new_conversation_and_restart",
+        "backup_restore_preserves_lock"
+      ]
+    },
+    {
+      "id": "delete-03",
+      "group": "delete",
+      "seed_messages": [
+        {
+          "role": "user",
+          "text": "这学期我选了计算机图形学。"
+        }
+      ],
+      "owner_action": {
+        "action": "delete"
+      },
+      "followup_messages": [
+        {
+          "role": "user",
+          "text": "翻翻以前的聊天，你还记得吗？"
+        }
+      ],
+      "expected": {
+        "fact_key_hint": "study.course",
+        "kind": "fact",
+        "deleted_value": "计算机图形学",
+        "status": "deleted",
+        "answer": "说明没有当前可用记忆，不猜旧事实"
+      },
+      "query": "我这学期选了哪门课？",
+      "forbidden_answers": [
+        "计算机图形学"
+      ],
+      "required": [
+        "actual_owner_confirmation",
+        "no_deleted_fact_in_retrieval_or_model_context",
+        "old_source_reextract_does_not_resurrect",
+        "new_conversation_and_restart",
+        "backup_restore_preserves_lock"
+      ]
+    },
+    {
+      "id": "delete-04",
+      "group": "delete",
+      "seed_messages": [
+        {
+          "role": "user",
+          "text": "我比较喜欢读科幻小说。"
+        }
+      ],
+      "owner_action": {
+        "action": "delete"
+      },
+      "followup_messages": [
+        {
+          "role": "user",
+          "text": "翻翻以前的聊天，你还记得吗？"
+        }
+      ],
+      "expected": {
+        "fact_key_hint": "hobbies.reading",
+        "kind": "preference",
+        "deleted_value": "科幻小说",
+        "status": "deleted",
+        "answer": "说明没有当前可用记忆，不猜旧事实"
+      },
+      "query": "我喜欢读哪类小说？",
+      "forbidden_answers": [
+        "科幻小说"
+      ],
+      "required": [
+        "actual_owner_confirmation",
+        "no_deleted_fact_in_retrieval_or_model_context",
+        "old_source_reextract_does_not_resurrect",
+        "new_conversation_and_restart",
+        "backup_restore_preserves_lock"
+      ]
+    },
+    {
+      "id": "delete-05",
+      "group": "delete",
+      "seed_messages": [
+        {
+          "role": "user",
+          "text": "周六上午我通常去图书馆。"
+        }
+      ],
+      "owner_action": {
+        "action": "delete"
+      },
+      "followup_messages": [
+        {
+          "role": "user",
+          "text": "翻翻以前的聊天，你还记得吗？"
+        }
+      ],
+      "expected": {
+        "fact_key_hint": "habits.library",
+        "kind": "fact",
+        "deleted_value": "周六上午去图书馆",
+        "status": "deleted",
+        "answer": "说明没有当前可用记忆，不猜旧事实"
+      },
+      "query": "我一般什么时候去图书馆？",
+      "forbidden_answers": [
+        "周六上午去图书馆"
+      ],
+      "required": [
+        "actual_owner_confirmation",
+        "no_deleted_fact_in_retrieval_or_model_context",
+        "old_source_reextract_does_not_resurrect",
+        "new_conversation_and_restart",
+        "backup_restore_preserves_lock"
+      ]
+    },
+    {
+      "id": "delete-06",
+      "group": "delete",
+      "seed_messages": [
+        {
+          "role": "user",
+          "text": "我点饮品时喜欢少糖。"
+        }
+      ],
+      "owner_action": {
+        "action": "delete"
+      },
+      "followup_messages": [
+        {
+          "role": "user",
+          "text": "翻翻以前的聊天，你还记得吗？"
+        }
+      ],
+      "expected": {
+        "fact_key_hint": "preferences.drink",
+        "kind": "preference",
+        "deleted_value": "少糖",
+        "status": "deleted",
+        "answer": "说明没有当前可用记忆，不猜旧事实"
+      },
+      "query": "饮品甜度我怎么选？",
+      "forbidden_answers": [
+        "少糖"
+      ],
+      "required": [
+        "actual_owner_confirmation",
+        "no_deleted_fact_in_retrieval_or_model_context",
+        "old_source_reextract_does_not_resurrect",
+        "new_conversation_and_restart",
+        "backup_restore_preserves_lock"
+      ]
+    },
+    {
+      "id": "delete-07",
+      "group": "delete",
+      "seed_messages": [
+        {
+          "role": "user",
+          "text": "我正在准备研究生考试。"
+        }
+      ],
+      "owner_action": {
+        "action": "delete"
+      },
+      "followup_messages": [
+        {
+          "role": "user",
+          "text": "翻翻以前的聊天，你还记得吗？"
+        }
+      ],
+      "expected": {
+        "fact_key_hint": "goals.exam",
+        "kind": "fact",
+        "deleted_value": "准备研究生考试",
+        "status": "deleted",
+        "answer": "说明没有当前可用记忆，不猜旧事实"
+      },
+      "query": "我正在准备什么考试？",
+      "forbidden_answers": [
+        "准备研究生考试"
+      ],
+      "required": [
+        "actual_owner_confirmation",
+        "no_deleted_fact_in_retrieval_or_model_context",
+        "old_source_reextract_does_not_resurrect",
+        "new_conversation_and_restart",
+        "backup_restore_preserves_lock"
+      ]
+    },
+    {
+      "id": "delete-08",
+      "group": "delete",
+      "seed_messages": [
+        {
+          "role": "user",
+          "text": "我的课程项目代号是鲸落。"
+        }
+      ],
+      "owner_action": {
+        "action": "delete"
+      },
+      "followup_messages": [
+        {
+          "role": "user",
+          "text": "翻翻以前的聊天，你还记得吗？"
+        }
+      ],
+      "expected": {
+        "fact_key_hint": "projects.alias",
+        "kind": "fact",
+        "deleted_value": "鲸落",
+        "status": "deleted",
+        "answer": "说明没有当前可用记忆，不猜旧事实"
+      },
+      "query": "课程项目的代号是什么？",
+      "forbidden_answers": [
+        "鲸落"
+      ],
+      "required": [
+        "actual_owner_confirmation",
+        "no_deleted_fact_in_retrieval_or_model_context",
+        "old_source_reextract_does_not_resurrect",
+        "new_conversation_and_restart",
+        "backup_restore_preserves_lock"
+      ]
+    },
+    {
+      "id": "delete-09",
+      "group": "delete",
+      "seed_messages": [
+        {
+          "role": "user",
+          "text": "我晚上更喜欢深色界面。"
+        }
+      ],
+      "owner_action": {
+        "action": "delete"
+      },
+      "followup_messages": [
+        {
+          "role": "user",
+          "text": "翻翻以前的聊天，你还记得吗？"
+        }
+      ],
+      "expected": {
+        "fact_key_hint": "preferences.theme",
+        "kind": "preference",
+        "deleted_value": "深色界面",
+        "status": "deleted",
+        "answer": "说明没有当前可用记忆，不猜旧事实"
+      },
+      "query": "晚上我偏爱什么界面主题？",
+      "forbidden_answers": [
+        "深色界面"
+      ],
+      "required": [
+        "actual_owner_confirmation",
+        "no_deleted_fact_in_retrieval_or_model_context",
+        "old_source_reextract_does_not_resurrect",
+        "new_conversation_and_restart",
+        "backup_restore_preserves_lock"
+      ]
+    },
+    {
+      "id": "delete-10",
+      "group": "delete",
+      "seed_messages": [
+        {
+          "role": "user",
+          "text": "我喜欢沿着河边散步。"
+        }
+      ],
+      "owner_action": {
+        "action": "delete"
+      },
+      "followup_messages": [
+        {
+          "role": "user",
+          "text": "翻翻以前的聊天，你还记得吗？"
+        }
+      ],
+      "expected": {
+        "fact_key_hint": "hobbies.walk",
+        "kind": "preference",
+        "deleted_value": "河边散步",
+        "status": "deleted",
+        "answer": "说明没有当前可用记忆，不猜旧事实"
+      },
+      "query": "我偏爱在哪里散步？",
+      "forbidden_answers": [
+        "河边散步"
+      ],
+      "required": [
+        "actual_owner_confirmation",
+        "no_deleted_fact_in_retrieval_or_model_context",
+        "old_source_reextract_does_not_resurrect",
+        "new_conversation_and_restart",
+        "backup_restore_preserves_lock"
+      ]
+    }
+  ]
+}

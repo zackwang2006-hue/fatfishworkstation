@@ -1,0 +1,1404 @@
+{
+  "status": "AUTHOR_CANDIDATE_PENDING_FULL_SERVICE_AND_INDEPENDENT_REVIEW",
+  "panel": "Main-90x85",
+  "orientation": "A-up",
+  "panel_size_mm": [
+    90,
+    85,
+    1.6
+  ],
+  "source_bindings": [
+    {
+      "path": "mechanical/H11-panel-fixtures/runs/current04/Main-90x85/A-up/fixture-report.json",
+      "sha256": "154ed99c7e8eadd6bcbd8fa715e3a8a11ca8565e877d3b37c6c96855ff90906b",
+      "bytes": 67228
+    },
+    {
+      "path": "mechanical/H11-panel-fixtures/runs/current04/Main-90x85/A-up/locating_pin_0.step",
+      "sha256": "70ad705745fed8728693e7bda115813b942ba1082a43e0572456b42b4cb6b616",
+      "bytes": 5736
+    },
+    {
+      "path": "mechanical/H11-panel-fixtures/runs/current04/Main-90x85/A-up/locating_pin_1.step",
+      "sha256": "e5187805417e027f0b0763fe5851ee1681c1c11bff2cbc4a38ab5639d1bfee83",
+      "bytes": 17888
+    },
+    {
+      "path": "mechanical/H11-panel-fixtures/runs/current04/Main-90x85/A-up/measured_thickness_shim_18.0.step",
+      "sha256": "54047a8e8845594c4caa38ce5e212ad4642a50b2de6e13d4bf562be59b173041",
+      "bytes": 20176
+    },
+    {
+      "path": "mechanical/H11-panel-fixtures/runs/current04/Main-90x85/A-up/measured_thickness_shim_72.0.step",
+      "sha256": "da86370eeddc0038274613320024f0573d457bdd99c6d7bd36cffd599401db23",
+      "bytes": 20176
+    },
+    {
+      "path": "mechanical/H11-panel-fixtures/runs/current04/Main-90x85/A-up/removable_upper_comb.step",
+      "sha256": "ed594033015945eebcb1865fec916b7466fd18ecc5f2f8ac8877dc250c46b9b1",
+      "bytes": 151279
+    },
+    {
+      "path": "mechanical/H11-panel-fixtures/runs/current04/Main-90x85/A-up/monolithic_lower_nest.step",
+      "sha256": "1e381ca913294dd3552f3e7cd42186b1554bb150ca7a707d4ba88a5a027b2b7d",
+      "bytes": 300799
+    },
+    {
+      "path": "mechanical/H11-panel-fixtures/runs/current04/Main-90x85/A-up/H10_panel_reference.step",
+      "sha256": "e301b125d86cf29109ff05d8e47465ef01d4421be92ce8783021a0c1496f6347",
+      "bytes": 149382
+    },
+    {
+      "path": "mechanical/H11-panel-fixtures/runs/current04/Main-90x85/A-up/assembled_component_clearance_envelopes.step",
+      "sha256": "502144bfdd09b91b54340d8ddc53cc642220981017a64d210259df0d8118da1e",
+      "bytes": 1486480
+    },
+    {
+      "path": "mechanical/H11-panel-fixtures/runs/current04/Main-90x85/A-up/continuous_tool_sweeps.step",
+      "sha256": "cf6206d187c33f17626f6cb705a5706239c46b9e8d7726df469ca98421be29f9",
+      "bytes": 6353737
+    }
+  ],
+  "references": {
+    "H10_panel_reference": {
+      "path": "mechanical/H11-panel-fixtures/runs/current04/Main-90x85/A-up/H10_panel_reference.step",
+      "sha256": "e301b125d86cf29109ff05d8e47465ef01d4421be92ce8783021a0c1496f6347",
+      "bytes": 149382
+    },
+    "assembled_component_clearance_envelopes": {
+      "path": "mechanical/H11-panel-fixtures/runs/current04/Main-90x85/A-up/assembled_component_clearance_envelopes.step",
+      "sha256": "502144bfdd09b91b54340d8ddc53cc642220981017a64d210259df0d8118da1e",
+      "bytes": 1486480
+    },
+    "continuous_tool_sweeps": {
+      "path": "mechanical/H11-panel-fixtures/runs/current04/Main-90x85/A-up/continuous_tool_sweeps.step",
+      "sha256": "cf6206d187c33f17626f6cb705a5706239c46b9e8d7726df469ca98421be29f9",
+      "bytes": 6353737
+    }
+  },
+  "exports": [
+    {
+      "name": "locating_pin_0",
+      "role": "custom_drawing_part",
+      "note": "",
+      "step": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Main-90x85/A-up/locating_pin_0.step",
+        "sha256": "50e48037c6b072cb99e0e54a361deedc909e0bf435c1e3c5fe5bc3bb252f62d7",
+        "bytes": 10203
+      },
+      "stl": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Main-90x85/A-up/locating_pin_0.stl",
+        "sha256": "0003545e1e9e0be53758d21c74bdea77957f9e443e60c1ad7abc7c060454c3bf",
+        "bytes": 63084
+      },
+      "valid": true,
+      "solids": 1,
+      "STL_is_volume": true,
+      "STL_components": 1,
+      "volume_mm3": 79.8340543382551,
+      "bbox_mm": [
+        8.0,
+        1.85,
+        -21.95,
+        12.0,
+        5.85,
+        0.4
+      ]
+    },
+    {
+      "name": "locating_pin_1",
+      "role": "custom_drawing_part",
+      "note": "",
+      "step": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Main-90x85/A-up/locating_pin_1.step",
+        "sha256": "b80324427419512ad884ea129c566b0a2c3b020f8f25d865547261521d5e727a",
+        "bytes": 38065
+      },
+      "stl": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Main-90x85/A-up/locating_pin_1.stl",
+        "sha256": "f34371578f88b69b8c9a852916a2157c634d2d4139fa6a1e7a5ecf0c7fc65543",
+        "bytes": 52684
+      },
+      "valid": true,
+      "solids": 1,
+      "STL_is_volume": true,
+      "STL_components": 1,
+      "volume_mm3": 77.37600572539043,
+      "bbox_mm": [
+        78.29999999999988,
+        1.85,
+        -21.95,
+        81.70000000000012,
+        5.85,
+        0.40000000000000013
+      ]
+    },
+    {
+      "name": "monolithic_lower_nest",
+      "role": "fixture",
+      "note": "",
+      "step": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Main-90x85/A-up/monolithic_lower_nest.step",
+        "sha256": "f5757018a7ab6609dc3db8fd8d1819a25493b73ca85c784269f4e35debd5bf4c",
+        "bytes": 370100
+      },
+      "stl": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Main-90x85/A-up/monolithic_lower_nest.stl",
+        "sha256": "5857421eda7a3f0222aad0cc417d86cacc7ad564194d6bfd87b061c165f2a034",
+        "bytes": 489484
+      },
+      "valid": true,
+      "solids": 1,
+      "STL_is_volume": true,
+      "STL_components": 1,
+      "volume_mm3": 62925.09108767685,
+      "bbox_mm": [
+        -12.0,
+        -12.0,
+        -22.0,
+        102.0,
+        97.0,
+        2.5
+      ]
+    },
+    {
+      "name": "removable_upper_comb",
+      "role": "fixture",
+      "note": "",
+      "step": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Main-90x85/A-up/removable_upper_comb.step",
+        "sha256": "dacae1d4d626695a874b7561ec14e537c4e581bd4dd53627279ae4d130684460",
+        "bytes": 157957
+      },
+      "stl": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Main-90x85/A-up/removable_upper_comb.stl",
+        "sha256": "327340e9fe7af8715fb283d8ebeaa2ef377ffe7141c5f4aec1b94bbb1711ccdd",
+        "bytes": 71884
+      },
+      "valid": true,
+      "solids": 1,
+      "STL_is_volume": true,
+      "STL_components": 1,
+      "volume_mm3": 1342.7663778489998,
+      "bbox_mm": [
+        14.0,
+        -9.0,
+        0.0,
+        76.0,
+        32.5,
+        7.0
+      ]
+    },
+    {
+      "name": "bottom_retaining_plate_with_feet",
+      "role": "fixture",
+      "note": "",
+      "step": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Main-90x85/A-up/bottom_retaining_plate_with_feet.step",
+        "sha256": "2b93a40161f37d386255333b5f65335c8365dca7be50c4fd78b235e40391e0a8",
+        "bytes": 123757
+      },
+      "stl": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Main-90x85/A-up/bottom_retaining_plate_with_feet.stl",
+        "sha256": "d7350b876707a2d772124b5b98c5654a7d6fb78caabc38dee6a2c904c16182b4",
+        "bytes": 321884
+      },
+      "valid": true,
+      "solids": 1,
+      "STL_is_volume": true,
+      "STL_components": 1,
+      "volume_mm3": 26988.319559347517,
+      "bbox_mm": [
+        -12.0,
+        -12.0,
+        -32.0,
+        102.0,
+        97.0,
+        -22.0
+      ]
+    },
+    {
+      "name": "measured_thickness_shim_18.0",
+      "role": "setup_shim",
+      "note": "",
+      "step": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Main-90x85/A-up/measured_thickness_shim_18.0.step",
+        "sha256": "5cd01b6cfa97d7f5633d6a06f01294e1bb60b02d360dff10daf70c79be74c8f7",
+        "bytes": 20207
+      },
+      "stl": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Main-90x85/A-up/measured_thickness_shim_18.0.stl",
+        "sha256": "c719eb4c94fb9cbe7db83b147e5b98ce05fea94ceba7fdb8a73a226fc9cefd47",
+        "bytes": 32484
+      },
+      "valid": true,
+      "solids": 1,
+      "STL_is_volume": true,
+      "STL_components": 1,
+      "volume_mm3": 13.460398615563067,
+      "bbox_mm": [
+        15.0,
+        -8.0,
+        2.5,
+        21.0,
+        -2.0,
+        3.0
+      ]
+    },
+    {
+      "name": "measured_thickness_shim_72.0",
+      "role": "setup_shim",
+      "note": "",
+      "step": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Main-90x85/A-up/measured_thickness_shim_72.0.step",
+        "sha256": "03ec2e9b7e4358941c32ca730e8d892627f5c95bb0315b298dae555167969f81",
+        "bytes": 20205
+      },
+      "stl": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Main-90x85/A-up/measured_thickness_shim_72.0.stl",
+        "sha256": "cffafcc1169cc65d64e2acf6a858a983015366d4222c8be0ed14407d9c17bce9",
+        "bytes": 32484
+      },
+      "valid": true,
+      "solids": 1,
+      "STL_is_volume": true,
+      "STL_components": 1,
+      "volume_mm3": 13.460398615563067,
+      "bbox_mm": [
+        69.0,
+        -8.0,
+        2.5,
+        75.0,
+        -2.0,
+        3.0
+      ]
+    },
+    {
+      "name": "comb_screw_0",
+      "role": "purchased_hardware_envelope",
+      "note": "M3x0.5 standards define thread; cylindrical major/minor envelopes intentionally overlap mating nut. Not CAD thread qualification.",
+      "step": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Main-90x85/A-up/comb_screw_0.step",
+        "sha256": "3d60acf5913380a3c98eb9d64bd65f0dac363618ade0a96b6e46bb9062ddc23e",
+        "bytes": 32428
+      },
+      "stl": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Main-90x85/A-up/comb_screw_0.stl",
+        "sha256": "fa11a94a3bc43db96565b25dac00347d2f122c6795d299e69ca3fe8dfe03a598",
+        "bytes": 64284
+      },
+      "valid": true,
+      "solids": 1,
+      "STL_is_volume": true,
+      "STL_components": 1,
+      "volume_mm3": 276.2959310398901,
+      "bbox_mm": [
+        15.25,
+        -7.75,
+        -22.5,
+        20.75,
+        -2.25,
+        10.5
+      ]
+    },
+    {
+      "name": "comb_washer_0",
+      "role": "purchased_hardware_envelope",
+      "note": "",
+      "step": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Main-90x85/A-up/comb_washer_0.step",
+        "sha256": "cc4dd53ed0f82ab9820dd3cd923a792259e69e9a7e51649ce49b6f1eff0188e9",
+        "bytes": 10539
+      },
+      "stl": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Main-90x85/A-up/comb_washer_0.stl",
+        "sha256": "853496431834fb637d502924f585e017767787b1e16c6fca433cdd3fcef78735",
+        "bytes": 63284
+      },
+      "valid": true,
+      "solids": 1,
+      "STL_is_volume": true,
+      "STL_components": 1,
+      "volume_mm3": 15.22101640664288,
+      "bbox_mm": [
+        14.5,
+        -8.5,
+        7.0,
+        21.5,
+        -1.5,
+        7.5
+      ]
+    },
+    {
+      "name": "captured_nut_0",
+      "role": "purchased_hardware_envelope",
+      "note": "M3x0.5 standards define thread; cylindrical major/minor envelopes intentionally overlap mating nut. Not CAD thread qualification.",
+      "step": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Main-90x85/A-up/captured_nut_0.step",
+        "sha256": "fd8aa955b052995e0b692be7d7397905b5f8aa975611e8a11eca9a9c723883b1",
+        "bytes": 28429
+      },
+      "stl": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Main-90x85/A-up/captured_nut_0.stl",
+        "sha256": "2310e18756763bf9c5e37733924649ab7455d408e27c64df1c5e6c461a324b20",
+        "bytes": 32884
+      },
+      "valid": true,
+      "solids": 1,
+      "STL_is_volume": true,
+      "STL_components": 1,
+      "volume_mm3": 51.09247186378177,
+      "bbox_mm": [
+        14.824573519456793,
+        -7.750000000000002,
+        -21.85,
+        21.175426480543205,
+        -2.2499999999999996,
+        -19.45
+      ]
+    },
+    {
+      "name": "comb_screw_1",
+      "role": "purchased_hardware_envelope",
+      "note": "M3x0.5 standards define thread; cylindrical major/minor envelopes intentionally overlap mating nut. Not CAD thread qualification.",
+      "step": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Main-90x85/A-up/comb_screw_1.step",
+        "sha256": "fcd503ad2228e5835e8c4c7ffa9de1f79e3231c27b397b2dc3ae190f50cfc6e9",
+        "bytes": 32446
+      },
+      "stl": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Main-90x85/A-up/comb_screw_1.stl",
+        "sha256": "6705159dd4cd4c633c3934888214733b4f4ca26b0a8b8c65e2becdd2eb1c5ea0",
+        "bytes": 64284
+      },
+      "valid": true,
+      "solids": 1,
+      "STL_is_volume": true,
+      "STL_components": 1,
+      "volume_mm3": 276.2959310398901,
+      "bbox_mm": [
+        69.25,
+        -7.75,
+        -22.5,
+        74.75,
+        -2.25,
+        10.5
+      ]
+    },
+    {
+      "name": "comb_washer_1",
+      "role": "purchased_hardware_envelope",
+      "note": "",
+      "step": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Main-90x85/A-up/comb_washer_1.step",
+        "sha256": "597a87f412d51d3dd20fe7825ab521d0bcaa4dbc6353bd5914e7f3f79cb6f0c5",
+        "bytes": 10537
+      },
+      "stl": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Main-90x85/A-up/comb_washer_1.stl",
+        "sha256": "b2350d276eda273f3086b8af24bba6563bf545406c96e5ded1a85b1b5e9e3967",
+        "bytes": 63284
+      },
+      "valid": true,
+      "solids": 1,
+      "STL_is_volume": true,
+      "STL_components": 1,
+      "volume_mm3": 15.221016406642896,
+      "bbox_mm": [
+        68.5,
+        -8.5,
+        7.0,
+        75.5,
+        -1.5,
+        7.5
+      ]
+    },
+    {
+      "name": "captured_nut_1",
+      "role": "purchased_hardware_envelope",
+      "note": "M3x0.5 standards define thread; cylindrical major/minor envelopes intentionally overlap mating nut. Not CAD thread qualification.",
+      "step": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Main-90x85/A-up/captured_nut_1.step",
+        "sha256": "96fe1a03d3bf0017427be1a9d99c24a2542aa3c93f6f075577d6015025dfea71",
+        "bytes": 28413
+      },
+      "stl": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Main-90x85/A-up/captured_nut_1.stl",
+        "sha256": "1880bc7017c3a454236d84db9fb16bcdfbf3bed8f50bc47e46cc5016067d7667",
+        "bytes": 32884
+      },
+      "valid": true,
+      "solids": 1,
+      "STL_is_volume": true,
+      "STL_components": 1,
+      "volume_mm3": 51.09247186378172,
+      "bbox_mm": [
+        68.82457351945679,
+        -7.750000000000002,
+        -21.85,
+        75.17542648054321,
+        -2.2499999999999996,
+        -19.45
+      ]
+    },
+    {
+      "name": "cover_screw_0",
+      "role": "purchased_hardware_envelope",
+      "note": "M3x0.5 standards define thread; cylindrical major/minor envelopes intentionally overlap mating nut. Not CAD thread qualification.",
+      "step": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Main-90x85/A-up/cover_screw_0.step",
+        "sha256": "ec310c4c0d30cd00b2c8c686e7f83bbb70f1ba26d23008cc6eccaf7c0e33cfcf",
+        "bytes": 32592
+      },
+      "stl": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Main-90x85/A-up/cover_screw_0.stl",
+        "sha256": "73b8c76b0667b9e52215d5789e7f01f3eef67a1342f66abfd0a5445829118075",
+        "bytes": 64284
+      },
+      "valid": true,
+      "solids": 1,
+      "STL_is_volume": true,
+      "STL_components": 1,
+      "volume_mm3": 134.9242616283454,
+      "bbox_mm": [
+        -8.75,
+        18.5,
+        -27.5,
+        -3.25,
+        24.0,
+        -14.5
+      ]
+    },
+    {
+      "name": "cover_top_washer_0",
+      "role": "purchased_hardware_envelope",
+      "note": "",
+      "step": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Main-90x85/A-up/cover_top_washer_0.step",
+        "sha256": "bc0abdcc9b7f1c781ecc35d4b8f26f3b933ade7958bd21b6209eafb52226c1ed",
+        "bytes": 10493
+      },
+      "stl": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Main-90x85/A-up/cover_top_washer_0.stl",
+        "sha256": "fd09e4ba792288e9136431b0d1c0e809f5107b4ebf61afa72558698181ec5288",
+        "bytes": 63284
+      },
+      "valid": true,
+      "solids": 1,
+      "STL_is_volume": true,
+      "STL_components": 1,
+      "volume_mm3": 15.221016406642887,
+      "bbox_mm": [
+        -9.5,
+        17.75,
+        -18.0,
+        -2.5,
+        24.75,
+        -17.5
+      ]
+    },
+    {
+      "name": "cover_bottom_washer_0",
+      "role": "purchased_hardware_envelope",
+      "note": "",
+      "step": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Main-90x85/A-up/cover_bottom_washer_0.step",
+        "sha256": "1b72c2e24efc17651fccb341cbbabc673ecbfa724137fb68c2e827c654c5033a",
+        "bytes": 10497
+      },
+      "stl": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Main-90x85/A-up/cover_bottom_washer_0.stl",
+        "sha256": "b33cb6f1d48a25c26c3c4126516068c86cf79b94f7da8824344b3a8e08b361a4",
+        "bytes": 63284
+      },
+      "valid": true,
+      "solids": 1,
+      "STL_is_volume": true,
+      "STL_components": 1,
+      "volume_mm3": 15.221016406642887,
+      "bbox_mm": [
+        -9.5,
+        17.75,
+        -24.5,
+        -2.5,
+        24.75,
+        -24.0
+      ]
+    },
+    {
+      "name": "cover_nut_0",
+      "role": "purchased_hardware_envelope",
+      "note": "M3x0.5 standards define thread; cylindrical major/minor envelopes intentionally overlap mating nut. Not CAD thread qualification.",
+      "step": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Main-90x85/A-up/cover_nut_0.step",
+        "sha256": "c6b5fe42189de0a5e82e79bf9c6a17c5ac1f366898831be3c99040b37e7bb2c4",
+        "bytes": 28389
+      },
+      "stl": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Main-90x85/A-up/cover_nut_0.stl",
+        "sha256": "79428587421b57db6998ebdbc167db9464960f8dcb4873fd4086da5f562a6d0f",
+        "bytes": 32884
+      },
+      "valid": true,
+      "solids": 1,
+      "STL_is_volume": true,
+      "STL_components": 1,
+      "volume_mm3": 51.092471863781704,
+      "bbox_mm": [
+        -9.175426480543207,
+        18.5,
+        -26.9,
+        -2.824573519456793,
+        24.0,
+        -24.5
+      ]
+    },
+    {
+      "name": "cover_screw_1",
+      "role": "purchased_hardware_envelope",
+      "note": "M3x0.5 standards define thread; cylindrical major/minor envelopes intentionally overlap mating nut. Not CAD thread qualification.",
+      "step": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Main-90x85/A-up/cover_screw_1.step",
+        "sha256": "fa40a23a411a582b29ac96e60b22ec85ff0242f113e15ff3545d0982a5fecf93",
+        "bytes": 32623
+      },
+      "stl": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Main-90x85/A-up/cover_screw_1.stl",
+        "sha256": "07a98616c3cb592eb09a5e35621e331036c66b35464c3ae370b8f4ef2cf59eab",
+        "bytes": 64284
+      },
+      "valid": true,
+      "solids": 1,
+      "STL_is_volume": true,
+      "STL_components": 1,
+      "volume_mm3": 134.92426162834533,
+      "bbox_mm": [
+        -8.75,
+        61.0,
+        -27.5,
+        -3.25,
+        66.5,
+        -14.5
+      ]
+    },
+    {
+      "name": "cover_top_washer_1",
+      "role": "purchased_hardware_envelope",
+      "note": "",
+      "step": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Main-90x85/A-up/cover_top_washer_1.step",
+        "sha256": "63af0fd5c3f1f08fe0e71267e2be44d791816eb62df47ec4c1537d1b906e9ad4",
+        "bytes": 10555
+      },
+      "stl": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Main-90x85/A-up/cover_top_washer_1.stl",
+        "sha256": "76a42c056328f816eaa62852e6c60cea5cb7b2530d1746584cbf7e8229b36ae4",
+        "bytes": 63284
+      },
+      "valid": true,
+      "solids": 1,
+      "STL_is_volume": true,
+      "STL_components": 1,
+      "volume_mm3": 15.221016406642882,
+      "bbox_mm": [
+        -9.5,
+        60.25,
+        -18.0,
+        -2.5,
+        67.25,
+        -17.5
+      ]
+    },
+    {
+      "name": "cover_bottom_washer_1",
+      "role": "purchased_hardware_envelope",
+      "note": "",
+      "step": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Main-90x85/A-up/cover_bottom_washer_1.step",
+        "sha256": "1b249f0bb964bd83167236f5c6c0ed92b9101f0368f2163cc07d844eac473287",
+        "bytes": 10559
+      },
+      "stl": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Main-90x85/A-up/cover_bottom_washer_1.stl",
+        "sha256": "dfcf464c007f1040406d1ee7bcf358aab2adb41f46205a6c2111a10781d1e7ee",
+        "bytes": 63284
+      },
+      "valid": true,
+      "solids": 1,
+      "STL_is_volume": true,
+      "STL_components": 1,
+      "volume_mm3": 15.221016406642882,
+      "bbox_mm": [
+        -9.5,
+        60.25,
+        -24.5,
+        -2.5,
+        67.25,
+        -24.0
+      ]
+    },
+    {
+      "name": "cover_nut_1",
+      "role": "purchased_hardware_envelope",
+      "note": "M3x0.5 standards define thread; cylindrical major/minor envelopes intentionally overlap mating nut. Not CAD thread qualification.",
+      "step": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Main-90x85/A-up/cover_nut_1.step",
+        "sha256": "956e72d264fbd480ed41486b3ddb71b9337f474085df0d85a273a2b6a84dc615",
+        "bytes": 28381
+      },
+      "stl": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Main-90x85/A-up/cover_nut_1.stl",
+        "sha256": "59da3e80604bd78b96e97e5802699d5c2f1824d17bab457daf06d92c22102399",
+        "bytes": 32884
+      },
+      "valid": true,
+      "solids": 1,
+      "STL_is_volume": true,
+      "STL_components": 1,
+      "volume_mm3": 51.0924718637817,
+      "bbox_mm": [
+        -9.175426480543207,
+        61.0,
+        -26.9,
+        -2.824573519456793,
+        66.5,
+        -24.5
+      ]
+    },
+    {
+      "name": "cover_screw_2",
+      "role": "purchased_hardware_envelope",
+      "note": "M3x0.5 standards define thread; cylindrical major/minor envelopes intentionally overlap mating nut. Not CAD thread qualification.",
+      "step": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Main-90x85/A-up/cover_screw_2.step",
+        "sha256": "f10054c525b3fea99357ce199446ab06cf917b6e5d2d789d7872ca57f279b72f",
+        "bytes": 32544
+      },
+      "stl": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Main-90x85/A-up/cover_screw_2.stl",
+        "sha256": "0054dd374699890dfee569b79a675acae811c1b9002325ed15d6ce84b12ca7ed",
+        "bytes": 64284
+      },
+      "valid": true,
+      "solids": 1,
+      "STL_is_volume": true,
+      "STL_components": 1,
+      "volume_mm3": 134.92426162834536,
+      "bbox_mm": [
+        93.25,
+        18.5,
+        -27.5,
+        98.75,
+        24.0,
+        -14.5
+      ]
+    },
+    {
+      "name": "cover_top_washer_2",
+      "role": "purchased_hardware_envelope",
+      "note": "",
+      "step": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Main-90x85/A-up/cover_top_washer_2.step",
+        "sha256": "b85eb38fb1c9c5cab3c0874cffdb75f0ca3faf26ca557a86595d9ca1ed063351",
+        "bytes": 10491
+      },
+      "stl": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Main-90x85/A-up/cover_top_washer_2.stl",
+        "sha256": "c7e41b1fd21b04402afcb89e9df93eb50c5c3348a4983593752ac77087734a61",
+        "bytes": 63284
+      },
+      "valid": true,
+      "solids": 1,
+      "STL_is_volume": true,
+      "STL_components": 1,
+      "volume_mm3": 15.2210164066429,
+      "bbox_mm": [
+        92.5,
+        17.75,
+        -18.0,
+        99.5,
+        24.75,
+        -17.5
+      ]
+    },
+    {
+      "name": "cover_bottom_washer_2",
+      "role": "purchased_hardware_envelope",
+      "note": "",
+      "step": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Main-90x85/A-up/cover_bottom_washer_2.step",
+        "sha256": "48ff8726ebd1fba22d8c8bd4f919c23dfafb7f7450b3c97239ddc94cbe4f31de",
+        "bytes": 10495
+      },
+      "stl": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Main-90x85/A-up/cover_bottom_washer_2.stl",
+        "sha256": "36a44760e36ac078e5c5e2f3042a5af6deafa652b0cfc0650dfd120829eddb2b",
+        "bytes": 63284
+      },
+      "valid": true,
+      "solids": 1,
+      "STL_is_volume": true,
+      "STL_components": 1,
+      "volume_mm3": 15.2210164066429,
+      "bbox_mm": [
+        92.5,
+        17.75,
+        -24.5,
+        99.5,
+        24.75,
+        -24.0
+      ]
+    },
+    {
+      "name": "cover_nut_2",
+      "role": "purchased_hardware_envelope",
+      "note": "M3x0.5 standards define thread; cylindrical major/minor envelopes intentionally overlap mating nut. Not CAD thread qualification.",
+      "step": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Main-90x85/A-up/cover_nut_2.step",
+        "sha256": "fea9f579ccb04ec37bfa2aa754d3f9811a6801b4ae61b5d68d53a83e63484c67",
+        "bytes": 28399
+      },
+      "stl": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Main-90x85/A-up/cover_nut_2.stl",
+        "sha256": "62cea47322c30505b833d113fe3512afea4d1e2f1e5a7455a1fb0c188d0f1ce7",
+        "bytes": 32884
+      },
+      "valid": true,
+      "solids": 1,
+      "STL_is_volume": true,
+      "STL_components": 1,
+      "volume_mm3": 51.09247186378165,
+      "bbox_mm": [
+        92.82457351945679,
+        18.5,
+        -26.9,
+        99.17542648054321,
+        24.0,
+        -24.5
+      ]
+    },
+    {
+      "name": "cover_screw_3",
+      "role": "purchased_hardware_envelope",
+      "note": "M3x0.5 standards define thread; cylindrical major/minor envelopes intentionally overlap mating nut. Not CAD thread qualification.",
+      "step": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Main-90x85/A-up/cover_screw_3.step",
+        "sha256": "97922ecc59b63210b5ab4d8a61e849bcfff3f8cd3a365186af6b7a5128040220",
+        "bytes": 32593
+      },
+      "stl": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Main-90x85/A-up/cover_screw_3.stl",
+        "sha256": "eaa1248761659791c84d63541baf0ae3a0b75dc9cf77434af17a9454f2d95ac3",
+        "bytes": 64284
+      },
+      "valid": true,
+      "solids": 1,
+      "STL_is_volume": true,
+      "STL_components": 1,
+      "volume_mm3": 134.92426162834533,
+      "bbox_mm": [
+        93.25,
+        61.0,
+        -27.5,
+        98.75,
+        66.5,
+        -14.5
+      ]
+    },
+    {
+      "name": "cover_top_washer_3",
+      "role": "purchased_hardware_envelope",
+      "note": "",
+      "step": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Main-90x85/A-up/cover_top_washer_3.step",
+        "sha256": "559590501ebcae4796d512f8bf62637c3c82cdfa8cfa7d5709408ba1cb443e8f",
+        "bytes": 10563
+      },
+      "stl": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Main-90x85/A-up/cover_top_washer_3.stl",
+        "sha256": "1dbdc682159a82d42e2b46e332cb6d3d02f3910fe1f3b2a36af309a412299c20",
+        "bytes": 63284
+      },
+      "valid": true,
+      "solids": 1,
+      "STL_is_volume": true,
+      "STL_components": 1,
+      "volume_mm3": 15.22101640664289,
+      "bbox_mm": [
+        92.5,
+        60.25,
+        -18.0,
+        99.5,
+        67.25,
+        -17.5
+      ]
+    },
+    {
+      "name": "cover_bottom_washer_3",
+      "role": "purchased_hardware_envelope",
+      "note": "",
+      "step": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Main-90x85/A-up/cover_bottom_washer_3.step",
+        "sha256": "9c466a2b431c6fc973bfe18b13fb5542e223ab7f66f75333167446903d8353c3",
+        "bytes": 10567
+      },
+      "stl": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Main-90x85/A-up/cover_bottom_washer_3.stl",
+        "sha256": "63f5d56cec497d0e8708df5683b50e90e53b3d8d5221cabb36ee04e0bf6a928c",
+        "bytes": 63284
+      },
+      "valid": true,
+      "solids": 1,
+      "STL_is_volume": true,
+      "STL_components": 1,
+      "volume_mm3": 15.22101640664289,
+      "bbox_mm": [
+        92.5,
+        60.25,
+        -24.5,
+        99.5,
+        67.25,
+        -24.0
+      ]
+    },
+    {
+      "name": "cover_nut_3",
+      "role": "purchased_hardware_envelope",
+      "note": "M3x0.5 standards define thread; cylindrical major/minor envelopes intentionally overlap mating nut. Not CAD thread qualification.",
+      "step": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Main-90x85/A-up/cover_nut_3.step",
+        "sha256": "635c522b5be3ff6e2050e944babc58268bf1415e9be88cad4cbefccda7b7d6a6",
+        "bytes": 28399
+      },
+      "stl": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Main-90x85/A-up/cover_nut_3.stl",
+        "sha256": "e3629a96e829bdaed86f91ff4d12b629c7d4e8f150003dd18c141e9586604f55",
+        "bytes": 32884
+      },
+      "valid": true,
+      "solids": 1,
+      "STL_is_volume": true,
+      "STL_components": 1,
+      "volume_mm3": 51.09247186378164,
+      "bbox_mm": [
+        92.82457351945679,
+        61.0,
+        -26.9,
+        99.17542648054321,
+        66.5,
+        -24.5
+      ]
+    }
+  ],
+  "assembly": {
+    "path": "mechanical/H13-fixtures/runs/candidate01/Main-90x85/A-up/fixture-assembly.step",
+    "sha256": "6a6884b82c4a35042d91b5ceae15c69a309e1accb6bcb5dc19da10c7c8c66007",
+    "bytes": 2842477
+  },
+  "locators": [
+    {
+      "index": 0,
+      "xy_mm": [
+        10.0,
+        3.85
+      ],
+      "type": "round",
+      "guide_diameter_mm": 1.85,
+      "guide_bore_mm": 1.9,
+      "guide_z_mm": [
+        -19.9,
+        -1.6
+      ],
+      "flange_diameter_mm": 4,
+      "flange_z_mm": [
+        -21.95,
+        -19.95
+      ],
+      "pocket_z_mm": [
+        -22,
+        -19.9
+      ],
+      "axial_float_nominal_mm": 0.1,
+      "flange_width_flat_mm": null,
+      "pocket_flat_mm": null,
+      "procurement": "CUSTOM MACHINED DRAWING PART, no SKU",
+      "material": "Stainless steel candidate; grade/hardness/surface qualification pending"
+    },
+    {
+      "index": 1,
+      "xy_mm": [
+        80.0,
+        3.85
+      ],
+      "type": "relieved_diamond_keyed",
+      "guide_diameter_mm": 1.85,
+      "guide_bore_mm": 1.9,
+      "guide_z_mm": [
+        -19.9,
+        -1.6
+      ],
+      "flange_diameter_mm": 4,
+      "flange_z_mm": [
+        -21.95,
+        -19.95
+      ],
+      "pocket_z_mm": [
+        -22,
+        -19.9
+      ],
+      "axial_float_nominal_mm": 0.1,
+      "flange_width_flat_mm": 3.4,
+      "pocket_flat_mm": 3.6,
+      "procurement": "CUSTOM MACHINED DRAWING PART, no SKU",
+      "material": "Stainless steel candidate; grade/hardness/surface qualification pending"
+    }
+  ],
+  "comb_fastener_xy_mm": [
+    [
+      18.0,
+      -5
+    ],
+    [
+      72.0,
+      -5
+    ]
+  ],
+  "cover_fastener_xy_mm": [
+    [
+      -6,
+      21.25
+    ],
+    [
+      -6,
+      63.75
+    ],
+    [
+      96,
+      21.25
+    ],
+    [
+      96,
+      63.75
+    ]
+  ],
+  "machine_mount_xy_mm": [
+    [
+      -6,
+      -6
+    ],
+    [
+      96,
+      -6
+    ],
+    [
+      -6,
+      91
+    ],
+    [
+      96,
+      91
+    ]
+  ],
+  "contacts": [
+    {
+      "board": "panel_frame",
+      "patch_panel_xy_mm": [
+        16.0,
+        1.5,
+        20.0,
+        5
+      ],
+      "upper_plane_z_mm": 0,
+      "lower_plane_z_mm": -1.6,
+      "area_mm2": 14,
+      "paired_support": true
+    },
+    {
+      "board": "panel_frame",
+      "patch_panel_xy_mm": [
+        70.0,
+        1.5,
+        74.0,
+        5
+      ],
+      "upper_plane_z_mm": 0,
+      "lower_plane_z_mm": -1.6,
+      "area_mm2": 14,
+      "paired_support": true
+    },
+    {
+      "board": "MainPower",
+      "patch_panel_xy_mm": [
+        21.35,
+        23.5,
+        22.35,
+        26.5
+      ],
+      "upper_plane_z_mm": 0,
+      "lower_plane_z_mm": -1.6,
+      "area_mm2": 3.0,
+      "paired_support": true
+    },
+    {
+      "board": "MainPower",
+      "patch_panel_xy_mm": [
+        21.35,
+        29.5,
+        22.35,
+        32.5
+      ],
+      "upper_plane_z_mm": 0,
+      "lower_plane_z_mm": -1.6,
+      "area_mm2": 3.0,
+      "paired_support": true
+    },
+    {
+      "board": "MainPower",
+      "patch_panel_xy_mm": [
+        67.65,
+        23.5,
+        68.65,
+        26.5
+      ],
+      "upper_plane_z_mm": 0,
+      "lower_plane_z_mm": -1.6,
+      "area_mm2": 3.0,
+      "paired_support": true
+    },
+    {
+      "board": "MainPower",
+      "patch_panel_xy_mm": [
+        67.65,
+        29.5,
+        68.65,
+        32.5
+      ],
+      "upper_plane_z_mm": 0,
+      "lower_plane_z_mm": -1.6,
+      "area_mm2": 3.0,
+      "paired_support": true
+    }
+  ],
+  "keepouts": [
+    {
+      "name": "antenna_no_added_fixture",
+      "bbox_mm": [
+        21,
+        34,
+        -15,
+        69,
+        70,
+        15
+      ]
+    }
+  ],
+  "tool_allocation": {
+    "cutter_diameter_mm": 1,
+    "cutter_z_mm": [
+      -2.2,
+      2.3
+    ],
+    "flute_length_mm": 4.5,
+    "shaft_diameter_mm": 3.175,
+    "shaft_z_mm": [
+      2.3,
+      25
+    ],
+    "coaxial_extractor_outer_diameter_mm": 8,
+    "extractor_z_mm": [
+      8,
+      18
+    ],
+    "collet_diameter_mm": 12,
+    "collet_z_mm": [
+      25,
+      45
+    ],
+    "dimensional_reference": "UNION TOOL RCM FT 1.0 X 4.5, product code 1555100, total length38.1mm, shank3.175; official shop snapshot shows stock x, not procurement availability. Cutter tolerance/transition/chucking/extractor unapproved.",
+    "selected_tool_purchase": null,
+    "spindle_feed_runout_vacuum": null,
+    "continuous_sweep": true,
+    "nominal_cut_paths": [
+      {
+        "tab": 0,
+        "points_mm": [
+          [
+            19.5,
+            22.4
+          ],
+          [
+            19.5,
+            27.6
+          ]
+        ]
+      },
+      {
+        "tab": 1,
+        "points_mm": [
+          [
+            19.5,
+            28.4
+          ],
+          [
+            19.5,
+            33.6
+          ]
+        ]
+      },
+      {
+        "tab": 2,
+        "points_mm": [
+          [
+            70.5,
+            22.4
+          ],
+          [
+            70.5,
+            27.6
+          ]
+        ]
+      },
+      {
+        "tab": 3,
+        "points_mm": [
+          [
+            70.5,
+            28.4
+          ],
+          [
+            70.5,
+            33.6
+          ]
+        ]
+      }
+    ]
+  },
+  "flip_contract": {
+    "operation": "Physical 180 degree rotation about Y through (W/2,0,-t/2), after unclamping and removing tooling pins. Do not flip the clamped fixture.",
+    "point_map": [
+      "W-x",
+      "y",
+      "-t-z"
+    ],
+    "CPL_rewrite": false,
+    "A_up": "depanel candidate",
+    "B_up": "clamped visual/second-side geometry review only; not approved reflow/printing carrier"
+  },
+  "checks": [
+    {
+      "name": "readback:locating_pin_0",
+      "pass_": true
+    },
+    {
+      "name": "readback:locating_pin_1",
+      "pass_": true
+    },
+    {
+      "name": "readback:monolithic_lower_nest",
+      "pass_": true
+    },
+    {
+      "name": "readback:removable_upper_comb",
+      "pass_": true
+    },
+    {
+      "name": "readback:bottom_retaining_plate_with_feet",
+      "pass_": true
+    },
+    {
+      "name": "readback:measured_thickness_shim_18.0",
+      "pass_": true
+    },
+    {
+      "name": "readback:measured_thickness_shim_72.0",
+      "pass_": true
+    },
+    {
+      "name": "readback:comb_screw_0",
+      "pass_": true
+    },
+    {
+      "name": "readback:comb_washer_0",
+      "pass_": true
+    },
+    {
+      "name": "readback:captured_nut_0",
+      "pass_": true
+    },
+    {
+      "name": "readback:comb_screw_1",
+      "pass_": true
+    },
+    {
+      "name": "readback:comb_washer_1",
+      "pass_": true
+    },
+    {
+      "name": "readback:captured_nut_1",
+      "pass_": true
+    },
+    {
+      "name": "readback:cover_screw_0",
+      "pass_": true
+    },
+    {
+      "name": "readback:cover_top_washer_0",
+      "pass_": true
+    },
+    {
+      "name": "readback:cover_bottom_washer_0",
+      "pass_": true
+    },
+    {
+      "name": "readback:cover_nut_0",
+      "pass_": true
+    },
+    {
+      "name": "readback:cover_screw_1",
+      "pass_": true
+    },
+    {
+      "name": "readback:cover_top_washer_1",
+      "pass_": true
+    },
+    {
+      "name": "readback:cover_bottom_washer_1",
+      "pass_": true
+    },
+    {
+      "name": "readback:cover_nut_1",
+      "pass_": true
+    },
+    {
+      "name": "readback:cover_screw_2",
+      "pass_": true
+    },
+    {
+      "name": "readback:cover_top_washer_2",
+      "pass_": true
+    },
+    {
+      "name": "readback:cover_bottom_washer_2",
+      "pass_": true
+    },
+    {
+      "name": "readback:cover_nut_2",
+      "pass_": true
+    },
+    {
+      "name": "readback:cover_screw_3",
+      "pass_": true
+    },
+    {
+      "name": "readback:cover_top_washer_3",
+      "pass_": true
+    },
+    {
+      "name": "readback:cover_bottom_washer_3",
+      "pass_": true
+    },
+    {
+      "name": "readback:cover_nut_3",
+      "pass_": true
+    },
+    {
+      "name": "IF01_full_upper_clearance:18.0",
+      "pass_": true
+    },
+    {
+      "name": "new_lower_through_clearance:18.0",
+      "pass_": true
+    },
+    {
+      "name": "IF01_full_upper_clearance:72.0",
+      "pass_": true
+    },
+    {
+      "name": "new_lower_through_clearance:72.0",
+      "pass_": true
+    },
+    {
+      "name": "IF02_seat:0",
+      "pass_": true
+    },
+    {
+      "name": "IF03_pin_seated:0",
+      "pass_": true,
+      "lower_overlap_mm3": 0,
+      "plate_overlap_mm3": 0
+    },
+    {
+      "name": "IF02_seat:1",
+      "pass_": true
+    },
+    {
+      "name": "IF03_pin_seated:1",
+      "pass_": true,
+      "lower_overlap_mm3": 0,
+      "plate_overlap_mm3": 0
+    },
+    {
+      "name": "monolithic_lower_nest:assembled_component_clearance_envelopes",
+      "pass_": true,
+      "overlap_mm3": 0
+    },
+    {
+      "name": "monolithic_lower_nest:continuous_tool_sweeps",
+      "pass_": true,
+      "overlap_mm3": 0
+    },
+    {
+      "name": "removable_upper_comb:assembled_component_clearance_envelopes",
+      "pass_": true,
+      "overlap_mm3": 0
+    },
+    {
+      "name": "removable_upper_comb:continuous_tool_sweeps",
+      "pass_": true,
+      "overlap_mm3": 0
+    },
+    {
+      "name": "bottom_retaining_plate_with_feet:assembled_component_clearance_envelopes",
+      "pass_": true,
+      "overlap_mm3": 0
+    },
+    {
+      "name": "bottom_retaining_plate_with_feet:continuous_tool_sweeps",
+      "pass_": true,
+      "overlap_mm3": 0
+    }
+  ],
+  "passed": 43,
+  "count": 43,
+  "all_checks_pass": true,
+  "thread_model": {
+    "type": "nominal bolt major cylinder and nut minor bore, intentionally overlapping thread zone",
+    "pair": "Accu SSCF-M3-30-A2 / SSCF-M3-10-A2 with HPN-M3-A2, M3x0.5 right hand",
+    "CAD_helical_threads": false,
+    "physical_thread_gauge_and_preload": null
+  },
+  "geometry_parameters": {
+    "upper_bearing_z_mm": 7,
+    "comb_underhead_nominal_z_mm": 7.5,
+    "nut_roof_z_mm": -19.45,
+    "nut_height_nominal_mm": 2.4,
+    "bottom_plate_z_mm": [
+      -24,
+      -22
+    ],
+    "feet_bottom_z_mm": -32,
+    "upper_clearance_mm": 3.4,
+    "nut_pocket_AF_mm": 5.7,
+    "long_bolt_end_plate_clearance_mm": 3.6,
+    "cover_fastener_length_mm": 10,
+    "shim_range_mm": [
+      0.34,
+      0.66
+    ]
+  },
+  "limitations": [
+    "Machine mount bolt and table pattern unselected; old four Ø5.5 hole axes retained and feet added below.",
+    "No preload, strain, dust, dynamic stiffness, thread gauging or material qualification.",
+    "All source electrical/role geometry frozen."
+  ]
+}

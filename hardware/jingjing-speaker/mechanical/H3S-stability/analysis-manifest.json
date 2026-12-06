@@ -1,0 +1,147 @@
+{
+  "revision": "S2-final",
+  "status": "READ_ONLY_STATIC_ANALYSIS_NOT_HARDWARE_RELEASE",
+  "files": {
+    "analysis-README.md": {
+      "sha256": "e6d6a92f72c79ddf24d3b04b9b29f66e7064f6b717e4a00af4ea679aea3bf2bd",
+      "bytes": 2630
+    },
+    "analysis-validation.json": {
+      "sha256": "86ec735fb947e0e688bb6180524708c45a2ca51ea5e600efdc1257092f57a837",
+      "bytes": 1508
+    },
+    "analyze_cad_stand.py": {
+      "sha256": "65fbab62621ffbd42db4e069931f741d8b6399bdfe58f59f9f74e313aea5c7fc",
+      "bytes": 10312
+    },
+    "analyze_stability.py": {
+      "sha256": "51f3054e5e090286a3378070ac4375ce2a271e00b057b72bf214baea05d03a53",
+      "bytes": 17759
+    },
+    "cad-stand-overview.png": {
+      "sha256": "da851da7bba919fae6be2a6c897499715e5d5d6d66abafd8b00253f1859843ee",
+      "bytes": 158624
+    },
+    "cad-stand-stability.json": {
+      "sha256": "567ec735ecd50ddd2a5b5e7c6523d32f2f0f0dac44342e07e45e5547b36261f0",
+      "bytes": 282055
+    },
+    "history/initial-ground-model/analyze_stability.py": {
+      "sha256": "b6212b6a2f4e047c1b54bb4453c4ca63218f8a31c3c49d580b9c396ede11c1c8",
+      "bytes": 15665
+    },
+    "history/initial-ground-model/mass-budget.json": {
+      "sha256": "a82e259b3535b763f93dcf1836676626629415307921aa8ec495ef6225d7a10d",
+      "bytes": 3865
+    },
+    "history/initial-ground-model/shoe-contact-analysis.json": {
+      "sha256": "93cc727ef28ea6189078ed982b8827f9afe43cd0552044e3b5051e3b16ae3e44",
+      "bytes": 78076
+    },
+    "history/initial-ground-model/stability-analysis.json": {
+      "sha256": "e61f218023b03aeac142dfec41e3f2ba7dfa4c950da71840b0f3544f3c0c7ce1",
+      "bytes": 126396
+    },
+    "history/initial-ground-model/stability-overview.png": {
+      "sha256": "3de5276fa7ae30b1aedec9012cd6b0189c7a4941b00adc8bb02c1046485c84df",
+      "bytes": 150860
+    },
+    "history/S1-180g-CAD/analyze_cad_stand.py": {
+      "sha256": "83b80fc660511affda38497802206e6bcec9c40a935817dbd680b01c48b3821a",
+      "bytes": 8652
+    },
+    "history/S1-180g-CAD/analyze_stability.py": {
+      "sha256": "d932073109e9abab79c0c240e2511976a564f6cc199df445eec8480e03cff1a0",
+      "bytes": 17622
+    },
+    "history/S1-180g-CAD/cad-stand-overview.png": {
+      "sha256": "9a6a78503d9d627d2a26f2736788d63458edc7804da488250be31b59a1ed1fd5",
+      "bytes": 162904
+    },
+    "history/S1-180g-CAD/cad-stand-stability.json": {
+      "sha256": "8bab372121cff94c491caa8632c0d32b7e4d9a76c47363dd1cb82d25539d826b",
+      "bytes": 232407
+    },
+    "history/S1-180g-CAD/stability-review.md": {
+      "sha256": "4db770b7804d5489152008dd0598cf46ed877e3b830a30a2e8e8c64a664f1831",
+      "bytes": 8488
+    },
+    "history/S1-180g-CAD/support-cad-report.json": {
+      "sha256": "b3024957dae8b5a76e5db1f617c447b69f247c0523b9636a1c720e457329ddb5",
+      "bytes": 7797
+    },
+    "history/S1-180g-CAD/write_analysis_review.py": {
+      "sha256": "cc5d05d5237118c6fc36d4697cec64ec7d87dfb8b15fb5f0b90305be97ef2c39",
+      "bytes": 9602
+    },
+    "history/S2-before-cover-fasteners/analyze_cad_stand.py": {
+      "sha256": "8ccc78c653260a64842fc305489723e964afe7969562f5839d188d06dc384d74",
+      "bytes": 9616
+    },
+    "history/S2-before-cover-fasteners/analyze_stability.py": {
+      "sha256": "51f3054e5e090286a3378070ac4375ce2a271e00b057b72bf214baea05d03a53",
+      "bytes": 17759
+    },
+    "history/S2-before-cover-fasteners/cad-stand-overview.png": {
+      "sha256": "3f0785c5b56e58cb4cae4fa620e7f70f95aa0d025e161fe6275f2d1e13247bdf",
+      "bytes": 162248
+    },
+    "history/S2-before-cover-fasteners/cad-stand-stability.json": {
+      "sha256": "6e31523f3c79576b37c49d06635927a087bcdc393c5507158da690e5272ebcab",
+      "bytes": 280181
+    },
+    "history/S2-before-cover-fasteners/stability-review.md": {
+      "sha256": "709ffd12047361226a169f39bcbcff5a8ac199826ac711b763da263380d0747e",
+      "bytes": 9596
+    },
+    "history/S2-before-cover-fasteners/support-cad-report.json": {
+      "sha256": "ead5a6b578d961beeb220f4fa7b9aad4417e926c6f00d17cf77f4544089efb28",
+      "bytes": 13517
+    },
+    "history/S2-before-cover-fasteners/write_analysis_review.py": {
+      "sha256": "cad4cd12752bc900d1110d2b55efb964214634d9a827201be2b3e68f0629c5b5",
+      "bytes": 11010
+    },
+    "input-snapshots/9c69665d232805529db35c8f0314ac583b2d8878a6c44955ea7e1d670e21339c.json": {
+      "sha256": "9c69665d232805529db35c8f0314ac583b2d8878a6c44955ea7e1d670e21339c",
+      "bytes": 13643
+    },
+    "mass-budget.json": {
+      "sha256": "79a0b9cbb776bd7e5620cc4161ea8f6c2d3d4cffaba996562ba27749e5de6245",
+      "bytes": 3857
+    },
+    "shoe-contact-analysis.json": {
+      "sha256": "2e49d450d3294ada4f2e70d5337945bdf2991f061522f666c1b2a7bc49eb3f6c",
+      "bytes": 79783
+    },
+    "sources.json": {
+      "sha256": "eec09b23e662e8ca83741702005a79daf9c306daf1f5fe1226ce19545f68df58",
+      "bytes": 4506
+    },
+    "stability-analysis.json": {
+      "sha256": "0069cfc74de3bf295599e7445cf74abe8b074b534d77f497dc3b6f5686f3f80d",
+      "bytes": 281921
+    },
+    "stability-overview.png": {
+      "sha256": "269152187d10d1d969de4e03dff4dda50b0be9b0049c08d9355c10c17366ea28",
+      "bytes": 168093
+    },
+    "stability-review.md": {
+      "sha256": "aecdc314e452bacfc8858f787f133fba7319a0d3e231e499ce4206685602bde7",
+      "bytes": 9759
+    },
+    "write_analysis_review.py": {
+      "sha256": "d265c6ebb0d637f5e170c2dfcf348f9c48fbf144bc20a3db4693cb1bca0c74cc",
+      "bytes": 11216
+    }
+  },
+  "current_cad_input_sha256": "9c69665d232805529db35c8f0314ac583b2d8878a6c44955ea7e1d670e21339c",
+  "external_independent_review": {
+    "path": "verification/h1r3/stability-independent-review.json",
+    "sha256": "7f1b743b8f9cf2437b76d57f1cb0dcd58bc97e31998cb1692fa2f3bfdc2c854f",
+    "checks_passed": 72,
+    "checks_total": 72,
+    "scope": "Independent arithmetic and assumption review of final S2 source; no source scripts executed/imported, no CAD mutation, no physical stability or strength acceptance."
+  },
+  "warning": "72 checks validate arithmetic and source binding, not material/contact/joint/strength/physical stability or fabrication."
+}

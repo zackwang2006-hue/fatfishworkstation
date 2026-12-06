@@ -1,0 +1,21 @@
+erDiagram
+  User ||--o{ Device : owns
+  User ||--o{ Conversation : owns
+  Conversation ||--o{ Message : contains
+  Message ||--o{ MemorySource : supports
+  Memory ||--o{ MemorySource : traces
+  Event ||--o{ EventInstance : repeats
+  EventInstance ||--o{ Reminder : schedules
+  Node ||--o{ Node : parents
+  Entity ||--o{ AttachmentLink : references
+  Attachment ||--o{ AttachmentLink : stored
+  Achievement ||--o{ EventLink : celebrates
+  Event ||--o{ EventLink : linked
+  ImportBatch ||--o{ RawFlow : contains
+  Transaction ||--o{ FlowLink : reconciles
+  RawFlow ||--o{ FlowLink : evidence
+  Account ||--o{ RawFlow : funds
+  Proposal ||--o{ Mutation : previews
+  Proposal ||--o| Command : confirmed
+  Command ||--o{ ChangeLog : emits
+  Device ||--|| SyncCursor : advances

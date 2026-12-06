@@ -1,0 +1,435 @@
+{
+  "revision": "H6-arm-key-and-internal-M2-01",
+  "status": "NOMINAL_LOCAL_ASSEMBLY_CANDIDATE_PRINT_AND_GLOBAL_ARTWORK_CHECK_PENDING",
+  "sources": [
+    {
+      "path": "mechanical/H6-body/joints/output/H6_torso_front_with_neck_lock.stl",
+      "sha256": "4db4da99fe9a4fca5078f49495fe46f5d85128ccbc36ddda1a267c49aa4ab1bd"
+    },
+    {
+      "path": "mechanical/H6-body/joints/output/H6_torso_rear_lock_service_slot.stl",
+      "sha256": "686964b1f9fad3210d56fdab922b8a6d261aa9e26d714e90741ff12fb0771d2a"
+    },
+    {
+      "path": "mechanical/H5-body/skin/output/H5_torso_outer_solid_construction.stl",
+      "sha256": "ff37ce4cb3e3cc3b0b48275f456b6e60b99d71c18c728d64977b03c8e507eba6"
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_Left_sleeve_arm_connected_candidate.stl",
+      "sha256": "e833131cb4925df89893bfe67203cf4b03687c97a63748a882fb9856c73b70e3"
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_Right_sleeve_arm_connected_candidate.stl",
+      "sha256": "fc4ab84e72a093eaa7913f7b84f1b30d49ba35609081ae5985f834c1aa68deee"
+    }
+  ],
+  "print_parts": [
+    {
+      "name": "H6_front_torso_arm_mount",
+      "path": "mechanical/H6-body/arm-joints/output/H6_front_torso_arm_mount.stl",
+      "sha256": "a087bfbfcbd185ba46719920fa4bee0d6fdf974b29095f14b6ac4507faab0609",
+      "source": "mechanical/H6-body/arm-joints/trial-08/output/H6_front_torso_with_arm_seats_trial08.stl",
+      "source_sha256": "810713a6b3e169c449d5aba6852047e566e557cc7c38ce5d801d5168b1e57d0d",
+      "closed": true,
+      "components": 1,
+      "volume_mm3": 19365.35133011433,
+      "com_mm": [
+        0.13549226335884051,
+        -6.98592646096539,
+        195.0469240061195
+      ],
+      "bounds_mm": [
+        [
+          -28.419445037841797,
+          -27.68178367614746,
+          164.0
+        ],
+        [
+          29.49684715270996,
+          19.62604522705078,
+          227.8000030517578
+        ]
+      ],
+      "operation": "Retain largest already-watertight source component; explicitly archive disconnected zero-volume STL residual facets. No remesh/vertex relocation/visual smoothing."
+    },
+    {
+      "name": "H6_rear_torso_arm_service",
+      "path": "mechanical/H6-body/arm-joints/output/H6_rear_torso_arm_service.stl",
+      "sha256": "75c3bb96d3b10452fba22453b6cc2f8c707b57b0ecfe7ffdadf1f17a89695944",
+      "source": "mechanical/H6-body/arm-joints/trial-08/output/H6_rear_torso_central_service_trial08.stl",
+      "source_sha256": "75c3bb96d3b10452fba22453b6cc2f8c707b57b0ecfe7ffdadf1f17a89695944",
+      "closed": true,
+      "components": 1,
+      "volume_mm3": 7977.33738155757,
+      "com_mm": [
+        0.21412740703994068,
+        14.746795039152193,
+        200.63277628845006
+      ],
+      "bounds_mm": [
+        [
+          -21.799999237060547,
+          5.25,
+          164.0
+        ],
+        [
+          21.799999237060547,
+          23.358327865600586,
+          220.0
+        ]
+      ],
+      "operation": "Retain largest already-watertight source component; explicitly archive disconnected zero-volume STL residual facets. No remesh/vertex relocation/visual smoothing."
+    },
+    {
+      "name": "H6_Left_arm_two_key_M2",
+      "path": "mechanical/H6-body/arm-joints/output/H6_Left_arm_two_key_M2.stl",
+      "sha256": "af9fdd17d2faff915f6cf5c114bd3c6e523c7f98fe4dfbf2cbf3b30d37779e6c",
+      "source": "mechanical/H6-body/arm-joints/trial-08/output/H6_Left_arm_two_key_M2_candidate.stl",
+      "source_sha256": "57e48c5489fd4c16194bddb8c600be0771e99ff1325bf73be31e885c84221dca",
+      "closed": true,
+      "components": 1,
+      "volume_mm3": 6714.050500086101,
+      "com_mm": [
+        -32.88403446737491,
+        5.251465907488605,
+        161.97265471379814
+      ],
+      "bounds_mm": [
+        [
+          -51.838871002197266,
+          -16.409748077392578,
+          107.67518615722656
+        ],
+        [
+          -15.800000190734863,
+          23.72577476501465,
+          219.2696990966797
+        ]
+      ],
+      "operation": "Retain largest already-watertight source component; explicitly archive disconnected zero-volume STL residual facets. No remesh/vertex relocation/visual smoothing."
+    },
+    {
+      "name": "H6_Right_arm_two_key_M2",
+      "path": "mechanical/H6-body/arm-joints/output/H6_Right_arm_two_key_M2.stl",
+      "sha256": "5c60f35c812db05377bd68899c3ceed5bc9eb2b30bb66a1d0de1a3d069dec487",
+      "source": "mechanical/H6-body/arm-joints/trial-08/output/H6_Right_arm_two_key_M2_candidate.stl",
+      "source_sha256": "e9ea34b39113c71b6ec12b056f090e19052f069793c1bfef9d53f5619cd822a4",
+      "closed": true,
+      "components": 1,
+      "volume_mm3": 7066.6668015889445,
+      "com_mm": [
+        33.17709214350133,
+        5.280452222289776,
+        163.90279080534964
+      ],
+      "bounds_mm": [
+        [
+          15.800000190734863,
+          -16.396207809448242,
+          108.56410217285156
+        ],
+        [
+          52.440956115722656,
+          24.778099060058594,
+          220.2689208984375
+        ]
+      ],
+      "operation": "Retain largest already-watertight source component; explicitly archive disconnected zero-volume STL residual facets. No remesh/vertex relocation/visual smoothing."
+    }
+  ],
+  "hardware_report": {
+    "path": "mechanical/H6-body/arm-hardware-report.json",
+    "sha256": "3a4e784b3c8410ea68c77a8501dced58a2fdab745f0489dbd28f0bf52a48856f"
+  },
+  "materials": {
+    "sleeve_arm": "Tough SLA resin candidate; source sleeve1.6mm/frill0.9mm; printed strength/cure unknown",
+    "fixed_front_and_central_rear": "Same candidate tough SLA; original visible outer vertices retained except documented hidden clearance/seams",
+    "density_for_mass_budget_g_cm3": 1.15
+  },
+  "interfaces": [
+    {
+      "side": "Left",
+      "installation_direction": [
+        1,
+        0,
+        0
+      ],
+      "two_pins": {
+        "axis": [
+          -1,
+          0,
+          0
+        ],
+        "centre_y_mm": -10.5,
+        "centre_z_mm": [
+          189,
+          198
+        ],
+        "diameter_mm": 2.4,
+        "tip_absX_mm": 15.8,
+        "root_absX_mm": 20.5,
+        "socket_diameter_mm": 2.7,
+        "socket_absX_interval_mm": [
+          15.5,
+          19.7
+        ],
+        "nominal_engagement_to_bearing_face_mm": 3.7,
+        "pitch_mm": 9
+      },
+      "tongue": {
+        "absX_mm": [
+          19.5,
+          24.5
+        ],
+        "Y_mm": [
+          -12.8,
+          -8.2
+        ],
+        "Z_mm": [
+          187.4,
+          199.6
+        ],
+        "actual_shape": "Box clipped to supplied torso outer, plus two actual pin solids; actual output STL governs.",
+        "bearing_face_absX_mm": 19.5,
+        "socket_side_clearance_mm": 0.2
+      },
+      "M2": {
+        "axis": [
+          -1,
+          0,
+          0
+        ],
+        "y_mm": -10.5,
+        "z_mm": 193.5,
+        "under_head_absX_mm": 16.5,
+        "tip_absX_mm": 22.5,
+        "screw": "M2x6 socket, headOD3.8 x2, AF1.5",
+        "nut": "M2 AF4 x1.6",
+        "nut_absX_mm": [
+          20.45,
+          22.05
+        ],
+        "pocket_absX_mm": [
+          20.3,
+          22.2
+        ],
+        "pocket_AF_mm": 4.3,
+        "nominal_thread_engagement_mm": 1.6,
+        "torque_Nm": null
+      },
+      "paired_negative": {
+        "name": "H6_Left_body_paired_negative",
+        "path": "mechanical/H6-body/arm-joints/trial-08/construction/H6_Left_body_paired_negative.stl",
+        "sha256": "dee58439ec4266331a843b5d53974e58fb87f1321aadc955c81a2a02f703cf38",
+        "volume_mm3": 493.723517214763,
+        "components": 1,
+        "closed": true,
+        "bounds_mm": [
+          [
+            -25.0,
+            -13.0,
+            187.1999969482422
+          ],
+          [
+            -10.0,
+            -8.0,
+            199.8000030517578
+          ]
+        ],
+        "com_mm": [
+          -20.07016025586904,
+          -10.5,
+          193.50000000000009
+        ]
+      }
+    },
+    {
+      "side": "Right",
+      "installation_direction": [
+        -1,
+        0,
+        0
+      ],
+      "two_pins": {
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "centre_y_mm": -10.5,
+        "centre_z_mm": [
+          189,
+          198
+        ],
+        "diameter_mm": 2.4,
+        "tip_absX_mm": 15.8,
+        "root_absX_mm": 20.5,
+        "socket_diameter_mm": 2.7,
+        "socket_absX_interval_mm": [
+          15.5,
+          19.7
+        ],
+        "nominal_engagement_to_bearing_face_mm": 3.7,
+        "pitch_mm": 9
+      },
+      "tongue": {
+        "absX_mm": [
+          19.5,
+          24.5
+        ],
+        "Y_mm": [
+          -12.8,
+          -8.2
+        ],
+        "Z_mm": [
+          187.4,
+          199.6
+        ],
+        "actual_shape": "Box clipped to supplied torso outer, plus two actual pin solids; actual output STL governs.",
+        "bearing_face_absX_mm": 19.5,
+        "socket_side_clearance_mm": 0.2
+      },
+      "M2": {
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "y_mm": -10.5,
+        "z_mm": 193.5,
+        "under_head_absX_mm": 16.5,
+        "tip_absX_mm": 22.5,
+        "screw": "M2x6 socket, headOD3.8 x2, AF1.5",
+        "nut": "M2 AF4 x1.6",
+        "nut_absX_mm": [
+          20.45,
+          22.05
+        ],
+        "pocket_absX_mm": [
+          20.3,
+          22.2
+        ],
+        "pocket_AF_mm": 4.3,
+        "nominal_thread_engagement_mm": 1.6,
+        "torque_Nm": null
+      },
+      "paired_negative": {
+        "name": "H6_Right_body_paired_negative",
+        "path": "mechanical/H6-body/arm-joints/trial-08/construction/H6_Right_body_paired_negative.stl",
+        "sha256": "2cfe0d65f2a39239dbbd2db967f5872846463cdf81b74f36ad5dce0a7831828a",
+        "volume_mm3": 493.723517214763,
+        "components": 1,
+        "closed": true,
+        "bounds_mm": [
+          [
+            10.0,
+            -13.0,
+            187.1999969482422
+          ],
+          [
+            25.0,
+            -8.0,
+            199.8000030517578
+          ]
+        ],
+        "com_mm": [
+          20.070160255869045,
+          -10.5,
+          193.49999999999997
+        ]
+      }
+    }
+  ],
+  "fixed_shoulder_wings": {
+    "partition_original_rear": {
+      "abs_X_min_mm": 22,
+      "Z_min_mm": 201
+    },
+    "remaining_rear_absX_max_mm": 21.8,
+    "nominal_partition_clearance_mm": 0.2,
+    "connection": "Original shoulder wings union fixed front with0.35mm forward hidden return, clipped to sampled torso outer. True final STL single closed body checked.",
+    "right_upper_seam_relief_box_mm": [
+      [
+        21.99,
+        12.35,
+        217.25
+      ],
+      [
+        22.2,
+        15.55,
+        218.35
+      ]
+    ],
+    "reason": "Eliminate edge-only self contact/non-manifold wing seam, not delete a load-bearing arm component."
+  },
+  "assembly": [
+    "Load each M2 AF4x1.6 nut from rearward open slot of the detached arm web, before arm insertion.",
+    "With head and central rear torso not installed, insert each arm from its corresponding side along X, holding keyed tongue level. Two pins locate; inner tongue face seats at absX19.5.",
+    "Introduce nominal AF1.5 L key through the central open back with short leg vertical +Z, turn inside cavity, then translate sideways2.5mm to engage M2x6. Fasten before installing the central rear torso and head.",
+    "Central rear torso can withdraw +Y with both arms remaining attached. Remove its existing2M2 fasteners first; original head-service order is a separate global check.",
+    "For arm service remove head/rear using independently verified sequence, release internal M2, withdraw arm sideways. Do not glue arms to rear torso."
+  ],
+  "tool": {
+    "AF_mm": 1.5,
+    "short_work_leg_mm": 13.9,
+    "long_leg_mm": 40.5,
+    "status": "Nominal geometric tool allocation, exact catalog bend radius/hand access and tightening swing not qualified",
+    "path": "evidence/final-assembly-path-screen.json"
+  },
+  "nominal_tests": {
+    "four_print_parts_true_single_watertight_STL": true,
+    "static_nearby_internals_tested_pairs": 138,
+    "static_over0p01_hits": [],
+    "arm_X_path_step_mm": 0.1,
+    "arm_X_path_range_mm": [
+      0,
+      16
+    ],
+    "max_arm_vs_front_intersection_mm3": 0.0022390871320498553,
+    "geometry_collision_reporting_threshold_mm3": 0.01,
+    "central_rear_Y_path_step_mm": 0.5,
+    "central_rear_Y_path_range_mm": [
+      0,
+      30
+    ],
+    "max_rear_vs_arms_intersection_mm3": 0.0,
+    "nominal_L_key_path_hits_over0p001_mm3": []
+  },
+  "independent_findings": {
+    "report": "verification/h6/arm-static-independent.json",
+    "status": "Four_STL_and_shoulder_hardware_pass; original_arm_skirt_contact_requires_paired_skirt_clearance",
+    "original_left_arm_vs_skirt_mm3": 141.553,
+    "original_right_arm_vs_skirt_mm3": 115.766,
+    "owner_of_skirt_fix": "models; final artwork/whole assembly recheck must bind final skirt SHA"
+  },
+  "limits": [
+    "Not physical fit/torque/load or production approval. Resin shrinkage, nominal.3mm diametral pin clearance and both-round-hole pitch require fit coupons.",
+    "Visible exterior coverage and full-body art-parts collision checks remain models/root responsibility; local torso envelope is sampled, not exact artwork proof.",
+    "The L-key insertion and local engagement path was sampled; continuous swept tolerance, hand clearance and tightening arc not yet qualified.",
+    "Side insertion currently checked against fixed front and static assembly against real internal/Mic/harness; final whole-body path must include final paired skirt and final head/hair state.",
+    "No calibrated minimum sleeve-root stress margin. Transparent self-weight and proposed0.3N tip-test budget is not an allowable load rating.",
+    "Historical failed trials and open STL fragments explicitly preserved; final outputs are the only four printable arm-contract files."
+  ],
+  "evidence": [
+    {
+      "path": "mechanical/H6-body/arm-joints/evidence/final-STL-roundtrip.json",
+      "sha256": "a85124b56c4a78d686a6d53ac19a74e764524a1b870f74d37c27de5baf02ccec"
+    },
+    {
+      "path": "mechanical/H6-body/arm-joints/evidence/final-obstacle-screen.json",
+      "sha256": "b65e0da67ce1f30e934f73b723f32d38de95fbfa95ebca3c079c73ee338a8c78"
+    },
+    {
+      "path": "mechanical/H6-body/arm-joints/evidence/final-assembly-path-screen.json",
+      "sha256": "fc9fb59f92cb7d8d6564653b973411b07b716cd178e4ebfcc96f091d1a15faba"
+    },
+    {
+      "path": "mechanical/H6-body/arm-joints/evidence/protected-interface-preservation.json",
+      "sha256": "f4c983745609bd00e091cdd468e6b29607342eee962115b58795da064c2ad112"
+    },
+    {
+      "path": "mechanical/H6-body/arm-joints/evidence/arm-load-budget.json",
+      "sha256": "f64191f0eba14c8fc77860119f8b80b7cf20d7fd7b16941b86039d1223e3e7df"
+    }
+  ]
+}

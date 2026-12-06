@@ -1,0 +1,2188 @@
+{
+  "status": "SOURCE_LOCKED_LOCAL_ACCESS_PROBES_NOT_WASH_OR_SLICE_RELEASE",
+  "parts": [
+    {
+      "id": "P01",
+      "source": {
+        "path_from_project_root": "mechanical/H6-body/skin/output/parts/H6_skirt_final.stl",
+        "sha256": "2112cc6a7916b7f99a4747bff1abb1f2835d5eaccfe4f842eac64d55f6863dee"
+      },
+      "boundary_topology": {
+        "watertight": true,
+        "winding_consistent": true,
+        "surface_connected_components": 1
+      },
+      "topology_interpretation": "One connected watertight boundary was read; no separate sealed inner boundary was enumerated. This alone does not certify washability, drain orientation, self-intersection or print-layer cup behaviour.",
+      "probes": [
+        {
+          "name": "electronic bay via rear window",
+          "start_world_mm": [
+            0.0,
+            50.0,
+            115.0
+          ],
+          "end_world_mm": [
+            0.0,
+            8.0,
+            115.0
+          ],
+          "length_mm": 42.0,
+          "sample_ring_radius_mm": 1,
+          "sample_ray_count": 9,
+          "blocked_sample_rays": [],
+          "actual_intersections": [],
+          "starts_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "ends_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "result": "SAMPLED_STRAIGHT_PATH_CLEAR",
+          "cavity_access_note": "open shell, rotate to drain through rear opening; USB opening is secondary only",
+          "qualification": "Nine sampled rays only; not swept-cylinder clearance, fluid flow, blind-floor cleanliness or whole-cavity certification."
+        }
+      ],
+      "candidate_cleaning_protocol": [
+        "Print separately, before hardware/adhesive/paint assembly. Use only wash chemistry/time and cure schedule approved for selected resin SKU.",
+        "Orient named open mouths down in repeated drain rotations; flush small blind pockets through the same opening and inspect their floors. Air cannot be assumed to vent independently through a blind bore.",
+        "Dry fully by supplier process before post-cure/adhesive; no specified pressure/time is invented.",
+        "Mask Mic/voice/thermal passages, locating seats, nut pockets and bearing surfaces during paint."
+      ],
+      "drain_holes_added": false,
+      "speaker_chamber_new_holes_forbidden": false,
+      "pending": [
+        "Final slicer orientation, support contacts, layer islands/cups and trapped-resin analysis.",
+        "Supplier approval of narrow through/blind features; generic hollow-part escape-hole guidance is not satisfied merely by counting fastener holes.",
+        "Physical flushing/drying inspection and acceptance under selected resin/process."
+      ]
+    },
+    {
+      "id": "P02",
+      "source": {
+        "path_from_project_root": "mechanical/H6-body/skin/output/parts/H6_torso_front_final.stl",
+        "sha256": "ab155616f37f9b30325c47b0569970b0ee7c40667ec7fdc403a5b31565638047"
+      },
+      "boundary_topology": {
+        "watertight": true,
+        "winding_consistent": true,
+        "surface_connected_components": 1
+      },
+      "topology_interpretation": "One connected watertight boundary was read; no separate sealed inner boundary was enumerated. This alone does not certify washability, drain orientation, self-intersection or print-layer cup behaviour.",
+      "probes": [
+        {
+          "name": "open torso rear",
+          "start_world_mm": [
+            0.0,
+            30.0,
+            195.0
+          ],
+          "end_world_mm": [
+            0.0,
+            8.0,
+            195.0
+          ],
+          "length_mm": 22.0,
+          "sample_ring_radius_mm": 1,
+          "sample_ray_count": 9,
+          "blocked_sample_rays": [],
+          "actual_intersections": [],
+          "starts_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "ends_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "result": "SAMPLED_STRAIGHT_PATH_CLEAR",
+          "cavity_access_note": "open rear; separately flush two narrow Mic ducts",
+          "qualification": "Nine sampled rays only; not swept-cylinder clearance, fluid flow, blind-floor cleanliness or whole-cavity certification."
+        },
+        {
+          "name": "left Mic skin channel",
+          "start_world_mm": [
+            -22.01102406733186,
+            3.6244723017839817,
+            215.07083962808196
+          ],
+          "end_world_mm": [
+            -24.055403229322234,
+            0.7047962765623152,
+            216.02588190451027
+          ],
+          "length_mm": 3.6900000000000044,
+          "sample_ring_radius_mm": 0.1,
+          "sample_ray_count": 9,
+          "blocked_sample_rays": [],
+          "actual_intersections": [],
+          "starts_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "ends_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "result": "SAMPLED_STRAIGHT_PATH_CLEAR",
+          "cavity_access_note": "Ø2 skin throat; preserve stepped air path; do not paint or ream blindly",
+          "qualification": "Nine sampled rays only; not swept-cylinder clearance, fluid flow, blind-floor cleanliness or whole-cavity certification."
+        },
+        {
+          "name": "right Mic skin channel",
+          "start_world_mm": [
+            22.01102406733186,
+            2.49074725467247,
+            215.07083962808196
+          ],
+          "end_world_mm": [
+            24.05540322932223,
+            -0.428928770549196,
+            216.02588190451027
+          ],
+          "length_mm": 3.690000000000002,
+          "sample_ring_radius_mm": 0.1,
+          "sample_ray_count": 9,
+          "blocked_sample_rays": [],
+          "actual_intersections": [],
+          "starts_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "ends_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "result": "SAMPLED_STRAIGHT_PATH_CLEAR",
+          "cavity_access_note": "same narrow duct restriction",
+          "qualification": "Nine sampled rays only; not swept-cylinder clearance, fluid flow, blind-floor cleanliness or whole-cavity certification."
+        },
+        {
+          "name": "arm female locating bore side-1 z189",
+          "start_world_mm": [
+            -19.8,
+            -10.5,
+            189.0
+          ],
+          "end_world_mm": [
+            -15.6,
+            -10.5,
+            189.0
+          ],
+          "length_mm": 4.200000000000001,
+          "sample_ring_radius_mm": 0.1,
+          "sample_ray_count": 9,
+          "blocked_sample_rays": [],
+          "actual_intersections": [],
+          "starts_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "ends_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "result": "SAMPLED_STRAIGHT_PATH_CLEAR",
+          "cavity_access_note": "actual Ø2.7 bore; same mouth wash/vent, paired pin fit separate",
+          "qualification": "Nine sampled rays only; not swept-cylinder clearance, fluid flow, blind-floor cleanliness or whole-cavity certification."
+        },
+        {
+          "name": "arm female locating bore side-1 z198",
+          "start_world_mm": [
+            -19.8,
+            -10.5,
+            198.0
+          ],
+          "end_world_mm": [
+            -15.6,
+            -10.5,
+            198.0
+          ],
+          "length_mm": 4.200000000000001,
+          "sample_ring_radius_mm": 0.1,
+          "sample_ray_count": 9,
+          "blocked_sample_rays": [],
+          "actual_intersections": [],
+          "starts_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "ends_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "result": "SAMPLED_STRAIGHT_PATH_CLEAR",
+          "cavity_access_note": "actual Ø2.7 bore; same mouth wash/vent, paired pin fit separate",
+          "qualification": "Nine sampled rays only; not swept-cylinder clearance, fluid flow, blind-floor cleanliness or whole-cavity certification."
+        },
+        {
+          "name": "arm female locating bore side1 z189",
+          "start_world_mm": [
+            19.8,
+            -10.5,
+            189.0
+          ],
+          "end_world_mm": [
+            15.6,
+            -10.5,
+            189.0
+          ],
+          "length_mm": 4.200000000000001,
+          "sample_ring_radius_mm": 0.1,
+          "sample_ray_count": 9,
+          "blocked_sample_rays": [],
+          "actual_intersections": [],
+          "starts_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "ends_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "result": "SAMPLED_STRAIGHT_PATH_CLEAR",
+          "cavity_access_note": "actual Ø2.7 bore; same mouth wash/vent, paired pin fit separate",
+          "qualification": "Nine sampled rays only; not swept-cylinder clearance, fluid flow, blind-floor cleanliness or whole-cavity certification."
+        },
+        {
+          "name": "arm female locating bore side1 z198",
+          "start_world_mm": [
+            19.8,
+            -10.5,
+            198.0
+          ],
+          "end_world_mm": [
+            15.6,
+            -10.5,
+            198.0
+          ],
+          "length_mm": 4.200000000000001,
+          "sample_ring_radius_mm": 0.1,
+          "sample_ray_count": 9,
+          "blocked_sample_rays": [],
+          "actual_intersections": [],
+          "starts_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "ends_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "result": "SAMPLED_STRAIGHT_PATH_CLEAR",
+          "cavity_access_note": "actual Ø2.7 bore; same mouth wash/vent, paired pin fit separate",
+          "qualification": "Nine sampled rays only; not swept-cylinder clearance, fluid flow, blind-floor cleanliness or whole-cavity certification."
+        }
+      ],
+      "candidate_cleaning_protocol": [
+        "Print separately, before hardware/adhesive/paint assembly. Use only wash chemistry/time and cure schedule approved for selected resin SKU.",
+        "Orient named open mouths down in repeated drain rotations; flush small blind pockets through the same opening and inspect their floors. Air cannot be assumed to vent independently through a blind bore.",
+        "Dry fully by supplier process before post-cure/adhesive; no specified pressure/time is invented.",
+        "Mask Mic/voice/thermal passages, locating seats, nut pockets and bearing surfaces during paint."
+      ],
+      "drain_holes_added": false,
+      "speaker_chamber_new_holes_forbidden": false,
+      "pending": [
+        "Final slicer orientation, support contacts, layer islands/cups and trapped-resin analysis.",
+        "Supplier approval of narrow through/blind features; generic hollow-part escape-hole guidance is not satisfied merely by counting fastener holes.",
+        "Physical flushing/drying inspection and acceptance under selected resin/process."
+      ]
+    },
+    {
+      "id": "P03",
+      "source": {
+        "path_from_project_root": "mechanical/H6-body/skin/output/parts/H6_torso_rear_final.stl",
+        "sha256": "a2f1e95f3d497b31a0084f7044b097ae8f041e0077e8f886ed7d60d8a896c6c2"
+      },
+      "boundary_topology": {
+        "watertight": true,
+        "winding_consistent": true,
+        "surface_connected_components": 1
+      },
+      "topology_interpretation": "One connected watertight boundary was read; no separate sealed inner boundary was enumerated. This alone does not certify washability, drain orientation, self-intersection or print-layer cup behaviour.",
+      "probes": [
+        {
+          "name": "rear panel inner opening",
+          "start_world_mm": [
+            0.0,
+            0.0,
+            195.0
+          ],
+          "end_world_mm": [
+            0.0,
+            10.0,
+            195.0
+          ],
+          "length_mm": 10.0,
+          "sample_ring_radius_mm": 0.5,
+          "sample_ray_count": 9,
+          "blocked_sample_rays": [],
+          "actual_intersections": [],
+          "starts_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "ends_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "result": "SAMPLED_STRAIGHT_PATH_CLEAR",
+          "cavity_access_note": "inner side remains open before assembly; tool recesses separately rinse",
+          "qualification": "Nine sampled rays only; not swept-cylinder clearance, fluid flow, blind-floor cleanliness or whole-cavity certification."
+        }
+      ],
+      "candidate_cleaning_protocol": [
+        "Print separately, before hardware/adhesive/paint assembly. Use only wash chemistry/time and cure schedule approved for selected resin SKU.",
+        "Orient named open mouths down in repeated drain rotations; flush small blind pockets through the same opening and inspect their floors. Air cannot be assumed to vent independently through a blind bore.",
+        "Dry fully by supplier process before post-cure/adhesive; no specified pressure/time is invented.",
+        "Mask Mic/voice/thermal passages, locating seats, nut pockets and bearing surfaces during paint."
+      ],
+      "drain_holes_added": false,
+      "speaker_chamber_new_holes_forbidden": false,
+      "pending": [
+        "Final slicer orientation, support contacts, layer islands/cups and trapped-resin analysis.",
+        "Supplier approval of narrow through/blind features; generic hollow-part escape-hole guidance is not satisfied merely by counting fastener holes.",
+        "Physical flushing/drying inspection and acceptance under selected resin/process."
+      ]
+    },
+    {
+      "id": "P04",
+      "source": {
+        "path_from_project_root": "mechanical/H6T-tail/output/H6T_P04_tail_enlarged_R4.stl",
+        "sha256": "f4593dfa64da7642cf94018b377c9024fcd2ecc273470383999d1e817eea25f7"
+      },
+      "boundary_topology": {
+        "watertight": true,
+        "winding_consistent": true,
+        "surface_connected_components": 1
+      },
+      "topology_interpretation": "One connected watertight boundary was read; no separate sealed inner boundary was enumerated. This alone does not certify washability, drain orientation, self-intersection or print-layer cup behaviour.",
+      "probes": [
+        {
+          "name": "speaker duct centre",
+          "start_world_mm": [
+            0.0,
+            10.0,
+            131.0
+          ],
+          "end_world_mm": [
+            0.0,
+            16.0,
+            131.0
+          ],
+          "length_mm": 6.0,
+          "sample_ring_radius_mm": 0.25,
+          "sample_ray_count": 9,
+          "blocked_sample_rays": [],
+          "actual_intersections": [],
+          "starts_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "ends_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "result": "SAMPLED_STRAIGHT_PATH_CLEAR",
+          "cavity_access_note": "clean open inner duct before attaching driver; no new chamber drain",
+          "qualification": "Nine sampled rays only; not swept-cylinder clearance, fluid flow, blind-floor cleanliness or whole-cavity certification."
+        },
+        {
+          "name": "upper side thermal slot 1",
+          "start_world_mm": [
+            4.5,
+            20.0,
+            151.8
+          ],
+          "end_world_mm": [
+            0.0,
+            20.0,
+            151.8
+          ],
+          "length_mm": 4.5,
+          "sample_ring_radius_mm": 0.1,
+          "sample_ray_count": 9,
+          "blocked_sample_rays": [],
+          "actual_intersections": [],
+          "starts_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "ends_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "result": "SAMPLED_STRAIGHT_PATH_CLEAR",
+          "cavity_access_note": "design-location probe only; actual curved lateral route is separately source-verified in H6/H6T",
+          "qualification": "Nine sampled rays only; not swept-cylinder clearance, fluid flow, blind-floor cleanliness or whole-cavity certification."
+        },
+        {
+          "name": "upper side thermal slot 2",
+          "start_world_mm": [
+            4.5,
+            20.0,
+            154.5
+          ],
+          "end_world_mm": [
+            0.0,
+            20.0,
+            154.5
+          ],
+          "length_mm": 4.5,
+          "sample_ring_radius_mm": 0.1,
+          "sample_ray_count": 9,
+          "blocked_sample_rays": [],
+          "actual_intersections": [],
+          "starts_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "ends_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "result": "SAMPLED_STRAIGHT_PATH_CLEAR",
+          "cavity_access_note": "same shallow side exit, actual location depends on curved surface",
+          "qualification": "Nine sampled rays only; not swept-cylinder clearance, fluid flow, blind-floor cleanliness or whole-cavity certification."
+        }
+      ],
+      "candidate_cleaning_protocol": [
+        "Print separately, before hardware/adhesive/paint assembly. Use only wash chemistry/time and cure schedule approved for selected resin SKU.",
+        "Orient named open mouths down in repeated drain rotations; flush small blind pockets through the same opening and inspect their floors. Air cannot be assumed to vent independently through a blind bore.",
+        "Dry fully by supplier process before post-cure/adhesive; no specified pressure/time is invented.",
+        "Mask Mic/voice/thermal passages, locating seats, nut pockets and bearing surfaces during paint."
+      ],
+      "drain_holes_added": false,
+      "speaker_chamber_new_holes_forbidden": true,
+      "pending": [
+        "Final slicer orientation, support contacts, layer islands/cups and trapped-resin analysis.",
+        "Supplier approval of narrow through/blind features; generic hollow-part escape-hole guidance is not satisfied merely by counting fastener holes.",
+        "Physical flushing/drying inspection and acceptance under selected resin/process."
+      ]
+    },
+    {
+      "id": "P05",
+      "source": {
+        "path_from_project_root": "mechanical/H6-body/skin/output/parts/H6_removable_bezel_final.stl",
+        "sha256": "704a14aaa1559ac82d9e9ce735d6e5a89693c5bed14355e39704b71414795fa3"
+      },
+      "boundary_topology": {
+        "watertight": true,
+        "winding_consistent": true,
+        "surface_connected_components": 1
+      },
+      "topology_interpretation": "One connected watertight boundary was read; no separate sealed inner boundary was enumerated. This alone does not certify washability, drain orientation, self-intersection or print-layer cup behaviour.",
+      "probes": [
+        {
+          "name": "open ring",
+          "start_world_mm": [
+            0.0,
+            0.0,
+            125.0
+          ],
+          "end_world_mm": [
+            0.0,
+            50.0,
+            125.0
+          ],
+          "length_mm": 50.0,
+          "sample_ring_radius_mm": 1,
+          "sample_ray_count": 9,
+          "blocked_sample_rays": [],
+          "actual_intersections": [],
+          "starts_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "ends_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "result": "SAMPLED_STRAIGHT_PATH_CLEAR",
+          "cavity_access_note": "ring is open; four screw bores remain narrow features",
+          "qualification": "Nine sampled rays only; not swept-cylinder clearance, fluid flow, blind-floor cleanliness or whole-cavity certification."
+        }
+      ],
+      "candidate_cleaning_protocol": [
+        "Print separately, before hardware/adhesive/paint assembly. Use only wash chemistry/time and cure schedule approved for selected resin SKU.",
+        "Orient named open mouths down in repeated drain rotations; flush small blind pockets through the same opening and inspect their floors. Air cannot be assumed to vent independently through a blind bore.",
+        "Dry fully by supplier process before post-cure/adhesive; no specified pressure/time is invented.",
+        "Mask Mic/voice/thermal passages, locating seats, nut pockets and bearing surfaces during paint."
+      ],
+      "drain_holes_added": false,
+      "speaker_chamber_new_holes_forbidden": false,
+      "pending": [
+        "Final slicer orientation, support contacts, layer islands/cups and trapped-resin analysis.",
+        "Supplier approval of narrow through/blind features; generic hollow-part escape-hole guidance is not satisfied merely by counting fastener holes.",
+        "Physical flushing/drying inspection and acceptance under selected resin/process."
+      ]
+    },
+    {
+      "id": "P06",
+      "source": {
+        "path_from_project_root": "mechanical/H6-body/skin/output/parts/H6_left_arm_final.stl",
+        "sha256": "4aa105f6ee1832ffc8655a81f883d84f8a7f8744fe053be8d996868c37e8250b"
+      },
+      "boundary_topology": {
+        "watertight": true,
+        "winding_consistent": true,
+        "surface_connected_components": 1
+      },
+      "topology_interpretation": "One connected watertight boundary was read; no separate sealed inner boundary was enumerated. This alone does not certify washability, drain orientation, self-intersection or print-layer cup behaviour.",
+      "probes": [
+        {
+          "name": "arm M2 nut side entry",
+          "start_world_mm": [
+            -21.25,
+            -6.9,
+            193.5
+          ],
+          "end_world_mm": [
+            -21.25,
+            -10.5,
+            193.5
+          ],
+          "length_mm": 3.5999999999999996,
+          "sample_ring_radius_mm": 0.1,
+          "sample_ray_count": 9,
+          "blocked_sample_rays": [],
+          "actual_intersections": [],
+          "starts_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "ends_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "result": "SAMPLED_STRAIGHT_PATH_CLEAR",
+          "cavity_access_note": "real open nut pocket, not the solid locating pins",
+          "qualification": "Nine sampled rays only; not swept-cylinder clearance, fluid flow, blind-floor cleanliness or whole-cavity certification."
+        },
+        {
+          "name": "arm M2 through bore",
+          "start_world_mm": [
+            -14.0,
+            -10.5,
+            193.5
+          ],
+          "end_world_mm": [
+            -22.6,
+            -10.5,
+            193.5
+          ],
+          "length_mm": 8.600000000000001,
+          "sample_ring_radius_mm": 0.1,
+          "sample_ray_count": 9,
+          "blocked_sample_rays": [],
+          "actual_intersections": [],
+          "starts_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "ends_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "result": "SAMPLED_STRAIGHT_PATH_CLEAR",
+          "cavity_access_note": "open before actual nut/screw assembly",
+          "qualification": "Nine sampled rays only; not swept-cylinder clearance, fluid flow, blind-floor cleanliness or whole-cavity certification."
+        }
+      ],
+      "candidate_cleaning_protocol": [
+        "Print separately, before hardware/adhesive/paint assembly. Use only wash chemistry/time and cure schedule approved for selected resin SKU.",
+        "Orient named open mouths down in repeated drain rotations; flush small blind pockets through the same opening and inspect their floors. Air cannot be assumed to vent independently through a blind bore.",
+        "Dry fully by supplier process before post-cure/adhesive; no specified pressure/time is invented.",
+        "Mask Mic/voice/thermal passages, locating seats, nut pockets and bearing surfaces during paint."
+      ],
+      "drain_holes_added": false,
+      "speaker_chamber_new_holes_forbidden": false,
+      "pending": [
+        "Final slicer orientation, support contacts, layer islands/cups and trapped-resin analysis.",
+        "Supplier approval of narrow through/blind features; generic hollow-part escape-hole guidance is not satisfied merely by counting fastener holes.",
+        "Physical flushing/drying inspection and acceptance under selected resin/process."
+      ]
+    },
+    {
+      "id": "P07",
+      "source": {
+        "path_from_project_root": "mechanical/H6-body/skin/output/parts/H6_right_arm_final.stl",
+        "sha256": "04d13cf678bc214145d9f9a8d601bdca6d66dbf04a63b2ecfbee263f3346f70e"
+      },
+      "boundary_topology": {
+        "watertight": true,
+        "winding_consistent": true,
+        "surface_connected_components": 1
+      },
+      "topology_interpretation": "One connected watertight boundary was read; no separate sealed inner boundary was enumerated. This alone does not certify washability, drain orientation, self-intersection or print-layer cup behaviour.",
+      "probes": [
+        {
+          "name": "arm M2 nut side entry",
+          "start_world_mm": [
+            21.25,
+            -6.9,
+            193.5
+          ],
+          "end_world_mm": [
+            21.25,
+            -10.5,
+            193.5
+          ],
+          "length_mm": 3.5999999999999996,
+          "sample_ring_radius_mm": 0.1,
+          "sample_ray_count": 9,
+          "blocked_sample_rays": [],
+          "actual_intersections": [],
+          "starts_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "ends_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "result": "SAMPLED_STRAIGHT_PATH_CLEAR",
+          "cavity_access_note": "real open nut pocket, not solid locating pins",
+          "qualification": "Nine sampled rays only; not swept-cylinder clearance, fluid flow, blind-floor cleanliness or whole-cavity certification."
+        },
+        {
+          "name": "arm M2 through bore",
+          "start_world_mm": [
+            14.0,
+            -10.5,
+            193.5
+          ],
+          "end_world_mm": [
+            22.6,
+            -10.5,
+            193.5
+          ],
+          "length_mm": 8.600000000000001,
+          "sample_ring_radius_mm": 0.1,
+          "sample_ray_count": 9,
+          "blocked_sample_rays": [],
+          "actual_intersections": [],
+          "starts_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "ends_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "result": "SAMPLED_STRAIGHT_PATH_CLEAR",
+          "cavity_access_note": "open before actual nut/screw assembly",
+          "qualification": "Nine sampled rays only; not swept-cylinder clearance, fluid flow, blind-floor cleanliness or whole-cavity certification."
+        }
+      ],
+      "candidate_cleaning_protocol": [
+        "Print separately, before hardware/adhesive/paint assembly. Use only wash chemistry/time and cure schedule approved for selected resin SKU.",
+        "Orient named open mouths down in repeated drain rotations; flush small blind pockets through the same opening and inspect their floors. Air cannot be assumed to vent independently through a blind bore.",
+        "Dry fully by supplier process before post-cure/adhesive; no specified pressure/time is invented.",
+        "Mask Mic/voice/thermal passages, locating seats, nut pockets and bearing surfaces during paint."
+      ],
+      "drain_holes_added": false,
+      "speaker_chamber_new_holes_forbidden": false,
+      "pending": [
+        "Final slicer orientation, support contacts, layer islands/cups and trapped-resin analysis.",
+        "Supplier approval of narrow through/blind features; generic hollow-part escape-hole guidance is not satisfied merely by counting fastener holes.",
+        "Physical flushing/drying inspection and acceptance under selected resin/process."
+      ]
+    },
+    {
+      "id": "P08",
+      "source": {
+        "path_from_project_root": "mechanical/H6-body/skin/output/parts/H6_left_leg_shoe_final.stl",
+        "sha256": "ef8eb5b04daa5364f50600764812a05f6ecaf79fab12e4dbe4d424f2a6141db9"
+      },
+      "boundary_topology": {
+        "watertight": true,
+        "winding_consistent": true,
+        "surface_connected_components": 1
+      },
+      "topology_interpretation": "One connected watertight boundary was read; no separate sealed inner boundary was enumerated. This alone does not certify washability, drain orientation, self-intersection or print-layer cup behaviour.",
+      "probes": [
+        {
+          "name": "short leg blind socket",
+          "start_world_mm": [
+            -13.6136887,
+            2.7391054,
+            80.1
+          ],
+          "end_world_mm": [
+            -13.6136887,
+            2.7391054,
+            76.1
+          ],
+          "length_mm": 4.0,
+          "sample_ring_radius_mm": 0.1,
+          "sample_ray_count": 9,
+          "blocked_sample_rays": [],
+          "actual_intersections": [],
+          "starts_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "ends_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "result": "SAMPLED_STRAIGHT_PATH_CLEAR",
+          "cavity_access_note": "Ø3.3; stop .1 before floor; invert for flushing",
+          "qualification": "Nine sampled rays only; not swept-cylinder clearance, fluid flow, blind-floor cleanliness or whole-cavity certification."
+        },
+        {
+          "name": "long leg blind socket",
+          "start_world_mm": [
+            -13.6136887,
+            7.7391054,
+            80.1
+          ],
+          "end_world_mm": [
+            -13.6136887,
+            7.7391054,
+            72.1
+          ],
+          "length_mm": 8.0,
+          "sample_ring_radius_mm": 0.1,
+          "sample_ray_count": 9,
+          "blocked_sample_rays": [],
+          "actual_intersections": [],
+          "starts_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "ends_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "result": "SAMPLED_STRAIGHT_PATH_CLEAR",
+          "cavity_access_note": "Ø3.3×8 depth; no second opening",
+          "qualification": "Nine sampled rays only; not swept-cylinder clearance, fluid flow, blind-floor cleanliness or whole-cavity certification."
+        }
+      ],
+      "candidate_cleaning_protocol": [
+        "Print separately, before hardware/adhesive/paint assembly. Use only wash chemistry/time and cure schedule approved for selected resin SKU.",
+        "Orient named open mouths down in repeated drain rotations; flush small blind pockets through the same opening and inspect their floors. Air cannot be assumed to vent independently through a blind bore.",
+        "Dry fully by supplier process before post-cure/adhesive; no specified pressure/time is invented.",
+        "Mask Mic/voice/thermal passages, locating seats, nut pockets and bearing surfaces during paint."
+      ],
+      "drain_holes_added": false,
+      "speaker_chamber_new_holes_forbidden": false,
+      "pending": [
+        "Final slicer orientation, support contacts, layer islands/cups and trapped-resin analysis.",
+        "Supplier approval of narrow through/blind features; generic hollow-part escape-hole guidance is not satisfied merely by counting fastener holes.",
+        "Physical flushing/drying inspection and acceptance under selected resin/process."
+      ]
+    },
+    {
+      "id": "P09",
+      "source": {
+        "path_from_project_root": "mechanical/H6-body/skin/output/parts/H6_right_leg_shoe_final.stl",
+        "sha256": "120bcfdd07d20df7c54d7449442d09ca6accce6e4159923f18db0eb4247183dc"
+      },
+      "boundary_topology": {
+        "watertight": true,
+        "winding_consistent": true,
+        "surface_connected_components": 1
+      },
+      "topology_interpretation": "One connected watertight boundary was read; no separate sealed inner boundary was enumerated. This alone does not certify washability, drain orientation, self-intersection or print-layer cup behaviour.",
+      "probes": [
+        {
+          "name": "short leg blind socket",
+          "start_world_mm": [
+            13.6400682,
+            2.9751571,
+            80.1
+          ],
+          "end_world_mm": [
+            13.6400682,
+            2.9751571,
+            76.1
+          ],
+          "length_mm": 4.0,
+          "sample_ring_radius_mm": 0.1,
+          "sample_ray_count": 9,
+          "blocked_sample_rays": [],
+          "actual_intersections": [],
+          "starts_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "ends_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "result": "SAMPLED_STRAIGHT_PATH_CLEAR",
+          "cavity_access_note": "Ø3.3; same mouth for fluid/air",
+          "qualification": "Nine sampled rays only; not swept-cylinder clearance, fluid flow, blind-floor cleanliness or whole-cavity certification."
+        },
+        {
+          "name": "long leg blind socket",
+          "start_world_mm": [
+            13.6400682,
+            7.9751571,
+            80.1
+          ],
+          "end_world_mm": [
+            13.6400682,
+            7.9751571,
+            72.1
+          ],
+          "length_mm": 8.0,
+          "sample_ring_radius_mm": 0.1,
+          "sample_ray_count": 9,
+          "blocked_sample_rays": [],
+          "actual_intersections": [],
+          "starts_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "ends_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "result": "SAMPLED_STRAIGHT_PATH_CLEAR",
+          "cavity_access_note": "Ø3.3×8; flush and inspect floor",
+          "qualification": "Nine sampled rays only; not swept-cylinder clearance, fluid flow, blind-floor cleanliness or whole-cavity certification."
+        }
+      ],
+      "candidate_cleaning_protocol": [
+        "Print separately, before hardware/adhesive/paint assembly. Use only wash chemistry/time and cure schedule approved for selected resin SKU.",
+        "Orient named open mouths down in repeated drain rotations; flush small blind pockets through the same opening and inspect their floors. Air cannot be assumed to vent independently through a blind bore.",
+        "Dry fully by supplier process before post-cure/adhesive; no specified pressure/time is invented.",
+        "Mask Mic/voice/thermal passages, locating seats, nut pockets and bearing surfaces during paint."
+      ],
+      "drain_holes_added": false,
+      "speaker_chamber_new_holes_forbidden": false,
+      "pending": [
+        "Final slicer orientation, support contacts, layer islands/cups and trapped-resin analysis.",
+        "Supplier approval of narrow through/blind features; generic hollow-part escape-hole guidance is not satisfied merely by counting fastener holes.",
+        "Physical flushing/drying inspection and acceptance under selected resin/process."
+      ]
+    },
+    {
+      "id": "P10",
+      "source": {
+        "path_from_project_root": "mechanical/H6-body/skin/output/parts/H6_head_core_final.stl",
+        "sha256": "f91ec86062be9b2294d7f27806aee70ada5869bb0e645364647470f8c8e2affc"
+      },
+      "boundary_topology": {
+        "watertight": true,
+        "winding_consistent": true,
+        "surface_connected_components": 1
+      },
+      "topology_interpretation": "One connected watertight boundary was read; no separate sealed inner boundary was enumerated. This alone does not certify washability, drain orientation, self-intersection or print-layer cup behaviour.",
+      "probes": [
+        {
+          "name": "left neck blind socket",
+          "start_world_mm": [
+            -4.0,
+            10.0,
+            219.9
+          ],
+          "end_world_mm": [
+            -4.0,
+            10.0,
+            227.9
+          ],
+          "length_mm": 8.0,
+          "sample_ring_radius_mm": 0.1,
+          "sample_ray_count": 9,
+          "blocked_sample_rays": [],
+          "actual_intersections": [],
+          "starts_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "ends_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "result": "SAMPLED_STRAIGHT_PATH_CLEAR",
+          "cavity_access_note": "Ø3.3×8, not a connected double-drain",
+          "qualification": "Nine sampled rays only; not swept-cylinder clearance, fluid flow, blind-floor cleanliness or whole-cavity certification."
+        },
+        {
+          "name": "right neck blind socket",
+          "start_world_mm": [
+            4.0,
+            10.0,
+            219.9
+          ],
+          "end_world_mm": [
+            4.0,
+            10.0,
+            227.9
+          ],
+          "length_mm": 8.0,
+          "sample_ring_radius_mm": 0.1,
+          "sample_ray_count": 9,
+          "blocked_sample_rays": [],
+          "actual_intersections": [],
+          "starts_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "ends_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "result": "SAMPLED_STRAIGHT_PATH_CLEAR",
+          "cavity_access_note": "same",
+          "qualification": "Nine sampled rays only; not swept-cylinder clearance, fluid flow, blind-floor cleanliness or whole-cavity certification."
+        },
+        {
+          "name": "neck screw through channel",
+          "start_world_mm": [
+            0.0,
+            -20.0,
+            224.0
+          ],
+          "end_world_mm": [
+            0.0,
+            14.4,
+            224.0
+          ],
+          "length_mm": 34.4,
+          "sample_ring_radius_mm": 0.1,
+          "sample_ray_count": 9,
+          "blocked_sample_rays": [],
+          "actual_intersections": [],
+          "starts_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "ends_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "result": "SAMPLED_STRAIGHT_PATH_CLEAR",
+          "cavity_access_note": "Ø4.3 entrance/Ø2.2 bore; mask paint and remove trapped wash liquid before cure",
+          "qualification": "Nine sampled rays only; not swept-cylinder clearance, fluid flow, blind-floor cleanliness or whole-cavity certification."
+        }
+      ],
+      "candidate_cleaning_protocol": [
+        "Print separately, before hardware/adhesive/paint assembly. Use only wash chemistry/time and cure schedule approved for selected resin SKU.",
+        "Orient named open mouths down in repeated drain rotations; flush small blind pockets through the same opening and inspect their floors. Air cannot be assumed to vent independently through a blind bore.",
+        "Dry fully by supplier process before post-cure/adhesive; no specified pressure/time is invented.",
+        "Mask Mic/voice/thermal passages, locating seats, nut pockets and bearing surfaces during paint."
+      ],
+      "drain_holes_added": false,
+      "speaker_chamber_new_holes_forbidden": false,
+      "pending": [
+        "Final slicer orientation, support contacts, layer islands/cups and trapped-resin analysis.",
+        "Supplier approval of narrow through/blind features; generic hollow-part escape-hole guidance is not satisfied merely by counting fastener holes.",
+        "Physical flushing/drying inspection and acceptance under selected resin/process."
+      ]
+    },
+    {
+      "id": "P11",
+      "source": {
+        "path_from_project_root": "mechanical/H6-body/skin/output/parts/H6_front_bang_leftlock_final.stl",
+        "sha256": "f6c3f87c6f051ca496e0f2fcaee43d2b68be3b0347d07ac8934638c3763050a1"
+      },
+      "boundary_topology": {
+        "watertight": true,
+        "winding_consistent": true,
+        "surface_connected_components": 1
+      },
+      "topology_interpretation": "One connected watertight boundary was read; no separate sealed inner boundary was enumerated. This alone does not certify washability, drain orientation, self-intersection or print-layer cup behaviour.",
+      "probes": [
+        {
+          "name": "front magnet pocket",
+          "start_world_mm": [
+            0.0,
+            -19.8,
+            264.0
+          ],
+          "end_world_mm": [
+            0.0,
+            -20.9,
+            264.0
+          ],
+          "length_mm": 1.0999999999999979,
+          "sample_ring_radius_mm": 0.05,
+          "sample_ray_count": 9,
+          "blocked_sample_rays": [],
+          "actual_intersections": [],
+          "starts_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "ends_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "result": "SAMPLED_STRAIGHT_PATH_CLEAR",
+          "cavity_access_note": "blind magnet pocket; rinse/dry before adhesive, do not use catalogue pull-force as bond acceptance",
+          "qualification": "Nine sampled rays only; not swept-cylinder clearance, fluid flow, blind-floor cleanliness or whole-cavity certification."
+        }
+      ],
+      "candidate_cleaning_protocol": [
+        "Print separately, before hardware/adhesive/paint assembly. Use only wash chemistry/time and cure schedule approved for selected resin SKU.",
+        "Orient named open mouths down in repeated drain rotations; flush small blind pockets through the same opening and inspect their floors. Air cannot be assumed to vent independently through a blind bore.",
+        "Dry fully by supplier process before post-cure/adhesive; no specified pressure/time is invented.",
+        "Mask Mic/voice/thermal passages, locating seats, nut pockets and bearing surfaces during paint."
+      ],
+      "drain_holes_added": false,
+      "speaker_chamber_new_holes_forbidden": false,
+      "pending": [
+        "Final slicer orientation, support contacts, layer islands/cups and trapped-resin analysis.",
+        "Supplier approval of narrow through/blind features; generic hollow-part escape-hole guidance is not satisfied merely by counting fastener holes.",
+        "Physical flushing/drying inspection and acceptance under selected resin/process."
+      ]
+    },
+    {
+      "id": "P12",
+      "source": {
+        "path_from_project_root": "mechanical/H6-body/skin/output/parts/H6_right_frontlock_final.stl",
+        "sha256": "2a25c342b3c619e87375f193a4131a7e9022abe20f9a9dbed56de41c289909b6"
+      },
+      "boundary_topology": {
+        "watertight": true,
+        "winding_consistent": true,
+        "surface_connected_components": 1
+      },
+      "topology_interpretation": "One connected watertight boundary was read; no separate sealed inner boundary was enumerated. This alone does not certify washability, drain orientation, self-intersection or print-layer cup behaviour.",
+      "probes": [
+        {
+          "name": "right magnet pocket",
+          "start_world_mm": [
+            18.0,
+            0.2,
+            250.5
+          ],
+          "end_world_mm": [
+            18.0,
+            -0.85,
+            250.5
+          ],
+          "length_mm": 1.05,
+          "sample_ring_radius_mm": 0.05,
+          "sample_ray_count": 9,
+          "blocked_sample_rays": [],
+          "actual_intersections": [],
+          "starts_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "ends_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "result": "SAMPLED_STRAIGHT_PATH_CLEAR",
+          "cavity_access_note": "blind pocket/partial backing; actual adhesive gap and support require coupon test",
+          "qualification": "Nine sampled rays only; not swept-cylinder clearance, fluid flow, blind-floor cleanliness or whole-cavity certification."
+        }
+      ],
+      "candidate_cleaning_protocol": [
+        "Print separately, before hardware/adhesive/paint assembly. Use only wash chemistry/time and cure schedule approved for selected resin SKU.",
+        "Orient named open mouths down in repeated drain rotations; flush small blind pockets through the same opening and inspect their floors. Air cannot be assumed to vent independently through a blind bore.",
+        "Dry fully by supplier process before post-cure/adhesive; no specified pressure/time is invented.",
+        "Mask Mic/voice/thermal passages, locating seats, nut pockets and bearing surfaces during paint."
+      ],
+      "drain_holes_added": false,
+      "speaker_chamber_new_holes_forbidden": false,
+      "pending": [
+        "Final slicer orientation, support contacts, layer islands/cups and trapped-resin analysis.",
+        "Supplier approval of narrow through/blind features; generic hollow-part escape-hole guidance is not satisfied merely by counting fastener holes.",
+        "Physical flushing/drying inspection and acceptance under selected resin/process."
+      ]
+    },
+    {
+      "id": "P13",
+      "source": {
+        "path_from_project_root": "mechanical/H6-body/skin/output/parts/H6_rear_hair_final.stl",
+        "sha256": "bc05db57b5e1f2de7f4e05b4e7f7fa798feb476819fab5ac9a39a2b078f2087c"
+      },
+      "boundary_topology": {
+        "watertight": true,
+        "winding_consistent": true,
+        "surface_connected_components": 1
+      },
+      "topology_interpretation": "One connected watertight boundary was read; no separate sealed inner boundary was enumerated. This alone does not certify washability, drain orientation, self-intersection or print-layer cup behaviour.",
+      "probes": [
+        {
+          "name": "left rear hair blind socket",
+          "start_world_mm": [
+            -9.0,
+            31.2,
+            252.0
+          ],
+          "end_world_mm": [
+            -9.0,
+            34.5,
+            252.0
+          ],
+          "length_mm": 3.3000000000000007,
+          "sample_ring_radius_mm": 0.1,
+          "sample_ray_count": 9,
+          "blocked_sample_rays": [],
+          "actual_intersections": [],
+          "starts_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "ends_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "result": "SAMPLED_STRAIGHT_PATH_CLEAR",
+          "cavity_access_note": "Ø3.3×3.3; same mouth vent",
+          "qualification": "Nine sampled rays only; not swept-cylinder clearance, fluid flow, blind-floor cleanliness or whole-cavity certification."
+        },
+        {
+          "name": "right rear hair blind socket",
+          "start_world_mm": [
+            9.0,
+            31.2,
+            252.0
+          ],
+          "end_world_mm": [
+            9.0,
+            34.5,
+            252.0
+          ],
+          "length_mm": 3.3000000000000007,
+          "sample_ring_radius_mm": 0.1,
+          "sample_ray_count": 9,
+          "blocked_sample_rays": [],
+          "actual_intersections": [],
+          "starts_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "ends_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "result": "SAMPLED_STRAIGHT_PATH_CLEAR",
+          "cavity_access_note": "same",
+          "qualification": "Nine sampled rays only; not swept-cylinder clearance, fluid flow, blind-floor cleanliness or whole-cavity certification."
+        },
+        {
+          "name": "rear screw through channel",
+          "start_world_mm": [
+            0.0,
+            80.0,
+            252.0
+          ],
+          "end_world_mm": [
+            0.0,
+            29.3,
+            252.0
+          ],
+          "length_mm": 50.7,
+          "sample_ring_radius_mm": 0.1,
+          "sample_ray_count": 9,
+          "blocked_sample_rays": [],
+          "actual_intersections": [],
+          "starts_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "ends_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "result": "SAMPLED_STRAIGHT_PATH_CLEAR",
+          "cavity_access_note": "Ø4.3 tool channel/Ø2.2 bore; no support scars on bearing",
+          "qualification": "Nine sampled rays only; not swept-cylinder clearance, fluid flow, blind-floor cleanliness or whole-cavity certification."
+        }
+      ],
+      "candidate_cleaning_protocol": [
+        "Print separately, before hardware/adhesive/paint assembly. Use only wash chemistry/time and cure schedule approved for selected resin SKU.",
+        "Orient named open mouths down in repeated drain rotations; flush small blind pockets through the same opening and inspect their floors. Air cannot be assumed to vent independently through a blind bore.",
+        "Dry fully by supplier process before post-cure/adhesive; no specified pressure/time is invented.",
+        "Mask Mic/voice/thermal passages, locating seats, nut pockets and bearing surfaces during paint."
+      ],
+      "drain_holes_added": false,
+      "speaker_chamber_new_holes_forbidden": false,
+      "pending": [
+        "Final slicer orientation, support contacts, layer islands/cups and trapped-resin analysis.",
+        "Supplier approval of narrow through/blind features; generic hollow-part escape-hole guidance is not satisfied merely by counting fastener holes.",
+        "Physical flushing/drying inspection and acceptance under selected resin/process."
+      ]
+    },
+    {
+      "id": "E01",
+      "source": {
+        "path_from_project_root": "mechanical/H6-body/internals/H6_01_carrier_with_leg_keys.stl",
+        "sha256": "97750ad19d61ff6e7acfbf18854f3f32b64ccf0b67efcc1d94319df484b63fc5"
+      },
+      "boundary_topology": {
+        "watertight": true,
+        "winding_consistent": true,
+        "surface_connected_components": 1
+      },
+      "topology_interpretation": "One connected watertight boundary was read; no separate sealed inner boundary was enumerated. This alone does not certify washability, drain orientation, self-intersection or print-layer cup behaviour.",
+      "probes": [
+        {
+          "name": "open voice cup",
+          "start_world_mm": [
+            0.0,
+            8.6,
+            131.0
+          ],
+          "end_world_mm": [
+            0.0,
+            -11.8,
+            131.0
+          ],
+          "length_mm": 20.4,
+          "sample_ring_radius_mm": 0.5,
+          "sample_ray_count": 9,
+          "blocked_sample_rays": [],
+          "actual_intersections": [],
+          "starts_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "ends_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "result": "SAMPLED_STRAIGHT_PATH_CLEAR",
+          "cavity_access_note": "large driver mouth is the wash entrance before assembly; forbidden to drill a new chamber drain",
+          "qualification": "Nine sampled rays only; not swept-cylinder clearance, fluid flow, blind-floor cleanliness or whole-cavity certification."
+        },
+        {
+          "name": "existing side wire opening",
+          "start_world_mm": [
+            23.0,
+            2.0,
+            125.0
+          ],
+          "end_world_mm": [
+            18.0,
+            2.0,
+            125.0
+          ],
+          "length_mm": 5.0,
+          "sample_ring_radius_mm": 0.1,
+          "sample_ray_count": 9,
+          "blocked_sample_rays": [],
+          "actual_intersections": [],
+          "starts_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "ends_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "result": "SAMPLED_STRAIGHT_PATH_CLEAR",
+          "cavity_access_note": "existing sealed cable route only; do not widen without seal review",
+          "qualification": "Nine sampled rays only; not swept-cylinder clearance, fluid flow, blind-floor cleanliness or whole-cavity certification."
+        }
+      ],
+      "candidate_cleaning_protocol": [
+        "Print separately, before hardware/adhesive/paint assembly. Use only wash chemistry/time and cure schedule approved for selected resin SKU.",
+        "Orient named open mouths down in repeated drain rotations; flush small blind pockets through the same opening and inspect their floors. Air cannot be assumed to vent independently through a blind bore.",
+        "Dry fully by supplier process before post-cure/adhesive; no specified pressure/time is invented.",
+        "Mask Mic/voice/thermal passages, locating seats, nut pockets and bearing surfaces during paint."
+      ],
+      "drain_holes_added": false,
+      "speaker_chamber_new_holes_forbidden": true,
+      "pending": [
+        "Final slicer orientation, support contacts, layer islands/cups and trapped-resin analysis.",
+        "Supplier approval of narrow through/blind features; generic hollow-part escape-hole guidance is not satisfied merely by counting fastener holes.",
+        "Physical flushing/drying inspection and acceptance under selected resin/process."
+      ]
+    },
+    {
+      "id": "E02",
+      "source": {
+        "path_from_project_root": "mechanical/H6-body/internals/H4_02_removable_audio_stand_cradle.stl",
+        "sha256": "7f7bfb92261feabb3a4ecbc5cbc788353ea3370b0af3760622ba4dc2abd7cade"
+      },
+      "boundary_topology": {
+        "watertight": true,
+        "winding_consistent": true,
+        "surface_connected_components": 1
+      },
+      "topology_interpretation": "One connected watertight boundary was read; no separate sealed inner boundary was enumerated. This alone does not certify washability, drain orientation, self-intersection or print-layer cup behaviour.",
+      "probes": [
+        {
+          "name": "open removable tray",
+          "start_world_mm": [
+            0.0,
+            24.0,
+            104.0
+          ],
+          "end_world_mm": [
+            0.0,
+            4.0,
+            104.0
+          ],
+          "length_mm": 20.0,
+          "sample_ring_radius_mm": 0.5,
+          "sample_ray_count": 9,
+          "blocked_sample_rays": [],
+          "actual_intersections": [],
+          "starts_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "ends_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "result": "SAMPLED_STRAIGHT_PATH_CLEAR",
+          "cavity_access_note": "open tray; nut slots/board seats require local rinse and dry inspection",
+          "qualification": "Nine sampled rays only; not swept-cylinder clearance, fluid flow, blind-floor cleanliness or whole-cavity certification."
+        }
+      ],
+      "candidate_cleaning_protocol": [
+        "Print separately, before hardware/adhesive/paint assembly. Use only wash chemistry/time and cure schedule approved for selected resin SKU.",
+        "Orient named open mouths down in repeated drain rotations; flush small blind pockets through the same opening and inspect their floors. Air cannot be assumed to vent independently through a blind bore.",
+        "Dry fully by supplier process before post-cure/adhesive; no specified pressure/time is invented.",
+        "Mask Mic/voice/thermal passages, locating seats, nut pockets and bearing surfaces during paint."
+      ],
+      "drain_holes_added": false,
+      "speaker_chamber_new_holes_forbidden": false,
+      "pending": [
+        "Final slicer orientation, support contacts, layer islands/cups and trapped-resin analysis.",
+        "Supplier approval of narrow through/blind features; generic hollow-part escape-hole guidance is not satisfied merely by counting fastener holes.",
+        "Physical flushing/drying inspection and acceptance under selected resin/process."
+      ]
+    },
+    {
+      "id": "E03",
+      "source": {
+        "path_from_project_root": "mechanical/H6-body/harness/H5_MicLeft_MIC_rear_pressure_plate.stl",
+        "sha256": "19dbd6bd2171cae6f628005b7bf283c4443039ae00d33f676ba8685848415db9"
+      },
+      "boundary_topology": {
+        "watertight": true,
+        "winding_consistent": true,
+        "surface_connected_components": 1
+      },
+      "topology_interpretation": "One connected watertight boundary was read; no separate sealed inner boundary was enumerated. This alone does not certify washability, drain orientation, self-intersection or print-layer cup behaviour.",
+      "probes": [
+        {
+          "name": "left pressure plate M2 bore",
+          "start_world_mm": [
+            -19.1969151125778,
+            7.643436396271128,
+            205.13753990452605
+          ],
+          "end_world_mm": [
+            -19.861753864444587,
+            6.6939482579876595,
+            205.44812275864905
+          ],
+          "length_mm": 1.1999999999999937,
+          "sample_ring_radius_mm": 0.1,
+          "sample_ray_count": 9,
+          "blocked_sample_rays": [],
+          "actual_intersections": [],
+          "starts_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "ends_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "result": "SAMPLED_STRAIGHT_PATH_CLEAR",
+          "cavity_access_note": "Ø2.3 through, not an added escape hole",
+          "qualification": "Nine sampled rays only; not swept-cylinder clearance, fluid flow, blind-floor cleanliness or whole-cavity certification."
+        }
+      ],
+      "candidate_cleaning_protocol": [
+        "Print separately, before hardware/adhesive/paint assembly. Use only wash chemistry/time and cure schedule approved for selected resin SKU.",
+        "Orient named open mouths down in repeated drain rotations; flush small blind pockets through the same opening and inspect their floors. Air cannot be assumed to vent independently through a blind bore.",
+        "Dry fully by supplier process before post-cure/adhesive; no specified pressure/time is invented.",
+        "Mask Mic/voice/thermal passages, locating seats, nut pockets and bearing surfaces during paint."
+      ],
+      "drain_holes_added": false,
+      "speaker_chamber_new_holes_forbidden": false,
+      "pending": [
+        "Final slicer orientation, support contacts, layer islands/cups and trapped-resin analysis.",
+        "Supplier approval of narrow through/blind features; generic hollow-part escape-hole guidance is not satisfied merely by counting fastener holes.",
+        "Physical flushing/drying inspection and acceptance under selected resin/process."
+      ]
+    },
+    {
+      "id": "E04",
+      "source": {
+        "path_from_project_root": "mechanical/H6-body/harness/H5_MicRight_MIC_rear_pressure_plate.stl",
+        "sha256": "e2646275bd0c9cf568d55a01aaaa33b27962930f45363be2bb4f4373dd6a937e"
+      },
+      "boundary_topology": {
+        "watertight": true,
+        "winding_consistent": true,
+        "surface_connected_components": 1
+      },
+      "topology_interpretation": "One connected watertight boundary was read; no separate sealed inner boundary was enumerated. This alone does not certify washability, drain orientation, self-intersection or print-layer cup behaviour.",
+      "probes": [
+        {
+          "name": "right pressure plate M2 bore",
+          "start_world_mm": [
+            19.196915112577795,
+            6.509711349159617,
+            205.13753990452605
+          ],
+          "end_world_mm": [
+            19.861753864444584,
+            5.560223210876148,
+            205.44812275864905
+          ],
+          "length_mm": 1.1999999999999937,
+          "sample_ring_radius_mm": 0.1,
+          "sample_ray_count": 9,
+          "blocked_sample_rays": [],
+          "actual_intersections": [],
+          "starts_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "ends_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "result": "SAMPLED_STRAIGHT_PATH_CLEAR",
+          "cavity_access_note": "same",
+          "qualification": "Nine sampled rays only; not swept-cylinder clearance, fluid flow, blind-floor cleanliness or whole-cavity certification."
+        }
+      ],
+      "candidate_cleaning_protocol": [
+        "Print separately, before hardware/adhesive/paint assembly. Use only wash chemistry/time and cure schedule approved for selected resin SKU.",
+        "Orient named open mouths down in repeated drain rotations; flush small blind pockets through the same opening and inspect their floors. Air cannot be assumed to vent independently through a blind bore.",
+        "Dry fully by supplier process before post-cure/adhesive; no specified pressure/time is invented.",
+        "Mask Mic/voice/thermal passages, locating seats, nut pockets and bearing surfaces during paint."
+      ],
+      "drain_holes_added": false,
+      "speaker_chamber_new_holes_forbidden": false,
+      "pending": [
+        "Final slicer orientation, support contacts, layer islands/cups and trapped-resin analysis.",
+        "Supplier approval of narrow through/blind features; generic hollow-part escape-hole guidance is not satisfied merely by counting fastener holes.",
+        "Physical flushing/drying inspection and acceptance under selected resin/process."
+      ]
+    },
+    {
+      "id": "E05",
+      "source": {
+        "path_from_project_root": "mechanical/H6-body/support/output/S6_01_upper_case.stl",
+        "sha256": "e0d0ca19ecfcaed2f8e025be132fd549ea421bde5ebdbcc969b43feb733572f5"
+      },
+      "boundary_topology": {
+        "watertight": true,
+        "winding_consistent": true,
+        "surface_connected_components": 1
+      },
+      "topology_interpretation": "One connected watertight boundary was read; no separate sealed inner boundary was enumerated. This alone does not certify washability, drain orientation, self-intersection or print-layer cup behaviour.",
+      "probes": [
+        {
+          "name": "base large open underside",
+          "start_world_mm": [
+            0.0,
+            10.0,
+            -18.0
+          ],
+          "end_world_mm": [
+            0.0,
+            10.0,
+            -2.1
+          ],
+          "length_mm": 15.9,
+          "sample_ring_radius_mm": 1,
+          "sample_ray_count": 9,
+          "blocked_sample_rays": [],
+          "actual_intersections": [],
+          "starts_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "ends_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "result": "SAMPLED_STRAIGHT_PATH_CLEAR",
+          "cavity_access_note": "open underside, no new hollowing",
+          "qualification": "Nine sampled rays only; not swept-cylinder clearance, fluid flow, blind-floor cleanliness or whole-cavity certification."
+        },
+        {
+          "name": "M2.5 nut pocket side inlet",
+          "start_world_mm": [
+            -55.5,
+            -53.0,
+            -14.45
+          ],
+          "end_world_mm": [
+            -62.0,
+            -53.0,
+            -14.45
+          ],
+          "length_mm": 6.5,
+          "sample_ring_radius_mm": 0.15,
+          "sample_ray_count": 9,
+          "blocked_sample_rays": [],
+          "actual_intersections": [],
+          "starts_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "ends_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "result": "SAMPLED_STRAIGHT_PATH_CLEAR",
+          "cavity_access_note": "actual side entry; do not block with supports or leave uncured resin under roof",
+          "qualification": "Nine sampled rays only; not swept-cylinder clearance, fluid flow, blind-floor cleanliness or whole-cavity certification."
+        }
+      ],
+      "candidate_cleaning_protocol": [
+        "Print separately, before hardware/adhesive/paint assembly. Use only wash chemistry/time and cure schedule approved for selected resin SKU.",
+        "Orient named open mouths down in repeated drain rotations; flush small blind pockets through the same opening and inspect their floors. Air cannot be assumed to vent independently through a blind bore.",
+        "Dry fully by supplier process before post-cure/adhesive; no specified pressure/time is invented.",
+        "Mask Mic/voice/thermal passages, locating seats, nut pockets and bearing surfaces during paint."
+      ],
+      "drain_holes_added": false,
+      "speaker_chamber_new_holes_forbidden": false,
+      "pending": [
+        "Final slicer orientation, support contacts, layer islands/cups and trapped-resin analysis.",
+        "Supplier approval of narrow through/blind features; generic hollow-part escape-hole guidance is not satisfied merely by counting fastener holes.",
+        "Physical flushing/drying inspection and acceptance under selected resin/process."
+      ]
+    },
+    {
+      "id": "E06",
+      "source": {
+        "path_from_project_root": "mechanical/H6-body/support/output/S6_02_bottom_cover.stl",
+        "sha256": "e7d7a48b06c7aa6c055449410a09aec6eed235d2fc1f92e1608a4e09f419636f"
+      },
+      "boundary_topology": {
+        "watertight": true,
+        "winding_consistent": true,
+        "surface_connected_components": 1
+      },
+      "topology_interpretation": "One connected watertight boundary was read; no separate sealed inner boundary was enumerated. This alone does not certify washability, drain orientation, self-intersection or print-layer cup behaviour.",
+      "probes": [
+        {
+          "name": "cover countersink",
+          "start_world_mm": [
+            -62.0,
+            -53.0,
+            -19.1
+          ],
+          "end_world_mm": [
+            -62.0,
+            -53.0,
+            -16.9
+          ],
+          "length_mm": 2.200000000000003,
+          "sample_ring_radius_mm": 0.15,
+          "sample_ray_count": 9,
+          "blocked_sample_rays": [],
+          "actual_intersections": [],
+          "starts_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "ends_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "result": "SAMPLED_STRAIGHT_PATH_CLEAR",
+          "cavity_access_note": "Ø2.8 through + countersink; plate has no hidden hollowing",
+          "qualification": "Nine sampled rays only; not swept-cylinder clearance, fluid flow, blind-floor cleanliness or whole-cavity certification."
+        },
+        {
+          "name": "foot spacer bore",
+          "start_world_mm": [
+            -67.0,
+            -30.0,
+            -19.1
+          ],
+          "end_world_mm": [
+            -67.0,
+            -30.0,
+            -16.9
+          ],
+          "length_mm": 2.200000000000003,
+          "sample_ring_radius_mm": 0.2,
+          "sample_ray_count": 9,
+          "blocked_sample_rays": [],
+          "actual_intersections": [],
+          "starts_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "ends_inside_material": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+          ],
+          "result": "SAMPLED_STRAIGHT_PATH_CLEAR",
+          "cavity_access_note": "Ø8.7 through; no resin load-bearing contact intended",
+          "qualification": "Nine sampled rays only; not swept-cylinder clearance, fluid flow, blind-floor cleanliness or whole-cavity certification."
+        }
+      ],
+      "candidate_cleaning_protocol": [
+        "Print separately, before hardware/adhesive/paint assembly. Use only wash chemistry/time and cure schedule approved for selected resin SKU.",
+        "Orient named open mouths down in repeated drain rotations; flush small blind pockets through the same opening and inspect their floors. Air cannot be assumed to vent independently through a blind bore.",
+        "Dry fully by supplier process before post-cure/adhesive; no specified pressure/time is invented.",
+        "Mask Mic/voice/thermal passages, locating seats, nut pockets and bearing surfaces during paint."
+      ],
+      "drain_holes_added": false,
+      "speaker_chamber_new_holes_forbidden": false,
+      "pending": [
+        "Final slicer orientation, support contacts, layer islands/cups and trapped-resin analysis.",
+        "Supplier approval of narrow through/blind features; generic hollow-part escape-hole guidance is not satisfied merely by counting fastener holes.",
+        "Physical flushing/drying inspection and acceptance under selected resin/process."
+      ]
+    }
+  ],
+  "source_plan_sha256": "5d49074ceb342f53aab7f5ec80d16f462f7ac5d3c4c0b79395cb1f1a25452fa3",
+  "new_geometry_or_drain_changes": false,
+  "numerical_warnings": [
+    {
+      "message": "divide by zero encountered in divide",
+      "category": "RuntimeWarning",
+      "file": "C:\\FatFishWorkstation\\hardware\\jingjing-speaker\\.venv\\Lib\\site-packages\\trimesh\\triangles.py",
+      "line": 550
+    },
+    {
+      "message": "invalid value encountered in subtract",
+      "category": "RuntimeWarning",
+      "file": "C:\\FatFishWorkstation\\hardware\\jingjing-speaker\\.venv\\Lib\\site-packages\\trimesh\\triangles.py",
+      "line": 555
+    }
+  ],
+  "warning_interpretation": "Trimesh barycentric warnings may occur on degenerate source triangles; sampled air routes are limited observations, not robust global wash qualification."
+}

@@ -1,0 +1,5734 @@
+{
+  "fixture_version": 1,
+  "valid": [
+    {
+      "name": "legacy-basic",
+      "payload": {
+        "title": "旧记录"
+      },
+      "record": {
+        "id": "fixture-0",
+        "version": 1,
+        "title": "旧记录",
+        "deleted": false,
+        "updated_at": 1796086800000
+      }
+    },
+    {
+      "name": "legacy-event-order",
+      "payload": {
+        "title": "旧日程",
+        "event": {
+          "start_at": 1796086800000,
+          "end_at": 1796090400000,
+          "timezone": "Asia/Shanghai",
+          "all_day": false,
+          "description": "原始提醒顺序必须保留",
+          "location": "",
+          "source_url": "",
+          "completed": false,
+          "reminder_minutes": [
+            60,
+            1440
+          ],
+          "checkpoints": [],
+          "recurrence": null,
+          "exceptions": []
+        }
+      },
+      "record": {
+        "id": "fixture-1",
+        "version": 1,
+        "title": "旧日程",
+        "event": {
+          "start_at": 1796086800000,
+          "end_at": 1796090400000,
+          "timezone": "Asia/Shanghai",
+          "all_day": false,
+          "description": "原始提醒顺序必须保留",
+          "location": "",
+          "source_url": "",
+          "completed": false,
+          "reminder_minutes": [
+            60,
+            1440
+          ],
+          "checkpoints": [],
+          "recurrence": null,
+          "exceptions": []
+        },
+        "deleted": false,
+        "updated_at": 1796086800000
+      }
+    },
+    {
+      "name": "note-empty",
+      "payload": {
+        "title": "空白便笺",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": []
+        }
+      },
+      "record": {
+        "id": "fixture-2",
+        "version": 1,
+        "title": "空白便笺",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": []
+        },
+        "deleted": false,
+        "updated_at": 1796086800000
+      }
+    },
+    {
+      "name": "note-rich-all-blocks",
+      "payload": {
+        "title": "完整随手记",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "p1",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "鲸鲸与狗修金 🌊",
+                  "marks": {
+                    "bold": true,
+                    "color": "#cC77FF",
+                    "font_size": 18,
+                    "href": null
+                  }
+                },
+                {
+                  "text": "链接",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": "https://example.com/path?q=1#here"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "h1",
+              "type": "heading",
+              "level": 2,
+              "runs": [
+                {
+                  "text": "标题",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "q1",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "<script>只是文本</script>",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "b1",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 0,
+              "runs": [
+                {
+                  "text": "无序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "o1",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 2,
+              "runs": [
+                {
+                  "text": "有序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "i1",
+              "type": "image",
+              "attachment_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "alt": "参考图片"
+            }
+          ]
+        }
+      },
+      "record": {
+        "id": "fixture-3",
+        "version": 1,
+        "title": "完整随手记",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "p1",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "鲸鲸与狗修金 🌊",
+                  "marks": {
+                    "bold": true,
+                    "color": "#cC77FF",
+                    "font_size": 18,
+                    "href": null
+                  }
+                },
+                {
+                  "text": "链接",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": "https://example.com/path?q=1#here"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "h1",
+              "type": "heading",
+              "level": 2,
+              "runs": [
+                {
+                  "text": "标题",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "q1",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "<script>只是文本</script>",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "b1",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 0,
+              "runs": [
+                {
+                  "text": "无序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "o1",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 2,
+              "runs": [
+                {
+                  "text": "有序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "i1",
+              "type": "image",
+              "attachment_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "alt": "参考图片"
+            }
+          ]
+        },
+        "deleted": false,
+        "updated_at": 1796086800000
+      }
+    },
+    {
+      "name": "relation-record",
+      "payload": {
+        "title": "资料引用",
+        "type": "relation",
+        "content_version": 1,
+        "content": {
+          "source_id": "note-source",
+          "target": {
+            "kind": "record",
+            "id": "event-target"
+          },
+          "relation": "reference"
+        }
+      },
+      "record": {
+        "id": "fixture-4",
+        "version": 1,
+        "title": "资料引用",
+        "type": "relation",
+        "content_version": 1,
+        "content": {
+          "source_id": "note-source",
+          "target": {
+            "kind": "record",
+            "id": "event-target"
+          },
+          "relation": "reference"
+        },
+        "deleted": false,
+        "updated_at": 1796086800000
+      }
+    },
+    {
+      "name": "relation-attachment",
+      "payload": {
+        "title": "文件引用",
+        "type": "relation",
+        "content_version": 1,
+        "content": {
+          "source_id": "note-source",
+          "target": {
+            "kind": "attachment",
+            "id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "relation": "reference"
+        }
+      },
+      "record": {
+        "id": "fixture-5",
+        "version": 1,
+        "title": "文件引用",
+        "type": "relation",
+        "content_version": 1,
+        "content": {
+          "source_id": "note-source",
+          "target": {
+            "kind": "attachment",
+            "id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          },
+          "relation": "reference"
+        },
+        "deleted": false,
+        "updated_at": 1796086800000
+      }
+    },
+    {
+      "name": "url-chinese",
+      "payload": {
+        "title": "链接样例",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "p",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "链接",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": "https://例子.测试/鲸鲸?q=中文"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "record": {
+        "id": "fixture-6",
+        "version": 1,
+        "title": "链接样例",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "p",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "链接",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": "https://例子.测试/鲸鲸?q=中文"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "deleted": false,
+        "updated_at": 1796086800000
+      }
+    },
+    {
+      "name": "url-bracket-path",
+      "payload": {
+        "title": "链接样例",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "p",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "链接",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": "https://example.com/a[1]"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "record": {
+        "id": "fixture-7",
+        "version": 1,
+        "title": "链接样例",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "p",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "链接",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": "https://example.com/a[1]"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "deleted": false,
+        "updated_at": 1796086800000
+      }
+    },
+    {
+      "name": "url-literal-percent-path",
+      "payload": {
+        "title": "链接样例",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "p",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "链接",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": "https://example.com/%zz"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "record": {
+        "id": "fixture-8",
+        "version": 1,
+        "title": "链接样例",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "p",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "链接",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": "https://example.com/%zz"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "deleted": false,
+        "updated_at": 1796086800000
+      }
+    },
+    {
+      "name": "url-empty-credentials",
+      "payload": {
+        "title": "链接样例",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "p",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "链接",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": "https://@example.com/"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "record": {
+        "id": "fixture-9",
+        "version": 1,
+        "title": "链接样例",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "p",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "链接",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": "https://@example.com/"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "deleted": false,
+        "updated_at": 1796086800000
+      }
+    },
+    {
+      "name": "url-empty-colon-credentials",
+      "payload": {
+        "title": "链接样例",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "p",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "链接",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": "https://:@example.com/"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "record": {
+        "id": "fixture-10",
+        "version": 1,
+        "title": "链接样例",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "p",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "链接",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": "https://:@example.com/"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "deleted": false,
+        "updated_at": 1796086800000
+      }
+    },
+    {
+      "name": "url-short-ipv4",
+      "payload": {
+        "title": "链接样例",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "p",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "链接",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": "http://127.1/"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "record": {
+        "id": "fixture-11",
+        "version": 1,
+        "title": "链接样例",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "p",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "链接",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": "http://127.1/"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "deleted": false,
+        "updated_at": 1796086800000
+      }
+    },
+    {
+      "name": "url-hex-ipv4",
+      "payload": {
+        "title": "链接样例",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "p",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "链接",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": "http://0x7f.1/"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "record": {
+        "id": "fixture-12",
+        "version": 1,
+        "title": "链接样例",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "p",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "链接",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": "http://0x7f.1/"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "deleted": false,
+        "updated_at": 1796086800000
+      }
+    },
+    {
+      "name": "url-ipv6",
+      "payload": {
+        "title": "链接样例",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "p",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "链接",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": "https://[::1]:443/path"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "record": {
+        "id": "fixture-13",
+        "version": 1,
+        "title": "链接样例",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "p",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "链接",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": "https://[::1]:443/path"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        "deleted": false,
+        "updated_at": 1796086800000
+      }
+    }
+  ],
+  "invalid": [
+    {
+      "name": "unknown-type",
+      "payload": {
+        "title": "完整随手记",
+        "type": "future",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "p1",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "鲸鲸与狗修金 🌊",
+                  "marks": {
+                    "bold": true,
+                    "color": "#cC77FF",
+                    "font_size": 18,
+                    "href": null
+                  }
+                },
+                {
+                  "text": "链接",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": "https://example.com/path?q=1#here"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "h1",
+              "type": "heading",
+              "level": 2,
+              "runs": [
+                {
+                  "text": "标题",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "q1",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "<script>只是文本</script>",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "b1",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 0,
+              "runs": [
+                {
+                  "text": "无序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "o1",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 2,
+              "runs": [
+                {
+                  "text": "有序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "i1",
+              "type": "image",
+              "attachment_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "alt": "参考图片"
+            }
+          ]
+        }
+      },
+      "error": "RECORD_TYPE_UNSUPPORTED"
+    },
+    {
+      "name": "unknown-content-version",
+      "payload": {
+        "title": "完整随手记",
+        "type": "note",
+        "content_version": 2,
+        "content": {
+          "blocks": [
+            {
+              "id": "p1",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "鲸鲸与狗修金 🌊",
+                  "marks": {
+                    "bold": true,
+                    "color": "#cC77FF",
+                    "font_size": 18,
+                    "href": null
+                  }
+                },
+                {
+                  "text": "链接",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": "https://example.com/path?q=1#here"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "h1",
+              "type": "heading",
+              "level": 2,
+              "runs": [
+                {
+                  "text": "标题",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "q1",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "<script>只是文本</script>",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "b1",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 0,
+              "runs": [
+                {
+                  "text": "无序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "o1",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 2,
+              "runs": [
+                {
+                  "text": "有序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "i1",
+              "type": "image",
+              "attachment_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "alt": "参考图片"
+            }
+          ]
+        }
+      },
+      "error": "CONTENT_VERSION_UNSUPPORTED"
+    },
+    {
+      "name": "missing-version",
+      "payload": {
+        "title": "完整随手记",
+        "type": "note",
+        "content": {
+          "blocks": [
+            {
+              "id": "p1",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "鲸鲸与狗修金 🌊",
+                  "marks": {
+                    "bold": true,
+                    "color": "#cC77FF",
+                    "font_size": 18,
+                    "href": null
+                  }
+                },
+                {
+                  "text": "链接",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": "https://example.com/path?q=1#here"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "h1",
+              "type": "heading",
+              "level": 2,
+              "runs": [
+                {
+                  "text": "标题",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "q1",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "<script>只是文本</script>",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "b1",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 0,
+              "runs": [
+                {
+                  "text": "无序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "o1",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 2,
+              "runs": [
+                {
+                  "text": "有序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "i1",
+              "type": "image",
+              "attachment_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "alt": "参考图片"
+            }
+          ]
+        }
+      },
+      "error": "CONTENT_VERSION_UNSUPPORTED"
+    },
+    {
+      "name": "typed-with-event",
+      "payload": {
+        "title": "完整随手记",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "p1",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "鲸鲸与狗修金 🌊",
+                  "marks": {
+                    "bold": true,
+                    "color": "#cC77FF",
+                    "font_size": 18,
+                    "href": null
+                  }
+                },
+                {
+                  "text": "链接",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": "https://example.com/path?q=1#here"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "h1",
+              "type": "heading",
+              "level": 2,
+              "runs": [
+                {
+                  "text": "标题",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "q1",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "<script>只是文本</script>",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "b1",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 0,
+              "runs": [
+                {
+                  "text": "无序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "o1",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 2,
+              "runs": [
+                {
+                  "text": "有序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "i1",
+              "type": "image",
+              "attachment_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "alt": "参考图片"
+            }
+          ]
+        },
+        "event": {
+          "start_at": 1796086800000,
+          "end_at": 1796090400000,
+          "timezone": "Asia/Shanghai",
+          "all_day": false,
+          "description": "原始提醒顺序必须保留",
+          "location": "",
+          "source_url": "",
+          "completed": false,
+          "reminder_minutes": [
+            60,
+            1440
+          ],
+          "checkpoints": [],
+          "recurrence": null,
+          "exceptions": []
+        }
+      },
+      "error": "INVALID_PAYLOAD"
+    },
+    {
+      "name": "unknown-field",
+      "payload": {
+        "title": "完整随手记",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "p1",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "鲸鲸与狗修金 🌊",
+                  "marks": {
+                    "bold": true,
+                    "color": "#cC77FF",
+                    "font_size": 18,
+                    "href": null
+                  }
+                },
+                {
+                  "text": "链接",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": "https://example.com/path?q=1#here"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "h1",
+              "type": "heading",
+              "level": 2,
+              "runs": [
+                {
+                  "text": "标题",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "q1",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "<script>只是文本</script>",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "b1",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 0,
+              "runs": [
+                {
+                  "text": "无序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "o1",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 2,
+              "runs": [
+                {
+                  "text": "有序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "i1",
+              "type": "image",
+              "attachment_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "alt": "参考图片"
+            }
+          ]
+        },
+        "html": "<b>x</b>"
+      },
+      "error": "INVALID_PAYLOAD"
+    },
+    {
+      "name": "duplicate-block-id",
+      "payload": {
+        "title": "完整随手记",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "p1",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "鲸鲸与狗修金 🌊",
+                  "marks": {
+                    "bold": true,
+                    "color": "#cC77FF",
+                    "font_size": 18,
+                    "href": null
+                  }
+                },
+                {
+                  "text": "链接",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": "https://example.com/path?q=1#here"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "p1",
+              "type": "heading",
+              "level": 2,
+              "runs": [
+                {
+                  "text": "标题",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "q1",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "<script>只是文本</script>",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "b1",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 0,
+              "runs": [
+                {
+                  "text": "无序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "o1",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 2,
+              "runs": [
+                {
+                  "text": "有序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "i1",
+              "type": "image",
+              "attachment_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "alt": "参考图片"
+            }
+          ]
+        }
+      },
+      "error": "INVALID_PAYLOAD"
+    },
+    {
+      "name": "unknown-block-type",
+      "payload": {
+        "title": "完整随手记",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "p1",
+              "type": "raw_html",
+              "runs": [
+                {
+                  "text": "鲸鲸与狗修金 🌊",
+                  "marks": {
+                    "bold": true,
+                    "color": "#cC77FF",
+                    "font_size": 18,
+                    "href": null
+                  }
+                },
+                {
+                  "text": "链接",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": "https://example.com/path?q=1#here"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "h1",
+              "type": "heading",
+              "level": 2,
+              "runs": [
+                {
+                  "text": "标题",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "q1",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "<script>只是文本</script>",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "b1",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 0,
+              "runs": [
+                {
+                  "text": "无序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "o1",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 2,
+              "runs": [
+                {
+                  "text": "有序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "i1",
+              "type": "image",
+              "attachment_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "alt": "参考图片"
+            }
+          ]
+        }
+      },
+      "error": "INVALID_PAYLOAD"
+    },
+    {
+      "name": "unknown-block-html",
+      "payload": {
+        "title": "完整随手记",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "p1",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "鲸鲸与狗修金 🌊",
+                  "marks": {
+                    "bold": true,
+                    "color": "#cC77FF",
+                    "font_size": 18,
+                    "href": null
+                  }
+                },
+                {
+                  "text": "链接",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": "https://example.com/path?q=1#here"
+                  }
+                }
+              ],
+              "html": "<b>x</b>"
+            },
+            {
+              "id": "h1",
+              "type": "heading",
+              "level": 2,
+              "runs": [
+                {
+                  "text": "标题",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "q1",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "<script>只是文本</script>",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "b1",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 0,
+              "runs": [
+                {
+                  "text": "无序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "o1",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 2,
+              "runs": [
+                {
+                  "text": "有序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "i1",
+              "type": "image",
+              "attachment_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "alt": "参考图片"
+            }
+          ]
+        }
+      },
+      "error": "INVALID_PAYLOAD"
+    },
+    {
+      "name": "missing-mark",
+      "payload": {
+        "title": "完整随手记",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "p1",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "鲸鲸与狗修金 🌊",
+                  "marks": {
+                    "bold": true,
+                    "font_size": 18,
+                    "href": null
+                  }
+                },
+                {
+                  "text": "链接",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": "https://example.com/path?q=1#here"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "h1",
+              "type": "heading",
+              "level": 2,
+              "runs": [
+                {
+                  "text": "标题",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "q1",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "<script>只是文本</script>",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "b1",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 0,
+              "runs": [
+                {
+                  "text": "无序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "o1",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 2,
+              "runs": [
+                {
+                  "text": "有序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "i1",
+              "type": "image",
+              "attachment_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "alt": "参考图片"
+            }
+          ]
+        }
+      },
+      "error": "INVALID_PAYLOAD"
+    },
+    {
+      "name": "invalid-font-size",
+      "payload": {
+        "title": "完整随手记",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "p1",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "鲸鲸与狗修金 🌊",
+                  "marks": {
+                    "bold": true,
+                    "color": "#cC77FF",
+                    "font_size": 17,
+                    "href": null
+                  }
+                },
+                {
+                  "text": "链接",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": "https://example.com/path?q=1#here"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "h1",
+              "type": "heading",
+              "level": 2,
+              "runs": [
+                {
+                  "text": "标题",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "q1",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "<script>只是文本</script>",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "b1",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 0,
+              "runs": [
+                {
+                  "text": "无序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "o1",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 2,
+              "runs": [
+                {
+                  "text": "有序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "i1",
+              "type": "image",
+              "attachment_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "alt": "参考图片"
+            }
+          ]
+        }
+      },
+      "error": "INVALID_PAYLOAD"
+    },
+    {
+      "name": "unsafe-color",
+      "payload": {
+        "title": "完整随手记",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "p1",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "鲸鲸与狗修金 🌊",
+                  "marks": {
+                    "bold": true,
+                    "color": "url(x)",
+                    "font_size": 18,
+                    "href": null
+                  }
+                },
+                {
+                  "text": "链接",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": "https://example.com/path?q=1#here"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "h1",
+              "type": "heading",
+              "level": 2,
+              "runs": [
+                {
+                  "text": "标题",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "q1",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "<script>只是文本</script>",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "b1",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 0,
+              "runs": [
+                {
+                  "text": "无序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "o1",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 2,
+              "runs": [
+                {
+                  "text": "有序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "i1",
+              "type": "image",
+              "attachment_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "alt": "参考图片"
+            }
+          ]
+        }
+      },
+      "error": "INVALID_PAYLOAD"
+    },
+    {
+      "name": "javascript-link",
+      "payload": {
+        "title": "完整随手记",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "p1",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "鲸鲸与狗修金 🌊",
+                  "marks": {
+                    "bold": true,
+                    "color": "#cC77FF",
+                    "font_size": 18,
+                    "href": "javascript:alert(1)"
+                  }
+                },
+                {
+                  "text": "链接",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": "https://example.com/path?q=1#here"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "h1",
+              "type": "heading",
+              "level": 2,
+              "runs": [
+                {
+                  "text": "标题",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "q1",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "<script>只是文本</script>",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "b1",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 0,
+              "runs": [
+                {
+                  "text": "无序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "o1",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 2,
+              "runs": [
+                {
+                  "text": "有序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "i1",
+              "type": "image",
+              "attachment_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "alt": "参考图片"
+            }
+          ]
+        }
+      },
+      "error": "INVALID_PAYLOAD"
+    },
+    {
+      "name": "credential-link",
+      "payload": {
+        "title": "完整随手记",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "p1",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "鲸鲸与狗修金 🌊",
+                  "marks": {
+                    "bold": true,
+                    "color": "#cC77FF",
+                    "font_size": 18,
+                    "href": "https://u:p@example.com"
+                  }
+                },
+                {
+                  "text": "链接",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": "https://example.com/path?q=1#here"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "h1",
+              "type": "heading",
+              "level": 2,
+              "runs": [
+                {
+                  "text": "标题",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "q1",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "<script>只是文本</script>",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "b1",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 0,
+              "runs": [
+                {
+                  "text": "无序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "o1",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 2,
+              "runs": [
+                {
+                  "text": "有序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "i1",
+              "type": "image",
+              "attachment_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "alt": "参考图片"
+            }
+          ]
+        }
+      },
+      "error": "INVALID_PAYLOAD"
+    },
+    {
+      "name": "whitespace-link",
+      "payload": {
+        "title": "完整随手记",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "p1",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "鲸鲸与狗修金 🌊",
+                  "marks": {
+                    "bold": true,
+                    "color": "#cC77FF",
+                    "font_size": 18,
+                    "href": " https://example.com"
+                  }
+                },
+                {
+                  "text": "链接",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": "https://example.com/path?q=1#here"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "h1",
+              "type": "heading",
+              "level": 2,
+              "runs": [
+                {
+                  "text": "标题",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "q1",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "<script>只是文本</script>",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "b1",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 0,
+              "runs": [
+                {
+                  "text": "无序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "o1",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 2,
+              "runs": [
+                {
+                  "text": "有序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "i1",
+              "type": "image",
+              "attachment_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "alt": "参考图片"
+            }
+          ]
+        }
+      },
+      "error": "INVALID_PAYLOAD"
+    },
+    {
+      "name": "backslash-link",
+      "payload": {
+        "title": "完整随手记",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "p1",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "鲸鲸与狗修金 🌊",
+                  "marks": {
+                    "bold": true,
+                    "color": "#cC77FF",
+                    "font_size": 18,
+                    "href": "https://example.com\\path"
+                  }
+                },
+                {
+                  "text": "链接",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": "https://example.com/path?q=1#here"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "h1",
+              "type": "heading",
+              "level": 2,
+              "runs": [
+                {
+                  "text": "标题",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "q1",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "<script>只是文本</script>",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "b1",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 0,
+              "runs": [
+                {
+                  "text": "无序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "o1",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 2,
+              "runs": [
+                {
+                  "text": "有序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "i1",
+              "type": "image",
+              "attachment_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "alt": "参考图片"
+            }
+          ]
+        }
+      },
+      "error": "INVALID_PAYLOAD"
+    },
+    {
+      "name": "bad-image-sha",
+      "payload": {
+        "title": "完整随手记",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "p1",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "鲸鲸与狗修金 🌊",
+                  "marks": {
+                    "bold": true,
+                    "color": "#cC77FF",
+                    "font_size": 18,
+                    "href": null
+                  }
+                },
+                {
+                  "text": "链接",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": "https://example.com/path?q=1#here"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "h1",
+              "type": "heading",
+              "level": 2,
+              "runs": [
+                {
+                  "text": "标题",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "q1",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "<script>只是文本</script>",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "b1",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 0,
+              "runs": [
+                {
+                  "text": "无序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "o1",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 2,
+              "runs": [
+                {
+                  "text": "有序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "i1",
+              "type": "image",
+              "attachment_id": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "alt": "参考图片"
+            }
+          ]
+        }
+      },
+      "error": "INVALID_PAYLOAD"
+    },
+    {
+      "name": "missing-title",
+      "payload": {
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "p1",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "鲸鲸与狗修金 🌊",
+                  "marks": {
+                    "bold": true,
+                    "color": "#cC77FF",
+                    "font_size": 18,
+                    "href": null
+                  }
+                },
+                {
+                  "text": "链接",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": "https://example.com/path?q=1#here"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "h1",
+              "type": "heading",
+              "level": 2,
+              "runs": [
+                {
+                  "text": "标题",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "q1",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "<script>只是文本</script>",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "b1",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 0,
+              "runs": [
+                {
+                  "text": "无序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "o1",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 2,
+              "runs": [
+                {
+                  "text": "有序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "i1",
+              "type": "image",
+              "attachment_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "alt": "参考图片"
+            }
+          ]
+        }
+      },
+      "error": "INVALID_PAYLOAD"
+    },
+    {
+      "name": "empty-title",
+      "payload": {
+        "title": " ",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "p1",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "鲸鲸与狗修金 🌊",
+                  "marks": {
+                    "bold": true,
+                    "color": "#cC77FF",
+                    "font_size": 18,
+                    "href": null
+                  }
+                },
+                {
+                  "text": "链接",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": "https://example.com/path?q=1#here"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "h1",
+              "type": "heading",
+              "level": 2,
+              "runs": [
+                {
+                  "text": "标题",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "q1",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "<script>只是文本</script>",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "b1",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 0,
+              "runs": [
+                {
+                  "text": "无序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "o1",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 2,
+              "runs": [
+                {
+                  "text": "有序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "i1",
+              "type": "image",
+              "attachment_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "alt": "参考图片"
+            }
+          ]
+        }
+      },
+      "error": "INVALID_PAYLOAD"
+    },
+    {
+      "name": "unicode-empty-title",
+      "payload": {
+        "title": "　﻿",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "p1",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "鲸鲸与狗修金 🌊",
+                  "marks": {
+                    "bold": true,
+                    "color": "#cC77FF",
+                    "font_size": 18,
+                    "href": null
+                  }
+                },
+                {
+                  "text": "链接",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": "https://example.com/path?q=1#here"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "h1",
+              "type": "heading",
+              "level": 2,
+              "runs": [
+                {
+                  "text": "标题",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "q1",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "<script>只是文本</script>",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "b1",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 0,
+              "runs": [
+                {
+                  "text": "无序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "o1",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 2,
+              "runs": [
+                {
+                  "text": "有序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "i1",
+              "type": "image",
+              "attachment_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "alt": "参考图片"
+            }
+          ]
+        }
+      },
+      "error": "INVALID_PAYLOAD"
+    },
+    {
+      "name": "invalid-port-link",
+      "payload": {
+        "title": "完整随手记",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "p1",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "鲸鲸与狗修金 🌊",
+                  "marks": {
+                    "bold": true,
+                    "color": "#cC77FF",
+                    "font_size": 18,
+                    "href": "https://example.com:65536/"
+                  }
+                },
+                {
+                  "text": "链接",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": "https://example.com/path?q=1#here"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "h1",
+              "type": "heading",
+              "level": 2,
+              "runs": [
+                {
+                  "text": "标题",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "q1",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "<script>只是文本</script>",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "b1",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 0,
+              "runs": [
+                {
+                  "text": "无序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "o1",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 2,
+              "runs": [
+                {
+                  "text": "有序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "i1",
+              "type": "image",
+              "attachment_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "alt": "参考图片"
+            }
+          ]
+        }
+      },
+      "error": "INVALID_PAYLOAD"
+    },
+    {
+      "name": "invalid-ipv4-link",
+      "payload": {
+        "title": "完整随手记",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "p1",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "鲸鲸与狗修金 🌊",
+                  "marks": {
+                    "bold": true,
+                    "color": "#cC77FF",
+                    "font_size": 18,
+                    "href": "http://999.1/"
+                  }
+                },
+                {
+                  "text": "链接",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": "https://example.com/path?q=1#here"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "h1",
+              "type": "heading",
+              "level": 2,
+              "runs": [
+                {
+                  "text": "标题",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "q1",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "<script>只是文本</script>",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "b1",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 0,
+              "runs": [
+                {
+                  "text": "无序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "o1",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 2,
+              "runs": [
+                {
+                  "text": "有序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "i1",
+              "type": "image",
+              "attachment_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "alt": "参考图片"
+            }
+          ]
+        }
+      },
+      "error": "INVALID_PAYLOAD"
+    },
+    {
+      "name": "invalid-ipv4-octet",
+      "payload": {
+        "title": "完整随手记",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "p1",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "鲸鲸与狗修金 🌊",
+                  "marks": {
+                    "bold": true,
+                    "color": "#cC77FF",
+                    "font_size": 18,
+                    "href": "http://1.2.3.999/"
+                  }
+                },
+                {
+                  "text": "链接",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": "https://example.com/path?q=1#here"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "h1",
+              "type": "heading",
+              "level": 2,
+              "runs": [
+                {
+                  "text": "标题",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "q1",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "<script>只是文本</script>",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "b1",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 0,
+              "runs": [
+                {
+                  "text": "无序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "o1",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 2,
+              "runs": [
+                {
+                  "text": "有序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "i1",
+              "type": "image",
+              "attachment_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "alt": "参考图片"
+            }
+          ]
+        }
+      },
+      "error": "INVALID_PAYLOAD"
+    }
+  ],
+  "invalid_records": [
+    {
+      "name": "unknown-type",
+      "record": {
+        "id": "invalid-fixture",
+        "version": 1,
+        "title": "完整随手记",
+        "type": "future",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "p1",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "鲸鲸与狗修金 🌊",
+                  "marks": {
+                    "bold": true,
+                    "color": "#cC77FF",
+                    "font_size": 18,
+                    "href": null
+                  }
+                },
+                {
+                  "text": "链接",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": "https://example.com/path?q=1#here"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "h1",
+              "type": "heading",
+              "level": 2,
+              "runs": [
+                {
+                  "text": "标题",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "q1",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "<script>只是文本</script>",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "b1",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 0,
+              "runs": [
+                {
+                  "text": "无序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "o1",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 2,
+              "runs": [
+                {
+                  "text": "有序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "i1",
+              "type": "image",
+              "attachment_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "alt": "参考图片"
+            }
+          ]
+        },
+        "deleted": false,
+        "updated_at": 1796086800000
+      },
+      "error": "RECORD_TYPE_UNSUPPORTED"
+    },
+    {
+      "name": "unknown-content-version",
+      "record": {
+        "id": "invalid-fixture",
+        "version": 1,
+        "title": "完整随手记",
+        "type": "note",
+        "content_version": 2,
+        "content": {
+          "blocks": [
+            {
+              "id": "p1",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "鲸鲸与狗修金 🌊",
+                  "marks": {
+                    "bold": true,
+                    "color": "#cC77FF",
+                    "font_size": 18,
+                    "href": null
+                  }
+                },
+                {
+                  "text": "链接",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": "https://example.com/path?q=1#here"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "h1",
+              "type": "heading",
+              "level": 2,
+              "runs": [
+                {
+                  "text": "标题",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "q1",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "<script>只是文本</script>",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "b1",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 0,
+              "runs": [
+                {
+                  "text": "无序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "o1",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 2,
+              "runs": [
+                {
+                  "text": "有序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "i1",
+              "type": "image",
+              "attachment_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "alt": "参考图片"
+            }
+          ]
+        },
+        "deleted": false,
+        "updated_at": 1796086800000
+      },
+      "error": "CONTENT_VERSION_UNSUPPORTED"
+    },
+    {
+      "name": "missing-version",
+      "record": {
+        "id": "invalid-fixture",
+        "version": 1,
+        "title": "完整随手记",
+        "type": "note",
+        "content": {
+          "blocks": [
+            {
+              "id": "p1",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "鲸鲸与狗修金 🌊",
+                  "marks": {
+                    "bold": true,
+                    "color": "#cC77FF",
+                    "font_size": 18,
+                    "href": null
+                  }
+                },
+                {
+                  "text": "链接",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": "https://example.com/path?q=1#here"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "h1",
+              "type": "heading",
+              "level": 2,
+              "runs": [
+                {
+                  "text": "标题",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "q1",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "<script>只是文本</script>",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "b1",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 0,
+              "runs": [
+                {
+                  "text": "无序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "o1",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 2,
+              "runs": [
+                {
+                  "text": "有序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "i1",
+              "type": "image",
+              "attachment_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "alt": "参考图片"
+            }
+          ]
+        },
+        "deleted": false,
+        "updated_at": 1796086800000
+      },
+      "error": "CONTENT_VERSION_UNSUPPORTED"
+    },
+    {
+      "name": "typed-with-event",
+      "record": {
+        "id": "invalid-fixture",
+        "version": 1,
+        "title": "完整随手记",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "p1",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "鲸鲸与狗修金 🌊",
+                  "marks": {
+                    "bold": true,
+                    "color": "#cC77FF",
+                    "font_size": 18,
+                    "href": null
+                  }
+                },
+                {
+                  "text": "链接",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": "https://example.com/path?q=1#here"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "h1",
+              "type": "heading",
+              "level": 2,
+              "runs": [
+                {
+                  "text": "标题",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "q1",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "<script>只是文本</script>",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "b1",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 0,
+              "runs": [
+                {
+                  "text": "无序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "o1",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 2,
+              "runs": [
+                {
+                  "text": "有序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "i1",
+              "type": "image",
+              "attachment_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "alt": "参考图片"
+            }
+          ]
+        },
+        "event": {
+          "start_at": 1796086800000,
+          "end_at": 1796090400000,
+          "timezone": "Asia/Shanghai",
+          "all_day": false,
+          "description": "原始提醒顺序必须保留",
+          "location": "",
+          "source_url": "",
+          "completed": false,
+          "reminder_minutes": [
+            60,
+            1440
+          ],
+          "checkpoints": [],
+          "recurrence": null,
+          "exceptions": []
+        },
+        "deleted": false,
+        "updated_at": 1796086800000
+      },
+      "error": "INVALID_SERVER_RECORD"
+    },
+    {
+      "name": "unknown-field",
+      "record": {
+        "id": "invalid-fixture",
+        "version": 1,
+        "title": "完整随手记",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "p1",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "鲸鲸与狗修金 🌊",
+                  "marks": {
+                    "bold": true,
+                    "color": "#cC77FF",
+                    "font_size": 18,
+                    "href": null
+                  }
+                },
+                {
+                  "text": "链接",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": "https://example.com/path?q=1#here"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "h1",
+              "type": "heading",
+              "level": 2,
+              "runs": [
+                {
+                  "text": "标题",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "q1",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "<script>只是文本</script>",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "b1",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 0,
+              "runs": [
+                {
+                  "text": "无序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "o1",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 2,
+              "runs": [
+                {
+                  "text": "有序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "i1",
+              "type": "image",
+              "attachment_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "alt": "参考图片"
+            }
+          ]
+        },
+        "html": "<b>x</b>",
+        "deleted": false,
+        "updated_at": 1796086800000
+      },
+      "error": "INVALID_SERVER_RECORD"
+    },
+    {
+      "name": "duplicate-block-id",
+      "record": {
+        "id": "invalid-fixture",
+        "version": 1,
+        "title": "完整随手记",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "p1",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "鲸鲸与狗修金 🌊",
+                  "marks": {
+                    "bold": true,
+                    "color": "#cC77FF",
+                    "font_size": 18,
+                    "href": null
+                  }
+                },
+                {
+                  "text": "链接",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": "https://example.com/path?q=1#here"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "p1",
+              "type": "heading",
+              "level": 2,
+              "runs": [
+                {
+                  "text": "标题",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "q1",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "<script>只是文本</script>",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "b1",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 0,
+              "runs": [
+                {
+                  "text": "无序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "o1",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 2,
+              "runs": [
+                {
+                  "text": "有序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "i1",
+              "type": "image",
+              "attachment_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "alt": "参考图片"
+            }
+          ]
+        },
+        "deleted": false,
+        "updated_at": 1796086800000
+      },
+      "error": "INVALID_SERVER_RECORD"
+    },
+    {
+      "name": "unknown-block-type",
+      "record": {
+        "id": "invalid-fixture",
+        "version": 1,
+        "title": "完整随手记",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "p1",
+              "type": "raw_html",
+              "runs": [
+                {
+                  "text": "鲸鲸与狗修金 🌊",
+                  "marks": {
+                    "bold": true,
+                    "color": "#cC77FF",
+                    "font_size": 18,
+                    "href": null
+                  }
+                },
+                {
+                  "text": "链接",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": "https://example.com/path?q=1#here"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "h1",
+              "type": "heading",
+              "level": 2,
+              "runs": [
+                {
+                  "text": "标题",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "q1",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "<script>只是文本</script>",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "b1",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 0,
+              "runs": [
+                {
+                  "text": "无序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "o1",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 2,
+              "runs": [
+                {
+                  "text": "有序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "i1",
+              "type": "image",
+              "attachment_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "alt": "参考图片"
+            }
+          ]
+        },
+        "deleted": false,
+        "updated_at": 1796086800000
+      },
+      "error": "INVALID_SERVER_RECORD"
+    },
+    {
+      "name": "unknown-block-html",
+      "record": {
+        "id": "invalid-fixture",
+        "version": 1,
+        "title": "完整随手记",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "p1",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "鲸鲸与狗修金 🌊",
+                  "marks": {
+                    "bold": true,
+                    "color": "#cC77FF",
+                    "font_size": 18,
+                    "href": null
+                  }
+                },
+                {
+                  "text": "链接",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": "https://example.com/path?q=1#here"
+                  }
+                }
+              ],
+              "html": "<b>x</b>"
+            },
+            {
+              "id": "h1",
+              "type": "heading",
+              "level": 2,
+              "runs": [
+                {
+                  "text": "标题",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "q1",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "<script>只是文本</script>",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "b1",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 0,
+              "runs": [
+                {
+                  "text": "无序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "o1",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 2,
+              "runs": [
+                {
+                  "text": "有序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "i1",
+              "type": "image",
+              "attachment_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "alt": "参考图片"
+            }
+          ]
+        },
+        "deleted": false,
+        "updated_at": 1796086800000
+      },
+      "error": "INVALID_SERVER_RECORD"
+    },
+    {
+      "name": "missing-mark",
+      "record": {
+        "id": "invalid-fixture",
+        "version": 1,
+        "title": "完整随手记",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "p1",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "鲸鲸与狗修金 🌊",
+                  "marks": {
+                    "bold": true,
+                    "font_size": 18,
+                    "href": null
+                  }
+                },
+                {
+                  "text": "链接",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": "https://example.com/path?q=1#here"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "h1",
+              "type": "heading",
+              "level": 2,
+              "runs": [
+                {
+                  "text": "标题",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "q1",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "<script>只是文本</script>",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "b1",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 0,
+              "runs": [
+                {
+                  "text": "无序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "o1",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 2,
+              "runs": [
+                {
+                  "text": "有序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "i1",
+              "type": "image",
+              "attachment_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "alt": "参考图片"
+            }
+          ]
+        },
+        "deleted": false,
+        "updated_at": 1796086800000
+      },
+      "error": "INVALID_SERVER_RECORD"
+    },
+    {
+      "name": "invalid-font-size",
+      "record": {
+        "id": "invalid-fixture",
+        "version": 1,
+        "title": "完整随手记",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "p1",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "鲸鲸与狗修金 🌊",
+                  "marks": {
+                    "bold": true,
+                    "color": "#cC77FF",
+                    "font_size": 17,
+                    "href": null
+                  }
+                },
+                {
+                  "text": "链接",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": "https://example.com/path?q=1#here"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "h1",
+              "type": "heading",
+              "level": 2,
+              "runs": [
+                {
+                  "text": "标题",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "q1",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "<script>只是文本</script>",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "b1",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 0,
+              "runs": [
+                {
+                  "text": "无序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "o1",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 2,
+              "runs": [
+                {
+                  "text": "有序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "i1",
+              "type": "image",
+              "attachment_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "alt": "参考图片"
+            }
+          ]
+        },
+        "deleted": false,
+        "updated_at": 1796086800000
+      },
+      "error": "INVALID_SERVER_RECORD"
+    },
+    {
+      "name": "unsafe-color",
+      "record": {
+        "id": "invalid-fixture",
+        "version": 1,
+        "title": "完整随手记",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "p1",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "鲸鲸与狗修金 🌊",
+                  "marks": {
+                    "bold": true,
+                    "color": "url(x)",
+                    "font_size": 18,
+                    "href": null
+                  }
+                },
+                {
+                  "text": "链接",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": "https://example.com/path?q=1#here"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "h1",
+              "type": "heading",
+              "level": 2,
+              "runs": [
+                {
+                  "text": "标题",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "q1",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "<script>只是文本</script>",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "b1",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 0,
+              "runs": [
+                {
+                  "text": "无序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "o1",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 2,
+              "runs": [
+                {
+                  "text": "有序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "i1",
+              "type": "image",
+              "attachment_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "alt": "参考图片"
+            }
+          ]
+        },
+        "deleted": false,
+        "updated_at": 1796086800000
+      },
+      "error": "INVALID_SERVER_RECORD"
+    },
+    {
+      "name": "javascript-link",
+      "record": {
+        "id": "invalid-fixture",
+        "version": 1,
+        "title": "完整随手记",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "p1",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "鲸鲸与狗修金 🌊",
+                  "marks": {
+                    "bold": true,
+                    "color": "#cC77FF",
+                    "font_size": 18,
+                    "href": "javascript:alert(1)"
+                  }
+                },
+                {
+                  "text": "链接",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": "https://example.com/path?q=1#here"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "h1",
+              "type": "heading",
+              "level": 2,
+              "runs": [
+                {
+                  "text": "标题",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "q1",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "<script>只是文本</script>",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "b1",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 0,
+              "runs": [
+                {
+                  "text": "无序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "o1",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 2,
+              "runs": [
+                {
+                  "text": "有序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "i1",
+              "type": "image",
+              "attachment_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "alt": "参考图片"
+            }
+          ]
+        },
+        "deleted": false,
+        "updated_at": 1796086800000
+      },
+      "error": "INVALID_SERVER_RECORD"
+    },
+    {
+      "name": "credential-link",
+      "record": {
+        "id": "invalid-fixture",
+        "version": 1,
+        "title": "完整随手记",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "p1",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "鲸鲸与狗修金 🌊",
+                  "marks": {
+                    "bold": true,
+                    "color": "#cC77FF",
+                    "font_size": 18,
+                    "href": "https://u:p@example.com"
+                  }
+                },
+                {
+                  "text": "链接",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": "https://example.com/path?q=1#here"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "h1",
+              "type": "heading",
+              "level": 2,
+              "runs": [
+                {
+                  "text": "标题",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "q1",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "<script>只是文本</script>",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "b1",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 0,
+              "runs": [
+                {
+                  "text": "无序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "o1",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 2,
+              "runs": [
+                {
+                  "text": "有序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "i1",
+              "type": "image",
+              "attachment_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "alt": "参考图片"
+            }
+          ]
+        },
+        "deleted": false,
+        "updated_at": 1796086800000
+      },
+      "error": "INVALID_SERVER_RECORD"
+    },
+    {
+      "name": "whitespace-link",
+      "record": {
+        "id": "invalid-fixture",
+        "version": 1,
+        "title": "完整随手记",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "p1",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "鲸鲸与狗修金 🌊",
+                  "marks": {
+                    "bold": true,
+                    "color": "#cC77FF",
+                    "font_size": 18,
+                    "href": " https://example.com"
+                  }
+                },
+                {
+                  "text": "链接",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": "https://example.com/path?q=1#here"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "h1",
+              "type": "heading",
+              "level": 2,
+              "runs": [
+                {
+                  "text": "标题",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "q1",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "<script>只是文本</script>",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "b1",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 0,
+              "runs": [
+                {
+                  "text": "无序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "o1",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 2,
+              "runs": [
+                {
+                  "text": "有序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "i1",
+              "type": "image",
+              "attachment_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "alt": "参考图片"
+            }
+          ]
+        },
+        "deleted": false,
+        "updated_at": 1796086800000
+      },
+      "error": "INVALID_SERVER_RECORD"
+    },
+    {
+      "name": "backslash-link",
+      "record": {
+        "id": "invalid-fixture",
+        "version": 1,
+        "title": "完整随手记",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "p1",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "鲸鲸与狗修金 🌊",
+                  "marks": {
+                    "bold": true,
+                    "color": "#cC77FF",
+                    "font_size": 18,
+                    "href": "https://example.com\\path"
+                  }
+                },
+                {
+                  "text": "链接",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": "https://example.com/path?q=1#here"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "h1",
+              "type": "heading",
+              "level": 2,
+              "runs": [
+                {
+                  "text": "标题",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "q1",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "<script>只是文本</script>",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "b1",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 0,
+              "runs": [
+                {
+                  "text": "无序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "o1",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 2,
+              "runs": [
+                {
+                  "text": "有序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "i1",
+              "type": "image",
+              "attachment_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "alt": "参考图片"
+            }
+          ]
+        },
+        "deleted": false,
+        "updated_at": 1796086800000
+      },
+      "error": "INVALID_SERVER_RECORD"
+    },
+    {
+      "name": "bad-image-sha",
+      "record": {
+        "id": "invalid-fixture",
+        "version": 1,
+        "title": "完整随手记",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "p1",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "鲸鲸与狗修金 🌊",
+                  "marks": {
+                    "bold": true,
+                    "color": "#cC77FF",
+                    "font_size": 18,
+                    "href": null
+                  }
+                },
+                {
+                  "text": "链接",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": "https://example.com/path?q=1#here"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "h1",
+              "type": "heading",
+              "level": 2,
+              "runs": [
+                {
+                  "text": "标题",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "q1",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "<script>只是文本</script>",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "b1",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 0,
+              "runs": [
+                {
+                  "text": "无序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "o1",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 2,
+              "runs": [
+                {
+                  "text": "有序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "i1",
+              "type": "image",
+              "attachment_id": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "alt": "参考图片"
+            }
+          ]
+        },
+        "deleted": false,
+        "updated_at": 1796086800000
+      },
+      "error": "INVALID_SERVER_RECORD"
+    },
+    {
+      "name": "missing-title",
+      "record": {
+        "id": "invalid-fixture",
+        "version": 1,
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "p1",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "鲸鲸与狗修金 🌊",
+                  "marks": {
+                    "bold": true,
+                    "color": "#cC77FF",
+                    "font_size": 18,
+                    "href": null
+                  }
+                },
+                {
+                  "text": "链接",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": "https://example.com/path?q=1#here"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "h1",
+              "type": "heading",
+              "level": 2,
+              "runs": [
+                {
+                  "text": "标题",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "q1",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "<script>只是文本</script>",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "b1",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 0,
+              "runs": [
+                {
+                  "text": "无序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "o1",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 2,
+              "runs": [
+                {
+                  "text": "有序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "i1",
+              "type": "image",
+              "attachment_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "alt": "参考图片"
+            }
+          ]
+        },
+        "deleted": false,
+        "updated_at": 1796086800000
+      },
+      "error": "INVALID_SERVER_RECORD"
+    },
+    {
+      "name": "empty-title",
+      "record": {
+        "id": "invalid-fixture",
+        "version": 1,
+        "title": " ",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "p1",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "鲸鲸与狗修金 🌊",
+                  "marks": {
+                    "bold": true,
+                    "color": "#cC77FF",
+                    "font_size": 18,
+                    "href": null
+                  }
+                },
+                {
+                  "text": "链接",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": "https://example.com/path?q=1#here"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "h1",
+              "type": "heading",
+              "level": 2,
+              "runs": [
+                {
+                  "text": "标题",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "q1",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "<script>只是文本</script>",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "b1",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 0,
+              "runs": [
+                {
+                  "text": "无序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "o1",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 2,
+              "runs": [
+                {
+                  "text": "有序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "i1",
+              "type": "image",
+              "attachment_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "alt": "参考图片"
+            }
+          ]
+        },
+        "deleted": false,
+        "updated_at": 1796086800000
+      },
+      "error": "INVALID_SERVER_RECORD"
+    },
+    {
+      "name": "unicode-empty-title",
+      "record": {
+        "id": "invalid-fixture",
+        "version": 1,
+        "title": "　﻿",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "p1",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "鲸鲸与狗修金 🌊",
+                  "marks": {
+                    "bold": true,
+                    "color": "#cC77FF",
+                    "font_size": 18,
+                    "href": null
+                  }
+                },
+                {
+                  "text": "链接",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": "https://example.com/path?q=1#here"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "h1",
+              "type": "heading",
+              "level": 2,
+              "runs": [
+                {
+                  "text": "标题",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "q1",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "<script>只是文本</script>",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "b1",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 0,
+              "runs": [
+                {
+                  "text": "无序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "o1",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 2,
+              "runs": [
+                {
+                  "text": "有序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "i1",
+              "type": "image",
+              "attachment_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "alt": "参考图片"
+            }
+          ]
+        },
+        "deleted": false,
+        "updated_at": 1796086800000
+      },
+      "error": "INVALID_SERVER_RECORD"
+    },
+    {
+      "name": "invalid-port-link",
+      "record": {
+        "id": "invalid-fixture",
+        "version": 1,
+        "title": "完整随手记",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "p1",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "鲸鲸与狗修金 🌊",
+                  "marks": {
+                    "bold": true,
+                    "color": "#cC77FF",
+                    "font_size": 18,
+                    "href": "https://example.com:65536/"
+                  }
+                },
+                {
+                  "text": "链接",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": "https://example.com/path?q=1#here"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "h1",
+              "type": "heading",
+              "level": 2,
+              "runs": [
+                {
+                  "text": "标题",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "q1",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "<script>只是文本</script>",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "b1",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 0,
+              "runs": [
+                {
+                  "text": "无序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "o1",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 2,
+              "runs": [
+                {
+                  "text": "有序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "i1",
+              "type": "image",
+              "attachment_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "alt": "参考图片"
+            }
+          ]
+        },
+        "deleted": false,
+        "updated_at": 1796086800000
+      },
+      "error": "INVALID_SERVER_RECORD"
+    },
+    {
+      "name": "invalid-ipv4-link",
+      "record": {
+        "id": "invalid-fixture",
+        "version": 1,
+        "title": "完整随手记",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "p1",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "鲸鲸与狗修金 🌊",
+                  "marks": {
+                    "bold": true,
+                    "color": "#cC77FF",
+                    "font_size": 18,
+                    "href": "http://999.1/"
+                  }
+                },
+                {
+                  "text": "链接",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": "https://example.com/path?q=1#here"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "h1",
+              "type": "heading",
+              "level": 2,
+              "runs": [
+                {
+                  "text": "标题",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "q1",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "<script>只是文本</script>",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "b1",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 0,
+              "runs": [
+                {
+                  "text": "无序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "o1",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 2,
+              "runs": [
+                {
+                  "text": "有序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "i1",
+              "type": "image",
+              "attachment_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "alt": "参考图片"
+            }
+          ]
+        },
+        "deleted": false,
+        "updated_at": 1796086800000
+      },
+      "error": "INVALID_SERVER_RECORD"
+    },
+    {
+      "name": "invalid-ipv4-octet",
+      "record": {
+        "id": "invalid-fixture",
+        "version": 1,
+        "title": "完整随手记",
+        "type": "note",
+        "content_version": 1,
+        "content": {
+          "blocks": [
+            {
+              "id": "p1",
+              "type": "paragraph",
+              "runs": [
+                {
+                  "text": "鲸鲸与狗修金 🌊",
+                  "marks": {
+                    "bold": true,
+                    "color": "#cC77FF",
+                    "font_size": 18,
+                    "href": "http://1.2.3.999/"
+                  }
+                },
+                {
+                  "text": "链接",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": "https://example.com/path?q=1#here"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "h1",
+              "type": "heading",
+              "level": 2,
+              "runs": [
+                {
+                  "text": "标题",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "q1",
+              "type": "quote",
+              "runs": [
+                {
+                  "text": "<script>只是文本</script>",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "b1",
+              "type": "list_item",
+              "style": "bullet",
+              "indent": 0,
+              "runs": [
+                {
+                  "text": "无序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "o1",
+              "type": "list_item",
+              "style": "ordered",
+              "indent": 2,
+              "runs": [
+                {
+                  "text": "有序项",
+                  "marks": {
+                    "bold": false,
+                    "color": null,
+                    "font_size": null,
+                    "href": null
+                  }
+                }
+              ]
+            },
+            {
+              "id": "i1",
+              "type": "image",
+              "attachment_id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+              "alt": "参考图片"
+            }
+          ]
+        },
+        "deleted": false,
+        "updated_at": 1796086800000
+      },
+      "error": "INVALID_SERVER_RECORD"
+    },
+    {
+      "name": "unknown-server-field",
+      "record": {
+        "id": "fixture-0",
+        "version": 1,
+        "title": "旧记录",
+        "deleted": false,
+        "updated_at": 1796086800000,
+        "future": {
+          "nested": true
+        }
+      },
+      "error": "INVALID_SERVER_RECORD"
+    }
+  ],
+  "delete_payloads": [
+    {
+      "name": "empty-delete",
+      "payload": {}
+    },
+    {
+      "name": "legacy-empty-title-delete",
+      "payload": {
+        "title": ""
+      }
+    },
+    {
+      "name": "legacy-delete-retains-original",
+      "payload": {
+        "title": "历史删除",
+        "event": {
+          "start_at": 1796086800000,
+          "end_at": 1796090400000,
+          "timezone": "Asia/Shanghai",
+          "all_day": false,
+          "description": "原始提醒顺序必须保留",
+          "location": "",
+          "source_url": "",
+          "completed": false,
+          "reminder_minutes": [
+            60,
+            1440
+          ],
+          "checkpoints": [],
+          "recurrence": null,
+          "exceptions": []
+        }
+      }
+    }
+  ]
+}

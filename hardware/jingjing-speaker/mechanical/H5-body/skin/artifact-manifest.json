@@ -1,0 +1,4635 @@
+{
+  "scope": "All H5 skin workspace evidence, including retained failures; current recommended entries are separately identified by delivery-manifest.json",
+  "files": [
+    {
+      "path": "analyze_body_shell_components.py",
+      "bytes": 1096,
+      "sha256": "600ee96a49a430d488ad2099c4bfcb7b7c8e58d2a0ed7a1fef3268dcd0b41d96"
+    },
+    {
+      "path": "assemble_H5.py",
+      "bytes": 16231,
+      "sha256": "2f36f61a4dbbdd412cc940eeb78fc11b838f7deb4c337e3e3eefb5c8ae66528b"
+    },
+    {
+      "path": "assembly-preview.log",
+      "bytes": 43366,
+      "sha256": "492b9c822bc010fa95fbfe67712f683eab3b14bcbe29429155d79be34b84cf21"
+    },
+    {
+      "path": "build_skirt_shell_profile.py",
+      "bytes": 3479,
+      "sha256": "7f599f4606db6f53e1af8d4539e1f76c7e0c37579492718b8fac3c678f9eab1d"
+    },
+    {
+      "path": "build_torso_profile.py",
+      "bytes": 2857,
+      "sha256": "97d4362b8585ac5db585963ab047a183b841a5ffc04eab14e89a63579a349755"
+    },
+    {
+      "path": "build_torso_structural_shell.py",
+      "bytes": 6332,
+      "sha256": "65bc51e11478331ea9e8d562f30fbe8f2ef91c1ffc345ecd3c3a4f888e59d466"
+    },
+    {
+      "path": "check_extended_closures.py",
+      "bytes": 1725,
+      "sha256": "118fce6cdca711af922d0e25d3a8ea6858010d0d239079e95d4c138252033596"
+    },
+    {
+      "path": "check_main_actual_translation.py",
+      "bytes": 1606,
+      "sha256": "72000706e1c7911cef5df7ab089201adc5b3710d229b0da37eb6c0caa069e2b3"
+    },
+    {
+      "path": "check_main_corner_chamfers.py",
+      "bytes": 1859,
+      "sha256": "051f28139de2972fcf2eefaf0ead3cc480aa7650014deb313c973bd1b2e8656a"
+    },
+    {
+      "path": "check_main_translation_screen.py",
+      "bytes": 928,
+      "sha256": "a7a4822515f7bcc3d4021a8655ae56458553f2c0f576410a6d92e3e80d8f6368"
+    },
+    {
+      "path": "check_preserved_mic_interfaces.py",
+      "bytes": 1723,
+      "sha256": "352d526dd0937065f0379abed2c36081bbf453df289fa71d73e1825947dd75fa"
+    },
+    {
+      "path": "check_shifted_usb_source.py",
+      "bytes": 1366,
+      "sha256": "007e2a787df7f95efe51163271ca463a9f34a23a9feb05cfbaf53244c7edd426"
+    },
+    {
+      "path": "check_skirt_hardware.py",
+      "bytes": 1851,
+      "sha256": "c095c28cdf1db5918e9d896d9fb8a0d37b530518eda7660950cfd951229159b5"
+    },
+    {
+      "path": "check_speaker_grille_occlusion.py",
+      "bytes": 4400,
+      "sha256": "0635f108c2f223781a554e211439934d00938411d1dcddb0b9cfc53259eb5900"
+    },
+    {
+      "path": "check_torso_hardware.py",
+      "bytes": 1844,
+      "sha256": "160f70b96b761e4460930e2364090f2d4e6a04b1e452f8db97b6da5b7e6c0868"
+    },
+    {
+      "path": "check_torso_mount_posts.py",
+      "bytes": 606,
+      "sha256": "ec9100006c54bee7151e97ed510f58df07dc5e16da96fd8db70a353b04294697"
+    },
+    {
+      "path": "check_vent_occlusion.py",
+      "bytes": 2669,
+      "sha256": "85ba9b2cdddbc83a20516b1c0c2c715354646e602da1aa088fb8b934c0be0877"
+    },
+    {
+      "path": "clean_torso_parts.py",
+      "bytes": 1562,
+      "sha256": "8361afb7d0ababa76a3b8e682eac29ec441a9d022da311156b4efdceb584e402"
+    },
+    {
+      "path": "clear_audio_service_path.py",
+      "bytes": 3824,
+      "sha256": "d9611f5be168457604ddf8cdde0141b777ba8578d12a79c90688597d5f0e4b48"
+    },
+    {
+      "path": "clear_extended_closure_joints.py",
+      "bytes": 3264,
+      "sha256": "ce7db2616c89b12418427a65274ee736bfe72fc74b08a96e9bbc6cfea0358538"
+    },
+    {
+      "path": "clear_local_bonded_relief.py",
+      "bytes": 2086,
+      "sha256": "fa3b71f71ecd9b70519e903f470600203c94b127793d09216a6ef7bc48d140a5"
+    },
+    {
+      "path": "clear_mute_nudge_access.py",
+      "bytes": 1803,
+      "sha256": "db8b568efb5de9e1b1d8bdcd41cf5d56ba3191edbc4d01adca63387ca8d2e112"
+    },
+    {
+      "path": "clear_rear_torso_service_path.py",
+      "bytes": 2863,
+      "sha256": "fca543faa81f225438926ebc18a3ea3afb6218abc6309e25e94c2203cbec8ecb"
+    },
+    {
+      "path": "clear_removable_bezel_path.py",
+      "bytes": 3496,
+      "sha256": "025cf6c078f6742ea1d3909cb66c650149a6bd0dec4143de23c5e8c4ebb52c19"
+    },
+    {
+      "path": "close_tray_ear_service_edges.py",
+      "bytes": 4149,
+      "sha256": "47e7d83aba90f314dc63ee1af72b6ed57f625b8c4dc131a51a8a20ef2c6562b0"
+    },
+    {
+      "path": "delivery-manifest.json",
+      "bytes": 17212,
+      "sha256": "ea8d0ad87819e2af95b4c0f7816fe1f60d977ae90bb58d5e8da89191b14217bb"
+    },
+    {
+      "path": "evidence/actual-mount-preview.log",
+      "bytes": 1119,
+      "sha256": "840fec013a8d52101582f27fb708f8392205af4731726616d97c099d505eaf56"
+    },
+    {
+      "path": "evidence/actual-mount-source-intersection-review.json",
+      "bytes": 9533,
+      "sha256": "155ba5148a0d4f777c722f256c2bbbf17b34c6a02485df2ac73bfe08c0e2550d"
+    },
+    {
+      "path": "evidence/audio-service-path-repair.json",
+      "bytes": 3187,
+      "sha256": "576e702303677cf8d63af20ada8ef5bc55eaa146e68ff948076b7b3b5a03cc29"
+    },
+    {
+      "path": "evidence/bezel-service-path-repair.json",
+      "bytes": 13688,
+      "sha256": "d9c3ee57db94d01916f76c79ae0494ebef98bb2bb543739498f64cb88bc09803"
+    },
+    {
+      "path": "evidence/bonded-relief-local-clearance-repair.json",
+      "bytes": 608,
+      "sha256": "2f8017dc10234acbeefc58ba4051f0f461ab8b2c47faa3b8ce892af3d471a88d"
+    },
+    {
+      "path": "evidence/continuous-mic-airways-repair.json",
+      "bytes": 1424,
+      "sha256": "4cc92349d415f018b64131846a615bf5e67149d690970c75487b9d61f1b3223a"
+    },
+    {
+      "path": "evidence/current-shell-parts.json",
+      "bytes": 3789,
+      "sha256": "6ee3c4e48c7b37de95b1f9bff21ac36fec4ccdb130e6c4d89b25c5950297898a"
+    },
+    {
+      "path": "evidence/extended-closure-joints-repair.json",
+      "bytes": 1425,
+      "sha256": "3d8275b99b41c7c4bc682a3af9373730dddb74d46354bbb1802816a682731ffc"
+    },
+    {
+      "path": "evidence/extended-closures-static-review.json",
+      "bytes": 861,
+      "sha256": "f1b4b09b5f47bffdc223cab95dfac007f09d119f99449045d161f6203ad549d0"
+    },
+    {
+      "path": "evidence/final-four-low-parts-first-protected-CAD-difference.log",
+      "bytes": 740,
+      "sha256": "ddea3d8471224d1488af5c3cb2572f65135e5e9bcd7297005aa861c21163943f"
+    },
+    {
+      "path": "evidence/final-four-low-parts-scene-sync.json",
+      "bytes": 109332,
+      "sha256": "bef09b4b43d000414e9d6de5580096c5c12daee78f01ce0ed9e3fb6f21d13e3b"
+    },
+    {
+      "path": "evidence/final-H5-readback.json",
+      "bytes": 24300,
+      "sha256": "929d04ba77f8ecb582ab7ccdc6c88aa6b316b163b863f87ab1edce75ad8e800b"
+    },
+    {
+      "path": "evidence/final_H5_source_meshes_mm.npz",
+      "bytes": 5693944,
+      "sha256": "476fecf763d8126858730adca554dde6347e105e11ad89c3403042d2817dcf6e"
+    },
+    {
+      "path": "evidence/finished-cover-parts-report.json",
+      "bytes": 14757,
+      "sha256": "0149562be495d6c3c53e47ea951bd470aaaa3960b8e821832cead84d8c1e2948"
+    },
+    {
+      "path": "evidence/full-mount-actual-triangle-screen.json",
+      "bytes": 47078,
+      "sha256": "316734ce9a369aa30114c169446a750664161224d6366805cdfe917999e86747"
+    },
+    {
+      "path": "evidence/full-mount-preview.log",
+      "bytes": 1109,
+      "sha256": "db64298ecc8cd77707f532599fcebe7f8cf8be562b6dc6ef90fde960cd46749d"
+    },
+    {
+      "path": "evidence/grille-layout-proposal.json",
+      "bytes": 6373,
+      "sha256": "62dcca3a80490b02b79025328c490a2a386a9151cd4e3c2eaa6f4bc0f93cc2f8"
+    },
+    {
+      "path": "evidence/H5-full-screw-mount-probes.json",
+      "bytes": 12375381,
+      "sha256": "8a24c3d96302889347a7d9d7ec236775d8aa6d775c2c22055ac15246a581a1c9"
+    },
+    {
+      "path": "evidence/H5-head-mic-probes.json",
+      "bytes": 93,
+      "sha256": "353af75e8d0dda32ad02ef8a3523e74008799ac11e5c77d529c67c0ee1a3b244"
+    },
+    {
+      "path": "evidence/H5-inclined-tight-mount-probes.json",
+      "bytes": 555969,
+      "sha256": "da1b2ad8555f041ba6870a10e3cd0f7b8f8b4baf47dd1a4d65ad27cd0287cbe4"
+    },
+    {
+      "path": "evidence/H5-microphone-directional-probes.json",
+      "bytes": 1795491,
+      "sha256": "a11b22a5e747aeb5df4420d6dba39ed68ebeed81974edb7d9011fc752be80552"
+    },
+    {
+      "path": "evidence/H5-microphone-interface-tight.json",
+      "bytes": 29392,
+      "sha256": "8ff8f607977ca55f103a34471bf8c622788bc30ac81e47343d01de97351df2d2"
+    },
+    {
+      "path": "evidence/H5-microphone-interface.json",
+      "bytes": 12244,
+      "sha256": "d4d8f10ff2b78170e2def9d8b3ac173d17b58076151891e93717185f9a70940b"
+    },
+    {
+      "path": "evidence/H5-source-assembly.json",
+      "bytes": 42922,
+      "sha256": "59a8f666cdfe133871237bbddeb6265a9f8c87aec41be848277dcb858a4d3abb"
+    },
+    {
+      "path": "evidence/harness-source-intersection-review.json",
+      "bytes": 20506,
+      "sha256": "476854860c36134c4d125baddcbf833f818723eed677c0761555c74c524ec83b"
+    },
+    {
+      "path": "evidence/harness-source-preview.log",
+      "bytes": 1115,
+      "sha256": "8a2f663d7c080c0a16dcb316753cd947d4fe5d16a7c70e84f21a9870d500ef2f"
+    },
+    {
+      "path": "evidence/history-109-grille/assembly/final-H5-readback.json",
+      "bytes": 21973,
+      "sha256": "a428d30b4dac487af0a42153850b98dbec950c80bdde88b4316e15b19295c826"
+    },
+    {
+      "path": "evidence/history-109-grille/assembly/H5-source-assembly.json",
+      "bytes": 33140,
+      "sha256": "32cf63e411761c088730e874d3598734fed0a0dd043ef8b15a12d19b4b7a65d3"
+    },
+    {
+      "path": "evidence/history-109-grille/assembly/H5_front.png",
+      "bytes": 1028063,
+      "sha256": "c9dbd047b28e5b170a04aa3bef816a830041bc304d12ee4952043e84f98eebe8"
+    },
+    {
+      "path": "evidence/history-109-grille/assembly/H5_internal.png",
+      "bytes": 802319,
+      "sha256": "0b120a0d364cac5244ae54af22e07ab995bbbd7b0b809b2fd779f58a7655fec5"
+    },
+    {
+      "path": "evidence/history-109-grille/assembly/H5_rear.png",
+      "bytes": 993355,
+      "sha256": "dad8d21cb8e3ccb1bc1fdce1e0df9b9db4aa24df16b538dfb385cef7a2475564"
+    },
+    {
+      "path": "evidence/history-109-grille/assembly/H5_side.png",
+      "bytes": 987651,
+      "sha256": "702d9e4bd7ad9402ef58d2c855ac46c6da7499fa02fbd2c1ddce79b5bf20a06d"
+    },
+    {
+      "path": "evidence/history-109-grille/assembly/Jingjing_H5_closed_body_review_candidate.blend",
+      "bytes": 65770720,
+      "sha256": "febee9541494a03afd7d4af2b411c545c5cb3dbb764a17cf3547dbc4d3f50224"
+    },
+    {
+      "path": "evidence/history-109-grille/assembly/Jingjing_H5_closed_body_review_candidate.glb",
+      "bytes": 180751760,
+      "sha256": "4a5f46a3d17d990355c4bbcd4343d11e72072e921499e74b6ba41269ad03db55"
+    },
+    {
+      "path": "evidence/history-109-grille/clean_rebuild_residue_0.stl",
+      "bytes": 184,
+      "sha256": "91b22a71355b9a452f2f1ea50d367ce39c43e10f2c1c8867c07a5a022e3e344f"
+    },
+    {
+      "path": "evidence/history-109-grille/clean_rebuild_residue_1.stl",
+      "bytes": 184,
+      "sha256": "315f62c5002e7cb2bc6a26a5ba5bfa9349156251c9c9c1531b9ad05eb30ee4a7"
+    },
+    {
+      "path": "evidence/history-109-grille/clean_rebuild_residue_2.stl",
+      "bytes": 1584,
+      "sha256": "fe4e97cd0b46ed2665cd4f01001d05e50e72eb106dcb90cc13d0cfe2fec462f2"
+    },
+    {
+      "path": "evidence/history-109-grille/cover_109_before_repattern.stl",
+      "bytes": 2753684,
+      "sha256": "70419caa4cbe116d135c461044d87bab202023dc414cf3e55785d75a0272f47a"
+    },
+    {
+      "path": "evidence/history-109-grille/failed_coplanar_plug_repattern.stl",
+      "bytes": 11995380,
+      "sha256": "ce19505cbe9607b2d226d483d6a7aab49fc7da256cfef2bfa3940c2d2d5a4a87"
+    },
+    {
+      "path": "evidence/history-audio-service/H4_02_removable_audio_stand_cradle_sweep_removed.stl",
+      "bytes": 1591556,
+      "sha256": "9fc1f03c008e76c3a1dede021b9da5979b09f40e8fdd12b533a9f4e4cddb2e8b"
+    },
+    {
+      "path": "evidence/history-audio-service/H5_FFC_20way_fold_envelope_sweep_removed.stl",
+      "bytes": 157656,
+      "sha256": "d56247591bd4de14823e7821b820ebe8bef45cead90c64113100b880034e4afc"
+    },
+    {
+      "path": "evidence/history-audio-service/H5_removable_curved_bezel_sweep_removed.stl",
+      "bytes": 1664396,
+      "sha256": "69feee1643b613e1364b1659bf73aab13ac70a8e464c915bd2d388acb022b3ca"
+    },
+    {
+      "path": "evidence/history-audio-service/residue_0.stl",
+      "bytes": 1584,
+      "sha256": "13a87c6986be2bf5acdba8f0260f5d9bc3dca7f1b7479a5a4d4c7eef2b9a7b3c"
+    },
+    {
+      "path": "evidence/history-audio-service/skirt_before_audio_service.stl",
+      "bytes": 43571385,
+      "sha256": "f17dc06f10ce3e2fc2dfd16effdc9b045e6488f569fc5f97ad7738e0293a9375"
+    },
+    {
+      "path": "evidence/history-bezel-undercut/material_removed_for_actual_bezel_access.stl",
+      "bytes": 1209584,
+      "sha256": "5ec6aafe98ead9bf2767193a6057fdcd7d676d4fd4e7939b7312a199634cce0c"
+    },
+    {
+      "path": "evidence/history-bezel-undercut/skirt_before_bezel_service_clearance.stl",
+      "bytes": 48867307,
+      "sha256": "5cbf9b593db4bedd8b02367e4a4f330cb1c6b92d6c558b173f347e33e6ec0f3d"
+    },
+    {
+      "path": "evidence/history-cradle-contact-restoration/failed_0p0001_simplification.stl",
+      "bytes": 34752923,
+      "sha256": "5d0892034b7513cfad25951578d6bc0ba97a2b6afd112a44a702ee2c7fcb37a2"
+    },
+    {
+      "path": "evidence/history-cradle-contact-restoration/failed_unsimplified_roundtrip.stl",
+      "bytes": 35663547,
+      "sha256": "3668e0e800d7b73189a7533e79ccb897cedb97c6d0cb56f5f737f6081881ab01"
+    },
+    {
+      "path": "evidence/history-cradle-contact-restoration/front_before_unsimplified_union.stl",
+      "bytes": 24628895,
+      "sha256": "6c730d5a80b5f099968e921ac1660191fb6f2873a15d1074d048b57a57f175e6"
+    },
+    {
+      "path": "evidence/history-extended-closure-intersections/H5_curved_perforated_cover_with_duct_before.stl",
+      "bytes": 12365148,
+      "sha256": "06432c1513cceaf990fafda6bd8787a3d56ea5bdff4beb4bc3314f96fff53351"
+    },
+    {
+      "path": "evidence/history-extended-closure-intersections/H5_removable_curved_bezel_before.stl",
+      "bytes": 3741568,
+      "sha256": "e2ef660deaec6042a1a713398d0a5e523a441530fed9cf09b7ea20e469e4a2b5"
+    },
+    {
+      "path": "evidence/history-extended-closure-intersections/skirt_before_new_edge_seat.stl",
+      "bytes": 42612948,
+      "sha256": "d5b6dc9d17f513f52ce38c0ab96bc090823fe11b7c1fa4e8e790e151051f739f"
+    },
+    {
+      "path": "evidence/history-final-native-four-low-parts-before-sync/delivery-manifest.json",
+      "bytes": 14995,
+      "sha256": "1bc8633b13f056077c1d7004bd2bc8b2ab6229a4f72e89bddec25f0ba19139d6"
+    },
+    {
+      "path": "evidence/history-final-native-four-low-parts-before-sync/evidence/final-H5-readback.json",
+      "bytes": 21973,
+      "sha256": "2483fd97f6ce6de79b49dc6d254a827b938cdaae117a9210d2fc8f304f058766"
+    },
+    {
+      "path": "evidence/history-final-native-four-low-parts-before-sync/evidence/H5-source-assembly.json",
+      "bytes": 34235,
+      "sha256": "94a6d3bb009b16e7b9f35c8dc280509a688af5bebc1e6d0fcc96832ad3e9b302"
+    },
+    {
+      "path": "evidence/history-final-native-four-low-parts-before-sync/history-manifest.json",
+      "bytes": 2011,
+      "sha256": "7ef6b7959c707eea1941d3e44cf21d7925a2e64b6cf16ab6e8e1bb129e6e759d"
+    },
+    {
+      "path": "evidence/history-final-native-four-low-parts-before-sync/output/Jingjing_H5_closed_body_review_candidate.blend",
+      "bytes": 65982087,
+      "sha256": "bb04252ba26cbcb47725ecf3ab37b05a463ab788ed0db66e3217f18036edd09a"
+    },
+    {
+      "path": "evidence/history-final-native-four-low-parts-before-sync/output/Jingjing_H5_closed_body_review_candidate.glb",
+      "bytes": 180303764,
+      "sha256": "a1e11da58c9c2064896beb167702302de5c7c52d3d781bda91ee46daa8322da4"
+    },
+    {
+      "path": "evidence/history-final-native-four-low-parts-before-sync/preview/H5_front.png",
+      "bytes": 1027490,
+      "sha256": "a9b707acca8b6878032c50bdab099db575eabc85a09e7307e78a5ced18cf2f75"
+    },
+    {
+      "path": "evidence/history-final-native-four-low-parts-before-sync/preview/H5_internal.png",
+      "bytes": 802109,
+      "sha256": "b29b019b62d79103c83c0fd72a1da4567bbc5d596b63461941907718d78e7d81"
+    },
+    {
+      "path": "evidence/history-final-native-four-low-parts-before-sync/preview/H5_rear.png",
+      "bytes": 994043,
+      "sha256": "1914ff36e66d6cac8d40460b94d6f358b7a34a8f1b66bd7a5ab337f7577f4719"
+    },
+    {
+      "path": "evidence/history-final-native-four-low-parts-before-sync/preview/H5_side.png",
+      "bytes": 988399,
+      "sha256": "bdafeedcfd0680741cd3ef38f6f3d33186d1dc42b7ac8f96eb5cb2f6d475ff51"
+    },
+    {
+      "path": "evidence/history-final-native-four-low-parts-before-sync/README.md",
+      "bytes": 5724,
+      "sha256": "166b4dbd8dcbb3ba488d49b72ce8ae31cc93e6cc06f6088e932a9c74d0f991ff"
+    },
+    {
+      "path": "evidence/history-harness-A-side-exposure/H5_harness_source_front.png",
+      "bytes": 771315,
+      "sha256": "6fd4a3b74e5242e9d90a2557a5dc2f82b41aa15c31385fc0a6895f57c24c7b9a"
+    },
+    {
+      "path": "evidence/history-harness-A-side-exposure/H5_harness_source_side.png",
+      "bytes": 714657,
+      "sha256": "cf78a8f4e6984716529846894807ee01e48fd0a2bca7de6dcf2d55d74278caff"
+    },
+    {
+      "path": "evidence/history-harness-A-side-exposure/H5_harness_source_threequarter.png",
+      "bytes": 736556,
+      "sha256": "0d8077d0a2333ec215873b05563f9aab6fb56f0279b3014c4a1c8105c1d9b31e"
+    },
+    {
+      "path": "evidence/history-harness-A-side-exposure/harness-source-intersection-review.json",
+      "bytes": 20877,
+      "sha256": "51a554e28cb9c1283f180b3facb337c95ba6ecb9310bfafc48ee2223c97e6d30"
+    },
+    {
+      "path": "evidence/history-harness-A-side-exposure/harness-source-preview.log",
+      "bytes": 1115,
+      "sha256": "75c5762e20854bc2d6b9b900475322b066f94df7ed4beece70c7dbec22165444"
+    },
+    {
+      "path": "evidence/history-left-bonded-relief/front_before_local_glue_clearance.stl",
+      "bytes": 24742956,
+      "sha256": "cff5b0e3ab896e0fb8f97261158eaf9991ec5e2e4eeb65684f654b54d0573e42"
+    },
+    {
+      "path": "evidence/history-lower-service-extension/H5_curved_perforated_cover_with_duct_before_extension.stl",
+      "bytes": 11986244,
+      "sha256": "ec76692ea542f9f4988f390f0df4d46afde7b3a17edfdc7c6117d9bb605ac249"
+    },
+    {
+      "path": "evidence/history-lower-service-extension/H5_removable_curved_bezel_before_extension.stl",
+      "bytes": 673284,
+      "sha256": "ae237ae45b6bc82bfc9441e4a8f95670f5fe61bb527c9c51fb1099d5cb4d680f"
+    },
+    {
+      "path": "evidence/history-lower-service-extension/H5_removable_curved_bezel_residue_0.stl",
+      "bytes": 184,
+      "sha256": "f3d31d15cdcda9a05e2c16697abc08de3ef966bdf5edd179c91774da0e2ea18e"
+    },
+    {
+      "path": "evidence/history-lower-service-extension/H5_removable_curved_bezel_residue_1.stl",
+      "bytes": 184,
+      "sha256": "7f1e5ce53f035d801c4b69f057f31aa2b217fc106347f2b490aec23ce11893e5"
+    },
+    {
+      "path": "evidence/history-mic-air-core/failed_exact_coincident_bore.stl",
+      "bytes": 25706609,
+      "sha256": "6b16a68d64c77616554a1c2dd4fdda0530e00a3de758f4efe4703b1b1ae0239a"
+    },
+    {
+      "path": "evidence/history-mic-air-core/front_before_continuous_airway.stl",
+      "bytes": 24628895,
+      "sha256": "6c730d5a80b5f099968e921ac1660191fb6f2873a15d1074d048b57a57f175e6"
+    },
+    {
+      "path": "evidence/history-mute-nudge/skirt_before_mute_nudge.stl",
+      "bytes": 44095845,
+      "sha256": "24b8ca128d296fcbcaf974d0d1d19738988fc79ca8c9f5f124eb30aa89c0b705"
+    },
+    {
+      "path": "evidence/history-readback-interface/assemble_executed_with_legacy_interface_metadata.py",
+      "bytes": 16231,
+      "sha256": "2f36f61a4dbbdd412cc940eeb78fc11b838f7deb4c337e3e3eefb5c8ae66528b"
+    },
+    {
+      "path": "evidence/history-rear-torso-undercut/rear_before_service_clearance.stl",
+      "bytes": 8507542,
+      "sha256": "97e66eb6498654b3348b8e909745a37e108b3f6aa15c2958f3b15767f36575a2"
+    },
+    {
+      "path": "evidence/history-single-skirt-component/H5_skirt_outer_solid_construction.stl",
+      "bytes": 6084084,
+      "sha256": "358f7df7b4f00cb3b3cef11462fed9733bd8c83db12ebee5f8dd46589a474a10"
+    },
+    {
+      "path": "evidence/history-single-skirt-component/profile-metadata-before-range-fix.json",
+      "bytes": 12500,
+      "sha256": "a1f4b3382249dc3b21fff40fed0c9638a4664626ff4b6acd6e6503c5d409421a"
+    },
+    {
+      "path": "evidence/history-single-skirt-component/skirt-profile-report.json",
+      "bytes": 12104,
+      "sha256": "d1d833a4961525ea5cb27e7049f905cecd939a9987d44a4a960526cdf03b6d4b"
+    },
+    {
+      "path": "evidence/history-single-skirt-component/skirt_radial_profile.npz",
+      "bytes": 405684,
+      "sha256": "866036dabcb114183619c16ad46476b4f98ebc94937a180175f42cf6a8f01966"
+    },
+    {
+      "path": "evidence/history-skirt-floor80/H5_skirt_engineering_shell_ports.stl",
+      "bytes": 13131884,
+      "sha256": "b2dc59aedde80596d11bb215df6ffaaaf2c1c1f274add50197709579d399b4eb"
+    },
+    {
+      "path": "evidence/history-skirt-floor80/skirt-closed-shell-report.json",
+      "bytes": 1228,
+      "sha256": "3c5d173574c2d7d8fbb87be4edd4457a54496dd71352ec53386c61f4ebe50720"
+    },
+    {
+      "path": "evidence/history-skirt-floor80/skirt-hardware-intersections.json",
+      "bytes": 84201,
+      "sha256": "f87f0279f5782105244dcecbc0beeeb8b9c61114e8651e95c3ad56e7c4aabaa1"
+    },
+    {
+      "path": "evidence/history-skirt-floor80/skirt-profile-report.json",
+      "bytes": 11921,
+      "sha256": "a3c5e55bd6c982d6ec8ac0269c6f6e704f4e653294e505f984110f8f7de4f9bb"
+    },
+    {
+      "path": "evidence/history-skirt-floor80/skirt_radial_profile.npz",
+      "bytes": 419037,
+      "sha256": "fb75c79a766f2cd38e3615113c420baeb91665550240eb9feb044f24cb68c89d"
+    },
+    {
+      "path": "evidence/history-skirt-interface/raw_after_clearance.stl",
+      "bytes": 10889084,
+      "sha256": "23e13a12b2a90e3060e40b459350f7892254e0d50cd3a367080f1b6f4ceb6ead"
+    },
+    {
+      "path": "evidence/history-skirt-interface/residue_0.stl",
+      "bytes": 1284,
+      "sha256": "432dee37a15e292407ec8d4d94e928490ff302b26ae3b74317e4b72eae62a71b"
+    },
+    {
+      "path": "evidence/history-skirt-interface/residue_1.stl",
+      "bytes": 484,
+      "sha256": "136598d5abf653079fe012d2dab85fb292bc0cdcaca71c65ac7bbba3bbf3047d"
+    },
+    {
+      "path": "evidence/history-skirt-interface/residue_10.stl",
+      "bytes": 7884,
+      "sha256": "67f59ee293cabb38bf953eb826ee1b5c53e8d0ab0c6f810bbc74d6dab0574df3"
+    },
+    {
+      "path": "evidence/history-skirt-interface/residue_2.stl",
+      "bytes": 60584,
+      "sha256": "ea0d4908fb7bd52ee671c584c6ce83e13b2a5ddb8fe930014ee5a7fa995b21f0"
+    },
+    {
+      "path": "evidence/history-skirt-interface/residue_3.stl",
+      "bytes": 484,
+      "sha256": "a5b588cd4b182855d1b63a7559cdd3613baa0539cb9595515cc8baf74b218bfe"
+    },
+    {
+      "path": "evidence/history-skirt-interface/residue_4.stl",
+      "bytes": 1084,
+      "sha256": "6771234503c826327e6bce747a21d92a1fb03c57ef45900668b1b96ab867bcdb"
+    },
+    {
+      "path": "evidence/history-skirt-interface/residue_5.stl",
+      "bytes": 1984,
+      "sha256": "092e9ffec0b8a4b8a498f222c3273bb3d90d43f3914a14d8adbedd94eff6d9fa"
+    },
+    {
+      "path": "evidence/history-skirt-interface/residue_6.stl",
+      "bytes": 784,
+      "sha256": "09045d8d289eaa08c398c2ba94fd2a4a2dc5b15b6169a0ec7e58121ec356f4f0"
+    },
+    {
+      "path": "evidence/history-skirt-interface/residue_7.stl",
+      "bytes": 1084,
+      "sha256": "a534f9ea6410c6dcdca3aa369f7a5c89b92dfc6ddd729426f1bf47379c7650f0"
+    },
+    {
+      "path": "evidence/history-skirt-interface/residue_8.stl",
+      "bytes": 16384,
+      "sha256": "bff7429486441de8aa70830a1a2742cda5a4161dfe39b835afa233c3a5f53f6e"
+    },
+    {
+      "path": "evidence/history-skirt-interface/residue_9.stl",
+      "bytes": 684,
+      "sha256": "bb3dff8f43f5752dcb694a6aa731163e231ce079af5830bd41ce996c367cbde8"
+    },
+    {
+      "path": "evidence/history-skirt-port-roundtrip/fragment_0.stl",
+      "bytes": 184,
+      "sha256": "6d6769d247a9b723d984396b7396142970142f7c8bd2fc2fbd2bf7ce8490e809"
+    },
+    {
+      "path": "evidence/history-skirt-port-roundtrip/fragment_1.stl",
+      "bytes": 484,
+      "sha256": "e7c62c92049e85d21e870f4da56aa90d300fdc2090213c4b50315496bc20698b"
+    },
+    {
+      "path": "evidence/history-skirt-port-roundtrip/fragment_2.stl",
+      "bytes": 484,
+      "sha256": "7d9012a32e5555b2ec1da072e7889727f3de38a759c57b5a7fa763287c2dc585"
+    },
+    {
+      "path": "evidence/history-skirt-port-roundtrip/fragment_3.stl",
+      "bytes": 184,
+      "sha256": "75d34ac59d00cd3039b1b86378e4af222c3ade0d182a6d49e4c6da03badaf9ff"
+    },
+    {
+      "path": "evidence/history-skirt-port-roundtrip/fragment_4.stl",
+      "bytes": 384,
+      "sha256": "13335dc0e101562fc865d9a75034d51a15f0a4d8702273ca696b3e36617d8945"
+    },
+    {
+      "path": "evidence/history-skirt-port-roundtrip/full_before_fragment_cleanup.stl",
+      "bytes": 14445884,
+      "sha256": "adb6d40b653aa5eae42c8b1813697e76790d3685e5e1f6ad7f5faef3b4c261db"
+    },
+    {
+      "path": "evidence/history-skirt-wall-1p4/H5_skirt_engineering_shell_ports.stl",
+      "bytes": 14329484,
+      "sha256": "1e86db878bc0fce555e867064531cf419d1ef0d657ba6d7f6043521f007925e6"
+    },
+    {
+      "path": "evidence/history-skirt-wall-1p4/skirt-closed-shell-report.json",
+      "bytes": 1459,
+      "sha256": "48b311a9ed077aded12ef26cb638c4f00ad40f9235864e4931317c8eb4e9cb16"
+    },
+    {
+      "path": "evidence/history-tight-pose-metadata/H5-microphone-interface-tight.json",
+      "bytes": 29131,
+      "sha256": "5ec818df4b127d0a02a5f700e8ed2ba0a7ec8ab52d6770663df8f755b775d97b"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_0.stl",
+      "bytes": 384,
+      "sha256": "374cdc0d4b2d3e4ea8f43b3864df6586e366f086df1b89d312dd373273a3098b"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_1.stl",
+      "bytes": 384,
+      "sha256": "2b54cf6b4c134c17ed4cab892f0a96fb7796cecb0287b3e63df798709df13cd7"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_10.stl",
+      "bytes": 1384,
+      "sha256": "bb000cc3bb4510b2cef2d795966946c59bb615710106f4dc9c000dc766418163"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_100.stl",
+      "bytes": 284,
+      "sha256": "564a64644e2596b596e1dda959728bbbbc33a3866abd3d3654469981ca628d4e"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_101.stl",
+      "bytes": 684,
+      "sha256": "e831b629053148a60c62b6567dd4fffedc37055a0097d9a0679d2a085420fb83"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_102.stl",
+      "bytes": 1684,
+      "sha256": "e2409d910deb2b176163551814f2b5faf2b63b823c51865499710ca132fe8bfb"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_103.stl",
+      "bytes": 2784,
+      "sha256": "5cfcf4882d4a4a4b468b682e0623bf694f40c43aa009c8b1814b86baf67d7142"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_104.stl",
+      "bytes": 284,
+      "sha256": "f5916d8074e3d27bd086f447ca20156097912b57e35fc497ec240218ecf9c505"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_105.stl",
+      "bytes": 1884,
+      "sha256": "c90737c131fb07758df8ad75b8174aa542abf73f5567c9315205299c8cdea039"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_106.stl",
+      "bytes": 684,
+      "sha256": "6de67098c3bdd55e910ed720733946e24c9ae6e443d73216acb23ba578ca9161"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_107.stl",
+      "bytes": 4884,
+      "sha256": "f7ef8f2ae5ee4a5a80ce0a31b34181a8a9ac7a923bdd52c6e0c7c18447e53e50"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_108.stl",
+      "bytes": 784,
+      "sha256": "2fd28efb16772cd8e4a9b3bdf8274dd60a7d7759ab09061c3ddf0a5663508ea9"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_109.stl",
+      "bytes": 1784,
+      "sha256": "ca436d2720ec1c1f7dcb56a7619d9779c86adb9c88bfc5e8643d2e414a1b9f7d"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_11.stl",
+      "bytes": 1084,
+      "sha256": "79eabd8cbcf0cb3c014e20c4b60b1243c33b10337dcac58f82ffe4a3dd688aa3"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_110.stl",
+      "bytes": 4384,
+      "sha256": "c8c8f6ddb1faf68c8ef0fac114c7e33329a0f6ffa0259a02170a7554be0d67bf"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_111.stl",
+      "bytes": 884,
+      "sha256": "7785fe59de6057694f47546967d69ee39a1fbc71208e4057c85a1d6b1d702328"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_112.stl",
+      "bytes": 384,
+      "sha256": "b3dd58acaa55c6e558e8bd3fa4ebcd38a8812ea68db131389ac163ab34a848c2"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_113.stl",
+      "bytes": 484,
+      "sha256": "a2064793a1096902a28b6a6a5ae09569a448909332965233a8c76c9a1f9faae6"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_114.stl",
+      "bytes": 584,
+      "sha256": "e487dcea10448b3db5f75966cb2e95289c7cc52175b22f20c3374c2b7e547daf"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_115.stl",
+      "bytes": 684,
+      "sha256": "cb78d25e64ee24b497ad964d9b2e1f51746db200f8d414924633d92f175df942"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_116.stl",
+      "bytes": 2684,
+      "sha256": "3f34aa210b42165f7607030fab7c14a1e68f6bbf4e978d4d98bb4f1ce4a4ddd1"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_117.stl",
+      "bytes": 2384,
+      "sha256": "e03c691230e5428b5294f3460fe67e087ba69cb076382d91bed671dc1e638f67"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_118.stl",
+      "bytes": 384,
+      "sha256": "02214cde062bf020c2dde0be76f8b63c048c2351306fd28c5f6d7255aceedf48"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_119.stl",
+      "bytes": 4184,
+      "sha256": "6a009e8af61d7b80d30d61b3b1098081744d60689d1ac12620d9999683840e6b"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_12.stl",
+      "bytes": 384,
+      "sha256": "2c9011624921cb9f9f946786991b56f27db4fc2ce2abac6ac06a93719c7c6679"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_120.stl",
+      "bytes": 284,
+      "sha256": "9847f9fc80e9fe905cff15a002f48fc4d7010ed93a37561e38bbc99417bb5281"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_121.stl",
+      "bytes": 784,
+      "sha256": "da2bb53705a2b3408d541538155498a7a410d49cde8cb8fe193b7aaad4877d86"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_122.stl",
+      "bytes": 284,
+      "sha256": "3eb14a5d2b4b2f089d362e3aedce81f273b05f7b7778d6657782f2f6370d4580"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_123.stl",
+      "bytes": 1884,
+      "sha256": "ad49984a98e946e678c246affceac23ced4db5e4bc4d89a17656527f9b680317"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_124.stl",
+      "bytes": 3084,
+      "sha256": "d53e1684b71feb91369f7cd1858a0088a944438c4e7c78736c16850c87eaf1ff"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_125.stl",
+      "bytes": 284,
+      "sha256": "f5deda46beee0eaec8ac6a020bd17266f030a8c496467b4036f65bc813d0448d"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_126.stl",
+      "bytes": 2484,
+      "sha256": "cb31807a1f56db3eb563ddc526fabbf8eb0acb4fce906997a66ea8fb40c281d9"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_127.stl",
+      "bytes": 1384,
+      "sha256": "c8edaabf6e1ea94d79d5293551fe89b5149b99c5edddc84765e342b33f3a6057"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_128.stl",
+      "bytes": 584,
+      "sha256": "11faf7e5de45fc44c3d82a5fa0e82a447c04d8650d6abaed9c00b43e756b4962"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_129.stl",
+      "bytes": 284,
+      "sha256": "c1dc371d09d6fe1c204c2c1cf1a8a43ba330e21edbdca98d5c4984ef87525974"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_13.stl",
+      "bytes": 5584,
+      "sha256": "3bea5418adf2832a5593f6008db2e9f83a27be9dc5097edf3a5d4d4d04f83435"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_130.stl",
+      "bytes": 1784,
+      "sha256": "673689bea9f42230745dbf54062cd91ab14db39d049caf51814dcf1825cee994"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_131.stl",
+      "bytes": 984,
+      "sha256": "abb4bdf8cd260c8507d6096e0a3cef8ac950d6de34a412f7bbcf0b17d498b84f"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_132.stl",
+      "bytes": 1684,
+      "sha256": "e5fad63932fafe518bb6b9be78c3403288defab249bf0ea98bb7716adb94d096"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_133.stl",
+      "bytes": 6284,
+      "sha256": "02d3e8968e1be2e03ed10de01f13f4dd86809f7dfbce6950e74b757febb5096f"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_134.stl",
+      "bytes": 3484,
+      "sha256": "8bdaecb6e3054c22c6663d06d38ac434291afbdd5be5cd4b846dac47f27bc2ba"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_135.stl",
+      "bytes": 484,
+      "sha256": "d8c4e9d2f8082b4620e02f701a3a6075f3da1e961536367b04cf5d3091452805"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_136.stl",
+      "bytes": 2484,
+      "sha256": "75dd2353fe35aab4f208e02a47b1d1340544d224a1ccaa94ff64d031e644c15a"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_137.stl",
+      "bytes": 784,
+      "sha256": "cd9da63e387e3f1067859233a9efff8800795f5a380f07c240d639da819f8f30"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_138.stl",
+      "bytes": 5084,
+      "sha256": "38ebd7a2dda1c4a58dd80f31d429a84f2bf1663c87ebe55faf984bfabb420d0e"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_139.stl",
+      "bytes": 884,
+      "sha256": "4da5fe0dc2af90832f3443be2f21668a71d9fd2482333858d56b045c592b2dc4"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_14.stl",
+      "bytes": 3784,
+      "sha256": "7c6d110ca40b0141af528ac9a7d675b3635a6f29cc83d53e446dbcd37fe32050"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_140.stl",
+      "bytes": 284,
+      "sha256": "601230ba9a73a4dd618b3a5f0df3a56e6ad5738d7e605f4ca40062411488be4b"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_141.stl",
+      "bytes": 384,
+      "sha256": "4702f90d558dfadecc0186f7ac175546632b39a6fa60b8c34744346030757ea1"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_142.stl",
+      "bytes": 684,
+      "sha256": "74f9dd2aad4ae154478d9f47da7db5b8f8787a56eaf4c366cc67f742197de1b5"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_143.stl",
+      "bytes": 284,
+      "sha256": "ea1ca0e8508feaf456235ef9143fc2d5a85191c93394e74c48b246e65353f2eb"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_144.stl",
+      "bytes": 4284,
+      "sha256": "b0022330296b3db3d59741ab79c073b3c85e97887a595c16806ae672c3e68146"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_145.stl",
+      "bytes": 1984,
+      "sha256": "5ed1915e8ba98d3d29f2a7d35cacbb5ea5cc981423bf03ea848a3ba88776737f"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_146.stl",
+      "bytes": 284,
+      "sha256": "45a9335b34e8f77be275929b657e13a175755d91c60631c240dba2aee7ecb41a"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_147.stl",
+      "bytes": 1284,
+      "sha256": "62ca58133be557311509a1b12ab8cf5bad9972d934c3f62f4ee14f9228a52dfc"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_148.stl",
+      "bytes": 2984,
+      "sha256": "241bcd0fef343af0c250b010163cbe4c36186018934778f5c311a7102856af44"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_149.stl",
+      "bytes": 2184,
+      "sha256": "f519dc57ab16bcfe3a28d3f6f00c2a24a41a065c11a7474802d0c484134cd37d"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_15.stl",
+      "bytes": 2884,
+      "sha256": "899bf936844f964b5fb002363b9f63512c347c429ad7e6420169a376f8c5028c"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_150.stl",
+      "bytes": 284,
+      "sha256": "286257e69e9469f001fa6c94e81755db830c01eafbdaf6e0a356756a61287982"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_151.stl",
+      "bytes": 4684,
+      "sha256": "03c407fdce193fbb71aa109c8d655bdf138a62be94acedc89bb180576fc0cfd3"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_152.stl",
+      "bytes": 1684,
+      "sha256": "1863225f76e7910eea6bfa175cb1348b4af246726367029b4abcd725dd076ede"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_153.stl",
+      "bytes": 2384,
+      "sha256": "c237c9ae51e9ab409abfd7c1daed6ab42999c2a83e33879205b2ae0826d3146e"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_154.stl",
+      "bytes": 2584,
+      "sha256": "014122e8e255ad6c43a3a40270ec70fc59abe6269766d43bc2cab095da1121fa"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_155.stl",
+      "bytes": 784,
+      "sha256": "054b0920590bd088caca76baa37d6315a213ef9a4fb9dd4f6d734e7ae973c2d6"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_156.stl",
+      "bytes": 1884,
+      "sha256": "650b2cbc954a0fd1557f9d34e7d09b3f2b08adc438678a7a3ae1f6f019172195"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_157.stl",
+      "bytes": 584,
+      "sha256": "46566a0cbd774d796c513326035daf2d4fa28642e15e1408376fbe9460b42053"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_158.stl",
+      "bytes": 1484,
+      "sha256": "b882969ac4ccf6b131448f2f1c0098e3c864513f8f5ca6e16519d69c100a946e"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_159.stl",
+      "bytes": 2084,
+      "sha256": "556ac774fb3002ff3d2dc4f357e43d5719dd8b7b717ecfd85d89280f36af5cf5"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_16.stl",
+      "bytes": 284,
+      "sha256": "bd32e50f50ec0b68702ca24a82b01edf3106fcbd0e0968b8da1611d65f464be4"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_160.stl",
+      "bytes": 2284,
+      "sha256": "a9740d04d1d23ce2130374ee42c30a9f7918d53729168d4b223451c9b0d9d3ac"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_161.stl",
+      "bytes": 1284,
+      "sha256": "84f19238282b1823f8e2a005b7b06dcff7bfd0f697067ee1691524318e331ca9"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_162.stl",
+      "bytes": 1084,
+      "sha256": "be9719117c8cb74d0bb3e273d8a7508f80ee63850229679b5862f600a85201f9"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_163.stl",
+      "bytes": 1284,
+      "sha256": "2fadbad71c86a90109056f7852f61963af495cdd036297d9578d9f7a2dae3b48"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_164.stl",
+      "bytes": 384,
+      "sha256": "1d3bd844e6702c6887d35ed2577937a95accd41e86c44995afac3302242f84a9"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_165.stl",
+      "bytes": 584,
+      "sha256": "8d4c8bd2e37aee80ef68c3ea28dd52ebe5d1c1c9dda10b9ce924ff60c8790b1f"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_166.stl",
+      "bytes": 384,
+      "sha256": "235336d6153d4c5738eae0856a27fecb39ca4cd7c29d490442db738f618279bd"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_167.stl",
+      "bytes": 784,
+      "sha256": "6702191f46efe61976a5c66efaf5c91d6e67bc9efcb4724e9964ae8aeebf3da0"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_168.stl",
+      "bytes": 484,
+      "sha256": "2f61efe39286bd332d71bd5bf7c8677ee9a6840e13f0c6ab9048d72c8fb63fdd"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_169.stl",
+      "bytes": 384,
+      "sha256": "3a9ffecb06d28d6ce3fe550adf3e267acfa34aa17802caee6da1eb4d150a487a"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_17.stl",
+      "bytes": 1784,
+      "sha256": "bafe75621f3c2bf5c303e254f437515758ef659e27d039eaf2d68fbdd06358de"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_170.stl",
+      "bytes": 384,
+      "sha256": "1883646e1def31851dea70228b8f806efe8e412d51bc74da7b0d8ccad1a6e599"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_171.stl",
+      "bytes": 384,
+      "sha256": "0468b9698a556a717a669335ec79d4e690edda8d6dde6feb73f0b1d9f1781450"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_172.stl",
+      "bytes": 484,
+      "sha256": "d19df0bdcf0b9f100214e52efbad5fbdbd8ebebb0f74e08ce89d893edf08b541"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_173.stl",
+      "bytes": 384,
+      "sha256": "2567d1df81591dce0bdbbc66ce2a1817186c45871e47fbb0a9ef10f74b027776"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_174.stl",
+      "bytes": 384,
+      "sha256": "adee018dd84022e943e34d9769845499e42975f51acebaf015f17dadea718200"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_175.stl",
+      "bytes": 384,
+      "sha256": "775327f4824ee3a0931f1fd5f35d4a40c0f054529fbe1d643b06d7dfdb2e2c81"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_176.stl",
+      "bytes": 384,
+      "sha256": "b6f9e4cfd9266ca1c99f8beeb240eeab251c944321b5dca13bb9252b42af222b"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_177.stl",
+      "bytes": 384,
+      "sha256": "6ea26458048833257cf5d7fc0b849f351762fc22a99b0e73b224c461bce1474d"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_178.stl",
+      "bytes": 384,
+      "sha256": "395f705cc3c75da477c0941bdd0c2a16ad62e9556a1778b5bf1f29c7fc8b6f1c"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_179.stl",
+      "bytes": 384,
+      "sha256": "12569ac2ff83d8aff9189601cb362293f3bd818829307f2ecbfe2e8c31d2313e"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_18.stl",
+      "bytes": 284,
+      "sha256": "6f97db5e09383deba1d38e04f8035ec18bb2208792e3606e0d825bfc3f41dd76"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_180.stl",
+      "bytes": 384,
+      "sha256": "ebc5ac0238c067f85c18c85d7fd50eb721929add505b04cd00ccaceacaceaafd"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_181.stl",
+      "bytes": 384,
+      "sha256": "8887c5610261914cc133dba57bf03a43e9e32db11f52756e7cfb30d57b502655"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_182.stl",
+      "bytes": 384,
+      "sha256": "07ee3930ef5da7c1e0ab9b3dfca0923be57e5b0be2257ab6548c2b7f13806912"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_183.stl",
+      "bytes": 384,
+      "sha256": "2f9760394d4d327e5b3cb6c920a07a47b4d8dafcf0bb62c74e5065acbf882b98"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_184.stl",
+      "bytes": 384,
+      "sha256": "e8ad3eaeb46f04d9299bfc2357da5645cdef5854e5b0a001128386e40a216ca0"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_185.stl",
+      "bytes": 484,
+      "sha256": "207fd6e6c13bf7835b5d9e1d99f54a6ffae772d3ea873adea403ed87bcceade5"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_186.stl",
+      "bytes": 484,
+      "sha256": "94cff33b52513d497e128b285a5b5d8be4120877a6887d973808ff72b6269a83"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_187.stl",
+      "bytes": 484,
+      "sha256": "bebe88bc29038bd580ec1fe331d442b4c6341f1cb7310448cef7d23280057cb3"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_188.stl",
+      "bytes": 884,
+      "sha256": "e86f4f9f24fab5927f311acfc49916503ec89b91967190af99ff1212100dd4dd"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_189.stl",
+      "bytes": 884,
+      "sha256": "618996d6cede2586fe865630e6df97b300ba5af4333262babf1fff593b0e618a"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_19.stl",
+      "bytes": 2484,
+      "sha256": "3cb94bd58bce8d746b037b5f1d6f4b6b37fa5c1f44125eb4c64d079ee8f7716c"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_190.stl",
+      "bytes": 484,
+      "sha256": "1492c7637bbcee17dcdecc52a1ffee7817edcf50a135ca6f0a63910bf3d1d6f1"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_191.stl",
+      "bytes": 684,
+      "sha256": "685b28b6234b8d2cb71f47d4426e162e213afa99af8db55bae6b256f3a4965cf"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_192.stl",
+      "bytes": 684,
+      "sha256": "0a285161622e6e2fbefa2230e4b89915a21c3fd2422c3b548e2ff4ceb3237875"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_193.stl",
+      "bytes": 884,
+      "sha256": "11ea9d9e87772ddb9806901ffd161cad2027be16f0a372db4c5ad97ec8097a4d"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_194.stl",
+      "bytes": 684,
+      "sha256": "c9a61cc53d72475dfa34ec7490dc9a353fdabf183a7f92ed247e9f7626bd46a2"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_195.stl",
+      "bytes": 584,
+      "sha256": "7a45d5093dbe104669d9d3c302488126833bbdd6e0aad7bc3deebe11e5a8a7b7"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_196.stl",
+      "bytes": 484,
+      "sha256": "fcdc8c9cce334cf9feeb72107db7e5d9eedcee5dc7b7be70ae9a1a907a17fac7"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_197.stl",
+      "bytes": 784,
+      "sha256": "f8aafd12978a7921ca97916554a2ad342fc65217708c68c0cb1882dfe832ee6a"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_198.stl",
+      "bytes": 484,
+      "sha256": "5069f68315bc03c6c3eab61ec08c518be8d854a1ecd91e512e97ca34cb0fd7a2"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_199.stl",
+      "bytes": 484,
+      "sha256": "c46fc652565c91fb2297c3fdfbd9b3374b9dc5f61a5c9df6548f5eb42889c846"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_2.stl",
+      "bytes": 1184,
+      "sha256": "203c210e6c89230502f1ad64eb10cb177658c406ef2e004c88b3196d6c6253da"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_20.stl",
+      "bytes": 4984,
+      "sha256": "94c56bf4c29ec4f0a200f32a2f40cb7f91cb3b558db94a90359a77f387d26768"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_200.stl",
+      "bytes": 384,
+      "sha256": "e49da070d070924e1ef66da21383ea42ab86e6fe379b85df75a9e6c7cf1855d5"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_201.stl",
+      "bytes": 384,
+      "sha256": "b783e05faf13042c64836ebab3cf8ad9e807c8a0f370226de6c77396be9a665b"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_202.stl",
+      "bytes": 384,
+      "sha256": "9771f52a2287c1c72058fd85477fee050654d803a0b9dc7c86636458113987b1"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_203.stl",
+      "bytes": 384,
+      "sha256": "49254c59f442154c9993156b02b909cf4c1d0bd06523f18811cb6726d5d03fa4"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_204.stl",
+      "bytes": 484,
+      "sha256": "cafc7fe97cdef16eea83cb3a310e589bebc87ace271a06317d19292e2e7e6400"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_205.stl",
+      "bytes": 484,
+      "sha256": "70ac5e432443f17bde4397fd9b40c068743a2ee04a38f2c73e6cc5f5e7d77a2e"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_206.stl",
+      "bytes": 384,
+      "sha256": "d784728d069756287fd4a7ad8aa8aa728e19044df822b56cd61161bac3f8d544"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_207.stl",
+      "bytes": 384,
+      "sha256": "9522b5961198ef413001baa364299a02f166e889b10404ac884100c80ba7b68c"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_208.stl",
+      "bytes": 484,
+      "sha256": "dcf152d002e8a22d81a1a0b0ba75b788298ce1be13fc2119b4f3561c378fbefd"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_209.stl",
+      "bytes": 284,
+      "sha256": "31651f309ad4bf7bc9f2c751e85d081d09f14874a7d90a47bc86fbbef17c9d0c"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_21.stl",
+      "bytes": 7684,
+      "sha256": "aa50e3e96864d0a9e742fd364ba9e5014a461f0aab99d7127a633c835d57891a"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_210.stl",
+      "bytes": 384,
+      "sha256": "30f1a7876333a1ee00c38f0b09495626b7d27c3acf0dabe67444faf19d91d43f"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_211.stl",
+      "bytes": 484,
+      "sha256": "978ba1a98a9312e71ad32b2f9c14c453d78c1167391aea592a173f848e521b11"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_212.stl",
+      "bytes": 584,
+      "sha256": "258ebc040b379cf5d2f6a09022d565bb73feaa69f428d861de5f289759d02085"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_213.stl",
+      "bytes": 284,
+      "sha256": "985ef0fff9dacd1ad64283a8afa97941f6a3faa4bd8d7b21cf8f6ae6cbb1cfce"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_214.stl",
+      "bytes": 384,
+      "sha256": "57283e4fda4734e171350763f731512180fa9256a8652cd9be00c7281810be90"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_215.stl",
+      "bytes": 384,
+      "sha256": "49218ae62848a83b25f8a117bda6141c351fa793d884f4d8bbad74c0a9b8620d"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_216.stl",
+      "bytes": 384,
+      "sha256": "c782fbfc429130b42ddcc67608d3defc28a43e877453a8581a6548cfa167e858"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_217.stl",
+      "bytes": 584,
+      "sha256": "8dcbe3e6a71cb3fa070249aa841dce63b5c40bed570dbc574392c79b401a62c1"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_218.stl",
+      "bytes": 284,
+      "sha256": "62f027ee5f02d94bc47474cbf4f9e68582d7a95d821b949ff568a61aef8912c9"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_219.stl",
+      "bytes": 284,
+      "sha256": "a5614fd2f377edf85b128759794924019d8337f39299d09ebed8c7df3569bd7d"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_22.stl",
+      "bytes": 2284,
+      "sha256": "dbf73a58b6a93e0448324297833945447fa5cbbcb689b660b2d253ac10b07ae1"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_220.stl",
+      "bytes": 384,
+      "sha256": "f3077df3a51c386228b606677b8ad5c2260e70a04233d5b6e8b4a01fffb74783"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_221.stl",
+      "bytes": 484,
+      "sha256": "badff37369aa64f9612ffe50e1fe12d78131d4ce235df70ae105d57cc6cee77d"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_222.stl",
+      "bytes": 484,
+      "sha256": "8503cbfb672afc197c4044d8ba9596df3cfe2ae56a272e47c62a5533066ec88a"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_223.stl",
+      "bytes": 384,
+      "sha256": "1e062c38999c2e1df133d15a0d67648368b74404d0c10d9e8aa526a990973028"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_224.stl",
+      "bytes": 284,
+      "sha256": "ae98a6096dfdf0fb2dc96f3a759fa778ff20ae9d90e13f61d4eaee51591ff6e2"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_225.stl",
+      "bytes": 284,
+      "sha256": "52a3484f022bbbefffdfa7f75c8062a47c5a386e553c6eee2663fba8b84191b7"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_226.stl",
+      "bytes": 284,
+      "sha256": "d7be3d824a35ff941fc50817303658dbf77579b57811083a73863c6e08b8b096"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_227.stl",
+      "bytes": 384,
+      "sha256": "af312f5afa20a9f90be6173bbf20ba4b0d39ff8b0505bf3ef788f8086c41260c"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_228.stl",
+      "bytes": 384,
+      "sha256": "3b987cf2c94892ad582f586f60c5dd8550d8dcaf78b486a4b60ca6a4e4618e49"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_229.stl",
+      "bytes": 384,
+      "sha256": "1843d957ef1069207071743e597f840ade3aba83bd8958883ad53580e7ff1bf0"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_23.stl",
+      "bytes": 784,
+      "sha256": "de7d836c58852b7a739e7c5afbc9d8795436744da595f910267d8167f713bca7"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_230.stl",
+      "bytes": 384,
+      "sha256": "ed129f9bed2878e25f62530a32d3b07ad203e4d7cfc1aef11eed3f6afff5c2bc"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_231.stl",
+      "bytes": 284,
+      "sha256": "d208a989bbdc5bd244960d573ab63605a4186b81aeeb6bad4b3ac24832360cd7"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_232.stl",
+      "bytes": 384,
+      "sha256": "c0501268a871d1c8d8943328015ff2ac8349bcbb9b3087085c02ccdda1f0ca51"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_233.stl",
+      "bytes": 384,
+      "sha256": "96d1ea5936cfd8b13542590539bbc9de7bc5fd91040865c0a702d85383a8c020"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_234.stl",
+      "bytes": 284,
+      "sha256": "07458d78a9f70008d825db3249fdc3dd4ef844881a08df739474eaa7915ef0b7"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_235.stl",
+      "bytes": 384,
+      "sha256": "20aaadf5a700c53ee45ac608926c8cd8530d561a41f1234358acf58d8d240b3a"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_236.stl",
+      "bytes": 384,
+      "sha256": "8980a16bc7ef79044bb5fd8e75a650cc1b326ac4126931701598f5140cba9bf9"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_237.stl",
+      "bytes": 584,
+      "sha256": "4fd8e0a60143ee0fb207a5c4d93566a68040ceabcc427c440da271d453895334"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_238.stl",
+      "bytes": 484,
+      "sha256": "027b936b551c55f746e6587ed7eadd5e5bb2ae88fdc9e120b5a3d66c11238486"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_239.stl",
+      "bytes": 684,
+      "sha256": "f10a9608f8e08e52cfc3ab1cd5407318f2eebf21acef0a41c35d76e23a5280fc"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_24.stl",
+      "bytes": 384,
+      "sha256": "3f39f072f8eda647417d3844dec19e240d1072bebb6a01253a48fb6fa5877110"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_240.stl",
+      "bytes": 1984,
+      "sha256": "8fbf1ef098a243a956380af68d2cb299768431b4b9b171db6112e4bc0b500d78"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_241.stl",
+      "bytes": 784,
+      "sha256": "27cb7f7441b6e1163109a9a351966bad9e617fd16370132e3b78146bd64510bd"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_242.stl",
+      "bytes": 884,
+      "sha256": "0aa4b53f4b333f4f5d872e240afb7a93bec9f587dd437af05a55294392f43890"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_243.stl",
+      "bytes": 384,
+      "sha256": "591ae60f51538ce7e0c90ab665d8919dd67b0e923de1760458ff7e72101a2d7a"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_244.stl",
+      "bytes": 384,
+      "sha256": "32110f8ed9b3144bf15bea5ed69d6bb905491361ae20ebcfe7c2963fb5f57c8b"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_245.stl",
+      "bytes": 384,
+      "sha256": "1e551e1f63c3f84806617b87566b339378d5e5abc6fdf491306d26056b0f3381"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_246.stl",
+      "bytes": 284,
+      "sha256": "aa7a6ae004323ef766f251024b49cf78c98f187faa010cb09c86aa87f59a7498"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_247.stl",
+      "bytes": 284,
+      "sha256": "40e90cec75c7a7ae953982bfbb4b046001efa86a1bc70988cf5e20c9c4b209d8"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_248.stl",
+      "bytes": 584,
+      "sha256": "fb0a5b3517ec2fa528112e7ecc53e7dffbe6bb789a0d603afc92014bf644460d"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_249.stl",
+      "bytes": 284,
+      "sha256": "197e975b6d4798b6ac6b08997fa817716db2abce593e47dfdba287397a7d9853"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_25.stl",
+      "bytes": 584,
+      "sha256": "557a07c88ef3d29457513d409b6409410fe29fe4d1169bc9542938e681320c4d"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_250.stl",
+      "bytes": 284,
+      "sha256": "771e38fbe28112db7276a82cd8ec86a47e8d60d1c96b0dfbd9e1950eec9d591b"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_251.stl",
+      "bytes": 384,
+      "sha256": "ec627299b116dc910a727c002d57a0365a7a7f24c00eeef88e7392d4045a8a55"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_252.stl",
+      "bytes": 384,
+      "sha256": "24432a23a9516e8cb86a6860efaab73ff85600aa37ef7173e2f480e5fde32983"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_253.stl",
+      "bytes": 384,
+      "sha256": "064f6b020c5745fd7794311f5255147c2eeebebf061eeba4de7e673612e68e39"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_254.stl",
+      "bytes": 484,
+      "sha256": "506a1288d9acfa78124a6df3fdef8581950bdd3704032b4d2fe1888ad23543a7"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_255.stl",
+      "bytes": 784,
+      "sha256": "b70c4e93499ee38fcf22171ae6cdda990e97d8d45a70772d8eac10af1f374488"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_256.stl",
+      "bytes": 884,
+      "sha256": "f695ee44c7a2b8eb50872858ed4abc516bcf981c4a90eb22772742dedcb3dedd"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_257.stl",
+      "bytes": 884,
+      "sha256": "894aacd1e0b7a922b13344fd8e963184a207ff1754bcdfe5df2fd5824b1d4508"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_258.stl",
+      "bytes": 384,
+      "sha256": "a4fc3e37dcb070eb05225e1e6412c529714df87dbe856a72cba2fe9368a9ac01"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_259.stl",
+      "bytes": 1084,
+      "sha256": "eed58e24f99b749bb81144b53a1e92df19d0a640079cb36133a02999c8b0b3b0"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_26.stl",
+      "bytes": 1684,
+      "sha256": "7eef9c4f87addc75fd21b3d41a7b6d52c385d3c131d505164793e5726057a2f7"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_260.stl",
+      "bytes": 1184,
+      "sha256": "855da8077634c79f9f0037199b9a397723eb7bbb1c7c08097ecdef21f516ca05"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_261.stl",
+      "bytes": 684,
+      "sha256": "8e026b1bdaccb8bb9e0178a1892701e8a5b2e7fb29e2adc0a7f725f8eded469c"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_262.stl",
+      "bytes": 584,
+      "sha256": "53b2e73e5764657fab42a2592556cfda8f8e992ae6301d6fbcd89f1b3d3fa611"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_263.stl",
+      "bytes": 484,
+      "sha256": "9b1a3d218dbceee899212f9b4b5ebd479033b82fee3012bb80e3e337e4a5817f"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_264.stl",
+      "bytes": 984,
+      "sha256": "30131da7224a45670a2cf3e5c90dd277adb4438c15fe984003ea4039b5a7a42c"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_265.stl",
+      "bytes": 1084,
+      "sha256": "f71b9b4a2cdf838984cd6bc65284c2790bcb9c090c12ebc77e7ed3336f605017"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_266.stl",
+      "bytes": 384,
+      "sha256": "2e04099251b8f0971efb767e8f2c06dbff4cab0ca241bea7bc11f93be7da9e45"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_267.stl",
+      "bytes": 384,
+      "sha256": "d45d6fc407bd8c0866e59854ce278e53a656b92afa2507f99f703d980d880aec"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_268.stl",
+      "bytes": 284,
+      "sha256": "9c81cc1ea00e3f69dfd3159514e258bb93be380086f20e12b7db6efc6296f62d"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_269.stl",
+      "bytes": 284,
+      "sha256": "4d068aafcd9a6fcefd09bfb0f2eaf8e11a2ae18c638467913d0ad77c02b6cba1"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_27.stl",
+      "bytes": 1684,
+      "sha256": "114a70e6b73b4020a8911d2221b6e6329bf8796e8640b1286ea63b30081ed7b2"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_270.stl",
+      "bytes": 384,
+      "sha256": "b67a8f461513df15d94f7f387f9bbb3741e755516e9dcec1cd33fe0b72f4c77f"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_271.stl",
+      "bytes": 284,
+      "sha256": "e483ed51016a4652aec5c4ea176a5033a6b57a7923662886a6400c75c76dc330"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_272.stl",
+      "bytes": 2084,
+      "sha256": "a43f2b484929b75cfaa0fd205abce29e5e5a5fd4a2fc0f8ba20cf6ad539ef4f2"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_273.stl",
+      "bytes": 884,
+      "sha256": "bbcf79ce62ab11863b9436cfdaff11fda1b0384ee74996b3840f7e70dcceddaa"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_274.stl",
+      "bytes": 784,
+      "sha256": "24940bd84f98d2278358fecbf75c09b6888f35f305683cd30bcaf536b2f2f17d"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_275.stl",
+      "bytes": 884,
+      "sha256": "00d2e419109e73ba55cc75a6fdd512c6f802d398b84f243c406557ce5f0ef1a5"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_276.stl",
+      "bytes": 584,
+      "sha256": "964efa39215b71a446a6484eae4884b1376f83a4e38c3a33d5189616cfc55d44"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_277.stl",
+      "bytes": 684,
+      "sha256": "0483395816630b15d927846dbe35d257755ba385fb91815e4aaae12ccc7e1d2a"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_278.stl",
+      "bytes": 584,
+      "sha256": "cd282177dd532a755d2c73524d777455835ecbbcdae8d18f0fd205b969f6475d"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_279.stl",
+      "bytes": 684,
+      "sha256": "a13d6244a8292823420bb9bf8b69190c239174593907994f1c7104930c8069bc"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_28.stl",
+      "bytes": 3184,
+      "sha256": "a32c7478ee88e3e21ab702e754942d586d6962feb905664687aae7be4cf8b480"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_280.stl",
+      "bytes": 484,
+      "sha256": "6e44981c96730dba901606df224a78f33c9ef5f9ae7fb9429c5b4ea6cd5c3d3a"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_281.stl",
+      "bytes": 1584,
+      "sha256": "793d331a2e13191a6bddd566d53b23922a36a004c24a329d40014a4ef216abe8"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_282.stl",
+      "bytes": 1684,
+      "sha256": "eb4a01820c38797dbc13919af3e55d379c460fe4bb6f762163f202c2fb350f5d"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_283.stl",
+      "bytes": 2884,
+      "sha256": "41dd2c5328e957b168cc2f4a2af75d9860e4270689b9cb42ba25ce0e613379b7"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_284.stl",
+      "bytes": 584,
+      "sha256": "635769dda15e712745a2fa54e317f8a798fe444448b06f62030074349e5ddc7d"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_285.stl",
+      "bytes": 984,
+      "sha256": "24919a29d23ca69abb5d25ee73f1363025200c7eb0e1420c2ae51ab8541ec3d0"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_286.stl",
+      "bytes": 384,
+      "sha256": "0e2ded4315ccb0e2cc1232d6e49a0b0d2b6599ce1af5f6e1f35f029d9534579f"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_287.stl",
+      "bytes": 384,
+      "sha256": "97a598dcc9c7b11a048ae525d214e4ff9c81c443f4c01fd589b6875d9d6e58d1"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_288.stl",
+      "bytes": 384,
+      "sha256": "988cfa5e476bfcf7aa97317dc9f413df7172ba80c57e7228008e3d27ba43a39a"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_289.stl",
+      "bytes": 384,
+      "sha256": "145a2e0aef18cf10696c098b78602b9389d702f9554f8243b321d1d0e6628fd2"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_29.stl",
+      "bytes": 684,
+      "sha256": "71b80eca96fd6583ab504cc6ccb557ebfc1631c8c7043986c6e7fd2a04edc8d8"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_290.stl",
+      "bytes": 584,
+      "sha256": "4695ce7dab792598206ea24871bb3aa9433a5024c1c97c8d94f4f9dc09927545"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_291.stl",
+      "bytes": 284,
+      "sha256": "d7aa47b31ba414f93c56119c62da4d114908d46419de82db9ecf446815173468"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_292.stl",
+      "bytes": 584,
+      "sha256": "3cb31183c82f5793c16b116e97633e67c194b4e8c8dde9fa299aad6b4f613fda"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_293.stl",
+      "bytes": 384,
+      "sha256": "c791c055a22fc0dabd6caf8581aba0754068441899813fe3aa10018a99ac12d7"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_294.stl",
+      "bytes": 484,
+      "sha256": "d50625afb658787bc0d41e7a9b98ae4b0a849eac1657e7d609e8ad4bb9c8611b"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_295.stl",
+      "bytes": 384,
+      "sha256": "9a33245cf8da062166b5b10cee16c72bacab9078c3f78c98092c8230d70edba4"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_296.stl",
+      "bytes": 384,
+      "sha256": "bc8126a718bdac82ec3bd55b756a58b2f06a91d622c0f3e2d09014b18989d709"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_297.stl",
+      "bytes": 284,
+      "sha256": "b4bca24e4fee037478e2ee16b80d9187b7162923f61349f1cbfe0cb9d5c04a9b"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_298.stl",
+      "bytes": 284,
+      "sha256": "78e7ab0af1a28be4c61caa3644c02d6de6ab14b1ca660344aaae81df9257dc40"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_299.stl",
+      "bytes": 284,
+      "sha256": "cf2aeeb7361332e47e40fe8552474cfbb59a2649ea51d08247241c8de6515d54"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_3.stl",
+      "bytes": 2384,
+      "sha256": "993c1b7fe0e5c9af18f9760fc631173580da442f76473e3e062b2c6fa721d378"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_30.stl",
+      "bytes": 684,
+      "sha256": "634ebffea2ff9324aa4164d185bc39a1bf6837ea4a5df6ca8a638672a88c4755"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_300.stl",
+      "bytes": 284,
+      "sha256": "7cd7929936cfacc1e68bf8cc8ffb032e572f66b02468d4eb6f5cdc82ed9cc39d"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_301.stl",
+      "bytes": 484,
+      "sha256": "c82b5499bc4ca79015ca4f4097d8a945f2e40c2cdef5337866347872793b78b9"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_302.stl",
+      "bytes": 284,
+      "sha256": "b9bc75648745ff647954d1a0decffe53922ed6907afe17dd08ffb91403c64591"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_303.stl",
+      "bytes": 484,
+      "sha256": "7bd55034df2df47a2f9364c9728a0c657c99e75907eca754509e0236e06855fe"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_304.stl",
+      "bytes": 384,
+      "sha256": "0ac1ef6bea28fbdefd3f7b9c781a7e1018108bfe0efe10f0c8df4ef3085ded1e"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_305.stl",
+      "bytes": 284,
+      "sha256": "40b2cf48a1d8a56921cc08a1042f5e4ca26cc1c814a3d0cec31cc42819bd55c1"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_306.stl",
+      "bytes": 484,
+      "sha256": "8c3ea3cff90264e84f4a1638af49f0684273cf0e6f31923509601d64d2616d66"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_307.stl",
+      "bytes": 284,
+      "sha256": "ddda60935b1459764a56a74a520407784e99f6c58fbbac2274364794684337c4"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_308.stl",
+      "bytes": 284,
+      "sha256": "19485a05d4841c4d671f09e03a7976b40d6f1bcc917c98afd66ccfbeb50c80ac"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_309.stl",
+      "bytes": 1284,
+      "sha256": "67f27482a38cba7502f2834775ec508a53a7d0a443082b65798c74a073755a3b"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_31.stl",
+      "bytes": 11684,
+      "sha256": "c966454029e1e489108ae9a7f6d95b0efaabd5be603cca1782c1a977c090d8e3"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_310.stl",
+      "bytes": 484,
+      "sha256": "86cca5f7b5ba7202714eef5d5f2f5d3660dd523d12bc0a8053bf0db5611495f0"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_311.stl",
+      "bytes": 284,
+      "sha256": "846e1607a247ced9b1d5b87d6edaa43a318eaac86974a85900f8d37b317de551"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_312.stl",
+      "bytes": 384,
+      "sha256": "8eb3231d7ac51414853b9658063e80bb084bbe971c0da7cf71d5f3f3da0ca1c4"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_313.stl",
+      "bytes": 484,
+      "sha256": "8afbb9ac76558b15dec4a46235cbf0af1d15e5135f59abe254b8e3deccbe5265"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_314.stl",
+      "bytes": 384,
+      "sha256": "74e8adc97beb7b63d44c0c44b5fa0b968daf7d5842fcda3274e47a2890cbc2ff"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_315.stl",
+      "bytes": 384,
+      "sha256": "76cb693e8f06dee89267d27101a0be77d32d136e4a40b36a1f4279055de30a90"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_316.stl",
+      "bytes": 384,
+      "sha256": "6755603b857c122f5daef5e862747ea48d04b57ac081106f312bfc8e04bf2221"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_317.stl",
+      "bytes": 384,
+      "sha256": "851183485432a42cde3fcfe4472a5ccdb41227461aa390b8cdb0055bbaf10e00"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_318.stl",
+      "bytes": 284,
+      "sha256": "8e21008f6b9d5d3b324db0f273c4abc889d4e89a9a462dea2f6bd6cdad684294"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_319.stl",
+      "bytes": 384,
+      "sha256": "ffb009625baa299550c0524571f6884615cab288f41d2a1054e77bcbb8af5fa6"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_32.stl",
+      "bytes": 684,
+      "sha256": "0cc824fa53b5377cc5f18a03f29d9991b5a2baad6ab5d0c85ec17d62b2e5603c"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_320.stl",
+      "bytes": 484,
+      "sha256": "8efb0f20103a422a3d45c3d6deb420d96e68c755eda38099a140a332c1f633f6"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_321.stl",
+      "bytes": 884,
+      "sha256": "11c65ef8dd1583d0a790d1217811d4ebed8e15e125766deb25def97ebe2a0d7e"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_322.stl",
+      "bytes": 284,
+      "sha256": "9d32935d5a8fb85271c4acb9f70994aa6eb2459646f2483689a536cac8ae63a1"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_323.stl",
+      "bytes": 684,
+      "sha256": "fcce7b232693e2938060078f059ac240f475f44fe8e37c60c185697cc339c14f"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_324.stl",
+      "bytes": 884,
+      "sha256": "75a954107e785f8ee139fd4ef589e5854bc6852f79e07990990a3f0850124972"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_325.stl",
+      "bytes": 1484,
+      "sha256": "e0d65fc90fe30a01296f59a201c94c8f5f88deac13f544ff1e93c271a6bc1c92"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_326.stl",
+      "bytes": 284,
+      "sha256": "b21d66e6db2e8faeeadc1e070154cdc7094636d7d907fb3b7cf7bf1d1be3106d"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_327.stl",
+      "bytes": 684,
+      "sha256": "3e85031cbe3757f26be4d5ed37d3e8f563ba3d63800143fe512c5d8f91b6c0fc"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_328.stl",
+      "bytes": 884,
+      "sha256": "48e4ef49c7ac31b1322c28c3bb866ff5c44074e413dcf93e7cfded93516b50d0"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_329.stl",
+      "bytes": 1384,
+      "sha256": "598dcbec51e09a54810b84ed4802b5008e6f571b6e931d44f477460a99ec1012"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_33.stl",
+      "bytes": 1584,
+      "sha256": "9e42ca32e01ff3b09367de81fa794b4528e4da4dd565d47c668685ab39ecfdf8"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_330.stl",
+      "bytes": 684,
+      "sha256": "0e4b728c58153111189546cef67173f060a4a58cf007d552a7b809439e307898"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_331.stl",
+      "bytes": 684,
+      "sha256": "33dfaef1642e352c8497fba3d770420e5f8fabdad27436d2884727ba94361fce"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_332.stl",
+      "bytes": 884,
+      "sha256": "ca52ec1ba5f689f9cb27ddb712137a381d9800c0eb77a49f8bc2981fc9a5a5ff"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_333.stl",
+      "bytes": 684,
+      "sha256": "2c5c8109912d039dc9530944e78f8e05566d6117dab5ab4305f3441822140300"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_334.stl",
+      "bytes": 884,
+      "sha256": "b284679e15329c0971a7a645b022fc430111564e9fa6d5d44699c6ed1da6110d"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_335.stl",
+      "bytes": 784,
+      "sha256": "4f3070d481a7be2fe42297bc3f01ce0ade454941f1c8f73b4cea8fcac40647f7"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_336.stl",
+      "bytes": 1784,
+      "sha256": "8c5f27ff5ab7775375434d1f516bd88020bc1fa4f99eb7289522c2354eab4b25"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_337.stl",
+      "bytes": 884,
+      "sha256": "953979159d23e28a2527af3648e5ac5562ac788d0376632f8684543206e8511b"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_338.stl",
+      "bytes": 684,
+      "sha256": "4dd99fd9645f532fd41418c0feb211256e9aa90069432421eb0e6a123c73439b"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_339.stl",
+      "bytes": 884,
+      "sha256": "ffabd7cae92aa3e20a272f11dbf4b8331eee3b9f29653eb73649f1d64de4d1c2"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_34.stl",
+      "bytes": 684,
+      "sha256": "ac0dc92a7a74355163bdc3e657b27a7ecc06aa996cca633f9e1f1b8f4b50f858"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_340.stl",
+      "bytes": 284,
+      "sha256": "d6f974a0d531c0e51863c359494b96aab7a193760ab09bd5304ced112774aa1f"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_341.stl",
+      "bytes": 784,
+      "sha256": "6f9752b522cece71ad377dd566ff653206b52c3e59bf3d962a8d4ebd9bcbf8f7"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_342.stl",
+      "bytes": 2284,
+      "sha256": "ab6b15ed273619d5041a0edf897f76459fb823d026d6ed060f175f63e2f56ee4"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_343.stl",
+      "bytes": 1284,
+      "sha256": "e33fc7f0bf396d3ce7fe4c5842d1749fd82a10449f297fc1ceebd7de2be39de0"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_344.stl",
+      "bytes": 884,
+      "sha256": "dab6fdf0974dd99aae6fa4c935e8c20c7804b0a56b6429f1a5fa811a2ab06ad9"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_345.stl",
+      "bytes": 884,
+      "sha256": "13c10297e7c6811410c9f4622d0bd756568795165fae5e92e31101ce6d76dff8"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_346.stl",
+      "bytes": 684,
+      "sha256": "0a31e4a6a84b8fd64b234efc28a7adfda07b34ba3c9781ef1c9ef36057fd8eb1"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_347.stl",
+      "bytes": 884,
+      "sha256": "346a5c538c196b33ab0d9eac617f6450733c672504a80040d3f5c908ed77e9b2"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_348.stl",
+      "bytes": 684,
+      "sha256": "a355a135a3701cc790b1ee184a9588bc1be9616f2d1abab3b16876549783e563"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_349.stl",
+      "bytes": 884,
+      "sha256": "65bcc73b9f57c6ba2437d889de99f39a8b94b5dc76c1466b6c9b8a635b517322"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_35.stl",
+      "bytes": 284,
+      "sha256": "0ed7956b2cefff8b617767d8164823a7ee3a0581082dddae1c40f41b9f898d39"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_350.stl",
+      "bytes": 684,
+      "sha256": "bc4bc8463652d2a3d5f6b7f831ab4b47d8d2fd35b42570c52d3b68998488f5ab"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_351.stl",
+      "bytes": 684,
+      "sha256": "b8f8991a8d3b0994692cdbd7bffc0e3385d04357d19ec86ce029180c346ffc75"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_352.stl",
+      "bytes": 1884,
+      "sha256": "9e028ff5cc6672ba7a766da1c3591e5006bb47d91c6cf758388a677bfdc62894"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_353.stl",
+      "bytes": 2684,
+      "sha256": "097d1a54db2694bf5ff30991b61c006aa726ae8702a67e5f98de824303b96b25"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_354.stl",
+      "bytes": 584,
+      "sha256": "fca1e9b8c910f9f98f3dbce24406d7ad73df41b59cfb08382620b4cf4d0764a0"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_355.stl",
+      "bytes": 384,
+      "sha256": "7c0dc37594ef6c3b739c6a69ea8108287ffe6cc5237a84ae07f6a1f2a68cbbdf"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_356.stl",
+      "bytes": 384,
+      "sha256": "e7f1138eb1d8e0b1e6cd96b061563838685e056698a646f8bc721293146d7288"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_357.stl",
+      "bytes": 884,
+      "sha256": "ad1447265aec78bf2d4ffa1d2b7bfba0a21fa3dabd87025225646cfe85d789a2"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_358.stl",
+      "bytes": 284,
+      "sha256": "b3e9dba128dfba478b1a143aba82b385492668098fb0a9324dcb1f605d8133a9"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_359.stl",
+      "bytes": 484,
+      "sha256": "d36e848f3fdbd76a2c6cf3db49e2ccbb75713aeed4b7b644d586bd6dc146e77c"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_36.stl",
+      "bytes": 284,
+      "sha256": "816c8a75ca9dc49ccb992b7a3d80eda4e1eacdd7d52258ca6dc364abe240876a"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_360.stl",
+      "bytes": 3484,
+      "sha256": "6e97054a9037a650d05f527f73843e71d948cafdbb929e36efde771ac6e52df1"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_361.stl",
+      "bytes": 384,
+      "sha256": "3a8d886579c667fc35c20bf58564e55db31b546faa06e8aeef74d94ae960f978"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_362.stl",
+      "bytes": 384,
+      "sha256": "b0dd99e3c3391427cec2bed2bc5813e9aab3cd8e1d6dafea435b46128bfbd284"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_363.stl",
+      "bytes": 884,
+      "sha256": "0e37604994c0effd379784264ba5827860cdbf57705dfd80b0e5c7037cd1b7eb"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_364.stl",
+      "bytes": 684,
+      "sha256": "8b366bbc88d25581af1831808a6c2545129ed19525af89bc86de15b612686fc2"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_365.stl",
+      "bytes": 884,
+      "sha256": "b0de4666a717ba11e042830e6325f76f81038f8bf00465ae0de031609561f500"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_366.stl",
+      "bytes": 684,
+      "sha256": "d92657b2c6b9b0a5fab89a566b1f8ab65d93b5ea09e4c9c4d7ea3c80b31335f9"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_367.stl",
+      "bytes": 484,
+      "sha256": "44fe46794c9ef744ff5ab3a167208c92a52cdca3967f2cee5bfdd38adb05a927"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_368.stl",
+      "bytes": 684,
+      "sha256": "144e51ac7c6cbdc1df29613492ea6110ff63fc20ac145d67e63fdf8380a6ac14"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_369.stl",
+      "bytes": 884,
+      "sha256": "a232e9dce4ede0a495a52f1137d37bdebb2c546a5c0d2bf91b41971b4cf12580"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_37.stl",
+      "bytes": 284,
+      "sha256": "407eace8fcf0d79288c103152d38e3979c78495fc02d1e68db3c56bb89b2a1d0"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_370.stl",
+      "bytes": 884,
+      "sha256": "a54e0e3faf41995789aaec455bd7f68003cc6376f4771a26a1d74c460f2e4f50"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_371.stl",
+      "bytes": 884,
+      "sha256": "a24c1ca80d053d2825a2ba9bb569656bff558138c6ab98ee321724ad57e42e41"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_372.stl",
+      "bytes": 884,
+      "sha256": "5623a1587fdddf86c4745798a2bf888d3a67d0fad26614bed757f3146f41d6b4"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_373.stl",
+      "bytes": 884,
+      "sha256": "829096e6617c9421e5fd6f2e04dfafa95e23768a5ed6333d15192f7106422d08"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_374.stl",
+      "bytes": 484,
+      "sha256": "175a6a86b1f0460f54343a2710bb021313c64f29e36fc8fc86797d02570334ed"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_375.stl",
+      "bytes": 884,
+      "sha256": "cc2cd081c805caa6bcdd5b450edc492ca1124d19e3f0d3368a167d9d6455c0bc"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_376.stl",
+      "bytes": 1184,
+      "sha256": "04c9e6817b63e3a1503354f94fdb35f044e53003d828420262e009fcb0c0e159"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_377.stl",
+      "bytes": 884,
+      "sha256": "4c805f9cbc749653766915bf58eb00cb885053877a7c800efd90b097d878c899"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_378.stl",
+      "bytes": 884,
+      "sha256": "b510a9339564ed44f64d3f5f24a65519f4f96200a178e03a09bfcea1015ed454"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_379.stl",
+      "bytes": 1084,
+      "sha256": "7402397e05c2bd0d7927aaa0db6b0ed7757728c3a62247bd13911fb3a32cf93f"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_38.stl",
+      "bytes": 684,
+      "sha256": "8eaae741c6e18fc643ecab1c462ef1ea89a39363faff5c559182cfb2ce54ee4f"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_380.stl",
+      "bytes": 1084,
+      "sha256": "56e8ff4459185bd6758c540fd42024db655bcff0f73f05625803a6845a622ade"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_381.stl",
+      "bytes": 684,
+      "sha256": "838dca33ab20065b86b064a4ef1690c3450d2b5255bb264d25b4624d2fc73d49"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_382.stl",
+      "bytes": 684,
+      "sha256": "1c17e7568891c4fb96019b40f365e0451531a78367e91e0f9ad0c6d1b832d13c"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_383.stl",
+      "bytes": 584,
+      "sha256": "76bf10496f5c073ae8612e179a04766c639e938ce6c410db7ce03f6f3e0badf9"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_384.stl",
+      "bytes": 484,
+      "sha256": "c0d685529683f7e5d181bd8107c1bf61129cf870c71045c264e3636a588a44c8"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_385.stl",
+      "bytes": 484,
+      "sha256": "24b95c7c46453f864e1161e9f226b56bb232460d0b1eee81f64575a2a2c1f149"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_386.stl",
+      "bytes": 484,
+      "sha256": "c22c22683ed2cdb922b3fc27d7ba55d94034598739fed88eba1cf162ed080780"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_387.stl",
+      "bytes": 484,
+      "sha256": "35d5e49e2792811491b8edaf09224782d383c7a7a7483bbf0e5d21091d28a2f8"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_388.stl",
+      "bytes": 284,
+      "sha256": "233906763b62c0bdeefd21758d1c1905cc5897c1ec7f6377e3eb4c06386f2624"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_389.stl",
+      "bytes": 684,
+      "sha256": "08eb0276948179a1d7fad19b2bfc8bf5604554d808d037ce04cc38ba896a0a52"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_39.stl",
+      "bytes": 7084,
+      "sha256": "761fa7b3463d84cbb70e8cfbae4e3fed661e44731c05ac77f41daeca7e73d9a8"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_390.stl",
+      "bytes": 984,
+      "sha256": "be592a112ff5b8133832a69b7e1fdb58edc9e4b7983fbca8890a62aca8f1bb92"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_391.stl",
+      "bytes": 684,
+      "sha256": "7f80e080c79bf4f5e2203e89ec436ec4e7fdc7198a45999c799fec6caad44cbd"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_392.stl",
+      "bytes": 1084,
+      "sha256": "015230da3198bfe64616af0ebd1c33bc75670041434a4d60078d33e4a8a35c24"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_393.stl",
+      "bytes": 584,
+      "sha256": "18d8905c9213edc9de5e728ae00ebbdf0b888f465786eda6cc240142553d0bdb"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_394.stl",
+      "bytes": 584,
+      "sha256": "356ef34fe69815e1fcd02bb657d3c471d7b15fc74010b744461085f8d0c6b2e4"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_395.stl",
+      "bytes": 584,
+      "sha256": "dcc7cce664eebc72f901378cacb5724dc2b1a8cf64a36c91481c259c5676aa19"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_396.stl",
+      "bytes": 584,
+      "sha256": "a9e0752c6dc97dd65d7641f20edfefb949b8066bcb6d278c48a87468e674543b"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_397.stl",
+      "bytes": 584,
+      "sha256": "4659bae8cc063f6677e3bedbf89cf86465832efcb29f3d473f109caa8b369683"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_398.stl",
+      "bytes": 584,
+      "sha256": "42d71a20806bf18cca5d6644ada40616cb48f42029d96b98dc971fe9f68f575e"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_399.stl",
+      "bytes": 584,
+      "sha256": "b6ffb25ed0aa535f59c461f58c51595b7372715ab9b6ac0aac10c0612b017ddf"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_4.stl",
+      "bytes": 884,
+      "sha256": "3adb46a2defef824479aac8927e900003c6b27fb34970ba8e37be73a38ce99b5"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_40.stl",
+      "bytes": 1284,
+      "sha256": "3df6abcbeaa99a2ead15f1d1d36d1a365c2b449ab24c510d02aec5314df078ca"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_400.stl",
+      "bytes": 484,
+      "sha256": "0b97d3ccd96489a01bc8fd75a7ca6a20532e1da02d23aa13577ab74e6e4e9d49"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_401.stl",
+      "bytes": 684,
+      "sha256": "f48a1b33e9444f074f1cd658518118bedcaff6eaa81267e12a052269cab19e57"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_402.stl",
+      "bytes": 684,
+      "sha256": "5516953c7d95e120fae3f0f02247bad72311196ab314896666ddd301f96978ca"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_403.stl",
+      "bytes": 884,
+      "sha256": "e0d40bd99fbbc00c1323a0b431970601ceebdca68dbef6a087dbfdd53d4c2240"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_404.stl",
+      "bytes": 884,
+      "sha256": "a31618114cea34a4c73a429e7a320c562fd26cc4a4b56886e336db49d0556b65"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_405.stl",
+      "bytes": 584,
+      "sha256": "09002eea88a2f257ddc0208bcfe05fbe5095c08b681d14c1d902d7118aae3a0d"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_406.stl",
+      "bytes": 884,
+      "sha256": "bb2ed39165e85ed840b20df0b7a4180f519457c2bdf9c2b3398744953223ddc8"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_407.stl",
+      "bytes": 884,
+      "sha256": "31f10a7462bc5f2b3bbd5e2140e9dc8660825bd8d39a8e31856c17af912581e3"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_408.stl",
+      "bytes": 884,
+      "sha256": "501f37d5b2c11215daca454aa6b2766ef470e4a4d34c9c4a6cffc1a5c1661b00"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_409.stl",
+      "bytes": 884,
+      "sha256": "9963c1073f5b2fc56ee7e04686acfb3369a35a7b8e2eaf81f6f5a7ecc3cb801c"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_41.stl",
+      "bytes": 684,
+      "sha256": "62918f2cd162fc0967575212fbf0bd4f9193105dc9bf36328467c909826d70fa"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_410.stl",
+      "bytes": 884,
+      "sha256": "1d3fb5199234da77b4b75ae4697c5b0d8668ac11e6e378a0204526ea5d931230"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_411.stl",
+      "bytes": 884,
+      "sha256": "a02caf8c1e6cb4d4a73e8ef23f4e3090bbf3b1ff484084738f45e9f7f78cbcaf"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_412.stl",
+      "bytes": 684,
+      "sha256": "8b7f46e5048b38049248bd82612deb24cd2d8b86a693cf5096afe04876387b1d"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_413.stl",
+      "bytes": 684,
+      "sha256": "5ab8fb7a562877c9c1b81c72fc3e4ab001c8eb4f1abdabf4f77307a4372e7440"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_414.stl",
+      "bytes": 984,
+      "sha256": "46f3c62e136dfc48dad0d5cdca21f43aa7c0e0d154c5142a2a375da664fbbced"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_415.stl",
+      "bytes": 884,
+      "sha256": "e4e102a671221649e2350a1cadc08fa1dd5e2a74f866e735113b3321810702fa"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_416.stl",
+      "bytes": 484,
+      "sha256": "a54c66d75828026f19d2f45d6d5bc7028bfe4e9af6535065fa31bfa6f69bf975"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_417.stl",
+      "bytes": 484,
+      "sha256": "6288aa28ef1ddf51dbb938756471f7496f45ede54eca1fd255eab8debafcb227"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_418.stl",
+      "bytes": 484,
+      "sha256": "942fd5700bf3cb8acf43c84a286db0b6e127e3ba1793d25e8ed435553bac0bb5"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_419.stl",
+      "bytes": 584,
+      "sha256": "7eec657bd1843066228847be034a7b44d622b57f7f8f00ce3b486c4f9cae4d33"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_42.stl",
+      "bytes": 2284,
+      "sha256": "ede91a3ab528a22194f74c289acdce9d13ef3c03c0366e4c5870e78afdb080b8"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_420.stl",
+      "bytes": 484,
+      "sha256": "16c960903a6c720c973ba9a28647dbfe0df8872cef78c12dcb8778681d6f79f4"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_421.stl",
+      "bytes": 484,
+      "sha256": "07483f4827b54a2e9488207bb28427f165c059fa20a84f01fcaca49ad762bf9b"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_422.stl",
+      "bytes": 684,
+      "sha256": "87635b7c9e4415586ae2cfa3e117eea8e2cc233b635182874b9c46fc6175f42e"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_423.stl",
+      "bytes": 884,
+      "sha256": "0f6ec507ae9cfd8353fc029990b441343d2690cc9cb6242b621cb5c767e59c88"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_424.stl",
+      "bytes": 484,
+      "sha256": "61dd1fc43e99bfba9c777a8c1b494ec47d39bf7e4d9b44e66af8e84d0ef45bc3"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_425.stl",
+      "bytes": 484,
+      "sha256": "002ebcbffc3ad8295cba105087aa60e0ffa8eeb8284a70cf014cd0e55e4b2eb3"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_426.stl",
+      "bytes": 1284,
+      "sha256": "238160a81566a6c5c9301b2bdb3a16c96bcf7dbd25a70220372d3b659b9938ae"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_427.stl",
+      "bytes": 1084,
+      "sha256": "71ff6a891e4a6d49575d28bd4086a337549c16465832ae896e16436b1a73b401"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_428.stl",
+      "bytes": 984,
+      "sha256": "996726323bbb4f5c0d6cc109d7be3325ca8e18d6d253b80ae6bf587f0090021a"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_429.stl",
+      "bytes": 584,
+      "sha256": "154f2da48af2804e4629dc44a8520706c6895dc16f5df6561f60614f4e39d176"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_43.stl",
+      "bytes": 2584,
+      "sha256": "a3cc01326486038fb0e7cf803e587cb2be06a5c3ff00fe60737ba21b556b0356"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_430.stl",
+      "bytes": 1184,
+      "sha256": "3293379789b0e3aebf0c7731e24245f3f68b7cd4551fd9bd47fb2c9ae1171839"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_431.stl",
+      "bytes": 984,
+      "sha256": "71fb17be942e17d605c4c2037d45d7bbd782e4817ef186f1990852e6e50c26c4"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_432.stl",
+      "bytes": 384,
+      "sha256": "adfa5dbf86e9c29e5aff8820fad368b727c141576a78620f13d7c14bb958ce70"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_433.stl",
+      "bytes": 1184,
+      "sha256": "fe1689c78d7a0017a2cd8c2ce001ff6cef509e5866fdd88c631ad8cb38436986"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_434.stl",
+      "bytes": 584,
+      "sha256": "884f78cca36cca5a340f02af030d962bed6520c0cb6f9fa4822200208fe20431"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_435.stl",
+      "bytes": 484,
+      "sha256": "ba287dccb6788330428af3380bfcb8194a6b929e966e58648e357c2e3669e8fb"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_436.stl",
+      "bytes": 1984,
+      "sha256": "eecf290a344d89f46c2099d1f8ce70720dc46e249ef38f2c9970f8d8ff55f86c"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_437.stl",
+      "bytes": 1784,
+      "sha256": "af8612238b08a05a8e6ca745a8f36a635666afc3b083517d9ded27028ec124de"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_438.stl",
+      "bytes": 584,
+      "sha256": "3185c57b3ab36c6de983538c5332650c476211f35b8dcc0bfe3524f503aab670"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_439.stl",
+      "bytes": 584,
+      "sha256": "58f32446f578985b5ba5deb8644f7627eb0bf317f830a7d2044bada87c0fd2f2"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_44.stl",
+      "bytes": 684,
+      "sha256": "ad8a94e783d88c4cc952f8f316af5ff69dd92713a855e89b97914971e581ede2"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_440.stl",
+      "bytes": 584,
+      "sha256": "207e442975718c4d655e96d4f314fa4faa1e067dc19020b878b6d5c2e3bb23c0"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_441.stl",
+      "bytes": 484,
+      "sha256": "34898ba70df5fd40de1cd5a8531dec828b1fe5b5b23fda63864312d93f56a39e"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_442.stl",
+      "bytes": 484,
+      "sha256": "4cf9afb73c368813317044582f2b19adc34ade9a43da4135fee0e1f5cc61a250"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_443.stl",
+      "bytes": 484,
+      "sha256": "670590b68c4871b3f44eeda2aef41c76868f99f7989920006e94e88dc9686478"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_444.stl",
+      "bytes": 484,
+      "sha256": "dfb593f9b621245c835535bdabd6a5a832ff219c63fb7e665e136335ea3f6709"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_445.stl",
+      "bytes": 1084,
+      "sha256": "95128918613b90209d587df617b28b0c9663385eb14e13fd736d08e54f476880"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_446.stl",
+      "bytes": 584,
+      "sha256": "328a2392cc86cc933773c37c5079a2aeb2ac32ca74ca433d5c2289b28e649d1d"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_447.stl",
+      "bytes": 484,
+      "sha256": "c60c736ec33b24d5585fbcb3142ef5845a63567fe23b0dcd4441b967599b807d"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_448.stl",
+      "bytes": 584,
+      "sha256": "69e5e2bd8c2d6d670b3dfaa8ba39f94b2cd7a9cb1c1dc0649b1ff904c19e5495"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_449.stl",
+      "bytes": 584,
+      "sha256": "acb8cdd1416c61bb0e4ae30093a44540da6353681cdae2f8003c9128c012ac3a"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_45.stl",
+      "bytes": 484,
+      "sha256": "7211d72f2431fa290249895de98b4a5b0a0c3af8cbfd0e2fddc724d1bc676899"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_450.stl",
+      "bytes": 484,
+      "sha256": "156cbad689f2c0c35c4b4997f3154181a6878c01c4acc0e819e1aa750f23b35b"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_451.stl",
+      "bytes": 684,
+      "sha256": "1c7e8cbfd80f207a0711d7a2b8cb61f70fe79dbe657821faa198091c38517896"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_452.stl",
+      "bytes": 584,
+      "sha256": "8c238c543fd36f750a8e845ccb47c34051963836f735cb2c7505d4d7ea817741"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_453.stl",
+      "bytes": 684,
+      "sha256": "085a4e6e02b05b6cd63e7089b3778bf75017b67511fe9fc09243236a349afc8c"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_454.stl",
+      "bytes": 684,
+      "sha256": "2ca1733b2ab96da853b6cc67bd5f225577c998d48411cab46c8ca72b76ab7acd"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_455.stl",
+      "bytes": 584,
+      "sha256": "a11f761701cb68476f264ed89adc7ed8b0fdc1f6c0362d5e7680bf766dda4362"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_456.stl",
+      "bytes": 584,
+      "sha256": "c69cd00ae969f2a49fa57e5f1ebb72150819c4e08906448f11bffb4e03a2a3bc"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_457.stl",
+      "bytes": 684,
+      "sha256": "dab75a250c413b34938875f470a77f0e0af9ee2b52dfa37dab4d1f97ebdbbdf7"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_458.stl",
+      "bytes": 584,
+      "sha256": "29a6365d9b160b7151bc3f5f3027100769b4658d594cffab9289f2fb2529ab09"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_459.stl",
+      "bytes": 684,
+      "sha256": "af959d8a935d10e96dd7eb6e0311fd7bb8c4025a05119417a6118becd11f3ff7"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_46.stl",
+      "bytes": 284,
+      "sha256": "e411c0b0fcd2f398deab2673f2734df63b2948151b045f3c88a6479ee72164b4"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_460.stl",
+      "bytes": 584,
+      "sha256": "467a9c5d68fdb71eb88b18103502cf000ecbb77253b9e84f2424230e272f2dfc"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_461.stl",
+      "bytes": 684,
+      "sha256": "5d1c79e6d9156e57c99a03c5966bc7b1c99531fa51d167bd3baa7945aa4bb67e"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_462.stl",
+      "bytes": 584,
+      "sha256": "476aa3895981423a0db6c7bd997ffcac44ba41ab13700f71615427e120ec8e91"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_463.stl",
+      "bytes": 584,
+      "sha256": "04c361b6470524be93850f3e530321818070d8fdee78b30015cfab9c5b9b2d2d"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_464.stl",
+      "bytes": 584,
+      "sha256": "2c15a208109b282b50b2abe83947dc86546da4faf6cfd61d9dce1d6f8f320355"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_465.stl",
+      "bytes": 584,
+      "sha256": "fbeb0ecc97e0caebe5c8ea0fb726e4361b18b16745a3fc3f824f653bb56b03d3"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_466.stl",
+      "bytes": 584,
+      "sha256": "2e51e70f30ee77f18ce4af7b63158fba1194f041caedb16020f6f5aa6ca7ff17"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_467.stl",
+      "bytes": 584,
+      "sha256": "063e0e1735ef5031c187f880cdc87e6f6d716c15497bbeae67c3b1eb697078f3"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_468.stl",
+      "bytes": 484,
+      "sha256": "6ca4f2338401d4f116968427fb4fb491fc9b87418384613a8899e5f8b8611ce3"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_469.stl",
+      "bytes": 284,
+      "sha256": "607e6ab07910409f699de39baf9ef01204ee83f97e4b3275bfe1e1d07914d07f"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_47.stl",
+      "bytes": 584,
+      "sha256": "5c959332d7d0bf2d7fc0df029dc9396153f6d5bf1c600c798958158ee02ce65c"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_470.stl",
+      "bytes": 1184,
+      "sha256": "d80eb4aa5881e2a5753c32db945a73b64e942bd9ce0ca646cc8dd53b5c73e53c"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_471.stl",
+      "bytes": 284,
+      "sha256": "99dd1286c50ac69c8a4c388169f5046a786000cce481584c23820ec9bca26916"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_472.stl",
+      "bytes": 284,
+      "sha256": "2da80f111ff859f5e62bcf7403de65b30ba9392e633ede57023cabe27dafaf8c"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_473.stl",
+      "bytes": 584,
+      "sha256": "4dce068a941ef153aac54c5d7cc4fcd6113b5b8fb00de141ef0cdfd470b179ba"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_474.stl",
+      "bytes": 984,
+      "sha256": "5c7c13f6f37d87d75c8c7b3f41aa07b143c11ccce0ec3b60109f668b11680113"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_475.stl",
+      "bytes": 1984,
+      "sha256": "4089d4c291c4bd04542d7dab5c4d599841b6a00503335cbe36266f87f9367e1f"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_476.stl",
+      "bytes": 1884,
+      "sha256": "d875c4a147295e2f2993102619dbdd22a45cf3dccd91ad5c471c19359549e8b8"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_477.stl",
+      "bytes": 584,
+      "sha256": "26f710b3170f6a72fa727873e8b449d669c9194d5ad4d81915baa32b62cab0be"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_478.stl",
+      "bytes": 384,
+      "sha256": "02469c9a1f67734d1ce24216f1eb68a5c667674a66d660d2b195680056a6fa5d"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_479.stl",
+      "bytes": 984,
+      "sha256": "0d85149e28e5bf7938c115adda2e928e884b601421d5b43002139f5caa63fdbb"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_48.stl",
+      "bytes": 1384,
+      "sha256": "3ad7af4099b0e54c8b142121c60f71e1c6ce65c350b702415fa1a62340d13846"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_480.stl",
+      "bytes": 1084,
+      "sha256": "0cf8fb728ea8c215e0500b797ab7a8eb24c56255be7727a6b593aa78e9276b41"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_481.stl",
+      "bytes": 1084,
+      "sha256": "8b341126d7f290d54646e6d60d2e43cf9d66e6825b92bd210564b651de9ecc04"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_482.stl",
+      "bytes": 1184,
+      "sha256": "60c9d03bdd0985e5c0dc95c8bba3aec432945d5051195be3ed802e1eb1b6718a"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_483.stl",
+      "bytes": 584,
+      "sha256": "1547b2056457cf36208cd663a7953dabaf21e4fec7b903d45a96eb4af42da88d"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_484.stl",
+      "bytes": 484,
+      "sha256": "30f20b1e773abf1bdb2a3874e93ff105ec2c0fce711282f49f147728371feaa5"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_485.stl",
+      "bytes": 984,
+      "sha256": "792c09a3deb917da95245e85c6bc81b0a38e6916b054ce31535ed001af1decc1"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_486.stl",
+      "bytes": 584,
+      "sha256": "fb56226226983f8b697d82f52d1798e57b6865b4b54de15af8bf2e8d3aeb3e86"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_487.stl",
+      "bytes": 584,
+      "sha256": "f799fbd9c90b2c3a233cfaae584cdff67d1c93ccc8975d141c886412a09db2e6"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_488.stl",
+      "bytes": 584,
+      "sha256": "4ed13bec1ee718e211f6e74cb9ba85e304686451f1d6b339bfc7f02d555426a8"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_489.stl",
+      "bytes": 484,
+      "sha256": "9679c254aa7deeb277568e49f1c61d3c86da4a12e5a5b895fe1a3770ddaad901"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_49.stl",
+      "bytes": 9384,
+      "sha256": "dd3fae1586140ec143ec2323f4416dce8679b3f4471ed6f10131e85af969743b"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_490.stl",
+      "bytes": 584,
+      "sha256": "9825fa6d8b0942720110c68a7ec71d199465ecd87dd0fa4a1e5128dd3117ef06"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_491.stl",
+      "bytes": 384,
+      "sha256": "e35251a805c18c254fa7c607e6b00e8f1166437f6d9a91dd1a03f9a8be1f8d18"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_492.stl",
+      "bytes": 484,
+      "sha256": "ac81b481ad21dca86bc9e308cfb41547cab355485b54179f5297c9d11bddb45b"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_493.stl",
+      "bytes": 584,
+      "sha256": "907aba7cc6c5dd22d90e768d67871a1253c83c1dc3a72bc458813d1bcc8c7db0"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_494.stl",
+      "bytes": 484,
+      "sha256": "be1fdc1bc5519bf822fccca121428ebbda7d6b63969c5fbcfab2e05604f9fd2b"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_495.stl",
+      "bytes": 584,
+      "sha256": "34394fc16793577eb0f42cad74d346b8ab4a2f862e32881b2440ca7ecc586869"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_496.stl",
+      "bytes": 484,
+      "sha256": "64af24c2e52df9ede32db5cee4c8c2e38b46d4e7972cbb880c375d930717a6da"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_497.stl",
+      "bytes": 484,
+      "sha256": "11945827436ea857aa6468840b13de4c5cee0ed9807057aab0dada01e0f5ffd2"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_498.stl",
+      "bytes": 484,
+      "sha256": "3c13f9829631a54cc4a092b758af028e699702c0cf8f3e5acd1a539a43698099"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_499.stl",
+      "bytes": 484,
+      "sha256": "8f57bad748cef5decd5df26eb3b27f2051bcbb09fafb673a4c9460bc6ff2cec3"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_5.stl",
+      "bytes": 284,
+      "sha256": "1672eba3bc0dfc684c90a847a953ac8d3388e6505023a8f25a0c16168d5c9c00"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_50.stl",
+      "bytes": 384,
+      "sha256": "246d537377111765b3817e1e969a450033ef59d35f04968569a314aa2b07de1d"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_500.stl",
+      "bytes": 484,
+      "sha256": "d7f123c4ce7a1b2f37909ec03039038fa957795bc7cd25d2606e2373c739e019"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_501.stl",
+      "bytes": 484,
+      "sha256": "7d5aeb836a805b5235146fa273ab09295e0432ca4f56a86ba1b28721ab853a91"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_502.stl",
+      "bytes": 484,
+      "sha256": "f4ad795d7454aa87a54cd60acfea21371540e787d42cda45f9f03645c3f8b8c2"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_503.stl",
+      "bytes": 584,
+      "sha256": "cea3cb6ace04304605a032031f4faa1b9cd07a24e484b98bd637fff7e6e911ba"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_504.stl",
+      "bytes": 784,
+      "sha256": "ffc7f7863fc0f38e4ff63e9ba1022a4b713750790437919be3c97a180cb6bb23"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_505.stl",
+      "bytes": 484,
+      "sha256": "d0a12f96266228422cecf583138599412418bf6eb27360712fb165e863a04bed"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_506.stl",
+      "bytes": 484,
+      "sha256": "cfe11a6d474ecd557d6a7fb1dc643e9b33bbd96c519c3db8a05728fa1cd3c69b"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_507.stl",
+      "bytes": 484,
+      "sha256": "26a431fde701170f6f7ed96553cbf5f9ef2711d669ea6446750beb2162a168dd"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_508.stl",
+      "bytes": 284,
+      "sha256": "61bbd63762dc88bae707167298c3b7e0793f3f6aa67f26c3d35df5a4ed98ce72"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_509.stl",
+      "bytes": 384,
+      "sha256": "17e6704c04c8724bcce240579d863999f37090476b37f8e5635f71e8cfb11497"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_51.stl",
+      "bytes": 684,
+      "sha256": "851342b8008e8c9cf8dc0cb773cd34bbd1ba5d98e99749692923d16f998a4624"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_510.stl",
+      "bytes": 484,
+      "sha256": "1dd34a9ba5b00120066a8452ccd8a6f6d72a0379a99ca75d7506eedb0bf8ea53"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_511.stl",
+      "bytes": 284,
+      "sha256": "7c9a8082279a50a843d584f1c5a5ff88c6f1cc45ba0441685750509bbb8d48f4"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_512.stl",
+      "bytes": 284,
+      "sha256": "389d6dda6d04e48ea4cc6c794db0f21952f390d3f842118fa7d5f7bd4849821d"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_513.stl",
+      "bytes": 284,
+      "sha256": "f2e773d5ca6ad8ce4d2475ea20c43abf2ac77d93d0b3455cabd1042dd1e82945"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_514.stl",
+      "bytes": 284,
+      "sha256": "7a9a6dcd8a467e40d5a7aa211ce847ac336e22b8e938ebb7fce54bd6b0de903f"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_515.stl",
+      "bytes": 284,
+      "sha256": "30d539e6e24fbd2cd4920254cb31478daecbac56a98c99f0bac77ea4a6d23a43"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_516.stl",
+      "bytes": 384,
+      "sha256": "12b084f1f55d1cd818a0e873950602c41853dce6d876cb846271bcd4f10fd7f9"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_517.stl",
+      "bytes": 284,
+      "sha256": "f6163b92e7d8da170fd3b16440d4afd56264a25b3503cec4ab984426a573d460"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_518.stl",
+      "bytes": 284,
+      "sha256": "1316b6e35a65537fd4d076594699678d7de712142c4b88d3404711486bd1a4ba"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_519.stl",
+      "bytes": 284,
+      "sha256": "dd41756797cae057cd20b7902e8fff698eadae2eb9b2ad503e6795560e55b553"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_52.stl",
+      "bytes": 284,
+      "sha256": "42a2736b495cd52fff4fed6b425d8697c8bd8a4c6daf33a90396fa8d46e07a4c"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_520.stl",
+      "bytes": 384,
+      "sha256": "a8e61a58bb3b2b12f9271702e1621d1b5af0c522ac6fd213680b6d7a77b3043e"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_521.stl",
+      "bytes": 384,
+      "sha256": "d5b1a31bbf70055946332919a6bbc39df08e9feeb09a1a4c5343c9df188ba965"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_522.stl",
+      "bytes": 284,
+      "sha256": "9ddbb91fb567c4b8bc43bf29d8c12470e744e72ed00617726d7890018fc99a85"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_523.stl",
+      "bytes": 284,
+      "sha256": "f65d748ee8c7c7986bf6a98054d5801d65f580be00b52c4341c8fe099ed6d5a4"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_524.stl",
+      "bytes": 284,
+      "sha256": "fe131176de4695c9cbbf992f849e159487eee375123122076d3c9fd7520b7589"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_525.stl",
+      "bytes": 284,
+      "sha256": "63891b9cb57d3eed5153ac2536968dad382bda141517c79e97612f2eb9e05fbe"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_526.stl",
+      "bytes": 1084,
+      "sha256": "84a4260c00a968e15f1dcf05cb6d0114b38a2bef65ef400a243098e0a55c0ede"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_527.stl",
+      "bytes": 584,
+      "sha256": "eb39c8b9382febd6598828c767482302841896dd4e7fc1523f453a7e0295b769"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_528.stl",
+      "bytes": 284,
+      "sha256": "3922838d09fd4744d64517b751d19b7d5da7ff4167f3e8f3b7bd736e1b1458ce"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_529.stl",
+      "bytes": 284,
+      "sha256": "6ef463d839f123af31b8b89085fc0c3dece72641a70bb273d112a71cd560425b"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_53.stl",
+      "bytes": 684,
+      "sha256": "125f757f5be36c69723241e4961740c027b651f9962388d2fd8b3f835e144333"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_530.stl",
+      "bytes": 284,
+      "sha256": "e353ac5d5c7fba2feb430dee1f54605f26f0d911977c0d43702e55e541e7ccfe"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_531.stl",
+      "bytes": 384,
+      "sha256": "9a88aba765c48e8453e304b7252d4fa0f039df02fb7da2c4b98d86248099e4f0"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_532.stl",
+      "bytes": 284,
+      "sha256": "280b5969a3f6e06924108c210eb64463e1a5d13d1cb191a19ee17a7f165b6b1f"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_533.stl",
+      "bytes": 384,
+      "sha256": "42479b31ac7cd58e31fd732a168f5f1fa8ee96a503ca4c2772cd29b7689ff616"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_534.stl",
+      "bytes": 684,
+      "sha256": "e79fe6ecb198aa4ee1853a0b1d7d6ceb09788630877d11ca48648b18ce954a60"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_535.stl",
+      "bytes": 984,
+      "sha256": "31652da04514e512489f975e8e852653d619b21ad2e8d584e2658552651fabb3"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_536.stl",
+      "bytes": 984,
+      "sha256": "f01cf25f14652afc27bd80b1ad08c7f03755aa7c9d482482a4bffe40de9db841"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_537.stl",
+      "bytes": 384,
+      "sha256": "ec9879c3a82f723ae78de97d486b72ba2c3d873494e57ea138cbad38742747af"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_538.stl",
+      "bytes": 584,
+      "sha256": "d817d9b8cf167fc7ffae03d9e5e5225a2b19403be48f1552d9e2727f0fc28c9e"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_539.stl",
+      "bytes": 884,
+      "sha256": "b6ef31a32a53e5d336019609eb23f032f68b019f998f717c84e7fe1ba5dd267a"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_54.stl",
+      "bytes": 984,
+      "sha256": "ddedb2fcb9b9f2953c1a27d7c30c0cc6bc81dbb689cb052c15b0fcad806b42f1"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_540.stl",
+      "bytes": 884,
+      "sha256": "2fb437ba2719998de514e463f286c61e9bca9edff41af4fc39381ec2212eddd5"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_541.stl",
+      "bytes": 484,
+      "sha256": "f9dab355eaf94ef98693110acaa074aef7b9d3177f29a59cd493c6194f634acb"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_542.stl",
+      "bytes": 384,
+      "sha256": "1a5b17bd95b847d902bd6596d1b81b7917d55cfaafad3c8babf8ab186353952e"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_543.stl",
+      "bytes": 284,
+      "sha256": "fba3e59d07e7632cd1cd2671478d06ebd3326308b0dc451a74e2164083c1b898"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_544.stl",
+      "bytes": 384,
+      "sha256": "c312ae4b2e4f168512d62f54bc15fdf90468ef4c9bfabd59a2443bddf8f72b34"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_545.stl",
+      "bytes": 984,
+      "sha256": "350aa7e3a0d9a53b772ab2c880dbe1f9a241fbd0b351479bf676c0c1720011f3"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_546.stl",
+      "bytes": 384,
+      "sha256": "1b9943899558fc12a22e262dac5f08581fa36a7b77312d46b1085a0f1e8af57c"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_547.stl",
+      "bytes": 384,
+      "sha256": "301d80446af5f3e191d612661066b6962a7fd93a97f73998d81794cc1220c9d2"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_548.stl",
+      "bytes": 584,
+      "sha256": "ab8d3581cb5c9701370f44c3770d7ebae91ff76f4ecdf1ebb508c9381102e829"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_549.stl",
+      "bytes": 984,
+      "sha256": "d808702ee7c2c511780af9e7547e6c9cc1217ad7799c539f54dbe14903ab15a1"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_55.stl",
+      "bytes": 284,
+      "sha256": "f991fecec02aedad3b1083718846fe6763f211fcdec5cc0379d3d4e7b6ec1f98"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_550.stl",
+      "bytes": 584,
+      "sha256": "149e18bd34629b495b6608d0456a4777a1ceedc809556899da4640bf021b69ee"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_551.stl",
+      "bytes": 584,
+      "sha256": "76f2fa0534d090269a1f10041e5856923afffbcfdcc8a33dca0577f81fd3ccb8"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_552.stl",
+      "bytes": 984,
+      "sha256": "018e2a3c1dc8b8ab62e1a853ca2552c0916524b5f9749f3379292d39b328c931"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_553.stl",
+      "bytes": 984,
+      "sha256": "2162e36314fc320a2297b003543a233e8d457db27b84369acfd239999a98e27f"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_554.stl",
+      "bytes": 584,
+      "sha256": "a2820f8799183716173128709e4ad56959710ae335d9816ba7add3c9ac856a63"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_555.stl",
+      "bytes": 584,
+      "sha256": "e5039ed63a3edd5ca277afdb9964ec780e54d823cf380f3707e891536a6f8bdc"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_556.stl",
+      "bytes": 884,
+      "sha256": "39be9e4dec5ccdc47169978597162d5a19d095026d5ed5bf9cdd61d1efd1f089"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_557.stl",
+      "bytes": 1084,
+      "sha256": "b7416eb5e15440e060fe20f1e7dab8f7441b102efdc360c7f0887f48837a303c"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_558.stl",
+      "bytes": 484,
+      "sha256": "4acc6c62b17f8fb994cc7919205e1099ff3395ff580982dddea53418e0ae8fcc"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_559.stl",
+      "bytes": 1084,
+      "sha256": "f29b5fca6dca112f5ac79ac9cf54e4b7c1d78547b97c7e4a8575fc18e243af1d"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_56.stl",
+      "bytes": 684,
+      "sha256": "c5c0273ab3bd21d63c0892eba4e90dc4888512e0a51ae4fe0b4a31f0b8cfa3ec"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_560.stl",
+      "bytes": 784,
+      "sha256": "409a94787feb5bcd1e874dc16f64b538065ef6d5b71a94de16ab7c5788c48e77"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_561.stl",
+      "bytes": 784,
+      "sha256": "7f546c5cf8e4fd11fb06cc683cc6d725cbf35aebdfd9c7ad820ed3bdb4a81312"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_562.stl",
+      "bytes": 584,
+      "sha256": "2023a3428f4d6a2fca01bdd69c7859b3b6a13fab7ae0820598cfe4e60e48fd97"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_563.stl",
+      "bytes": 584,
+      "sha256": "860e27161c950754f4578b6228b1fecbdf6726c6fdf706911f0c902158705739"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_564.stl",
+      "bytes": 584,
+      "sha256": "34f2519be8252691f16f0c2ea5766de6932418c569a694fc47baa789ec63e485"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_565.stl",
+      "bytes": 884,
+      "sha256": "86bc303a3d941da0f5ac1dddfeaf471db93581835f371efaa8c727303f09de42"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_566.stl",
+      "bytes": 584,
+      "sha256": "eea952d89a10a1408bf044374a5eed12b95f36695cfe9e8b57eb8a2a61bd7ee3"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_567.stl",
+      "bytes": 984,
+      "sha256": "3340f4b532074caeb2c3915c2cbff76dcbc7bb1321071f469e45d75741ed2bec"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_568.stl",
+      "bytes": 484,
+      "sha256": "2ebef97a2146e6db199b396630e5d4caaa6daedb875bc74d48de0e4891f5e563"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_569.stl",
+      "bytes": 684,
+      "sha256": "6a33b27ded88a360622836967cf2504ded309348ce6a9f900367aa46b8f051be"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_57.stl",
+      "bytes": 884,
+      "sha256": "8d236649c75950e1d97c4589679ee7253ca93bd986e4b6df0303013280db3d0a"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_570.stl",
+      "bytes": 684,
+      "sha256": "92efc75ab84d119544a94eb7fe9f6e150ac71bb331df3ec8d5f77111f04f08cc"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_571.stl",
+      "bytes": 584,
+      "sha256": "faaf25f6c36046223dd1e72f14b8be1175e14c0e13770d5175596303f6358737"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_572.stl",
+      "bytes": 284,
+      "sha256": "98c6e7feb1713fc4a4abf73d8041ab9b525e3d29969a1b138e72abfae00c285d"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_573.stl",
+      "bytes": 284,
+      "sha256": "f7fc7a93b212a485b75fc3c87dece0e77f2bfa5a8c2a148ec46f5c6e8741bd07"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_574.stl",
+      "bytes": 284,
+      "sha256": "760cae2ba1ef15b72b1f41bcfacf74e1f3d120d23b89fee94c0742c459987849"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_575.stl",
+      "bytes": 484,
+      "sha256": "5dc16801d2d7b21baa7f48570d4b2737149338aa4a7ab8bd1a5ec120cad5e537"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_576.stl",
+      "bytes": 484,
+      "sha256": "2284bb3bbb077e71b64aa8dc086f54a917a0ace15bcd2f41605876e2d0217cb4"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_577.stl",
+      "bytes": 384,
+      "sha256": "5280e1b04df3a1e255e4d2414b61a864209eee88c8c39461ad54f4d3f53121d1"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_578.stl",
+      "bytes": 384,
+      "sha256": "bfc6cacf055d8595d992902b2acec0763519052460b43688a8895912ea262a10"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_579.stl",
+      "bytes": 484,
+      "sha256": "88cfdb4143d0d5a5c4626c1ca42863bf60ec10595fa45b9599690b3f8750f69c"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_58.stl",
+      "bytes": 784,
+      "sha256": "48d713bfa9bc4e868d75ac8f0c063aafbd575972bb1a11c30a1cd460c382402f"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_580.stl",
+      "bytes": 484,
+      "sha256": "9594153e52ae0a3e6a40553eec4132fff5725817001c025d3f02309da4feb024"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_581.stl",
+      "bytes": 484,
+      "sha256": "0be6d44e05936466518a1732df5ae0e92114f9d41822266a4639fb4ee18ba6cf"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_582.stl",
+      "bytes": 484,
+      "sha256": "b68daf70902e8cbbb6faf25048ea93a5109059fd3b0847661b8f9817c1f94c20"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_583.stl",
+      "bytes": 684,
+      "sha256": "eab08a4eb55ccc52298da8cf092e36cab5ccfc2fc220113b4cb9d59cdcb07598"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_584.stl",
+      "bytes": 484,
+      "sha256": "844dbe32cd37865131a5c51d8b906ea07693fb0b173e10a86fd6428b63caa34f"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_585.stl",
+      "bytes": 884,
+      "sha256": "75a0bf32e4192f9ad280f84539480716a8f47dabebdf5c3c43737dfb03af768a"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_586.stl",
+      "bytes": 484,
+      "sha256": "a689a2189d05cf772c15a9af8edabeca54bf0a67b2e4c77cde29fe8581c57e10"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_587.stl",
+      "bytes": 484,
+      "sha256": "d5d6ddb38a096f0dce2e226d0046314b349306a432562b6a2ec6e69ccc7a6795"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_588.stl",
+      "bytes": 484,
+      "sha256": "febace4406f1e187a991409cb68c3a75964785b633f7fcb5c5d9291afb9ff730"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_589.stl",
+      "bytes": 2584,
+      "sha256": "8b6288f52e3780fc00ff65d6ee9d841389db6e3b88695a393b20366b73fa5775"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_59.stl",
+      "bytes": 11084,
+      "sha256": "315a566573f50b3eab96e7ecd57c3373bfb26b8bda3634578c129d6bc7fd3ad1"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_590.stl",
+      "bytes": 484,
+      "sha256": "3685c04ca72ad3a928643e356f228759495dd3590a6a47ff8ce0bca1bbb6784a"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_591.stl",
+      "bytes": 584,
+      "sha256": "ecd23ee00570cdcaae0c4653e02ddbb215f698322031dbefedd08861473c45f6"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_592.stl",
+      "bytes": 484,
+      "sha256": "1f16b71ec0d68a38a05f80a575791ffd40d1391e84784fd2845e244a5b7b2530"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_593.stl",
+      "bytes": 484,
+      "sha256": "960e0b9e90bd87cc2a026dbbc8f73ab38e03165c5b91a5eeb214a5561c9e2930"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_594.stl",
+      "bytes": 484,
+      "sha256": "cff3596b3b2d4c75d6f73c3453c936c8be2b31b49de7cadb2e408e8188eddba6"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_595.stl",
+      "bytes": 484,
+      "sha256": "0f4868cdf405b8a841d3afcb8889659ac56368d264db67bf3c86c9c928a64873"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_596.stl",
+      "bytes": 484,
+      "sha256": "f6d3a4bca823dc45d090e0ff7c0b9d54bceb2ae5222ee49bd87c1e0264e79bfc"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_597.stl",
+      "bytes": 984,
+      "sha256": "e58e40583884a458e9d43428a88668a74f0019f5f4dfa38a567d1f601473b226"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_598.stl",
+      "bytes": 384,
+      "sha256": "bde3861af14eebbc51db8590c9c6dd2a6e261e66ccf940de86012ddba32f8bcb"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_599.stl",
+      "bytes": 584,
+      "sha256": "c447cab8c64a043d90363bc219b374ecbf6233e09b6d2b77ac1b4f9b28c9b7eb"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_6.stl",
+      "bytes": 284,
+      "sha256": "5d7f41ba3b66935320b7e18a44fff655b91d8795f334ca07fa5a61857e099189"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_60.stl",
+      "bytes": 684,
+      "sha256": "ca4dbcc59c59d5d0b4004dad7ee424d72e079009777874d3e3e46c4143f3185c"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_600.stl",
+      "bytes": 284,
+      "sha256": "2ce5f113bbd59d70db388d3046796e1927fa14f7f73efb33b18e30b9d2d4b164"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_601.stl",
+      "bytes": 384,
+      "sha256": "19f4a2ebb6d74fcb0243119c73d50c4cd46ffddf02f9b05c23089f653047d70f"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_602.stl",
+      "bytes": 384,
+      "sha256": "5a18675855a89a62590adda4fe3294f240f867ca05f2ca9ead9a4043357447b4"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_603.stl",
+      "bytes": 784,
+      "sha256": "fe9ec5d0f28ba1e1fc46048a767930e78f14d66195c27af0dee72e439b67dc83"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_604.stl",
+      "bytes": 884,
+      "sha256": "4a7477e1bdeb5306923d0dbb37b28971fcca3e5f472512bf51a8789129c4d196"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_605.stl",
+      "bytes": 784,
+      "sha256": "1ff89214e49fff7dc2c4230be0e5afa977707a123ac20fdfff8285d842864744"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_606.stl",
+      "bytes": 584,
+      "sha256": "b45e5fe8caa690a54bbbe3b916001c076fe2d7fbc930db9241531cdb817b5140"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_607.stl",
+      "bytes": 1084,
+      "sha256": "bf8971a2aff507c91959f207a5797a14a49fb3fc70093ec26095a6398b9cf4e7"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_608.stl",
+      "bytes": 984,
+      "sha256": "3bb93977723a4d442072915adfaa3b63807ec0c1853c8e010ef5cf6976f0276a"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_609.stl",
+      "bytes": 784,
+      "sha256": "3a7ff64065d57fb98bc9a7df5c1b4de5af3b1b01824cfafea5874b2463008f9e"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_61.stl",
+      "bytes": 684,
+      "sha256": "52699f9e0c7676443dff49a28bb2bd1f6b91f065ff3b9c83b40c14a98a75bd47"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_610.stl",
+      "bytes": 784,
+      "sha256": "0c95616adeb77aa40f3f7e32a43dfa0be0620ff95b53e3718e067676458771be"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_611.stl",
+      "bytes": 1484,
+      "sha256": "c2e2a71fafd1004a71c485fe630f3709960960e56fc2f92ecb300ac13c4cefcf"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_612.stl",
+      "bytes": 384,
+      "sha256": "3196b88a680e2ca52a8af1ae2ea4ec8adfe12a568bf9446b4d3af557ff7be831"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_613.stl",
+      "bytes": 284,
+      "sha256": "8b822b509fcacbe0393747d16b165d747efaa84f1f7418ba6afd9ef8df82ad3f"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_614.stl",
+      "bytes": 284,
+      "sha256": "12a484531b5f1aded1ae651f42f8dca775256bd7f96c15d9bc738b40eebe67a4"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_615.stl",
+      "bytes": 284,
+      "sha256": "b0bb6a2dfab9e6d8a54b8cd15b82787ff20928f562bd64fa12010b0218943212"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_616.stl",
+      "bytes": 384,
+      "sha256": "15fec3569433008a44b6a63a0c7c0e4e14d4f33d441a78d54225597df4bbef78"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_62.stl",
+      "bytes": 584,
+      "sha256": "49eba28f5c2c45d66e7f9c86fe4cee40f406ae96589835f705119c1ba9324231"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_63.stl",
+      "bytes": 8384,
+      "sha256": "c0cbfbe7b381d6584daf45fca1e977fce78a2aeeb71c0d052ab6fe8717de1a41"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_64.stl",
+      "bytes": 684,
+      "sha256": "3be601d8968e5833ba919b9a733d8008b1cdbbfaf334136512e553e7f5596fa3"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_65.stl",
+      "bytes": 4084,
+      "sha256": "3e3f225cdc1e8b9f93ba43559630726be5ba09f7d1f08593cde4f64ffdb7133a"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_66.stl",
+      "bytes": 2284,
+      "sha256": "ffa40b17afd9b24f26fb4ff4519f89e04bdf08af17eb3bbf526d935df672bfbd"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_67.stl",
+      "bytes": 584,
+      "sha256": "432c73b6dbe5f060360f27d63d90bd50fc13b4caef55d8c20c69327481d7d850"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_68.stl",
+      "bytes": 584,
+      "sha256": "3df2275838c1865d40627cabb0938eb9700710589741623cd2f86c8c3686bceb"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_69.stl",
+      "bytes": 284,
+      "sha256": "77b8bc469f1417742ded11c39ea5e5c4ba32eee9392c45d113b0da6e485160a5"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_7.stl",
+      "bytes": 284,
+      "sha256": "adffb10b9127bc615f62196c8bef78c120d0b2061f88e9618191a1a8bc74c86d"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_70.stl",
+      "bytes": 884,
+      "sha256": "4780785c794ca00ac2167506bc561cfc78ce823954367d47e45ceb14ad4b5d52"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_71.stl",
+      "bytes": 684,
+      "sha256": "642ab1cc23cf93a252f33bad7530a066fd40c4681e0102c427c22dee2cc99931"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_72.stl",
+      "bytes": 4884,
+      "sha256": "fe27cf8535157c93d522e12c653b77a3c4ad4ce032fee0b478e465bcc9d0f133"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_73.stl",
+      "bytes": 1884,
+      "sha256": "4784ddaada9789c7e06d575e035817f900c2b3de11ce87dd7fd7e96dcfde3b22"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_74.stl",
+      "bytes": 2584,
+      "sha256": "ce219969d8973794fcff9cafb94ec36d90f2e4fac1fc420224e8ee3693dda587"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_75.stl",
+      "bytes": 1684,
+      "sha256": "694c93a28f1895e23cda38ee5f5ea4c9d2b5bb0b7221f8c3d6650dc6491b328a"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_76.stl",
+      "bytes": 1784,
+      "sha256": "6f5aa9aa411472a9b788b290640d50b53f21ea4395ab8ac1fb790f8fe548b0fd"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_77.stl",
+      "bytes": 6284,
+      "sha256": "2c0b3000a0321058531839579dcc683885994359816f0e7fe702a02c30f90432"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_78.stl",
+      "bytes": 284,
+      "sha256": "e5f62223b89b03d71628be601b2844d219ec8378dd9d7e7a7977af7045911890"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_79.stl",
+      "bytes": 684,
+      "sha256": "e1434f536ae982be3012f15ab09f4ba96b8be9674d22d83cb28c450ec8b0bcac"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_8.stl",
+      "bytes": 284,
+      "sha256": "175a92b1539d24603aa53b0fee7e76d5db13b7169f1563fea094aa676c5d74e4"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_80.stl",
+      "bytes": 884,
+      "sha256": "02a015af5c2762382bb0ba2505b6dc58f5c64069b2add1add5330181cd66c872"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_81.stl",
+      "bytes": 684,
+      "sha256": "ce0467d1b697c6301c8d9c81968b82e548a8d0133158193da484ccd4c63cb23c"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_82.stl",
+      "bytes": 1684,
+      "sha256": "c35f2cc0e7254fcf1f075d5ed30dad0d779273f13b62cd1afea8d21a96c18279"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_83.stl",
+      "bytes": 1484,
+      "sha256": "44bac7c53a94bfa332921704f359acec1f83d533f284f35677f47aff5c8bea0f"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_84.stl",
+      "bytes": 284,
+      "sha256": "c55f94acbcc0cfe781a4c9d505e536a36f607b8a6f3844c9b3e3132d814ae3e3"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_85.stl",
+      "bytes": 1584,
+      "sha256": "db1d507537692bccfba85286ffe83d8e7f3dad7fbadec6cd4024f19015e95f2c"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_86.stl",
+      "bytes": 684,
+      "sha256": "3908bd9c136dfbf1f332c87f8a9b623b1f4609621d3f81fbae4f806e18ca9ebc"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_87.stl",
+      "bytes": 784,
+      "sha256": "65bb813b93d8ab76b47d693ea67b7716deba34238e5c08e2749181c565d22a03"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_88.stl",
+      "bytes": 1884,
+      "sha256": "c18eaf88cd0b23b7d315198466bbdd8095e1ec155a39b33ae327ed0cd41b5797"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_89.stl",
+      "bytes": 4784,
+      "sha256": "398c06f2b218ffbaf5fc5329a6fad0708b1b468da72e9e3e3b06d58c6b05e322"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_9.stl",
+      "bytes": 3284,
+      "sha256": "bcccef71d5c86a85a4dc5df890909212341ea2595ef188e6f0a08ae2b6555a44"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_90.stl",
+      "bytes": 284,
+      "sha256": "a950c9417fa4c80cf057c84d10514157cd999100561403fb31afe41c57d44623"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_91.stl",
+      "bytes": 784,
+      "sha256": "5cf9fa19221524d68726807fc5de8111de1f67a684c08f39107048dd49822976"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_92.stl",
+      "bytes": 284,
+      "sha256": "8827acd60f8e995c739f505b3d66b8ad34df086a8211b9a296140e7c2e248b76"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_93.stl",
+      "bytes": 1384,
+      "sha256": "69be4c754ed25ece5e57f28bef9da8e03978811ba8f4641e062c7929db36239d"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_94.stl",
+      "bytes": 284,
+      "sha256": "5f6f69e7dee09d8c4a469b541288441cad86bbe35b197fbbdacdb3eb6ca517e3"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_95.stl",
+      "bytes": 1884,
+      "sha256": "3f0ce1d817e3ff29d64b7c995f9209db34f48f7449faa74fc6c99eb521499cb0"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_96.stl",
+      "bytes": 284,
+      "sha256": "892402d0ccf41caf339714cfc5e8b482ad84c5ef22497beb369ab0099f8f4e21"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_97.stl",
+      "bytes": 5484,
+      "sha256": "0aeee843e34a50fb51ee760e085baf6adae9912714a91dd9381a6718d60f2d3a"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_98.stl",
+      "bytes": 684,
+      "sha256": "395a094bb06ac450e53c73503e755cdc639768d2b5517b0c4d0f8c123edfc116"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/front_integrated_residue_99.stl",
+      "bytes": 5284,
+      "sha256": "2ccbc280c3211606c2c1e385eb8a86d0d6974830b71924d441dc530a8cea42bf"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/H5_torso_front_integrated_clearance.stl",
+      "bytes": 5135284,
+      "sha256": "4b683d4ea603e7bc580a1209fc378af47b3b42536c3e11b05688676b09d6f975"
+    },
+    {
+      "path": "evidence/history-torso-interface-roundtrip/H5_torso_rear_clearance.stl",
+      "bytes": 1863084,
+      "sha256": "77d287a5ad8742b26690e798aeca084564cb2f54ee8aa6a88014166460b2bed8"
+    },
+    {
+      "path": "evidence/history-torso-raw-boundaries/front_integrated_residue_0.stl",
+      "bytes": 184,
+      "sha256": "515025502743148bee52be5fb64a31f08a4cf624a95fb98c4cb7be777b6dc623"
+    },
+    {
+      "path": "evidence/history-torso-raw-boundaries/front_integrated_residue_1.stl",
+      "bytes": 184,
+      "sha256": "abdf37fb368d407640f4d2673e96172966b95e5787c3344fb3aab0e59f3d5393"
+    },
+    {
+      "path": "evidence/history-torso-raw-boundaries/front_integrated_residue_10.stl",
+      "bytes": 184,
+      "sha256": "ece047e5f66a2405bc0478fb724ac9a3b9ca191e54addeee8d62fbe736cd9c4c"
+    },
+    {
+      "path": "evidence/history-torso-raw-boundaries/front_integrated_residue_11.stl",
+      "bytes": 184,
+      "sha256": "77285cf1b0f79c5cdb482365f3c9439d96cc315f64a70d1bab86286eba3547a9"
+    },
+    {
+      "path": "evidence/history-torso-raw-boundaries/front_integrated_residue_12.stl",
+      "bytes": 184,
+      "sha256": "ca175a1ccbd7a7b7ab8ba955e147e4659c251b4172e8c2416997f906f0842543"
+    },
+    {
+      "path": "evidence/history-torso-raw-boundaries/front_integrated_residue_13.stl",
+      "bytes": 184,
+      "sha256": "a1b69b807079aea1d48d09fa60f0dc3fe56d71f567dd8e281223b5e74340b12e"
+    },
+    {
+      "path": "evidence/history-torso-raw-boundaries/front_integrated_residue_14.stl",
+      "bytes": 184,
+      "sha256": "d9aec781cce3cde6311a674222fc06da18cebf83f3ee6481575615f60d06c730"
+    },
+    {
+      "path": "evidence/history-torso-raw-boundaries/front_integrated_residue_15.stl",
+      "bytes": 184,
+      "sha256": "debe969e88b4782f6fda7b7bf2ecb3230ec527ed64f44473fbe75c09314f647f"
+    },
+    {
+      "path": "evidence/history-torso-raw-boundaries/front_integrated_residue_16.stl",
+      "bytes": 184,
+      "sha256": "891e5b3113d9c403e1191f1ecd2a97db99d6078ffe4c712158e1adbc1d31bccc"
+    },
+    {
+      "path": "evidence/history-torso-raw-boundaries/front_integrated_residue_17.stl",
+      "bytes": 184,
+      "sha256": "d6719b11797b038d6868c28d68102f1126ce164f4ce2031318cd157452922b87"
+    },
+    {
+      "path": "evidence/history-torso-raw-boundaries/front_integrated_residue_18.stl",
+      "bytes": 184,
+      "sha256": "4d78242d9d02e778fbe8cc83ca6cf6e3755efa2613992997e5760bb161170a52"
+    },
+    {
+      "path": "evidence/history-torso-raw-boundaries/front_integrated_residue_19.stl",
+      "bytes": 184,
+      "sha256": "a788b11d894d6809d3b763056b65bde68b86022c656576f78e1d84ced90394fe"
+    },
+    {
+      "path": "evidence/history-torso-raw-boundaries/front_integrated_residue_2.stl",
+      "bytes": 184,
+      "sha256": "ffa5b1d6683685387cee13be07ea3c9ec03a4e05a05fe403097409aa3406f595"
+    },
+    {
+      "path": "evidence/history-torso-raw-boundaries/front_integrated_residue_20.stl",
+      "bytes": 184,
+      "sha256": "ff14647f14c5046800d5b0ed1f340386bad4b735218edf67d6dc7f85ab9b7bc3"
+    },
+    {
+      "path": "evidence/history-torso-raw-boundaries/front_integrated_residue_21.stl",
+      "bytes": 184,
+      "sha256": "34f4b934492ba679bd3da441a12d07783f69124a12a6510e81a3b108ad5f849e"
+    },
+    {
+      "path": "evidence/history-torso-raw-boundaries/front_integrated_residue_22.stl",
+      "bytes": 184,
+      "sha256": "3e4deb34b3138b1928816c29840d7086afac25d7641db36ae8cbe004a13cb0c4"
+    },
+    {
+      "path": "evidence/history-torso-raw-boundaries/front_integrated_residue_23.stl",
+      "bytes": 184,
+      "sha256": "5fc0878e77688808d5b09dacb8594f6fab93b4f6a20bd2b9ed1b116c2ec895e2"
+    },
+    {
+      "path": "evidence/history-torso-raw-boundaries/front_integrated_residue_24.stl",
+      "bytes": 184,
+      "sha256": "ba5faa04415c8fc70683993bd6011719028a2fa4b1aba77052d46f220b543aa2"
+    },
+    {
+      "path": "evidence/history-torso-raw-boundaries/front_integrated_residue_25.stl",
+      "bytes": 184,
+      "sha256": "822433ddd99bd4d30c2984ca15ff3fe79010501ffe10c30bf783cbaaaa9f5afe"
+    },
+    {
+      "path": "evidence/history-torso-raw-boundaries/front_integrated_residue_26.stl",
+      "bytes": 184,
+      "sha256": "afdc44e0319c91f498e631326e6c92a78973e07e377aef83fcc24bcafaf76604"
+    },
+    {
+      "path": "evidence/history-torso-raw-boundaries/front_integrated_residue_27.stl",
+      "bytes": 184,
+      "sha256": "c91dae33d8ce36ca5eae4c2684df383cb495ae72ffc44a8a58ce38d5ee7bb40d"
+    },
+    {
+      "path": "evidence/history-torso-raw-boundaries/front_integrated_residue_28.stl",
+      "bytes": 184,
+      "sha256": "e048ad704a311d325a93ac85496e4f496f79ee3e07a0f8707ebc1cefe2fe29d8"
+    },
+    {
+      "path": "evidence/history-torso-raw-boundaries/front_integrated_residue_29.stl",
+      "bytes": 184,
+      "sha256": "486661ad3612b5c43464b605445ed3b19d9bce6a0ab4f4fed5cc5c613c5d124d"
+    },
+    {
+      "path": "evidence/history-torso-raw-boundaries/front_integrated_residue_3.stl",
+      "bytes": 184,
+      "sha256": "ec07ffe214e49f4db6fd0a71dbb35d9498824fff3ee3b09be1bb53678092878e"
+    },
+    {
+      "path": "evidence/history-torso-raw-boundaries/front_integrated_residue_30.stl",
+      "bytes": 184,
+      "sha256": "052ce7aaa5a81f84ca0bb9b4e41f049e4399365dfabd65aa5c08cdaf8bacc4dd"
+    },
+    {
+      "path": "evidence/history-torso-raw-boundaries/front_integrated_residue_31.stl",
+      "bytes": 184,
+      "sha256": "32b28d028279b112862c030ddcea4a7f9dfe4e44094b33cf0d4ed2e62eb13acd"
+    },
+    {
+      "path": "evidence/history-torso-raw-boundaries/front_integrated_residue_32.stl",
+      "bytes": 184,
+      "sha256": "af82749371737126e85ac259a21c15c60799d6e45f74a0036f7ef4a913fb0186"
+    },
+    {
+      "path": "evidence/history-torso-raw-boundaries/front_integrated_residue_33.stl",
+      "bytes": 184,
+      "sha256": "7e7e702f8b09a363a1e85559199f6c82210c914220cc6d855d4a164d9b4e5d70"
+    },
+    {
+      "path": "evidence/history-torso-raw-boundaries/front_integrated_residue_34.stl",
+      "bytes": 184,
+      "sha256": "2051e4a936db63ffc788c77ea76ac196dfc993657fddf4ca76abaae4f49cc330"
+    },
+    {
+      "path": "evidence/history-torso-raw-boundaries/front_integrated_residue_35.stl",
+      "bytes": 184,
+      "sha256": "80e84407c044c05d3c37fdc1c155c5e435ef1780482b93b432cc691300051aff"
+    },
+    {
+      "path": "evidence/history-torso-raw-boundaries/front_integrated_residue_36.stl",
+      "bytes": 184,
+      "sha256": "d59a389691ae3fd175189a219f9c6f94bd97fe8d0f457b486fbb07ab1c1cfaa8"
+    },
+    {
+      "path": "evidence/history-torso-raw-boundaries/front_integrated_residue_37.stl",
+      "bytes": 184,
+      "sha256": "c188424a0494840c55b43edb087e80ba047c42a2be6cadc9e743b3e99e9e3684"
+    },
+    {
+      "path": "evidence/history-torso-raw-boundaries/front_integrated_residue_38.stl",
+      "bytes": 184,
+      "sha256": "cb95693432b8afa6e87e1674572f54441ae51b221fd768f851a9d124fb49caa8"
+    },
+    {
+      "path": "evidence/history-torso-raw-boundaries/front_integrated_residue_39.stl",
+      "bytes": 184,
+      "sha256": "4e74193fd94a0fa455f679fe1d13bb0602032df6ef2ae6eed539db551d3c865a"
+    },
+    {
+      "path": "evidence/history-torso-raw-boundaries/front_integrated_residue_4.stl",
+      "bytes": 184,
+      "sha256": "c815d037c0fdce389191199bc2178d0402add9a63be2afd544b8ff60b791b82e"
+    },
+    {
+      "path": "evidence/history-torso-raw-boundaries/front_integrated_residue_40.stl",
+      "bytes": 184,
+      "sha256": "a57d90c53af6c87050c6953f768b58b1830b73b34f3a16316c7cd539f936120e"
+    },
+    {
+      "path": "evidence/history-torso-raw-boundaries/front_integrated_residue_41.stl",
+      "bytes": 184,
+      "sha256": "c1bf49bd851d5dcb1e60f419dda020d3e4446f760411a2ba48c2d15204c3ede5"
+    },
+    {
+      "path": "evidence/history-torso-raw-boundaries/front_integrated_residue_42.stl",
+      "bytes": 184,
+      "sha256": "5040a9ff31cb198c90874a80caa498b8f6ff79f20043590b418af79b3e8b79ff"
+    },
+    {
+      "path": "evidence/history-torso-raw-boundaries/front_integrated_residue_5.stl",
+      "bytes": 184,
+      "sha256": "48a986b7a2c58ae9ad48f6618405fc2f289f951100f65e2da0edbb74dd53fb21"
+    },
+    {
+      "path": "evidence/history-torso-raw-boundaries/front_integrated_residue_6.stl",
+      "bytes": 184,
+      "sha256": "d908922fd8058ead8d8523a3ad6318dc488815c84b356de8ccfc95049113df12"
+    },
+    {
+      "path": "evidence/history-torso-raw-boundaries/front_integrated_residue_7.stl",
+      "bytes": 184,
+      "sha256": "68e8966eee48f8e001ef1fcf180910dc562fe3d23271cdd60ae5ef502b027b37"
+    },
+    {
+      "path": "evidence/history-torso-raw-boundaries/front_integrated_residue_8.stl",
+      "bytes": 184,
+      "sha256": "c38305548c50f13a669c2fbc92b73ab9c821f0654acd8f06e3332d0f3a827df7"
+    },
+    {
+      "path": "evidence/history-torso-raw-boundaries/front_integrated_residue_9.stl",
+      "bytes": 184,
+      "sha256": "e729a1ea09d7ef2ce9362254c37d3fe954ee8dd313b929e85cc35ffbbcfcea84"
+    },
+    {
+      "path": "evidence/history-torso-raw-boundaries/H5_torso_front_integrated_raw.stl",
+      "bytes": 6883184,
+      "sha256": "7ca5a1c625fcede4aa33e3c307acb203899565afb5e11e584d47dd3f7fa782be"
+    },
+    {
+      "path": "evidence/history-torso-raw-boundaries/H5_torso_rear_raw.stl",
+      "bytes": 3631284,
+      "sha256": "78b55ca6136fe91b73fe082e4dff04b0829d3b75f07320cccb383dbd1868b9c6"
+    },
+    {
+      "path": "evidence/history-torso-raw-boundaries/rear_residue_0.stl",
+      "bytes": 484,
+      "sha256": "101cb45549f18119260477bf3c253a0c09a04866de09e2fb00590ca5d24f21d4"
+    },
+    {
+      "path": "evidence/history-tray-ear-cover/cover_before_ear_extensions.stl",
+      "bytes": 11907223,
+      "sha256": "5eef48eaec9b520e39cc8252113cbc6dfe77ace68c31bfa435f17452ebe86873"
+    },
+    {
+      "path": "evidence/lower-service-extension.json",
+      "bytes": 1902,
+      "sha256": "a8ab455c25ac1bcdf192ffe0e3a0cffef0a09143bd41b146cdb73e419a397e80"
+    },
+    {
+      "path": "evidence/Main-actual-placement-necessary-screen.json",
+      "bytes": 118287,
+      "sha256": "788327cf4074e4be769fb73276f6a6866a6a0f126eb1311b7cdcb4f09ad33dea"
+    },
+    {
+      "path": "evidence/Main-corner-chamfer-wall-screen.json",
+      "bytes": 1432,
+      "sha256": "5b2e577b7725b4c38b7506418fd36088bfdd83d834e2938b176a101f51ab3b67"
+    },
+    {
+      "path": "evidence/Main-translation-necessary-screen.json",
+      "bytes": 952,
+      "sha256": "9bc42567db2fb293bdd86acda13e0a76ab9cad26e1730678bdec6d98dd259738"
+    },
+    {
+      "path": "evidence/mic-port-surface-seat-profile.json",
+      "bytes": 172039,
+      "sha256": "8a89b447858281d32d4f452d14859715d10d397bdf730ba329a10c8ef8d95ffa"
+    },
+    {
+      "path": "evidence/mic-seat-profile.log",
+      "bytes": 1974,
+      "sha256": "b282ea44cace5cf9ff303a1a0d2382829ed5fd04c45e24164621c477125d247c"
+    },
+    {
+      "path": "evidence/mute-nudge-access-repair.json",
+      "bytes": 663,
+      "sha256": "3887ae94a21a9448559ada5e25870e9ea21c6c69da8536b407d92ffb3c5761a7"
+    },
+    {
+      "path": "evidence/preserved-mic-bearing-and-seal-interfaces.json",
+      "bytes": 2288,
+      "sha256": "fe3177ff85df9ab7e98f95f30576980246767a750b743d9425b6ad9220878712"
+    },
+    {
+      "path": "evidence/probe-H5-head.log",
+      "bytes": 242,
+      "sha256": "da46d7eef07ce6b1ec0ee11bfa903ea8242d5302d9b88d2e64ca6f7057207965"
+    },
+    {
+      "path": "evidence/probe-H5-inclined.log",
+      "bytes": 3441,
+      "sha256": "7008d31a664bce9c04cf5f3d7de8b381c89d3b8893630f2cae8d1c7912c6d62a"
+    },
+    {
+      "path": "evidence/probe-H5-mics.log",
+      "bytes": 3226,
+      "sha256": "1fb313f78b5b1700f9f43b123e19e2642f783e5de0233207839cc6f7b8192b04"
+    },
+    {
+      "path": "evidence/probe-H5-mounts.log",
+      "bytes": 2660,
+      "sha256": "c0784d75b912232f3121da61f9aa11dcfe0c818ec3aef3ab75c6ff2f2139c4cf"
+    },
+    {
+      "path": "evidence/raised-USB-source-triangle-screen.json",
+      "bytes": 1859,
+      "sha256": "f6a6d348a586798708fc8304070b31f7c103248f870c48e7bc2585a3542e3323"
+    },
+    {
+      "path": "evidence/rear-torso-service-path-repair.json",
+      "bytes": 19278,
+      "sha256": "cd5c40d1bd242a6800773d053e2c6baf6ea94880b9d24d3390563e85f774e562"
+    },
+    {
+      "path": "evidence/shifted-USB-source-triangle-screen.json",
+      "bytes": 5321,
+      "sha256": "889acfbc83f87e4d3ad9e8340c5059385d54eaf5bfe7454101448eba9fe7c0fe"
+    },
+    {
+      "path": "evidence/skirt-closed-shell-report.json",
+      "bytes": 1385,
+      "sha256": "ea0a19da82657fc36330b6dec3bd2a808516bec56b85368320cbaffbb762933d"
+    },
+    {
+      "path": "evidence/skirt-final-clearance-report.json",
+      "bytes": 9269,
+      "sha256": "af139a2d92db9f28372307a68e8fa9e69f91b8e55c52bec6411311742cc379a3"
+    },
+    {
+      "path": "evidence/skirt-hardware-intersections.json",
+      "bytes": 66150,
+      "sha256": "1209b4877727ade210be56310a14f7a814cfbd4238eded8bab18b4a6f02240ac"
+    },
+    {
+      "path": "evidence/skirt-profile-report.json",
+      "bytes": 12539,
+      "sha256": "a793c1e1c69ac5c38231d6e0b011db919d7d816a39f774033544006024a5fdd4"
+    },
+    {
+      "path": "evidence/skirt_actual_boundaries.json",
+      "bytes": 2981,
+      "sha256": "f0deeaee68ed5cf221e63677924ea3642c62d4845b9c6770636fe12a89194d51"
+    },
+    {
+      "path": "evidence/source_body_component-analysis.json",
+      "bytes": 53282,
+      "sha256": "eae0dc94c2b5ff8adc6c6affc795e65c535fe82c666280fc11d3e3da4f6303eb"
+    },
+    {
+      "path": "evidence/speaker-grille-source-occlusion-new.json",
+      "bytes": 3703087,
+      "sha256": "7fbbe95855cc4b1ea07cb5e9e157cab0d940069ad8aa16e43731cd8d9d8690d3"
+    },
+    {
+      "path": "evidence/speaker-grille-source-occlusion.json",
+      "bytes": 5083999,
+      "sha256": "8f48c0df90ba3820fc54d1f9e49b78ca6c76fdcd5c0fc73a7ee3304dd6375ab9"
+    },
+    {
+      "path": "evidence/thermal-vent-source-occlusion.json",
+      "bytes": 984493,
+      "sha256": "cce5f18db6583cdd63dbee67dc666a6421ec4803ae9762a96acc09bcb2b1e142"
+    },
+    {
+      "path": "evidence/tight-mount-actual-triangle-screen.json",
+      "bytes": 7507,
+      "sha256": "a50ecc6606acf523281aee74133a3f4b03a9a4bfb9c7e2f7fe9c52e4df898709"
+    },
+    {
+      "path": "evidence/tight-mount-preview.log",
+      "bytes": 1113,
+      "sha256": "dd3fd1f396282575acbc48ab0c04ecd2e287654e3075600629ac1f9f5e1e6d1a"
+    },
+    {
+      "path": "evidence/torso-assembly-interfaces.json",
+      "bytes": 11840,
+      "sha256": "a2c7421e5d24b71a2fccabd3484d6bc10ab71abc747501d2041f5b0532dad031"
+    },
+    {
+      "path": "evidence/torso-clearance-hardware-intersections.json",
+      "bytes": 15863,
+      "sha256": "ae2e3f42592706c36f4f5652f5025f6d8c86640c6ebbb50458db11688ea40133"
+    },
+    {
+      "path": "evidence/torso-closed-part-readback.json",
+      "bytes": 4387,
+      "sha256": "68f7a8c630511f82ffdac007d25d31ad2740352ec9911fe9dd5c2b31963b5425"
+    },
+    {
+      "path": "evidence/torso-first-fusion-report.json",
+      "bytes": 18585,
+      "sha256": "3d976230d6432d6fd1c2db9b08277e1d03c19c4f825ce158322f3624144c3daa"
+    },
+    {
+      "path": "evidence/torso-hardware-intersections.json",
+      "bytes": 41377,
+      "sha256": "ddc2ee2e0b0adf4b54f7a679b102c018ab28472eb3142418e8ce94933ea0d6b1"
+    },
+    {
+      "path": "evidence/torso-post-screen.json",
+      "bytes": 924,
+      "sha256": "ccf5a6e31055e8e41775c35382bd907722bd47df5333abdd79035ddd011e489e"
+    },
+    {
+      "path": "evidence/torso-profile-report.json",
+      "bytes": 9111,
+      "sha256": "9b6d217a88bd5b3e6be76da8bcdd688ed896fcd5bfdcbd23723b023bf6f2625f"
+    },
+    {
+      "path": "evidence/torso-rear-fastener-coordinates.json",
+      "bytes": 1064,
+      "sha256": "4613bf84c58664fdc9d5a33347d9613d2485313cab9d0c5d3fc3d447442caa78"
+    },
+    {
+      "path": "evidence/tray-ear-cover-extension.json",
+      "bytes": 3588,
+      "sha256": "1b4a0ea263fd76f6a7ffa1c604411a647eca0facabe229872159152bc87f3a01"
+    },
+    {
+      "path": "extend_lower_service_cover.py",
+      "bytes": 4689,
+      "sha256": "6ae9dd326df980357e26d930c5638d0ddfbc9e3df089f5a63d04684d0cc008aa"
+    },
+    {
+      "path": "final-four-low-parts-readback.log",
+      "bytes": 288,
+      "sha256": "77dfb83e74bd9723e772f20a35097e69718916d3e87602f8276bf7f767a02907"
+    },
+    {
+      "path": "final-four-low-parts-sync.log",
+      "bytes": 43135,
+      "sha256": "875c3be614751598305c010bfd20619eb00369f8b17889d773d2d16687bb649e"
+    },
+    {
+      "path": "finish_skirt_interfaces.py",
+      "bytes": 4388,
+      "sha256": "d6c495e1537e4ea6b8ffc65256b3eb222080d789795f403029e5f9e5b183bc5b"
+    },
+    {
+      "path": "finish_torso_interfaces.py",
+      "bytes": 7477,
+      "sha256": "552f9313a0dcdc0e58b90f7cde87faa6c0eebaba9bdd62ba88935da9b4ba5b59"
+    },
+    {
+      "path": "freeze_delivery.py",
+      "bytes": 5728,
+      "sha256": "8978559a4f4013c8c18d7ca51487f1344fdf7bd17cb00beeb9d6c1f7accc69bc"
+    },
+    {
+      "path": "grille-grid.log",
+      "bytes": 275,
+      "sha256": "b1a1d7d9b3d609dfb56b41a10d20242163875cef78d1bb76dd16cc103028da47"
+    },
+    {
+      "path": "grille-occlusion-new.log",
+      "bytes": 1282,
+      "sha256": "ab900feeeca8ae96ed1e62d8811a95e7573587779f67183c4ecd462018d4f77a"
+    },
+    {
+      "path": "grille-occlusion.log",
+      "bytes": 1318,
+      "sha256": "d39c051af64fa74a3f35ebd7f78d59b48e370088cbb42c35157a0454ee57c5d8"
+    },
+    {
+      "path": "hollow_skirt_shell.py",
+      "bytes": 5298,
+      "sha256": "3553587b64cb6bc5d094b86896fbc65b8f7f928870a1deb8b56a8546b4d29eb7"
+    },
+    {
+      "path": "input/Body_components.npz",
+      "bytes": 362660,
+      "sha256": "04dcdedcc2c62390d19bf6e8f5f924f6317b4727b5fdeadf6790ee27e6bb1530"
+    },
+    {
+      "path": "input/cover_lower_extension_surface.npz",
+      "bytes": 33332,
+      "sha256": "99c6b2d674ea8b0d7042f3cf49cb9f1a8bddb3de99461c1616ab41cb4c26ad6a"
+    },
+    {
+      "path": "input/final_physical_shell_meshes.json",
+      "bytes": 2626,
+      "sha256": "7269eff243352861881a7547eebc299458fea23459f46b6c64cf6bea827484bf"
+    },
+    {
+      "path": "input/final_physical_shell_meshes.npz",
+      "bytes": 3479847,
+      "sha256": "6b06f83d732c42b3a1fc24b217ccf22dc24b460e4adaf747a963e5694be3b947"
+    },
+    {
+      "path": "input/grille_nearfield_grid.npz",
+      "bytes": 455979,
+      "sha256": "2ef2a13bab88f6041e4dde76502769e0e882e2d0a69b8d600aedbd6bb49f611a"
+    },
+    {
+      "path": "input/skirt_actual_component49.stl",
+      "bytes": 115634,
+      "sha256": "8e28adcde28646d84da3e831f8762d839b5c8b1be4eee090822bd59628bae1f8"
+    },
+    {
+      "path": "input/skirt_radial_profile.npz",
+      "bytes": 473054,
+      "sha256": "7505ea8902ededce27fbdf35f98eaa156430ffc451b5861dd0091322b9787b16"
+    },
+    {
+      "path": "input/Spring_59_skirt_components.npz",
+      "bytes": 170861,
+      "sha256": "a0a282d1582adf81fb14144b3b2fcc3c011807bc7a493729c4e79777ee18f1d8"
+    },
+    {
+      "path": "input/torso_radial_profile.npz",
+      "bytes": 295253,
+      "sha256": "17477e9842b0a181651048f8062035acb7e22a4a5b38bfd13105b7b28da68c19"
+    },
+    {
+      "path": "open_continuous_mic_airways.py",
+      "bytes": 2356,
+      "sha256": "5aa9c7a7de38ad78686212ba7d19b079f76b58237756bb7e296465557435f0d3"
+    },
+    {
+      "path": "optimize_grille_layout.py",
+      "bytes": 2004,
+      "sha256": "9e3d84e9d5d5030a987f2362c6d6d508cfdcc8237c4f181014bfbef07864c1cb"
+    },
+    {
+      "path": "output/CHECK_bezel_conservative_plusY_sweep.stl",
+      "bytes": 32584,
+      "sha256": "965b30ccc31d9d1a2c6f386ef135c4ae4f336c6a2e29039c44bce16745aa8963"
+    },
+    {
+      "path": "output/CHECK_Main_chamfer_0mm.stl",
+      "bytes": 684,
+      "sha256": "f1ea1fafa89519329f01fa4586bfdfc6dfcaca68c7c602722a60650084067503"
+    },
+    {
+      "path": "output/CHECK_Main_chamfer_2mm.stl",
+      "bytes": 1084,
+      "sha256": "6378daa3a0d0402f374bcd2726b57cf2fa0436dcf78866edd1918585bfd14f98"
+    },
+    {
+      "path": "output/CHECK_Main_chamfer_3mm.stl",
+      "bytes": 1084,
+      "sha256": "6ed4f88180215fc32785747490d54e3efc2e87d041ed931b288db15d161e06d5"
+    },
+    {
+      "path": "output/CHECK_Main_chamfer_4mm.stl",
+      "bytes": 1084,
+      "sha256": "e0ec0e062c642f664e72bc5b446549a3ff135cdbe1a3d9732f3f1bb48f379731"
+    },
+    {
+      "path": "output/H5_curved_perforated_cover_with_duct.stl",
+      "bytes": 12412098,
+      "sha256": "a66d395e048edecb38a334dca43ed6092546a6a70c1691591d59114d5ec6cea3"
+    },
+    {
+      "path": "output/H5_left_curved_port_seat_construction.stl",
+      "bytes": 108884,
+      "sha256": "c795dabd32686c1faafc61906cd61374f26ee6ae7f7156c2b0c37eff51449d41"
+    },
+    {
+      "path": "output/H5_removable_curved_bezel.stl",
+      "bytes": 3767086,
+      "sha256": "704a14aaa1559ac82d9e9ce735d6e5a89693c5bed14355e39704b71414795fa3"
+    },
+    {
+      "path": "output/H5_right_curved_port_seat_construction.stl",
+      "bytes": 109584,
+      "sha256": "5169c0a97265ad09dbf12128e882658007e96627fd1869ddccd541f989d2ba5f"
+    },
+    {
+      "path": "output/H5_skirt_closed_wall_before_ports.stl",
+      "bytes": 19697984,
+      "sha256": "68253f005e107e5989b2a8eed46cf2fc57b5271434930c1c7ff308625cade757"
+    },
+    {
+      "path": "output/H5_skirt_engineering_shell_ports.stl",
+      "bytes": 14444884,
+      "sha256": "e68ae7ad4adf2ed2401fb2711a3e8a5ece076429f0f82065cf7072ddffd7cd71"
+    },
+    {
+      "path": "output/H5_skirt_eroded_inner_construction.stl",
+      "bytes": 13325984,
+      "sha256": "c94c5787d0a21770864f3b2f5e5f63bc59a0ade48b41f9efd6fceec0c771ccb0"
+    },
+    {
+      "path": "output/H5_skirt_outer_solid_construction.stl",
+      "bytes": 6372084,
+      "sha256": "b058a0699a9fd78eed6ccf6b57013aaf38762b6d15ee169e7a6c3bb44560b4e0"
+    },
+    {
+      "path": "output/H5_skirt_shell_clearance.stl",
+      "bytes": 42854986,
+      "sha256": "6461c15792fb83f52ff335535feb814faa148888f9a9695abe61d296e934a1a8"
+    },
+    {
+      "path": "output/H5_torso_front_integrated_candidate.stl",
+      "bytes": 6917284,
+      "sha256": "3bd839b3c80003b41ca979d82bf869f7dc80da41e877714ad12c8a56e30ab50b"
+    },
+    {
+      "path": "output/H5_torso_front_integrated_clearance.stl",
+      "bytes": 29896322,
+      "sha256": "a6b77d35bbeeb24096feef31c95ad68f5a2634cffc96d73d40a789b6a45504b5"
+    },
+    {
+      "path": "output/H5_torso_front_integrated_raw.stl",
+      "bytes": 6883184,
+      "sha256": "7ca5a1c625fcede4aa33e3c307acb203899565afb5e11e584d47dd3f7fa782be"
+    },
+    {
+      "path": "output/H5_torso_inner_construction.stl",
+      "bytes": 4597284,
+      "sha256": "126eb9377d1899c34ce7a8927faacf53f442f2253c1a2b60494774f85d0bd789"
+    },
+    {
+      "path": "output/H5_torso_outer_solid_construction.stl",
+      "bytes": 4068084,
+      "sha256": "ff37ce4cb3e3cc3b0b48275f456b6e60b99d71c18c728d64977b03c8e507eba6"
+    },
+    {
+      "path": "output/H5_torso_rear_candidate.stl",
+      "bytes": 3630884,
+      "sha256": "8b349097a93112ac52073d678ad63f66a615a68af3dcae724c9243b3b47298b6"
+    },
+    {
+      "path": "output/H5_torso_rear_clearance.stl",
+      "bytes": 8570053,
+      "sha256": "b5a4d65c9d24c058a039990fff67c2d92c563baec9606cee66f412027ea874ca"
+    },
+    {
+      "path": "output/H5_torso_rear_raw.stl",
+      "bytes": 3631284,
+      "sha256": "78b55ca6136fe91b73fe082e4dff04b0829d3b75f07320cccb383dbd1868b9c6"
+    },
+    {
+      "path": "output/Jingjing_H5_closed_body_review_candidate.blend",
+      "bytes": 65976144,
+      "sha256": "a288b10496e71054e4a8cb6510d542b95ad86dbb9793214088a5a94be57c5a4e"
+    },
+    {
+      "path": "output/Jingjing_H5_closed_body_review_candidate.blend1",
+      "bytes": 65770720,
+      "sha256": "febee9541494a03afd7d4af2b411c545c5cb3dbb764a17cf3547dbc4d3f50224"
+    },
+    {
+      "path": "output/Jingjing_H5_closed_body_review_candidate.glb",
+      "bytes": 180305296,
+      "sha256": "26a17fc3fc6bf29e5e2814889d3973625a4f51fe4c4794b2180ea36021370037"
+    },
+    {
+      "path": "plot_grille_occlusion.py",
+      "bytes": 2167,
+      "sha256": "70a7efe0c5c9db20c5ffbc216896b3826d687e3033688d0aa12dec4e17f29429"
+    },
+    {
+      "path": "plot_grille_revision.py",
+      "bytes": 1373,
+      "sha256": "76eb5dae0ade2bab5dec05fa5116c4b253dc4a509561b7e26cc849edf5666ee3"
+    },
+    {
+      "path": "prepare_H5_assembly.py",
+      "bytes": 8392,
+      "sha256": "d6cdb960d9cd08bed5337ba0a85b8dac57366625b08b06372c367f13b3e32f06"
+    },
+    {
+      "path": "prepare_harness_preview.py",
+      "bytes": 576,
+      "sha256": "afc3eb529df32acdfc6e085f8f4b2dbd22aa6a6a0663b3ef0f876e0f7cfa1311"
+    },
+    {
+      "path": "preview/H5_front.png",
+      "bytes": 1027504,
+      "sha256": "de3fe9dcb14d4f2d18bc877351f055d418934c6f322e663104aacaebbef4160a"
+    },
+    {
+      "path": "preview/H5_grille_occlusion_review.png",
+      "bytes": 391449,
+      "sha256": "348214b691d2ad48ce3ba90dc5ddcbd27a0e26d8248402406658319d2085f9fa"
+    },
+    {
+      "path": "preview/H5_grille_revision_review.png",
+      "bytes": 311059,
+      "sha256": "1d22f29f1d03f047204ab0b6cc23cd9fd345eeeba212d6b6bfb7fa8849c237a0"
+    },
+    {
+      "path": "preview/H5_harness_source_front.png",
+      "bytes": 769877,
+      "sha256": "cbce626ea5cd8e128876932ea0d282e2a7683431057ac1ae8c403592eb725b6e"
+    },
+    {
+      "path": "preview/H5_harness_source_side.png",
+      "bytes": 714819,
+      "sha256": "861dd9bc4cd7fad632723d18db5859a283d12172ecd0fc859a5f174a7cf6b940"
+    },
+    {
+      "path": "preview/H5_harness_source_threequarter.png",
+      "bytes": 736122,
+      "sha256": "0acca133dd7aa4b2a01f53dde39385767cfbe8a566d82971a3905dc9dab02ff6"
+    },
+    {
+      "path": "preview/H5_internal.png",
+      "bytes": 801922,
+      "sha256": "d62ce2c8eb8db8da625aef83dd5104f5271664db27998af122f04dbe52256895"
+    },
+    {
+      "path": "preview/H5_mic_actual_mount_front.png",
+      "bytes": 769877,
+      "sha256": "044f27fe7b6790257cf42ad5d043fc4c35d0ace40717fc5d1a8da35bfb553004"
+    },
+    {
+      "path": "preview/H5_mic_actual_mount_side.png",
+      "bytes": 714733,
+      "sha256": "a257e03bf39fc8ce80f201e5ee209c028bfcc07884bd5b2cc38c626eb6dd3a3d"
+    },
+    {
+      "path": "preview/H5_mic_actual_mount_threequarter.png",
+      "bytes": 735971,
+      "sha256": "920cab3edaf4899e119e03833427a547f4ad819896b968f13927735a9a938b79"
+    },
+    {
+      "path": "preview/H5_mic_full_mount_front.png",
+      "bytes": 769982,
+      "sha256": "207157aed6c72ba5d47ff71e3b2be8db08557a7f15738010dee1e624a73e5912"
+    },
+    {
+      "path": "preview/H5_mic_full_mount_side.png",
+      "bytes": 714499,
+      "sha256": "35bb45e79acef7a068242f415008d721d031747d8f62c31af99456c6d5991974"
+    },
+    {
+      "path": "preview/H5_mic_full_mount_threequarter.png",
+      "bytes": 736004,
+      "sha256": "839db6e751fcc242f1df5e3fcb4f66f97d133aac2a9fa9ef9f8bc9c350a07212"
+    },
+    {
+      "path": "preview/H5_mic_tight_mount_front.png",
+      "bytes": 769894,
+      "sha256": "6c58385c794ec030af93b1a7035af5d43a64a0b4847e2a8f7f402182db2824e0"
+    },
+    {
+      "path": "preview/H5_mic_tight_mount_side.png",
+      "bytes": 714860,
+      "sha256": "46f2309997a0a4bde016abe7193b1c085f39df31392d0e7decc51081f664cde3"
+    },
+    {
+      "path": "preview/H5_mic_tight_mount_threequarter.png",
+      "bytes": 735913,
+      "sha256": "6bfb4772eeb5517719deb655ed93d35b60aba3781b3864968b1dd07dc904f593"
+    },
+    {
+      "path": "preview/H5_rear.png",
+      "bytes": 994057,
+      "sha256": "5fafc30476d05b9a74b632473f888f407662c414d44258add836e684c38af8fc"
+    },
+    {
+      "path": "preview/H5_side.png",
+      "bytes": 988413,
+      "sha256": "bd0187889eb1706afad0b2175ede5382084eff4fd099ac553c4599bf937910f5"
+    },
+    {
+      "path": "preview_actual_harness.py",
+      "bytes": 4034,
+      "sha256": "8b04eae7aad7fb956a83213bc9f4ad517204c6d096abbdff51fc66dd4dfb068c"
+    },
+    {
+      "path": "preview_actual_mount.py",
+      "bytes": 3979,
+      "sha256": "6dd0694fd433723472fb81c4cb3db28e77526cbfbb8d6682884337d8b080ce99"
+    },
+    {
+      "path": "preview_full_mount.py",
+      "bytes": 3667,
+      "sha256": "ac908fe124920addb1b3f377ddde73e889df87e8821e0a4c9252a9cf6c1ced55"
+    },
+    {
+      "path": "preview_tight_mount.py",
+      "bytes": 3701,
+      "sha256": "2d4cfc90aa7f778ccdd0cb1cdc2ce9caccde3985741ad8f05b30a4f8588dfbc7"
+    },
+    {
+      "path": "probe_H5_head_mics.py",
+      "bytes": 3122,
+      "sha256": "49aafd9e2d3a177495379421400dbeeca882b06f018cc9910d09f63dc5e1a12c"
+    },
+    {
+      "path": "probe_H5_inclined_mounts.py",
+      "bytes": 4086,
+      "sha256": "5765f78eea189738d1e4aaf2269257bb3c71dc914b6a24d261fab963f604c048"
+    },
+    {
+      "path": "probe_H5_mic_mounts.py",
+      "bytes": 2453,
+      "sha256": "f18c48e3587f9bbdafef41d04fbb197f5cb0626106a58ca9839f8c120b3c9fde"
+    },
+    {
+      "path": "probe_H5_mics.py",
+      "bytes": 5004,
+      "sha256": "62529bd2911ee8b3d558caf645e7d4d271a9cace79f1a882282455eb435148a8"
+    },
+    {
+      "path": "readback.log",
+      "bytes": 281,
+      "sha256": "37b37fb5cdc14c2e9d35eeec9f3f22bfb8837a355e63880c7f2a108fd34e1165"
+    },
+    {
+      "path": "readback_final_four_low_parts.py",
+      "bytes": 3573,
+      "sha256": "6a194690549d0ed7e16405a7286a9041e4aa71a3d012628a104c75203a9b4e83"
+    },
+    {
+      "path": "readback_H5.py",
+      "bytes": 5045,
+      "sha256": "00fc0dbd12c0323d9c27f37145c9356d0784321c2edcf87581ee5a5bd32ba0c2"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6573,
+      "sha256": "267ff9613673579c24ea48526fe92fe718b5bac293e8ad63b4c97b51f282edc5"
+    },
+    {
+      "path": "rebuild_grille_cover_clean.py",
+      "bytes": 5021,
+      "sha256": "b600c2974432acca39df4090e37923d2172c2fce5b1e795106641d0a0a6de5b7"
+    },
+    {
+      "path": "repattern_grille_cover.py",
+      "bytes": 3227,
+      "sha256": "77e24ee66ef047716e6f7d3e52f8fcdfa2eb9d13236884ae91d253b7889c696b"
+    },
+    {
+      "path": "restore_mic_contact_geometry.py",
+      "bytes": 1651,
+      "sha256": "0c7c0f080f90777950b0b018e4161b1929437b4c0592c67fc10322110df68a8e"
+    },
+    {
+      "path": "sample_grille_clearance_field.py",
+      "bytes": 1354,
+      "sha256": "13743d87f9ab23c72fe515febde8923bbb3886c93bfd3ccd370ccb2a38ee30f9"
+    },
+    {
+      "path": "sample_mic_surface_seats.py",
+      "bytes": 1377,
+      "sha256": "e371715b9ff4b399e043e21cfe76c06ef7695bbd52fc6990191ed63e8944e3a3"
+    },
+    {
+      "path": "select_microphone_candidate.py",
+      "bytes": 2137,
+      "sha256": "95a1397f84c6f2c9d90fcb65932d577ecea6d1918568767370ce77901c6105f7"
+    },
+    {
+      "path": "select_tight_microphones.py",
+      "bytes": 1895,
+      "sha256": "76f2cc8f67cd9434f8f43f8464f440fb1360b2ce7d40ab1faf6f80d4ad324065"
+    },
+    {
+      "path": "skirt_boundary_analysis.py",
+      "bytes": 927,
+      "sha256": "881607abf2480c9b69c99ce5c22740d378d5c8b58d306d710c5b6475e375cdab"
+    },
+    {
+      "path": "sync_final_four_low_parts.py",
+      "bytes": 9202,
+      "sha256": "cbc3af576b169298294b7d1e73c273401e7238be92f751872674ade9b2227ff3"
+    },
+    {
+      "path": "sync_final_shell_metadata.py",
+      "bytes": 2208,
+      "sha256": "6fb6064be6d4707138ea7ad5410c797c915f4cd27acbc5bb6ed4933169cd7b18"
+    },
+    {
+      "path": "vent-occlusion.log",
+      "bytes": 1077,
+      "sha256": "c63e6d00fa44d330d4451fe7be33408398d41c3068aeebba89a331968c2f9475"
+    }
+  ]
+}

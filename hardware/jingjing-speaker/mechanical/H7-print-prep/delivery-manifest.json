@@ -1,0 +1,402 @@
+{
+  "status": "FROZEN_PRINT_PREPARATION_CANDIDATE_NOT_PRINTED",
+  "created_utc": "2026-12-06T12:22:43.705188+00:00",
+  "scope": "15 calibration coupons + 19-part process/paint/interface plan. NO frozen character or engineering geometry changes.",
+  "counts": {
+    "coupon_parts": 15,
+    "STEP": 15,
+    "STL": 15,
+    "feature_groups": 66,
+    "production_plastics_planned": 19,
+    "current_files": 49
+  },
+  "current_files": [
+    {
+      "path": "parameters.json",
+      "sha256": "5e2887e23b676a23a5e848581dadba84c00f8368bb0a3d61adfd599eb46043f9",
+      "bytes": 2187
+    },
+    {
+      "path": "build_coupons.py",
+      "sha256": "286ae686633761f0ecc36a72fbd35174a74272860624c6b123de9e4b2214187f",
+      "bytes": 11328
+    },
+    {
+      "path": "build_addendum_coupons.py",
+      "sha256": "acaee7eb0d6bd74a5cf14079a430cafa1bbca4aaaec75447aea36244a3ec14bf",
+      "bytes": 5235
+    },
+    {
+      "path": "coupon-manifest.json",
+      "sha256": "e873445db1d4471792cf62dde320cbaf11f41ac2c17101d0c15480094d2c64bd",
+      "bytes": 42924
+    },
+    {
+      "path": "coupon-addendum-manifest.json",
+      "sha256": "27efc5cbc746f428f95d9eda4d5cd3be48209f389d55af6599206ba92ce0fba1",
+      "bytes": 11929
+    },
+    {
+      "path": "measurement-template.json",
+      "sha256": "e4a85deeeb86899e58aa38f8ac8e4246bf37b84b96e993d36c8afd99bd017a82",
+      "bytes": 39775
+    },
+    {
+      "path": "measurement-addendum-template.json",
+      "sha256": "efba7b1c3c45ed8ce36d07e09a4905598fd5e27401abff89ced18df5b18502f2",
+      "bytes": 8995
+    },
+    {
+      "path": "build_process_plan.py",
+      "sha256": "457bf7c31319f3b74f3aa7047ef4c104478eaa220348c703156d28bd13ab3a87",
+      "bytes": 22021
+    },
+    {
+      "path": "process-plan-19-parts.json",
+      "sha256": "5625a15328dee8c240dff35013bd99defb3b5b6bfc708ff411bbe6464d0f9472",
+      "bytes": 34897
+    },
+    {
+      "path": "process-plan.md",
+      "sha256": "d1fe191efa0a4de30afb875cb796e9d25689113ba3eccb3d51cc7de46fd8fdf6",
+      "bytes": 10878
+    },
+    {
+      "path": "process-sources.json",
+      "sha256": "320af5b8c1690521b172f5c9a20bab231506bacec92676746fd8d440ed4bbb35",
+      "bytes": 2238
+    },
+    {
+      "path": "interface-map.json",
+      "sha256": "b921bab35a3e1a573c2954750871a99baf73c916dc14ab273f53d1b37aad482e",
+      "bytes": 4675
+    },
+    {
+      "path": "known-risks-and-compensation-plan.json",
+      "sha256": "1024b98c5eadcc476d0e12c90ed00b1ed81129a0575d06359f8021a3f4c0e743",
+      "bytes": 2304
+    },
+    {
+      "path": "print-trial-instructions.md",
+      "sha256": "d3a19cfd435b194036a51717d63d3f161de1f3ac19198843b17f19edda51522d",
+      "bytes": 3230
+    },
+    {
+      "path": "render_depth_preview.py",
+      "sha256": "6c017c2c7fe5f47244092da9703e93cb866e7eb2a97e33d2f5608001b44b8488",
+      "bytes": 2824
+    },
+    {
+      "path": "preview/H7_coupon_overview_current.png",
+      "sha256": "4d94f7dee1112d786722e5652dbde9c0f0c50e4cce560d4cd817e55927a97b87",
+      "bytes": 153999
+    },
+    {
+      "path": "evidence/preview-current.json",
+      "sha256": "54eab88335f54c2b43530d4f54035d0664063142dd6181f1fbd2f16d975d4ae6",
+      "bytes": 3073
+    },
+    {
+      "path": "evidence/preview-history.json",
+      "sha256": "a14342d1b232ca9bcedc56f7296a6d24763a95a7976b28282e626d174b148652",
+      "bytes": 387
+    },
+    {
+      "path": "finalize_delivery.py",
+      "sha256": "cad7d1c6be20d2b5d43b878f2a4c07adad4ed5cdfdf4225a2df676417ffe6a57",
+      "bytes": 4598
+    },
+    {
+      "path": "output/C01_locator_holes.step",
+      "sha256": "ced4d4d65a265e6791010e2a98b05d5f816225561e2599bd94ff70c6d395f19c",
+      "bytes": 82079
+    },
+    {
+      "path": "output/C01_locator_holes.stl",
+      "sha256": "9500f304e2a60b47a8814102771531120f2a38a1f7a6b82d6adf7132f4ace2ef",
+      "bytes": 129284
+    },
+    {
+      "path": "output/C02_locator_pin.step",
+      "sha256": "2c8c5b54b590e001ed38d43769257e5d71318a521ecb7eb0ca98e25a1bf7babd",
+      "bytes": 95110
+    },
+    {
+      "path": "output/C02_locator_pin.stl",
+      "sha256": "334c253f1a243bb2b7a47bfef944a157b0d654dc50cbb6906b8a8aa23f3d3b35",
+      "bytes": 30084
+    },
+    {
+      "path": "output/C03_arm_holes.step",
+      "sha256": "00f7625c20f677ad35feab7bf8ddd90ccad84d86d4a87515932840882080e195",
+      "bytes": 111366
+    },
+    {
+      "path": "output/C03_arm_holes.stl",
+      "sha256": "e41143d2184a69dc1b736099805fa1c1baf06e5a5957f8b9b9e299442dbc2286",
+      "bytes": 130884
+    },
+    {
+      "path": "output/C04_arm_pin.step",
+      "sha256": "937780e25032e0cd2992510232e27be19c205f38c167ac379dfd2ab969596917",
+      "bytes": 88029
+    },
+    {
+      "path": "output/C04_arm_pin.stl",
+      "sha256": "b66c3c460905b2825a561366c0a7a202489ccaabbbe68f76f6e19b7f138cd3c9",
+      "bytes": 29684
+    },
+    {
+      "path": "output/C05_M2_captured_nut.step",
+      "sha256": "5c29c6023bd986fa38162019c447e6cf07501145b9da337f05dcdf653945360b",
+      "bytes": 224272
+    },
+    {
+      "path": "output/C05_M2_captured_nut.stl",
+      "sha256": "b6756bc050c937fc628f37eb23fb284fd53afc12d3f9670f6233b38bb4f41f53",
+      "bytes": 263884
+    },
+    {
+      "path": "output/C06_magnet_pockets.step",
+      "sha256": "1fc8f34678a87f7e065935d74bfb57340f81a932c711ec990a7e64d8ad889ec0",
+      "bytes": 131969
+    },
+    {
+      "path": "output/C06_magnet_pockets.stl",
+      "sha256": "a298bfb85560611ba72b16781138ea59bf547cddf06e1178eb3ee24a9cf93e3b",
+      "bytes": 256884
+    },
+    {
+      "path": "output/C07_M2_screw_clearances.step",
+      "sha256": "015d6fcd0c326e1ff416a793814976d15c127ffccdd0449bb4ba586f9f5a5257",
+      "bytes": 108292
+    },
+    {
+      "path": "output/C07_M2_screw_clearances.stl",
+      "sha256": "aad91f99e0deff996ceb9340e2cecf66db5ecda3d9355c46597e79fa98d0fcbd",
+      "bytes": 256684
+    },
+    {
+      "path": "output/C08_tongue_socket_ladder.step",
+      "sha256": "38b585c9e2429d14b28c62e11fc1e0773d6922f00c346d9ff42a5df5905bbe5b",
+      "bytes": 167415
+    },
+    {
+      "path": "output/C08_tongue_socket_ladder.stl",
+      "sha256": "ea6b26f26510d3f3093252c22fbb798352cd28d828e2e767b053966eca07b00e",
+      "bytes": 8884
+    },
+    {
+      "path": "output/C09_tongue_key.step",
+      "sha256": "e11350f90f348b9880ac7ee26f590905c49e47363d0c4bc74e79641bc03d43a7",
+      "bytes": 105953
+    },
+    {
+      "path": "output/C09_tongue_key.stl",
+      "sha256": "519bb16c186665edc2d67614697d01b19f67d9c51f461064a4cfcf2b1700685d",
+      "bytes": 5684
+    },
+    {
+      "path": "output/C10_seam_paint_slits.step",
+      "sha256": "818255ed51597d5ea191291d7509d09a1812ce4b9466a2e93cb6cadbd7eb98b6",
+      "bytes": 136779
+    },
+    {
+      "path": "output/C10_seam_paint_slits.stl",
+      "sha256": "cd94f09696bc2582a3e916e8c05a05b7c56f57b02451fc570c1d0f5f5f379347",
+      "bytes": 7284
+    },
+    {
+      "path": "output/C11_paint_mask_swatch.step",
+      "sha256": "504f4151d8886ad71c9916a7bfad96aeb29ceebeca29cf991df8caae447be354",
+      "bytes": 77140
+    },
+    {
+      "path": "output/C11_paint_mask_swatch.stl",
+      "sha256": "e530ff26c70ab8efff54f2385977b9ca728640bf14287a2cd5c90dbe8f03970e",
+      "bytes": 4084
+    },
+    {
+      "path": "output/C12_thin_feature_challenges.step",
+      "sha256": "223a3e0186fec35c505db30721f9e73be336cb111c3683a3ca9616b9675ddb30",
+      "bytes": 211697
+    },
+    {
+      "path": "output/C12_thin_feature_challenges.stl",
+      "sha256": "0684e51addce1ae63103441053e16957532abd8b80b328797262db8eb6ae1d68",
+      "bytes": 136484
+    },
+    {
+      "path": "output/C13_dual_leg_hole_ladder.step",
+      "sha256": "083a13c6add2f676ef73195c45d833546731bdb0744ecc05e9685e0ac5fce3d1",
+      "bytes": 117071
+    },
+    {
+      "path": "output/C13_dual_leg_hole_ladder.stl",
+      "sha256": "a01b78edc54e6ab5adf1b33833a8827dd398299eb134df0e749d67d02c47f2e6",
+      "bytes": 256084
+    },
+    {
+      "path": "output/C14_dual_leg_pin_key.step",
+      "sha256": "b9e52c6e74cbceb94edd2d1c64c567f79f6b7352dd73e36b1364c62488d47204",
+      "bytes": 77501
+    },
+    {
+      "path": "output/C14_dual_leg_pin_key.stl",
+      "sha256": "a431a2f90dab46f4053ef122c80dfae926f24edb1df42499b656d9443e9250be",
+      "bytes": 54084
+    },
+    {
+      "path": "output/C15_current_neck_M2_baseline.step",
+      "sha256": "e72fdbd6435d222afa253b1544aec62f6b8029ba9c54f8e98334bbf06f2cb820",
+      "bytes": 84343
+    },
+    {
+      "path": "output/C15_current_neck_M2_baseline.stl",
+      "sha256": "f7918adc205ce1acec0600cf755c71a5a11260621a237f8a013272e4fdbade9a",
+      "bytes": 54684
+    }
+  ],
+  "readonly_baseline": [
+    {
+      "id": "P01",
+      "name": "裙电子壳",
+      "path_from_project_root": "mechanical/H6-body/skin/output/parts/H6_skirt_final.stl",
+      "sha256": "2112cc6a7916b7f99a4747bff1abb1f2835d5eaccfe4f842eac64d55f6863dee"
+    },
+    {
+      "id": "P02",
+      "name": "固定前躯壳",
+      "path_from_project_root": "mechanical/H6-body/skin/output/parts/H6_torso_front_final.stl",
+      "sha256": "ab155616f37f9b30325c47b0569970b0ee7c40667ec7fdc403a5b31565638047"
+    },
+    {
+      "id": "P03",
+      "name": "中央后躯检修片",
+      "path_from_project_root": "mechanical/H6-body/skin/output/parts/H6_torso_rear_final.stl",
+      "sha256": "a2f1e95f3d497b31a0084f7044b097ae8f041e0077e8f886ed7d60d8a896c6c2"
+    },
+    {
+      "id": "P04",
+      "name": "曲背盖与已认可大鲸尾",
+      "path_from_project_root": "mechanical/H6T-tail/output/H6T_P04_tail_enlarged_R4.stl",
+      "sha256": "f4593dfa64da7642cf94018b377c9024fcd2ecc273470383999d1e817eea25f7"
+    },
+    {
+      "id": "P05",
+      "name": "可拆承压边框",
+      "path_from_project_root": "mechanical/H6-body/skin/output/parts/H6_removable_bezel_final.stl",
+      "sha256": "704a14aaa1559ac82d9e9ce735d6e5a89693c5bed14355e39704b71414795fa3"
+    },
+    {
+      "id": "P06",
+      "name": "左臂袖/手",
+      "path_from_project_root": "mechanical/H6-body/skin/output/parts/H6_left_arm_final.stl",
+      "sha256": "4aa105f6ee1832ffc8655a81f883d84f8a7f8744fe053be8d996868c37e8250b"
+    },
+    {
+      "id": "P07",
+      "name": "右臂袖/手",
+      "path_from_project_root": "mechanical/H6-body/skin/output/parts/H6_right_arm_final.stl",
+      "sha256": "04d13cf678bc214145d9f9a8d601bdca6d66dbf04a63b2ecfbee263f3346f70e"
+    },
+    {
+      "id": "P08",
+      "name": "左腿鞋",
+      "path_from_project_root": "mechanical/H6-body/skin/output/parts/H6_left_leg_shoe_final.stl",
+      "sha256": "ef8eb5b04daa5364f50600764812a05f6ecaf79fab12e4dbe4d424f2a6141db9"
+    },
+    {
+      "id": "P09",
+      "name": "右腿鞋",
+      "path_from_project_root": "mechanical/H6-body/skin/output/parts/H6_right_leg_shoe_final.stl",
+      "sha256": "120bcfdd07d20df7c54d7449442d09ca6accce6e4159923f18db0eb4247183dc"
+    },
+    {
+      "id": "P10",
+      "name": "脸颈主芯",
+      "path_from_project_root": "mechanical/H6-body/skin/output/parts/H6_head_core_final.stl",
+      "sha256": "f91ec86062be9b2294d7f27806aee70ada5869bb0e645364647470f8c8e2affc"
+    },
+    {
+      "id": "P11",
+      "name": "前刘海与左前束",
+      "path_from_project_root": "mechanical/H6-body/skin/output/parts/H6_front_bang_leftlock_final.stl",
+      "sha256": "f6c3f87c6f051ca496e0f2fcaee43d2b68be3b0347d07ac8934638c3763050a1"
+    },
+    {
+      "id": "P12",
+      "name": "右前发束",
+      "path_from_project_root": "mechanical/H6-body/skin/output/parts/H6_right_frontlock_final.stl",
+      "sha256": "2a25c342b3c619e87375f193a4131a7e9022abe20f9a9dbed56de41c289909b6"
+    },
+    {
+      "id": "P13",
+      "name": "可拆后长发",
+      "path_from_project_root": "mechanical/H6-body/skin/output/parts/H6_rear_hair_final.stl",
+      "sha256": "bc05db57b5e1f2de7f4e05b4e7f7fa798feb476819fab5ac9a39a2b078f2087c"
+    },
+    {
+      "id": "E01",
+      "name": "内承载框/声杯/腿销",
+      "path_from_project_root": "mechanical/H6-body/internals/H6_01_carrier_with_leg_keys.stl",
+      "sha256": "97750ad19d61ff6e7acfbf18854f3f32b64ccf0b67efcc1d94319df484b63fc5"
+    },
+    {
+      "id": "E02",
+      "name": "可拆音板/支架托盘",
+      "path_from_project_root": "mechanical/H6-body/internals/H4_02_removable_audio_stand_cradle.stl",
+      "sha256": "7f7bfb92261feabb3a4ecbc5cbc788353ea3370b0af3760622ba4dc2abd7cade"
+    },
+    {
+      "id": "E03",
+      "name": "左Mic后压片",
+      "path_from_project_root": "mechanical/H6-body/harness/H5_MicLeft_MIC_rear_pressure_plate.stl",
+      "sha256": "19dbd6bd2171cae6f628005b7bf283c4443039ae00d33f676ba8685848415db9"
+    },
+    {
+      "id": "E04",
+      "name": "右Mic后压片",
+      "path_from_project_root": "mechanical/H6-body/harness/H5_MicRight_MIC_rear_pressure_plate.stl",
+      "sha256": "e2646275bd0c9cf568d55a01aaaa33b27962930f45363be2bb4f4373dd6a937e"
+    },
+    {
+      "id": "E05",
+      "name": "底座上壳",
+      "path_from_project_root": "mechanical/H6-body/support/output/S6_01_upper_case.stl",
+      "sha256": "e0d0ca19ecfcaed2f8e025be132fd549ea421bde5ebdbcc969b43feb733572f5"
+    },
+    {
+      "id": "E06",
+      "name": "底座下盖",
+      "path_from_project_root": "mechanical/H6-body/support/output/S6_02_bottom_cover.stl",
+      "sha256": "e7d7a48b06c7aa6c055449410a09aec6eed235d2fc1f92e1608a4e09f419636f"
+    }
+  ],
+  "role_geometry_changed": false,
+  "global_scale_applied": false,
+  "measured_results_present": false,
+  "manufacturing_release": false,
+  "independent_review_locations": [
+    "verification/h7/coupons-independent.json",
+    "verification/h7/coupons-addendum-independent.json",
+    "verification/h7/tolerance-budget-independent.json"
+  ],
+  "history_not_current": [
+    {
+      "path": "evidence/history/H7_coupon_overview_painter_artifact.png",
+      "reason": "Renderer sorting artifact, not a printable part"
+    },
+    {
+      "path": "render_coupon_preview.py",
+      "reason": "Superseded preview renderer; retained for evidence only"
+    }
+  ],
+  "limits": [
+    "Actual resin SKU/machine/layer/wash/cure remain undecided.",
+    "Clearances are calibration choices, not guaranteed fits.",
+    "C05 large pockets can lose antirotation; C13 .4 radial leaves 1.2 mm web.",
+    "No actual support/slice files, full-body tolerance compensation or new role-part manufacturing approval.",
+    "H6/H6T/H1E and old deliverables remain read-only."
+  ]
+}

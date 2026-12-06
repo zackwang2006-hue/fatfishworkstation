@@ -1,0 +1,283 @@
+{
+  "revision": "S2 concept",
+  "fabrication_ready": false,
+  "user_appearance_approved": false,
+  "files": [
+    {
+      "path": "mechanical/H3S-stability/design/build_support.py",
+      "bytes": 6644,
+      "sha256": "e0d8c8a267ae640566468bdc904a8be94d56f841f98b7f762119ca606b83e938"
+    },
+    {
+      "path": "mechanical/H3S-stability/design/compose_review.py",
+      "bytes": 1366,
+      "sha256": "8fb9ea9e042beb54a243500ced36aad150dd8da49b6f978092d616a01a50956f"
+    },
+    {
+      "path": "mechanical/H3S-stability/design/fix_support_framing.py",
+      "bytes": 1150,
+      "sha256": "4abf275e4c159e0385fe0d24e2ce598e909a93c3af05d7989e747d845a6cf82d"
+    },
+    {
+      "path": "mechanical/H3S-stability/design/parameters.json",
+      "bytes": 1895,
+      "sha256": "aa5091a6834beaf0749f6255659a57b071e2edb3d69a7435b4424cee13703433"
+    },
+    {
+      "path": "mechanical/H3S-stability/design/README.md",
+      "bytes": 4570,
+      "sha256": "ed4e7680a54445f375242446755c7fe80a0537f29b1705265895fe1d90200f26"
+    },
+    {
+      "path": "mechanical/H3S-stability/design/render_support.py",
+      "bytes": 3998,
+      "sha256": "ea81d16b03bda18b9c5c9bc8cb95fa714c580b5776236d7aa0d7798cc79afa0a"
+    },
+    {
+      "path": "mechanical/H3S-stability/design/saved-scene-readback.json",
+      "bytes": 9147,
+      "sha256": "679bc9cf3c2a1a5d2914d583e006d3b87988ec2e23904504f32007fc7699c0cb"
+    },
+    {
+      "path": "mechanical/H3S-stability/design/spine-section-screen.json",
+      "bytes": 2629,
+      "sha256": "c007099f7a989ee58a07da7ae93ad09a4c9450914f23aaba0017a984e6e2f883"
+    },
+    {
+      "path": "mechanical/H3S-stability/design/support-cad-report.json",
+      "bytes": 13643,
+      "sha256": "9c69665d232805529db35c8f0314ac583b2d8878a6c44955ea7e1d670e21339c"
+    },
+    {
+      "path": "mechanical/H3S-stability/design/verify_assembly_scene.py",
+      "bytes": 2272,
+      "sha256": "e3a164d13306234f2f027d3ff8fe59f1cbd30d531e43c1bcbb77f03807549d54"
+    },
+    {
+      "path": "mechanical/H3S-stability/design/output/01_base_upper_shell.step",
+      "bytes": 277689,
+      "sha256": "fcd4c448fcc9acd5ecace61ef1b898dff3d7e6d3ca725d69de13a1e3f46eafd7"
+    },
+    {
+      "path": "mechanical/H3S-stability/design/output/01_base_upper_shell.stl",
+      "bytes": 392884,
+      "sha256": "059a81b9aed2e77a6105d6095eb2989919ebad286594ebedbca96a41276740e2"
+    },
+    {
+      "path": "mechanical/H3S-stability/design/output/02_base_bottom_cover.step",
+      "bytes": 148259,
+      "sha256": "e8d08ce0333bbce1b7d5e9e89a4834c9fcd1d63bdd79e506b19536a39082f921"
+    },
+    {
+      "path": "mechanical/H3S-stability/design/output/02_base_bottom_cover.stl",
+      "bytes": 334284,
+      "sha256": "e75bafaaf3783ae612d5977e8e1e2573618349d087305d31ccfc8f60fce0834f"
+    },
+    {
+      "path": "mechanical/H3S-stability/design/output/03_steel_ballast_plate.step",
+      "bytes": 51015,
+      "sha256": "d91f4f4dde8024bf1754aad0feb1866ffd69f3a1992b89b4f01c4eeba31c6a45"
+    },
+    {
+      "path": "mechanical/H3S-stability/design/output/03_steel_ballast_plate.stl",
+      "bytes": 127884,
+      "sha256": "718fae1055435a2bfd87318f32e2c1d39f6e68a77b9882a0a45c62f5738e0dcf"
+    },
+    {
+      "path": "mechanical/H3S-stability/design/output/04_rear_angle_mount.step",
+      "bytes": 58094,
+      "sha256": "bcb7ab77c094d3982c00b8ffd533bd0531e3e0e6cbd39f14f282a432a123fdf3"
+    },
+    {
+      "path": "mechanical/H3S-stability/design/output/04_rear_angle_mount.stl",
+      "bytes": 153884,
+      "sha256": "65eeaa6a5bfbef9ad61b0900a6ea92f3cdd7315619168c5855ec1172bb536542"
+    },
+    {
+      "path": "mechanical/H3S-stability/design/output/05_rear_steel_spine.step",
+      "bytes": 34399,
+      "sha256": "c6be1fbdd979355fa01f84c11b3c9c47427504a7e577b0843cf2ccdfb7f078d3"
+    },
+    {
+      "path": "mechanical/H3S-stability/design/output/05_rear_steel_spine.stl",
+      "bytes": 102284,
+      "sha256": "b08ead06585bf8b8defa0bf492533b2e483bbf051a86bef2b5b106c791582be2"
+    },
+    {
+      "path": "mechanical/H3S-stability/design/output/06_foot_pad_1.step",
+      "bytes": 5692,
+      "sha256": "e54d2121cda49770b57340b039135ae2f14021b988ac22eb17f8ef610c60d113"
+    },
+    {
+      "path": "mechanical/H3S-stability/design/output/06_foot_pad_1.stl",
+      "bytes": 25084,
+      "sha256": "6f52b31686ab8eb9d01e01b5a40d29753430c648b7cb762f6ab77eb0951dc257"
+    },
+    {
+      "path": "mechanical/H3S-stability/design/output/06_foot_pad_2.step",
+      "bytes": 5684,
+      "sha256": "56beb107ac28993301aaaaa44ad8d2abc881f113b8466656578b87f10fb21a78"
+    },
+    {
+      "path": "mechanical/H3S-stability/design/output/06_foot_pad_2.stl",
+      "bytes": 25084,
+      "sha256": "2cfe5744f6adfbd07183f53eeeb5d5233319a54213a10fb85abee010cf74c72f"
+    },
+    {
+      "path": "mechanical/H3S-stability/design/output/06_foot_pad_3.step",
+      "bytes": 5716,
+      "sha256": "24ff7b944909f4df7c8a5f340e373dab207440623290c26a0a9f822dfd96473d"
+    },
+    {
+      "path": "mechanical/H3S-stability/design/output/06_foot_pad_3.stl",
+      "bytes": 25084,
+      "sha256": "bd765d0e3d9d4a0b912bfd9f55e4ae698a24224de885a13cfb66c955a027d1ff"
+    },
+    {
+      "path": "mechanical/H3S-stability/design/output/06_foot_pad_4.step",
+      "bytes": 5712,
+      "sha256": "72d113d1767498e061abe5e0b00a88ac00b282b7cb50e2066419e669fd112bc7"
+    },
+    {
+      "path": "mechanical/H3S-stability/design/output/06_foot_pad_4.stl",
+      "bytes": 25084,
+      "sha256": "d4360bafdebeda4a6c25cf2d8fdc6602551baa76aa0578eb6b393e968f605df4"
+    },
+    {
+      "path": "mechanical/H3S-stability/design/output/07_low_cable_tie_bridge.step",
+      "bytes": 30082,
+      "sha256": "20da65494a467f217476e78d36ed46b2353c739ffc3243aca62a4ca72d8c0dfb"
+    },
+    {
+      "path": "mechanical/H3S-stability/design/output/07_low_cable_tie_bridge.stl",
+      "bytes": 1684,
+      "sha256": "ce47a6b5caaa5423b8066a4e436fbc8033b4c507e438fee87abe38f6180f39e0"
+    },
+    {
+      "path": "mechanical/H3S-stability/design/output/08_levelling_stud_1.step",
+      "bytes": 9541,
+      "sha256": "3d5fd5805bb3143ab8e7dede1b9300fd695de6305f4c9d2c58bc9430ea161e1b"
+    },
+    {
+      "path": "mechanical/H3S-stability/design/output/08_levelling_stud_1.stl",
+      "bytes": 50284,
+      "sha256": "c294bd88e13374a014839730b0bdc02040d6015b3e003eb75a8acc5e0c3d95d2"
+    },
+    {
+      "path": "mechanical/H3S-stability/design/output/08_levelling_stud_2.step",
+      "bytes": 9528,
+      "sha256": "227f82acd5ab8ba1883feadd875e90e944c8fea0b2e1cc740b5642d7e8e984b5"
+    },
+    {
+      "path": "mechanical/H3S-stability/design/output/08_levelling_stud_2.stl",
+      "bytes": 50284,
+      "sha256": "593eda039e4bbf96ee26232b6b97c5ac327569e1f3921427b7b36bbf3ae41915"
+    },
+    {
+      "path": "mechanical/H3S-stability/design/output/08_levelling_stud_3.step",
+      "bytes": 9528,
+      "sha256": "1844992ad832f38f5ed14c2ed7c5f212790759d3bb26e92aaf484954540232c4"
+    },
+    {
+      "path": "mechanical/H3S-stability/design/output/08_levelling_stud_3.stl",
+      "bytes": 50284,
+      "sha256": "807a96d6d25e7b9034dda15be6ba5bcb841ffc810b72a8fd3be818da701efbfe"
+    },
+    {
+      "path": "mechanical/H3S-stability/design/output/08_levelling_stud_4.step",
+      "bytes": 9513,
+      "sha256": "4e6ae19479dc69baa8743a728116fd9831b020904b9d4732c7b7bb5856437e53"
+    },
+    {
+      "path": "mechanical/H3S-stability/design/output/08_levelling_stud_4.stl",
+      "bytes": 50284,
+      "sha256": "28e688e6f216cd2319a50e287f0d88e96a1d0ac493d4b9ab687a9e84c7928bf8"
+    },
+    {
+      "path": "mechanical/H3S-stability/design/output/09_captive_nut_1.step",
+      "bytes": 28369,
+      "sha256": "9aa8e7c6129dc5c7de9d71c7cb264d5096b27c3d18856377ca4f568c0f35387e"
+    },
+    {
+      "path": "mechanical/H3S-stability/design/output/09_captive_nut_1.stl",
+      "bytes": 26484,
+      "sha256": "818669ceccce9cb4aff785ca22d795b566dede7ea46a5a7650a6b4bd25b09527"
+    },
+    {
+      "path": "mechanical/H3S-stability/design/output/09_captive_nut_2.step",
+      "bytes": 28363,
+      "sha256": "4fdbbaf9b6bfd5ae87aecd0f76e8d74d493a7cbda909084ed21dffcc2b8934b3"
+    },
+    {
+      "path": "mechanical/H3S-stability/design/output/09_captive_nut_2.stl",
+      "bytes": 26484,
+      "sha256": "e9fd8ec8e99a81c860c6c54eaef9020fed7070cf3e540a0d791acbbfa22438e7"
+    },
+    {
+      "path": "mechanical/H3S-stability/design/output/09_captive_nut_3.step",
+      "bytes": 28329,
+      "sha256": "c47fea29136a78815c60c0a6221392ab99c62b4e29de94b11150c15f6ed138cf"
+    },
+    {
+      "path": "mechanical/H3S-stability/design/output/09_captive_nut_3.stl",
+      "bytes": 26484,
+      "sha256": "78ab753791442368edadb2d1fb5eab8ac1e158aa88e3fe3cbd2acabcc0135e13"
+    },
+    {
+      "path": "mechanical/H3S-stability/design/output/09_captive_nut_4.step",
+      "bytes": 28321,
+      "sha256": "89bbdeaf049babe091a0b8417ee27400cbfbddc874be24e4bc4ac6c8afa81e5c"
+    },
+    {
+      "path": "mechanical/H3S-stability/design/output/09_captive_nut_4.stl",
+      "bytes": 26484,
+      "sha256": "b34795b55810393f8e2c54141fb8dd33e340f75cf42cc5c470f63ede99ba09ba"
+    },
+    {
+      "path": "mechanical/H3S-stability/design/output/S2_character_support_concept.blend",
+      "bytes": 30215438,
+      "sha256": "8d5b29fff611472d9450ab09e0539eb46987599c5072506bbfc3973052fe6603"
+    },
+    {
+      "path": "mechanical/H3S-stability/design/output/S2_support_assembly.step",
+      "bytes": 815531,
+      "sha256": "4f0c404d79998e3384e4f3b2c45b71da3f579c516749979e9e7ecacc53a66a43"
+    },
+    {
+      "path": "mechanical/H3S-stability/design/preview/S2_character_rear.png",
+      "bytes": 1310491,
+      "sha256": "7c7d02f9d7ba38716d68b52c260f4ec8d985f62842e9cce29c373168d98b83e5"
+    },
+    {
+      "path": "mechanical/H3S-stability/design/preview/S2_character_side.png",
+      "bytes": 1281064,
+      "sha256": "64a090f99b5893d10217ceb3686c1b085b34eb42c0d2f39323a35ae2cc95f0fa"
+    },
+    {
+      "path": "mechanical/H3S-stability/design/preview/S2_character_threequarter.png",
+      "bytes": 1337291,
+      "sha256": "98de25d0042665590e9968020d52c686610f24a62806fe32f12b67cbbac1c4f1"
+    },
+    {
+      "path": "mechanical/H3S-stability/design/preview/S2_support_only.png",
+      "bytes": 1027513,
+      "sha256": "adec762a92782a0ed7862d806d900f906b7a7ea0c158f7c654e47c8e894de1d5"
+    },
+    {
+      "path": "mechanical/H3S-stability/design/preview/S2_support_review.png",
+      "bytes": 698439,
+      "sha256": "7a41565dc4deb86476d7316ccb68be12d009ef07303219e32878cc2e70fa4ef7"
+    }
+  ],
+  "file_count": 53,
+  "checks": [
+    "18 valid single-solid STEP files reimported",
+    "No volumetric overlap among modelled stand parts",
+    "Saved Blender scene contains18 CAD-scaled stand meshes and66 unchanged face-candidate character meshes"
+  ],
+  "limits": [
+    "Character internal attachment is not built",
+    "Static stability is conditional on declared mass ranges, rigid attachment and four loaded feet",
+    "Physical contact, friction, dynamic loads, material grade, screw joints and print/machining DFM unverified"
+  ]
+}

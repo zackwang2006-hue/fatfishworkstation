@@ -1,0 +1,507 @@
+{
+  "status": "AUTHOR_ACTUAL_PRINTS_AND_MAGNETS_FINITE_PATH_NOT_FULL_ASSEMBLY_INDEPENDENT_RELEASE",
+  "sources": [
+    {
+      "path": "verification/h6/candidate-static-print-index.json",
+      "sha256": "2a446c394c3add0b4f5b28684215fbb699632801f246d307c8503d90920564d9"
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_skirt_lower_panel_service.stl",
+      "sha256": "1eb462d05f2e6a2523254d7fd5c7ea726360ef728685f3e94d03041e192e306a"
+    },
+    {
+      "path": "mechanical/H6-body/joints/output/H6_front_dressed_service_final.stl",
+      "sha256": "ab155616f37f9b30325c47b0569970b0ee7c40667ec7fdc403a5b31565638047"
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_torso_rear_final.stl",
+      "sha256": "92c28b3d8c35230cac974323d0ee07d78fa2273f6834dbe2e6d54673d3312b81"
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_curved_cover_lower_panel_service.stl",
+      "sha256": "c5bfeca4404abdbf187cd4eb52c498ea9664f0e2c5c2c748016d67e387f0279c"
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_removable_bezel_final.stl",
+      "sha256": "704a14aaa1559ac82d9e9ce735d6e5a89693c5bed14355e39704b71414795fa3"
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_left_arm_final.stl",
+      "sha256": "4aa105f6ee1832ffc8655a81f883d84f8a7f8744fe053be8d996868c37e8250b"
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_right_arm_final.stl",
+      "sha256": "04d13cf678bc214145d9f9a8d601bdca6d66dbf04a63b2ecfbee263f3346f70e"
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_left_leg_shoe_final.stl",
+      "sha256": "ef8eb5b04daa5364f50600764812a05f6ecaf79fab12e4dbe4d424f2a6141db9"
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_right_leg_shoe_final.stl",
+      "sha256": "120bcfdd07d20df7c54d7449442d09ca6accce6e4159923f18db0eb4247183dc"
+    },
+    {
+      "path": "mechanical/H6-body/head-service/output/H6_head_core_front_release_closed.stl",
+      "sha256": "026e6a2c9313956a6c9e0ad69ee746769c1d4961dc882ed0cf705ce3617ef948"
+    },
+    {
+      "path": "mechanical/H6-body/head-service/output/H6_bang_front_release_candidate.stl",
+      "sha256": "53ed3568c5333e173a63a47b455acc19cd927e27b6ddca9f3c0eb465bf5479c8"
+    },
+    {
+      "path": "mechanical/H6-body/head-service/output/H6_rightlock_front_release_candidate.stl",
+      "sha256": "cc5841ffe9989a2edd55e7ad329aaa8c5895a2da6750dd6dd9fe0c441f6b0137"
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_rear_hair_final.stl",
+      "sha256": "e8a6b0eab4bf5102ef0865e531332e148ed67b76672ed0292267d40196f3eb01"
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_bang_magnet.stl",
+      "sha256": "47b54c58e00525852d1a453bdbcbb2a48f07151911d932e9567c62238ba495fc"
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_head_bang_magnet.stl",
+      "sha256": "d24e25a0071226621513b5c58bd57f5476243aefb9b482d63b3c6c424bf26fb4"
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_rightlock_magnet.stl",
+      "sha256": "68758337322296df679b941339fc9a61a30291486f520bdf6ff3b96385517d82"
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_head_rightlock_magnet.stl",
+      "sha256": "d12008371127a1e067ac6fe3ca6fe10a49191a6c60e3a023b5ad2cddb2c6ab41"
+    }
+  ],
+  "results": [
+    {
+      "id": "RIGHT_FIRST_MINUS_Y",
+      "moving": [
+        "H6_rightlock_magnet",
+        "right_frontlock"
+      ],
+      "start_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "end_mm": [
+        0.0,
+        -35.0,
+        0.0
+      ],
+      "samples": 141,
+      "step_mm": 0.25,
+      "fixed": [
+        "H6_bang_magnet",
+        "H6_head_bang_magnet",
+        "H6_head_rightlock_magnet",
+        "bezel",
+        "front_bang_leftlock",
+        "head_core",
+        "left_arm",
+        "left_leg_shoe",
+        "rear_cover",
+        "rear_hair",
+        "right_arm",
+        "right_leg_shoe",
+        "skirt",
+        "torso_front",
+        "torso_rear"
+      ],
+      "failures": [
+        {
+          "moving": "H6_rightlock_magnet",
+          "fixed": "head_core",
+          "volume_mm3": 0.0595289503668363,
+          "translation_mm": [
+            0.0,
+            -1.7499999999999998,
+            0.0
+          ],
+          "intersection_bounds_mm": [
+            17.0,
+            -2.649999976158142,
+            249.89293139797195,
+            17.549887775821958,
+            -2.5,
+            251.3919916367886
+          ]
+        },
+        {
+          "moving": "H6_rightlock_magnet",
+          "fixed": "front_bang_leftlock",
+          "volume_mm3": 0.01920306047934706,
+          "translation_mm": [
+            0.0,
+            -6.25,
+            0.0
+          ],
+          "intersection_bounds_mm": [
+            17.07798056993805,
+            -7.149999976158142,
+            249.67810253188387,
+            17.635463082829776,
+            -6.828031629012815,
+            250.2304243764273
+          ]
+        },
+        {
+          "moving": "right_frontlock",
+          "fixed": "head_core",
+          "volume_mm3": 0.15833147092607047,
+          "translation_mm": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "intersection_bounds_mm": [
+            17.100000381469727,
+            -2.6999999420957304,
+            252.1005883829462,
+            17.873404117173834,
+            -2.5,
+            253.94163448809917
+          ]
+        },
+        {
+          "moving": "right_frontlock",
+          "fixed": "front_bang_leftlock",
+          "volume_mm3": 0.0625089572898174,
+          "translation_mm": [
+            0.0,
+            -1.5,
+            0.0
+          ],
+          "intersection_bounds_mm": [
+            16.852365131235892,
+            -12.147056086257209,
+            234.55310332578773,
+            17.50103196149421,
+            -6.422638416290283,
+            249.68952935461658
+          ]
+        }
+      ],
+      "small_residuals": [],
+      "boolean_calls": 345
+    },
+    {
+      "id": "LEFT_SECOND_MINUS_Y",
+      "moving": [
+        "H6_bang_magnet",
+        "front_bang_leftlock"
+      ],
+      "start_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "end_mm": [
+        0.0,
+        -35.0,
+        0.0
+      ],
+      "samples": 141,
+      "step_mm": 0.25,
+      "fixed": [
+        "H6_head_bang_magnet",
+        "H6_head_rightlock_magnet",
+        "bezel",
+        "head_core",
+        "left_arm",
+        "left_leg_shoe",
+        "rear_cover",
+        "rear_hair",
+        "right_arm",
+        "right_leg_shoe",
+        "skirt",
+        "torso_front",
+        "torso_rear"
+      ],
+      "failures": [
+        {
+          "moving": "front_bang_leftlock",
+          "fixed": "head_core",
+          "volume_mm3": 0.016738666936207697,
+          "translation_mm": [
+            0.0,
+            -2.0,
+            0.0
+          ],
+          "intersection_bounds_mm": [
+            -17.71812270967191,
+            -2.959439195395652,
+            258.2248847601794,
+            -17.41255760192871,
+            -2.5,
+            259.9463425805602
+          ]
+        }
+      ],
+      "small_residuals": [],
+      "boolean_calls": 568
+    },
+    {
+      "id": "REAR_RELEASE_KEYS_Y4",
+      "moving": [
+        "rear_hair"
+      ],
+      "start_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "end_mm": [
+        0.0,
+        4.0,
+        0.0
+      ],
+      "samples": 17,
+      "step_mm": 0.25,
+      "fixed": [
+        "H6_head_bang_magnet",
+        "H6_head_rightlock_magnet",
+        "bezel",
+        "head_core",
+        "left_arm",
+        "left_leg_shoe",
+        "rear_cover",
+        "right_arm",
+        "right_leg_shoe",
+        "skirt",
+        "torso_front",
+        "torso_rear"
+      ],
+      "failures": [],
+      "small_residuals": [
+        {
+          "moving": "rear_hair",
+          "fixed": "torso_rear",
+          "peak_mm3": 5.205406661873299e-05,
+          "at_mm": [
+            0.0,
+            0.25,
+            0.0
+          ]
+        },
+        {
+          "moving": "rear_hair",
+          "fixed": "right_arm",
+          "peak_mm3": 0.0004041893194989463,
+          "at_mm": [
+            0.0,
+            3.75,
+            0.0
+          ]
+        }
+      ],
+      "boolean_calls": 153
+    },
+    {
+      "id": "REAR_RAISE_Z2_AFTER_KEYS",
+      "moving": [
+        "rear_hair"
+      ],
+      "start_mm": [
+        0.0,
+        4.0,
+        0.0
+      ],
+      "end_mm": [
+        0.0,
+        4.0,
+        2.0
+      ],
+      "samples": 9,
+      "step_mm": 0.25,
+      "fixed": [
+        "H6_head_bang_magnet",
+        "H6_head_rightlock_magnet",
+        "bezel",
+        "head_core",
+        "left_arm",
+        "left_leg_shoe",
+        "rear_cover",
+        "right_arm",
+        "right_leg_shoe",
+        "skirt",
+        "torso_front",
+        "torso_rear"
+      ],
+      "failures": [
+        {
+          "moving": "rear_hair",
+          "fixed": "left_arm",
+          "volume_mm3": 0.10206170905344805,
+          "translation_mm": [
+            0.0,
+            4.0,
+            0.25
+          ],
+          "intersection_bounds_mm": [
+            -33.76397015519557,
+            9.067846800646974,
+            175.660561515938,
+            -32.51722262285134,
+            10.27121285914956,
+            176.97744140427946
+          ]
+        },
+        {
+          "moving": "rear_hair",
+          "fixed": "right_arm",
+          "volume_mm3": 0.015938115239986343,
+          "translation_mm": [
+            0.0,
+            4.0,
+            0.25
+          ],
+          "intersection_bounds_mm": [
+            32.71214174359847,
+            9.185485551350522,
+            176.50380982196876,
+            33.748998308834764,
+            10.296812512031154,
+            177.2995755146561
+          ]
+        },
+        {
+          "moving": "rear_hair",
+          "fixed": "head_core",
+          "volume_mm3": 0.08605379023833425,
+          "translation_mm": [
+            0.0,
+            4.0,
+            0.75
+          ],
+          "intersection_bounds_mm": [
+            -16.539709091186523,
+            15.07000597245559,
+            249.12451823248213,
+            16.502092361450195,
+            15.946686081299541,
+            250.70190516729306
+          ]
+        }
+      ],
+      "small_residuals": [],
+      "boolean_calls": 62
+    },
+    {
+      "id": "REAR_COMPLETE_PLUS_Y45_Z2",
+      "moving": [
+        "rear_hair"
+      ],
+      "start_mm": [
+        0.0,
+        4.0,
+        2.0
+      ],
+      "end_mm": [
+        0.0,
+        45.0,
+        2.0
+      ],
+      "samples": 165,
+      "step_mm": 0.25,
+      "fixed": [
+        "H6_head_bang_magnet",
+        "H6_head_rightlock_magnet",
+        "bezel",
+        "head_core",
+        "left_arm",
+        "left_leg_shoe",
+        "rear_cover",
+        "right_arm",
+        "right_leg_shoe",
+        "skirt",
+        "torso_front",
+        "torso_rear"
+      ],
+      "failures": [
+        {
+          "moving": "rear_hair",
+          "fixed": "left_arm",
+          "volume_mm3": 5.800330207481802,
+          "translation_mm": [
+            0.0,
+            4.0,
+            2.0
+          ],
+          "intersection_bounds_mm": [
+            -34.92962348316411,
+            6.2907309801748434,
+            175.53052604477674,
+            -30.5847110748291,
+            13.875054381730063,
+            179.6924361254114
+          ]
+        },
+        {
+          "moving": "rear_hair",
+          "fixed": "rear_cover",
+          "volume_mm3": 0.06424265084666986,
+          "translation_mm": [
+            0.0,
+            8.0,
+            2.0
+          ],
+          "intersection_bounds_mm": [
+            -31.940897282354573,
+            22.033856861794174,
+            148.4443601813088,
+            31.815713199682563,
+            22.661417961120605,
+            149.4691925048828
+          ]
+        },
+        {
+          "moving": "rear_hair",
+          "fixed": "right_arm",
+          "volume_mm3": 5.541372787437422,
+          "translation_mm": [
+            0.0,
+            4.0,
+            2.0
+          ],
+          "intersection_bounds_mm": [
+            31.18315887451172,
+            7.6839696332790055,
+            176.5290752073392,
+            35.0206053268921,
+            15.333596317768153,
+            179.71640772541107
+          ]
+        },
+        {
+          "moving": "rear_hair",
+          "fixed": "head_core",
+          "volume_mm3": 1.424574875276847,
+          "translation_mm": [
+            0.0,
+            4.0,
+            2.0
+          ],
+          "intersection_bounds_mm": [
+            -16.539709091186523,
+            8.129015700047338,
+            236.47002979055793,
+            16.502092361450195,
+            17.105423911477246,
+            251.70315067038158
+          ]
+        }
+      ],
+      "small_residuals": [],
+      "boolean_calls": 539
+    }
+  ],
+  "limits": [
+    "All physical print parts and four magnets included. Engineering internals, screws, Mic wires and hand/tool interaction must be verified independently before release.",
+    "Finite <=.25mm poses, not a continuous/tolerance proof.",
+    "Proposed right-before-left order differs from rejected old left-first order.",
+    "Rear+Y4 fully disengages nominal2.8mm locating pins before2mm lift; physical handling not certified."
+  ]
+}

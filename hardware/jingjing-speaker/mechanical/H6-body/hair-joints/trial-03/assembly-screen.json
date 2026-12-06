@@ -1,0 +1,772 @@
+{
+  "sources": [
+    {
+      "name": "core",
+      "path": "mechanical/H6-body/hair-joints/trial-03/output/H6_face_core_with_rear_hair_lock.stl",
+      "sha256": "513839793f6d18f39e55205a0f895124fd2e01004c22e738c57a225580ec3588"
+    },
+    {
+      "name": "rear_hair",
+      "path": "mechanical/H6-body/hair-joints/trial-03/output/H6_rear_hair_keyed_M2.stl",
+      "sha256": "3e6658f8ae7e982e279637c00ba75be55789078964959729121c157af919e176"
+    },
+    {
+      "name": "hair_nut",
+      "path": "mechanical/H6-body/hair-joints/trial-03/construction/hair_M2_nut.stl",
+      "sha256": "fe9ec8744105dfc02ac033b61d4ab2f5317ec8fb3b831f4439dcede01545c4cf"
+    },
+    {
+      "name": "hair_screw",
+      "path": "mechanical/H6-body/hair-joints/trial-03/construction/hair_M2x10_screw.stl",
+      "sha256": "a42bf004c22824762745e106e550be80234fe149aeeede02f6fda8efc23094c9"
+    },
+    {
+      "name": "H6_bang_leftlock_pair_ready",
+      "path": "mechanical/H6-body/skin/output/parts/H6_bang_leftlock_pair_ready.stl",
+      "sha256": "9543cfffb1e5fc660a04ca0fa214a48a79840f6f740563c4c10690e9cef9f867"
+    },
+    {
+      "name": "H6_right_frontlock_pair_ready",
+      "path": "mechanical/H6-body/skin/output/parts/H6_right_frontlock_pair_ready.stl",
+      "sha256": "a9d5fa510a3dc5338cb495b6d0f3437341ce9c7efe0ab40ffcbcf1aa9a218868"
+    },
+    {
+      "name": "H6_rightlock_magnet",
+      "path": "mechanical/H6-body/skin/output/parts/H6_rightlock_magnet.stl",
+      "sha256": "68758337322296df679b941339fc9a61a30291486f520bdf6ff3b96385517d82"
+    },
+    {
+      "name": "H6_head_rightlock_magnet",
+      "path": "mechanical/H6-body/skin/output/parts/H6_head_rightlock_magnet.stl",
+      "sha256": "d12008371127a1e067ac6fe3ca6fe10a49191a6c60e3a023b5ad2cddb2c6ab41"
+    },
+    {
+      "name": "H6_front_torso_arm_mount",
+      "path": "mechanical/H6-body/arm-joints/output/H6_front_torso_arm_mount.stl",
+      "sha256": "a087bfbfcbd185ba46719920fa4bee0d6fdf974b29095f14b6ac4507faab0609"
+    },
+    {
+      "name": "H6_Left_arm_two_key_M2",
+      "path": "mechanical/H6-body/arm-joints/output/H6_Left_arm_two_key_M2.stl",
+      "sha256": "af9fdd17d2faff915f6cf5c114bd3c6e523c7f98fe4dfbf2cbf3b30d37779e6c"
+    },
+    {
+      "name": "H6_rear_torso_arm_service",
+      "path": "mechanical/H6-body/arm-joints/output/H6_rear_torso_arm_service.stl",
+      "sha256": "75c3bb96d3b10452fba22453b6cc2f8c707b57b0ecfe7ffdadf1f17a89695944"
+    },
+    {
+      "name": "H6_Right_arm_two_key_M2",
+      "path": "mechanical/H6-body/arm-joints/output/H6_Right_arm_two_key_M2.stl",
+      "sha256": "5c60f35c812db05377bd68899c3ceed5bc9eb2b30bb66a1d0de1a3d069dec487"
+    },
+    {
+      "name": "H6_skirt_hand_service_clearance",
+      "path": "mechanical/H6-body/joints/output/H6_skirt_hand_service_clearance.stl",
+      "sha256": "f2f8ea48442d328b6cdce352bd9893712257643b5682ace431854acdc90787f5"
+    },
+    {
+      "report": "mechanical/H6-body/internals-report.json",
+      "sha256": "1a5d7052b24f7896d8d4146896a0d339bcae83fdceaef4a871e753be26e59dc0"
+    },
+    {
+      "name": "H6_01_carrier_with_leg_keys",
+      "path": "mechanical/H6-body/internals/H6_01_carrier_with_leg_keys.stl",
+      "sha256": "97750ad19d61ff6e7acfbf18854f3f32b64ccf0b67efcc1d94319df484b63fc5"
+    },
+    {
+      "name": "H5_16_torso_M2nut_-8",
+      "path": "mechanical/H6-body/internals/H5_16_torso_M2nut_-8.stl",
+      "sha256": "bf39649951a36912c35cf6e42bbe618c1a8e6c9b6821bf82dc8a0f1255d084a0"
+    },
+    {
+      "name": "H5_17_torso_M2x6_-8",
+      "path": "mechanical/H6-body/internals/H5_17_torso_M2x6_-8.stl",
+      "sha256": "06284422bd7fa6e8f3a24f8daab3e87247b341e57fecb0bb08e2ae96e8f6fcee"
+    },
+    {
+      "name": "H5_16_torso_M2nut_8",
+      "path": "mechanical/H6-body/internals/H5_16_torso_M2nut_8.stl",
+      "sha256": "eed9709a5f5fb6ef2795d2edfaecf2a45a608aef496b51153f9193361a0596f8"
+    },
+    {
+      "name": "H5_17_torso_M2x6_8",
+      "path": "mechanical/H6-body/internals/H5_17_torso_M2x6_8.stl",
+      "sha256": "11ec7df6b86f33d57e3afa8e503f5286df7406c6296040a1ee1c1632b3700ba3"
+    },
+    {
+      "name": "REF_H4_speaker_max_envelope",
+      "path": "mechanical/H6-body/internals/REF_H4_speaker_max_envelope.stl",
+      "sha256": "d82ba77d35cae8350ce3ee52170493577eec14a816300cb2741e2660bf2bd537"
+    },
+    {
+      "name": "H4_30_driver_front_gasket",
+      "path": "mechanical/H6-body/internals/H4_30_driver_front_gasket.stl",
+      "sha256": "e785c471b76ee598c27f3df41e2ca717fb59fcb1de1df65fe862c9e1180a6e86"
+    },
+    {
+      "name": "H4_32_driver_radial_sleeve",
+      "path": "mechanical/H6-body/internals/H4_32_driver_radial_sleeve.stl",
+      "sha256": "a55b0877ea3bc93e6c87160ae3a709141fe14979150b59f51f8fcb206a38d8f4"
+    },
+    {
+      "report": "mechanical/H6-body/harness-report.json",
+      "sha256": "777b3f86f5809d52eb19afa4cf2ca949d61a50aa13cf7138b9cf0ee9bca41733"
+    },
+    {
+      "name": "PCB_MicLeft",
+      "path": "mechanical/H6-body/harness/PCB_MicLeft.stl",
+      "sha256": "c3dd06c8d6d4292c88f255473044dcd802a77f55546ed1139beb6eb886455eb6"
+    },
+    {
+      "name": "ENV_MicLeft_MIC101",
+      "path": "mechanical/H6-body/harness/ENV_MicLeft_MIC101.stl",
+      "sha256": "ba904abf60b3f1f5144f75c7d3fc743a877d91a1abdf377fa05c925e2426b95e"
+    },
+    {
+      "name": "ENV_MicLeft_C111",
+      "path": "mechanical/H6-body/harness/ENV_MicLeft_C111.stl",
+      "sha256": "1f45f41917b22b2179cbecc652446928ba1e1b9bb21123d6e09c2c339d266277"
+    },
+    {
+      "name": "H5_MicLeft_MIC_rear_pressure_plate",
+      "path": "mechanical/H6-body/harness/H5_MicLeft_MIC_rear_pressure_plate.stl",
+      "sha256": "19dbd6bd2171cae6f628005b7bf283c4443039ae00d33f676ba8685848415db9"
+    },
+    {
+      "name": "H5_MicLeft_MIC_M2_nut",
+      "path": "mechanical/H6-body/harness/H5_MicLeft_MIC_M2_nut.stl",
+      "sha256": "755e1a5978825c547104327a23d2c432d7b0a2888099f2b93b10fca348ba8a79"
+    },
+    {
+      "name": "H5_MicLeft_MIC_M2x5_rear_screw",
+      "path": "mechanical/H6-body/harness/H5_MicLeft_MIC_M2x5_rear_screw.stl",
+      "sha256": "7efb299454032c71d95945b2319e0d74031e365fcca0210196a72e60c536acdf"
+    },
+    {
+      "name": "H5_MicLeft_MIC_edge_pad_L",
+      "path": "mechanical/H6-body/harness/H5_MicLeft_MIC_edge_pad_L.stl",
+      "sha256": "da9d976186c1dec24b5415bee6b95afd110a0c0b527df40e998d0a169c49a69c"
+    },
+    {
+      "name": "H5_MicLeft_MIC_edge_pad_R",
+      "path": "mechanical/H6-body/harness/H5_MicLeft_MIC_edge_pad_R.stl",
+      "sha256": "f2c9b39c3803d0cebe4451d5411dedf341a0eca3521d1cc3c30ae008e2170d56"
+    },
+    {
+      "name": "H5_MicLeft_CHECK_solder_A_1",
+      "path": "mechanical/H6-body/harness/H5_MicLeft_CHECK_solder_A_1.stl",
+      "sha256": "a3fe3483458a33a59bdba6d19a4d41f22f798665a8e4dcf868d04a0decd08fcb"
+    },
+    {
+      "name": "H5_MicLeft_CHECK_solder_B_1",
+      "path": "mechanical/H6-body/harness/H5_MicLeft_CHECK_solder_B_1.stl",
+      "sha256": "725749911fff297a4b4a30db74b7754069d7ed3884811f32779ece5ba54f5877"
+    },
+    {
+      "name": "H5_MicLeft_CHECK_solder_A_2",
+      "path": "mechanical/H6-body/harness/H5_MicLeft_CHECK_solder_A_2.stl",
+      "sha256": "7b1c773d010ac908a045031ab6bc63cddd052a348f27ff5539066f0410e39b46"
+    },
+    {
+      "name": "H5_MicLeft_CHECK_solder_B_2",
+      "path": "mechanical/H6-body/harness/H5_MicLeft_CHECK_solder_B_2.stl",
+      "sha256": "c66c2602ec493b37578dabf6d2a44598e563c04af808c0278e450cf9bbbfb54f"
+    },
+    {
+      "name": "H5_MicLeft_CHECK_solder_A_3",
+      "path": "mechanical/H6-body/harness/H5_MicLeft_CHECK_solder_A_3.stl",
+      "sha256": "c95839c906273ea63726d9bc01f876c2872e7778e28ba55052da0894d0dfbff1"
+    },
+    {
+      "name": "H5_MicLeft_CHECK_solder_B_3",
+      "path": "mechanical/H6-body/harness/H5_MicLeft_CHECK_solder_B_3.stl",
+      "sha256": "b7a4b0d16485c4f399cc9cee3e1b313ace40a1509b79c8cad2f368354d531535"
+    },
+    {
+      "name": "H5_MicLeft_CHECK_solder_A_4",
+      "path": "mechanical/H6-body/harness/H5_MicLeft_CHECK_solder_A_4.stl",
+      "sha256": "f7f20b68aa86c76428bce752c529776a549bc1ae42219e3afe56ba12866a2341"
+    },
+    {
+      "name": "H5_MicLeft_CHECK_solder_B_4",
+      "path": "mechanical/H6-body/harness/H5_MicLeft_CHECK_solder_B_4.stl",
+      "sha256": "4ff5fc73d4ef26e5c13d277aa51b3ba9935a47635903b145af3d2ccab3d36479"
+    },
+    {
+      "name": "H5_MicLeft_sealed_port_boot",
+      "path": "mechanical/H6-body/harness/H5_MicLeft_sealed_port_boot.stl",
+      "sha256": "fbb4429001f759e43fa66c5c0b01101cf1013107907ad61eb95af880a8aa9a45"
+    },
+    {
+      "name": "H5_MicLeft_solder_tail_1",
+      "path": "mechanical/H6-body/harness/H5_MicLeft_solder_tail_1.stl",
+      "sha256": "41e7bfffe51521e2c947708b9ad78362a16793cee228ea06e2e265ddf64b1c93"
+    },
+    {
+      "name": "H5_MicLeft_solder_tail_2",
+      "path": "mechanical/H6-body/harness/H5_MicLeft_solder_tail_2.stl",
+      "sha256": "d3c84c3ccb1c2a616e57ea7a52b4c8c336dba4bea1a6f7d1e2077da1c9d9d93e"
+    },
+    {
+      "name": "H5_MicLeft_solder_tail_3",
+      "path": "mechanical/H6-body/harness/H5_MicLeft_solder_tail_3.stl",
+      "sha256": "aa033917633914075fd953270ab3f41a6961233cf9ae59e0b280ccdbdeff904d"
+    },
+    {
+      "name": "H5_MicLeft_solder_tail_4",
+      "path": "mechanical/H6-body/harness/H5_MicLeft_solder_tail_4.stl",
+      "sha256": "9389bbf2a71d314b39bb99c3026649aa36218de39d48e80c65e0f98e2a12cdad"
+    },
+    {
+      "name": "H5_MicLeft_bonded_wire_relief_1",
+      "path": "mechanical/H6-body/harness/H5_MicLeft_bonded_wire_relief_1.stl",
+      "sha256": "ea487fcadd7795ec15f0b8c40b06d87f91d581a4d6f79ffedd3fe9cb3bdbfef2"
+    },
+    {
+      "name": "H5_MicLeft_bonded_wire_relief_2",
+      "path": "mechanical/H6-body/harness/H5_MicLeft_bonded_wire_relief_2.stl",
+      "sha256": "8d29f7bad550338595f1e3394afae71c6b369d74729fc87ea53d4c3dae9e98fe"
+    },
+    {
+      "name": "H5_MicLeft_four_wire_bundle",
+      "path": "mechanical/H6-body/harness/H5_MicLeft_four_wire_bundle.stl",
+      "sha256": "04a7385690a55c1c69c309e360c84cfe8c7329c2a3a8ea42ef87caa316fafd2b"
+    },
+    {
+      "name": "PCB_MicRight",
+      "path": "mechanical/H6-body/harness/PCB_MicRight.stl",
+      "sha256": "7bd4c90a4e87f09250829e59223c769da17e81769ae16cfd585f811851a8abbf"
+    },
+    {
+      "name": "ENV_MicRight_MIC102",
+      "path": "mechanical/H6-body/harness/ENV_MicRight_MIC102.stl",
+      "sha256": "ed1613016d9678725f8eeb42fd743ac2ec3ece427126615a5ef8b447c24c234e"
+    },
+    {
+      "name": "ENV_MicRight_C114",
+      "path": "mechanical/H6-body/harness/ENV_MicRight_C114.stl",
+      "sha256": "3ed8e0f945f81fa7e2c95c181ec40473bc52169dd308435f5917df9723e89f98"
+    },
+    {
+      "name": "H5_MicRight_MIC_rear_pressure_plate",
+      "path": "mechanical/H6-body/harness/H5_MicRight_MIC_rear_pressure_plate.stl",
+      "sha256": "e2646275bd0c9cf568d55a01aaaa33b27962930f45363be2bb4f4373dd6a937e"
+    },
+    {
+      "name": "H5_MicRight_MIC_M2_nut",
+      "path": "mechanical/H6-body/harness/H5_MicRight_MIC_M2_nut.stl",
+      "sha256": "df7948d666293a6fabcfcf6f7612df9879a9b2de71fbd81dbee61ae51c808d92"
+    },
+    {
+      "name": "H5_MicRight_MIC_M2x5_rear_screw",
+      "path": "mechanical/H6-body/harness/H5_MicRight_MIC_M2x5_rear_screw.stl",
+      "sha256": "ac36f3fc918c36a69c3901cbf294a0de6af2664ca790ab799da22b345591111d"
+    },
+    {
+      "name": "H5_MicRight_MIC_edge_pad_L",
+      "path": "mechanical/H6-body/harness/H5_MicRight_MIC_edge_pad_L.stl",
+      "sha256": "310d2fd0cbca8e5195829f753fa97d0db1f7536007a9e7b7435688df414f8b2e"
+    },
+    {
+      "name": "H5_MicRight_MIC_edge_pad_R",
+      "path": "mechanical/H6-body/harness/H5_MicRight_MIC_edge_pad_R.stl",
+      "sha256": "f4d46d4f1900708acdbd35c6331349c837f8bcc1a1321e720daddb3a8c3f602c"
+    },
+    {
+      "name": "H5_MicRight_CHECK_solder_A_1",
+      "path": "mechanical/H6-body/harness/H5_MicRight_CHECK_solder_A_1.stl",
+      "sha256": "f5c2838f77d4a2226c928e336d054ec1ab436393a4568e143fa6cbdd40024f6e"
+    },
+    {
+      "name": "H5_MicRight_CHECK_solder_B_1",
+      "path": "mechanical/H6-body/harness/H5_MicRight_CHECK_solder_B_1.stl",
+      "sha256": "4dacf5fb4390a054b97484239178c89afe06564f7cb798de7d593e3c46016151"
+    },
+    {
+      "name": "H5_MicRight_CHECK_solder_A_2",
+      "path": "mechanical/H6-body/harness/H5_MicRight_CHECK_solder_A_2.stl",
+      "sha256": "af2a121065bd976fbfdab31b281a2f7a3a67df9c17caa1c87dbf8870fb350996"
+    },
+    {
+      "name": "H5_MicRight_CHECK_solder_B_2",
+      "path": "mechanical/H6-body/harness/H5_MicRight_CHECK_solder_B_2.stl",
+      "sha256": "e7df12454fa6a6ef64ee52259321d5b25bbf1c715a6df4ba19067f43e045dc5e"
+    },
+    {
+      "name": "H5_MicRight_CHECK_solder_A_3",
+      "path": "mechanical/H6-body/harness/H5_MicRight_CHECK_solder_A_3.stl",
+      "sha256": "2d53764aed4daf9dbf0fd399fbc6af5f73c7d1786e81b41aad3f6c99c61fe5f4"
+    },
+    {
+      "name": "H5_MicRight_CHECK_solder_B_3",
+      "path": "mechanical/H6-body/harness/H5_MicRight_CHECK_solder_B_3.stl",
+      "sha256": "91faa394b0a0c8cf0cf868b326f387ffd2270359e21379c820e8b66227ee61c9"
+    },
+    {
+      "name": "H5_MicRight_CHECK_solder_A_4",
+      "path": "mechanical/H6-body/harness/H5_MicRight_CHECK_solder_A_4.stl",
+      "sha256": "a3a2708f872c4ac3076bb63b93eaef3bed9bac858fb6f80636935b2853b644ee"
+    },
+    {
+      "name": "H5_MicRight_CHECK_solder_B_4",
+      "path": "mechanical/H6-body/harness/H5_MicRight_CHECK_solder_B_4.stl",
+      "sha256": "ced54ce98c64ad8c3554352e9eceafe46b7da70923a01e1853623d77ccdf6f64"
+    },
+    {
+      "name": "H5_MicRight_sealed_port_boot",
+      "path": "mechanical/H6-body/harness/H5_MicRight_sealed_port_boot.stl",
+      "sha256": "2098bcbb65d4bffc888118541e66f0f31ff51d7381746cba116aa66d916997ec"
+    },
+    {
+      "name": "H5_MicRight_solder_tail_1",
+      "path": "mechanical/H6-body/harness/H5_MicRight_solder_tail_1.stl",
+      "sha256": "0482b23b312505f558adb98cc53a03e8e13096820b68e5494cfbc27bbf9c5fbb"
+    },
+    {
+      "name": "H5_MicRight_solder_tail_2",
+      "path": "mechanical/H6-body/harness/H5_MicRight_solder_tail_2.stl",
+      "sha256": "c82fce1dff7be53067fda82182333420f3f5d326a018c4253a02e74e12c0b39e"
+    },
+    {
+      "name": "H5_MicRight_solder_tail_3",
+      "path": "mechanical/H6-body/harness/H5_MicRight_solder_tail_3.stl",
+      "sha256": "255526003cfa8b952884c4c9e2c5bf943e936710a5e304874b5c01c03894deb7"
+    },
+    {
+      "name": "H5_MicRight_solder_tail_4",
+      "path": "mechanical/H6-body/harness/H5_MicRight_solder_tail_4.stl",
+      "sha256": "548c34a3a6bbf96916db2e9777c33ad625af2406af77007e9c8b7077314ca977"
+    },
+    {
+      "name": "H5_MicRight_bonded_wire_relief_1",
+      "path": "mechanical/H6-body/harness/H5_MicRight_bonded_wire_relief_1.stl",
+      "sha256": "01e8c0c4ac4dd4651e3f1f1f870400fad58aefd9e6be17d2db87387cba5684c8"
+    },
+    {
+      "name": "H5_MicRight_bonded_wire_relief_2",
+      "path": "mechanical/H6-body/harness/H5_MicRight_bonded_wire_relief_2.stl",
+      "sha256": "ab4dd914314670af30cc5fe73ca2e05714e2183cd59407f9fd9b221a2d1e6644"
+    },
+    {
+      "name": "H5_MicRight_four_wire_bundle",
+      "path": "mechanical/H6-body/harness/H5_MicRight_four_wire_bundle.stl",
+      "sha256": "cbe926b0adfbaab8f705d15c32bc190f076f135674ae4154290ddda6f1ee517e"
+    },
+    {
+      "report": "mechanical/H6-body/neck-hardware-report.json",
+      "sha256": "5e577aa834c827883e2d66f07346fdf0a7a583615361777c445e2372a993dedf"
+    },
+    {
+      "name": "H6_neck_M2_captive_nut",
+      "path": "mechanical/H6-body/neck-hardware/H6_neck_M2_captive_nut.stl",
+      "sha256": "70bbb4d686c869942bd0bbdb2c0416f4bc4eab2c1404dca4d1f97dce43474b66"
+    },
+    {
+      "name": "H6_neck_M2x12_socket_screw",
+      "path": "mechanical/H6-body/neck-hardware/H6_neck_M2x12_socket_screw.stl",
+      "sha256": "88dd3806dcee1cf89469086a37f64f3b0cda31b449a5bfed3dbf30ff41db691e"
+    },
+    {
+      "report": "mechanical/H6-body/arm-hardware-report.json",
+      "sha256": "3a4e784b3c8410ea68c77a8501dced58a2fdab745f0489dbd28f0bf52a48856f"
+    },
+    {
+      "name": "H6_Left_arm_M2_nut",
+      "path": "mechanical/H6-body/arm-hardware/H6_Left_arm_M2_nut.stl",
+      "sha256": "6e530fb6b7a699d550d5cdba82c1dd555c6caec9bac03b2d6e033e75686b6f89"
+    },
+    {
+      "name": "H6_Left_arm_M2x6_screw",
+      "path": "mechanical/H6-body/arm-hardware/H6_Left_arm_M2x6_screw.stl",
+      "sha256": "e02de6304e6d8abe3bad989ee85d14dccf0d380bd3684f093d795f083c881d71"
+    },
+    {
+      "name": "H6_Right_arm_M2_nut",
+      "path": "mechanical/H6-body/arm-hardware/H6_Right_arm_M2_nut.stl",
+      "sha256": "ff7241252ab2c11e83a2f2d0bedf396c61e54b9ba56e48091113477312155751"
+    },
+    {
+      "name": "H6_Right_arm_M2x6_screw",
+      "path": "mechanical/H6-body/arm-hardware/H6_Right_arm_M2x6_screw.stl",
+      "sha256": "ae388385a40a6b6f822fcd18cf5084d1ff5613420e1a325fdbe76b178387a6b0"
+    },
+    {
+      "report": "mechanical/H6-body/torso-hardware-report.json",
+      "sha256": "ae7bef58ef7f78d454a6eb239aa915c8d82fb25558a6a040c97a72fce3b28a8f"
+    },
+    {
+      "name": "H5_torso_rear_M2x8_1",
+      "path": "mechanical/H6-body/torso-hardware/H5_torso_rear_M2x8_1.stl",
+      "sha256": "ca0f3084c8f58e7b1972509862b3fcf4a1c0488d4b02a62dcecf029cec2862f4"
+    },
+    {
+      "name": "H5_torso_rear_M2nut_1",
+      "path": "mechanical/H6-body/torso-hardware/H5_torso_rear_M2nut_1.stl",
+      "sha256": "09c118f47a62534ceb5dac823cf74140404ed4fff74065eaca0d9a348e292ce8"
+    },
+    {
+      "name": "H5_torso_rear_M2x20_2",
+      "path": "mechanical/H6-body/torso-hardware/H5_torso_rear_M2x20_2.stl",
+      "sha256": "20ce486b555af7ec7dadf9a04cd88b93714ca6c8da140d73f55d5897f4176ee0"
+    },
+    {
+      "name": "H5_torso_rear_M2nut_2",
+      "path": "mechanical/H6-body/torso-hardware/H5_torso_rear_M2nut_2.stl",
+      "sha256": "0e22bd738ab838b76c071f74d25f6db5b8acfb845c85596fc31cb966f3c59586"
+    }
+  ],
+  "object_count": 79,
+  "static_hits_over0p001": [],
+  "paths": [
+    {
+      "kind": "hair_withdraw",
+      "steps": 115,
+      "range_mm": [
+        0.0,
+        45.0
+      ],
+      "max_intersection_mm3": 6.897558243220046,
+      "hits_over0p001": [
+        {
+          "offset_mm": 0.25,
+          "object": "core",
+          "intersection_mm3": 0.0027159294640841203
+        },
+        {
+          "offset_mm": 0.25,
+          "object": "H6_bang_leftlock_pair_ready",
+          "intersection_mm3": 0.0018927903404571916
+        },
+        {
+          "offset_mm": 0.25,
+          "object": "H6_Left_arm_two_key_M2",
+          "intersection_mm3": 0.011246079709588243
+        },
+        {
+          "offset_mm": 0.5,
+          "object": "H6_bang_leftlock_pair_ready",
+          "intersection_mm3": 0.054052333984754536
+        },
+        {
+          "offset_mm": 0.75,
+          "object": "core",
+          "intersection_mm3": 0.0019418633670787355
+        },
+        {
+          "offset_mm": 0.75,
+          "object": "H6_bang_leftlock_pair_ready",
+          "intersection_mm3": 0.19235386127513537
+        },
+        {
+          "offset_mm": 0.75,
+          "object": "H6_Left_arm_two_key_M2",
+          "intersection_mm3": 0.006539048534338621
+        },
+        {
+          "offset_mm": 1.0,
+          "object": "H6_bang_leftlock_pair_ready",
+          "intersection_mm3": 0.3342601767593291
+        },
+        {
+          "offset_mm": 1.25,
+          "object": "core",
+          "intersection_mm3": 0.0019978264213079723
+        },
+        {
+          "offset_mm": 1.25,
+          "object": "H6_bang_leftlock_pair_ready",
+          "intersection_mm3": 0.4005775436833386
+        },
+        {
+          "offset_mm": 1.25,
+          "object": "H6_Left_arm_two_key_M2",
+          "intersection_mm3": 0.004303729044626844
+        },
+        {
+          "offset_mm": 1.5,
+          "object": "H6_bang_leftlock_pair_ready",
+          "intersection_mm3": 0.4160141266377685
+        },
+        {
+          "offset_mm": 1.75,
+          "object": "core",
+          "intersection_mm3": 0.0029684342248262204
+        },
+        {
+          "offset_mm": 1.75,
+          "object": "H6_bang_leftlock_pair_ready",
+          "intersection_mm3": 0.37930402173911765
+        },
+        {
+          "offset_mm": 2.0,
+          "object": "H6_bang_leftlock_pair_ready",
+          "intersection_mm3": 0.2986902654036505
+        },
+        {
+          "offset_mm": 2.25,
+          "object": "core",
+          "intersection_mm3": 0.007127615262571281
+        },
+        {
+          "offset_mm": 2.25,
+          "object": "H6_bang_leftlock_pair_ready",
+          "intersection_mm3": 0.226557000836198
+        },
+        {
+          "offset_mm": 2.5,
+          "object": "H6_bang_leftlock_pair_ready",
+          "intersection_mm3": 0.1566998614209822
+        },
+        {
+          "offset_mm": 2.75,
+          "object": "core",
+          "intersection_mm3": 0.0070401410446185786
+        },
+        {
+          "offset_mm": 2.75,
+          "object": "H6_bang_leftlock_pair_ready",
+          "intersection_mm3": 0.07983226983094806
+        },
+        {
+          "offset_mm": 3.0,
+          "object": "H6_bang_leftlock_pair_ready",
+          "intersection_mm3": 0.022404951748215104
+        },
+        {
+          "offset_mm": 3.25,
+          "object": "core",
+          "intersection_mm3": 0.006957436262819851
+        },
+        {
+          "offset_mm": 3.25,
+          "object": "H6_bang_leftlock_pair_ready",
+          "intersection_mm3": 0.01048848438197328
+        },
+        {
+          "offset_mm": 3.5,
+          "object": "H6_bang_leftlock_pair_ready",
+          "intersection_mm3": 0.02224195154136076
+        },
+        {
+          "offset_mm": 3.75,
+          "object": "core",
+          "intersection_mm3": 0.002231890279424572
+        },
+        {
+          "offset_mm": 3.75,
+          "object": "H6_bang_leftlock_pair_ready",
+          "intersection_mm3": 0.025831261842287116
+        },
+        {
+          "offset_mm": 4.0,
+          "object": "H6_bang_leftlock_pair_ready",
+          "intersection_mm3": 0.02677473206624468
+        },
+        {
+          "offset_mm": 4.25,
+          "object": "core",
+          "intersection_mm3": 0.0018147288245736477
+        },
+        {
+          "offset_mm": 4.25,
+          "object": "H6_bang_leftlock_pair_ready",
+          "intersection_mm3": 0.017273865077081552
+        },
+        {
+          "offset_mm": 4.5,
+          "object": "H6_bang_leftlock_pair_ready",
+          "intersection_mm3": 0.001102006551782845
+        },
+        {
+          "offset_mm": 4.75,
+          "object": "core",
+          "intersection_mm3": 0.002332187875542969
+        },
+        {
+          "offset_mm": 5.25,
+          "object": "core",
+          "intersection_mm3": 0.0029008048729474607
+        },
+        {
+          "offset_mm": 5.25,
+          "object": "H6_bang_leftlock_pair_ready",
+          "intersection_mm3": 0.01491486394067238
+        },
+        {
+          "offset_mm": 5.5,
+          "object": "H6_bang_leftlock_pair_ready",
+          "intersection_mm3": 0.3316441982206009
+        },
+        {
+          "offset_mm": 5.75,
+          "object": "core",
+          "intersection_mm3": 0.003181283823698766
+        },
+        {
+          "offset_mm": 5.75,
+          "object": "H6_bang_leftlock_pair_ready",
+          "intersection_mm3": 1.1486469617190171
+        },
+        {
+          "offset_mm": 6.0,
+          "object": "H6_bang_leftlock_pair_ready",
+          "intersection_mm3": 2.311406378522366
+        },
+        {
+          "offset_mm": 6.25,
+          "object": "core",
+          "intersection_mm3": 0.0026629500234765305
+        },
+        {
+          "offset_mm": 6.25,
+          "object": "H6_bang_leftlock_pair_ready",
+          "intersection_mm3": 3.6951180053034705
+        },
+        {
+          "offset_mm": 6.5,
+          "object": "H6_bang_leftlock_pair_ready",
+          "intersection_mm3": 5.194693180424617
+        },
+        {
+          "offset_mm": 6.75,
+          "object": "core",
+          "intersection_mm3": 0.001654357869113747
+        },
+        {
+          "offset_mm": 6.75,
+          "object": "H6_bang_leftlock_pair_ready",
+          "intersection_mm3": 6.366563439365841
+        },
+        {
+          "offset_mm": 7.0,
+          "object": "H6_bang_leftlock_pair_ready",
+          "intersection_mm3": 6.853902308127639
+        },
+        {
+          "offset_mm": 7.25,
+          "object": "H6_bang_leftlock_pair_ready",
+          "intersection_mm3": 6.897558243220046
+        },
+        {
+          "offset_mm": 7.5,
+          "object": "H6_bang_leftlock_pair_ready",
+          "intersection_mm3": 6.746536465742442
+        },
+        {
+          "offset_mm": 7.75,
+          "object": "H6_bang_leftlock_pair_ready",
+          "intersection_mm3": 6.509178653271103
+        },
+        {
+          "offset_mm": 8.0,
+          "object": "H6_bang_leftlock_pair_ready",
+          "intersection_mm3": 6.279321124741128
+        },
+        {
+          "offset_mm": 8.25,
+          "object": "H6_bang_leftlock_pair_ready",
+          "intersection_mm3": 6.150422773451229
+        },
+        {
+          "offset_mm": 8.5,
+          "object": "H6_bang_leftlock_pair_ready",
+          "intersection_mm3": 6.168302558010664
+        },
+        {
+          "offset_mm": 8.75,
+          "object": "H6_bang_leftlock_pair_ready",
+          "intersection_mm3": 6.018341042094703
+        },
+        {
+          "offset_mm": 9.0,
+          "object": "H6_bang_leftlock_pair_ready",
+          "intersection_mm3": 5.504079734983751
+        },
+        {
+          "offset_mm": 9.25,
+          "object": "H6_bang_leftlock_pair_ready",
+          "intersection_mm3": 4.651222604280946
+        },
+        {
+          "offset_mm": 9.5,
+          "object": "H6_bang_leftlock_pair_ready",
+          "intersection_mm3": 3.6478159799949648
+        },
+        {
+          "offset_mm": 9.75,
+          "object": "H6_bang_leftlock_pair_ready",
+          "intersection_mm3": 2.7173995621064884
+        },
+        {
+          "offset_mm": 10.0,
+          "object": "H6_bang_leftlock_pair_ready",
+          "intersection_mm3": 1.946198499395491
+        },
+        {
+          "offset_mm": 10.25,
+          "object": "H6_bang_leftlock_pair_ready",
+          "intersection_mm3": 1.3637248423130321
+        },
+        {
+          "offset_mm": 10.5,
+          "object": "H6_bang_leftlock_pair_ready",
+          "intersection_mm3": 0.8714358582133455
+        },
+        {
+          "offset_mm": 10.75,
+          "object": "H6_bang_leftlock_pair_ready",
+          "intersection_mm3": 0.46313007322442307
+        },
+        {
+          "offset_mm": 11.0,
+          "object": "H6_bang_leftlock_pair_ready",
+          "intersection_mm3": 0.15675735796636991
+        },
+        {
+          "offset_mm": 11.25,
+          "object": "H6_bang_leftlock_pair_ready",
+          "intersection_mm3": 0.015065476265145228
+        }
+      ]
+    },
+    {
+      "kind": "screw_withdraw",
+      "steps": 101,
+      "range_mm": [
+        0.0,
+        50.0
+      ],
+      "max_intersection_mm3": 5.551115123125783e-16,
+      "hits_over0p001": []
+    },
+    {
+      "kind": "tool_insert",
+      "steps": 101,
+      "range_mm": [
+        0.0,
+        50.0
+      ],
+      "max_intersection_mm3": 0.0,
+      "hits_over0p001": []
+    },
+    {
+      "kind": "nut_side_load",
+      "steps": 81,
+      "range_mm": [
+        0.0,
+        20.0
+      ],
+      "max_intersection_mm3": 9.38311928155855e-15,
+      "hits_over0p001": []
+    }
+  ],
+  "tool_file": {
+    "path": "mechanical/H6-body/hair-joints/trial-03/construction/hair_AF1p5_straight_tool.stl",
+    "sha256": "06c35aac343dcc63767fd7d4d34578c9cbcf8016a28000a927e8a934df047c6b"
+  },
+  "limits": [
+    "Sampled nominal paths, no physical tolerance/hand grip/torque check.",
+    "Front two cosmetic modules left installed for rear hair withdraw test; original assembled-head body service order separately validated."
+  ]
+}

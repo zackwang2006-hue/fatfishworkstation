@@ -1,0 +1,316 @@
+{
+  "scope": "Root/interface exact identity plus finite wall-chord screen; not print strength qualification",
+  "source_bindings": [
+    {
+      "path": "mechanical/H6T-tail/output/H6T_P04_tail_enlarged_R4.stl",
+      "sha256": "f4593dfa64da7642cf94018b377c9024fcd2ecc273470383999d1e817eea25f7"
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_rear_cover_final.stl",
+      "sha256": "c5bfeca4404abdbf187cd4eb52c498ea9664f0e2c5c2c748016d67e387f0279c"
+    },
+    {
+      "path": "mechanical/H6T-tail/evidence/P04-vertex-warp-R4.npz",
+      "sha256": "83b387fbbe53401210275e5b508f13486f649db447bb8a2460a21802732f3083"
+    },
+    {
+      "path": "mechanical/H5-body/skin/evidence/finished-cover-parts-report.json",
+      "sha256": "0149562be495d6c3c53e47ea951bd470aaaa3960b8e821832cead84d8c1e2948"
+    }
+  ],
+  "root_region": {
+    "old_coordinate_rule": "X+Y<=50mm fixed region including tail root",
+    "vertices": 68089,
+    "exactly_unchanged": true
+  },
+  "four_fastener_regions": [
+    {
+      "axis_x_z_mm": [
+        -30,
+        97
+      ],
+      "inspection_box_mm": [
+        [
+          -33.5,
+          -20.0,
+          93.5
+        ],
+        [
+          -26.5,
+          60.0,
+          100.5
+        ]
+      ],
+      "faces": 2418,
+      "changed_faces": 0
+    },
+    {
+      "axis_x_z_mm": [
+        30,
+        97
+      ],
+      "inspection_box_mm": [
+        [
+          26.5,
+          -20.0,
+          93.5
+        ],
+        [
+          33.5,
+          60.0,
+          100.5
+        ]
+      ],
+      "faces": 2507,
+      "changed_faces": 0
+    },
+    {
+      "axis_x_z_mm": [
+        -8,
+        158
+      ],
+      "inspection_box_mm": [
+        [
+          -11.5,
+          -20.0,
+          154.5
+        ],
+        [
+          -4.5,
+          60.0,
+          161.5
+        ]
+      ],
+      "faces": 3541,
+      "changed_faces": 0
+    },
+    {
+      "axis_x_z_mm": [
+        8,
+        158
+      ],
+      "inspection_box_mm": [
+        [
+          4.5,
+          -20.0,
+          154.5
+        ],
+        [
+          11.5,
+          60.0,
+          161.5
+        ]
+      ],
+      "faces": 5153,
+      "changed_faces": 0
+    }
+  ],
+  "root_connected_scope": "Actual single closed connected STL with unchanged root-region vertices and topology, as separately verified by R4-shape-independent. This proves no detached geometric root, not stress capacity.",
+  "chord_samples": 800,
+  "valid_paired_chords": 799,
+  "old_min_chord_mm": 0.06789134185946935,
+  "new_min_chord_mm": 0.006101756126821642,
+  "new_below0p4_while_old_atleast0p4_count": 0,
+  "lowest_chord_ratios": [
+    {
+      "face": 155009,
+      "source_center_mm": [
+        41.81255594889323,
+        57.33342742919922,
+        131.7198232014974
+      ],
+      "new_center_mm": [
+        54.76131922580557,
+        71.85502168831052,
+        125.55756676060905
+      ],
+      "old_inward_ray_chord_mm": 4.696992095350242,
+      "new_inward_ray_chord_mm": 2.5183969677534668,
+      "ratio": 0.5361722814578586
+    },
+    {
+      "face": 155010,
+      "source_center_mm": [
+        41.745531717936196,
+        57.35909652709961,
+        131.73294067382812
+      ],
+      "new_center_mm": [
+        54.672484212050186,
+        71.89005926738507,
+        125.57926666911976
+      ],
+      "old_inward_ray_chord_mm": 3.28661021430278,
+      "new_inward_ray_chord_mm": 2.1527068824498987,
+      "ratio": 0.6549930603518717
+    },
+    {
+      "face": 151579,
+      "source_center_mm": [
+        16.670711517333984,
+        38.32621765136719,
+        111.99016571044922
+      ],
+      "new_center_mm": [
+        17.49823584916853,
+        39.68173019204642,
+        110.14034801042375
+      ],
+      "old_inward_ray_chord_mm": 1.186341217450035,
+      "new_inward_ray_chord_mm": 1.0967191865931991,
+      "ratio": 0.9244550981298005
+    },
+    {
+      "face": 151597,
+      "source_center_mm": [
+        16.99056879679362,
+        38.32106272379557,
+        113.13285319010417
+      ],
+      "new_center_mm": [
+        17.904964443187108,
+        39.78760420413428,
+        111.17949019372658
+      ],
+      "old_inward_ray_chord_mm": 1.1862273798027485,
+      "new_inward_ray_chord_mm": 1.0971505028144504,
+      "ratio": 0.9249074178315542
+    },
+    {
+      "face": 151602,
+      "source_center_mm": [
+        15.815363883972168,
+        39.64736811319987,
+        113.70546213785808
+      ],
+      "new_center_mm": [
+        16.71868129817472,
+        41.252068686718985,
+        111.68712369656724
+      ],
+      "old_inward_ray_chord_mm": 1.1790085421302607,
+      "new_inward_ray_chord_mm": 1.1181263778063195,
+      "ratio": 0.9483615579120929
+    },
+    {
+      "face": 111160,
+      "source_center_mm": [
+        20.64015261332194,
+        33.71984736124674,
+        114.16468302408855
+      ],
+      "new_center_mm": [
+        21.280477087853125,
+        34.44959999178027,
+        113.0481710197477
+      ],
+      "old_inward_ray_chord_mm": 1.188351434880215,
+      "new_inward_ray_chord_mm": 1.1347984591785303,
+      "ratio": 0.954935068760124
+    },
+    {
+      "face": 151604,
+      "source_center_mm": [
+        17.135969161987305,
+        41.228291829427086,
+        113.58743286132812
+      ],
+      "new_center_mm": [
+        19.093331075121768,
+        44.62402163155352,
+        109.49292944095129
+      ],
+      "old_inward_ray_chord_mm": 1.1800409360259596,
+      "new_inward_ray_chord_mm": 1.1442201865056334,
+      "ratio": 0.9696444856896573
+    },
+    {
+      "face": 108607,
+      "source_center_mm": [
+        13.08624299367269,
+        36.283697764078774,
+        113.2273457845052
+      ],
+      "new_center_mm": [
+        13.126173928276614,
+        36.35973024084549,
+        113.12255810302713
+      ],
+      "old_inward_ray_chord_mm": 1.1808174246634078,
+      "new_inward_ray_chord_mm": 1.1582112971677079,
+      "ratio": 0.980855526837992
+    },
+    {
+      "face": 151589,
+      "source_center_mm": [
+        13.5472199122111,
+        41.04955164591471,
+        114.68726094563802
+      ],
+      "new_center_mm": [
+        14.097376313759371,
+        42.207331080985846,
+        113.34771727613433
+      ],
+      "old_inward_ray_chord_mm": 1.1829600508823581,
+      "new_inward_ray_chord_mm": 1.1642243205948548,
+      "ratio": 0.9841619923905895
+    },
+    {
+      "face": 111132,
+      "source_center_mm": [
+        18.678706487019856,
+        31.90350850423177,
+        114.88876851399739
+      ],
+      "new_center_mm": [
+        18.751290943784053,
+        31.98922626389871,
+        114.75220478902122
+      ],
+      "old_inward_ray_chord_mm": 1.1892864147826354,
+      "new_inward_ray_chord_mm": 1.1723025906729792,
+      "ratio": 0.9857193154663586
+    },
+    {
+      "face": 151580,
+      "source_center_mm": [
+        11.865073839823404,
+        37.8458506266276,
+        114.15118662516277
+      ],
+      "new_center_mm": [
+        11.91658622930228,
+        37.95615176337552,
+        114.01034014799124
+      ],
+      "old_inward_ray_chord_mm": 1.1781674538091427,
+      "new_inward_ray_chord_mm": 1.1624185858675171,
+      "ratio": 0.9866327423230817
+    },
+    {
+      "face": 151583,
+      "source_center_mm": [
+        12.546037038167318,
+        37.51153310139974,
+        115.05491892496745
+      ],
+      "new_center_mm": [
+        12.60815657416213,
+        37.63627227334418,
+        114.8965720363243
+      ],
+      "old_inward_ray_chord_mm": 1.1780226945083865,
+      "new_inward_ray_chord_mm": 1.1633830828379312,
+      "ratio": 0.9875727252635276
+    }
+  ],
+  "passed_root_and_mount_identity": true,
+  "limits": [
+    "Inward normal chord is a finite local thickness proxy. Curvature, a cavity, a grazing surface or a thin feature in another direction can bias it; no whole-field minimum thickness or printable-wall approval.",
+    "A larger tail increases lever load at the retained root; material,orientation,support removal,adhesion and handling strength remain untested.",
+    "The0.4mm marker is a comparative review flag, not a universal printer capability."
+  ],
+  "all_sources_stable": true,
+  "created_utc": "2026-12-06T11:28:27.100015+00:00"
+}

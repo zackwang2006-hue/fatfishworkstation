@@ -1,0 +1,299 @@
+{
+  "schema": "H9-bringup-acceptance-v1",
+  "status": "HOST_PREPARATION_COMPLETE_DEVICE_VALIDATION_PENDING",
+  "host_evidence": {
+    "path": "verification/h9/bringup/20261206T152609173095Z-host-validation.json",
+    "sha256": "a74ddd3d9b38dd6adc34dadc983baa58cd8810921658ef9ce9f3134e8c38a16c",
+    "entry_checks": 59,
+    "foundation_subchecks": 18,
+    "counting_note": "59 entry checks include one aggregator which runs the 18 foundation subchecks; do not sum as 77 independent top-level checks."
+  },
+  "physical_tests_performed": 0,
+  "firmware_build_performed": false,
+  "real_service_calls": 0,
+  "criteria": [
+    {
+      "id": "H9-HOST-01",
+      "title": "H1G实际pin/net及不可观测边界",
+      "scope": "source_inspection",
+      "status": "passed",
+      "evidence": "verification/h9/bringup/20261206T152609173095Z-host-validation.json"
+    },
+    {
+      "id": "H9-HOST-02",
+      "title": "4槽重排、地址格式、时钟算术与PCM限幅",
+      "scope": "host_simulation",
+      "status": "passed",
+      "evidence": "verification/h9/bringup/20261206T152609173095Z-host-validation.json"
+    },
+    {
+      "id": "H9-HOST-03",
+      "title": "默认PA低、静音/取消/断网/复位故障注入",
+      "scope": "host_simulation",
+      "status": "passed",
+      "evidence": "verification/h9/bringup/20261206T152609173095Z-host-validation.json"
+    },
+    {
+      "id": "H9-HOST-04",
+      "title": "现有foundation WAV/任务元数据纯函数",
+      "scope": "existing_code_headless",
+      "status": "passed",
+      "evidence": "verification/h9/bringup/20261206T152609173095Z-host-validation.json"
+    },
+    {
+      "id": "H9-DOC-01",
+      "title": "21项空表、原34+8编号及不可伪造实测边界",
+      "scope": "file_validation",
+      "status": "passed",
+      "evidence": "verification/h9/bringup/document-validation.json"
+    },
+    {
+      "id": "H9-B01",
+      "title": "断电制造与贴装检查",
+      "scope": "device_or_real_service",
+      "status": "pending",
+      "inherited_reference_id": "HW-PWR-01",
+      "pass_condition": "确认极性/焊桥/接口/下拉及制造缺口；未知项先阻断上电",
+      "evidence": null
+    },
+    {
+      "id": "H9-B02",
+      "title": "CC 两插向默认/1.5A/3A门控",
+      "scope": "device_or_real_service",
+      "status": "pending",
+      "inherited_reference_id": "HW-PWR-01",
+      "pass_condition": "默认/1.5A不启动Buck；3A允许；读取OUT1/OUT2实际状态和启动波形",
+      "evidence": null
+    },
+    {
+      "id": "H9-B03",
+      "title": "PA早启动/掉电默认低",
+      "scope": "device_or_real_service",
+      "status": "pending",
+      "inherited_reference_id": "HW-PWR-01",
+      "pass_condition": "全过程未许可播放时PA关闭；包括MCU复位、失电、CC降档",
+      "evidence": null
+    },
+    {
+      "id": "H9-B04",
+      "title": "供电斜率/纹波/过冲",
+      "scope": "device_or_real_service",
+      "status": "pending",
+      "inherited_reference_id": "HW-PWR-01",
+      "pass_condition": "3.3V目标±5%；输入/芯片限制按资料及仪器确认，不用绝对最大值当目标",
+      "evidence": null
+    },
+    {
+      "id": "H9-B05",
+      "title": "可编译板级固件",
+      "scope": "device_or_real_service",
+      "status": "pending",
+      "inherited_reference_id": "F1-FW-01",
+      "pass_condition": "固定IDF/codec依赖并后台构建；GPIO/I2S/codec初始化真实存在，无模拟替代",
+      "evidence": null
+    },
+    {
+      "id": "H9-B06",
+      "title": "I2C与codec写读",
+      "scope": "device_or_real_service",
+      "status": "pending",
+      "inherited_reference_id": "HW-AUD-01",
+      "pass_condition": "仅目标0x40/0x18；读回初始化寄存器符合锁定驱动，失败PA低",
+      "evidence": null
+    },
+    {
+      "id": "H9-B07",
+      "title": "两个I2S与共用MCLK",
+      "scope": "device_or_real_service",
+      "status": "pending",
+      "inherited_reference_id": "HW-AUD-01",
+      "pass_condition": "实测4.096MHz/1.024MHz/512kHz和16kHz；记录ppm/相位/长期漂移，阈值需器件与AFE确认",
+      "evidence": null
+    },
+    {
+      "id": "H9-B08",
+      "title": "四槽物理身份",
+      "scope": "device_or_real_service",
+      "status": "pending",
+      "inherited_reference_id": "HW-AUD-01",
+      "pass_condition": "分开激励麦1/麦2/DAC，确认1,3,2,4次序再重排MMR；终止通道不可误当参考",
+      "evidence": null
+    },
+    {
+      "id": "H9-B09",
+      "title": "DAC与PA低幅分档",
+      "scope": "device_or_real_service",
+      "status": "pending",
+      "inherited_reference_id": "HW-AUD-01",
+      "pass_condition": "从-30dBFS起至经批准-3dBFS；记录差分输出/失真/削顶，实测后锁额定功率与HPF",
+      "evidence": null
+    },
+    {
+      "id": "H9-B10",
+      "title": "硬静音和缓存",
+      "scope": "device_or_real_service",
+      "status": "pending",
+      "inherited_reference_id": "HW-AUD-01",
+      "pass_condition": "断供电/输入钳位实证，静音无旧录音上传，解除无缓存回放，数字本底可非0",
+      "evidence": null
+    },
+    {
+      "id": "H9-B11",
+      "title": "AEC参考/双讲",
+      "scope": "device_or_real_service",
+      "status": "pending",
+      "inherited_reference_id": "HW-AUD-01",
+      "pass_condition": "实际MMR输入、参考时延和振幅可用；声学合格阈值先锁再判",
+      "evidence": null
+    },
+    {
+      "id": "H9-B12",
+      "title": "唤醒/近场远场",
+      "scope": "device_or_real_service",
+      "status": "pending",
+      "inherited_reference_id": "HW-WAKE-01",
+      "pass_condition": "实际模型/环境/说话样本和误唤醒率，不采用host占位结果",
+      "evidence": null
+    },
+    {
+      "id": "H9-B13",
+      "title": "设备配对/TLS/真实ASR/TTS",
+      "scope": "device_or_real_service",
+      "status": "pending",
+      "inherited_reference_id": "F1-NET-01",
+      "pass_condition": "必须有新网关/TTS实现和授权测试配置，禁止将工作台owner凭证写入设备",
+      "evidence": null
+    },
+    {
+      "id": "H9-B14",
+      "title": "断网/换IP/手动离线",
+      "scope": "device_or_real_service",
+      "status": "pending",
+      "inherited_reference_id": "F1-NET-01",
+      "pass_condition": "旧socket失效；GOT_IP后新认证；不得重播旧任务，手动离线不自动重连",
+      "evidence": null
+    },
+    {
+      "id": "H9-B15",
+      "title": "播放采音并发/取消",
+      "scope": "device_or_real_service",
+      "status": "pending",
+      "inherited_reference_id": "HW-LAT-01",
+      "pass_condition": "并发无DMA溢出；本地取消及时；云延时与端到端分别统计且先锁目标",
+      "evidence": null
+    },
+    {
+      "id": "H9-B16",
+      "title": "Wi-Fi/音频并发电流突发",
+      "scope": "device_or_real_service",
+      "status": "pending",
+      "inherited_reference_id": "HW-PWR-01",
+      "pass_condition": "实际最大批准负载不引起意外复位或削顶；峰值、稳态和eFuse动作分别记录",
+      "evidence": null
+    },
+    {
+      "id": "H9-B17",
+      "title": "低压/CC降档与恢复",
+      "scope": "device_or_real_service",
+      "status": "pending",
+      "inherited_reference_id": "HW-PWR-01",
+      "pass_condition": "测硬件断路/自动重试；新boot PA低，不重播旧会话；无软件电压遥测声明",
+      "evidence": null
+    },
+    {
+      "id": "H9-B18",
+      "title": "闭壳热与声杯",
+      "scope": "device_or_real_service",
+      "status": "pending",
+      "inherited_reference_id": "HW-THM-01",
+      "pass_condition": "整机输入功率含负载/音圈；器件/材料温度限值先确认，铜损不是总热源",
+      "evidence": null
+    },
+    {
+      "id": "H9-B19",
+      "title": "持续运行与恢复",
+      "scope": "device_or_real_service",
+      "status": "pending",
+      "inherited_reference_id": "HW-SYS-01",
+      "pass_condition": "真实播放/录音/重连/静音/断电组合，无旧任务复活；保留全部失败",
+      "evidence": null
+    },
+    {
+      "id": "H9-B20",
+      "title": "日程笔记真实确认闭环",
+      "scope": "device_or_real_service",
+      "status": "pending",
+      "inherited_reference_id": "MAN-AI-03",
+      "pass_condition": "ASR/chat与业务操作分离；预览后明确确认，过期/旧epoch不得写入；音箱补充不关闭原双端人工项",
+      "evidence": null
+    },
+    {
+      "id": "H9-B21",
+      "title": "真实普通话ASR质量",
+      "scope": "device_or_real_service",
+      "status": "pending",
+      "inherited_reference_id": "MAN-AI-06",
+      "pass_condition": "保留50段提示/参考转写/全部差异，CER目标<=10%，日期金额人名需人工纠正；此补充不替代原两端验收",
+      "evidence": null
+    }
+  ],
+  "original_34_ids_preserved": [
+    "H0-TOOL-01",
+    "H0-SRC-01",
+    "H0-PART-01",
+    "H0-MECH-01",
+    "H0-IF-01",
+    "H1-SCH-01",
+    "H1-PIN-01",
+    "H1-PWR-01",
+    "H1-AUD-01",
+    "H1-ERC-01",
+    "H2-LAY-01",
+    "H2-DRC-01",
+    "H2-MECH-01",
+    "H3-ENG-01",
+    "H3-LIC-01",
+    "H3-MESH-01",
+    "H3-VIS-01",
+    "HW-DES-01",
+    "HW-DES-02",
+    "HW-DES-03",
+    "HW-DES-04",
+    "HW-DES-05",
+    "HW-DES-06",
+    "H4-PKG-01",
+    "H4-JLC-01",
+    "F1-FW-01",
+    "F1-NET-01",
+    "HW-PWR-01",
+    "HW-THM-01",
+    "HW-AUD-01",
+    "HW-WAKE-01",
+    "HW-LAT-01",
+    "HW-MECH-01",
+    "HW-SYS-01"
+  ],
+  "original_manual_ids_preserved": [
+    "MAN-AI-03",
+    "MAN-AI-06",
+    "MAN-AI-07",
+    "MAN-AI-09",
+    "MAN-OPS-01",
+    "MAN-OPS-02",
+    "MAN-OPS-05",
+    "MAN-VIS-04"
+  ],
+  "historical_ids_semantics": "References only: this batch does not close or redefine the original desktop/Android/MAN acceptance items.",
+  "blocking_gaps": [
+    "No buildable dedicated ESP32 app/toolchain on PATH; downloaded references are not firmware.",
+    "No MCU CC/VIN/PG/ILM telemetry; cannot implement promised pre-brownout voltage monitoring on this PCB.",
+    "Device gateway, provisioning/TLS, TTS streaming, HPF/limiter and AFE integration absent.",
+    "Manufacturing, physical power/thermal/acoustic/latency/RF and real services untested.",
+    "Official PAM8302 PDF inaccessible in this research pass; cached manufacturer source retained, current revision not verified."
+  ],
+  "next_batch": [
+    "Create a new reproducible ESP-IDF board app with pinned dependencies and headless compile.",
+    "Implement earliest PA-low, hardware mute input, codec readback, shared-clock RX/TX and raw slot diagnostic.",
+    "Run controlled bench gates before real service integration; preserve measured logs and empty unexecuted cases."
+  ]
+}

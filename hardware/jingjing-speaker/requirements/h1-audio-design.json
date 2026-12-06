@@ -1,0 +1,1505 @@
+{
+  "schema_version": "1.0",
+  "revision": "H1-audio-A",
+  "date": "2026-12-05",
+  "board": "Audio",
+  "units": "SI values shown in component value strings",
+  "status": "design_input_not_native_ERC_or_hardware_verified",
+  "scope": "Audio PCB complete connection intent; main power/PA/MCU/physical switch are owned by h1-main-design and connected through J101.",
+  "components": [
+    {
+      "ref": "U101",
+      "code": "C365743",
+      "mpn": "ES7210",
+      "value": "ES7210",
+      "package": "QFN32-EP 4x4mm",
+      "pins": {
+        "1": "ADC_AD0",
+        "2": "ADC_AD1",
+        "3": "I2C_SDA",
+        "4": "I2C_SCL",
+        "5": "AUDIO_MCLK",
+        "6": "3V3_AUDIO",
+        "7": "3V3_AUDIO",
+        "8": "GND",
+        "9": "ADC_BCLK",
+        "10": "ADC_LRCK",
+        "11": "ADC_SDOUT_RAW",
+        "15": "ADC_MIC1N",
+        "16": "ADC_MIC1P",
+        "17": "ADC_REFP12",
+        "18": "ADC_REFQ12",
+        "19": "ADC_MIC2P",
+        "20": "ADC_MIC2N",
+        "21": "GND",
+        "22": "3V3_AUDIO",
+        "23": "3V3_AUDIO",
+        "24": "ADC_MICBIAS12",
+        "25": "ADC_REFQM",
+        "26": "ADC_MICBIAS34",
+        "27": "ADC_MIC4N",
+        "28": "ADC_MIC4P",
+        "29": "ADC_REFP34",
+        "30": "ADC_REFQ34",
+        "31": "ADC_MIC3P",
+        "32": "ADC_MIC3N",
+        "33": "GND"
+      },
+      "nc_pins": [
+        "12",
+        "13",
+        "14"
+      ],
+      "group": "ADC",
+      "page": "Audio",
+      "dnp": false,
+      "note": "All four supply domains 3V3_AUDIO. ADC channel 4 AC grounded; keep all 4 slots active. EP33 is a real ground connection.",
+      "source_url": "https://www.lcsc.com/product-detail/C365743.html",
+      "pin_names": {
+        "1": "AD0",
+        "2": "AD1",
+        "3": "CDATA",
+        "4": "CCLK",
+        "5": "MCLK",
+        "6": "VDDP",
+        "7": "VDDD",
+        "8": "GNDD",
+        "9": "SCLK",
+        "10": "LRCK",
+        "11": "SDOUT1_TDMOUT",
+        "12": "SDOUT2_TDMIN",
+        "13": "INT",
+        "14": "DMIC_CLK",
+        "15": "MIC1N",
+        "16": "MIC1P",
+        "17": "REFP12",
+        "18": "REFQ12",
+        "19": "MIC2P",
+        "20": "MIC2N",
+        "21": "GNDA",
+        "22": "VDDA",
+        "23": "VDDM",
+        "24": "MICBIAS12",
+        "25": "REFQM",
+        "26": "MICBIAS34",
+        "27": "MIC4N",
+        "28": "MIC4P",
+        "29": "REFP34",
+        "30": "REFQ34",
+        "31": "MIC3P",
+        "32": "MIC3N",
+        "33": "EP"
+      }
+    },
+    {
+      "ref": "U102",
+      "code": "C962342",
+      "mpn": "ES8311",
+      "value": "ES8311",
+      "package": "QFN20-EP 3x3mm",
+      "pins": {
+        "1": "I2C_SCL",
+        "2": "AUDIO_MCLK",
+        "3": "3V3_AUDIO",
+        "4": "3V3_AUDIO",
+        "5": "GND",
+        "6": "DAC_BCLK",
+        "8": "DAC_LRCK",
+        "9": "DAC_SDIN",
+        "10": "GND",
+        "11": "3V3_AUDIO",
+        "12": "DAC_RAW_P",
+        "13": "DAC_RAW_N",
+        "14": "DAC_DACVREF",
+        "15": "DAC_ADCVREF",
+        "16": "DAC_VMID",
+        "17": "GND",
+        "18": "GND",
+        "19": "I2C_SDA",
+        "20": "DAC_CE",
+        "21": "GND"
+      },
+      "nc_pins": [
+        "7"
+      ],
+      "group": "DAC",
+      "page": "Audio",
+      "dnp": false,
+      "note": "DAC-only codec mode. Unused ADC input pins grounded following Korvo p4; ASDOUT explicitly NC. EP21 GND.",
+      "source_url": "https://www.lcsc.com/product-detail/C962342.html",
+      "pin_names": {
+        "1": "CCLK",
+        "2": "MCLK",
+        "3": "PVDD",
+        "4": "DVDD",
+        "5": "DGND",
+        "6": "SCLK",
+        "7": "ASDOUT",
+        "8": "LRCK",
+        "9": "DSDIN",
+        "10": "AGND",
+        "11": "AVDD",
+        "12": "OUTP",
+        "13": "OUTN",
+        "14": "DACVREF",
+        "15": "ADCVREF",
+        "16": "VMID",
+        "17": "MIC1N",
+        "18": "MIC1P",
+        "19": "CDATA",
+        "20": "CE",
+        "21": "EP"
+      }
+    },
+    {
+      "ref": "U103",
+      "code": "C2149796",
+      "mpn": "TPS22919DCKR",
+      "value": "MIC power switch",
+      "package": "SC70-6",
+      "pins": {
+        "1": "3V3_AUDIO",
+        "2": "GND",
+        "3": "MIC_HW_RUN",
+        "5": "MIC_VDD",
+        "6": "MIC_VDD"
+      },
+      "nc_pins": [
+        "4"
+      ],
+      "group": "MUTE",
+      "page": "Audio",
+      "dnp": false,
+      "note": "QOD5 tied to VOUT6 enables discharge. Do not claim reverse-current blocking. NC4 left open.",
+      "source_url": "https://www.lcsc.com/product-detail/C2149796.html",
+      "pin_names": {
+        "1": "IN",
+        "2": "GND",
+        "3": "ON",
+        "4": "NC",
+        "5": "QOD",
+        "6": "VOUT"
+      }
+    },
+    {
+      "ref": "U104",
+      "code": "C11133",
+      "mpn": "TS5A23157DGSR",
+      "value": "Dual SPDT microphone signal clamp",
+      "package": "VSSOP10 DGS",
+      "pins": {
+        "1": "MIC_HW_RUN",
+        "2": "MIC1_SWITCH_NO",
+        "3": "GND",
+        "4": "MIC2_SWITCH_NO",
+        "5": "MIC_HW_RUN",
+        "6": "MIC2_CLAMPED",
+        "7": "GND",
+        "8": "3V3_AUDIO",
+        "9": "GND",
+        "10": "MIC1_CLAMPED"
+      },
+      "nc_pins": [],
+      "group": "MUTE",
+      "page": "Audio",
+      "dnp": false,
+      "note": "IN=0 connects COM to NC contact GND; IN=1 connects COM to NO microphone. NC1/NC2 are contacts, NOT unconnected pins. No powered-off isolation claim.",
+      "source_url": "https://www.lcsc.com/product-detail/C11133.html",
+      "pin_names": {
+        "1": "IN1",
+        "2": "NO1",
+        "3": "GND",
+        "4": "NO2",
+        "5": "IN2",
+        "6": "COM2",
+        "7": "NC2",
+        "8": "V+",
+        "9": "NC1",
+        "10": "COM1"
+      }
+    },
+    {
+      "ref": "MIC101",
+      "code": "C481302",
+      "mpn": "ZTS6216",
+      "value": "Analog MEMS microphone",
+      "package": "PROJECT_ZTS6216_TOPPORT_2.75x1.85",
+      "pins": {
+        "1": "MIC1_OUT",
+        "2": "GND",
+        "3": "GND",
+        "4": "MIC_VDD"
+      },
+      "nc_pins": [],
+      "group": "MIC",
+      "page": "Audio",
+      "dnp": false,
+      "note": "Project footprint from ZTS p6/p7 mechanical drawings; 1=OUT,4=VDD. Top acoustic port; no bottom PCB acoustic hole.",
+      "source_url": "https://www.lcsc.com/product-detail/C481302.html",
+      "pin_names": {
+        "1": "OUT",
+        "2": "GND",
+        "3": "GND",
+        "4": "VDD"
+      }
+    },
+    {
+      "ref": "MIC102",
+      "code": "C481302",
+      "mpn": "ZTS6216",
+      "value": "Analog MEMS microphone",
+      "package": "PROJECT_ZTS6216_TOPPORT_2.75x1.85",
+      "pins": {
+        "1": "MIC2_OUT",
+        "2": "GND",
+        "3": "GND",
+        "4": "MIC_VDD"
+      },
+      "nc_pins": [],
+      "group": "MIC",
+      "page": "Audio",
+      "dnp": false,
+      "note": "Project footprint from ZTS p6/p7 mechanical drawings; 1=OUT,4=VDD. Top acoustic port; no bottom PCB acoustic hole.",
+      "source_url": "https://www.lcsc.com/product-detail/C481302.html",
+      "pin_names": {
+        "1": "OUT",
+        "2": "GND",
+        "3": "GND",
+        "4": "VDD"
+      }
+    },
+    {
+      "ref": "J101",
+      "code": "C9144",
+      "mpn": "2.54-2*10P",
+      "value": "20-way right-angle keyed IDC header",
+      "package": "THT 2x10 2.54mm right-angle",
+      "pins": {
+        "1": "GND",
+        "2": "3V3_AUDIO",
+        "3": "GND",
+        "4": "AUDIO_MCLK",
+        "5": "GND",
+        "6": "ADC_BCLK",
+        "7": "ADC_LRCK",
+        "8": "ADC_SDOUT",
+        "9": "GND",
+        "10": "DAC_BCLK",
+        "11": "DAC_LRCK",
+        "12": "DAC_SDIN",
+        "13": "GND",
+        "14": "I2C_SDA",
+        "15": "I2C_SCL",
+        "16": "MIC_HW_RUN",
+        "17": "GND",
+        "18": "DAC_OUTP",
+        "19": "DAC_OUTN",
+        "20": "GND"
+      },
+      "nc_pins": [],
+      "group": "INTERCONNECT",
+      "page": "Audio",
+      "dnp": false,
+      "note": "Short keyed shrouded header. Body33.02x9mm; right-angle total projection13.9mm. Manufacturer drawing marks pin1 only: native numbering/orientation must be checked. Straight keyed20-way cable<=50mm, continuity1-to-1. Pins18/19 are AFTER1uF coupling. Replaces oversized C9039.",
+      "source_url": "https://www.lcsc.com/product-detail/C9144.html"
+    },
+    {
+      "ref": "R101",
+      "code": "C25804",
+      "mpn": "0603WAF1002T5E",
+      "value": "10k 1%",
+      "package": "0603",
+      "pins": {
+        "1": "ADC_AD0",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "ADC",
+      "page": "Audio",
+      "dnp": false,
+      "note": "AD0=0; 7-bit address0x40",
+      "source_url": "https://www.lcsc.com/product-detail/C25804.html"
+    },
+    {
+      "ref": "R102",
+      "code": "C25804",
+      "mpn": "0603WAF1002T5E",
+      "value": "10k 1%",
+      "package": "0603",
+      "pins": {
+        "1": "ADC_AD1",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "ADC",
+      "page": "Audio",
+      "dnp": false,
+      "note": "AD1=0",
+      "source_url": "https://www.lcsc.com/product-detail/C25804.html"
+    },
+    {
+      "ref": "R103",
+      "code": "C25804",
+      "mpn": "0603WAF1002T5E",
+      "value": "10k 1%",
+      "package": "0603",
+      "pins": {
+        "1": "DAC_CE",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "DAC",
+      "page": "Audio",
+      "dnp": false,
+      "note": "CE=0; 7-bit address0x18",
+      "source_url": "https://www.lcsc.com/product-detail/C25804.html"
+    },
+    {
+      "ref": "R104",
+      "code": "C23197",
+      "mpn": "0603WAF510JT5E",
+      "value": "51R 1%",
+      "package": "0603",
+      "pins": {
+        "1": "ADC_SDOUT_RAW",
+        "2": "ADC_SDOUT"
+      },
+      "nc_pins": [],
+      "group": "ADC",
+      "page": "Audio",
+      "dnp": false,
+      "note": "Series termination next to U101 pin11; do not add a second main-board series resistor.",
+      "source_url": "https://www.lcsc.com/product-detail/C23197.html"
+    },
+    {
+      "ref": "R105",
+      "code": "C25804",
+      "mpn": "0603WAF1002T5E",
+      "value": "10k 1%",
+      "package": "0603",
+      "pins": {
+        "1": "MIC_HW_RUN",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "MUTE",
+      "page": "Audio",
+      "dnp": false,
+      "note": "One default-mute pull-down. With main-board 1k RUN series resistor, VIH about3.0V. GPIO6 is a 47k isolated sense input, never an authority.",
+      "source_url": "https://www.lcsc.com/product-detail/C25804.html"
+    },
+    {
+      "ref": "C101",
+      "code": "C14663",
+      "mpn": "CC0603KRX7R9BB104",
+      "value": "100nF 50V X7R 10%",
+      "package": "0603",
+      "pins": {
+        "1": "3V3_AUDIO",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "ADC",
+      "page": "Audio",
+      "dnp": false,
+      "note": "Local bypass U101.6",
+      "source_url": "https://www.lcsc.com/product-detail/C14663.html"
+    },
+    {
+      "ref": "C102",
+      "code": "C14663",
+      "mpn": "CC0603KRX7R9BB104",
+      "value": "100nF 50V X7R 10%",
+      "package": "0603",
+      "pins": {
+        "1": "3V3_AUDIO",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "ADC",
+      "page": "Audio",
+      "dnp": false,
+      "note": "Local bypass U101.7",
+      "source_url": "https://www.lcsc.com/product-detail/C14663.html"
+    },
+    {
+      "ref": "C103",
+      "code": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "value": "1uF 50V X5R 10%",
+      "package": "0603",
+      "pins": {
+        "1": "3V3_AUDIO",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "ADC",
+      "page": "Audio",
+      "dnp": false,
+      "note": "Local bypass U101.22",
+      "source_url": "https://www.lcsc.com/product-detail/C15849.html"
+    },
+    {
+      "ref": "C104",
+      "code": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "value": "1uF 50V X5R 10%",
+      "package": "0603",
+      "pins": {
+        "1": "3V3_AUDIO",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "ADC",
+      "page": "Audio",
+      "dnp": false,
+      "note": "Local bypass U101.23",
+      "source_url": "https://www.lcsc.com/product-detail/C15849.html"
+    },
+    {
+      "ref": "C105",
+      "code": "C14663",
+      "mpn": "CC0603KRX7R9BB104",
+      "value": "100nF 50V X7R 10%",
+      "package": "0603",
+      "pins": {
+        "1": "3V3_AUDIO",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "DAC",
+      "page": "Audio",
+      "dnp": false,
+      "note": "Local bypass U102.3",
+      "source_url": "https://www.lcsc.com/product-detail/C14663.html"
+    },
+    {
+      "ref": "C106",
+      "code": "C14663",
+      "mpn": "CC0603KRX7R9BB104",
+      "value": "100nF 50V X7R 10%",
+      "package": "0603",
+      "pins": {
+        "1": "3V3_AUDIO",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "DAC",
+      "page": "Audio",
+      "dnp": false,
+      "note": "Local bypass U102.4",
+      "source_url": "https://www.lcsc.com/product-detail/C14663.html"
+    },
+    {
+      "ref": "C107",
+      "code": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "value": "1uF 50V X5R 10%",
+      "package": "0603",
+      "pins": {
+        "1": "3V3_AUDIO",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "DAC",
+      "page": "Audio",
+      "dnp": false,
+      "note": "Local bypass U102.11",
+      "source_url": "https://www.lcsc.com/product-detail/C15849.html"
+    },
+    {
+      "ref": "C108",
+      "code": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "value": "1uF 50V X5R 10%",
+      "package": "0603",
+      "pins": {
+        "1": "3V3_AUDIO",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "MUTE",
+      "page": "Audio",
+      "dnp": false,
+      "note": "TPS22919 input bypass; away from microphones",
+      "source_url": "https://www.lcsc.com/product-detail/C15849.html"
+    },
+    {
+      "ref": "C109",
+      "code": "C14663",
+      "mpn": "CC0603KRX7R9BB104",
+      "value": "100nF 50V X7R 10%",
+      "package": "0603",
+      "pins": {
+        "1": "3V3_AUDIO",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "MUTE",
+      "page": "Audio",
+      "dnp": false,
+      "note": "TS5A23157 V+ bypass",
+      "source_url": "https://www.lcsc.com/product-detail/C14663.html"
+    },
+    {
+      "ref": "C110",
+      "code": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "value": "1uF 50V X5R 10%",
+      "package": "0603",
+      "pins": {
+        "1": "MIC_VDD",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "MUTE",
+      "page": "Audio",
+      "dnp": false,
+      "note": "TPS22919 output bypass; away from microphones",
+      "source_url": "https://www.lcsc.com/product-detail/C15849.html"
+    },
+    {
+      "ref": "C111",
+      "code": "C2168319",
+      "mpn": "C1206C104J3GACTU",
+      "value": "100nF 25V C0G 5%",
+      "package": "1206",
+      "pins": {
+        "1": "MIC_VDD",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "MIC",
+      "page": "Audio",
+      "dnp": false,
+      "note": "MIC101 local bypass, Class1 C0G near microphone; 1206 footprint",
+      "source_url": "https://www.lcsc.com/product-detail/C2168319.html"
+    },
+    {
+      "ref": "R106",
+      "code": "C22775",
+      "mpn": "0603WAF1000T5E",
+      "value": "100R 1%",
+      "package": "0603",
+      "pins": {
+        "1": "MIC1_OUT",
+        "2": "MIC1_SWITCH_NO"
+      },
+      "nc_pins": [],
+      "group": "MIC",
+      "page": "Audio",
+      "dnp": false,
+      "note": "Small series resistor at analog switch; not a guarantee against arbitrary overvoltage",
+      "source_url": "https://www.lcsc.com/product-detail/C22775.html"
+    },
+    {
+      "ref": "R107",
+      "code": "C25803",
+      "mpn": "0603WAF1003T5E",
+      "value": "100k 1%",
+      "package": "0603",
+      "pins": {
+        "1": "MIC1_OUT",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "MIC",
+      "page": "Audio",
+      "dnp": false,
+      "note": "Output bleed; check microphone loading and power-transition behavior on hardware",
+      "source_url": "https://www.lcsc.com/product-detail/C25803.html"
+    },
+    {
+      "ref": "C112",
+      "code": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "value": "1uF 50V X5R 10%",
+      "package": "0603",
+      "pins": {
+        "1": "MIC1_CLAMPED",
+        "2": "ADC_MIC1P"
+      },
+      "nc_pins": [],
+      "group": "MIC",
+      "page": "Audio",
+      "dnp": false,
+      "note": "AC coupling at ADC end, away from microphones",
+      "source_url": "https://www.lcsc.com/product-detail/C15849.html"
+    },
+    {
+      "ref": "C113",
+      "code": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "value": "1uF 50V X5R 10%",
+      "package": "0603",
+      "pins": {
+        "1": "GND",
+        "2": "ADC_MIC1N"
+      },
+      "nc_pins": [],
+      "group": "MIC",
+      "page": "Audio",
+      "dnp": false,
+      "note": "Pseudo-differential AC return; capacitor required, do not short ADC bias to ground",
+      "source_url": "https://www.lcsc.com/product-detail/C15849.html"
+    },
+    {
+      "ref": "C114",
+      "code": "C2168319",
+      "mpn": "C1206C104J3GACTU",
+      "value": "100nF 25V C0G 5%",
+      "package": "1206",
+      "pins": {
+        "1": "MIC_VDD",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "MIC",
+      "page": "Audio",
+      "dnp": false,
+      "note": "MIC102 local bypass, Class1 C0G near microphone; 1206 footprint",
+      "source_url": "https://www.lcsc.com/product-detail/C2168319.html"
+    },
+    {
+      "ref": "R108",
+      "code": "C22775",
+      "mpn": "0603WAF1000T5E",
+      "value": "100R 1%",
+      "package": "0603",
+      "pins": {
+        "1": "MIC2_OUT",
+        "2": "MIC2_SWITCH_NO"
+      },
+      "nc_pins": [],
+      "group": "MIC",
+      "page": "Audio",
+      "dnp": false,
+      "note": "Small series resistor at analog switch; not a guarantee against arbitrary overvoltage",
+      "source_url": "https://www.lcsc.com/product-detail/C22775.html"
+    },
+    {
+      "ref": "R109",
+      "code": "C25803",
+      "mpn": "0603WAF1003T5E",
+      "value": "100k 1%",
+      "package": "0603",
+      "pins": {
+        "1": "MIC2_OUT",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "MIC",
+      "page": "Audio",
+      "dnp": false,
+      "note": "Output bleed; check microphone loading and power-transition behavior on hardware",
+      "source_url": "https://www.lcsc.com/product-detail/C25803.html"
+    },
+    {
+      "ref": "C115",
+      "code": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "value": "1uF 50V X5R 10%",
+      "package": "0603",
+      "pins": {
+        "1": "MIC2_CLAMPED",
+        "2": "ADC_MIC2P"
+      },
+      "nc_pins": [],
+      "group": "MIC",
+      "page": "Audio",
+      "dnp": false,
+      "note": "AC coupling at ADC end, away from microphones",
+      "source_url": "https://www.lcsc.com/product-detail/C15849.html"
+    },
+    {
+      "ref": "C116",
+      "code": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "value": "1uF 50V X5R 10%",
+      "package": "0603",
+      "pins": {
+        "1": "GND",
+        "2": "ADC_MIC2N"
+      },
+      "nc_pins": [],
+      "group": "MIC",
+      "page": "Audio",
+      "dnp": false,
+      "note": "Pseudo-differential AC return; capacitor required, do not short ADC bias to ground",
+      "source_url": "https://www.lcsc.com/product-detail/C15849.html"
+    },
+    {
+      "ref": "C117",
+      "code": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "value": "1uF 50V X5R 10%",
+      "package": "0603",
+      "pins": {
+        "1": "ADC_REFP12",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "ADC",
+      "page": "Audio",
+      "dnp": false,
+      "note": "Korvo p4 reference/bias decoupling; not an external microphone power source",
+      "source_url": "https://www.lcsc.com/product-detail/C15849.html"
+    },
+    {
+      "ref": "C118",
+      "code": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "value": "1uF 50V X5R 10%",
+      "package": "0603",
+      "pins": {
+        "1": "ADC_REFQ12",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "ADC",
+      "page": "Audio",
+      "dnp": false,
+      "note": "Korvo p4 reference/bias decoupling; not an external microphone power source",
+      "source_url": "https://www.lcsc.com/product-detail/C15849.html"
+    },
+    {
+      "ref": "C119",
+      "code": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "value": "1uF 50V X5R 10%",
+      "package": "0603",
+      "pins": {
+        "1": "ADC_MICBIAS12",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "ADC",
+      "page": "Audio",
+      "dnp": false,
+      "note": "Korvo p4 reference/bias decoupling; not an external microphone power source",
+      "source_url": "https://www.lcsc.com/product-detail/C15849.html"
+    },
+    {
+      "ref": "C120",
+      "code": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "value": "1uF 50V X5R 10%",
+      "package": "0603",
+      "pins": {
+        "1": "ADC_REFQM",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "ADC",
+      "page": "Audio",
+      "dnp": false,
+      "note": "Korvo p4 reference/bias decoupling; not an external microphone power source",
+      "source_url": "https://www.lcsc.com/product-detail/C15849.html"
+    },
+    {
+      "ref": "C121",
+      "code": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "value": "1uF 50V X5R 10%",
+      "package": "0603",
+      "pins": {
+        "1": "ADC_MICBIAS34",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "ADC",
+      "page": "Audio",
+      "dnp": false,
+      "note": "Korvo p4 reference/bias decoupling; not an external microphone power source",
+      "source_url": "https://www.lcsc.com/product-detail/C15849.html"
+    },
+    {
+      "ref": "C122",
+      "code": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "value": "1uF 50V X5R 10%",
+      "package": "0603",
+      "pins": {
+        "1": "ADC_REFP34",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "ADC",
+      "page": "Audio",
+      "dnp": false,
+      "note": "Korvo p4 reference/bias decoupling; not an external microphone power source",
+      "source_url": "https://www.lcsc.com/product-detail/C15849.html"
+    },
+    {
+      "ref": "C123",
+      "code": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "value": "1uF 50V X5R 10%",
+      "package": "0603",
+      "pins": {
+        "1": "ADC_REFQ34",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "ADC",
+      "page": "Audio",
+      "dnp": false,
+      "note": "Korvo p4 reference/bias decoupling; not an external microphone power source",
+      "source_url": "https://www.lcsc.com/product-detail/C15849.html"
+    },
+    {
+      "ref": "C124",
+      "code": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "value": "1uF 50V X5R 10%",
+      "package": "0603",
+      "pins": {
+        "1": "ADC_MIC4P",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "ADC",
+      "page": "Audio",
+      "dnp": false,
+      "note": "Unused analog channel AC-grounded; keep fourth DMA slot and discard samples",
+      "source_url": "https://www.lcsc.com/product-detail/C15849.html"
+    },
+    {
+      "ref": "C125",
+      "code": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "value": "1uF 50V X5R 10%",
+      "package": "0603",
+      "pins": {
+        "1": "ADC_MIC4N",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "ADC",
+      "page": "Audio",
+      "dnp": false,
+      "note": "Unused analog channel AC-grounded; keep fourth DMA slot and discard samples",
+      "source_url": "https://www.lcsc.com/product-detail/C15849.html"
+    },
+    {
+      "ref": "C126",
+      "code": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "value": "1uF 50V X5R 10%",
+      "package": "0603",
+      "pins": {
+        "1": "DAC_DACVREF",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "DAC",
+      "page": "Audio",
+      "dnp": false,
+      "note": "Korvo p4 reference decoupling",
+      "source_url": "https://www.lcsc.com/product-detail/C15849.html"
+    },
+    {
+      "ref": "C127",
+      "code": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "value": "1uF 50V X5R 10%",
+      "package": "0603",
+      "pins": {
+        "1": "DAC_ADCVREF",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "DAC",
+      "page": "Audio",
+      "dnp": false,
+      "note": "Korvo p4 reference decoupling",
+      "source_url": "https://www.lcsc.com/product-detail/C15849.html"
+    },
+    {
+      "ref": "C128",
+      "code": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "value": "1uF 50V X5R 10%",
+      "package": "0603",
+      "pins": {
+        "1": "DAC_VMID",
+        "2": "GND"
+      },
+      "nc_pins": [],
+      "group": "DAC",
+      "page": "Audio",
+      "dnp": false,
+      "note": "Korvo p4 reference decoupling",
+      "source_url": "https://www.lcsc.com/product-detail/C15849.html"
+    },
+    {
+      "ref": "C129",
+      "code": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "value": "1uF 50V X5R 10%",
+      "package": "0603",
+      "pins": {
+        "1": "DAC_RAW_P",
+        "2": "DAC_COUPLED_P"
+      },
+      "nc_pins": [],
+      "group": "DAC",
+      "page": "Audio",
+      "dnp": false,
+      "note": "Korvo C76/C75. Main-board PAM input has additional coupling; include both in high-pass calculation.",
+      "source_url": "https://www.lcsc.com/product-detail/C15849.html"
+    },
+    {
+      "ref": "R110",
+      "code": "C21189",
+      "mpn": "0603WAF0000T5E",
+      "value": "0R",
+      "package": "0603",
+      "pins": {
+        "1": "DAC_COUPLED_P",
+        "2": "DAC_OUTP"
+      },
+      "nc_pins": [],
+      "group": "DAC",
+      "page": "Audio",
+      "dnp": false,
+      "note": "Korvo R123/R121",
+      "source_url": "https://www.lcsc.com/product-detail/C21189.html"
+    },
+    {
+      "ref": "R111",
+      "code": "C21189",
+      "mpn": "0603WAF0000T5E",
+      "value": "0R",
+      "package": "0603",
+      "pins": {
+        "1": "DAC_OUTP",
+        "2": "AEC_P_IN"
+      },
+      "nc_pins": [],
+      "group": "AEC",
+      "page": "Audio",
+      "dnp": false,
+      "note": "Korvo DAC source-select R131/R144. PA/Class-D feedback alternative intentionally absent.",
+      "source_url": "https://www.lcsc.com/product-detail/C21189.html"
+    },
+    {
+      "ref": "R112",
+      "code": "C4190",
+      "mpn": "0603WAF2201T5E",
+      "value": "2.2k 1%",
+      "package": "0603",
+      "pins": {
+        "1": "AEC_P_IN",
+        "2": "AEC_P0"
+      },
+      "nc_pins": [],
+      "group": "AEC",
+      "page": "Audio",
+      "dnp": false,
+      "note": "Korvo R133/R141",
+      "source_url": "https://www.lcsc.com/product-detail/C4190.html"
+    },
+    {
+      "ref": "C130",
+      "code": "C1623",
+      "mpn": "CL10B474KA8NNNC",
+      "value": "470nF 25V X7R 10%",
+      "package": "0603",
+      "pins": {
+        "1": "AEC_P0",
+        "2": "AEC_P0A"
+      },
+      "nc_pins": [],
+      "group": "AEC",
+      "page": "Audio",
+      "dnp": false,
+      "note": "Korvo C93/C102",
+      "source_url": "https://www.lcsc.com/product-detail/C1623.html"
+    },
+    {
+      "ref": "R113",
+      "code": "C25804",
+      "mpn": "0603WAF1002T5E",
+      "value": "10k 1%",
+      "package": "0603",
+      "pins": {
+        "1": "AEC_P0A",
+        "2": "AEC_P1"
+      },
+      "nc_pins": [],
+      "group": "AEC",
+      "page": "Audio",
+      "dnp": false,
+      "note": "Korvo R134/R142",
+      "source_url": "https://www.lcsc.com/product-detail/C25804.html"
+    },
+    {
+      "ref": "R114",
+      "code": "C4184",
+      "mpn": "0603WAF2002T5E",
+      "value": "20k 1%",
+      "package": "0603",
+      "pins": {
+        "1": "AEC_P1",
+        "2": "AEC_P2"
+      },
+      "nc_pins": [],
+      "group": "AEC",
+      "page": "Audio",
+      "dnp": false,
+      "note": "Korvo R135/R145",
+      "source_url": "https://www.lcsc.com/product-detail/C4184.html"
+    },
+    {
+      "ref": "R115",
+      "code": "C21189",
+      "mpn": "0603WAF0000T5E",
+      "value": "0R",
+      "package": "0603",
+      "pins": {
+        "1": "AEC_P2",
+        "2": "AEC_P3"
+      },
+      "nc_pins": [],
+      "group": "AEC",
+      "page": "Audio",
+      "dnp": false,
+      "note": "Korvo R136/R143",
+      "source_url": "https://www.lcsc.com/product-detail/C21189.html"
+    },
+    {
+      "ref": "C131",
+      "code": "C21120",
+      "mpn": "CL10B224KA8NNNC",
+      "value": "220nF 25V X7R 10%",
+      "package": "0603",
+      "pins": {
+        "1": "AEC_P3",
+        "2": "AEC_P_ADC"
+      },
+      "nc_pins": [],
+      "group": "AEC",
+      "page": "Audio",
+      "dnp": false,
+      "note": "Korvo C94/C103",
+      "source_url": "https://www.lcsc.com/product-detail/C21120.html"
+    },
+    {
+      "ref": "C132",
+      "code": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "value": "1uF 50V X5R 10%",
+      "package": "0603",
+      "pins": {
+        "1": "AEC_P_ADC",
+        "2": "ADC_MIC3P"
+      },
+      "nc_pins": [],
+      "group": "AEC",
+      "page": "Audio",
+      "dnp": false,
+      "note": "Korvo C35/C34 ADC input coupling",
+      "source_url": "https://www.lcsc.com/product-detail/C15849.html"
+    },
+    {
+      "ref": "C133",
+      "code": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "value": "1uF 50V X5R 10%",
+      "package": "0603",
+      "pins": {
+        "1": "DAC_RAW_N",
+        "2": "DAC_COUPLED_N"
+      },
+      "nc_pins": [],
+      "group": "DAC",
+      "page": "Audio",
+      "dnp": false,
+      "note": "Korvo C76/C75. Main-board PAM input has additional coupling; include both in high-pass calculation.",
+      "source_url": "https://www.lcsc.com/product-detail/C15849.html"
+    },
+    {
+      "ref": "R116",
+      "code": "C21189",
+      "mpn": "0603WAF0000T5E",
+      "value": "0R",
+      "package": "0603",
+      "pins": {
+        "1": "DAC_COUPLED_N",
+        "2": "DAC_OUTN"
+      },
+      "nc_pins": [],
+      "group": "DAC",
+      "page": "Audio",
+      "dnp": false,
+      "note": "Korvo R123/R121",
+      "source_url": "https://www.lcsc.com/product-detail/C21189.html"
+    },
+    {
+      "ref": "R117",
+      "code": "C21189",
+      "mpn": "0603WAF0000T5E",
+      "value": "0R",
+      "package": "0603",
+      "pins": {
+        "1": "DAC_OUTN",
+        "2": "AEC_N_IN"
+      },
+      "nc_pins": [],
+      "group": "AEC",
+      "page": "Audio",
+      "dnp": false,
+      "note": "Korvo DAC source-select R131/R144. PA/Class-D feedback alternative intentionally absent.",
+      "source_url": "https://www.lcsc.com/product-detail/C21189.html"
+    },
+    {
+      "ref": "R118",
+      "code": "C4190",
+      "mpn": "0603WAF2201T5E",
+      "value": "2.2k 1%",
+      "package": "0603",
+      "pins": {
+        "1": "AEC_N_IN",
+        "2": "AEC_N0"
+      },
+      "nc_pins": [],
+      "group": "AEC",
+      "page": "Audio",
+      "dnp": false,
+      "note": "Korvo R133/R141",
+      "source_url": "https://www.lcsc.com/product-detail/C4190.html"
+    },
+    {
+      "ref": "C134",
+      "code": "C1623",
+      "mpn": "CL10B474KA8NNNC",
+      "value": "470nF 25V X7R 10%",
+      "package": "0603",
+      "pins": {
+        "1": "AEC_N0",
+        "2": "AEC_N0A"
+      },
+      "nc_pins": [],
+      "group": "AEC",
+      "page": "Audio",
+      "dnp": false,
+      "note": "Korvo C93/C102",
+      "source_url": "https://www.lcsc.com/product-detail/C1623.html"
+    },
+    {
+      "ref": "R119",
+      "code": "C25804",
+      "mpn": "0603WAF1002T5E",
+      "value": "10k 1%",
+      "package": "0603",
+      "pins": {
+        "1": "AEC_N0A",
+        "2": "AEC_N1"
+      },
+      "nc_pins": [],
+      "group": "AEC",
+      "page": "Audio",
+      "dnp": false,
+      "note": "Korvo R134/R142",
+      "source_url": "https://www.lcsc.com/product-detail/C25804.html"
+    },
+    {
+      "ref": "R120",
+      "code": "C4184",
+      "mpn": "0603WAF2002T5E",
+      "value": "20k 1%",
+      "package": "0603",
+      "pins": {
+        "1": "AEC_N1",
+        "2": "AEC_N2"
+      },
+      "nc_pins": [],
+      "group": "AEC",
+      "page": "Audio",
+      "dnp": false,
+      "note": "Korvo R135/R145",
+      "source_url": "https://www.lcsc.com/product-detail/C4184.html"
+    },
+    {
+      "ref": "R121",
+      "code": "C21189",
+      "mpn": "0603WAF0000T5E",
+      "value": "0R",
+      "package": "0603",
+      "pins": {
+        "1": "AEC_N2",
+        "2": "AEC_N3"
+      },
+      "nc_pins": [],
+      "group": "AEC",
+      "page": "Audio",
+      "dnp": false,
+      "note": "Korvo R136/R143",
+      "source_url": "https://www.lcsc.com/product-detail/C21189.html"
+    },
+    {
+      "ref": "C135",
+      "code": "C21120",
+      "mpn": "CL10B224KA8NNNC",
+      "value": "220nF 25V X7R 10%",
+      "package": "0603",
+      "pins": {
+        "1": "AEC_N3",
+        "2": "AEC_N_ADC"
+      },
+      "nc_pins": [],
+      "group": "AEC",
+      "page": "Audio",
+      "dnp": false,
+      "note": "Korvo C94/C103",
+      "source_url": "https://www.lcsc.com/product-detail/C21120.html"
+    },
+    {
+      "ref": "C136",
+      "code": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "value": "1uF 50V X5R 10%",
+      "package": "0603",
+      "pins": {
+        "1": "AEC_N_ADC",
+        "2": "ADC_MIC3N"
+      },
+      "nc_pins": [],
+      "group": "AEC",
+      "page": "Audio",
+      "dnp": false,
+      "note": "Korvo C35/C34 ADC input coupling",
+      "source_url": "https://www.lcsc.com/product-detail/C15849.html"
+    },
+    {
+      "ref": "C137",
+      "code": "C57112",
+      "mpn": "0603B103K500NT",
+      "value": "10nF 50V X7R 10%",
+      "package": "0603",
+      "pins": {
+        "1": "AEC_P0",
+        "2": "AEC_N0"
+      },
+      "nc_pins": [],
+      "group": "AEC",
+      "page": "Audio",
+      "dnp": false,
+      "note": "Korvo C95: bridge across differential pair, NOT two capacitors to ground",
+      "source_url": "https://www.lcsc.com/product-detail/C57112.html"
+    },
+    {
+      "ref": "C138",
+      "code": "C1604",
+      "mpn": "0603B222K500NT",
+      "value": "2.2nF 50V X7R 10%",
+      "package": "0603",
+      "pins": {
+        "1": "AEC_P1",
+        "2": "AEC_N1"
+      },
+      "nc_pins": [],
+      "group": "AEC",
+      "page": "Audio",
+      "dnp": false,
+      "note": "Korvo C96: differential bridge",
+      "source_url": "https://www.lcsc.com/product-detail/C1604.html"
+    },
+    {
+      "ref": "R122",
+      "code": "C23159",
+      "mpn": "0603WAF4301T5E",
+      "value": "4.3k 1%",
+      "package": "0603",
+      "pins": {
+        "1": "AEC_P2",
+        "2": "AEC_N2"
+      },
+      "nc_pins": [],
+      "group": "AEC",
+      "page": "Audio",
+      "dnp": false,
+      "note": "Korvo R137: differential attenuation shunt, NOT grounded",
+      "source_url": "https://www.lcsc.com/product-detail/C23159.html"
+    },
+    {
+      "ref": "C139",
+      "code": "C14858",
+      "mpn": "CL10C101JB8NNNC",
+      "value": "100pF 50V C0G 5%",
+      "package": "0603",
+      "pins": {
+        "1": "AEC_P3",
+        "2": "AEC_N3"
+      },
+      "nc_pins": [],
+      "group": "AEC",
+      "page": "Audio",
+      "dnp": false,
+      "note": "Korvo C98: differential bridge; optional R1383.3k intentionally absent as reference DNP",
+      "source_url": "https://www.lcsc.com/product-detail/C14858.html"
+    }
+  ],
+  "connector": {
+    "ref": "J101",
+    "pins": {
+      "1": "GND",
+      "2": "3V3_AUDIO",
+      "3": "GND",
+      "4": "AUDIO_MCLK",
+      "5": "GND",
+      "6": "ADC_BCLK",
+      "7": "ADC_LRCK",
+      "8": "ADC_SDOUT",
+      "9": "GND",
+      "10": "DAC_BCLK",
+      "11": "DAC_LRCK",
+      "12": "DAC_SDIN",
+      "13": "GND",
+      "14": "I2C_SDA",
+      "15": "I2C_SCL",
+      "16": "MIC_HW_RUN",
+      "17": "GND",
+      "18": "DAC_OUTP",
+      "19": "DAC_OUTN",
+      "20": "GND"
+    },
+    "cable": "keyed straight20conductors <=50mm; verify1->1"
+  },
+  "gpio": {
+    "AUDIO_MCLK": 16,
+    "I2C_SDA": 17,
+    "I2C_SCL": 18,
+    "ADC_BCLK": 11,
+    "ADC_LRCK": 12,
+    "ADC_SDOUT": 10,
+    "DAC_BCLK": 9,
+    "DAC_LRCK": 14,
+    "DAC_SDIN": 8,
+    "PA_ENABLE": 48,
+    "MIC_HW_RUN_SENSE": 6
+  },
+  "clock_contract": {
+    "sample_rate_hz": 16000,
+    "mclk_hz": 4096000,
+    "mclk_source": "I2S0 RX master GPIO16; always run while DAC active",
+    "clock_source": "same ESP-IDF I2S_CLK_SRC_DEFAULT PLL source for both controllers",
+    "adc": {
+      "controller": 0,
+      "direction": "RX",
+      "mcu_role": "master",
+      "codec_role": "slave",
+      "format": "Philips TDM",
+      "data_bits": 16,
+      "slot_bits": 16,
+      "slots": 4,
+      "slot_mask": 15,
+      "bclk_hz": 1024000,
+      "ws_hz": 16000,
+      "ws_width_bclk": 32,
+      "bit_shift": true,
+      "left_align": true,
+      "mic_selected": 15,
+      "codec_sample_info": {
+        "sample_rate": 16000,
+        "bits_per_sample": 16,
+        "channel": 4,
+        "channel_mask": 15,
+        "mclk_multiple": 256
+      }
+    },
+    "dac": {
+      "controller": 1,
+      "direction": "TX",
+      "mcu_role": "master",
+      "codec_role": "slave",
+      "format": "Philips standard I2S",
+      "data_bits": 16,
+      "slot_bits": 16,
+      "slots": 2,
+      "bclk_hz": 512000,
+      "ws_hz": 16000,
+      "ws_width_bclk": 16,
+      "mclk_gpio": "I2S_GPIO_UNUSED; physical input comes from I2S0 GPIO16",
+      "codec_sample_info": {
+        "sample_rate": 16000,
+        "bits_per_sample": 16,
+        "channel": 2,
+        "channel_mask": 3,
+        "mclk_multiple": 256
+      },
+      "payload": "duplicate mono PCM into L/R to avoid channel-selection ambiguity",
+      "codec_mode": "DAC only; use_mclk=true; master_mode=false; mclk_div=256; no_dac_ref=true; pa_pin=-1 (PA managed explicitly)"
+    },
+    "dma_slot_physical_channels": [
+      1,
+      3,
+      2,
+      4
+    ],
+    "afe_mmr_indices": [
+      0,
+      2,
+      1
+    ],
+    "unused_dma_index": 3,
+    "initial_physical_gain_db": {
+      "1": 30,
+      "2": 30,
+      "3": 0,
+      "4": 0
+    },
+    "lifecycle": "Keep ADC RX channel clocking while muted or playing. Do not close/disable I2S0 just because upload stops. Do not independently change playback sample rate; resample TTS to16k first.",
+    "validation": "Source-checked design contract only; no firmware build, logic-analyzer trace or runtime proof in this batch."
+  },
+  "i2c": {
+    "seven_bit_addresses": {
+      "U101": "0x40",
+      "U102": "0x18"
+    },
+    "esp_codec_dev_1_6_2_ctrl_if_addr": {
+      "U101": "0x80",
+      "U102": "0x30"
+    },
+    "warning": "Native ESP-IDF uses7bit; esp_codec_dev1.6.2 constants/ctrl adapter use8bit form. Do not apply a double shift. Single pullup pair on main to3V3_AUDIO."
+  },
+  "power_capacitance_budget_uF": {
+    "audio_direct_nominal": 4.5,
+    "microphone_switched_nominal": 1.2,
+    "main_output_nominal": 10.1,
+    "total_nominal": 15.8,
+    "all_positive_tolerance_10pct_upper_estimate": 17.38,
+    "reference_pin_caps_not_direct_output_caps": true,
+    "source": "Main3V3_DIG Buck -> lowDCR ferrite ->3V3_AUDIO; independent audio LDO removed. AON LDO only supplies CC logic.",
+    "effective_capacitance_and_filter_validation": "pending actual DCbias/ESR, Buck output stability, ferrite LC damping and radio/audio load-step noise"
+  },
+  "independent_checks_required": [
+    "complete pin coverage including EP",
+    "no NC on power/reference/required clock pins",
+    "only one clock driver per net",
+    "ADC/DAC BCLK and LRCK different nets",
+    "I2C voltage/address/pullup ownership",
+    "differential AEC bridge topology",
+    "mute truth table with analog pin meanings",
+    "same20pin connector map on both boards",
+    "digital source supply versus3V3_AUDIO power sequencing",
+    "native netlist roundtrip comparison; Undefined pinType is not ERC"
+  ],
+  "omitted_reference_dnp": [
+    "Korvo R132/R140 PA-output AEC source selectors: not present, no Class-D direct path to ADC",
+    "Korvo R1383.3k differential shunt: not present, preserve default DNP behavior"
+  ],
+  "pending": [
+    "Native library symbol and footprint matching for all Ccodes, including C2168319 supplier-page URL locale difference",
+    "Native schematic/ERC-independent netlist checks and PCB routing",
+    "Firmware compile and live ADC/DAC clock timing; single-channel signal injection to confirm DMA order",
+    "Physical mute transitions, unpowered/backfeed and residual pickup tests",
+    "AEC/ASR latency, clipping/noise, Buck/ferrite supply stability and ripple, thermal and EMC hardware tests"
+  ],
+  "sources": {
+    "primary_review": "h1-audio-review.md",
+    "manifest": "../sources/h1-audio/source-manifest.json",
+    "vendor_product_data": "../sources/h1-audio/passives-verified.json"
+  }
+}

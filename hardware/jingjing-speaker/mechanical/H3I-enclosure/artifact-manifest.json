@@ -1,0 +1,1680 @@
+{
+  "status": "INTEGRATION_CANDIDATE_NOT_PRINT_OR_PCBA_RELEASE",
+  "cad_report_sha256": "1276f1df867b2cb2372fb2f803aade4fa1bdb9067774b67e23248a13651e5900",
+  "scope": "Editable current H3I character/structure, traces, source attribution and unchanged unrouted H1 native PCB. Prior H1R3 source remains a regeneration dependency in the workspace.",
+  "file_count": 329,
+  "total_uncompressed_bytes": 191776431,
+  "historical_binaries_preserved_in_workspace": [
+    {
+      "workspace_path": "C:\\FatFishWorkstation\\hardware\\jingjing-speaker\\mechanical\\H3I-enclosure\\skin\\output\\H3I_I1_skin_assembly_preview.blend",
+      "size": 33031153,
+      "sha256": "cb3611507ff4c9f22bdd38c8c6797ca18f97e3688ac26879b88b1f0bb3dbd346",
+      "reason": "Historical failed/superseded binary remains intact in workspace; package contains its reports and the current I3 editable model."
+    },
+    {
+      "workspace_path": "C:\\FatFishWorkstation\\hardware\\jingjing-speaker\\mechanical\\H3I-enclosure\\skin\\output-final\\Jingjing_H3I_I2_integrated_candidate.blend",
+      "size": 34077392,
+      "sha256": "6d2735ef73a86b299a61609f3f01da4c93d3baafe124f3b7938da564cbf9baab",
+      "reason": "Historical failed/superseded binary remains intact in workspace; package contains its reports and the current I3 editable model."
+    },
+    {
+      "workspace_path": "C:\\FatFishWorkstation\\hardware\\jingjing-speaker\\mechanical\\H3I-enclosure\\skin\\output-final\\Jingjing_H3I_I2_integrated_candidate.glb",
+      "size": 104145708,
+      "sha256": "e9de71d5239b8fcfe6a8b01d580583a52e75654ba2568a0ab2f91fdd2ec11ca2",
+      "reason": "Historical failed/superseded binary remains intact in workspace; package contains its reports and the current I3 editable model."
+    },
+    {
+      "workspace_path": "C:\\FatFishWorkstation\\hardware\\jingjing-speaker\\mechanical\\H3I-enclosure\\skin\\output-I2\\H3I_I2_integrated_candidate.blend",
+      "size": 34025828,
+      "sha256": "0e0b63311691c489ed2dea46c6313e3a17e4ba24fa14b46526d190cca138d853",
+      "reason": "Historical failed/superseded binary remains intact in workspace; package contains its reports and the current I3 editable model."
+    }
+  ],
+  "files": [
+    {
+      "path": "ecad/Jingjing-Speaker-H1/eprj3-intro.md",
+      "size": 5976,
+      "sha256": "aa51d38bb0c3cc0fe8270da65b63f16a3ee905c601212724ddbd289d5e06529b"
+    },
+    {
+      "path": "ecad/Jingjing-Speaker-H1/Jingjing-Speaker-H1.eprj3",
+      "size": 10327,
+      "sha256": "41617f15dd3e3347da1bb3fbc8796832b44066bf09f156e389a32c6ca6f8abfa"
+    },
+    {
+      "path": "ecad/Jingjing-Speaker-H1/panel/Panel1.epan2",
+      "size": 255,
+      "sha256": "eaae8762365cb6035107f618c1382ec0ca2eacb4887a9f4b265cb6646192c127"
+    },
+    {
+      "path": "ecad/Jingjing-Speaker-H1/pcb/PCB1.epcb2",
+      "size": 1171672,
+      "sha256": "15b76544e0ceccd5010bfa3b263389ad30b06e0c27e43f9fee83bd2f3845e7b3"
+    },
+    {
+      "path": "ecad/Jingjing-Speaker-H1/pcb/PCB2.epcb2",
+      "size": 696168,
+      "sha256": "dcd0ade23b5194856f084ecd3100ae5a20929f8f5cd7478024ab5e2664c6e311"
+    },
+    {
+      "path": "ecad/Jingjing-Speaker-H1/sch/Schematic1/MainPower_AlwaysOn_01.esch2",
+      "size": 207213,
+      "sha256": "be2ca52d5e96bc70ca6aa0b964d0a3944f5ca3955573c6e30cca019f592e90b1"
+    },
+    {
+      "path": "ecad/Jingjing-Speaker-H1/sch/Schematic1/MainPower_AudioInterface_01.esch2",
+      "size": 370683,
+      "sha256": "ad11e80c55c119c221947e76c2b27bcefd05ecebaf1bf155682a9c420d0bbdeb"
+    },
+    {
+      "path": "ecad/Jingjing-Speaker-H1/sch/Schematic1/MainPower_AudioPower_01.esch2",
+      "size": 224414,
+      "sha256": "552311aef242b15a5a1b2de93e7cb0744cc9f862c7e66bac5d5ad90dac2d732a"
+    },
+    {
+      "path": "ecad/Jingjing-Speaker-H1/sch/Schematic1/MainPower_Buck_01.esch2",
+      "size": 358737,
+      "sha256": "987a66d15dcb3514f7f2a8b32b5d0a6511a3d380ad0c5519acc9cf79e2096784"
+    },
+    {
+      "path": "ecad/Jingjing-Speaker-H1/sch/Schematic1/MainPower_Buck_02.esch2",
+      "size": 116856,
+      "sha256": "7a6f468b84f411488f53cfeec6058e327f77c11882743d4aff1610445a242d78"
+    },
+    {
+      "path": "ecad/Jingjing-Speaker-H1/sch/Schematic1/MainPower_Debug_01.esch2",
+      "size": 165113,
+      "sha256": "116f961cc3b03296f8da2b52fcd979dab80de249182456d8a557164f6c89bcc8"
+    },
+    {
+      "path": "ecad/Jingjing-Speaker-H1/sch/Schematic1/MainPower_InputProtection_01.esch2",
+      "size": 379306,
+      "sha256": "a5cf3f26d8ff2628b37ea2081e892484df48397ba956432a888a70608c764ca4"
+    },
+    {
+      "path": "ecad/Jingjing-Speaker-H1/sch/Schematic1/MainPower_InputProtection_02.esch2",
+      "size": 140196,
+      "sha256": "b7e6b12761004e69d810b4169b28f40342e8162129dcee98a855ba8392480379"
+    },
+    {
+      "path": "ecad/Jingjing-Speaker-H1/sch/Schematic1/MainPower_MCU_01.esch2",
+      "size": 484037,
+      "sha256": "04bad3fe5180835272245e68d7c0ba82873bb005c871c61ade28b2e8248435eb"
+    },
+    {
+      "path": "ecad/Jingjing-Speaker-H1/sch/Schematic1/MainPower_MCU_02.esch2",
+      "size": 217346,
+      "sha256": "590533a626b49497556976d2923d486dc198a7a92a3397ae1c01882fe852c547"
+    },
+    {
+      "path": "ecad/Jingjing-Speaker-H1/sch/Schematic1/MainPower_PowerAmplifier_01.esch2",
+      "size": 355853,
+      "sha256": "06e023a2fe1da26371bad8669a2a5a968500ca4112956b5aec429d7b4d342a88"
+    },
+    {
+      "path": "ecad/Jingjing-Speaker-H1/sch/Schematic1/MainPower_PowerAmplifier_02.esch2",
+      "size": 175060,
+      "sha256": "3eac1a1cbe2725e6de9426a955e21af7152941e626704ec43dfb90ba6134ab25"
+    },
+    {
+      "path": "ecad/Jingjing-Speaker-H1/sch/Schematic1/MainPower_Privacy_01.esch2",
+      "size": 207719,
+      "sha256": "94e9f49257c51f3f29692ea3125056f51a600a58ea435661cc6c511637005c9f"
+    },
+    {
+      "path": "ecad/Jingjing-Speaker-H1/sch/Schematic1/MainPower_TypeC_01.esch2",
+      "size": 373031,
+      "sha256": "a2706c0b35fee5ea4fcc5b06e81e2abd03b9cbe1e879c229c975e4c332f75c67"
+    },
+    {
+      "path": "ecad/Jingjing-Speaker-H1/sch/Schematic1/MainPower_TypeC_02.esch2",
+      "size": 306306,
+      "sha256": "9860717322c3088931dbb4285eab7cb61b01682059558766184a46b3c4cffefe"
+    },
+    {
+      "path": "ecad/Jingjing-Speaker-H1/sch/Schematic1/MainPower_USB_01.esch2",
+      "size": 402984,
+      "sha256": "9c049c5b867641455205076b27aafddda12f9579695ba029b94b0bb5feb92ceb"
+    },
+    {
+      "path": "ecad/Jingjing-Speaker-H1/sch/Schematic1/Schematic1.ecfg",
+      "size": 755,
+      "sha256": "d88eea6b098d659a3d00fe238397aeeafc72bc9479bff0bfe75e0c31eb9dd4be"
+    },
+    {
+      "path": "ecad/Jingjing-Speaker-H1/sch/Schematic2/AudioFrontEnd_ADC_01.esch2",
+      "size": 473359,
+      "sha256": "acbdff8552183c0b97f49a6f0f0adbcc8b9a78f996b324280c010e62d2766c4c"
+    },
+    {
+      "path": "ecad/Jingjing-Speaker-H1/sch/Schematic2/AudioFrontEnd_ADC_02.esch2",
+      "size": 226645,
+      "sha256": "0c11a6525d1a97a5a2e6153b189b0d4793d8f00b0d64b259658662ba1fddff16"
+    },
+    {
+      "path": "ecad/Jingjing-Speaker-H1/sch/Schematic2/AudioFrontEnd_AEC_01.esch2",
+      "size": 301235,
+      "sha256": "7346f7496abe680ddc2b4d301c5905acb65ea03e7b0c389c78a91a672b310b03"
+    },
+    {
+      "path": "ecad/Jingjing-Speaker-H1/sch/Schematic2/AudioFrontEnd_AEC_02.esch2",
+      "size": 313976,
+      "sha256": "4f91b772bc20ac69c2ccb2fae964c09fb6308ba854c94d712d4ff30aca80a25c"
+    },
+    {
+      "path": "ecad/Jingjing-Speaker-H1/sch/Schematic2/AudioFrontEnd_AEC_03.esch2",
+      "size": 151166,
+      "sha256": "264e6436b92dc8e9282f3ae3acf0306cc1b750aea97b2a66190e2cbdb922fec7"
+    },
+    {
+      "path": "ecad/Jingjing-Speaker-H1/sch/Schematic2/AudioFrontEnd_DAC_01.esch2",
+      "size": 381993,
+      "sha256": "c6df6e5f407689ee3959b945f881bd59f957c0d9bac670ec92cd2bfc541d04a3"
+    },
+    {
+      "path": "ecad/Jingjing-Speaker-H1/sch/Schematic2/AudioFrontEnd_DAC_02.esch2",
+      "size": 168032,
+      "sha256": "81cd7fb7505a0942b064c3da439481664cbf98d6d95de5fe2145a6a55372ec66"
+    },
+    {
+      "path": "ecad/Jingjing-Speaker-H1/sch/Schematic2/AudioFrontEnd_INTERCONNECT_01.esch2",
+      "size": 211689,
+      "sha256": "2bfb6293123213d6113585f6b20883b2e56dcc37441a98d1651d91c439f97715"
+    },
+    {
+      "path": "ecad/Jingjing-Speaker-H1/sch/Schematic2/AudioFrontEnd_MIC_01.esch2",
+      "size": 328189,
+      "sha256": "5e6c9bf7b5313efbae8fdbdadbfd6b8f82132ab818c3585248849c5e489c862d"
+    },
+    {
+      "path": "ecad/Jingjing-Speaker-H1/sch/Schematic2/AudioFrontEnd_MIC_02.esch2",
+      "size": 167000,
+      "sha256": "1b966b95a9501a370e5d7f283e99aa670abf7f043e73b0794ed9400e81c8d80e"
+    },
+    {
+      "path": "ecad/Jingjing-Speaker-H1/sch/Schematic2/AudioFrontEnd_MUTE_01.esch2",
+      "size": 320266,
+      "sha256": "a7bbd3494616c4511fcf813c5e73f1bd9903201104bdd2737b7d42d8db5b3d8b"
+    },
+    {
+      "path": "ecad/Jingjing-Speaker-H1/sch/Schematic2/Schematic2.ecfg",
+      "size": 761,
+      "sha256": "4c7955c3b343d73b19a24bd00757af6a6ea26f079ffe672b4842b9b02b442364"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/build_integration.py",
+      "size": 19329,
+      "sha256": "d9d326220d8993800ad2065e18745bb7958f1fd21718de6bc40e59955af1b936"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/cad-report.json",
+      "size": 54178,
+      "sha256": "1276f1df867b2cb2372fb2f803aade4fa1bdb9067774b67e23248a13651e5900"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/draw_sections.py",
+      "size": 3824,
+      "sha256": "514cc1335ee8fdf81ab9f648bf1b9237c900f38ed8676c9267a7663e0c719984"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/engineering/all-pcb-instance-envelope-register.json",
+      "size": 115098,
+      "sha256": "140f40e104c40488d10062c3f6b970763fb6a7a031ef656f5fbd105b990b04dd"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/engineering/analyze_s3_stability.py",
+      "size": 13792,
+      "sha256": "57c3bf43f164f31ab6444fd6a30c01d880a58b4f614ab940b003f040ad7efffb"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/engineering/compact-pcb-next-revision.md",
+      "size": 2480,
+      "sha256": "265962af718e04584d6676d2bdafcc1255a414065e586a4da510fc19e229c744"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/engineering/component-envelopes.json",
+      "size": 33663,
+      "sha256": "56d79a82e73d54bf619158312ab1fc1a42ad52ab5c45d3e12e691fdf377c80d7"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/engineering/derive_ribbon_probe.py",
+      "size": 3740,
+      "sha256": "23cd9e916bc07a09faba72f3f72b4fa0535b3d41972176d3be817efe40da79f9"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/engineering/derive_thermal_acoustic.py",
+      "size": 11213,
+      "sha256": "5a3beb0e31388a059618f769fc760ea8ef2a8c73752c59d109a1036397005872"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/engineering/engineering-manifest.json",
+      "size": 5541,
+      "sha256": "2e1ce723d01886541efd445dc9866cc3cc5d569236ed7657e939ed4e6774b763"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/engineering/engineering-review.md",
+      "size": 5742,
+      "sha256": "88c07074fd84a29eac99b4d7c45f5b7049e6d7898ef0348ebfc7ed1919d11988"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/engineering/engineering-validation.json",
+      "size": 1718,
+      "sha256": "5dcb52ccad32aed4a31526770d1fa3875a18914143b1575d37796bdb63e6281a"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/engineering/history/s3-spine-hole-correction.json",
+      "size": 763,
+      "sha256": "47be58f47eedfe8ecc3f62dd5b3709d13a1232a2950ba8e5184f67eb7d0fec4b"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/engineering/input-snapshots/1276f1df867b2cb2372fb2f803aade4fa1bdb9067774b67e23248a13651e5900.json",
+      "size": 54178,
+      "sha256": "1276f1df867b2cb2372fb2f803aade4fa1bdb9067774b67e23248a13651e5900"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/engineering/input-snapshots/479ee8321316040284e1584910ccf6fd02dc6c201bcbdb9de1f1fc7a975b9f4f.json",
+      "size": 48205,
+      "sha256": "479ee8321316040284e1584910ccf6fd02dc6c201bcbdb9de1f1fc7a975b9f4f"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/engineering/J2-J3-envelope-review.json",
+      "size": 2573,
+      "sha256": "40aba982d976942d28bb1176457e5739f01c4800e749640514fad211ecbd6557"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/engineering/microphone-interface-next-revision.md",
+      "size": 2298,
+      "sha256": "0ac2d120a1b13219f2918626b8bce5415970a477a1d11db780e339d8b9baa9c2"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/engineering/pdf-evidence/es7210-rev22-datasheet-p10.png",
+      "size": 127409,
+      "sha256": "b45f46bca0e34b90c13672d85308868f259ef19b7d94f31a77faf5e32ed9c0b9"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/engineering/pdf-evidence/es8311-rev10-datasheet-p30.png",
+      "size": 119844,
+      "sha256": "8668f71cb1613e765852b8bda74ba4102a483872d07a2e58c5c26b5327386f04"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/engineering/pdf-evidence/esp32-s3-wroom-1-datasheet-p42.png",
+      "size": 154209,
+      "sha256": "63b548a90cdb42a123ffd6e52a7298ed8f260ca515983939a7d54a12e4921710"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/engineering/pdf-evidence/idc-c9144-p1.png",
+      "size": 231701,
+      "sha256": "7bd2567ced11e683b9f93058b26462bfcefd9d7f739eb2b54667c3947dd1061d"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/engineering/pdf-evidence/jst-ph-p2.png",
+      "size": 365408,
+      "sha256": "824727380b4e74069fe72dd9a0600a6b9e586dcdb6dfc25b185cdeb102d2d04a"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/engineering/pdf-evidence/pam8302a-datasheet-p10.png",
+      "size": 166178,
+      "sha256": "a4575b4dc6e4dcc5ac2171df61c59ee8ee3341dca23f6d45d531354781bb1ee9"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/engineering/pdf-evidence/ss12d07vg3-c2939725-p1.png",
+      "size": 198492,
+      "sha256": "277c8a7d87c0e20720984477333f7332584b8a31055523b18ee58aba222f7095"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/engineering/pdf-evidence/tactile-c318884-p1.png",
+      "size": 377708,
+      "sha256": "d57b47dfaa9cb0bd389cf87abcf9ab86134a8f33157239ca3093e422c37e25a8"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/engineering/pdf-evidence/tlv62569-datasheet-p21.png",
+      "size": 138698,
+      "sha256": "ac18ee9ddfea5a2f396718f16b71382169838741dbb46d559f4ce30e07e236ca"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/engineering/pdf-evidence/tps25947-datasheet-p72.png",
+      "size": 105839,
+      "sha256": "deb07c5918a2747c4e0793db7299f1f16d62f06992410ec921f0c64b10f1adb7"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/engineering/pdf-evidence/tusb320lai-datasheet-p35.png",
+      "size": 93639,
+      "sha256": "0a56c8863174dabd866401609f3040a12cf14bea1eb636edce183a295f344b78"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/engineering/ribbon-route-probe.json",
+      "size": 171701,
+      "sha256": "092c2ede272c498646c9c1c9b7c6d9e73c1900aa65d0e5ddbce7d1e08dc1ad86"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/engineering/ribbon-route-probe.npz",
+      "size": 28912,
+      "sha256": "daa75981992e0fadecb9107650646474541462faec3b32a62e1c8cdd926f9179"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/engineering/s3-stability-overview.png",
+      "size": 174178,
+      "sha256": "d6338e1eb0473d19a650a896aa6e455ae777c9cc28cc114b0a27e03227089a8f"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/engineering/s3-stability-review.md",
+      "size": 3688,
+      "sha256": "0a4c164d2bd4d543c69f0a77891f61d565b0dcc336539cfb27c7de4d301571ec"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/engineering/s3-stability.json",
+      "size": 321839,
+      "sha256": "ab634a929361ec207f0fe1497515fcf0b940b6ff3b1d8ed06774d955e953c2a0"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/engineering/thermal-acoustic-input.json",
+      "size": 12790,
+      "sha256": "84fcac7ee80ef3c1fb4ef6b58a10b7412a6089dfbb046a3dbe657a29d67784d3"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/history/iteration-findings.json",
+      "size": 1987,
+      "sha256": "db8f5a0a8f012f4c0c459fba75ed65e3a47ebc4f32121a4b66d9a53f2cccc72e"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/H3I_engineering_assembly.step",
+      "size": 3939370,
+      "sha256": "405c12041e0c88bd8aad06b5d160068991172c475ff7ae1b76a30ce0d915d51f"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/00_integrated_load_carrier.step",
+      "size": 1333602,
+      "sha256": "7004789a6752f84cb7587f2a908666ce2e13ce9c50be1e90c884c1e22cd2ebf3"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/01_internal_load_frame.step",
+      "size": 480808,
+      "sha256": "be812bd8d5a680f2f414832df079b283e98e69e7f37fad173b38ff5326086ddb"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/02_M3_interface_spacer_1.step",
+      "size": 10470,
+      "sha256": "668ea14e90997d9dffa99232db2a5b8932088e55548e8be4d835371d3a334b33"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/02_M3_interface_spacer_2.step",
+      "size": 10484,
+      "sha256": "07e5f82281923a790df6fc736942ed18c8dc416927d99b5fe1d172bece161e1d"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/03_M3_captive_nut_1.step",
+      "size": 28316,
+      "sha256": "f3f18040d15ecdcb4187f8fba4b05132ab42919f5624992d24778f962ef28d47"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/03_M3_captive_nut_2.step",
+      "size": 28360,
+      "sha256": "ba093fcd00480376892da0129b85a79c1635669d449dc81e0ae0ef17992e2fcf"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/04_M3x12_interface_screw_1.step",
+      "size": 32509,
+      "sha256": "21dadd5fc8f0235479f867a764ae6c95424eacc13ca2eef8e46a5563b492cb6e"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/04_M3x12_interface_screw_2.step",
+      "size": 32561,
+      "sha256": "5bb8acc3f327bd272279b69fc14793cb3b163363f14b53f8e659a3c191a44d04"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/10_sealed_acoustic_cup.step",
+      "size": 197024,
+      "sha256": "49e83d3fd42443ad1cb135c033aa901f84ad59def7a8e63b1e48f2aa9535ec36"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/11_speaker_face_gasket.step",
+      "size": 10487,
+      "sha256": "048c34516ab41c8067c61989323e3918652d27d1ad8ea96b769db34497ee1da0"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/12_speaker_clamp_ring.step",
+      "size": 44415,
+      "sha256": "940ea519235552ac101eae77fb8f71853f2a8a0adb9ff0d3a089e5ca7abe709d"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/13_front_acoustic_duct.step",
+      "size": 10503,
+      "sha256": "e8783c72fc47cf3d14be85fe39994e958ec8fa0d56bc03d494019d41b13cc0bb"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/14_duct_seal.step",
+      "size": 10495,
+      "sha256": "c6f025f67ed979f9889c0563180dc1ddf10870e455f089b8f68fd5a9e7f2a59b"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/15_rear_perforated_service_cover.step",
+      "size": 946592,
+      "sha256": "9a921df17732227d601c94b61a62ac024a6b288b90a9e56182f51483a0da4760"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/16_rear_service_bezel.step",
+      "size": 324459,
+      "sha256": "94c498d9af9e190db1f29cd0aa756d019b2bd2849e9f43bfc46bd59c3a000855"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/17_cover_nut_1.step",
+      "size": 28200,
+      "sha256": "ca5e88cf635f46a37750159ca1e40dcbca8c9111640951c517b149ed0bb8b97f"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/17_cover_nut_2.step",
+      "size": 28322,
+      "sha256": "26644e5788bc538dca8b7a0b3f8d619dc84cb30ec381c49d8118a8daa728dac6"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/17_cover_nut_3.step",
+      "size": 28232,
+      "sha256": "e7a8f92c8a65b007076f45052a5967ab14be9a497860624bd20e747f7334fc25"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/17_cover_nut_4.step",
+      "size": 28224,
+      "sha256": "a1aa48ae7b24f09f852ff7fcbd78f60b9b069f2d475ee622ddead6738aacc2ad"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/18_cover_M2p5x8_1.step",
+      "size": 9529,
+      "sha256": "8050ec59727e33ee3e9f1c11fbd7e3ecbb97942efb85f560f9e5afb1fa7c42c1"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/18_cover_M2p5x8_2.step",
+      "size": 9514,
+      "sha256": "edc2cfaea42e8689ea1319e6ce5654baf79a630e9008d3828c6d8ed15339a0a8"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/18_cover_M2p5x8_3.step",
+      "size": 9609,
+      "sha256": "1ca213ae40a63f4dd4043160e5d7b4af2bab6dcd8b5427bd29ac4d7f35498986"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/18_cover_M2p5x8_4.step",
+      "size": 9644,
+      "sha256": "ee0ee457ccca6656a0aec62ef51b6f358b32c5a3341a5aaaec6bfe697ca0793b"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/19_speaker_wire_gland.step",
+      "size": 15287,
+      "sha256": "938d759314b813c0edfe83fae07a4f0dc7fa27f0d6bfb929ff19867585a1958d"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/20_speaker_M2p5_nut_1.step",
+      "size": 28232,
+      "sha256": "b9b9ad3fe9a58706256372c43dc7ed93032cfa53ad95d16f331c9607fd737732"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/20_speaker_M2p5_nut_2.step",
+      "size": 28224,
+      "sha256": "a142c0145aa410f67a548dcb7469a7f93d44fcf209152289e529b0c02511bfe5"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/20_speaker_M2p5_nut_3.step",
+      "size": 28232,
+      "sha256": "c9147882057c7be43c5f574101c931cd9495af2b7a302dd3afb17a188fecc0e0"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/21_speaker_M2p5x10_1.step",
+      "size": 9545,
+      "sha256": "5c6f81e010db7577b6bc21566c7a4b43b107dbc49ecd8b1906030928ec67f5e5"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/21_speaker_M2p5x10_2.step",
+      "size": 9530,
+      "sha256": "13098adb9f67ae80c7892df246ffd10e69bd3a5aed11021cecf4dce271439a95"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/21_speaker_M2p5x10_3.step",
+      "size": 9647,
+      "sha256": "2e29ee981c865995545a93e0ea53178466da5334f8213429c9ea4a391c2fe787"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/22_duct_to_cover_seal.step",
+      "size": 10503,
+      "sha256": "52c12094e6470b13284cc20464da071359c37428a925a8bca95424160debe33c"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/CLEAR_tool_M3_1.step",
+      "size": 5735,
+      "sha256": "71cdc0bc40614a2e7b8c092b7cd7af12a220df133a0aeb9d88d1fe85b43eaff5"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/CLEAR_tool_M3_2.step",
+      "size": 5743,
+      "sha256": "785558bc774c6e4e97edd57c67120a6fddfe7c30e84c4b7d5cd897f62f8f33b9"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/KEEP_RF_external_metal_cable.step",
+      "size": 15519,
+      "sha256": "835818622caea07d07145fd58c3b45be2fc2575712a8d9207564f8f918f4f482"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/REF_audio_PCB.step",
+      "size": 34754,
+      "sha256": "c36af62b0a20a578f89531ce6a065cb3f2043a69d257e5ae9e12d1778196d64d"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/REF_J101_female_mate.step",
+      "size": 15644,
+      "sha256": "0ba0e6742cf776d4332c27da35de4f2cad1f4115dfedf0ab1b6fec08dca7c224"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/REF_J101_header.step",
+      "size": 15646,
+      "sha256": "8c871e671714a4836ca61aff5aa663a7c1a941408e7ea6ae84c9d1e16df777db"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/REF_J2_female_mate.step",
+      "size": 15645,
+      "sha256": "2aa60891e6eb184b47d2b93c71caf39f9efeb80f94192fdafa34a174f2d81ebf"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/REF_J2_header.step",
+      "size": 15675,
+      "sha256": "e064985e240e6a953b4fae29e8a05bdbd9fd7ec3492a0bcdfdadba1f50d480a9"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/REF_main_J3_mate.step",
+      "size": 15569,
+      "sha256": "4fa815e5edd81a1ad388ab3fb474ab570362b219c4ce2fdb04897ea14a6ace30"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/REF_main_module.step",
+      "size": 15578,
+      "sha256": "ab88b3939d8aa0cf2f66d3504e25f0da9cc33bcadebffbb79ec81ec4e9a09355"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/REF_main_mute_switch.step",
+      "size": 15540,
+      "sha256": "448393a4efb2d6d13784fb74ca9ee21573c26a2de69a0d20e645ec005e3b7bb2"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/REF_main_PCB.step",
+      "size": 34826,
+      "sha256": "5d33b9ce35f9faa4f548ae387f8eb77fa64fadd3499194167c9c85a8589384c6"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/REF_main_USB_current.step",
+      "size": 15568,
+      "sha256": "ad51898d51dcfe23d412e8f771478be83dc8349059e4632a3f31e174d393d7bd"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/REF_speaker_max_envelope.step",
+      "size": 5725,
+      "sha256": "a46f4be7015341ee6d07714e1c4dded159dc471e4c93aa5e128f27c520c2af59"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/RESERVE_audio_bottom.step",
+      "size": 15564,
+      "sha256": "598fa7f988fca395398e4089863fe8b87b5df3ec0d614e1f5b2f61bb59056eb1"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/RESERVE_audio_unplaced_top.step",
+      "size": 15538,
+      "sha256": "d9680c1b48bfd598d46d69583d072f02674126603874b9fe7dda69bb99b5fa08"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/RESERVE_main_unplaced_top.step",
+      "size": 15558,
+      "sha256": "ae9a01c08a208b1298b909b9e6d02c6bfc615a955a4d81850eb8054602d57a2e"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/S3_01_base_upper.step",
+      "size": 307474,
+      "sha256": "8c284f3eba4713f0b51c7985b00b0fc164ad1dd3a68c05e022fa45cefc599d69"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/S3_02_bottom_cover.step",
+      "size": 148314,
+      "sha256": "f82ecdea39cd94583b7245f97f44523c61b0318e22ad79ed28ab5c54bcd45d43"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/S3_03_steel_ballast.step",
+      "size": 50972,
+      "sha256": "19915b17fbbfd586cb5fc0b75276cf9d583575367d670e0194f00062274938dd"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/S3_04_aluminium_angle.step",
+      "size": 58096,
+      "sha256": "69597c5fba83c78586406855aeb23653ba031fa7783a4389e2f888fe2efbeeb3"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/S3_05_steel_spine.step",
+      "size": 34401,
+      "sha256": "261e1dae6bba6e2391c15be6885e8c9b93d70cd2c0f63279328161a6a9cd8a1f"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/S3_06_pad_1.step",
+      "size": 5694,
+      "sha256": "dd35e733402c922b8b9a902a97bc0d46055f9b3220c71cf617d4a28fec002c94"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/S3_06_pad_2.step",
+      "size": 5686,
+      "sha256": "d878b6def84e2559fff35af0c2853d676f0cee5b451a5eb06ac790d147485f95"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/S3_06_pad_3.step",
+      "size": 5716,
+      "sha256": "64c0e77c27dc04d686b4211224d1c42855f397308939273d295b8c5047e8a52b"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/S3_06_pad_4.step",
+      "size": 5712,
+      "sha256": "934244f94a018fd09208d82b19e4ec7bfb1395b370d328e9dbe8e4d445f92a42"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/S3_07_level_stud_1.step",
+      "size": 9543,
+      "sha256": "056b751b19803d2ee9445a4ffc27e23819b0de3c21308f5a95f19fdd6ec59fa1"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/S3_07_level_stud_2.step",
+      "size": 9528,
+      "sha256": "7bf2ecd8973405bbd61824211f7a239d4c3e38995d5331407d2e6dee75068b8d"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/S3_07_level_stud_3.step",
+      "size": 9528,
+      "sha256": "3e41487fb9462f39cf735cd1319ee37d3d57c0b81559a83557509d3cbac509db"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/S3_07_level_stud_4.step",
+      "size": 9513,
+      "sha256": "80057e8bf8306d94ac27080bb00d0644955f6494934c39ecd87f3fa14ec39104"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/S3_08_level_nut_1.step",
+      "size": 28371,
+      "sha256": "ea0f72a7d2ec918d316c130f4f35265afd4329e6a0fa67dd20ae01a7f1c60c6b"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/S3_08_level_nut_2.step",
+      "size": 28363,
+      "sha256": "09264fa8921b1bfc809f0edae05e9422f60c7af0683897b247daa25187f6d1bc"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/S3_08_level_nut_3.step",
+      "size": 28329,
+      "sha256": "877a67431f29fd05aaa8d8f8b71e80398f86c318004d871403ec5b50525f2435"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/step/S3_08_level_nut_4.step",
+      "size": 28321,
+      "sha256": "5f5272b821cf40d9548e359f93bf3a19242486f67cd9d98cc42c578d6de4696c"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/00_integrated_load_carrier.stl",
+      "size": 1009784,
+      "sha256": "988bee421f6a34405524d1d1f2c33840b67bd88936ce67a928241495bd89b97d"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/01_internal_load_frame.stl",
+      "size": 493184,
+      "sha256": "0c31b91d08831f3db5a6e6cb2a4350c959dbe562a3d904fd420193fd438a9d9a"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/02_M3_interface_spacer_1.stl",
+      "size": 50484,
+      "sha256": "4492cd39b92e92a67539cfe0e128e4ff1eacd9d9dbc30a85a28a30e07b053ec5"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/02_M3_interface_spacer_2.stl",
+      "size": 50484,
+      "sha256": "19c1021979fbea2d8f9604c8bac2594b60a62eea7a36e9247c99fa410bb9c008"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/03_M3_captive_nut_1.stl",
+      "size": 26484,
+      "sha256": "e059530ebf284dc8973966432a38b3dec20dca42f1a3cdc7e5fbc1a6a03e72e7"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/03_M3_captive_nut_2.stl",
+      "size": 26484,
+      "sha256": "470f1e3e233aaa31aaae579cbe1f2d57e62b51328f12c67fe3a702518e4609b6"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/04_M3x12_interface_screw_1.stl",
+      "size": 51484,
+      "sha256": "fe7c72421a59eae49a67d36bbee8c83ee018dc6068e77109df88285b1c716033"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/04_M3x12_interface_screw_2.stl",
+      "size": 51484,
+      "sha256": "e7c85e4a53181f50fef1fb48200409f26f767267dd918c6a21ce82e220693c36"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/10_sealed_acoustic_cup.stl",
+      "size": 269284,
+      "sha256": "d4d2e3acf58ea2e72b0db51a58f5091cfb1b43b0a4b875fd3114710998a87cad"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/11_speaker_face_gasket.stl",
+      "size": 50484,
+      "sha256": "4e465a8bec7b65c9155257709037d0cc12ca4851b3e296318dc91abfdda0942f"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/12_speaker_clamp_ring.stl",
+      "size": 170284,
+      "sha256": "1383397fde8839ac1e4f23ff059a395ab09b7ca40a41b54f4c63f6ef68fe8bcd"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/13_front_acoustic_duct.stl",
+      "size": 50484,
+      "sha256": "4a1083ec53684fbe6f535302a5d25a66eb65b96d54a6de67d0f06981a5059309"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/14_duct_seal.stl",
+      "size": 50484,
+      "sha256": "d0b0295dc4d65827dceee046c95df88fc1886bd12cd2e12ddb5868e2d21253b1"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/15_rear_perforated_service_cover.stl",
+      "size": 3554484,
+      "sha256": "e2f780279019ad7088ba043c6f4ff5e95170f9a2419958b84a9c1c87c1912f01"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/16_rear_service_bezel.stl",
+      "size": 255284,
+      "sha256": "4024470c58f6aad92ffbca23d42e9daa2c4927f772cabc328731a2d7149c8428"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/17_cover_nut_1.stl",
+      "size": 26484,
+      "sha256": "12b17cf8d1a28575e9e1960ff494e1b3660aed70da678241606be2fae983a20b"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/17_cover_nut_2.stl",
+      "size": 26484,
+      "sha256": "d2cbc7855aac0c119ecbc05a0f3724b618b894065da66ec88c583995850c914e"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/17_cover_nut_3.stl",
+      "size": 26484,
+      "sha256": "26e2e59a854b9b3dab353b293d26036baa5f77b79e199775893a6b18717363fa"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/17_cover_nut_4.stl",
+      "size": 26484,
+      "sha256": "61a6bee0a5e8dc4b61f76d28c49215e8250ef98fa1b61533e316ae5a043f58f5"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/18_cover_M2p5x8_1.stl",
+      "size": 50284,
+      "sha256": "458c8dec63231daf530104924e3b659d7692354162e5cf5cd602215950bf5de6"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/18_cover_M2p5x8_2.stl",
+      "size": 50284,
+      "sha256": "dffa7493c66e2dca091997becae93d13573f21dd96cb92718aa39c49b1f8685b"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/18_cover_M2p5x8_3.stl",
+      "size": 50284,
+      "sha256": "b320770c8cc15badc426a1602048aa9596d69dadf3ec83238b98fba4e7b03113"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/18_cover_M2p5x8_4.stl",
+      "size": 50284,
+      "sha256": "b816578dd9499582b94f36f6bd8facccc6788cb0a74adbfc5b28aace5d6b8e33"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/19_speaker_wire_gland.stl",
+      "size": 75884,
+      "sha256": "be056bc09911af95a3eee3e794aa52a25bf7785ab1c17b2784092a1e526b01fc"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/20_speaker_M2p5_nut_1.stl",
+      "size": 26484,
+      "sha256": "0886754cbe435a842fe1b43b4dbe40d0e6c433df3db7b7f044e9f7882c04fa13"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/20_speaker_M2p5_nut_2.stl",
+      "size": 26484,
+      "sha256": "de8c7bf234f1513dc75006dee25a07510c64ae8cea69224092d5da4c5e2085d1"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/20_speaker_M2p5_nut_3.stl",
+      "size": 26484,
+      "sha256": "0ba87dba5cdf42b4dff38c4e0748a814025c8cc09abb137430ee95ae21d9a00b"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/21_speaker_M2p5x10_1.stl",
+      "size": 50284,
+      "sha256": "c1a7f862c0e5d66fd6b00b672175fdef19d6c79dbfe544e5c453d3863bf7c2c2"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/21_speaker_M2p5x10_2.stl",
+      "size": 50284,
+      "sha256": "71e266f742ce72737895bf4de8d8363d293493a97b90b5bf3515d1fa101beed9"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/21_speaker_M2p5x10_3.stl",
+      "size": 50284,
+      "sha256": "6019f83a84ae085606011d8c67db6c80af537ce35e7c636063846058886758d2"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/22_duct_to_cover_seal.stl",
+      "size": 50484,
+      "sha256": "d6734980368412bbee5cf5b388da7c021f17abc6bd0732842e2cd7dc04e3ffa2"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/CLEAR_tool_M3_1.stl",
+      "size": 25084,
+      "sha256": "449dde052572b8704e65e2a8f83502d041cd4556c61fd5d52cfb12fe6a0b4d75"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/CLEAR_tool_M3_2.stl",
+      "size": 25084,
+      "sha256": "57834b6fe0c70b79fe2823c2d56d14afe5b181c7f710be7e58038e01e0a97ec2"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/KEEP_RF_external_metal_cable.stl",
+      "size": 684,
+      "sha256": "e6f4d6d442f1d012262f2c74724651499d92b3466121d5870aa174cf656013d5"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/REF_audio_PCB.stl",
+      "size": 102284,
+      "sha256": "bddef1fd050e9c5c7df157c05696b14cc3200a9a68c1b6361de106fd50489c8e"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/REF_J101_female_mate.stl",
+      "size": 684,
+      "sha256": "640a19c2d130dfc57e8e09170288019dcdcc3611a538c3e6062ddf11a5eefd03"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/REF_J101_header.stl",
+      "size": 684,
+      "sha256": "034298eca1332f34a35aa3db11059f560394adb8bb5e57e4528f79bb71c534d2"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/REF_J2_female_mate.stl",
+      "size": 684,
+      "sha256": "5890e8392638898436a6cff7786893e251527e9da36181d5e14dd656f8772cbc"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/REF_J2_header.stl",
+      "size": 684,
+      "sha256": "d0554f4154651719284ed9ab17d6f5baba26b574fdfbcfa3309ba34020ebccbd"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/REF_main_J3_mate.stl",
+      "size": 684,
+      "sha256": "a60e2b5bba9b64dd8c11f53fbd7f536ae4e662084eb8e548e568e43d2e09f07a"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/REF_main_module.stl",
+      "size": 684,
+      "sha256": "8f2bdd01d802fb94b08201eafb14a1006829b68db64b87955240fa56ea9b8104"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/REF_main_mute_switch.stl",
+      "size": 684,
+      "sha256": "d09bae8638db878cc50ee02976f788cee70c038dfb5993409a92bbf13ad0dd5e"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/REF_main_PCB.stl",
+      "size": 102284,
+      "sha256": "083b2a32ca42c160a726e21c0fc1886bb235780a413aca39a3dad3b6e2dd1d7b"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/REF_main_USB_current.stl",
+      "size": 684,
+      "sha256": "8fb685900aea7fd8ccb2fa941478c362e0ebbf8185e1f7428a768149e78d86bc"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/REF_speaker_max_envelope.stl",
+      "size": 25084,
+      "sha256": "aad7a6c2238394c7b8803cad5cb1106c73a15b6fa24bb54f9a33d1eeb9f296e6"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/RESERVE_audio_bottom.stl",
+      "size": 684,
+      "sha256": "572338735a234d58a59bd1a83b311fcbf4b2f0f0ac63b6149e80e6ef5898a08d"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/RESERVE_audio_unplaced_top.stl",
+      "size": 684,
+      "sha256": "991516eed34f580a0fbda0663019da336552498c412332a23b4f074838c68005"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/RESERVE_main_unplaced_top.stl",
+      "size": 684,
+      "sha256": "9c6a0254ab4e961d792ed87b4f9462205537aa429516a327b9da2066ca33a20c"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/S3_01_base_upper.stl",
+      "size": 394684,
+      "sha256": "73c2d864ab1b9744879efca67fe4937e199b2ba43857148bd302f2fc3fec5ae1"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/S3_02_bottom_cover.stl",
+      "size": 334284,
+      "sha256": "3ea17497574e2273a407e80783cdf515172eba3a0fbe02ee75822527db670e0f"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/S3_03_steel_ballast.stl",
+      "size": 127884,
+      "sha256": "a65b8f762a656a1852e72e0dbd9d8e9599266dddb29491e00774f2f852aefed8"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/S3_04_aluminium_angle.stl",
+      "size": 153884,
+      "sha256": "4a786a54e563e9dbbe66c66725dfefccbae78b87f032ee335a61c550308c0ed6"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/S3_05_steel_spine.stl",
+      "size": 102284,
+      "sha256": "5f098ca1fa292819b55b1ba37a5562db48590156071172983c8d89b6cbb5f37b"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/S3_06_pad_1.stl",
+      "size": 25084,
+      "sha256": "e9d0f44df3678c5c2df4c1d90b390f91892043b14913c01cb408e3577aa44422"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/S3_06_pad_2.stl",
+      "size": 25084,
+      "sha256": "f79d1e84edee8a97f25b6431e298b8edb8b019fc508e03f62a5bab40694aa4a7"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/S3_06_pad_3.stl",
+      "size": 25084,
+      "sha256": "25131fd38072bb68fa69165c0ba8b40b719cb4264ab83ccb8237d87530867ec6"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/S3_06_pad_4.stl",
+      "size": 25084,
+      "sha256": "21d68f6afbd32e55db3902d8c478d310bdaea3e52f4d00122e5e389595feeb56"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/S3_07_level_stud_1.stl",
+      "size": 50284,
+      "sha256": "8496c9b396e9751266c9855273e8a834ab631674623802c2b20f09e3400d2b12"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/S3_07_level_stud_2.stl",
+      "size": 50284,
+      "sha256": "220c7e4dc06eca0ba9ea14a1f56762b6394244a763c98247991d475bca3cfd6e"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/S3_07_level_stud_3.stl",
+      "size": 50284,
+      "sha256": "c37ead5a4e5bd62b509cb4363e6c7ae2632bb6296f07b95729599555e517819b"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/S3_07_level_stud_4.stl",
+      "size": 50284,
+      "sha256": "89df326f78af1638268c54dd30346fd79800d143e57223e969db3a6d4119fe78"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/S3_08_level_nut_1.stl",
+      "size": 26484,
+      "sha256": "4b0b0bb1540033c2aa85a1eecbef800f4b4db96d3d366555d2ae3e0222c1f6dd"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/S3_08_level_nut_2.stl",
+      "size": 26484,
+      "sha256": "9a32e8abb99f6f270e2e532746a392ac72b0f94de21ef4611111ad3bea8cdbd3"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/S3_08_level_nut_3.stl",
+      "size": 26484,
+      "sha256": "c48a2d0ea4c511f7920ebaf5edab850bb555845859c0b5c6e885a567ee45e217"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/output/stl/S3_08_level_nut_4.stl",
+      "size": 26484,
+      "sha256": "d4de01cdb36b6dd464d03d67ec152cd7c899393df4f7c32c7c8966d72bd19eae"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/parameters.json",
+      "size": 2257,
+      "sha256": "1a0c945e11780f2391fb49cee064ad203cac13225e848553fb60f5b8385c36c2"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/preview/H3I_CAD_section_and_ports.png",
+      "size": 298643,
+      "sha256": "e6c00bd201d55f79ae710ca4c8bc02721c51f56e9959fd4c05897cd8f4a10a55"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/preview/H3I_CAD_section_and_ports.svg",
+      "size": 793875,
+      "sha256": "c708ab0242a86d51b3565a4daecddec5778e68713231b0e5d1a86150813c7089"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/README.md",
+      "size": 7465,
+      "sha256": "93998fe2807d4d2908c13eb16146aacf884e0066c2520271459f3c317425d5bd"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/analyze_scaled_sections.py",
+      "size": 3950,
+      "sha256": "a7c94120575a26edd4dae383870be26f789acdc0104c4f8566e14491131c9b86"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/artifact-manifest.json",
+      "size": 19431,
+      "sha256": "c8aa572b1892daf70732bd2b0783e6302ca4e5180310d13be828314d81f03d9b"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/build_skin_assembly.py",
+      "size": 12298,
+      "sha256": "8d597f25f2d07a85e1aaaf0e6079d476e80198b259576bc8b288854fa1043549"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/build_skin_revision2.py",
+      "size": 6138,
+      "sha256": "116548a5958d1aa55d7e359341812461e8db6affb17e9896740c29f0d31080d2"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/clear_adapter_to_CAD.py",
+      "size": 2230,
+      "sha256": "d702e50b82a01a90725fe62a70f837ee208664403302f122af4dfffdaf4b6c15"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/evidence/build-preview.log",
+      "size": 1705,
+      "sha256": "928a6513478c19c6a814e77feb436a6a351862782425b1feb72a70a02aa89068"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/evidence/build-revision2.log",
+      "size": 1518,
+      "sha256": "0298204b59831bc1c1010ef542e41364ef2c307197405da3911f2d309ee5b389"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/evidence/edited-skin-inspection.log",
+      "size": 1198,
+      "sha256": "ba14171ff751863eca9ab030bc19e1505bdfe99127405a4e16658652f5ee74fe"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/evidence/edited_skin_meshes.json",
+      "size": 29270,
+      "sha256": "12cd8c5abf985df1b82466b3206d6bdfc3e5b385bd1c613a2a6acde0f8d8d7a9"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/evidence/edited_skin_meshes.npz",
+      "size": 1219762,
+      "sha256": "579fa882c677afe5181490571f83e785e78f359a57d220ae0f49d1826f154773"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/evidence/extract.log",
+      "size": 268,
+      "sha256": "80d1197d28776f73bb30c1a334cda2bf2405756e96eb88b03b504b0d86585a65"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/evidence/inspect-revision2.log",
+      "size": 1975,
+      "sha256": "0bc77ae62a2b24c0b157b141bfa738e349e47fc7efd044e4cc085de1ad7ad398"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/evidence/interface-probes.json",
+      "size": 675454,
+      "sha256": "4fa45e976b6fd005442ff60fa19563648f979a231b5569799026bfe98425bed7"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/evidence/scaled-sections.json",
+      "size": 82829,
+      "sha256": "cdb99bdbc4d34743c70d54056ff19a432d88f1d9847a6e162c91c171a5160af2"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/evidence/skin-integration-preview.json",
+      "size": 16616,
+      "sha256": "a4c983b9e4c9e4a5d942b18f522a84edde81ff3eb6650ac846292468f161bdbf"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/evidence-delivery/adapter-clearance.json",
+      "size": 6185,
+      "sha256": "55d161b4b6579642d36b69d4542efb0acf4d2e469f08b206cfcc5c0e1229c34a"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/evidence-delivery/edited_skin_meshes.json",
+      "size": 26833,
+      "sha256": "c97cc7bda002198e7e389603b3f21bf24d51f23fb1d2219ada12dc0420681b3a"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/evidence-delivery/edited_skin_meshes.npz",
+      "size": 1444384,
+      "sha256": "eef479bf38b67a380238698d9074e5d015829e479f5fcebbf9360b80c23d1058"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/evidence-delivery/finalize-I3-review.log",
+      "size": 15493,
+      "sha256": "6016463ea3746c984325f03da147a3556c14a751217996acc2808db80bf807f8"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/evidence-delivery/I3-delivery-export.json",
+      "size": 2007,
+      "sha256": "352b853bfe65d3cc0d35a239a3ab5814a53f29f744fdbd5148f828096a9a0e10"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/evidence-delivery/I3-main-component-selection.json",
+      "size": 7078,
+      "sha256": "7d5a6ec65ab7e66a29bcc556a86f4ba62674cfa88e66cad96680e8d5f17eb2ba"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/evidence-delivery/I3-native-readback.json",
+      "size": 9279,
+      "sha256": "14f2c7f18a7fe180a74af1f9c41b5f4c0238e8db106a91555b4d7a795a668d31"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/evidence-delivery/I3-native-readback.log",
+      "size": 717,
+      "sha256": "87bbbedaf219495c96a3c50354610d57504a35806576b3c6b1db5c2b211dd8e8"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/evidence-delivery/I3-readback-meshes.json",
+      "size": 26832,
+      "sha256": "5793d7cc0cb9dd7478954c89f92aaff66cdaabfd96356d9fc9200fd17196cd50"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/evidence-delivery/I3-readback-meshes.npz",
+      "size": 1461174,
+      "sha256": "b4c861393f654ea9ccbc0c360173c16f78c71ec96f58c1fadc6f765cb01d4ecc"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/evidence-delivery/inspect-skin-before-final-clearance.log",
+      "size": 306,
+      "sha256": "d78cd1c4aba3bc147fdd6bd982ac3929670ba0a05960ee1a1569fdd9720acfd2"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/evidence-delivery/unsecured-fragments/loose_fragment_01.stl",
+      "size": 34984,
+      "sha256": "fa054ecbc8a5224c51f06decb01621aa38686357433f8fbabbf840b3d93270b6"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/evidence-delivery/unsecured-fragments/loose_fragment_02.stl",
+      "size": 18384,
+      "sha256": "55f58e54ca1ab524d5a6112df48fe1060aa5d3e1f23cffa3bbdc170a2c8ce73c"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/evidence-delivery/unsecured-fragments/loose_fragment_03.stl",
+      "size": 17784,
+      "sha256": "3420468827268851bb8cc667b9d3f6d0853fbbf40e151ac9def956b976a45b4e"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/evidence-delivery/unsecured-fragments/loose_fragment_04.stl",
+      "size": 11784,
+      "sha256": "5a3dd7f6455d0f97e0c642b85982e2af2cabf5caebb8e3c974aa4faf8ced95c6"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/evidence-delivery/unsecured-fragments/loose_fragment_05.stl",
+      "size": 8284,
+      "sha256": "470363f10ad64fb0b65f1e89130d9d5db3f81aa9fb8df4c6d420ee36e071a947"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/evidence-delivery/unsecured-fragments/loose_fragment_06.stl",
+      "size": 4484,
+      "sha256": "fb6b6c1acbdbec8bf25dd4a13d7d2477601cba1f7bf6f60d6526e7d9014fb37c"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/evidence-delivery/unsecured-fragments/loose_fragment_07.stl",
+      "size": 4384,
+      "sha256": "672d3adcf71551ec6fb5dc4519a20a2a1f0d330aa536994ea3827d9807f03d08"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/evidence-delivery/unsecured-fragments/loose_fragment_08.stl",
+      "size": 26484,
+      "sha256": "759bfdf3bfb32b3f813e8acf556e125f72ecbda9ae4922e49b116329753edb94"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/evidence-delivery/unsecured-fragments/loose_fragment_09.stl",
+      "size": 26684,
+      "sha256": "f6bcfd310ff3de703035e5d9a2a3da960b19ee43513681ee53e9379678c77922"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/evidence-delivery/unsecured-fragments/loose_fragment_10.stl",
+      "size": 1284,
+      "sha256": "23ca26ffb050020cfbdcc2423e56a6ebeb2062e55f7d2582e9464ed73914c50c"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/evidence-delivery/unsecured-fragments/loose_fragment_11.stl",
+      "size": 1584,
+      "sha256": "2e80faa242f37f46431caf50ca7aab5ed76be6e72565cecd8d5a53de9bb29165"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/evidence-delivery/unsecured-fragments/loose_fragment_12.stl",
+      "size": 12484,
+      "sha256": "e85951b00246fcb387af6d1c9cb9d3f0f31c6611c006e072bb7021358de11605"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/evidence-delivery/unsecured-fragments/loose_fragment_13.stl",
+      "size": 384,
+      "sha256": "b6d976749be5b05cf15a2d967303ead5ed81ffedc5b743d7447cc92b0a377906"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/evidence-delivery/unsecured-fragments/loose_fragment_14.stl",
+      "size": 3984,
+      "sha256": "b4ce135e9b644c5a81afce0228472404da820f34f1591a6ec2f2e4d6aca39e4e"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/evidence-final/adapter-USB-repair.json",
+      "size": 1157,
+      "sha256": "58349a2db913da3b00607a035cccf1e7c6cb9f2dc78cd29ed0216871d0965ca6"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/evidence-final/delivery-export.json",
+      "size": 1939,
+      "sha256": "c5e19b54c6c19d284331bbbf153a86e39662b19383393be2f452aa172870d2b2"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/evidence-final/finalize-delivery.log",
+      "size": 16376,
+      "sha256": "21ef4720b04f4a98f7de3bcb654d418501b95122fcb85a726c1680d0ee5572db"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/evidence-I2/skin-integration-preview.json",
+      "size": 23445,
+      "sha256": "3c1729e044a0548aaaa7393b59481e04fd4742c5754439aa16c2fc3e230d51ab"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/extract_geometry.py",
+      "size": 1489,
+      "sha256": "2070267ea1eb2b059e4134e10a249937a307483d00ef9bf8c0503b86af602377"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/finalize_delivery.py",
+      "size": 5716,
+      "sha256": "551f088ebc9ad72db47295e7ffba2ccd4a0fc25decb63c87b68e3884db6ca84e"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/finalize_I3_review.py",
+      "size": 1873,
+      "sha256": "738e1e5fcf2f3442fdaa9688af6fa118ef8b4c156f772379ae62d3187db94f41"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/input/R3e_actual_meshes.json",
+      "size": 26014,
+      "sha256": "b34788399751abfc37f9db5ad46e8c21e68962dad59bc645c3bcb5e7c55293e2"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/input/R3e_actual_meshes.npz",
+      "size": 964085,
+      "sha256": "b09a4147d770fb062fc917bd4dc51699721e29a28745c374c1abbf08cef37ef7"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/inspect_delivery_skin.py",
+      "size": 327,
+      "sha256": "7675fb7623fdfa7ba7b148748a9765e5250e6e9f1d79a67dc43ef0a59622cb55"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/inspect_edited_skin.py",
+      "size": 2619,
+      "sha256": "3aec9302f76ccd0326d364a9554009ec4d293361e2ac7f28f7483b2839dc7bb4"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/inspect_revision2.py",
+      "size": 310,
+      "sha256": "469a3e0df7e0e6060c7e057588ed30c881bfda29f9350656f4e726ff4c6d3f1e"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/manifest_I3.py",
+      "size": 2117,
+      "sha256": "70a6995981ab3d05009f29c0a2f4e0e059b2794e04aeaf46345429e2b9922fe8"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/output/SKIN_rear_transition_adapter_candidate.stl",
+      "size": 150484,
+      "sha256": "0e30f95ff20e161aa8a3ec20ed6708ed70c6df29e609dc580d61467a3fdd6526"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/output-delivery/Jingjing_H3I_I3_review_candidate.blend",
+      "size": 34109610,
+      "sha256": "ed6bbf84c4d6c9465801235bb7ca6b07bd719f973d9a0ab03ba9359733e420db"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/output-delivery/Jingjing_H3I_I3_review_candidate.glb",
+      "size": 104241872,
+      "sha256": "fc9f7439a28fa1beae4600cc4d292bf76e664fc458b506686c0bf3f8187d9e2e"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/output-delivery/SKIN_transition_final_clearanced.stl",
+      "size": 402684,
+      "sha256": "767fd373b975280ac60cbe4b8c15f0cc54417ce93367d8381aaff5071b644787"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/output-delivery/SKIN_transition_I3_main_component.stl",
+      "size": 230884,
+      "sha256": "0b31e50cc3caae14bac1ebc26f12b4a3076f88be0ccf19224225f280c7a7d766"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/output-final/HISTORY_ONLY.md",
+      "size": 273,
+      "sha256": "c80df55a07e00f9cbd59da73c8b757b16d180e0360eba89b671ca2c5d1dff5ac"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/output-final/SKIN_rear_transition_adapter_USB_open.stl",
+      "size": 155284,
+      "sha256": "d61e32da1ae2ae6908d7414117df2ada3576d43d492e7fb7931d57ae978364ea"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/output-I2/HISTORY_ONLY.md",
+      "size": 265,
+      "sha256": "638442edc2b128c8115d733c439c98165921fb4bc31f978b96bc6105eccb9e12"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/output-I2/SKIN_rear_transition_adapter_candidate.stl",
+      "size": 84,
+      "sha256": "9789fcb93e39a076756de5996639279242d120d1e3527ac6cd1869a8485e585b"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/preview/H3I_front_threequarter.png",
+      "size": 830634,
+      "sha256": "96cae1843d21c015eb6eadfe2bc5ba23b20fcb812a4f21c257c9c99782acc366"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/preview/H3I_internal_skin_removed.png",
+      "size": 627236,
+      "sha256": "58c027549073f9533d8a45c5443e75e811bc56d930cff35e851be05176a665ed"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/preview/H3I_rear_threequarter.png",
+      "size": 785258,
+      "sha256": "54fcef6a56ea0ce3755d6e79a3326fbb9b664afe168684f4d826b781e524e4b3"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/preview/scale1_16_actual_sections.png",
+      "size": 209859,
+      "sha256": "eaf289d2ac732359daccc870fa29630202ea8d76bb9be9d1d6b4b63d581ca925"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/preview-delivery/H3I_I3_front.png",
+      "size": 1087688,
+      "sha256": "47ac713e042fd2a4f47aaf19ddf8020026a0d58e6d0623bbbc21fc28c8600076"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/preview-delivery/H3I_I3_internal.png",
+      "size": 885709,
+      "sha256": "6b5673818a9d4dc5b633d0d01219caf765ce7e410b95e89af806702c6916b803"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/preview-delivery/H3I_I3_rear.png",
+      "size": 1021783,
+      "sha256": "126e3ca1c183160f28dc896ef0318a0b2aa9b631ae90941815d2ac0401d23623"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/preview-final/H3I_front_threequarter.png",
+      "size": 1087328,
+      "sha256": "abacff9ab10890f2a721a08e937c9adcc0ebe35b0f422cc8bb4521e27b17585f"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/preview-final/H3I_internal_front.png",
+      "size": 885697,
+      "sha256": "11e68f1aac5972fa61ccf6763f7bfd95eb2b5aa43edde405320b1cf9d2039c1e"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/preview-final/H3I_rear_service_detail.png",
+      "size": 1389474,
+      "sha256": "b83060161890f2b7ea8cdce19a300460e43ac54d8bc54d00064d786da372b097"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/preview-final/H3I_rear_threequarter.png",
+      "size": 1021976,
+      "sha256": "aa3d4b54dd7c494a58c2f4cecec0e2b1f8dcc247313c6ab1bd1d9fcc2bfbffa0"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/preview-final/H3I_side.png",
+      "size": 1031931,
+      "sha256": "cd01b3b0b03c87d421444164ba8b09d02b42b1e3f3fde1a75670b920322540b0"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/preview-final/H3I_USB_access_from_below.png",
+      "size": 628823,
+      "sha256": "53e2ef1df4dd11fdf809ee03b591b354c34a31226cc7adcb3dec6676528d3704"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/preview-I2/H3I_front_threequarter.png",
+      "size": 829625,
+      "sha256": "fc3a30f58999a0dc18b08da57a7c5769d8c64b92c625c60d5072289cd7f19b7c"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/preview-I2/H3I_internal_skin_removed.png",
+      "size": 623965,
+      "sha256": "f963918003477b4122c7bdb05962282129c664d5f30e6efa91f49c2686bdbd03"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/preview-I2/H3I_rear_threequarter.png",
+      "size": 780159,
+      "sha256": "424ebf99e8d0e9de05da58a5648315239240f2a5929492a4284d5c4aa1d9a813"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/probe_interfaces.py",
+      "size": 3402,
+      "sha256": "92f190053c878d082bdda0fa483933f8705710a0676b26246034fc913e4cd66a"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/readback_I3.py",
+      "size": 3898,
+      "sha256": "66c5d281f8a89302065a54e79b4ea87593d4b2e1bc09a99c85c4bbabc7815d6f"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/README.md",
+      "size": 6305,
+      "sha256": "88273199768f69965e4792b111e56e385382120e872277d8719bd2f965acaccc"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/repair_adapter.py",
+      "size": 2463,
+      "sha256": "8149762b5e0753df8a540ce761ef4550342a5809b14f5545069f4ca4d029f0b1"
+    },
+    {
+      "path": "mechanical/H3I-enclosure/skin/retain_main_adapter.py",
+      "size": 1753,
+      "sha256": "c0838004702c4e65e957c9a8c23517bbbbf8dbf611f5c72f71a9cc2b30b4ae30"
+    },
+    {
+      "path": "mechanical/source/download-manifest.json",
+      "size": 1187,
+      "sha256": "e87f6713b0e1d7104e15ec8cf6179b95c2d3f788d5beb1df417687142ebc79bf"
+    },
+    {
+      "path": "mechanical/source/PROVENANCE.md",
+      "size": 2771,
+      "sha256": "72e769599dc8bf4a7d99560161aa9ca5fb15b67ff64ff3cb7258d88ab643700a"
+    },
+    {
+      "path": "mechanical/source/tegnike-LICENSE-CC-BY-NC-SA-4.0.txt",
+      "size": 20850,
+      "sha256": "e66c269d4819aaab34b49ef5220c4ddab6756f21bb5180761a4eb8561f2b7bbd"
+    },
+    {
+      "path": "mechanical/source/tegnike-README.zh-CN.md",
+      "size": 5084,
+      "sha256": "d958f44e247cf9b3fac62d269a29bf497b11365968becefc2acff76c21c3f8e8"
+    },
+    {
+      "path": "requirements/acceptance-matrix.json",
+      "size": 261886,
+      "sha256": "ad4afa420f335248d8973f46a7d51228eedeafc157f8bb3d400c797bb8afbfdd"
+    },
+    {
+      "path": "requirements/h1-bom.json",
+      "size": 158492,
+      "sha256": "33ff4a722247238680be6544c8a464da473858aa419f18cd335df71296e0d9af"
+    },
+    {
+      "path": "requirements/h1-current-baseline.md",
+      "size": 6924,
+      "sha256": "c630fe10b51057ecd07077e4346624a75ace712b4e83b7764abe978e4089f453"
+    },
+    {
+      "path": "scripts/package_h3i.py",
+      "size": 3655,
+      "sha256": "90885e3df50a111c3bf180fbf556f974edd67cf89008ecf495c8d0c07a805170"
+    },
+    {
+      "path": "verification/h3i/acceptance-before-H3I.json",
+      "size": 157781,
+      "sha256": "c7b2444f9dcf4f7ad87eac897441c228f1ee7be701e0a511b27494fb7df6f243"
+    },
+    {
+      "path": "verification/h3i/actual-cad-independent-review.json",
+      "size": 78497,
+      "sha256": "dc92b4f8fcfa0363f4043d655ff6946dfc0085387db869da0f75a9089d874376"
+    },
+    {
+      "path": "verification/h3i/baseline-validation.json",
+      "size": 1975,
+      "sha256": "cfeeec0d53aa13c1e4fbee71f15ec090ab007c537cbb30de49f6892497f33732"
+    },
+    {
+      "path": "verification/h3i/batch-state-validation.json",
+      "size": 49828,
+      "sha256": "711e9ecf1a2afe90b66ca5fffbd145c61e591f4eb93777066e2a0f8bf1907963"
+    },
+    {
+      "path": "verification/h3i/check_actual_cad.py",
+      "size": 10317,
+      "sha256": "880cea9ef78a3b8bc6848cc90ad34a8aff1377accb1ffdf164cdd9f856b8b57d"
+    },
+    {
+      "path": "verification/h3i/check_s3_stability.py",
+      "size": 6406,
+      "sha256": "26bca83b28b57b07aea8fbb379b921dc0c11bc3899e05c63560a84c441eed1c4"
+    },
+    {
+      "path": "verification/h3i/check_skin_adapter.py",
+      "size": 2642,
+      "sha256": "7db4327ae770ea31c8205264a741c8b0d7279c25f718c7f553309e629e6269e4"
+    },
+    {
+      "path": "verification/h3i/check_skin_intersections.py",
+      "size": 2953,
+      "sha256": "dd45a5ddb09480e1d614e3b36bdb4840b357282e2bebf00f4ad6dbe2eca6a070"
+    },
+    {
+      "path": "verification/h3i/H3I-independent-review.md",
+      "size": 9599,
+      "sha256": "afb81324a99884558437530825b19553048adc9b390c7c109f2754d271e18959"
+    },
+    {
+      "path": "verification/h3i/history/adapter-d61e32da1ae2-intersections.json",
+      "size": 12947,
+      "sha256": "ee9c5943fbd1e6f9f89955e355f4e87da92f70fd9209a5e5f8363a9179d97cb0"
+    },
+    {
+      "path": "verification/h3i/history/adapter-d61e32da1ae2-readback.json",
+      "size": 1483,
+      "sha256": "8db49e0be51ae891e5fac9fe640bb348057dab20ddd51352cda402eba3576769"
+    },
+    {
+      "path": "verification/h3i/history/I1-adapter-before-CAD-clearance.stl",
+      "size": 155284,
+      "sha256": "d61e32da1ae2ae6908d7414117df2ada3576d43d492e7fb7931d57ae978364ea"
+    },
+    {
+      "path": "verification/h3i/history/I1-adapter-CAD-intersection-failure.json",
+      "size": 12947,
+      "sha256": "ee9c5943fbd1e6f9f89955e355f4e87da92f70fd9209a5e5f8363a9179d97cb0"
+    },
+    {
+      "path": "verification/h3i/history/I1-cad-report-at-nut-failure.json",
+      "size": 54050,
+      "sha256": "9bab62e1b83e11d060ad201c427fa0643fd820645153684dda5fd540bb29ef59"
+    },
+    {
+      "path": "verification/h3i/history/I1-captive-nut-insertion-failure.json",
+      "size": 1048,
+      "sha256": "0b98ecb3d5d887ef7525eb0971b646e0b44a9e954d17b3f066823ca487ff8bc0"
+    },
+    {
+      "path": "verification/h3i/history/I1-ribbon-initial-point-sampling.json",
+      "size": 8698,
+      "sha256": "51108975d7149f683ff45a44e9e6b48b61ac4ea2448ee5da94532a432d6898eb"
+    },
+    {
+      "path": "verification/h3i/history/I1-STEP-absolute-tolerance-diagnostic.json",
+      "size": 63151,
+      "sha256": "adbea32286da637574194b7db864b721c024955443bbfc679e03a6c8b092c884"
+    },
+    {
+      "path": "verification/h3i/history/I1-validation-initial-report-not-yet-written.json",
+      "size": 38749,
+      "sha256": "6301160ba0a50e4cfc9da48321c8334b1e2f3a902493427d46f1c18ae56a88f3"
+    },
+    {
+      "path": "verification/h3i/history/I3-strict-zero-STL-numeric-diagnostic.json",
+      "size": 46059,
+      "sha256": "744374b62ecbfc97b7eb1bfa91561743c3d948ccf85dcfa66e044e0a9bbe758b"
+    },
+    {
+      "path": "verification/h3i/history/initial-pending-checks-README.md",
+      "size": 3604,
+      "sha256": "82a8b17d8b4301acb1698853058055b9508ef4c9d2ff88bc4e4add19aa4a8e79"
+    },
+    {
+      "path": "verification/h3i/input-baseline.json",
+      "size": 26250,
+      "sha256": "749289320dd7706fb9f5be54b571e192023ccc2017b456c4448fba21c05ae285"
+    },
+    {
+      "path": "verification/h3i/pcb-envelope-register-review.json",
+      "size": 661,
+      "sha256": "ca1855a15f4b81b5c3962228e25579b03f657a62d62d1835ada9fb8ecd198700"
+    },
+    {
+      "path": "verification/h3i/pending-checks.json",
+      "size": 45373,
+      "sha256": "64e99425a18055bcdc32cea7ae0ef3f34bca890e1b9c7aa90dcf92cd304107ee"
+    },
+    {
+      "path": "verification/h3i/protected-delivered-archives.json",
+      "size": 1343,
+      "sha256": "d5544ed0f769cde76f7c3915a6808629fae7cf52ef28b731f9a30ea00a5e22d7"
+    },
+    {
+      "path": "verification/h3i/README.md",
+      "size": 3700,
+      "sha256": "6f23b3aaffc3c3e4abb51eeb7d415d51c0610d465a4a9195f4453d784d4035d6"
+    },
+    {
+      "path": "verification/h3i/ribbon-independent-review.json",
+      "size": 3002,
+      "sha256": "6ef7869c56f8985acd1c09578faaad0f30c82bf0c404486f05d6e35127733f8c"
+    },
+    {
+      "path": "verification/h3i/s3-independent-review.json",
+      "size": 29022,
+      "sha256": "ab49b6dbd5f03a828e4b5922ba610d49bb8796f7c6117bae079b6a04ef5ffa4b"
+    },
+    {
+      "path": "verification/h3i/skin-adapter-CAD-intersections.json",
+      "size": 10435,
+      "sha256": "5dc555338f11e9ee202f2164c39d44b1325a751ce3010c9cdf711c6bf49c7b8c"
+    },
+    {
+      "path": "verification/h3i/skin-adapter-independent-review.json",
+      "size": 1483,
+      "sha256": "752a079528e3f0f331884f8110d0887c4a1c46761523def037a05a7af5cbd0e5"
+    },
+    {
+      "path": "verification/h3i/skin-final-delivery-binding.json",
+      "size": 13004,
+      "sha256": "fde05ee644a7f3f5998f8854a43ab8234a613e15a2b5d57d09d44a5101509630"
+    },
+    {
+      "path": "verification/h3i/skin-I3-fragmentation-review.json",
+      "size": 4591,
+      "sha256": "58030c59c3d7235db7dff334ca08adfb276b7e90f0e4c135db6a662285ddd8f4"
+    },
+    {
+      "path": "verification/h3i/thermal-independent-review.json",
+      "size": 3220,
+      "sha256": "c6b38f7463603532754748a39aabc04a557b216392677e1dc9afe3f969fad8d3"
+    },
+    {
+      "path": "verification/h3i/update_batch_state.py",
+      "size": 15587,
+      "sha256": "831af4abad405d7410bf644e47c7f0ac2788425657375bc034ab3a2cae0f0a6a"
+    },
+    {
+      "path": "verification/h3i/validate_batch_state.py",
+      "size": 7824,
+      "sha256": "43d57d2c38f51420c6bc2270b4069728ccad6ab2764d84c961b369eb2e4f8579"
+    }
+  ]
+}

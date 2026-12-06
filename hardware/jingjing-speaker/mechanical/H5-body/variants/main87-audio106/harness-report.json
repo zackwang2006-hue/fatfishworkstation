@@ -1,0 +1,4100 @@
+{
+  "status": "H5_HARNESS_CANDIDATE_NO_BUILD_RELEASE",
+  "parts": [
+    {
+      "name": "H5_FFC_20way_fold_envelope",
+      "kind": "FFC",
+      "role": "allocated_harness_envelope",
+      "volume_mm3": 170.58341747350167,
+      "com_mm": [
+        -1.5411862191826233e-14,
+        23.059402233433392,
+        98.84088966638791
+      ],
+      "bounds_mm": [
+        [
+          -5.275000100000033,
+          8.977999899999968,
+          87.93499989999995
+        ],
+        [
+          5.275000100000033,
+          29.55983707210439,
+          107.26500010000004
+        ]
+      ],
+      "color": [
+        0.82,
+        0.63,
+        0.22
+      ],
+      "note": "Custom10.50+/-0.05mm width,0.30+/-0.03 thickness;49.0mm length,opposite end contactfaces.3.5mm insertion/5mm staticbend radius still engineering assumptions,no catalogcable claimed."
+    },
+    {
+      "name": "PCB_MicLeft",
+      "kind": "FR4",
+      "role": "physical",
+      "volume_mm3": 47.2146018366026,
+      "com_mm": [
+        -20.28199201548276,
+        6.093785980225512,
+        213.14578667234866
+      ],
+      "bounds_mm": [
+        [
+          -23.61706541786406,
+          3.119689359847856,
+          209.10848720199968
+        ],
+        [
+          -16.9605006145102,
+          9.048485492363707,
+          217.09471305741485
+        ]
+      ],
+      "color": [
+        0.025,
+        0.22,
+        0.12
+      ],
+      "note": "Actual6x8x1 native board with four0.50mm PTH. Worst outline/thickness in separate local fit audit."
+    },
+    {
+      "name": "ENV_MicLeft_MIC101",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "volume_mm3": 6.946875000000009,
+      "com_mm": [
+        -20.65227699001359,
+        5.5649642319227555,
+        215.08314481826795
+      ],
+      "bounds_mm": [
+        [
+          -22.008765336867672,
+          4.20908472085505,
+          213.54493851261688
+        ],
+        [
+          -19.295788643159515,
+          6.92084374299045,
+          216.62135112391897
+        ]
+      ],
+      "color": [
+        0.12,
+        0.15,
+        0.2
+      ],
+      "note": "C481302 native envelope"
+    },
+    {
+      "name": "ENV_MicLeft_C111",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "volume_mm3": 12.546,
+      "com_mm": [
+        -19.221205010698558,
+        7.6087468266860085,
+        214.1557898253595
+      ],
+      "bounds_mm": [
+        [
+          -21.315253941537485,
+          5.631834731865066,
+          213.02116696046923
+        ],
+        [
+          -17.12715607985965,
+          9.58565892150693,
+          215.29041269024975
+        ]
+      ],
+      "color": [
+        0.12,
+        0.15,
+        0.2
+      ],
+      "note": "C2168319 native envelope"
+    },
+    {
+      "name": "H5_MicLeft_MIC_front_cradle",
+      "kind": "polymer",
+      "role": "physical",
+      "volume_mm3": 139.82861552664758,
+      "com_mm": [
+        -20.01802570149366,
+        6.735393083073961,
+        211.38311092332532
+      ],
+      "bounds_mm": [
+        [
+          -25.142556235303857,
+          1.9839081783901178,
+          203.1423631482088
+        ],
+        [
+          -14.052983791499017,
+          12.54492653250536,
+          218.3444107147476
+        ]
+      ],
+      "color": [
+        0.12,
+        0.15,
+        0.2
+      ],
+      "note": "Fuse exterior rail faces to actual closed torso; until fused this is a separate unattached candidate. Side-insert M2 nut before shell assembly. Minimum side wall .8mm, front edge lips .6mm; lips are anti-fall keepers, backplate/pads carry clamping load. SLA tough resin candidate, material/print not qualified."
+    },
+    {
+      "name": "H5_MicLeft_MIC_rear_pressure_plate",
+      "kind": "polymer",
+      "role": "physical",
+      "volume_mm3": 99.92802957057556,
+      "com_mm": [
+        -18.758950719759824,
+        8.268914370898155,
+        211.07541527487538
+      ],
+      "bounds_mm": [
+        [
+          -22.754603649083744,
+          4.530300592698447,
+          202.84472209329826
+        ],
+        [
+          -14.56647656752821,
+          12.109729809402284,
+          216.7235731217211
+        ]
+      ],
+      "color": [
+        0.12,
+        0.15,
+        0.2
+      ],
+      "note": "Rear underside -4.3; C0G max -3.05 leaves .25 to plate top -3.3. Edge supports end at -1.25. Upper tongue slides under cradle slot; lower single screw locks the tongue. Motion and retained tolerance require physical fit check."
+    },
+    {
+      "name": "H5_MicLeft_MIC_M2_nut",
+      "kind": "steel",
+      "role": "physical",
+      "volume_mm3": 17.14370209113962,
+      "com_mm": [
+        -21.46844751478933,
+        4.3993519238026355,
+        206.1986979894465
+      ],
+      "bounds_mm": [
+        [
+          -23.803424062477625,
+          2.4417416919008392,
+          204.0597910007862
+        ],
+        [
+          -19.133470967101026,
+          6.356962155704398,
+          208.33760497810673
+        ]
+      ],
+      "color": [
+        0.12,
+        0.15,
+        0.2
+      ],
+      "note": "AF4x1.6 allocation, exact purchased nut/grade not frozen; no modelled thread."
+    },
+    {
+      "name": "H5_MicLeft_MIC_M2x5_rear_screw",
+      "kind": "steel",
+      "role": "physical",
+      "volume_mm3": 36.05199363665192,
+      "com_mm": [
+        -19.557536913555463,
+        7.1284150900170635,
+        205.30600623999794
+      ],
+      "bounds_mm": [
+        [
+          -22.855013607296538,
+          2.9964129783083036,
+          202.81051175152754
+        ],
+        [
+          -16.56243962681415,
+          10.3090203027103,
+          207.42344969628783
+        ]
+      ],
+      "color": [
+        0.12,
+        0.15,
+        0.2
+      ],
+      "note": "M2x5 screw shaft, allocated3.8x2 socket head; full1.6mm nominal nut engagement, tip+.7, no modelled threads. Driver inserted from negative local w after torso separation."
+    },
+    {
+      "name": "H5_MicLeft_MIC_edge_pad_L",
+      "kind": "silicone",
+      "role": "physical",
+      "volume_mm3": 0.4777499999999989,
+      "com_mm": [
+        -22.166222918084706,
+        8.589579589405416,
+        214.13430455712438
+      ],
+      "bounds_mm": [
+        [
+          -22.837708493067066,
+          7.824394371701775,
+          211.7483747543334
+        ],
+        [
+          -21.49473734310233,
+          9.354764807109078,
+          216.52023435991535
+        ]
+      ],
+      "color": [
+        0.12,
+        0.15,
+        0.2
+      ],
+      "note": "Allocated compressed .15 edge pad ends at worst-case1.1mm PCB bottom; final pad thickness/preload depends on supplied board thickness."
+    },
+    {
+      "name": "H5_MicLeft_MIC_edge_pad_R",
+      "kind": "silicone",
+      "role": "physical",
+      "volume_mm3": 0.4777499999999987,
+      "com_mm": [
+        -17.292268254565204,
+        5.176799793116691,
+        214.13430455712438
+      ],
+      "bounds_mm": [
+        [
+          -17.96375382954756,
+          4.411614575413044,
+          211.7483747543334
+        ],
+        [
+          -16.62078267958283,
+          5.941985010820352,
+          216.52023435991535
+        ]
+      ],
+      "color": [
+        0.12,
+        0.15,
+        0.2
+      ],
+      "note": "Allocated compressed .15 edge pad ends at worst-case1.1mm PCB bottom; final pad thickness/preload depends on supplied board thickness."
+    },
+    {
+      "name": "H5_MicLeft_CHECK_solder_A_1",
+      "kind": "proxy",
+      "role": "allocated_envelope",
+      "volume_mm3": 1.425497666566369,
+      "com_mm": [
+        -22.950052417347194,
+        5.604666981093448,
+        210.76882791379046
+      ],
+      "bounds_mm": [
+        [
+          -23.823470271870665,
+          4.674802493024288,
+          210.04345062100714
+        ],
+        [
+          -22.076634562823735,
+          6.534531469162587,
+          211.49420520657378
+        ]
+      ],
+      "color": [
+        0.12,
+        0.15,
+        0.2
+      ],
+      "note": "1.5mm A-side solder/stripped-wire work envelope; manual process unqualified."
+    },
+    {
+      "name": "H5_MicLeft_CHECK_solder_B_1",
+      "kind": "proxy",
+      "role": "allocated_envelope",
+      "volume_mm3": 1.4254976665663694,
+      "com_mm": [
+        -21.509568454969155,
+        7.66189128070763,
+        210.09589839652392
+      ],
+      "bounds_mm": [
+        [
+          -22.382986309492615,
+          6.732026792638473,
+          209.3705211037406
+        ],
+        [
+          -20.63615060044571,
+          8.591755768776764,
+          210.82127568930719
+        ]
+      ],
+      "color": [
+        0.12,
+        0.15,
+        0.2
+      ],
+      "note": "1.5mm B-side solder/stripped-wire work envelope; manual process unqualified."
+    },
+    {
+      "name": "H5_MicLeft_CHECK_solder_A_2",
+      "kind": "proxy",
+      "role": "allocated_envelope",
+      "volume_mm3": 1.4254976665663686,
+      "com_mm": [
+        -21.909729321100173,
+        4.87622490692762,
+        210.76882791379046
+      ],
+      "bounds_mm": [
+        [
+          -22.783147175623647,
+          3.9463604188584576,
+          210.04345062100714
+        ],
+        [
+          -21.036311466576716,
+          5.806089394996757,
+          211.49420520657378
+        ]
+      ],
+      "color": [
+        0.12,
+        0.15,
+        0.2
+      ],
+      "note": "1.5mm A-side solder/stripped-wire work envelope; manual process unqualified."
+    },
+    {
+      "name": "H5_MicLeft_CHECK_solder_B_2",
+      "kind": "proxy",
+      "role": "allocated_envelope",
+      "volume_mm3": 1.4254976665663688,
+      "com_mm": [
+        -20.469245358722134,
+        6.933449206541802,
+        210.09589839652392
+      ],
+      "bounds_mm": [
+        [
+          -21.342663213245594,
+          6.00358471847265,
+          209.3705211037406
+        ],
+        [
+          -19.595827504198688,
+          7.863313694610936,
+          210.82127568930719
+        ]
+      ],
+      "color": [
+        0.12,
+        0.15,
+        0.2
+      ],
+      "note": "1.5mm B-side solder/stripped-wire work envelope; manual process unqualified."
+    },
+    {
+      "name": "H5_MicLeft_CHECK_solder_A_3",
+      "kind": "proxy",
+      "role": "allocated_envelope",
+      "volume_mm3": 1.4254976665663686,
+      "com_mm": [
+        -20.869406224853154,
+        4.147782832761791,
+        210.76882791379046
+      ],
+      "bounds_mm": [
+        [
+          -21.742824079376625,
+          3.2179183446926287,
+          210.04345062100714
+        ],
+        [
+          -19.995988370329698,
+          5.077647320830929,
+          211.49420520657378
+        ]
+      ],
+      "color": [
+        0.12,
+        0.15,
+        0.2
+      ],
+      "note": "1.5mm A-side solder/stripped-wire work envelope; manual process unqualified."
+    },
+    {
+      "name": "H5_MicLeft_CHECK_solder_B_3",
+      "kind": "proxy",
+      "role": "allocated_envelope",
+      "volume_mm3": 1.4254976665663688,
+      "com_mm": [
+        -19.428922262475115,
+        6.2050071323759735,
+        210.09589839652392
+      ],
+      "bounds_mm": [
+        [
+          -20.302340116998575,
+          5.275142644306822,
+          209.3705211037406
+        ],
+        [
+          -18.55550440795167,
+          7.134871620445107,
+          210.82127568930719
+        ]
+      ],
+      "color": [
+        0.12,
+        0.15,
+        0.2
+      ],
+      "note": "1.5mm B-side solder/stripped-wire work envelope; manual process unqualified."
+    },
+    {
+      "name": "H5_MicLeft_CHECK_solder_A_4",
+      "kind": "proxy",
+      "role": "allocated_envelope",
+      "volume_mm3": 1.4254976665663683,
+      "com_mm": [
+        -19.829083128606136,
+        3.419340758595962,
+        210.76882791379046
+      ],
+      "bounds_mm": [
+        [
+          -20.702500983129607,
+          2.4894762705268025,
+          210.04345062100714
+        ],
+        [
+          -18.955665274082673,
+          4.349205246665099,
+          211.49420520657378
+        ]
+      ],
+      "color": [
+        0.12,
+        0.15,
+        0.2
+      ],
+      "note": "1.5mm A-side solder/stripped-wire work envelope; manual process unqualified."
+    },
+    {
+      "name": "H5_MicLeft_CHECK_solder_B_4",
+      "kind": "proxy",
+      "role": "allocated_envelope",
+      "volume_mm3": 1.4254976665663688,
+      "com_mm": [
+        -18.388599166228094,
+        5.476565058210144,
+        210.09589839652392
+      ],
+      "bounds_mm": [
+        [
+          -19.262017020751554,
+          4.546700570140988,
+          209.3705211037406
+        ],
+        [
+          -17.515181311704648,
+          6.40642954627928,
+          210.82127568930719
+        ]
+      ],
+      "color": [
+        0.12,
+        0.15,
+        0.2
+      ],
+      "note": "1.5mm B-side solder/stripped-wire work envelope; manual process unqualified."
+    },
+    {
+      "name": "H5_MicLeft_sealed_port_boot",
+      "kind": "silicone",
+      "role": "physical",
+      "volume_mm3": 7.988803026762627,
+      "com_mm": [
+        -21.512933065990133,
+        4.335819972526367,
+        214.97975397624572
+      ],
+      "bounds_mm": [
+        [
+          -23.670548969786932,
+          2.408989415602638,
+          212.7868271224993
+        ],
+        [
+          -19.592405959574595,
+          5.931792925806596,
+          217.0001143879263
+        ]
+      ],
+      "color": [
+        0.12,
+        0.12,
+        0.14
+      ],
+      "note": "Analytic stepped siliconeboot:actual1.95x2.85 MEMS topseal;offset1.4mm inlet for.4mm then3.2mm bore/4mmOD,ends atw2.9 true curved-skin seat. Skin carries2mm bore with3.6mm nominal axial throat;total variable airpath5.25mm,not a uniform-tube L/D approval. Silicone compression/acoustics untested."
+    },
+    {
+      "name": "H5_MicLeft_solder_tail_1",
+      "kind": "wire",
+      "role": "allocated_harness_envelope",
+      "volume_mm3": 5.9385953606742845,
+      "com_mm": [
+        -22.195166885550755,
+        5.895028409209521,
+        203.35172940632867
+      ],
+      "bounds_mm": [
+        [
+          -23.96550378902861,
+          3.093676152850466,
+          197.01261096400046
+        ],
+        [
+          -19.68561768122921,
+          7.72705605911818,
+          210.27714101267614
+        ]
+      ],
+      "color": [
+        0.25,
+        0.25,
+        0.28
+      ],
+      "note": "B-face AWG30 stranded target,OD.65\u00b1.05;PTH solder end deliberately intersects its own solder work envelope.1.2mm centreline hand-formed tail bend allocated, manufacturer limit not confirmed. Routes to either side of lowerM2 rather than crossing its shank."
+    },
+    {
+      "name": "H5_MicLeft_solder_tail_2",
+      "kind": "wire",
+      "role": "allocated_harness_envelope",
+      "volume_mm3": 6.163400013587496,
+      "com_mm": [
+        -21.593427659008164,
+        6.458575928905338,
+        203.31645706708832
+      ],
+      "bounds_mm": [
+        [
+          -23.522277954450754,
+          3.7266682450394497,
+          196.8055557279185
+        ],
+        [
+          -19.242391846651344,
+          8.139240571670419,
+          210.07008577659414
+        ]
+      ],
+      "color": [
+        0.25,
+        0.25,
+        0.28
+      ],
+      "note": "B-face AWG30 stranded target,OD.65\u00b1.05;PTH solder end deliberately intersects its own solder work envelope.1.2mm centreline hand-formed tail bend allocated, manufacturer limit not confirmed. Routes to either side of lowerM2 rather than crossing its shank."
+    },
+    {
+      "name": "H5_MicLeft_solder_tail_3",
+      "kind": "wire",
+      "role": "allocated_harness_envelope",
+      "volume_mm3": 5.457161244518908,
+      "com_mm": [
+        -19.009203457460217,
+        3.790532368950727,
+        203.9046979532785
+      ],
+      "bounds_mm": [
+        [
+          -20.050412023567908,
+          2.6250430678192407,
+          197.0126109640005
+        ],
+        [
+          -17.993066750741974,
+          6.270171910786518,
+          210.27714101267614
+        ]
+      ],
+      "color": [
+        0.25,
+        0.25,
+        0.28
+      ],
+      "note": "B-face AWG30 stranded target,OD.65\u00b1.05;PTH solder end deliberately intersects its own solder work envelope.1.2mm centreline hand-formed tail bend allocated, manufacturer limit not confirmed. Routes to either side of lowerM2 rather than crossing its shank."
+    },
+    {
+      "name": "H5_MicLeft_solder_tail_4",
+      "kind": "wire",
+      "role": "allocated_harness_envelope",
+      "volume_mm3": 5.232356591605699,
+      "com_mm": [
+        -18.390652091391214,
+        4.257247615884218,
+        203.519050759615
+      ],
+      "bounds_mm": [
+        [
+          -19.437499263702602,
+          3.258035160008219,
+          196.8055557279185
+        ],
+        [
+          -17.516831937676194,
+          6.174721928809665,
+          210.07008577659414
+        ]
+      ],
+      "color": [
+        0.25,
+        0.25,
+        0.28
+      ],
+      "note": "B-face AWG30 stranded target,OD.65\u00b1.05;PTH solder end deliberately intersects its own solder work envelope.1.2mm centreline hand-formed tail bend allocated, manufacturer limit not confirmed. Routes to either side of lowerM2 rather than crossing its shank."
+    },
+    {
+      "name": "H5_MicLeft_bonded_wire_relief_1",
+      "kind": "silicone",
+      "role": "physical",
+      "volume_mm3": 1.2094374032523691,
+      "com_mm": [
+        -22.397396806124195,
+        7.429831437678702,
+        207.1797809660019
+      ],
+      "bounds_mm": [
+        [
+          -23.579733793177613,
+          6.635881787188213,
+          205.85427993695882
+        ],
+        [
+          -20.72312565548143,
+          8.240833634936523,
+          208.41962956929257
+        ]
+      ],
+      "color": [
+        0.15,
+        0.17,
+        0.19
+      ],
+      "note": "Neutral-cure silicone fills0.1mm radial groove gap outsidePCB, bonds insulated B-face wires to cradle crossbar. Exact adhesion/cure/strength and pull test unqualified;formed adhesive,not a separately printed0.1mm part. Overlapping adhesive channels are one physicalsolid,all actual wire bores subtracted."
+    },
+    {
+      "name": "H5_MicLeft_bonded_wire_relief_2",
+      "kind": "silicone",
+      "role": "physical",
+      "volume_mm3": 1.0850713482044934,
+      "com_mm": [
+        -18.28615060265372,
+        4.588926975609092,
+        207.1935632418658
+      ],
+      "bounds_mm": [
+        [
+          -19.698627102612217,
+          3.3192280208400478,
+          205.8541864753093
+        ],
+        [
+          -17.416647328747743,
+          5.636942756035677,
+          208.41970202387418
+        ]
+      ],
+      "color": [
+        0.15,
+        0.17,
+        0.19
+      ],
+      "note": "Neutral-cure silicone fills0.1mm radial groove gap outsidePCB, bonds insulated B-face wires to cradle crossbar. Exact adhesion/cure/strength and pull test unqualified;formed adhesive,not a separately printed0.1mm part. Overlapping adhesive channels are one physicalsolid,all actual wire bores subtracted."
+    },
+    {
+      "name": "H5_MicLeft_SH_wire_fan",
+      "kind": "wire_bundle",
+      "role": "allocated_harness_envelope",
+      "volume_mm3": 11.617716251778672,
+      "com_mm": [
+        -18.640117249367986,
+        -1.5079908983136653e-10,
+        107.70000000000002
+      ],
+      "bounds_mm": [
+        [
+          -20.664338666924053,
+          -1.9443386669240514,
+          106.73151420600595
+        ],
+        [
+          -16.57566133307595,
+          1.9268005707712708,
+          108.66848579399407
+        ]
+      ],
+      "color": [
+        0.12,
+        0.15,
+        0.2
+      ],
+      "note": "4mm fanout allocation:four0.7mm wires on1mm centres to1.9mm bundle. Actual twist/crimp and cable bend not qualified."
+    },
+    {
+      "name": "H5_MicLeft_four_wire_bundle",
+      "kind": "wire_bundle",
+      "role": "allocated_harness_envelope",
+      "volume_mm3": 281.14570824357213,
+      "com_mm": [
+        -18.0033327247177,
+        1.0669719238335247,
+        152.58848523678353
+      ],
+      "bounds_mm": [
+        [
+          -24.950938015588388,
+          -2.4508501371812863,
+          106.74905077069653
+        ],
+        [
+          -9.04907099888822,
+          5.95078813746255,
+          197.245797348636
+        ]
+      ],
+      "color": [
+        0.2,
+        0.24,
+        0.28
+      ],
+      "note": "Two twisted pairs:pin1GND+2VDD andpin3GND+4MIC_OUT,AWG30 ODmax.7. Entire1.9mm bundle and bends modelled. Clamp/strain relief and full shell service require final checks."
+    },
+    {
+      "name": "PCB_MicRight",
+      "kind": "FR4",
+      "role": "physical",
+      "volume_mm3": 47.2146018366026,
+      "com_mm": [
+        20.281992015482757,
+        4.960060933114002,
+        213.14578667234863
+      ],
+      "bounds_mm": [
+        [
+          16.960500614510195,
+          1.9859643127363498,
+          209.10848720199965
+        ],
+        [
+          23.61706541786406,
+          7.914760445252199,
+          217.09471305741482
+        ]
+      ],
+      "color": [
+        0.025,
+        0.22,
+        0.12
+      ],
+      "note": "Actual6x8x1 native board with four0.50mm PTH. Worst outline/thickness in separate local fit audit."
+    },
+    {
+      "name": "ENV_MicRight_MIC102",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "volume_mm3": 6.9468750000000075,
+      "com_mm": [
+        20.652276990013586,
+        4.431239184811247,
+        215.08314481826793
+      ],
+      "bounds_mm": [
+        [
+          19.29578864315951,
+          3.0753596737435425,
+          213.54493851261685
+        ],
+        [
+          22.00876533686767,
+          5.787118695878943,
+          216.62135112391894
+        ]
+      ],
+      "color": [
+        0.12,
+        0.15,
+        0.2
+      ],
+      "note": "C481302 native envelope"
+    },
+    {
+      "name": "ENV_MicRight_C114",
+      "kind": "component_proxy",
+      "role": "allocated_component_envelope",
+      "volume_mm3": 12.546000000000012,
+      "com_mm": [
+        19.221205010698558,
+        6.4750217795745,
+        214.15578982535948
+      ],
+      "bounds_mm": [
+        [
+          17.12715607985965,
+          4.498109684753567,
+          213.0211669604692
+        ],
+        [
+          21.315253941537478,
+          8.451933874395419,
+          215.29041269024975
+        ]
+      ],
+      "color": [
+        0.12,
+        0.15,
+        0.2
+      ],
+      "note": "C2168319 native envelope"
+    },
+    {
+      "name": "H5_MicRight_MIC_front_cradle",
+      "kind": "polymer",
+      "role": "physical",
+      "volume_mm3": 139.82861552664764,
+      "com_mm": [
+        19.769360352035946,
+        5.427550683780616,
+        211.3831109233253
+      ],
+      "bounds_mm": [
+        [
+          14.05298379149904,
+          0.4632609577172129,
+          203.14236314820872
+        ],
+        [
+          24.871630412675678,
+          11.411201485393846,
+          218.34441071474757
+        ]
+      ],
+      "color": [
+        0.12,
+        0.15,
+        0.2
+      ],
+      "note": "Fuse exterior rail faces to actual closed torso; until fused this is a separate unattached candidate. Side-insert M2 nut before shell assembly. Minimum side wall .8mm, front edge lips .6mm; lips are anti-fall keepers, backplate/pads carry clamping load. SLA tough resin candidate, material/print not qualified."
+    },
+    {
+      "name": "H5_MicRight_MIC_rear_pressure_plate",
+      "kind": "polymer",
+      "role": "physical",
+      "volume_mm3": 99.92802957057557,
+      "com_mm": [
+        18.758950719759817,
+        7.135189323786642,
+        211.07541527487535
+      ],
+      "bounds_mm": [
+        [
+          14.566476567528213,
+          3.396575545586973,
+          202.84472209329823
+        ],
+        [
+          22.75460364908372,
+          10.976004762290772,
+          216.72357312172107
+        ]
+      ],
+      "color": [
+        0.12,
+        0.15,
+        0.2
+      ],
+      "note": "Rear underside -4.3; C0G max -3.05 leaves .25 to plate top -3.3. Edge supports end at -1.25. Upper tongue slides under cradle slot; lower single screw locks the tongue. Motion and retained tolerance require physical fit check."
+    },
+    {
+      "name": "H5_MicRight_MIC_M2_nut",
+      "kind": "steel",
+      "role": "physical",
+      "volume_mm3": 17.143702091139627,
+      "com_mm": [
+        21.46844751478931,
+        3.265626876691116,
+        206.19869798944646
+      ],
+      "bounds_mm": [
+        [
+          19.133470967101033,
+          1.3080166447893316,
+          204.05979100078616
+        ],
+        [
+          23.803424062477635,
+          5.223237108592911,
+          208.3376049781067
+        ]
+      ],
+      "color": [
+        0.12,
+        0.15,
+        0.2
+      ],
+      "note": "AF4x1.6 allocation, exact purchased nut/grade not frozen; no modelled thread."
+    },
+    {
+      "name": "H5_MicRight_MIC_M2x5_rear_screw",
+      "kind": "steel",
+      "role": "physical",
+      "volume_mm3": 36.051993636651915,
+      "com_mm": [
+        19.55753691355553,
+        5.994690042905605,
+        205.3060062399979
+      ],
+      "bounds_mm": [
+        [
+          16.562439626814136,
+          1.8626879311968048,
+          202.8105117515275
+        ],
+        [
+          22.855013607296527,
+          9.175295255598796,
+          207.42344969628778
+        ]
+      ],
+      "color": [
+        0.12,
+        0.15,
+        0.2
+      ],
+      "note": "M2x5 screw shaft, allocated3.8x2 socket head; full1.6mm nominal nut engagement, tip+.7, no modelled threads. Driver inserted from negative local w after torso separation."
+    },
+    {
+      "name": "H5_MicRight_MIC_edge_pad_L",
+      "kind": "silicone",
+      "role": "physical",
+      "volume_mm3": 0.47774999999999956,
+      "com_mm": [
+        17.2922682545652,
+        4.043074746005183,
+        214.13430455712435
+      ],
+      "bounds_mm": [
+        [
+          16.620782679582852,
+          3.277889528301541,
+          211.7483747543334
+        ],
+        [
+          17.963753829547557,
+          4.808259963708817,
+          216.5202343599153
+        ]
+      ],
+      "color": [
+        0.12,
+        0.15,
+        0.2
+      ],
+      "note": "Allocated compressed .15 edge pad ends at worst-case1.1mm PCB bottom; final pad thickness/preload depends on supplied board thickness."
+    },
+    {
+      "name": "H5_MicRight_MIC_edge_pad_R",
+      "kind": "silicone",
+      "role": "physical",
+      "volume_mm3": 0.4777499999999991,
+      "com_mm": [
+        22.166222918084703,
+        7.455854542293909,
+        214.13430455712435
+      ],
+      "bounds_mm": [
+        [
+          21.494737343102358,
+          6.690669324590265,
+          211.7483747543334
+        ],
+        [
+          22.83770849306706,
+          8.221039759997543,
+          216.5202343599153
+        ]
+      ],
+      "color": [
+        0.12,
+        0.15,
+        0.2
+      ],
+      "note": "Allocated compressed .15 edge pad ends at worst-case1.1mm PCB bottom; final pad thickness/preload depends on supplied board thickness."
+    },
+    {
+      "name": "H5_MicRight_CHECK_solder_A_1",
+      "kind": "proxy",
+      "role": "allocated_envelope",
+      "volume_mm3": 1.425497666566369,
+      "com_mm": [
+        19.829083128606133,
+        2.285615711484454,
+        210.76882791379043
+      ],
+      "bounds_mm": [
+        [
+          18.95566527408269,
+          1.3557512234153082,
+          210.04345062100717
+        ],
+        [
+          20.70250098312958,
+          3.215480199553581,
+          211.49420520657372
+        ]
+      ],
+      "color": [
+        0.12,
+        0.15,
+        0.2
+      ],
+      "note": "1.5mm A-side solder/stripped-wire work envelope; manual process unqualified."
+    },
+    {
+      "name": "H5_MicRight_CHECK_solder_B_1",
+      "kind": "proxy",
+      "role": "allocated_envelope",
+      "volume_mm3": 1.4254976665663692,
+      "com_mm": [
+        18.388599166228094,
+        4.342840011098636,
+        210.0958983965239
+      ],
+      "bounds_mm": [
+        [
+          17.515181311704637,
+          3.4129755230294716,
+          209.37052110374054
+        ],
+        [
+          19.262017020751568,
+          5.272704499167781,
+          210.82127568930719
+        ]
+      ],
+      "color": [
+        0.12,
+        0.15,
+        0.2
+      ],
+      "note": "1.5mm B-side solder/stripped-wire work envelope; manual process unqualified."
+    },
+    {
+      "name": "H5_MicRight_CHECK_solder_A_2",
+      "kind": "proxy",
+      "role": "allocated_envelope",
+      "volume_mm3": 1.4254976665663686,
+      "com_mm": [
+        20.869406224853154,
+        3.014057785650283,
+        210.76882791379043
+      ],
+      "bounds_mm": [
+        [
+          19.995988370329712,
+          2.084193297581144,
+          210.04345062100717
+        ],
+        [
+          21.742824079376607,
+          3.943922273719411,
+          211.49420520657372
+        ]
+      ],
+      "color": [
+        0.12,
+        0.15,
+        0.2
+      ],
+      "note": "1.5mm A-side solder/stripped-wire work envelope; manual process unqualified."
+    },
+    {
+      "name": "H5_MicRight_CHECK_solder_B_2",
+      "kind": "proxy",
+      "role": "allocated_envelope",
+      "volume_mm3": 1.4254976665663688,
+      "com_mm": [
+        19.428922262475112,
+        5.071282085264464,
+        210.0958983965239
+      ],
+      "bounds_mm": [
+        [
+          18.55550440795166,
+          4.141417597195299,
+          209.37052110374054
+        ],
+        [
+          20.302340116998582,
+          6.001146573333611,
+          210.82127568930719
+        ]
+      ],
+      "color": [
+        0.12,
+        0.15,
+        0.2
+      ],
+      "note": "1.5mm B-side solder/stripped-wire work envelope; manual process unqualified."
+    },
+    {
+      "name": "H5_MicRight_CHECK_solder_A_3",
+      "kind": "proxy",
+      "role": "allocated_envelope",
+      "volume_mm3": 1.4254976665663688,
+      "com_mm": [
+        21.909729321100173,
+        3.742499859816111,
+        210.76882791379043
+      ],
+      "bounds_mm": [
+        [
+          21.03631146657673,
+          2.8126353717469637,
+          210.04345062100717
+        ],
+        [
+          22.78314717562363,
+          4.67236434788524,
+          211.49420520657372
+        ]
+      ],
+      "color": [
+        0.12,
+        0.15,
+        0.2
+      ],
+      "note": "1.5mm A-side solder/stripped-wire work envelope; manual process unqualified."
+    },
+    {
+      "name": "H5_MicRight_CHECK_solder_B_3",
+      "kind": "proxy",
+      "role": "allocated_envelope",
+      "volume_mm3": 1.425497666566369,
+      "com_mm": [
+        20.46924535872213,
+        5.799724159430292,
+        210.0958983965239
+      ],
+      "bounds_mm": [
+        [
+          19.595827504198677,
+          4.869859671361129,
+          209.37052110374054
+        ],
+        [
+          21.342663213245604,
+          6.7295886474994395,
+          210.82127568930719
+        ]
+      ],
+      "color": [
+        0.12,
+        0.15,
+        0.2
+      ],
+      "note": "1.5mm B-side solder/stripped-wire work envelope; manual process unqualified."
+    },
+    {
+      "name": "H5_MicRight_CHECK_solder_A_4",
+      "kind": "proxy",
+      "role": "allocated_envelope",
+      "volume_mm3": 1.4254976665663686,
+      "com_mm": [
+        22.950052417347194,
+        4.47094193398194,
+        210.76882791379043
+      ],
+      "bounds_mm": [
+        [
+          22.07663456282375,
+          3.5410774459128027,
+          210.04345062100717
+        ],
+        [
+          23.823470271870647,
+          5.400806422051068,
+          211.49420520657372
+        ]
+      ],
+      "color": [
+        0.12,
+        0.15,
+        0.2
+      ],
+      "note": "1.5mm A-side solder/stripped-wire work envelope; manual process unqualified."
+    },
+    {
+      "name": "H5_MicRight_CHECK_solder_B_4",
+      "kind": "proxy",
+      "role": "allocated_envelope",
+      "volume_mm3": 1.425497666566369,
+      "com_mm": [
+        21.509568454969152,
+        6.528166233596122,
+        210.0958983965239
+      ],
+      "bounds_mm": [
+        [
+          20.6361506004457,
+          5.598301745526956,
+          209.37052110374054
+        ],
+        [
+          22.382986309492626,
+          7.458030721665268,
+          210.82127568930719
+        ]
+      ],
+      "color": [
+        0.12,
+        0.15,
+        0.2
+      ],
+      "note": "1.5mm B-side solder/stripped-wire work envelope; manual process unqualified."
+    },
+    {
+      "name": "H5_MicRight_sealed_port_boot",
+      "kind": "silicone",
+      "role": "physical",
+      "volume_mm3": 7.988803026762618,
+      "com_mm": [
+        21.51293306599013,
+        3.2020949254148574,
+        214.9797539762457
+      ],
+      "bounds_mm": [
+        [
+          19.59223881549003,
+          1.275264368491137,
+          212.78682712249926
+        ],
+        [
+          23.670548969786932,
+          4.798067878695088,
+          217.00011438792626
+        ]
+      ],
+      "color": [
+        0.12,
+        0.12,
+        0.14
+      ],
+      "note": "Analytic stepped siliconeboot:actual1.95x2.85 MEMS topseal;offset1.4mm inlet for.4mm then3.2mm bore/4mmOD,ends atw2.9 true curved-skin seat. Skin carries2mm bore with3.6mm nominal axial throat;total variable airpath5.25mm,not a uniform-tube L/D approval. Silicone compression/acoustics untested."
+    },
+    {
+      "name": "H5_MicRight_solder_tail_1",
+      "kind": "wire",
+      "role": "allocated_harness_envelope",
+      "volume_mm3": 5.232356591605697,
+      "com_mm": [
+        18.833877925969073,
+        2.4905304765837317,
+        203.726105995697
+      ],
+      "bounds_mm": [
+        [
+          17.960057772254036,
+          1.4913180207077341,
+          197.01261096400043
+        ],
+        [
+          19.880725098280458,
+          4.408004789509187,
+          210.2771410126761
+        ]
+      ],
+      "color": [
+        0.25,
+        0.25,
+        0.28
+      ],
+      "note": "B-face AWG30 stranded target,OD.65\u00b1.05;PTH solder end deliberately intersects its own solder work envelope.1.2mm centreline hand-formed tail bend allocated, manufacturer limit not confirmed. Routes to either side of lowerM2 rather than crossing its shank."
+    },
+    {
+      "name": "H5_MicRight_solder_tail_2",
+      "kind": "wire",
+      "role": "allocated_harness_envelope",
+      "volume_mm3": 5.457161244518909,
+      "com_mm": [
+        18.565977622882357,
+        3.289799414028198,
+        203.69764271719643
+      ],
+      "bounds_mm": [
+        [
+          17.549840916164126,
+          2.124310112896715,
+          196.80555572791846
+        ],
+        [
+          19.607186188990042,
+          5.769438955863978,
+          210.0700857765941
+        ]
+      ],
+      "color": [
+        0.25,
+        0.25,
+        0.28
+      ],
+      "note": "B-face AWG30 stranded target,OD.65\u00b1.05;PTH solder end deliberately intersects its own solder work envelope.1.2mm centreline hand-formed tail bend allocated, manufacturer limit not confirmed. Routes to either side of lowerM2 rather than crossing its shank."
+    },
+    {
+      "name": "H5_MicRight_solder_tail_3",
+      "kind": "wire",
+      "role": "allocated_harness_envelope",
+      "volume_mm3": 6.1634000135874984,
+      "com_mm": [
+        22.03665349358602,
+        4.691858789604851,
+        203.5235123031703
+      ],
+      "bounds_mm": [
+        [
+          19.685617681229207,
+          1.9599511057389718,
+          197.01261096400043
+        ],
+        [
+          23.96550378902861,
+          6.372523432369942,
+          210.2771410126761
+        ]
+      ],
+      "color": [
+        0.25,
+        0.25,
+        0.28
+      ],
+      "note": "B-face AWG30 stranded target,OD.65\u00b1.05;PTH solder end deliberately intersects its own solder work envelope.1.2mm centreline hand-formed tail bend allocated, manufacturer limit not confirmed. Routes to either side of lowerM2 rather than crossing its shank."
+    },
+    {
+      "name": "H5_MicRight_solder_tail_4",
+      "kind": "wire",
+      "role": "allocated_harness_envelope",
+      "volume_mm3": 5.93859536067429,
+      "com_mm": [
+        21.751941050972896,
+        5.394295454286992,
+        203.14467417024662
+      ],
+      "bounds_mm": [
+        [
+          19.242391846651326,
+          2.592943197927953,
+          196.80555572791846
+        ],
+        [
+          23.52227795445075,
+          7.226323104195646,
+          210.07008577659408
+        ]
+      ],
+      "color": [
+        0.25,
+        0.25,
+        0.28
+      ],
+      "note": "B-face AWG30 stranded target,OD.65\u00b1.05;PTH solder end deliberately intersects its own solder work envelope.1.2mm centreline hand-formed tail bend allocated, manufacturer limit not confirmed. Routes to either side of lowerM2 rather than crossing its shank."
+    },
+    {
+      "name": "H5_MicRight_bonded_wire_relief_1",
+      "kind": "silicone",
+      "role": "physical",
+      "volume_mm3": 1.2094374032523698,
+      "com_mm": [
+        18.30300890839247,
+        3.4291851202208363,
+        207.17978096600189
+      ],
+      "bounds_mm": [
+        [
+          17.448146194207542,
+          2.175413409240647,
+          205.8542799369588
+        ],
+        [
+          19.255378848133212,
+          4.975136283221706,
+          208.41963293037932
+        ]
+      ],
+      "color": [
+        0.15,
+        0.17,
+        0.19
+      ],
+      "note": "Neutral-cure silicone fills0.1mm radial groove gap outsidePCB, bonds insulated B-face wires to cradle crossbar. Exact adhesion/cure/strength and pull test unqualified;formed adhesive,not a separately printed0.1mm part. Overlapping adhesive channels are one physicalsolid,all actual wire bores subtracted."
+    },
+    {
+      "name": "H5_MicRight_bonded_wire_relief_2",
+      "kind": "silicone",
+      "role": "physical",
+      "volume_mm3": 1.0850713482044951,
+      "com_mm": [
+        22.37871488351513,
+        6.320846288564544,
+        207.19356324186577
+      ],
+      "bounds_mm": [
+        [
+          21.16632892772071,
+          5.148169739727649,
+          205.85418647530926
+        ],
+        [
+          23.579658988999537,
+          7.15353592402511,
+          208.41970202387415
+        ]
+      ],
+      "color": [
+        0.15,
+        0.17,
+        0.19
+      ],
+      "note": "Neutral-cure silicone fills0.1mm radial groove gap outsidePCB, bonds insulated B-face wires to cradle crossbar. Exact adhesion/cure/strength and pull test unqualified;formed adhesive,not a separately printed0.1mm part. Overlapping adhesive channels are one physicalsolid,all actual wire bores subtracted."
+    },
+    {
+      "name": "H5_MicRight_SH_wire_fan",
+      "kind": "wire_bundle",
+      "role": "allocated_harness_envelope",
+      "volume_mm3": 11.617716251778775,
+      "com_mm": [
+        18.640117249367982,
+        -1.5082937372441948e-10,
+        107.7
+      ],
+      "bounds_mm": [
+        [
+          16.575661333075978,
+          -1.944338666924023,
+          106.73151420600594
+        ],
+        [
+          20.664338666924024,
+          1.926800570771299,
+          108.66848579399407
+        ]
+      ],
+      "color": [
+        0.12,
+        0.15,
+        0.2
+      ],
+      "note": "4mm fanout allocation:four0.7mm wires on1mm centres to1.9mm bundle. Actual twist/crimp and cable bend not qualified."
+    },
+    {
+      "name": "H5_MicRight_four_wire_bundle",
+      "kind": "wire_bundle",
+      "role": "allocated_harness_envelope",
+      "volume_mm3": 281.6911907663884,
+      "com_mm": [
+        17.99722173614303,
+        0.9074109453311167,
+        152.64958039687193
+      ],
+      "bounds_mm": [
+        [
+          9.049058716781555,
+          -2.4508501371812828,
+          106.74905077069653
+        ],
+        [
+          24.950938015588385,
+          5.950800419569221,
+          197.24578093093243
+        ]
+      ],
+      "color": [
+        0.2,
+        0.24,
+        0.28
+      ],
+      "note": "Two twisted pairs:pin1GND+2VDD andpin3GND+4MIC_OUT,AWG30 ODmax.7. Entire1.9mm bundle and bends modelled. Clamp/strain relief and full shell service require final checks."
+    },
+    {
+      "name": "MATED_AudioFrontEnd_J102",
+      "kind": "connector_mate_proxy",
+      "role": "allocated_mate_envelope",
+      "volume_mm3": 143.64799999999997,
+      "com_mm": [
+        -13.27000058,
+        -1.1400000001771105e-06,
+        107.675
+      ],
+      "bounds_mm": [
+        [
+          -16.620000680000015,
+          -3.2000012400000153,
+          105.99999989999999
+        ],
+        [
+          -9.920000479999986,
+          3.199998960000015,
+          109.3500001
+        ]
+      ],
+      "color": [
+        0.75,
+        0.73,
+        0.63
+      ],
+      "note": "SHR-04V-S +SSH-003T-P0.2-H;includes nativeheader.4waymate reference envelope, not vendor tolerance guarantee."
+    },
+    {
+      "name": "MATED_AudioFrontEnd_J103",
+      "kind": "connector_mate_proxy",
+      "role": "allocated_mate_envelope",
+      "volume_mm3": 143.64800000000002,
+      "com_mm": [
+        13.270000079999999,
+        -1.1400000037298241e-06,
+        107.675
+      ],
+      "bounds_mm": [
+        [
+          9.91999997999998,
+          -3.2000012400000153,
+          105.99999989999999
+        ],
+        [
+          16.620000180000012,
+          3.199998960000015,
+          109.3500001
+        ]
+      ],
+      "color": [
+        0.75,
+        0.73,
+        0.63
+      ],
+      "note": "SHR-04V-S +SSH-003T-P0.2-H;includes nativeheader.4waymate reference envelope, not vendor tolerance guarantee."
+    },
+    {
+      "name": "MATED_MainPower_J3",
+      "kind": "connector_mate_proxy",
+      "role": "allocated_mate_envelope",
+      "volume_mm3": 282.336,
+      "com_mm": [
+        13.0,
+        19.05,
+        91.325
+      ],
+      "bounds_mm": [
+        [
+          9.799999899999985,
+          16.499999899999985,
+          86.99999989999999
+        ],
+        [
+          16.200000100000015,
+          21.600000100000017,
+          95.65000010000001
+        ]
+      ],
+      "color": [
+        0.75,
+        0.73,
+        0.63
+      ],
+      "note": "PHR2 mate maxallocated6.4x5.1x8.5;SPH-002T-P0.5S targetAWG28,OD.9\u00b1.1 fits official0.8..1.5mm range."
+    },
+    {
+      "name": "H5_speaker_PH_wire_fan",
+      "kind": "wire_bundle",
+      "role": "allocated_harness_envelope",
+      "volume_mm3": 16.467869034954965,
+      "com_mm": [
+        13.000000000043,
+        19.6,
+        97.78834929249602
+      ],
+      "bounds_mm": [
+        [
+          11.384431700104486,
+          18.334431700104485,
+          95.63443170010449
+        ],
+        [
+          14.615568299895514,
+          20.865568299895518,
+          99.66556829989553
+        ]
+      ],
+      "color": [
+        0.12,
+        0.15,
+        0.2
+      ],
+      "note": "Two maxOD1.0 wires on2mm PHpitch need3.0mm+ width at exit;3.2x1.0\u21922.5diam fan allocated over4mm,not falsely squeezed directly into narrowcircle."
+    },
+    {
+      "name": "H5_speaker_BTL_pair_to_gland",
+      "kind": "wire_bundle",
+      "role": "allocated_harness_envelope",
+      "volume_mm3": 241.41268834872668,
+      "com_mm": [
+        19.141424626174654,
+        11.144351377175319,
+        113.2377665553664
+      ],
+      "bounds_mm": [
+        [
+          11.748933631889873,
+          0.7489380663614507,
+          99.64975281221258
+        ],
+        [
+          27.250881040737994,
+          20.85081928032271,
+          126.250881040738
+        ]
+      ],
+      "color": [
+        0.2,
+        0.24,
+        0.28
+      ],
+      "note": "AWG28 twin maxOD1.0,2.5mm bundle;BTLoutputs neitherground. NewrearPHmate andinitialwire remain behindRF reserve;wire passes overS4fork before turningtowards cupside. Driverterminal onward geometry unknown."
+    },
+    {
+      "name": "H5_speaker_gland_lead_1",
+      "kind": "wire_bundle",
+      "role": "allocated_harness_envelope",
+      "volume_mm3": 3.298672286269287,
+      "com_mm": [
+        20.400000000000002,
+        2.0,
+        124.29999999999998
+      ],
+      "bounds_mm": [
+        [
+          18.29990106488502,
+          1.4999998999999884,
+          123.79990106488502
+        ],
+        [
+          22.50009893511498,
+          2.5000001000000114,
+          124.80009893511497
+        ]
+      ],
+      "color": [
+        0.2,
+        0.24,
+        0.28
+      ],
+      "note": "Individual maxOD1.0 lead through matching sidegland bore. Seal compression/airtightness and actual driverterminal continuation require prototype."
+    },
+    {
+      "name": "H5_speaker_gland_lead_2",
+      "kind": "wire_bundle",
+      "role": "allocated_harness_envelope",
+      "volume_mm3": 3.298672286269287,
+      "com_mm": [
+        20.4,
+        2.0,
+        125.7
+      ],
+      "bounds_mm": [
+        [
+          18.29990106488502,
+          1.4999998999999884,
+          125.19990106488503
+        ],
+        [
+          22.50009893511498,
+          2.5000001000000114,
+          126.20009893511498
+        ]
+      ],
+      "color": [
+        0.2,
+        0.24,
+        0.28
+      ],
+      "note": "Individual maxOD1.0 lead through matching sidegland bore. Seal compression/airtightness and actual driverterminal continuation require prototype."
+    }
+  ],
+  "ffc_route": {
+    "length_centreline_analytic_mm": 49.0,
+    "polyline_length_mm": 48.999275963563115,
+    "max_width_mm": 10.55,
+    "max_thickness_mm": 0.33,
+    "inside_bend_radius_mm": 5,
+    "straight_end_lengths_mm": [
+      8.851836972104358,
+      15.251836972104359
+    ],
+    "centres_yz_mm": [
+      [
+        15.378,
+        88.1
+      ],
+      [
+        24.22983697210436,
+        88.1
+      ],
+      [
+        24.39883103487883,
+        88.10276540568458
+      ],
+      [
+        24.567644134578046,
+        88.11105866147261
+      ],
+      [
+        24.73609550190654,
+        88.12487088673811
+      ],
+      [
+        24.904004754920926,
+        88.14418729100427
+      ],
+      [
+        25.07119209218741,
+        88.1689871897816
+      ],
+      [
+        25.237478485317663,
+        88.19924402671731
+      ],
+      [
+        25.402685870676898,
+        88.23492540203257
+      ],
+      [
+        25.56663734005888,
+        88.27599310721696
+      ],
+      [
+        25.729157330123655,
+        88.32240316594314
+      ],
+      [
+        25.890071810395188,
+        88.37410588115777
+      ],
+      [
+        26.04920846961753,
+        88.43104588829841
+      ],
+      [
+        26.206396900270047,
+        88.4931622145792
+      ],
+      [
+        26.361468781044056,
+        88.56038834428213
+      ],
+      [
+        26.5142580570855,
+        88.63265228998367
+      ],
+      [
+        26.664601117810637,
+        88.70987666964075
+      ],
+      [
+        26.812336972104358,
+        88.79197878945338
+      ],
+      [
+        26.95730742071351,
+        88.87887073241522
+      ],
+      [
+        27.099357225650603,
+        88.97045945245735
+      ],
+      [
+        27.238334276426556,
+        89.06664687408431
+      ],
+      [
+        27.374089752934402,
+        89.16732999739577
+      ],
+      [
+        27.50647828480959,
+        89.27240100838146
+      ],
+      [
+        27.635358107096213,
+        89.38174739437108
+      ],
+      [
+        27.76059121205249,
+        89.49525206451568
+      ],
+      [
+        27.882043496932877,
+        89.61279347517149
+      ],
+      [
+        27.99958490758868,
+        89.73424576005188
+      ],
+      [
+        28.113089577733277,
+        89.85947886500814
+      ],
+      [
+        28.222435963722894,
+        89.98835868729478
+      ],
+      [
+        28.327506974708587,
+        90.12074721916996
+      ],
+      [
+        28.42819009802005,
+        90.2565026956778
+      ],
+      [
+        28.524377519647004,
+        90.39547974645376
+      ],
+      [
+        28.615966239689136,
+        90.53752955139085
+      ],
+      [
+        28.702858182650985,
+        90.6825
+      ],
+      [
+        28.78496030246361,
+        90.83023585429372
+      ],
+      [
+        28.86218468212069,
+        90.98057891501885
+      ],
+      [
+        28.93444862782223,
+        91.1333681910603
+      ],
+      [
+        29.001674757525155,
+        91.28844007183432
+      ],
+      [
+        29.063791083805945,
+        91.44562850248683
+      ],
+      [
+        29.120731090946578,
+        91.60476516170917
+      ],
+      [
+        29.172433806161216,
+        91.7656796419807
+      ],
+      [
+        29.218843864887397,
+        91.92819963204548
+      ],
+      [
+        29.259911570071786,
+        92.09215110142746
+      ],
+      [
+        29.295592945387043,
+        92.2573584867867
+      ],
+      [
+        29.32584978232276,
+        92.42364487991695
+      ],
+      [
+        29.350649681100087,
+        92.59083221718343
+      ],
+      [
+        29.369966085366258,
+        92.75874147019782
+      ],
+      [
+        29.383778310631747,
+        92.9271928375263
+      ],
+      [
+        29.392071566419787,
+        93.09600593722553
+      ],
+      [
+        29.394836972104358,
+        93.265
+      ],
+      [
+        29.394836972104358,
+        101.93499999999999
+      ],
+      [
+        29.392071566419787,
+        102.10399406277446
+      ],
+      [
+        29.383778310631747,
+        102.27280716247368
+      ],
+      [
+        29.369966085366258,
+        102.44125852980217
+      ],
+      [
+        29.350649681100087,
+        102.60916778281656
+      ],
+      [
+        29.32584978232276,
+        102.77635512008304
+      ],
+      [
+        29.295592945387043,
+        102.94264151321329
+      ],
+      [
+        29.259911570071786,
+        103.10784889857253
+      ],
+      [
+        29.218843864887397,
+        103.27180036795451
+      ],
+      [
+        29.172433806161216,
+        103.43432035801929
+      ],
+      [
+        29.120731090946578,
+        103.59523483829082
+      ],
+      [
+        29.063791083805945,
+        103.75437149751316
+      ],
+      [
+        29.001674757525155,
+        103.91155992816567
+      ],
+      [
+        28.93444862782223,
+        104.06663180893969
+      ],
+      [
+        28.862184682120695,
+        104.21942108498114
+      ],
+      [
+        28.784960302463613,
+        104.36976414570627
+      ],
+      [
+        28.702858182650985,
+        104.51749999999998
+      ],
+      [
+        28.61596623968914,
+        104.66247044860914
+      ],
+      [
+        28.524377519647004,
+        104.80452025354623
+      ],
+      [
+        28.428190098020053,
+        104.9434973043222
+      ],
+      [
+        28.32750697470859,
+        105.07925278083003
+      ],
+      [
+        28.222435963722894,
+        105.21164131270521
+      ],
+      [
+        28.113089577733277,
+        105.34052113499185
+      ],
+      [
+        27.99958490758868,
+        105.46575423994811
+      ],
+      [
+        27.882043496932877,
+        105.5872065248285
+      ],
+      [
+        27.76059121205249,
+        105.7047479354843
+      ],
+      [
+        27.635358107096216,
+        105.8182526056289
+      ],
+      [
+        27.50647828480959,
+        105.92759899161852
+      ],
+      [
+        27.374089752934402,
+        106.03267000260422
+      ],
+      [
+        27.238334276426556,
+        106.13335312591568
+      ],
+      [
+        27.099357225650603,
+        106.22954054754263
+      ],
+      [
+        26.95730742071351,
+        106.32112926758477
+      ],
+      [
+        26.812336972104358,
+        106.40802121054661
+      ],
+      [
+        26.664601117810637,
+        106.49012333035924
+      ],
+      [
+        26.514258057085502,
+        106.56734771001632
+      ],
+      [
+        26.36146878104406,
+        106.63961165571786
+      ],
+      [
+        26.206396900270047,
+        106.70683778542079
+      ],
+      [
+        26.04920846961753,
+        106.76895411170158
+      ],
+      [
+        25.890071810395188,
+        106.82589411884221
+      ],
+      [
+        25.72915733012366,
+        106.87759683405685
+      ],
+      [
+        25.56663734005888,
+        106.92400689278303
+      ],
+      [
+        25.402685870676898,
+        106.96507459796742
+      ],
+      [
+        25.237478485317663,
+        107.00075597328268
+      ],
+      [
+        25.07119209218741,
+        107.03101281021839
+      ],
+      [
+        24.904004754920926,
+        107.05581270899572
+      ],
+      [
+        24.73609550190654,
+        107.07512911326188
+      ],
+      [
+        24.56764413457805,
+        107.08894133852738
+      ],
+      [
+        24.39883103487883,
+        107.09723459431541
+      ],
+      [
+        24.22983697210436,
+        107.1
+      ],
+      [
+        8.978,
+        107.1
+      ]
+    ],
+    "insertion_depth_assumption_mm": 3.5
+  },
+  "wire_routes": [
+    {
+      "control_points_mm": [
+        [
+          1.095,
+          1.25,
+          -1.5
+        ],
+        [
+          1.095,
+          0.4,
+          -1.5
+        ],
+        [
+          0.1,
+          -2.3,
+          -1.5
+        ],
+        [
+          0.1,
+          -6.6,
+          -1.5
+        ],
+        [
+          4.6,
+          -10.5,
+          -2.6
+        ],
+        [
+          4.6,
+          -12.0,
+          -2.6
+        ]
+      ],
+      "centreline_length_mm": 15.431131537533213,
+      "bundle_diameter_mm": 0.7,
+      "centreline_bend_radius_mm": 1.2,
+      "inner_bundle_radius_mm": 0.85,
+      "arcs": [
+        {
+          "vertex": 1,
+          "radius_mm": 1.2,
+          "angle_rad": 0.3530762026383363,
+          "tangent_start": [
+            1.095,
+            0.6140742810468087,
+            -1.5
+          ],
+          "midpoint": [
+            1.0763490938921363,
+            0.40332723276326043,
+            -1.5
+          ],
+          "tangent_end": [
+            1.0209761360662861,
+            0.19913122349645515,
+            -1.5
+          ]
+        },
+        {
+          "vertex": 2,
+          "radius_mm": 1.2,
+          "angle_rad": 0.3530762026383363,
+          "tangent_start": [
+            0.17402386393371377,
+            -2.099131223496455,
+            -1.5
+          ],
+          "midpoint": [
+            0.11865090610786355,
+            -2.30332723276326,
+            -1.5
+          ],
+          "tangent_end": [
+            0.1,
+            -2.5140742810468084,
+            -1.5
+          ]
+        },
+        {
+          "vertex": 3,
+          "radius_mm": 1.2,
+          "angle_rad": 0.8710357746272022,
+          "tangent_start": [
+            0.1,
+            -6.041620178841859,
+            -1.5
+          ],
+          "midpoint": [
+            0.2088141611721832,
+            -6.547876180429435,
+            -1.5265990171754225
+          ],
+          "tangent_end": [
+            0.5149414058898183,
+            -6.959615885104509,
+            -1.6014301214397333
+          ]
+        },
+        {
+          "vertex": 4,
+          "radius_mm": 1.2,
+          "angle_rad": 0.8710357746272022,
+          "tangent_start": [
+            4.185058594110181,
+            -10.140384114895491,
+            -2.4985698785602666
+          ],
+          "midpoint": [
+            4.491185838827817,
+            -10.552123819570564,
+            -2.5734009828245776
+          ],
+          "tangent_end": [
+            4.6,
+            -11.058379821158141,
+            -2.6
+          ]
+        }
+      ],
+      "status": "ROUTE_ALLOCATION_ACTUAL_CABLE_BEND_LIMIT_PENDING",
+      "name": "H5_MicLeft_solder_tail_1",
+      "frame": "board_local",
+      "world_from_local": [
+        [
+          0.8191520442889918,
+          0.1484525055496845,
+          -0.5540322932223234,
+          -23.617065317864007
+        ],
+        [
+          -0.573576436351046,
+          0.21201214989665462,
+          -0.7912401152362238,
+          6.561148077954176
+        ],
+        [
+          0.0,
+          0.9659258262890683,
+          0.25881904510252074,
+          209.36730634710216
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "control_points_mm": [
+        [
+          2.365,
+          1.25,
+          -2.3
+        ],
+        [
+          2.365,
+          0.4,
+          -2.3
+        ],
+        [
+          0.1,
+          -2.3,
+          -2.3
+        ],
+        [
+          0.1,
+          -6.6,
+          -2.3
+        ],
+        [
+          4.6,
+          -10.5,
+          -3.4
+        ],
+        [
+          4.6,
+          -12.0,
+          -3.4
+        ]
+      ],
+      "centreline_length_mm": 16.015274749634354,
+      "bundle_diameter_mm": 0.7,
+      "centreline_bend_radius_mm": 1.2,
+      "inner_bundle_radius_mm": 0.85,
+      "arcs": [
+        {
+          "vertex": 1,
+          "radius_mm": 1.2,
+          "angle_rad": 0.6980080193125313,
+          "tangent_start": [
+            2.365,
+            0.8366802433465161,
+            -2.3
+          ],
+          "midpoint": [
+            2.2926565237224636,
+            0.4263258056878396,
+            -2.3
+          ],
+          "tangent_end": [
+            2.0843487258230526,
+            0.06544881223940008,
+            -2.3
+          ]
+        },
+        {
+          "vertex": 2,
+          "radius_mm": 1.2,
+          "angle_rad": 0.6980080193125313,
+          "tangent_start": [
+            0.3806512741769478,
+            -1.9654488122393998,
+            -2.3
+          ],
+          "midpoint": [
+            0.1723434762775362,
+            -2.3263258056878393,
+            -2.3
+          ],
+          "tangent_end": [
+            0.1,
+            -2.736680243346516,
+            -2.3
+          ]
+        },
+        {
+          "vertex": 3,
+          "radius_mm": 1.2,
+          "angle_rad": 0.8710357746272022,
+          "tangent_start": [
+            0.1,
+            -6.041620178841859,
+            -2.3
+          ],
+          "midpoint": [
+            0.2088141611721832,
+            -6.547876180429435,
+            -2.3265990171754223
+          ],
+          "tangent_end": [
+            0.5149414058898183,
+            -6.959615885104509,
+            -2.4014301214397333
+          ]
+        },
+        {
+          "vertex": 4,
+          "radius_mm": 1.2,
+          "angle_rad": 0.8710357746272022,
+          "tangent_start": [
+            4.185058594110181,
+            -10.140384114895491,
+            -3.2985698785602664
+          ],
+          "midpoint": [
+            4.491185838827817,
+            -10.552123819570564,
+            -3.3734009828245775
+          ],
+          "tangent_end": [
+            4.6,
+            -11.058379821158141,
+            -3.4
+          ]
+        }
+      ],
+      "status": "ROUTE_ALLOCATION_ACTUAL_CABLE_BEND_LIMIT_PENDING",
+      "name": "H5_MicLeft_solder_tail_2",
+      "frame": "board_local",
+      "world_from_local": [
+        [
+          0.8191520442889918,
+          0.1484525055496845,
+          -0.5540322932223234,
+          -23.617065317864007
+        ],
+        [
+          -0.573576436351046,
+          0.21201214989665462,
+          -0.7912401152362238,
+          6.561148077954176
+        ],
+        [
+          0.0,
+          0.9659258262890683,
+          0.25881904510252074,
+          209.36730634710216
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "control_points_mm": [
+        [
+          3.635,
+          1.25,
+          -1.5
+        ],
+        [
+          3.635,
+          0.4,
+          -1.5
+        ],
+        [
+          5.9,
+          -2.3,
+          -1.5
+        ],
+        [
+          5.9,
+          -6.6,
+          -1.5
+        ],
+        [
+          5.4,
+          -10.5,
+          -2.6
+        ],
+        [
+          5.4,
+          -12.0,
+          -2.6
+        ]
+      ],
+      "centreline_length_mm": 14.180149996974745,
+      "bundle_diameter_mm": 0.7,
+      "centreline_bend_radius_mm": 1.2,
+      "inner_bundle_radius_mm": 0.85,
+      "arcs": [
+        {
+          "vertex": 1,
+          "radius_mm": 1.2,
+          "angle_rad": 0.6980080193125315,
+          "tangent_start": [
+            3.635,
+            0.8366802433465161,
+            -1.5
+          ],
+          "midpoint": [
+            3.7073434762775364,
+            0.4263258056878396,
+            -1.5
+          ],
+          "tangent_end": [
+            3.915651274176948,
+            0.06544881223940002,
+            -1.5
+          ]
+        },
+        {
+          "vertex": 2,
+          "radius_mm": 1.2,
+          "angle_rad": 0.6980080193125315,
+          "tangent_start": [
+            5.619348725823053,
+            -1.9654488122393998,
+            -1.5
+          ],
+          "midpoint": [
+            5.827656523722465,
+            -2.3263258056878393,
+            -1.5
+          ],
+          "tangent_end": [
+            5.9,
+            -2.736680243346516,
+            -1.5
+          ]
+        },
+        {
+          "vertex": 3,
+          "radius_mm": 1.2,
+          "angle_rad": 0.3004429865644068,
+          "tangent_start": [
+            5.9,
+            -6.418365866105221,
+            -1.5
+          ],
+          "midpoint": [
+            5.894407678716969,
+            -6.597954428054275,
+            -1.5123031068226696
+          ],
+          "tangent_end": [
+            5.877756676825384,
+            -6.773497920762007,
+            -1.548935310984156
+          ]
+        },
+        {
+          "vertex": 4,
+          "radius_mm": 1.2,
+          "angle_rad": 0.3004429865644068,
+          "tangent_start": [
+            5.422243323174617,
+            -10.326502079237992,
+            -2.551064689015844
+          ],
+          "midpoint": [
+            5.405592321283032,
+            -10.502045571945724,
+            -2.5876968931773305
+          ],
+          "tangent_end": [
+            5.4,
+            -10.681634133894779,
+            -2.6
+          ]
+        }
+      ],
+      "status": "ROUTE_ALLOCATION_ACTUAL_CABLE_BEND_LIMIT_PENDING",
+      "name": "H5_MicLeft_solder_tail_3",
+      "frame": "board_local",
+      "world_from_local": [
+        [
+          0.8191520442889918,
+          0.1484525055496845,
+          -0.5540322932223234,
+          -23.617065317864007
+        ],
+        [
+          -0.573576436351046,
+          0.21201214989665462,
+          -0.7912401152362238,
+          6.561148077954176
+        ],
+        [
+          0.0,
+          0.9659258262890683,
+          0.25881904510252074,
+          209.36730634710216
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "control_points_mm": [
+        [
+          4.905,
+          1.25,
+          -2.3
+        ],
+        [
+          4.905,
+          0.4,
+          -2.3
+        ],
+        [
+          5.9,
+          -2.3,
+          -2.3
+        ],
+        [
+          5.9,
+          -6.6,
+          -2.3
+        ],
+        [
+          5.4,
+          -10.5,
+          -3.4
+        ],
+        [
+          5.4,
+          -12.0,
+          -3.4
+        ]
+      ],
+      "centreline_length_mm": 13.5960067848736,
+      "bundle_diameter_mm": 0.7,
+      "centreline_bend_radius_mm": 1.2,
+      "inner_bundle_radius_mm": 0.85,
+      "arcs": [
+        {
+          "vertex": 1,
+          "radius_mm": 1.2,
+          "angle_rad": 0.3530762026383363,
+          "tangent_start": [
+            4.905,
+            0.6140742810468087,
+            -2.3
+          ],
+          "midpoint": [
+            4.923650906107865,
+            0.4033272327632605,
+            -2.3
+          ],
+          "tangent_end": [
+            4.979023863933714,
+            0.19913122349645515,
+            -2.3
+          ]
+        },
+        {
+          "vertex": 2,
+          "radius_mm": 1.2,
+          "angle_rad": 0.3530762026383363,
+          "tangent_start": [
+            5.825976136066287,
+            -2.099131223496455,
+            -2.3
+          ],
+          "midpoint": [
+            5.881349093892137,
+            -2.30332723276326,
+            -2.3
+          ],
+          "tangent_end": [
+            5.9,
+            -2.5140742810468084,
+            -2.3
+          ]
+        },
+        {
+          "vertex": 3,
+          "radius_mm": 1.2,
+          "angle_rad": 0.3004429865644068,
+          "tangent_start": [
+            5.9,
+            -6.418365866105221,
+            -2.3
+          ],
+          "midpoint": [
+            5.894407678716969,
+            -6.597954428054275,
+            -2.3123031068226694
+          ],
+          "tangent_end": [
+            5.877756676825384,
+            -6.773497920762007,
+            -2.3489353109841558
+          ]
+        },
+        {
+          "vertex": 4,
+          "radius_mm": 1.2,
+          "angle_rad": 0.3004429865644068,
+          "tangent_start": [
+            5.422243323174617,
+            -10.326502079237992,
+            -3.351064689015844
+          ],
+          "midpoint": [
+            5.405592321283033,
+            -10.502045571945724,
+            -3.38769689317733
+          ],
+          "tangent_end": [
+            5.4,
+            -10.681634133894779,
+            -3.4
+          ]
+        }
+      ],
+      "status": "ROUTE_ALLOCATION_ACTUAL_CABLE_BEND_LIMIT_PENDING",
+      "name": "H5_MicLeft_solder_tail_4",
+      "frame": "board_local",
+      "world_from_local": [
+        [
+          0.8191520442889918,
+          0.1484525055496845,
+          -0.5540322932223234,
+          -23.617065317864007
+        ],
+        [
+          -0.573576436351046,
+          0.21201214989665462,
+          -0.7912401152362238,
+          6.561148077954176
+        ],
+        [
+          0.0,
+          0.9659258262890683,
+          0.25881904510252074,
+          209.36730634710216
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "control_points_mm": [
+        [
+          -20.62,
+          0.0,
+          107.7
+        ],
+        [
+          -24.0,
+          0.0,
+          107.7
+        ],
+        [
+          -24.0,
+          -1.5,
+          114.0
+        ],
+        [
+          -24.0,
+          -1.5,
+          133.0
+        ],
+        [
+          -21.0,
+          -1.5,
+          142.0
+        ],
+        [
+          -17.0,
+          -1.5,
+          149.0
+        ],
+        [
+          -10.0,
+          5.0,
+          168.0
+        ],
+        [
+          -10.0,
+          5.0,
+          178.0
+        ],
+        [
+          -20.531353316646403,
+          2.2507675437678336,
+          191.20418433859135
+        ],
+        [
+          -19.640638283348295,
+          3.522840443147762,
+          196.99973929632577
+        ]
+      ],
+      "centreline_length_mm": 99.15951068373684,
+      "bundle_diameter_mm": 1.9,
+      "centreline_bend_radius_mm": 3,
+      "inner_bundle_radius_mm": 2.05,
+      "arcs": [
+        {
+          "vertex": 1,
+          "radius_mm": 3,
+          "angle_rad": 1.5707963267948966,
+          "tangent_start": [
+            -21.0,
+            0.0,
+            107.7
+          ],
+          "midpoint": [
+            -23.121320343559642,
+            -0.20352024535780566,
+            108.55478503050279
+          ],
+          "tangent_end": [
+            -24.0,
+            -0.6948615819181194,
+            110.6184186440561
+          ]
+        },
+        {
+          "vertex": 2,
+          "radius_mm": 3,
+          "angle_rad": 0.23374318086890142,
+          "tangent_start": [
+            -24.0,
+            -1.4184186440561006,
+            113.65735830503563
+          ],
+          "midpoint": [
+            -24.0,
+            -1.4795348573366531,
+            114.00240274341179
+          ],
+          "tangent_end": [
+            -24.0,
+            -1.5,
+            114.35221988695375
+          ]
+        },
+        {
+          "vertex": 3,
+          "radius_mm": 3,
+          "angle_rad": 0.3217505543966423,
+          "tangent_start": [
+            -24.0,
+            -1.5,
+            132.51316701949486
+          ],
+          "midpoint": [
+            -23.96126237291249,
+            -1.5,
+            132.99371374851577
+          ],
+          "tangent_end": [
+            -23.84604989415154,
+            -1.5,
+            133.46185031754538
+          ]
+        },
+        {
+          "vertex": 4,
+          "radius_mm": 3,
+          "angle_rad": 0.19739555984988044,
+          "tangent_start": [
+            -21.093938158726562,
+            -1.5,
+            141.71818552382032
+          ],
+          "midpoint": [
+            -20.986606371210716,
+            -1.5,
+            141.99401156929716
+          ],
+          "tangent_end": [
+            -20.852617690948396,
+            -1.5,
+            142.2579190408403
+          ]
+        },
+        {
+          "vertex": 5,
+          "radius_mm": 3,
+          "angle_rad": 0.35099531244576576,
+          "tangent_start": [
+            -17.263928861813294,
+            -1.5,
+            148.53812449182672
+          ],
+          "midpoint": [
+            -17.022378461879278,
+            -1.4590366038976543,
+            149.0033766030483
+          ],
+          "tangent_end": [
+            -16.82489750910424,
+            -1.3374048298825079,
+            149.4752781895742
+          ]
+        },
+        {
+          "vertex": 6,
+          "radius_mm": 3,
+          "angle_rad": 0.46585512771455007,
+          "tangent_start": [
+            -10.234264303615264,
+            4.782468860928684,
+            167.36413974733
+          ],
+          "midpoint": [
+            -10.059367693988069,
+            4.944872855582508,
+            168.01921961513887
+          ],
+          "tangent_end": [
+            -10.0,
+            5.0,
+            168.711700654306
+          ]
+        },
+        {
+          "vertex": 7,
+          "radius_mm": 3,
+          "angle_rad": 0.6893868554009959,
+          "tangent_start": [
+            -10.0,
+            5.0,
+            176.9229207578772
+          ],
+          "midpoint": [
+            -10.170740768193392,
+            4.955427754875784,
+            177.9366452189587
+          ],
+          "tangent_end": [
+            -10.662876818093922,
+            4.826954579530901,
+            178.8311132896905
+          ]
+        },
+        {
+          "vertex": 8,
+          "radius_mm": 3,
+          "angle_rad": 0.9021586925358767,
+          "tangent_start": [
+            -19.637021098255694,
+            2.4842348947841044,
+            190.08287284931612
+          ],
+          "midpoint": [
+            -20.239229376311147,
+            2.3932837656541768,
+            191.27848369349653
+          ],
+          "tangent_end": [
+            -20.315627941324273,
+            2.5588553085378294,
+            192.60782997352345
+          ]
+        }
+      ],
+      "status": "ROUTE_ALLOCATION_ACTUAL_CABLE_BEND_LIMIT_PENDING",
+      "name": "H5_MicLeft_four_wire_bundle"
+    },
+    {
+      "control_points_mm": [
+        [
+          1.095,
+          1.25,
+          -1.5
+        ],
+        [
+          1.095,
+          0.4,
+          -1.5
+        ],
+        [
+          0.1,
+          -2.3,
+          -1.5
+        ],
+        [
+          0.1,
+          -6.6,
+          -1.5
+        ],
+        [
+          0.6,
+          -10.5,
+          -2.6
+        ],
+        [
+          0.6,
+          -12.0,
+          -2.6
+        ]
+      ],
+      "centreline_length_mm": 13.5960067848736,
+      "bundle_diameter_mm": 0.7,
+      "centreline_bend_radius_mm": 1.2,
+      "inner_bundle_radius_mm": 0.85,
+      "arcs": [
+        {
+          "vertex": 1,
+          "radius_mm": 1.2,
+          "angle_rad": 0.3530762026383363,
+          "tangent_start": [
+            1.095,
+            0.6140742810468087,
+            -1.5
+          ],
+          "midpoint": [
+            1.0763490938921363,
+            0.40332723276326043,
+            -1.5
+          ],
+          "tangent_end": [
+            1.0209761360662861,
+            0.19913122349645515,
+            -1.5
+          ]
+        },
+        {
+          "vertex": 2,
+          "radius_mm": 1.2,
+          "angle_rad": 0.3530762026383363,
+          "tangent_start": [
+            0.17402386393371377,
+            -2.099131223496455,
+            -1.5
+          ],
+          "midpoint": [
+            0.11865090610786355,
+            -2.30332723276326,
+            -1.5
+          ],
+          "tangent_end": [
+            0.1,
+            -2.5140742810468084,
+            -1.5
+          ]
+        },
+        {
+          "vertex": 3,
+          "radius_mm": 1.2,
+          "angle_rad": 0.3004429865644068,
+          "tangent_start": [
+            0.1,
+            -6.418365866105221,
+            -1.5
+          ],
+          "midpoint": [
+            0.10559232128303164,
+            -6.597954428054275,
+            -1.5123031068226696
+          ],
+          "tangent_end": [
+            0.12224332317461638,
+            -6.773497920762007,
+            -1.548935310984156
+          ]
+        },
+        {
+          "vertex": 4,
+          "radius_mm": 1.2,
+          "angle_rad": 0.3004429865644068,
+          "tangent_start": [
+            0.5777566768253836,
+            -10.326502079237992,
+            -2.551064689015844
+          ],
+          "midpoint": [
+            0.5944076787169683,
+            -10.502045571945724,
+            -2.5876968931773305
+          ],
+          "tangent_end": [
+            0.6,
+            -10.681634133894779,
+            -2.6
+          ]
+        }
+      ],
+      "status": "ROUTE_ALLOCATION_ACTUAL_CABLE_BEND_LIMIT_PENDING",
+      "name": "H5_MicRight_solder_tail_1",
+      "frame": "board_local",
+      "world_from_local": [
+        [
+          0.8191520442889918,
+          -0.1484525055496845,
+          0.5540322932223234,
+          18.702153052130054
+        ],
+        [
+          0.573576436351046,
+          0.21201214989665462,
+          -0.7912401152362238,
+          1.9859644127363885
+        ],
+        [
+          0.0,
+          0.9659258262890683,
+          0.25881904510252074,
+          209.36730634710216
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "control_points_mm": [
+        [
+          2.365,
+          1.25,
+          -2.3
+        ],
+        [
+          2.365,
+          0.4,
+          -2.3
+        ],
+        [
+          0.1,
+          -2.3,
+          -2.3
+        ],
+        [
+          0.1,
+          -6.6,
+          -2.3
+        ],
+        [
+          0.6,
+          -10.5,
+          -3.4
+        ],
+        [
+          0.6,
+          -12.0,
+          -3.4
+        ]
+      ],
+      "centreline_length_mm": 14.18014999697474,
+      "bundle_diameter_mm": 0.7,
+      "centreline_bend_radius_mm": 1.2,
+      "inner_bundle_radius_mm": 0.85,
+      "arcs": [
+        {
+          "vertex": 1,
+          "radius_mm": 1.2,
+          "angle_rad": 0.6980080193125313,
+          "tangent_start": [
+            2.365,
+            0.8366802433465161,
+            -2.3
+          ],
+          "midpoint": [
+            2.2926565237224636,
+            0.4263258056878396,
+            -2.3
+          ],
+          "tangent_end": [
+            2.0843487258230526,
+            0.06544881223940008,
+            -2.3
+          ]
+        },
+        {
+          "vertex": 2,
+          "radius_mm": 1.2,
+          "angle_rad": 0.6980080193125313,
+          "tangent_start": [
+            0.3806512741769478,
+            -1.9654488122393998,
+            -2.3
+          ],
+          "midpoint": [
+            0.1723434762775362,
+            -2.3263258056878393,
+            -2.3
+          ],
+          "tangent_end": [
+            0.1,
+            -2.736680243346516,
+            -2.3
+          ]
+        },
+        {
+          "vertex": 3,
+          "radius_mm": 1.2,
+          "angle_rad": 0.3004429865644068,
+          "tangent_start": [
+            0.1,
+            -6.418365866105221,
+            -2.3
+          ],
+          "midpoint": [
+            0.10559232128303164,
+            -6.597954428054275,
+            -2.3123031068226694
+          ],
+          "tangent_end": [
+            0.12224332317461638,
+            -6.773497920762007,
+            -2.3489353109841558
+          ]
+        },
+        {
+          "vertex": 4,
+          "radius_mm": 1.2,
+          "angle_rad": 0.3004429865644068,
+          "tangent_start": [
+            0.5777566768253836,
+            -10.326502079237992,
+            -3.351064689015844
+          ],
+          "midpoint": [
+            0.5944076787169681,
+            -10.502045571945724,
+            -3.38769689317733
+          ],
+          "tangent_end": [
+            0.6,
+            -10.681634133894779,
+            -3.4
+          ]
+        }
+      ],
+      "status": "ROUTE_ALLOCATION_ACTUAL_CABLE_BEND_LIMIT_PENDING",
+      "name": "H5_MicRight_solder_tail_2",
+      "frame": "board_local",
+      "world_from_local": [
+        [
+          0.8191520442889918,
+          -0.1484525055496845,
+          0.5540322932223234,
+          18.702153052130054
+        ],
+        [
+          0.573576436351046,
+          0.21201214989665462,
+          -0.7912401152362238,
+          1.9859644127363885
+        ],
+        [
+          0.0,
+          0.9659258262890683,
+          0.25881904510252074,
+          209.36730634710216
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "control_points_mm": [
+        [
+          3.635,
+          1.25,
+          -1.5
+        ],
+        [
+          3.635,
+          0.4,
+          -1.5
+        ],
+        [
+          5.9,
+          -2.3,
+          -1.5
+        ],
+        [
+          5.9,
+          -6.6,
+          -1.5
+        ],
+        [
+          1.4,
+          -10.5,
+          -2.6
+        ],
+        [
+          1.4,
+          -12.0,
+          -2.6
+        ]
+      ],
+      "centreline_length_mm": 16.015274749634358,
+      "bundle_diameter_mm": 0.7,
+      "centreline_bend_radius_mm": 1.2,
+      "inner_bundle_radius_mm": 0.85,
+      "arcs": [
+        {
+          "vertex": 1,
+          "radius_mm": 1.2,
+          "angle_rad": 0.6980080193125315,
+          "tangent_start": [
+            3.635,
+            0.8366802433465161,
+            -1.5
+          ],
+          "midpoint": [
+            3.7073434762775364,
+            0.4263258056878396,
+            -1.5
+          ],
+          "tangent_end": [
+            3.915651274176948,
+            0.06544881223940002,
+            -1.5
+          ]
+        },
+        {
+          "vertex": 2,
+          "radius_mm": 1.2,
+          "angle_rad": 0.6980080193125315,
+          "tangent_start": [
+            5.619348725823053,
+            -1.9654488122393998,
+            -1.5
+          ],
+          "midpoint": [
+            5.827656523722465,
+            -2.3263258056878393,
+            -1.5
+          ],
+          "tangent_end": [
+            5.9,
+            -2.736680243346516,
+            -1.5
+          ]
+        },
+        {
+          "vertex": 3,
+          "radius_mm": 1.2,
+          "angle_rad": 0.8710357746272022,
+          "tangent_start": [
+            5.9,
+            -6.041620178841859,
+            -1.5
+          ],
+          "midpoint": [
+            5.7911858388278175,
+            -6.547876180429435,
+            -1.5265990171754225
+          ],
+          "tangent_end": [
+            5.485058594110182,
+            -6.959615885104509,
+            -1.6014301214397333
+          ]
+        },
+        {
+          "vertex": 4,
+          "radius_mm": 1.2,
+          "angle_rad": 0.8710357746272022,
+          "tangent_start": [
+            1.8149414058898181,
+            -10.140384114895491,
+            -2.4985698785602666
+          ],
+          "midpoint": [
+            1.5088141611721828,
+            -10.552123819570564,
+            -2.5734009828245776
+          ],
+          "tangent_end": [
+            1.4,
+            -11.058379821158141,
+            -2.6
+          ]
+        }
+      ],
+      "status": "ROUTE_ALLOCATION_ACTUAL_CABLE_BEND_LIMIT_PENDING",
+      "name": "H5_MicRight_solder_tail_3",
+      "frame": "board_local",
+      "world_from_local": [
+        [
+          0.8191520442889918,
+          -0.1484525055496845,
+          0.5540322932223234,
+          18.702153052130054
+        ],
+        [
+          0.573576436351046,
+          0.21201214989665462,
+          -0.7912401152362238,
+          1.9859644127363885
+        ],
+        [
+          0.0,
+          0.9659258262890683,
+          0.25881904510252074,
+          209.36730634710216
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "control_points_mm": [
+        [
+          4.905,
+          1.25,
+          -2.3
+        ],
+        [
+          4.905,
+          0.4,
+          -2.3
+        ],
+        [
+          5.9,
+          -2.3,
+          -2.3
+        ],
+        [
+          5.9,
+          -6.6,
+          -2.3
+        ],
+        [
+          1.4,
+          -10.5,
+          -3.4
+        ],
+        [
+          1.4,
+          -12.0,
+          -3.4
+        ]
+      ],
+      "centreline_length_mm": 15.431131537533215,
+      "bundle_diameter_mm": 0.7,
+      "centreline_bend_radius_mm": 1.2,
+      "inner_bundle_radius_mm": 0.85,
+      "arcs": [
+        {
+          "vertex": 1,
+          "radius_mm": 1.2,
+          "angle_rad": 0.3530762026383363,
+          "tangent_start": [
+            4.905,
+            0.6140742810468087,
+            -2.3
+          ],
+          "midpoint": [
+            4.923650906107865,
+            0.4033272327632605,
+            -2.3
+          ],
+          "tangent_end": [
+            4.979023863933714,
+            0.19913122349645515,
+            -2.3
+          ]
+        },
+        {
+          "vertex": 2,
+          "radius_mm": 1.2,
+          "angle_rad": 0.3530762026383363,
+          "tangent_start": [
+            5.825976136066287,
+            -2.099131223496455,
+            -2.3
+          ],
+          "midpoint": [
+            5.881349093892137,
+            -2.30332723276326,
+            -2.3
+          ],
+          "tangent_end": [
+            5.9,
+            -2.5140742810468084,
+            -2.3
+          ]
+        },
+        {
+          "vertex": 3,
+          "radius_mm": 1.2,
+          "angle_rad": 0.8710357746272022,
+          "tangent_start": [
+            5.9,
+            -6.041620178841859,
+            -2.3
+          ],
+          "midpoint": [
+            5.7911858388278175,
+            -6.547876180429435,
+            -2.3265990171754223
+          ],
+          "tangent_end": [
+            5.485058594110182,
+            -6.959615885104509,
+            -2.4014301214397333
+          ]
+        },
+        {
+          "vertex": 4,
+          "radius_mm": 1.2,
+          "angle_rad": 0.8710357746272022,
+          "tangent_start": [
+            1.8149414058898181,
+            -10.140384114895491,
+            -3.2985698785602664
+          ],
+          "midpoint": [
+            1.5088141611721828,
+            -10.552123819570564,
+            -3.3734009828245775
+          ],
+          "tangent_end": [
+            1.4,
+            -11.058379821158141,
+            -3.4
+          ]
+        }
+      ],
+      "status": "ROUTE_ALLOCATION_ACTUAL_CABLE_BEND_LIMIT_PENDING",
+      "name": "H5_MicRight_solder_tail_4",
+      "frame": "board_local",
+      "world_from_local": [
+        [
+          0.8191520442889918,
+          -0.1484525055496845,
+          0.5540322932223234,
+          18.702153052130054
+        ],
+        [
+          0.573576436351046,
+          0.21201214989665462,
+          -0.7912401152362238,
+          1.9859644127363885
+        ],
+        [
+          0.0,
+          0.9659258262890683,
+          0.25881904510252074,
+          209.36730634710216
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    },
+    {
+      "control_points_mm": [
+        [
+          20.62,
+          0.0,
+          107.7
+        ],
+        [
+          24.0,
+          0.0,
+          107.7
+        ],
+        [
+          24.0,
+          -1.5,
+          114.0
+        ],
+        [
+          24.0,
+          -1.5,
+          133.0
+        ],
+        [
+          21.0,
+          -1.5,
+          142.0
+        ],
+        [
+          17.0,
+          -1.5,
+          149.0
+        ],
+        [
+          10.0,
+          5.0,
+          168.0
+        ],
+        [
+          10.0,
+          5.0,
+          178.0
+        ],
+        [
+          20.5313533166464,
+          1.1170424966563226,
+          191.20418433859135
+        ],
+        [
+          19.64063828334829,
+          2.3891153960362503,
+          196.99973929632577
+        ]
+      ],
+      "centreline_length_mm": 99.35190124302,
+      "bundle_diameter_mm": 1.9,
+      "centreline_bend_radius_mm": 3,
+      "inner_bundle_radius_mm": 2.05,
+      "arcs": [
+        {
+          "vertex": 1,
+          "radius_mm": 3,
+          "angle_rad": 1.5707963267948966,
+          "tangent_start": [
+            21.0,
+            0.0,
+            107.7
+          ],
+          "midpoint": [
+            23.121320343559642,
+            -0.20352024535780566,
+            108.55478503050279
+          ],
+          "tangent_end": [
+            24.0,
+            -0.6948615819181194,
+            110.6184186440561
+          ]
+        },
+        {
+          "vertex": 2,
+          "radius_mm": 3,
+          "angle_rad": 0.23374318086890142,
+          "tangent_start": [
+            24.0,
+            -1.4184186440561006,
+            113.65735830503563
+          ],
+          "midpoint": [
+            24.0,
+            -1.4795348573366531,
+            114.00240274341179
+          ],
+          "tangent_end": [
+            24.0,
+            -1.5,
+            114.35221988695375
+          ]
+        },
+        {
+          "vertex": 3,
+          "radius_mm": 3,
+          "angle_rad": 0.3217505543966423,
+          "tangent_start": [
+            24.0,
+            -1.5,
+            132.51316701949486
+          ],
+          "midpoint": [
+            23.96126237291249,
+            -1.5,
+            132.99371374851577
+          ],
+          "tangent_end": [
+            23.84604989415154,
+            -1.5,
+            133.46185031754538
+          ]
+        },
+        {
+          "vertex": 4,
+          "radius_mm": 3,
+          "angle_rad": 0.19739555984988044,
+          "tangent_start": [
+            21.093938158726562,
+            -1.5,
+            141.71818552382032
+          ],
+          "midpoint": [
+            20.986606371210716,
+            -1.5,
+            141.99401156929716
+          ],
+          "tangent_end": [
+            20.852617690948396,
+            -1.5,
+            142.2579190408403
+          ]
+        },
+        {
+          "vertex": 5,
+          "radius_mm": 3,
+          "angle_rad": 0.35099531244576576,
+          "tangent_start": [
+            17.263928861813294,
+            -1.5,
+            148.53812449182672
+          ],
+          "midpoint": [
+            17.022378461879278,
+            -1.4590366038976543,
+            149.0033766030483
+          ],
+          "tangent_end": [
+            16.82489750910424,
+            -1.3374048298825079,
+            149.4752781895742
+          ]
+        },
+        {
+          "vertex": 6,
+          "radius_mm": 3,
+          "angle_rad": 0.46585512771455007,
+          "tangent_start": [
+            10.234264303615264,
+            4.782468860928684,
+            167.36413974733
+          ],
+          "midpoint": [
+            10.059367693988069,
+            4.944872855582508,
+            168.01921961513887
+          ],
+          "tangent_end": [
+            10.0,
+            5.0,
+            168.711700654306
+          ]
+        },
+        {
+          "vertex": 7,
+          "radius_mm": 3,
+          "angle_rad": 0.7045303701321066,
+          "tangent_start": [
+            10.0,
+            5.0,
+            176.89720709499014
+          ],
+          "midpoint": [
+            10.172844985548931,
+            4.936271273655619,
+            177.93228143187477
+          ],
+          "tangent_end": [
+            10.670152357441,
+            4.752911800936746,
+            178.84023534265114
+          ]
+        },
+        {
+          "vertex": 8,
+          "radius_mm": 3,
+          "angle_rad": 0.9294948864774909,
+          "tangent_start": [
+            19.617315861937715,
+            1.4540522319092695,
+            190.05816647351097
+          ],
+          "midpoint": [
+            20.231097776991202,
+            1.2902012726620296,
+            191.28519476019855
+          ],
+          "tangent_end": [
+            20.308061946883175,
+            1.435935621306387,
+            192.65705911522875
+          ]
+        }
+      ],
+      "status": "ROUTE_ALLOCATION_ACTUAL_CABLE_BEND_LIMIT_PENDING",
+      "name": "H5_MicRight_four_wire_bundle"
+    },
+    {
+      "control_points_mm": [
+        [
+          13.0,
+          19.6,
+          99.65
+        ],
+        [
+          13.0,
+          19.6,
+          112.5
+        ],
+        [
+          13.0,
+          12.5,
+          112.5
+        ],
+        [
+          24.0,
+          12.5,
+          112.5
+        ],
+        [
+          24.0,
+          2.0,
+          116.0
+        ],
+        [
+          26.0,
+          2.0,
+          120.0
+        ],
+        [
+          26.0,
+          2.0,
+          125.0
+        ],
+        [
+          22.5,
+          2.0,
+          125.0
+        ]
+      ],
+      "centreline_length_mm": 49.18018902502791,
+      "bundle_diameter_mm": 2.5,
+      "centreline_bend_radius_mm": 3.0,
+      "inner_bundle_radius_mm": 1.75,
+      "arcs": [
+        {
+          "vertex": 1,
+          "radius_mm": 3.0,
+          "angle_rad": 1.5707963267948966,
+          "tangent_start": [
+            13.0,
+            19.6,
+            109.5
+          ],
+          "midpoint": [
+            13.0,
+            18.721320343559643,
+            111.62132034355965
+          ],
+          "tangent_end": [
+            13.0,
+            16.6,
+            112.5
+          ]
+        },
+        {
+          "vertex": 2,
+          "radius_mm": 3.0,
+          "angle_rad": 1.5707963267948966,
+          "tangent_start": [
+            13.0,
+            15.5,
+            112.5
+          ],
+          "midpoint": [
+            13.878679656440358,
+            13.378679656440358,
+            112.5
+          ],
+          "tangent_end": [
+            16.0,
+            12.5,
+            112.5
+          ]
+        },
+        {
+          "vertex": 3,
+          "radius_mm": 3.0,
+          "angle_rad": 1.5707963267948966,
+          "tangent_start": [
+            21.0,
+            12.5,
+            112.5
+          ],
+          "midpoint": [
+            23.121320343559642,
+            11.66641128559827,
+            112.77786290480057
+          ],
+          "tangent_end": [
+            24.0,
+            9.653950105848459,
+            113.44868329805051
+          ]
+        },
+        {
+          "vertex": 4,
+          "radius_mm": 3.0,
+          "angle_rad": 1.2840397745833483,
+          "tangent_start": [
+            24.0,
+            4.12795780286476,
+            115.29068073237842
+          ],
+          "midpoint": [
+            24.278509548930273,
+            2.5908079720214077,
+            116.36008310718675
+          ],
+          "tangent_end": [
+            25.003128928322997,
+            2.0,
+            118.006257856646
+          ]
+        },
+        {
+          "vertex": 5,
+          "radius_mm": 3.0,
+          "angle_rad": 0.46364760900080615,
+          "tangent_start": [
+            25.683281572999746,
+            2.0,
+            119.36656314599949
+          ],
+          "midpoint": [
+            25.91974696840319,
+            2.0,
+            120.01894517085728
+          ],
+          "tangent_end": [
+            26.0,
+            2.0,
+            120.70820393249937
+          ]
+        },
+        {
+          "vertex": 6,
+          "radius_mm": 3.0,
+          "angle_rad": 1.5707963267948966,
+          "tangent_start": [
+            26.0,
+            2.0,
+            122.0
+          ],
+          "midpoint": [
+            25.121320343559642,
+            2.0,
+            124.12132034355965
+          ],
+          "tangent_end": [
+            23.0,
+            2.0,
+            125.0
+          ]
+        }
+      ],
+      "status": "ROUTE_ALLOCATION_ACTUAL_CABLE_BEND_LIMIT_PENDING",
+      "name": "H5_speaker_BTL_pair_to_gland"
+    },
+    {
+      "control_points_mm": [
+        [
+          22.5,
+          2.0,
+          124.3
+        ],
+        [
+          18.3,
+          2.0,
+          124.3
+        ]
+      ],
+      "centreline_length_mm": 4.199999999999999,
+      "bundle_diameter_mm": 1.0,
+      "centreline_bend_radius_mm": 1.5,
+      "inner_bundle_radius_mm": 1.0,
+      "arcs": [],
+      "status": "ROUTE_ALLOCATION_ACTUAL_CABLE_BEND_LIMIT_PENDING",
+      "name": "H5_speaker_gland_lead_1"
+    },
+    {
+      "control_points_mm": [
+        [
+          22.5,
+          2.0,
+          125.7
+        ],
+        [
+          18.3,
+          2.0,
+          125.7
+        ]
+      ],
+      "centreline_length_mm": 4.199999999999999,
+      "bundle_diameter_mm": 1.0,
+      "centreline_bend_radius_mm": 1.5,
+      "inner_bundle_radius_mm": 1.0,
+      "arcs": [],
+      "status": "ROUTE_ALLOCATION_ACTUAL_CABLE_BEND_LIMIT_PENDING",
+      "name": "H5_speaker_gland_lead_2"
+    }
+  ],
+  "intersections": [],
+  "intentional_contacts": [
+    {
+      "a": "H5_FFC_20way_fold_envelope",
+      "b": "ENV_MainPower_J2",
+      "volume_mm3": 12.185250000000462,
+      "reason": "insertedFFC inside ownconnector proxy"
+    },
+    {
+      "a": "H5_FFC_20way_fold_envelope",
+      "b": "ENV_AudioFrontEnd_J101",
+      "volume_mm3": 12.185250000000462,
+      "reason": "insertedFFC inside ownconnector proxy"
+    },
+    {
+      "a": "MATED_AudioFrontEnd_J102",
+      "b": "ENV_AudioFrontEnd_J102",
+      "volume_mm3": 85.424913569831,
+      "reason": "mate includes ownheader envelope"
+    },
+    {
+      "a": "MATED_AudioFrontEnd_J103",
+      "b": "ENV_AudioFrontEnd_J103",
+      "volume_mm3": 85.424913569831,
+      "reason": "mate includes ownheader envelope"
+    },
+    {
+      "a": "MATED_MainPower_J3",
+      "b": "ENV_MainPower_J3",
+      "volume_mm3": 229.6565813709189,
+      "reason": "mate includes ownheader envelope"
+    },
+    {
+      "a": "H5_MicLeft_CHECK_solder_B_1",
+      "b": "H5_MicLeft_solder_tail_1",
+      "volume_mm3": 0.20032555013421627,
+      "reason": "wire in its own solder end allocation"
+    },
+    {
+      "a": "H5_MicLeft_CHECK_solder_B_2",
+      "b": "H5_MicLeft_solder_tail_2",
+      "volume_mm3": 0.19369542739056003,
+      "reason": "wire in its own solder end allocation"
+    },
+    {
+      "a": "H5_MicLeft_CHECK_solder_B_3",
+      "b": "H5_MicLeft_solder_tail_3",
+      "volume_mm3": 0.20033381305276726,
+      "reason": "wire in its own solder end allocation"
+    },
+    {
+      "a": "H5_MicLeft_CHECK_solder_B_4",
+      "b": "H5_MicLeft_solder_tail_4",
+      "volume_mm3": 0.1936873010683165,
+      "reason": "wire in its own solder end allocation"
+    },
+    {
+      "a": "H5_MicRight_CHECK_solder_B_1",
+      "b": "H5_MicRight_solder_tail_1",
+      "volume_mm3": 0.200325550134218,
+      "reason": "wire in its own solder end allocation"
+    },
+    {
+      "a": "H5_MicRight_CHECK_solder_B_2",
+      "b": "H5_MicRight_solder_tail_2",
+      "volume_mm3": 0.19369542739055562,
+      "reason": "wire in its own solder end allocation"
+    },
+    {
+      "a": "H5_MicRight_CHECK_solder_B_3",
+      "b": "H5_MicRight_solder_tail_3",
+      "volume_mm3": 0.20033381305276587,
+      "reason": "wire in its own solder end allocation"
+    },
+    {
+      "a": "H5_MicRight_CHECK_solder_B_4",
+      "b": "H5_MicRight_solder_tail_4",
+      "volume_mm3": 0.1936873010650581,
+      "reason": "wire in its own solder end allocation"
+    }
+  ],
+  "native_interface_sha256": "418965fb0ce1f4a84dfc3c17edb54c43b6cc95a1fe73445e917c3e056e016df6",
+  "mic_interface_sha256": "8ff8f607977ca55f103a34471bf8c622788bc30ac81e47343d01de97351df2d2",
+  "limits": [
+    "Actual source closed shells and strain relief checked separately.",
+    "Wire insulation/cable/minbend/manufacturingSKU and FFCinsertion are allocated, not purchased/qualified.",
+    "Driver terminal onward route missing because terminal geometry is unavailable.",
+    "Mic seal compression/pad preload and full physical noise response unqualified."
+  ]
+}

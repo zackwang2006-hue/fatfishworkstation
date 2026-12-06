@@ -1,0 +1,74 @@
+{
+  "revision": "H6-rear-hair-M2-01",
+  "parts": [
+    {
+      "name": "H6_hair_M2_nut",
+      "kind": "steel",
+      "material": "A2 stainless candidate",
+      "role": "physical",
+      "density_g_cm3": 7.9,
+      "volume_mm3": 17.14503575276811,
+      "mass_estimate_g": 0.13544578244686808,
+      "com_mm": [
+        -6.907176572917336e-17,
+        28.400000572204604,
+        251.9999999999981
+      ],
+      "bounds_mm": [
+        [
+          -2.309401035308838,
+          27.600000381469727,
+          250.0
+        ],
+        [
+          2.309401035308838,
+          29.200000762939453,
+          254.0
+        ]
+      ],
+      "color": [
+        0.02,
+        0.02,
+        0.03
+      ],
+      "note": "Nominal M2 AF4x1.6 nut/M2x10 socket head OD3.8x2 AF1.5; nonhelical thread, actual purchase tolerance and resin torque unqualified. Recessed black finish candidate.",
+      "sha256": "fe9ec8744105dfc02ac033b61d4ab2f5317ec8fb3b831f4439dcede01545c4cf",
+      "step_sha256": "9070d95d3857f3004aeab1ea1a75c3b3cd58b5bd3001eeb176d7a7ec217b413c"
+    },
+    {
+      "name": "H6_hair_M2x10_screw",
+      "kind": "steel",
+      "material": "A2 stainless candidate",
+      "role": "physical",
+      "density_g_cm3": 7.9,
+      "volume_mm3": 52.13537445737006,
+      "mass_estimate_g": 0.4118694582132235,
+      "com_mm": [
+        1.419666955089468e-17,
+        33.06676774592983,
+        252.00000000000026
+      ],
+      "bounds_mm": [
+        [
+          -1.899999976158142,
+          25.700000762939453,
+          250.10037231445312
+        ],
+        [
+          1.899999976158142,
+          37.70000076293945,
+          253.89962768554688
+        ]
+      ],
+      "color": [
+        0.02,
+        0.02,
+        0.03
+      ],
+      "note": "Nominal M2 AF4x1.6 nut/M2x10 socket head OD3.8x2 AF1.5; nonhelical thread, actual purchase tolerance and resin torque unqualified. Recessed black finish candidate.",
+      "sha256": "118c4d03195b62fe4af9bb2479befcc809621de3510c96db1eee119f2c789a9c",
+      "step_sha256": "eef02f4cbde2403e8e990137d70eeca600da5033e2d118f86c81145b0db1aa45"
+    }
+  ],
+  "print_solids_counted_elsewhere": true
+}

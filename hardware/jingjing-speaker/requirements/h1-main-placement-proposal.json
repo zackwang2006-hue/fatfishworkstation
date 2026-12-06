@@ -1,0 +1,1474 @@
+{
+  "schema_version": "1.0",
+  "revision": "H1-main-placement-P0",
+  "status": "PRELIMINARY_KEY_COMPONENT_PLACEMENT_NOT_ROUTED_NOT_DRC_NOT_MECHANICAL_RELEASE",
+  "scope": "18 key components only. Remaining passives require pin-driven native placement. No native EDA or frozen electrical input is modified.",
+  "coordinates": {
+    "unit": "mm",
+    "outline_uv": [
+      [
+        0,
+        0
+      ],
+      [
+        65,
+        0
+      ],
+      [
+        65,
+        55
+      ],
+      [
+        0,
+        55
+      ]
+    ],
+    "thickness_mm": 1.6,
+    "origin": "front PCB surface lower-left corner; u right, v toward top edge",
+    "front_A": "w>=0; outward/front normal = u cross v",
+    "back_B": "mounting surface w=-1.6; outward/rear normal = -w",
+    "rotation": "Counterclockwise in the common front-view u/v plane. First mirror native footprint x for B, then rotate, then translate. EDA angle/flip signs must be checked before import.",
+    "formula": "A: origin+R(theta)[x,y]; B: origin+R(theta)[-x,y]. Placement coordinates identify the library origin, not the body centre.",
+    "world_transform_from_models": [
+      [
+        1,
+        0,
+        0,
+        -32.5
+      ],
+      [
+        0,
+        -0.3420201433,
+        -0.9396926208,
+        25
+      ],
+      [
+        0,
+        0.9396926208,
+        -0.3420201433,
+        27
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "world_transform_status": "coordinated H2A proposal; models owns final assembly/collision verification",
+    "mount_holes_uv_mm": [
+      [
+        5,
+        5
+      ],
+      [
+        60,
+        5
+      ],
+      [
+        5,
+        50
+      ],
+      [
+        60,
+        50
+      ]
+    ],
+    "hole_diameter_mm": 2.7,
+    "nominal_screw_head_and_boss_radius_mm": 3.25,
+    "proposed_component_copper_keepout_radius_mm": 3.5
+  },
+  "placements": [
+    {
+      "ref": "J1",
+      "native_origin_uv_mm": [
+        15,
+        15
+      ],
+      "rotation_deg": 0,
+      "side": "B",
+      "note": "mechanically coordinated; 13mm connector axis follows rear normal",
+      "code": "C49261571",
+      "mpn": "HX-TYPE-C 16P 180 LT H13.0",
+      "body_bbox_uv_mm": [
+        9.0,
+        12.5,
+        20.9999,
+        17.5
+      ],
+      "pad_bbox_uv_mm": [
+        10.0755,
+        12.8399,
+        19.9245,
+        17.1599
+      ],
+      "th_copper_bbox_uv_mm": [
+        10.0755,
+        13.1701,
+        19.9245,
+        16.8299
+      ],
+      "body_center_uv_mm": [
+        15.0,
+        15.0
+      ],
+      "body_and_pad_aabb_uv_mm": [
+        9.0,
+        12.5,
+        20.9999,
+        17.5
+      ]
+    },
+    {
+      "ref": "U1",
+      "native_origin_uv_mm": [
+        32.5,
+        38.605
+      ],
+      "rotation_deg": 0,
+      "side": "A",
+      "note": "antenna toward +v; body centre is offset from native origin",
+      "code": "C2913202",
+      "mpn": "ESP32-S3-WROOM-1-N16R8",
+      "body_bbox_uv_mm": [
+        23.5,
+        29.5,
+        41.5,
+        54.9999
+      ],
+      "pad_bbox_uv_mm": [
+        23.0,
+        28.96,
+        42.0,
+        47.95
+      ],
+      "th_copper_bbox_uv_mm": null,
+      "body_center_uv_mm": [
+        32.5,
+        42.2499
+      ],
+      "body_and_pad_aabb_uv_mm": [
+        23.0,
+        28.96,
+        42.0,
+        54.9999
+      ]
+    },
+    {
+      "ref": "J2",
+      "native_origin_uv_mm": [
+        39,
+        25
+      ],
+      "rotation_deg": 0,
+      "side": "A",
+      "note": "keyed mating cable exits -v then turns toward right-side corridor below v34",
+      "code": "C9144",
+      "mpn": "2.54-2*10P弯简牛",
+      "body_bbox_uv_mm": [
+        22.49,
+        12.677,
+        55.51,
+        21.477
+      ],
+      "pad_bbox_uv_mm": [
+        26.67,
+        22.83,
+        51.33,
+        27.17
+      ],
+      "th_copper_bbox_uv_mm": [
+        26.67,
+        22.83,
+        51.33,
+        27.17
+      ],
+      "body_center_uv_mm": [
+        39.0,
+        17.077
+      ],
+      "body_and_pad_aabb_uv_mm": [
+        22.49,
+        12.677,
+        55.51,
+        27.17
+      ]
+    },
+    {
+      "ref": "SW4",
+      "native_origin_uv_mm": [
+        58,
+        29
+      ],
+      "rotation_deg": 0,
+      "side": "B",
+      "note": "direct access after rear cover removal; external opening not assumed",
+      "code": "C2939725",
+      "mpn": "SS-12D07VG3",
+      "body_bbox_uv_mm": [
+        53.65,
+        26.8,
+        62.35,
+        31.2
+      ],
+      "pad_bbox_uv_mm": [
+        52.85,
+        27.5,
+        63.15,
+        30.5
+      ],
+      "th_copper_bbox_uv_mm": [
+        52.85,
+        27.5,
+        63.15,
+        30.5
+      ],
+      "body_center_uv_mm": [
+        58.0,
+        29.0
+      ],
+      "body_and_pad_aabb_uv_mm": [
+        52.85,
+        26.8,
+        63.15,
+        31.2
+      ]
+    },
+    {
+      "ref": "U2",
+      "native_origin_uv_mm": [
+        11,
+        27
+      ],
+      "rotation_deg": 0,
+      "side": "A",
+      "note": "buck core; adjust locally for minimum input loop",
+      "code": "C141836",
+      "mpn": "TLV62569DBVR",
+      "body_bbox_uv_mm": [
+        10.2001,
+        25.5499,
+        11.8001,
+        28.4499
+      ],
+      "pad_bbox_uv_mm": [
+        9.1499,
+        25.75,
+        12.8501,
+        28.25
+      ],
+      "th_copper_bbox_uv_mm": null,
+      "body_center_uv_mm": [
+        11.0001,
+        26.9999
+      ],
+      "body_and_pad_aabb_uv_mm": [
+        9.1499,
+        25.5499,
+        12.8501,
+        28.4499
+      ]
+    },
+    {
+      "ref": "L1",
+      "native_origin_uv_mm": [
+        16.6,
+        27.95
+      ],
+      "rotation_deg": 0,
+      "side": "A",
+      "note": "L1 pin1 BUCK_SW faces U2 pin3; no sensitive signal under switching path",
+      "code": "C3039735",
+      "mpn": "XAL4020-222ME",
+      "body_bbox_uv_mm": [
+        14.6,
+        25.95,
+        18.6,
+        29.95
+      ],
+      "pad_bbox_uv_mm": [
+        14.3,
+        26.15,
+        18.9,
+        29.75
+      ],
+      "th_copper_bbox_uv_mm": null,
+      "body_center_uv_mm": [
+        16.6,
+        27.95
+      ],
+      "body_and_pad_aabb_uv_mm": [
+        14.3,
+        25.95,
+        18.9,
+        29.95
+      ]
+    },
+    {
+      "ref": "U6",
+      "native_origin_uv_mm": [
+        15,
+        25
+      ],
+      "rotation_deg": 0,
+      "side": "B",
+      "note": "protected power entry; short wide IN/OUT paths",
+      "code": "C3662807",
+      "mpn": "TPS259474ARPWR",
+      "body_bbox_uv_mm": [
+        14.0,
+        24.0,
+        16.0,
+        26.0
+      ],
+      "pad_bbox_uv_mm": [
+        13.795,
+        23.8,
+        16.2053,
+        26.2
+      ],
+      "th_copper_bbox_uv_mm": null,
+      "body_center_uv_mm": [
+        15.0,
+        25.0
+      ],
+      "body_and_pad_aabb_uv_mm": [
+        13.795,
+        23.8,
+        16.2053,
+        26.2
+      ]
+    },
+    {
+      "ref": "U7",
+      "native_origin_uv_mm": [
+        21,
+        23
+      ],
+      "rotation_deg": 0,
+      "side": "B",
+      "note": "AON supply near CC; adjacent decoupling still to place",
+      "code": "C80670",
+      "mpn": "LP5907MFX-3.3/NOPB",
+      "body_bbox_uv_mm": [
+        20.1999,
+        21.5499,
+        21.7999,
+        24.4499
+      ],
+      "pad_bbox_uv_mm": [
+        19.1499,
+        21.75,
+        22.8501,
+        24.25
+      ],
+      "th_copper_bbox_uv_mm": null,
+      "body_center_uv_mm": [
+        20.9999,
+        22.9999
+      ],
+      "body_and_pad_aabb_uv_mm": [
+        19.1499,
+        21.5499,
+        22.8501,
+        24.4499
+      ]
+    },
+    {
+      "ref": "U4",
+      "native_origin_uv_mm": [
+        24,
+        15
+      ],
+      "rotation_deg": 0,
+      "side": "B",
+      "note": "CC controller near J1; preserve connector-ESD-controller order",
+      "code": "C132554",
+      "mpn": "TUSB320LAIRWBR",
+      "body_bbox_uv_mm": [
+        23.2001,
+        14.2,
+        24.8,
+        15.8
+      ],
+      "pad_bbox_uv_mm": [
+        22.9975,
+        13.9975,
+        25.0026,
+        16.0025
+      ],
+      "th_copper_bbox_uv_mm": null,
+      "body_center_uv_mm": [
+        24.0001,
+        15.0
+      ],
+      "body_and_pad_aabb_uv_mm": [
+        22.9975,
+        13.9975,
+        25.0026,
+        16.0025
+      ]
+    },
+    {
+      "ref": "D1",
+      "native_origin_uv_mm": [
+        15,
+        20
+      ],
+      "rotation_deg": 0,
+      "side": "B",
+      "note": "USB ESD before long pair routing toward MCU",
+      "code": "C7519",
+      "mpn": "USBLC6-2SC6",
+      "body_bbox_uv_mm": [
+        13.537,
+        19.187,
+        16.463,
+        20.813
+      ],
+      "pad_bbox_uv_mm": [
+        13.784,
+        18.3149,
+        16.216,
+        21.6851
+      ],
+      "th_copper_bbox_uv_mm": null,
+      "body_center_uv_mm": [
+        15.0,
+        20.0
+      ],
+      "body_and_pad_aabb_uv_mm": [
+        13.537,
+        18.3149,
+        16.463,
+        21.6851
+      ]
+    },
+    {
+      "ref": "D4",
+      "native_origin_uv_mm": [
+        6,
+        15
+      ],
+      "rotation_deg": 90,
+      "side": "B",
+      "note": "raw-VBUS TVS; shortest practical ground return at connector",
+      "code": "C84316",
+      "mpn": "SM6T6V8A",
+      "body_bbox_uv_mm": [
+        4.2,
+        12.7,
+        7.8,
+        17.3
+      ],
+      "pad_bbox_uv_mm": [
+        4.9038,
+        11.6156,
+        7.0962,
+        18.3844
+      ],
+      "th_copper_bbox_uv_mm": null,
+      "body_center_uv_mm": [
+        6.0,
+        15.0
+      ],
+      "body_and_pad_aabb_uv_mm": [
+        4.2,
+        11.6156,
+        7.8,
+        18.3844
+      ]
+    },
+    {
+      "ref": "U5",
+      "native_origin_uv_mm": [
+        12,
+        6.5
+      ],
+      "rotation_deg": 180,
+      "side": "A",
+      "note": "PA input pins face +v; BTL outputs face -v toward J3",
+      "code": "C112137",
+      "mpn": "PAM8302AADCR",
+      "body_bbox_uv_mm": [
+        9.55,
+        4.5499,
+        14.45,
+        8.4499
+      ],
+      "pad_bbox_uv_mm": [
+        9.78,
+        2.885,
+        14.22,
+        10.115
+      ],
+      "th_copper_bbox_uv_mm": null,
+      "body_center_uv_mm": [
+        12.0,
+        6.4999
+      ],
+      "body_and_pad_aabb_uv_mm": [
+        9.55,
+        2.885,
+        14.45,
+        10.115
+      ]
+    },
+    {
+      "ref": "J3",
+      "native_origin_uv_mm": [
+        18,
+        5.5
+      ],
+      "rotation_deg": 0,
+      "side": "A",
+      "note": "short twisted speaker pair toward sealed chamber feedthrough",
+      "code": "C131337",
+      "mpn": "B2B-PH-K-S(LF)(SN)",
+      "body_bbox_uv_mm": [
+        15.05,
+        3.8,
+        20.95,
+        8.3
+      ],
+      "pad_bbox_uv_mm": [
+        16.2,
+        4.7,
+        19.8,
+        6.3
+      ],
+      "th_copper_bbox_uv_mm": [
+        16.2,
+        4.7,
+        19.8,
+        6.3
+      ],
+      "body_center_uv_mm": [
+        18.0,
+        6.05
+      ],
+      "body_and_pad_aabb_uv_mm": [
+        15.05,
+        3.8,
+        20.95,
+        8.3
+      ]
+    },
+    {
+      "ref": "FB1",
+      "native_origin_uv_mm": [
+        45,
+        31
+      ],
+      "rotation_deg": 0,
+      "side": "A",
+      "note": "audio supply filter near J2, away from buck hot loop",
+      "code": "C79382",
+      "mpn": "BLM21PG121SN1D",
+      "body_bbox_uv_mm": [
+        44.0,
+        30.3626,
+        46.0,
+        31.6375
+      ],
+      "pad_bbox_uv_mm": [
+        43.4675,
+        30.3115,
+        46.5325,
+        31.6885
+      ],
+      "th_copper_bbox_uv_mm": null,
+      "body_center_uv_mm": [
+        45.0,
+        31.0001
+      ],
+      "body_and_pad_aabb_uv_mm": [
+        43.4675,
+        30.3115,
+        46.5325,
+        31.6885
+      ]
+    },
+    {
+      "ref": "LED1",
+      "native_origin_uv_mm": [
+        28,
+        15
+      ],
+      "rotation_deg": 0,
+      "side": "B",
+      "note": "insufficient-supply indicator near rear USB; lightpipe/opening pending",
+      "code": "C2296",
+      "mpn": "KT-0805Y",
+      "body_bbox_uv_mm": [
+        27.0,
+        14.375,
+        29.0,
+        15.625
+      ],
+      "pad_bbox_uv_mm": [
+        26.4497,
+        14.3002,
+        29.5503,
+        15.6998
+      ],
+      "th_copper_bbox_uv_mm": null,
+      "body_center_uv_mm": [
+        28.0,
+        15.0
+      ],
+      "body_and_pad_aabb_uv_mm": [
+        26.4497,
+        14.3002,
+        29.5503,
+        15.6998
+      ]
+    },
+    {
+      "ref": "SW1",
+      "native_origin_uv_mm": [
+        47,
+        30.5
+      ],
+      "rotation_deg": 0,
+      "side": "B",
+      "note": "reset service access after rear cover removal",
+      "code": "C318884",
+      "mpn": "TS-1187A-B-A-B",
+      "body_bbox_uv_mm": [
+        44.45,
+        27.95,
+        49.55,
+        33.05
+      ],
+      "pad_bbox_uv_mm": [
+        43.5,
+        28.2751,
+        50.5,
+        32.7249
+      ],
+      "th_copper_bbox_uv_mm": null,
+      "body_center_uv_mm": [
+        47.0,
+        30.5
+      ],
+      "body_and_pad_aabb_uv_mm": [
+        43.5,
+        27.95,
+        50.5,
+        33.05
+      ]
+    },
+    {
+      "ref": "SW2",
+      "native_origin_uv_mm": [
+        47,
+        18.5
+      ],
+      "rotation_deg": 0,
+      "side": "B",
+      "note": "boot service access after rear cover removal",
+      "code": "C318884",
+      "mpn": "TS-1187A-B-A-B",
+      "body_bbox_uv_mm": [
+        44.45,
+        15.95,
+        49.55,
+        21.05
+      ],
+      "pad_bbox_uv_mm": [
+        43.5,
+        16.2751,
+        50.5,
+        20.7249
+      ],
+      "th_copper_bbox_uv_mm": null,
+      "body_center_uv_mm": [
+        47.0,
+        18.5
+      ],
+      "body_and_pad_aabb_uv_mm": [
+        43.5,
+        15.95,
+        50.5,
+        21.05
+      ]
+    },
+    {
+      "ref": "SW3",
+      "native_origin_uv_mm": [
+        58,
+        18.5
+      ],
+      "rotation_deg": 0,
+      "side": "B",
+      "note": "user key; final cap/opening must be designed if externally accessible",
+      "code": "C318884",
+      "mpn": "TS-1187A-B-A-B",
+      "body_bbox_uv_mm": [
+        55.45,
+        15.95,
+        60.55,
+        21.05
+      ],
+      "pad_bbox_uv_mm": [
+        54.5,
+        16.2751,
+        61.5,
+        20.7249
+      ],
+      "th_copper_bbox_uv_mm": null,
+      "body_center_uv_mm": [
+        58.0,
+        18.5
+      ],
+      "body_and_pad_aabb_uv_mm": [
+        54.5,
+        15.95,
+        61.5,
+        21.05
+      ]
+    }
+  ],
+  "height_envelopes": [
+    {
+      "ref": "U1",
+      "w_mm": [
+        0,
+        3.35
+      ],
+      "basis": "3.1 +/-0.15 mm module plus preliminary 0.10 mm assembly allowance; PDF p42"
+    },
+    {
+      "ref": "J1",
+      "w_mm": [
+        -14.9,
+        -1.6
+      ],
+      "basis": "13.0 +/-0.15 mm from B face plus preliminary 0.15 mm allowance; opening axis -w"
+    },
+    {
+      "ref": "J2",
+      "w_mm": [
+        0,
+        10
+      ],
+      "basis": "roughly 9mm housing height plus preliminary allowance; 13.9mm bent-pin projection is not normal height; mate height not frozen"
+    },
+    {
+      "ref": "SW4",
+      "w_mm": [
+        -9.6,
+        -1.6
+      ],
+      "basis": "4.7mm body plus 3mm actuator, 0.3mm preliminary allowance; seated datum still to verify; throw 2 +/-0.2mm"
+    },
+    {
+      "ref": "J3",
+      "w_mm": [
+        0,
+        12
+      ],
+      "basis": "provisional component+mated lead reservation, not asserted connector body height; replace with exact mating drawing"
+    }
+  ],
+  "keepouts": [
+    {
+      "id": "KO-ANT-PCB",
+      "type": "all_layer_copper_trace_via_component_keepout",
+      "bbox_uv_mm": [
+        8.5,
+        49,
+        56.5,
+        55
+      ],
+      "applies": "all PCB layers and both faces except U1 antenna itself",
+      "reason": "antenna-end top6mm; forward off-board reservation extends to v70; baseboard footprint alone is not assumed to implement keepout"
+    },
+    {
+      "id": "KO-ANT-ASSEMBLY",
+      "type": "assembly_clearance_reserve",
+      "bbox_uvw_mm": [
+        8.5,
+        34,
+        -15,
+        56.5,
+        70,
+        15
+      ],
+      "applies": "added metal, speaker magnet, fasteners, cables, other PCBs, conductive paint. U1 itself and necessary baseboard circuitry below its shield are documented exceptions, not an RF test result.",
+      "reason": "conservative box for Espressif >=15mm enclosure clearance recommendation; plastic proximity and final RF performance remain to test"
+    },
+    {
+      "id": "KO-J1-TH",
+      "type": "both_side_mechanical_reserve",
+      "bbox_uv_mm": [
+        8.5,
+        12,
+        21.5,
+        18
+      ],
+      "reason": "B-side shell stakes/locators pass through PCB; do not overlap A-side bodies or unrelated vias/traces"
+    },
+    {
+      "id": "KO-J1-INSERT",
+      "type": "rear_axial_insertion_support",
+      "bbox_uv_mm": [
+        8,
+        11.5,
+        22,
+        18.5
+      ],
+      "w_mm": [
+        -35,
+        -1.6
+      ],
+      "reason": "preliminary cable overmould/strain relief reserve follows -w. Actual cable not selected. This is not the panel cutout. Support connector shell against insertion force."
+    },
+    {
+      "id": "KO-J2-MATE",
+      "type": "front_mating_and_service",
+      "bbox_uvw_mm": [
+        21.99,
+        2.177,
+        0,
+        56.01,
+        12.677,
+        10
+      ],
+      "reason": "assumed 10mm mating depth plus 0.5mm lateral reserve; female IDC not selected. Nominal horizontal gap to lower-right radius3.25 screw envelope0.74mm; cannot release without actual mate/tolerances."
+    },
+    {
+      "id": "KO-J2-TH",
+      "type": "both_side_no_unrelated_components",
+      "bbox_uv_mm": [
+        26.17,
+        22.33,
+        51.83,
+        27.67
+      ],
+      "reason": "through-hole copper plus0.5mm; preserve reverse solder inspection/rework"
+    },
+    {
+      "id": "KO-SW4-SERVICE",
+      "type": "rear_service",
+      "bbox_uvw_mm": [
+        50,
+        24,
+        -20,
+        65,
+        34,
+        -1.6
+      ],
+      "reason": "rear cover removed; lever must not be hidden by cable or fixed structure. Travel +/-1.1mm about middle. Not a verified finger-access opening."
+    },
+    {
+      "id": "KO-BUCK-QUIET",
+      "type": "no_sensitive_trace_zone",
+      "bbox_uv_mm": [
+        5,
+        21,
+        22,
+        33
+      ],
+      "applies": "no analog pair/USB/I2S/I2C through switching-node neighbourhood. Keep continuous GND; this is not split-ground guidance."
+    },
+    {
+      "id": "KO-PA-OUTPUT",
+      "type": "BTL_output_region",
+      "bbox_uv_mm": [
+        8,
+        1.5,
+        22,
+        11.5
+      ],
+      "applies": "short output/power loop; keep low-level input pair outside output loop; neither SPK node is GND"
+    },
+    {
+      "id": "KO-SCREWS",
+      "type": "four_circles",
+      "centres_uv_mm": [
+        [
+          5,
+          5
+        ],
+        [
+          60,
+          5
+        ],
+        [
+          5,
+          50
+        ],
+        [
+          60,
+          50
+        ]
+      ],
+      "radius_mm": 3.5,
+      "applies": "components/copper/vias; nominal head/boss radius3.25, mechanical tolerance still pending"
+    }
+  ],
+  "placement_groups": [
+    {
+      "group": "Buck",
+      "region_uv_mm": [
+        4,
+        20,
+        22.5,
+        33.5
+      ],
+      "side": "A",
+      "refs": [
+        "U2",
+        "L1",
+        "C9",
+        "C10",
+        "C11",
+        "C12",
+        "R16",
+        "R17",
+        "R18",
+        "C13"
+      ],
+      "constraints": [
+        "C9/C10 adjacent VIN4/GND2; minimize high-current input return loop before cosmetic alignment.",
+        "L1 pin1 next to SW3; minimize SW copper and avoid sensitive traces below it.",
+        "C11/C12 after inductor; sense divider from quiet output, not SW node. Local divider ground must avoid input-loop current.",
+        "C13 optional DNP feed-forward, not a jumper. Exact capacitor placement still required."
+      ]
+    },
+    {
+      "group": "Entry_AON_CC",
+      "region_uv_mm": [
+        3,
+        10,
+        30,
+        28
+      ],
+      "side": "B",
+      "constraints": [
+        "D2/D3 between CC contacts and U4; D1 precedes long USB data routes; short TVS ground return.",
+        "U6 divider/ILM/DVDT and U7 decoupling close to respective IC pins.",
+        "Keep all AON pullups and two-NPN 3A-only gating in AON domain; no new connection to MCU.",
+        "Route USB pair away from buck and antenna over continuous ground;90ohm differential requires actual fabrication stackup. Minimize layer changes; paired ground-return vias at transitions."
+      ]
+    },
+    {
+      "group": "MCU",
+      "side": "A plus B beneath shielded portion only",
+      "constraints": [
+        "U1 body centre differs from library origin by +3.645mm native y.",
+        "C17/C18 immediately adjacent pin2; B-side below shielded module with short vias is possible, never below antenna v>=49.",
+        "R26-R31 source-series resistors target <=3mm source-to-resistor route; ADC_SDOUT source resistor remains on audio board.",
+        "EN RC/strap components near pins; do not disturb GPIO0/45/46 defaults.",
+        "EP41 multiple library pads remain GND; verify paste/via detail, do not blindly replace library masks."
+      ]
+    },
+    {
+      "group": "AudioPower_Interface",
+      "region_uv_mm": [
+        42,
+        28,
+        54,
+        33.5
+      ],
+      "side": "A",
+      "refs": [
+        "FB1",
+        "R19",
+        "C14",
+        "C15",
+        "R40",
+        "R41"
+      ],
+      "constraints": [
+        "C14/C15 after bead near J2 power/ground; R19 alternative DNP never co-populate with bead.",
+        "Continuous ground; prevent buck/PA return paths crossing audio interface return.",
+        "DAC_OUTP/N paired and separated from I2S and BTL outputs; logical20pin order unchanged."
+      ]
+    },
+    {
+      "group": "PowerAmplifier",
+      "region_uv_mm": [
+        8,
+        1.5,
+        22,
+        11.5
+      ],
+      "side": "A",
+      "refs": [
+        "U5",
+        "J3",
+        "C21",
+        "C22",
+        "C23",
+        "C24",
+        "R34",
+        "R35",
+        "R36",
+        "R37",
+        "R38",
+        "R39"
+      ],
+      "constraints": [
+        "Input coupling and150k resistors at IN+/IN-; matched geometry, no output-loop crossing.",
+        "C23/C24 at VDD6/GND7. SD pulldown R35 next to pin1 for default mute.",
+        "Ground spreading near SOP8 pin7; this package has no exposed thermal pad.",
+        "BTL outputs short and floating; twisted pair to chamber, never through J2 ribbon."
+      ]
+    },
+    {
+      "group": "RearControls",
+      "side": "B",
+      "constraints": [
+        "Preserve J2 through-hole reverse-side rework area.",
+        "SW4 frame4/5 GND,1k shorting run-feed, and physical mute semantics unchanged.",
+        "RUN/MUTE markings follow verified switch throw, not guessed visual orientation.",
+        "SW3 external cap and LED lightpipe need enclosure design; coordinates do not imply accessibility."
+      ]
+    }
+  ],
+  "stackup_and_heat": {
+    "recommendation": "4 layers: L1 front components/signals, L2 continuous GND, L3 power/limited signals, L4 rear connector/control parts. All layers cleared inside antenna copper keepout; actual JLC stackup/impedance not selected.",
+    "estimates_not_measurements": {
+      "buck_loss_W": 0.41,
+      "PA_loss_W_at_1W_80pct": 0.25,
+      "eFuse_loss_W_at_1p42A_45mOhm": 0.091,
+      "total_3V3_domain_electrical_budget_W": 2.31
+    },
+    "notes": [
+      "2.31W is total3.3V electrical budget, not measured MCU dissipation and must not be double-counted.",
+      "Broad protected5V branches and continuous ground; no PA supply through audio bead.",
+      "Electronics airflow/heat path separate from sealed acoustic chamber; no fan assumed.",
+      "No measured temperature, THD, ringing, RF throughput or concurrent Wi-Fi noise result."
+    ]
+  },
+  "open_items": [
+    {
+      "id": "H1-PL-01",
+      "item": "Exact femaleIDC/cable/strain relief and bend radius;0.74mm nominal screw gap not released."
+    },
+    {
+      "id": "H1-PL-02",
+      "item": "Confirm native EDA rotation/mirroring; never substitute body centre for footprint origin."
+    },
+    {
+      "id": "H1-PL-03",
+      "item": "Place remaining passives by actual pins. Only18major parts have coordinates."
+    },
+    {
+      "id": "H1-PL-04",
+      "item": "Native keepouts, copper/mask/paste, locator/slot CAM and DRC still required."
+    },
+    {
+      "id": "H1-PL-05",
+      "item": "H2A transformed assembly collisions, rear support/port, switch service sweep and RF metal/cable distance."
+    },
+    {
+      "id": "H1-PL-06",
+      "item": "Post-build current transient, RF, noise, THD and temperature validation remain unmeasured."
+    }
+  ],
+  "coarse_geometry_checks": {
+    "method": "18 selected nominal body+pad AABBs; opposite-side through-hole copper included; holes radius3.5. Not a routing/DRC/3D/tolerance test.",
+    "issues": [],
+    "unplaced_components": 70,
+    "not_checked": [
+      "actual femaleIDC",
+      "all passive parts",
+      "mask/paste/slots",
+      "PCB routing",
+      "full3D enclosure",
+      "RF/thermal/EMC tests"
+    ]
+  },
+  "footprints": {
+    "C80670": {
+      "title": "SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR",
+      "native_body_bbox_mm": [
+        -0.799922,
+        -1.450086,
+        0.800075,
+        1.449934
+      ],
+      "native_pad_bbox_mm": [
+        -1.850098,
+        -1.249959,
+        1.850098,
+        1.249959
+      ],
+      "native_th_copper_bbox_mm": null,
+      "native_source": "C:\\Users\\27726\\Documents\\LCEDA-Pro\\projects\\Jingjing-Speaker-H1\\sch\\Schematic1\\MainPower_AlwaysOn_01.esch2",
+      "native_document_sha256_at_read": "186e36a9888f61e6c6d1fa1a17734cb56ec53339b9ad269001d7b381ab0eccaf",
+      "embedded_footprint_sha256": "2a546908789c54a656772b33e1a01b724a155976bd6c500c8ac821ea466f5db3",
+      "basis": "Layer48 nominal component shape plus oriented pad AABBs. Not certified courtyard/3D solid; manufacturing tolerances excluded."
+    },
+    "C9144": {
+      "title": "IDC-TH_20P-L33.0-W13.8-H-M-R2-C10-P2.54-S2.54-TR",
+      "native_body_bbox_mm": [
+        -16.509975,
+        -12.323013,
+        16.509975,
+        -3.523031
+      ],
+      "native_pad_bbox_mm": [
+        -12.329998,
+        -2.169998,
+        12.329998,
+        2.169998
+      ],
+      "native_th_copper_bbox_mm": [
+        -12.329998,
+        -2.169998,
+        12.329998,
+        2.169998
+      ],
+      "native_source": "C:\\Users\\27726\\Documents\\LCEDA-Pro\\projects\\Jingjing-Speaker-H1\\sch\\Schematic1\\MainPower_AudioInterface_01.esch2",
+      "native_document_sha256_at_read": "a3a9139befad60ba6eec7f134640c3e598e42663fde5ffcf34c62f14c4b38cab",
+      "embedded_footprint_sha256": "74347fe930c47f161b6987b4cb3ac66248e4df30bce9f41edc22075ba3068774",
+      "basis": "Layer48 nominal component shape plus oriented pad AABBs. Not certified courtyard/3D solid; manufacturing tolerances excluded."
+    },
+    "C79382": {
+      "title": "L0805",
+      "native_body_bbox_mm": [
+        -0.999998,
+        -0.637438,
+        0.999998,
+        0.637515
+      ],
+      "native_pad_bbox_mm": [
+        -1.532484,
+        -0.688505,
+        1.532484,
+        0.688505
+      ],
+      "native_th_copper_bbox_mm": null,
+      "native_source": "C:\\Users\\27726\\Documents\\LCEDA-Pro\\projects\\Jingjing-Speaker-H1\\sch\\Schematic1\\MainPower_AudioPower_01.esch2",
+      "native_document_sha256_at_read": "b1a916a1788f22b6e14272a863e31bb18562a0c93ec4fe4dcda0cdcad842d306",
+      "embedded_footprint_sha256": "003ddb2f6c641893ba73955f5b1dce88fb4689dc8d4709ee6470ac056a76cee5",
+      "basis": "Layer48 nominal component shape plus oriented pad AABBs. Not certified courtyard/3D solid; manufacturing tolerances excluded."
+    },
+    "C141836": {
+      "title": "SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR",
+      "native_body_bbox_mm": [
+        -0.799922,
+        -1.450086,
+        0.800075,
+        1.449934
+      ],
+      "native_pad_bbox_mm": [
+        -1.850098,
+        -1.249959,
+        1.850098,
+        1.249959
+      ],
+      "native_th_copper_bbox_mm": null,
+      "native_source": "C:\\Users\\27726\\Documents\\LCEDA-Pro\\projects\\Jingjing-Speaker-H1\\sch\\Schematic1\\MainPower_Buck_01.esch2",
+      "native_document_sha256_at_read": "a64e5fd65923f82707d4d6ef2f900fa8f4e9fe8a2813c7a4f325bb8209b71051",
+      "embedded_footprint_sha256": "2d6fa6ed8f9f1972a10d8c80456328c0afb316bba7934a0d101de487506012a8",
+      "basis": "Layer48 nominal component shape plus oriented pad AABBs. Not certified courtyard/3D solid; manufacturing tolerances excluded."
+    },
+    "C3039735": {
+      "title": "IND-SMD_L4.0-W4.0_B",
+      "native_body_bbox_mm": [
+        -1.999996,
+        -1.999996,
+        1.999996,
+        1.999996
+      ],
+      "native_pad_bbox_mm": [
+        -2.300021,
+        -1.799996,
+        2.300021,
+        1.799996
+      ],
+      "native_th_copper_bbox_mm": null,
+      "native_source": "C:\\Users\\27726\\Documents\\LCEDA-Pro\\projects\\Jingjing-Speaker-H1\\sch\\Schematic1\\MainPower_Buck_01.esch2",
+      "native_document_sha256_at_read": "a64e5fd65923f82707d4d6ef2f900fa8f4e9fe8a2813c7a4f325bb8209b71051",
+      "embedded_footprint_sha256": "18385eb14c5663d1c29578f882db2085675a9a9c05aac3692ae3cc3c97b21f04",
+      "basis": "Layer48 nominal component shape plus oriented pad AABBs. Not certified courtyard/3D solid; manufacturing tolerances excluded."
+    },
+    "C84316": {
+      "title": "SMB_L4.6-W3.6-LS5.3-RD",
+      "native_body_bbox_mm": [
+        -2.299995,
+        -1.799996,
+        2.299995,
+        1.799996
+      ],
+      "native_pad_bbox_mm": [
+        -3.384423,
+        -1.0962,
+        3.384423,
+        1.0962
+      ],
+      "native_th_copper_bbox_mm": null,
+      "native_source": "C:\\Users\\27726\\Documents\\LCEDA-Pro\\projects\\Jingjing-Speaker-H1\\sch\\Schematic1\\MainPower_InputProtection_01.esch2",
+      "native_document_sha256_at_read": "4e3008b0cc71c28f2fc90675c1c2d45958ad03a4f4a11376a9714fd0be981810",
+      "embedded_footprint_sha256": "48cc234a5f27175eb3476079e3ea68fced39744ed2d09ab8a81363259f96f083",
+      "basis": "Layer48 nominal component shape plus oriented pad AABBs. Not certified courtyard/3D solid; manufacturing tolerances excluded."
+    },
+    "C3662807": {
+      "title": "VQFN-10_L2.0-W2.0-P0.45-TL",
+      "native_body_bbox_mm": [
+        -0.999998,
+        -0.999998,
+        0.999998,
+        0.999998
+      ],
+      "native_pad_bbox_mm": [
+        -1.205255,
+        -1.199998,
+        1.205001,
+        1.199998
+      ],
+      "native_th_copper_bbox_mm": null,
+      "native_source": "C:\\Users\\27726\\Documents\\LCEDA-Pro\\projects\\Jingjing-Speaker-H1\\sch\\Schematic1\\MainPower_InputProtection_01.esch2",
+      "native_document_sha256_at_read": "4e3008b0cc71c28f2fc90675c1c2d45958ad03a4f4a11376a9714fd0be981810",
+      "embedded_footprint_sha256": "cecca89586d66106188cde7493110c1c3c97a73f17072584597c026ec37af804",
+      "basis": "Layer48 nominal component shape plus oriented pad AABBs. Not certified courtyard/3D solid; manufacturing tolerances excluded."
+    },
+    "C2913202": {
+      "title": "WIRELM-SMD_ESP32-S3-WROOM-1",
+      "native_body_bbox_mm": [
+        -8.999982,
+        -9.105011,
+        8.999982,
+        16.394938
+      ],
+      "native_pad_bbox_mm": [
+        -9.500044,
+        -9.644951,
+        9.500045,
+        9.344952
+      ],
+      "native_th_copper_bbox_mm": null,
+      "native_source": "C:\\Users\\27726\\Documents\\LCEDA-Pro\\projects\\Jingjing-Speaker-H1\\sch\\Schematic1\\MainPower_MCU_01.esch2",
+      "native_document_sha256_at_read": "c32380928ac8450543cf01f3199f76e131aca620a6a2d68e119616eabb23b4cf",
+      "embedded_footprint_sha256": "3b41c0c6fe23c8b8f21866f725cfabb314ae2ac93e1df20b62877c245b12468f",
+      "basis": "Layer48 nominal component shape plus oriented pad AABBs. Not certified courtyard/3D solid; manufacturing tolerances excluded."
+    },
+    "C318884": {
+      "title": "SW-SMD_4P-L5.1-W5.1-P3.70-LS6.5-TL_H1.5",
+      "native_body_bbox_mm": [
+        -2.550008,
+        -2.550033,
+        2.550008,
+        2.549982
+      ],
+      "native_pad_bbox_mm": [
+        -3.499993,
+        -2.224888,
+        3.499993,
+        2.224888
+      ],
+      "native_th_copper_bbox_mm": null,
+      "native_source": "C:\\Users\\27726\\Documents\\LCEDA-Pro\\projects\\Jingjing-Speaker-H1\\sch\\Schematic1\\MainPower_MCU_02.esch2",
+      "native_document_sha256_at_read": "8f0765a13be0787e46067df2046d987c9e092a4bae2eaa7abd25bf1e942b22c6",
+      "embedded_footprint_sha256": "e068545f24eda07221ff327564c3853d37bfb4f57f3dfa2ecd292e01f53bd8c1",
+      "basis": "Layer48 nominal component shape plus oriented pad AABBs. Not certified courtyard/3D solid; manufacturing tolerances excluded."
+    },
+    "C112137": {
+      "title": "SOP-8_L4.9-W3.9-P1.27-LS6.0-BL",
+      "native_body_bbox_mm": [
+        -2.450033,
+        -1.949907,
+        2.449957,
+        1.950085
+      ],
+      "native_pad_bbox_mm": [
+        -2.219998,
+        -3.614991,
+        2.219998,
+        3.614991
+      ],
+      "native_th_copper_bbox_mm": null,
+      "native_source": "C:\\Users\\27726\\Documents\\LCEDA-Pro\\projects\\Jingjing-Speaker-H1\\sch\\Schematic1\\MainPower_PowerAmplifier_01.esch2",
+      "native_document_sha256_at_read": "c78ea70ecfa606ca31bc98fdaa762aa37947cfe28df62cf57bf0c2daf5efaffa",
+      "embedded_footprint_sha256": "f50354ac608bd5c520a78bfd4e73f7697603aebec27e66a80008fa1ece8ea427",
+      "basis": "Layer48 nominal component shape plus oriented pad AABBs. Not certified courtyard/3D solid; manufacturing tolerances excluded."
+    },
+    "C131337": {
+      "title": "CONN-TH_B2B-PH-K-S",
+      "native_body_bbox_mm": [
+        -2.949981,
+        -1.699997,
+        2.950007,
+        2.799994
+      ],
+      "native_pad_bbox_mm": [
+        -1.799996,
+        -0.799998,
+        1.799996,
+        0.799998
+      ],
+      "native_th_copper_bbox_mm": [
+        -1.799996,
+        -0.799998,
+        1.799996,
+        0.799998
+      ],
+      "native_source": "C:\\Users\\27726\\Documents\\LCEDA-Pro\\projects\\Jingjing-Speaker-H1\\sch\\Schematic1\\MainPower_PowerAmplifier_02.esch2",
+      "native_document_sha256_at_read": "961a9a9f5810201ba282ed29e90115f9c7a3757ded1fef8d8d1a223231439036",
+      "embedded_footprint_sha256": "e8329afc14d10abc59965dd1215d604de65c799cb982c153ec3cb4cdd161928e",
+      "basis": "Layer48 nominal component shape plus oriented pad AABBs. Not certified courtyard/3D solid; manufacturing tolerances excluded."
+    },
+    "C2939725": {
+      "title": "SW-TH_SS12D07VG4",
+      "native_body_bbox_mm": [
+        -4.349979,
+        -2.199996,
+        4.350029,
+        2.199996
+      ],
+      "native_pad_bbox_mm": [
+        -5.150002,
+        -1.499997,
+        5.150002,
+        1.499997
+      ],
+      "native_th_copper_bbox_mm": [
+        -5.150002,
+        -1.499997,
+        5.150002,
+        1.499997
+      ],
+      "native_source": "C:\\Users\\27726\\Documents\\LCEDA-Pro\\projects\\Jingjing-Speaker-H1\\sch\\Schematic1\\MainPower_Privacy_01.esch2",
+      "native_document_sha256_at_read": "0fc2e8882d57a9203e8dcde62e6363044b3c10b8cbd3ab13f98484f352707b46",
+      "embedded_footprint_sha256": "2e493811879feb3f752050beb856f641b07ac1d4a934002642fa3dc8613bc019",
+      "basis": "Layer48 nominal component shape plus oriented pad AABBs. Not certified courtyard/3D solid; manufacturing tolerances excluded."
+    },
+    "C132554": {
+      "title": "X2QFN-12_L1.6-W1.6-P0.40-TL",
+      "native_body_bbox_mm": [
+        -0.800049,
+        -0.799973,
+        0.799922,
+        0.800024
+      ],
+      "native_pad_bbox_mm": [
+        -1.002563,
+        -1.002538,
+        1.002538,
+        1.002538
+      ],
+      "native_th_copper_bbox_mm": null,
+      "native_source": "C:\\Users\\27726\\Documents\\LCEDA-Pro\\projects\\Jingjing-Speaker-H1\\sch\\Schematic1\\MainPower_TypeC_01.esch2",
+      "native_document_sha256_at_read": "541a5e913819b1ed22004d41feaa475e75ae883759a0878a81e8e4c95d9e06e6",
+      "embedded_footprint_sha256": "7b1c8377b77fe02b65f55e3a49d11ea1b515b5fbd58c642050fd9922d753a123",
+      "basis": "Layer48 nominal component shape plus oriented pad AABBs. Not certified courtyard/3D solid; manufacturing tolerances excluded."
+    },
+    "C2296": {
+      "title": "LED0805-R-RD",
+      "native_body_bbox_mm": [
+        -0.999998,
+        -0.625018,
+        0.999998,
+        0.624992
+      ],
+      "native_pad_bbox_mm": [
+        -1.550289,
+        -0.69977,
+        1.550289,
+        0.69977
+      ],
+      "native_th_copper_bbox_mm": null,
+      "native_source": "C:\\Users\\27726\\Documents\\LCEDA-Pro\\projects\\Jingjing-Speaker-H1\\sch\\Schematic1\\MainPower_TypeC_02.esch2",
+      "native_document_sha256_at_read": "6f0e65feb5b800fbebacb03af874181b2b1b99f050931fb0c4c926003918b569",
+      "embedded_footprint_sha256": "ee8971362877da6548c6ec0a1c66aed7c7c1b486407247b7a824c7d4e1f7f624",
+      "basis": "Layer48 nominal component shape plus oriented pad AABBs. Not certified courtyard/3D solid; manufacturing tolerances excluded."
+    },
+    "C49261571": {
+      "title": "USB-C-SMD_HX-TYPE-C-16P-180-LT-H13.0",
+      "native_body_bbox_mm": [
+        -5.999937,
+        -2.499995,
+        6.000039,
+        2.499995
+      ],
+      "native_pad_bbox_mm": [
+        -4.924527,
+        -2.160118,
+        4.924527,
+        2.159864
+      ],
+      "native_th_copper_bbox_mm": [
+        -4.924527,
+        -1.82993,
+        4.924527,
+        1.82993
+      ],
+      "native_source": "C:\\Users\\27726\\Documents\\LCEDA-Pro\\projects\\Jingjing-Speaker-H1\\sch\\Schematic1\\MainPower_USB_01.esch2",
+      "native_document_sha256_at_read": "eeae29c763bc5dff372b973fe1edb0d6bcbb39e9337ea6a9ce79b5b09b8a63cb",
+      "embedded_footprint_sha256": "934deb384886eb9500c1b61a8959a80151b7b7ba3421b7bcd2514fc0faf56e16",
+      "basis": "Layer48 nominal component shape plus oriented pad AABBs. Not certified courtyard/3D solid; manufacturing tolerances excluded."
+    },
+    "C7519": {
+      "title": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL",
+      "native_body_bbox_mm": [
+        -1.463015,
+        -0.812978,
+        1.462964,
+        0.813029
+      ],
+      "native_pad_bbox_mm": [
+        -1.215961,
+        -1.685099,
+        1.215961,
+        1.685099
+      ],
+      "native_th_copper_bbox_mm": null,
+      "native_source": "C:\\Users\\27726\\Documents\\LCEDA-Pro\\projects\\Jingjing-Speaker-H1\\sch\\Schematic1\\MainPower_USB_01.esch2",
+      "native_document_sha256_at_read": "eeae29c763bc5dff372b973fe1edb0d6bcbb39e9337ea6a9ce79b5b09b8a63cb",
+      "embedded_footprint_sha256": "762a1dc08e5e831b43a826dace31f318cd028ea64ce5cc3d77caee7e2d206143",
+      "basis": "Layer48 nominal component shape plus oriented pad AABBs. Not certified courtyard/3D solid; manufacturing tolerances excluded."
+    }
+  },
+  "created_utc": "2026-12-05T13:44:13.609975+00:00",
+  "electrical_input": {
+    "path": "hardware\\jingjing-speaker\\requirements\\h1-power-interface.json",
+    "sha256": "da4d55ae804154cf9ae6b81634fbc63f48054d0c239b9de1070821afdeb88373",
+    "native_pin_mapping": "hardware\\jingjing-speaker\\verification\\h1\\native-main-pin-mapping.json"
+  },
+  "sources": [
+    {
+      "path": "hardware\\jingjing-speaker\\sources\\pdf\\esp32-s3-wroom-1-datasheet.pdf",
+      "sha256": "27d71971da07c280c6068d08c74720d1a25b8f20cf8494dc1765bdd28d40d435",
+      "pages": [
+        42,
+        44
+      ]
+    },
+    {
+      "path": "hardware\\jingjing-speaker\\sources\\pdf\\usb-vertical-c49261571.pdf",
+      "sha256": "4ace81780e8dfffaacbb5c9992961c7cdc1f330d50584b7cd7326280ee413498",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "path": "hardware\\jingjing-speaker\\sources\\pdf\\idc-c9144.pdf",
+      "sha256": "5728a7614f65e6ca177a98dd9088790032c19e72b128eb0aea3910ee0f93e7f5",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "path": "hardware\\jingjing-speaker\\sources\\pdf\\ss12d07vg3-c2939725.pdf",
+      "sha256": "2d6b1dcdebf62217b50fb7266d0cb3210cd65637e28ca7b0226caec90962917a",
+      "pages": [
+        1
+      ]
+    },
+    {
+      "url": "https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32s3/pcb-layout-design.html",
+      "retrieved_utc": "2026-12-05T13:44:13.609975+00:00",
+      "sections": [
+        "General Principles of PCB Layout for Modules",
+        "USB"
+      ],
+      "supports": "edge-placement preference;>=15mm enclosure clearance recommendation;final RF testing;USB90ohm+/-10%;live official page read, no local snapshot in this scoped task"
+    }
+  ]
+}

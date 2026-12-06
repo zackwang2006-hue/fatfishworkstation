@@ -1,0 +1,861 @@
+{
+  "sources": [
+    {
+      "path": "mechanical/H6-body/internals-report.json",
+      "sha256": "1a5d7052b24f7896d8d4146896a0d339bcae83fdceaef4a871e753be26e59dc0"
+    },
+    {
+      "path": "mechanical/H6-body/harness-report.json",
+      "sha256": "777b3f86f5809d52eb19afa4cf2ca949d61a50aa13cf7138b9cf0ee9bca41733"
+    },
+    {
+      "path": "mechanical/H6-body/support/cad-report.json",
+      "sha256": "7eb8bb5116e6f0f0e73e17c4761f74efef6d52ac3886bfee198ab112ca481d52"
+    },
+    {
+      "path": "mechanical/H6-body/cover-hardware-report.json",
+      "sha256": "14a0226622cb0edfe10fbf666fda3e45400f0899b5846b23b48e4f947a454b83"
+    },
+    {
+      "path": "mechanical/H6-body/torso-hardware-report.json",
+      "sha256": "ae7bef58ef7f78d454a6eb239aa915c8d82fb25558a6a040c97a72fce3b28a8f"
+    },
+    {
+      "path": "mechanical/H6-body/neck-hardware-report.json",
+      "sha256": "5e577aa834c827883e2d66f07346fdf0a7a583615361777c445e2372a993dedf"
+    }
+  ],
+  "tested_pairs": 138,
+  "collision_threshold_mm3": 0.01,
+  "hits": [],
+  "near": [
+    {
+      "subject": "Left",
+      "obstacle": "H6_01_carrier_with_leg_keys",
+      "bbox_axis_gap_mm": -17.199999809265137,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Left",
+      "obstacle": "H4_02_removable_audio_stand_cradle",
+      "bbox_axis_gap_mm": -2.3248138427734375,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Left",
+      "obstacle": "H4_12_cradle_nut_-1_107",
+      "bbox_axis_gap_mm": -1.3248138427734375,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Left",
+      "obstacle": "H4_13_cradle_M2x10_-1_107",
+      "bbox_axis_gap_mm": -1.2242202758789062,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Left",
+      "obstacle": "H4_15_audio_M2x6_-13_-9",
+      "bbox_axis_gap_mm": 0.9000005722045898,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Left",
+      "obstacle": "H4_15_audio_M2x6_-13_10",
+      "bbox_axis_gap_mm": 0.9000005722045898,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Left",
+      "obstacle": "REF_H4_speaker_max_envelope",
+      "bbox_axis_gap_mm": -4.300000190734863,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Left",
+      "obstacle": "H4_30_driver_front_gasket",
+      "bbox_axis_gap_mm": -3.9999990463256836,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Left",
+      "obstacle": "H4_32_driver_radial_sleeve",
+      "bbox_axis_gap_mm": -4.699999809265137,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Left",
+      "obstacle": "PCB_MicLeft",
+      "bbox_axis_gap_mm": -7.817065238952637,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Left",
+      "obstacle": "ENV_MicLeft_MIC101",
+      "bbox_axis_gap_mm": -5.724761962890625,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Left",
+      "obstacle": "ENV_MicLeft_C111",
+      "bbox_axis_gap_mm": -5.515254020690918,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Left",
+      "obstacle": "H5_MicLeft_MIC_rear_pressure_plate",
+      "bbox_axis_gap_mm": -6.954604148864746,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Left",
+      "obstacle": "H5_MicLeft_MIC_M2_nut",
+      "bbox_axis_gap_mm": -8.003424644470215,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Left",
+      "obstacle": "H5_MicLeft_MIC_M2x5_rear_screw",
+      "bbox_axis_gap_mm": -7.054816246032715,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Left",
+      "obstacle": "H5_MicLeft_MIC_edge_pad_L",
+      "bbox_axis_gap_mm": -7.037707328796387,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Left",
+      "obstacle": "H5_MicLeft_MIC_edge_pad_R",
+      "bbox_axis_gap_mm": -2.163754463195801,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Left",
+      "obstacle": "H5_MicLeft_CHECK_solder_A_1",
+      "bbox_axis_gap_mm": -8.023362159729004,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Left",
+      "obstacle": "H5_MicLeft_CHECK_solder_B_1",
+      "bbox_axis_gap_mm": -6.582877159118652,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Left",
+      "obstacle": "H5_MicLeft_CHECK_solder_A_2",
+      "bbox_axis_gap_mm": -6.983038902282715,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Left",
+      "obstacle": "H5_MicLeft_CHECK_solder_B_2",
+      "bbox_axis_gap_mm": -5.542553901672363,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Left",
+      "obstacle": "H5_MicLeft_CHECK_solder_A_3",
+      "bbox_axis_gap_mm": -5.942715644836426,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Left",
+      "obstacle": "H5_MicLeft_CHECK_solder_B_3",
+      "bbox_axis_gap_mm": -4.502230644226074,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Left",
+      "obstacle": "H5_MicLeft_CHECK_solder_A_4",
+      "bbox_axis_gap_mm": -4.902392387390137,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Left",
+      "obstacle": "H5_MicLeft_CHECK_solder_B_4",
+      "bbox_axis_gap_mm": -3.461907386779785,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Left",
+      "obstacle": "H5_MicLeft_sealed_port_boot",
+      "bbox_axis_gap_mm": -6.48248291015625,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Left",
+      "obstacle": "H5_MicLeft_solder_tail_1",
+      "bbox_axis_gap_mm": -8.165131568908691,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Left",
+      "obstacle": "H5_MicLeft_solder_tail_2",
+      "bbox_axis_gap_mm": -7.721905708312988,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Left",
+      "obstacle": "H5_MicLeft_solder_tail_3",
+      "bbox_axis_gap_mm": -4.2500505447387695,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Left",
+      "obstacle": "H5_MicLeft_solder_tail_4",
+      "bbox_axis_gap_mm": -3.6374292373657227,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Left",
+      "obstacle": "H5_MicLeft_bonded_wire_relief_1",
+      "bbox_axis_gap_mm": -7.7795515060424805,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Left",
+      "obstacle": "H5_MicLeft_bonded_wire_relief_2",
+      "bbox_axis_gap_mm": -3.898322105407715,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Left",
+      "obstacle": "H5_MicLeft_SH_wire_fan",
+      "bbox_axis_gap_mm": -0.9748153686523438,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Left",
+      "obstacle": "H5_MicLeft_four_wire_bundle",
+      "bbox_axis_gap_mm": -9.149989128112793,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Left",
+      "obstacle": "MATED_AudioFrontEnd_J102",
+      "bbox_axis_gap_mm": -0.8200006484985352,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Left",
+      "obstacle": "S4_05_hidden_upper_fork",
+      "bbox_axis_gap_mm": -2.3248138427734375,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Left",
+      "obstacle": "S4_20_upper_spacer_3",
+      "bbox_axis_gap_mm": 0.67578125,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Left",
+      "obstacle": "S4_21_upper_M3_nut_3",
+      "bbox_axis_gap_mm": 0.9251861572265625,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Left",
+      "obstacle": "S4_22_M3x12_upper_screw_3",
+      "bbox_axis_gap_mm": 0.6751861572265625,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Right",
+      "obstacle": "H6_01_carrier_with_leg_keys",
+      "bbox_axis_gap_mm": -17.199999809265137,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Right",
+      "obstacle": "H4_02_removable_audio_stand_cradle",
+      "bbox_axis_gap_mm": -1.4358978271484375,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Right",
+      "obstacle": "H4_12_cradle_nut_1_107",
+      "bbox_axis_gap_mm": -0.4358978271484375,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Right",
+      "obstacle": "H4_13_cradle_M2x10_1_107",
+      "bbox_axis_gap_mm": -0.33530426025390625,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Right",
+      "obstacle": "H4_15_audio_M2x6_13_-9",
+      "bbox_axis_gap_mm": 0.9000005722045898,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Right",
+      "obstacle": "H4_15_audio_M2x6_13_10",
+      "bbox_axis_gap_mm": 0.9000005722045898,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Right",
+      "obstacle": "REF_H4_speaker_max_envelope",
+      "bbox_axis_gap_mm": -4.300000190734863,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Right",
+      "obstacle": "H4_30_driver_front_gasket",
+      "bbox_axis_gap_mm": -3.9999990463256836,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Right",
+      "obstacle": "H4_32_driver_radial_sleeve",
+      "bbox_axis_gap_mm": -4.699999809265137,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Right",
+      "obstacle": "H5_31_speaker_two_wire_gland",
+      "bbox_axis_gap_mm": -6.59999942779541,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Right",
+      "obstacle": "PCB_MicRight",
+      "bbox_axis_gap_mm": -7.817065238952637,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Right",
+      "obstacle": "ENV_MicRight_MIC102",
+      "bbox_axis_gap_mm": -6.208765983581543,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Right",
+      "obstacle": "ENV_MicRight_C114",
+      "bbox_axis_gap_mm": -5.515254020690918,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Right",
+      "obstacle": "H5_MicRight_MIC_rear_pressure_plate",
+      "bbox_axis_gap_mm": -6.954604148864746,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Right",
+      "obstacle": "H5_MicRight_MIC_M2_nut",
+      "bbox_axis_gap_mm": -8.003424644470215,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Right",
+      "obstacle": "H5_MicRight_MIC_M2x5_rear_screw",
+      "bbox_axis_gap_mm": -7.054816246032715,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Right",
+      "obstacle": "H5_MicRight_MIC_edge_pad_L",
+      "bbox_axis_gap_mm": -2.163754463195801,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Right",
+      "obstacle": "H5_MicRight_MIC_edge_pad_R",
+      "bbox_axis_gap_mm": -7.037707328796387,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Right",
+      "obstacle": "H5_MicRight_CHECK_solder_A_1",
+      "bbox_axis_gap_mm": -4.902392387390137,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Right",
+      "obstacle": "H5_MicRight_CHECK_solder_B_1",
+      "bbox_axis_gap_mm": -3.461907386779785,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Right",
+      "obstacle": "H5_MicRight_CHECK_solder_A_2",
+      "bbox_axis_gap_mm": -5.942715644836426,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Right",
+      "obstacle": "H5_MicRight_CHECK_solder_B_2",
+      "bbox_axis_gap_mm": -4.502230644226074,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Right",
+      "obstacle": "H5_MicRight_CHECK_solder_A_3",
+      "bbox_axis_gap_mm": -6.983038902282715,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Right",
+      "obstacle": "H5_MicRight_CHECK_solder_B_3",
+      "bbox_axis_gap_mm": -5.542553901672363,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Right",
+      "obstacle": "H5_MicRight_CHECK_solder_A_4",
+      "bbox_axis_gap_mm": -8.023362159729004,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Right",
+      "obstacle": "H5_MicRight_CHECK_solder_B_4",
+      "bbox_axis_gap_mm": -6.582877159118652,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Right",
+      "obstacle": "H5_MicRight_sealed_port_boot",
+      "bbox_axis_gap_mm": -7.4817047119140625,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Right",
+      "obstacle": "H5_MicRight_solder_tail_1",
+      "bbox_axis_gap_mm": -4.080655097961426,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Right",
+      "obstacle": "H5_MicRight_solder_tail_2",
+      "bbox_axis_gap_mm": -3.8068246841430664,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Right",
+      "obstacle": "H5_MicRight_solder_tail_3",
+      "bbox_axis_gap_mm": -8.165131568908691,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Right",
+      "obstacle": "H5_MicRight_solder_tail_4",
+      "bbox_axis_gap_mm": -7.721905708312988,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Right",
+      "obstacle": "H5_MicRight_bonded_wire_relief_1",
+      "bbox_axis_gap_mm": -3.4550580978393555,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Right",
+      "obstacle": "H5_MicRight_bonded_wire_relief_2",
+      "bbox_axis_gap_mm": -7.779570579528809,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Right",
+      "obstacle": "H5_MicRight_SH_wire_fan",
+      "bbox_axis_gap_mm": -0.08589935302734375,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Right",
+      "obstacle": "H5_MicRight_four_wire_bundle",
+      "bbox_axis_gap_mm": -9.149989128112793,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Right",
+      "obstacle": "MATED_AudioFrontEnd_J103",
+      "bbox_axis_gap_mm": -0.7858963012695312,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Right",
+      "obstacle": "H5_speaker_BTL_pair_to_gland",
+      "bbox_axis_gap_mm": -11.449814796447754,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Right",
+      "obstacle": "H5_speaker_gland_lead_1",
+      "bbox_axis_gap_mm": -6.699999809265137,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Right",
+      "obstacle": "H5_speaker_gland_lead_2",
+      "bbox_axis_gap_mm": -6.699999809265137,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "Right",
+      "obstacle": "S4_05_hidden_upper_fork",
+      "bbox_axis_gap_mm": -1.4358978271484375,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "new_front",
+      "obstacle": "H6_01_carrier_with_leg_keys",
+      "bbox_axis_gap_mm": -2.0,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "new_front",
+      "obstacle": "H5_16_torso_M2nut_-8",
+      "bbox_axis_gap_mm": 0.1999969482421875,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "new_front",
+      "obstacle": "H5_17_torso_M2x6_-8",
+      "bbox_axis_gap_mm": -6.0,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "new_front",
+      "obstacle": "H5_16_torso_M2nut_8",
+      "bbox_axis_gap_mm": 0.1999969482421875,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "new_front",
+      "obstacle": "H5_17_torso_M2x6_8",
+      "bbox_axis_gap_mm": -6.0,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "new_front",
+      "obstacle": "PCB_MicLeft",
+      "bbox_axis_gap_mm": -11.458944320678711,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "new_front",
+      "obstacle": "ENV_MicLeft_MIC101",
+      "bbox_axis_gap_mm": -9.1236572265625,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "new_front",
+      "obstacle": "ENV_MicLeft_C111",
+      "bbox_axis_gap_mm": -11.292289733886719,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "new_front",
+      "obstacle": "H5_MicLeft_MIC_rear_pressure_plate",
+      "bbox_axis_gap_mm": -13.852968215942383,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "new_front",
+      "obstacle": "H5_MicLeft_MIC_M2_nut",
+      "bbox_axis_gap_mm": -9.285974502563477,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "new_front",
+      "obstacle": "H5_MicLeft_MIC_M2x5_rear_screw",
+      "bbox_axis_gap_mm": -11.856630325317383,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "new_front",
+      "obstacle": "H5_MicLeft_MIC_edge_pad_L",
+      "bbox_axis_gap_mm": -6.924707412719727,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "new_front",
+      "obstacle": "H5_MicLeft_MIC_edge_pad_R",
+      "bbox_axis_gap_mm": -11.798662185668945,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "new_front",
+      "obstacle": "H5_MicLeft_CHECK_solder_A_1",
+      "bbox_axis_gap_mm": -6.342700958251953,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "new_front",
+      "obstacle": "H5_MicLeft_CHECK_solder_B_1",
+      "bbox_axis_gap_mm": -7.783185958862305,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "new_front",
+      "obstacle": "H5_MicLeft_CHECK_solder_A_2",
+      "bbox_axis_gap_mm": -7.383024215698242,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "new_front",
+      "obstacle": "H5_MicLeft_CHECK_solder_B_2",
+      "bbox_axis_gap_mm": -8.823509216308594,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "new_front",
+      "obstacle": "H5_MicLeft_CHECK_solder_A_3",
+      "bbox_axis_gap_mm": -8.423347473144531,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "new_front",
+      "obstacle": "H5_MicLeft_CHECK_solder_B_3",
+      "bbox_axis_gap_mm": -9.863832473754883,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "new_front",
+      "obstacle": "H5_MicLeft_CHECK_solder_A_4",
+      "bbox_axis_gap_mm": -9.46367073059082,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "new_front",
+      "obstacle": "H5_MicLeft_CHECK_solder_B_4",
+      "bbox_axis_gap_mm": -10.904155731201172,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "new_front",
+      "obstacle": "H5_MicLeft_sealed_port_boot",
+      "bbox_axis_gap_mm": -8.82664680480957,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "new_front",
+      "obstacle": "H5_MicLeft_solder_tail_1",
+      "bbox_axis_gap_mm": -8.733453750610352,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "new_front",
+      "obstacle": "H5_MicLeft_solder_tail_2",
+      "bbox_axis_gap_mm": -9.176679611206055,
+      "intersection_mm3": 0.00020704618652816171
+    },
+    {
+      "subject": "new_front",
+      "obstacle": "H5_MicLeft_solder_tail_3",
+      "bbox_axis_gap_mm": -10.426017761230469,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "new_front",
+      "obstacle": "H5_MicLeft_solder_tail_4",
+      "bbox_axis_gap_mm": -10.902246475219727,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "new_front",
+      "obstacle": "H5_MicLeft_bonded_wire_relief_1",
+      "bbox_axis_gap_mm": -7.69599723815918,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "new_front",
+      "obstacle": "H5_MicLeft_bonded_wire_relief_2",
+      "bbox_axis_gap_mm": -11.002439498901367,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "new_front",
+      "obstacle": "H5_MicLeft_four_wire_bundle",
+      "bbox_axis_gap_mm": -19.369441986083984,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "new_front",
+      "obstacle": "PCB_MicRight",
+      "bbox_axis_gap_mm": -12.536346435546875,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "new_front",
+      "obstacle": "ENV_MicRight_MIC102",
+      "bbox_axis_gap_mm": -10.201059341430664,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "new_front",
+      "obstacle": "ENV_MicRight_C114",
+      "bbox_axis_gap_mm": -12.369691848754883,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "new_front",
+      "obstacle": "H5_MicRight_MIC_rear_pressure_plate",
+      "bbox_axis_gap_mm": -14.930370330810547,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "new_front",
+      "obstacle": "H5_MicRight_MIC_M2_nut",
+      "bbox_axis_gap_mm": -10.36337661743164,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "new_front",
+      "obstacle": "H5_MicRight_MIC_M2x5_rear_screw",
+      "bbox_axis_gap_mm": -12.934032440185547,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "new_front",
+      "obstacle": "H5_MicRight_MIC_edge_pad_L",
+      "bbox_axis_gap_mm": -12.87606430053711,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "new_front",
+      "obstacle": "H5_MicRight_MIC_edge_pad_R",
+      "bbox_axis_gap_mm": -8.00210952758789,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "new_front",
+      "obstacle": "H5_MicRight_CHECK_solder_A_1",
+      "bbox_axis_gap_mm": -10.541072845458984,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "new_front",
+      "obstacle": "H5_MicRight_CHECK_solder_B_1",
+      "bbox_axis_gap_mm": -11.981557846069336,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "new_front",
+      "obstacle": "H5_MicRight_CHECK_solder_A_2",
+      "bbox_axis_gap_mm": -9.500749588012695,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "new_front",
+      "obstacle": "H5_MicRight_CHECK_solder_B_2",
+      "bbox_axis_gap_mm": -10.941234588623047,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "new_front",
+      "obstacle": "H5_MicRight_CHECK_solder_A_3",
+      "bbox_axis_gap_mm": -8.460426330566406,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "new_front",
+      "obstacle": "H5_MicRight_CHECK_solder_B_3",
+      "bbox_axis_gap_mm": -9.900911331176758,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "new_front",
+      "obstacle": "H5_MicRight_CHECK_solder_A_4",
+      "bbox_axis_gap_mm": -7.420103073120117,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "new_front",
+      "obstacle": "H5_MicRight_CHECK_solder_B_4",
+      "bbox_axis_gap_mm": -8.860588073730469,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "new_front",
+      "obstacle": "H5_MicRight_sealed_port_boot",
+      "bbox_axis_gap_mm": -9.904214859008789,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "new_front",
+      "obstacle": "H5_MicRight_solder_tail_1",
+      "bbox_axis_gap_mm": -11.536422729492188,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "new_front",
+      "obstacle": "H5_MicRight_solder_tail_2",
+      "bbox_axis_gap_mm": -11.946645736694336,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "new_front",
+      "obstacle": "H5_MicRight_solder_tail_3",
+      "bbox_axis_gap_mm": -9.810855865478516,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "new_front",
+      "obstacle": "H5_MicRight_solder_tail_4",
+      "bbox_axis_gap_mm": -10.254081726074219,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "new_front",
+      "obstacle": "H5_MicRight_bonded_wire_relief_1",
+      "bbox_axis_gap_mm": -12.046735763549805,
+      "intersection_mm3": 3.823661174004841e-12
+    },
+    {
+      "subject": "new_front",
+      "obstacle": "H5_MicRight_bonded_wire_relief_2",
+      "bbox_axis_gap_mm": -8.33021354675293,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "new_front",
+      "obstacle": "H5_MicRight_four_wire_bundle",
+      "bbox_axis_gap_mm": -20.44684410095215,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "new_front",
+      "obstacle": "H5_torso_rear_M2x8_1",
+      "bbox_axis_gap_mm": -17.899627685546875,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "new_front",
+      "obstacle": "H5_torso_rear_M2nut_1",
+      "bbox_axis_gap_mm": -18.0,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "new_front",
+      "obstacle": "H5_torso_rear_M2x20_2",
+      "bbox_axis_gap_mm": -18.699630737304688,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "new_front",
+      "obstacle": "H5_torso_rear_M2nut_2",
+      "bbox_axis_gap_mm": -18.62604522705078,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "new_front",
+      "obstacle": "H6_neck_M2_captive_nut",
+      "bbox_axis_gap_mm": -5.8000030517578125,
+      "intersection_mm3": 0.0
+    },
+    {
+      "subject": "new_front",
+      "obstacle": "H6_neck_M2x12_socket_screw",
+      "bbox_axis_gap_mm": -5.6996307373046875,
+      "intersection_mm3": 0.0
+    }
+  ]
+}

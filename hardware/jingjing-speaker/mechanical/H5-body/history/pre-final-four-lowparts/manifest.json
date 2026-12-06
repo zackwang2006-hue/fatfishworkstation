@@ -1,0 +1,2510 @@
+{
+  "status": "PRESERVED_BEFORE_FINAL_FOUR_LOW_PART_NATIVE_MOVES",
+  "files": [
+    {
+      "path": "combined-assembly-report.json",
+      "bytes": 1571,
+      "sha256": "01f13fcfdc65892e4f7d1dab2717448f7ab01a49346ea30f3c6b81adf0690312"
+    },
+    {
+      "path": "H5_engineering_assembly.step",
+      "bytes": 10722848,
+      "sha256": "432403f803212291f65e972e07aba9d9e52a5d397c2acfe599e6c9e09640848f"
+    },
+    {
+      "path": "harness-report.json",
+      "bytes": 100692,
+      "sha256": "716e1f2d509c3dba9a6481dd44ce9260855d6498d1905fce2fd5b04d153ca315"
+    },
+    {
+      "path": "internals-report.json",
+      "bytes": 150199,
+      "sha256": "b774161c939d4aea4a794095844e53af71112d1c8b7ba3edd89f85046ab88348"
+    },
+    {
+      "path": "harness/ENV_MicLeft_C111.step",
+      "bytes": 17287,
+      "sha256": "b2d2d306ce124b531abcb29411010767a5b1fe78759ce976d368460c891f9d61"
+    },
+    {
+      "path": "harness/ENV_MicLeft_C111.stl",
+      "bytes": 684,
+      "sha256": "1f45f41917b22b2179cbecc652446928ba1e1b9bb21123d6e09c2c339d266277"
+    },
+    {
+      "path": "harness/ENV_MicLeft_MIC101.step",
+      "bytes": 17263,
+      "sha256": "9f1ba75ac087a1d3f266c7d036a34fd5df75d3e6e11958d57674bcca4dbb3012"
+    },
+    {
+      "path": "harness/ENV_MicLeft_MIC101.stl",
+      "bytes": 684,
+      "sha256": "ba904abf60b3f1f5144f75c7d3fc743a877d91a1abdf377fa05c925e2426b95e"
+    },
+    {
+      "path": "harness/ENV_MicRight_C114.step",
+      "bytes": 17269,
+      "sha256": "c2b7846bb367f27318d6eb62b14caebb905cc6a4b97b7197a1a0185cb9c5e21a"
+    },
+    {
+      "path": "harness/ENV_MicRight_C114.stl",
+      "bytes": 684,
+      "sha256": "3ed8e0f945f81fa7e2c95c181ec40473bc52169dd308435f5917df9723e89f98"
+    },
+    {
+      "path": "harness/ENV_MicRight_MIC102.step",
+      "bytes": 17273,
+      "sha256": "f8714c920fd9edc3f608c75f38c199cfef862819519251577f69393e4c23a8fd"
+    },
+    {
+      "path": "harness/ENV_MicRight_MIC102.stl",
+      "bytes": 684,
+      "sha256": "ed1613016d9678725f8eeb42fd743ac2ec3ece427126615a5ef8b447c24c234e"
+    },
+    {
+      "path": "harness/H5_FFC_20way_fold_envelope.step",
+      "bytes": 784317,
+      "sha256": "50a7ba67ecfe395788f7a3dca5414e7a92e2d4f0a91a732c90d7f255fd7d4e3a"
+    },
+    {
+      "path": "harness/H5_FFC_20way_fold_envelope.stl",
+      "bytes": 39884,
+      "sha256": "1ca7a2279d5c68acbf23e723e6b7091b29b41d56e4e24ba56d1cf04eba53161c"
+    },
+    {
+      "path": "harness/H5_MicLeft_bonded_wire_relief_1.step",
+      "bytes": 80724,
+      "sha256": "a0ecd3e179c26ea46c58b05715536587dab7049e2506b01adc51aa72e6379c13"
+    },
+    {
+      "path": "harness/H5_MicLeft_bonded_wire_relief_1.stl",
+      "bytes": 1100684,
+      "sha256": "ea487fcadd7795ec15f0b8c40b06d87f91d581a4d6f79ffedd3fe9cb3bdbfef2"
+    },
+    {
+      "path": "harness/H5_MicLeft_bonded_wire_relief_2.step",
+      "bytes": 112730,
+      "sha256": "af0de19e785ced9464a8f4e6d43fc652097db7d2dcf73edc254b6157532906d7"
+    },
+    {
+      "path": "harness/H5_MicLeft_bonded_wire_relief_2.stl",
+      "bytes": 949084,
+      "sha256": "8d29f7bad550338595f1e3394afae71c6b369d74729fc87ea53d4c3dae9e98fe"
+    },
+    {
+      "path": "harness/H5_MicLeft_CHECK_solder_A_1.step",
+      "bytes": 6346,
+      "sha256": "a71553ca9335184cdf27574c113ff944d883aae8d04e72f7c5d68c384a38ab16"
+    },
+    {
+      "path": "harness/H5_MicLeft_CHECK_solder_A_1.stl",
+      "bytes": 31484,
+      "sha256": "a3fe3483458a33a59bdba6d19a4d41f22f798665a8e4dcf868d04a0decd08fcb"
+    },
+    {
+      "path": "harness/H5_MicLeft_CHECK_solder_A_2.step",
+      "bytes": 6341,
+      "sha256": "e4fb7dee0726275419763d2674bf5f40e46d568b54a773fde06f4e15194c2834"
+    },
+    {
+      "path": "harness/H5_MicLeft_CHECK_solder_A_2.stl",
+      "bytes": 31484,
+      "sha256": "7b1c773d010ac908a045031ab6bc63cddd052a348f27ff5539066f0410e39b46"
+    },
+    {
+      "path": "harness/H5_MicLeft_CHECK_solder_A_3.step",
+      "bytes": 6349,
+      "sha256": "02b4f66d3bd362805bba70bd857c749dd4acfa03d069b0ea15fa21354abd639e"
+    },
+    {
+      "path": "harness/H5_MicLeft_CHECK_solder_A_3.stl",
+      "bytes": 31484,
+      "sha256": "c95839c906273ea63726d9bc01f876c2872e7778e28ba55052da0894d0dfbff1"
+    },
+    {
+      "path": "harness/H5_MicLeft_CHECK_solder_A_4.step",
+      "bytes": 6343,
+      "sha256": "14cccd5914b425d85b2605e4ae843d967ee5e04c1140d349016af37439f246f8"
+    },
+    {
+      "path": "harness/H5_MicLeft_CHECK_solder_A_4.stl",
+      "bytes": 31484,
+      "sha256": "f7f20b68aa86c76428bce752c529776a549bc1ae42219e3afe56ba12866a2341"
+    },
+    {
+      "path": "harness/H5_MicLeft_CHECK_solder_B_1.step",
+      "bytes": 6343,
+      "sha256": "c0c4f2f53116c45428f8651c9fd8b2c190faa27081ba477ba03f7e3d90c58e74"
+    },
+    {
+      "path": "harness/H5_MicLeft_CHECK_solder_B_1.stl",
+      "bytes": 31484,
+      "sha256": "725749911fff297a4b4a30db74b7754069d7ed3884811f32779ece5ba54f5877"
+    },
+    {
+      "path": "harness/H5_MicLeft_CHECK_solder_B_2.step",
+      "bytes": 6340,
+      "sha256": "6baf2fee5b6983525df364ef6b801354899f02ab7cc361ed6c7e266c81602010"
+    },
+    {
+      "path": "harness/H5_MicLeft_CHECK_solder_B_2.stl",
+      "bytes": 31484,
+      "sha256": "c66c2602ec493b37578dabf6d2a44598e563c04af808c0278e450cf9bbbfb54f"
+    },
+    {
+      "path": "harness/H5_MicLeft_CHECK_solder_B_3.step",
+      "bytes": 6343,
+      "sha256": "57fb64d48353a6efb5434d67c0f04da2f872e92fc3b5a6dbfe1379e01cd6f378"
+    },
+    {
+      "path": "harness/H5_MicLeft_CHECK_solder_B_3.stl",
+      "bytes": 31484,
+      "sha256": "b7a4b0d16485c4f399cc9cee3e1b313ace40a1509b79c8cad2f368354d531535"
+    },
+    {
+      "path": "harness/H5_MicLeft_CHECK_solder_B_4.step",
+      "bytes": 6346,
+      "sha256": "dbcfc8668b1f62d8afcb1d433285a7344f11cca7fdc33c7e8337a63d2ab57663"
+    },
+    {
+      "path": "harness/H5_MicLeft_CHECK_solder_B_4.stl",
+      "bytes": 31484,
+      "sha256": "4ff5fc73d4ef26e5c13d277aa51b3ba9935a47635903b145af3d2ccab3d36479"
+    },
+    {
+      "path": "harness/H5_MicLeft_four_wire_bundle.step",
+      "bytes": 52647,
+      "sha256": "c89b34d4842ae85bb8cd29662642ffe2adaaf58e5c4eee6fec6cdbc495faf582"
+    },
+    {
+      "path": "harness/H5_MicLeft_four_wire_bundle.stl",
+      "bytes": 2085484,
+      "sha256": "04a7385690a55c1c69c309e360c84cfe8c7329c2a3a8ea42ef87caa316fafd2b"
+    },
+    {
+      "path": "harness/H5_MicLeft_MIC_edge_pad_L.step",
+      "bytes": 17283,
+      "sha256": "1b7892fb0aaccfbc9cd17e2dcdcfc35d07c7c087496ec2e581ee5a2f1d7f8081"
+    },
+    {
+      "path": "harness/H5_MicLeft_MIC_edge_pad_L.stl",
+      "bytes": 684,
+      "sha256": "da9d976186c1dec24b5415bee6b95afd110a0c0b527df40e998d0a169c49a69c"
+    },
+    {
+      "path": "harness/H5_MicLeft_MIC_edge_pad_R.step",
+      "bytes": 17285,
+      "sha256": "f9252098e3027606fcd10d8076d864b2e29a1659f87a89dff23dac3c620d5ca0"
+    },
+    {
+      "path": "harness/H5_MicLeft_MIC_edge_pad_R.stl",
+      "bytes": 684,
+      "sha256": "f2c9b39c3803d0cebe4451d5411dedf341a0eca3521d1cc3c30ae008e2170d56"
+    },
+    {
+      "path": "harness/H5_MicLeft_MIC_front_cradle.step",
+      "bytes": 344854,
+      "sha256": "4c0007c2289ecca4c815fae0aa5a77acb9db6b121d7e9e84272adb3b200e50a7"
+    },
+    {
+      "path": "harness/H5_MicLeft_MIC_front_cradle.stl",
+      "bytes": 1111284,
+      "sha256": "7f154fcbc00c50aebff432dda29fe6de7f3a80efcad4a06cdd3a20ef05df44cc"
+    },
+    {
+      "path": "harness/H5_MicLeft_MIC_M2x5_rear_screw.step",
+      "bytes": 34315,
+      "sha256": "c4b592c7fe4853aa379f9dc8cd96ebe466eee5d50f1daa6b078d412318d16936"
+    },
+    {
+      "path": "harness/H5_MicLeft_MIC_M2x5_rear_screw.stl",
+      "bytes": 64284,
+      "sha256": "7efb299454032c71d95945b2319e0d74031e365fcca0210196a72e60c536acdf"
+    },
+    {
+      "path": "harness/H5_MicLeft_MIC_M2_nut.step",
+      "bytes": 30557,
+      "sha256": "6fbda152e38534869892bc75d5a03d41584390093f17540f38b219ff6b9a9f18"
+    },
+    {
+      "path": "harness/H5_MicLeft_MIC_M2_nut.stl",
+      "bytes": 32884,
+      "sha256": "755e1a5978825c547104327a23d2c432d7b0a2888099f2b93b10fca348ba8a79"
+    },
+    {
+      "path": "harness/H5_MicLeft_MIC_rear_pressure_plate.step",
+      "bytes": 61926,
+      "sha256": "2515fce40524893b629505486051a794daf8589beeafa3f38acc6018f74c1858"
+    },
+    {
+      "path": "harness/H5_MicLeft_MIC_rear_pressure_plate.stl",
+      "bytes": 53884,
+      "sha256": "19dbd6bd2171cae6f628005b7bf283c4443039ae00d33f676ba8685848415db9"
+    },
+    {
+      "path": "harness/H5_MicLeft_sealed_port_boot.step",
+      "bytes": 40193,
+      "sha256": "6ed6a4f64fa15c014d6d19f23e01053fb1ee1a1c3fcaceba7d506c29b023ba77"
+    },
+    {
+      "path": "harness/H5_MicLeft_sealed_port_boot.stl",
+      "bytes": 95984,
+      "sha256": "fbb4429001f759e43fa66c5c0b01101cf1013107907ad61eb95af880a8aa9a45"
+    },
+    {
+      "path": "harness/H5_MicLeft_SH_wire_fan.step",
+      "bytes": 25292,
+      "sha256": "3161f9fb1bb97a85da9677caac2b3a772fa3ecb3668b8e1c0ed66a9b26e74775"
+    },
+    {
+      "path": "harness/H5_MicLeft_SH_wire_fan.stl",
+      "bytes": 235084,
+      "sha256": "2c95dea0da97fe029e63839a5162800e362d5dcb5c41377cd5888325dce1425b"
+    },
+    {
+      "path": "harness/H5_MicLeft_solder_tail_1.step",
+      "bytes": 30507,
+      "sha256": "99437e60599325011bbcb578e51955e801f83d42635ba0214f816cc5d8ef2ef6"
+    },
+    {
+      "path": "harness/H5_MicLeft_solder_tail_1.stl",
+      "bytes": 1074284,
+      "sha256": "41e7bfffe51521e2c947708b9ad78362a16793cee228ea06e2e265ddf64b1c93"
+    },
+    {
+      "path": "harness/H5_MicLeft_solder_tail_2.step",
+      "bytes": 30451,
+      "sha256": "27533e78b2a571357dd1d277b28c816f4f9b0d47c2c63145a7ae6f2b9eb4d5ca"
+    },
+    {
+      "path": "harness/H5_MicLeft_solder_tail_2.stl",
+      "bytes": 1358684,
+      "sha256": "d3c84c3ccb1c2a616e57ea7a52b4c8c336dba4bea1a6f7d1e2077da1c9d9d93e"
+    },
+    {
+      "path": "harness/H5_MicLeft_solder_tail_3.step",
+      "bytes": 30512,
+      "sha256": "ced6442b166001c79577d256ebcb857997cc2f6f9c355fdd54023251d64a8cec"
+    },
+    {
+      "path": "harness/H5_MicLeft_solder_tail_3.stl",
+      "bytes": 916284,
+      "sha256": "aa033917633914075fd953270ab3f41a6961233cf9ae59e0b280ccdbdeff904d"
+    },
+    {
+      "path": "harness/H5_MicLeft_solder_tail_4.step",
+      "bytes": 30500,
+      "sha256": "1318556261737447ae3b6efb4d489b623a53bc189f8a07a6c4c31bee5e818e9d"
+    },
+    {
+      "path": "harness/H5_MicLeft_solder_tail_4.stl",
+      "bytes": 631884,
+      "sha256": "9389bbf2a71d314b39bb99c3026649aa36218de39d48e80c65e0f98e2a12cdad"
+    },
+    {
+      "path": "harness/H5_MicRight_bonded_wire_relief_1.step",
+      "bytes": 80709,
+      "sha256": "84e4d7e3a0d4c1eea43894873272955bb2e58a1d73ea7ea195a521780e9bc859"
+    },
+    {
+      "path": "harness/H5_MicRight_bonded_wire_relief_1.stl",
+      "bytes": 1100784,
+      "sha256": "01e8c0c4ac4dd4651e3f1f1f870400fad58aefd9e6be17d2db87387cba5684c8"
+    },
+    {
+      "path": "harness/H5_MicRight_bonded_wire_relief_2.step",
+      "bytes": 112755,
+      "sha256": "b94bb26876bbc1a48fee80ada3768c8805da6ece7ff657d5589cf0c1f3f10bac"
+    },
+    {
+      "path": "harness/H5_MicRight_bonded_wire_relief_2.stl",
+      "bytes": 948984,
+      "sha256": "ab4dd914314670af30cc5fe73ca2e05714e2183cd59407f9fd9b221a2d1e6644"
+    },
+    {
+      "path": "harness/H5_MicRight_CHECK_solder_A_1.step",
+      "bytes": 6337,
+      "sha256": "ddb3279c7c7369fc7510368b5da1aece68ddcba135c7291e8979d2c6a10ea3c8"
+    },
+    {
+      "path": "harness/H5_MicRight_CHECK_solder_A_1.stl",
+      "bytes": 31484,
+      "sha256": "f5c2838f77d4a2226c928e336d054ec1ab436393a4568e143fa6cbdd40024f6e"
+    },
+    {
+      "path": "harness/H5_MicRight_CHECK_solder_A_2.step",
+      "bytes": 6334,
+      "sha256": "8eaf9f6809419bb42649c2a14f0fc0969009eadf01515f87df93eadc9075a3c0"
+    },
+    {
+      "path": "harness/H5_MicRight_CHECK_solder_A_2.stl",
+      "bytes": 31484,
+      "sha256": "af2a121065bd976fbfdab31b281a2f7a3a67df9c17caa1c87dbf8870fb350996"
+    },
+    {
+      "path": "harness/H5_MicRight_CHECK_solder_A_3.step",
+      "bytes": 6340,
+      "sha256": "30a5aa6b54e9e21eabc67ac84fd6064ea4cad9e0a30771b6a03e9a0ef4b3128b"
+    },
+    {
+      "path": "harness/H5_MicRight_CHECK_solder_A_3.stl",
+      "bytes": 31484,
+      "sha256": "2d53764aed4daf9dbf0fd399fbc6af5f73c7d1786e81b41aad3f6c99c61fe5f4"
+    },
+    {
+      "path": "harness/H5_MicRight_CHECK_solder_A_4.step",
+      "bytes": 6331,
+      "sha256": "646e262ad83609b16c28234e21f1b863f038020277a287a8ddbbb6938e2a0652"
+    },
+    {
+      "path": "harness/H5_MicRight_CHECK_solder_A_4.stl",
+      "bytes": 31484,
+      "sha256": "a3a2708f872c4ac3076bb63b93eaef3bed9bac858fb6f80636935b2853b644ee"
+    },
+    {
+      "path": "harness/H5_MicRight_CHECK_solder_B_1.step",
+      "bytes": 6334,
+      "sha256": "f02124a659572e9265b5256235877dced747ab744823e015aa5395b4017564e4"
+    },
+    {
+      "path": "harness/H5_MicRight_CHECK_solder_B_1.stl",
+      "bytes": 31484,
+      "sha256": "4dacf5fb4390a054b97484239178c89afe06564f7cb798de7d593e3c46016151"
+    },
+    {
+      "path": "harness/H5_MicRight_CHECK_solder_B_2.step",
+      "bytes": 6337,
+      "sha256": "3d0085d1ae1365c76d90f37536fd83d44b0fabad9e09ce6f7cd6367ea5d013c1"
+    },
+    {
+      "path": "harness/H5_MicRight_CHECK_solder_B_2.stl",
+      "bytes": 31484,
+      "sha256": "e7df12454fa6a6ef64ee52259321d5b25bbf1c715a6df4ba19067f43e045dc5e"
+    },
+    {
+      "path": "harness/H5_MicRight_CHECK_solder_B_3.step",
+      "bytes": 6340,
+      "sha256": "e6c88d174ade9c3b0d8460ae9e520a8653d109295a9428196fe3daa6898a013b"
+    },
+    {
+      "path": "harness/H5_MicRight_CHECK_solder_B_3.stl",
+      "bytes": 31484,
+      "sha256": "91faa394b0a0c8cf0cf868b326f387ffd2270359e21379c820e8b66227ee61c9"
+    },
+    {
+      "path": "harness/H5_MicRight_CHECK_solder_B_4.step",
+      "bytes": 6340,
+      "sha256": "65416470a0fbcc90073dfb93894a8ab1adfcd1400855a37bb80897df7353f308"
+    },
+    {
+      "path": "harness/H5_MicRight_CHECK_solder_B_4.stl",
+      "bytes": 31484,
+      "sha256": "ced54ce98c64ad8c3554352e9eceafe46b7da70923a01e1853623d77ccdf6f64"
+    },
+    {
+      "path": "harness/H5_MicRight_four_wire_bundle.step",
+      "bytes": 52572,
+      "sha256": "1074a8a04f0a3dae3a3e547306005619fae1cf1ed2efe1cc3870d2de53a02980"
+    },
+    {
+      "path": "harness/H5_MicRight_four_wire_bundle.stl",
+      "bytes": 2101284,
+      "sha256": "cbe926b0adfbaab8f705d15c32bc190f076f135674ae4154290ddda6f1ee517e"
+    },
+    {
+      "path": "harness/H5_MicRight_MIC_edge_pad_L.step",
+      "bytes": 17273,
+      "sha256": "ad686bd7cd421888728247d7a055fd36bc9cd9c51d8eba6d19efdc4a762483ed"
+    },
+    {
+      "path": "harness/H5_MicRight_MIC_edge_pad_L.stl",
+      "bytes": 684,
+      "sha256": "310d2fd0cbca8e5195829f753fa97d0db1f7536007a9e7b7435688df414f8b2e"
+    },
+    {
+      "path": "harness/H5_MicRight_MIC_edge_pad_R.step",
+      "bytes": 17273,
+      "sha256": "0f951b92e9a3a9a1c67d26a1e6dd56c4cc882880c0ec82950bd52006fbeb6918"
+    },
+    {
+      "path": "harness/H5_MicRight_MIC_edge_pad_R.stl",
+      "bytes": 684,
+      "sha256": "f4d46d4f1900708acdbd35c6331349c837f8bcc1a1321e720daddb3a8c3f602c"
+    },
+    {
+      "path": "harness/H5_MicRight_MIC_front_cradle.step",
+      "bytes": 344752,
+      "sha256": "92bfd2b9d377769721b67af3a13985db95840675aa91d54a0a5d46cfae8e4593"
+    },
+    {
+      "path": "harness/H5_MicRight_MIC_front_cradle.stl",
+      "bytes": 1111184,
+      "sha256": "c5fd7d0ce15bd2b838ce7e83bc89d4855116b372e141bbb4960af5978be3396e"
+    },
+    {
+      "path": "harness/H5_MicRight_MIC_M2x5_rear_screw.step",
+      "bytes": 34294,
+      "sha256": "47ee3076f5076849924a625023b2e402c0218aabde83c4da8cc689e8fa2d852a"
+    },
+    {
+      "path": "harness/H5_MicRight_MIC_M2x5_rear_screw.stl",
+      "bytes": 64284,
+      "sha256": "ac36f3fc918c36a69c3901cbf294a0de6af2664ca790ab799da22b345591111d"
+    },
+    {
+      "path": "harness/H5_MicRight_MIC_M2_nut.step",
+      "bytes": 30553,
+      "sha256": "a898de1ea4316912c5fdf8031f5bd8d36a0287742d458a17cac4116f531858ae"
+    },
+    {
+      "path": "harness/H5_MicRight_MIC_M2_nut.stl",
+      "bytes": 32884,
+      "sha256": "df7948d666293a6fabcfcf6f7612df9879a9b2de71fbd81dbee61ae51c808d92"
+    },
+    {
+      "path": "harness/H5_MicRight_MIC_rear_pressure_plate.step",
+      "bytes": 61842,
+      "sha256": "67054b316657277f9508ccc22c24e39961efc4993dd16bd1beaf33461c83034e"
+    },
+    {
+      "path": "harness/H5_MicRight_MIC_rear_pressure_plate.stl",
+      "bytes": 53884,
+      "sha256": "e2646275bd0c9cf568d55a01aaaa33b27962930f45363be2bb4f4373dd6a937e"
+    },
+    {
+      "path": "harness/H5_MicRight_sealed_port_boot.step",
+      "bytes": 40171,
+      "sha256": "17a5ccf24c196594cbd65f57aa1ae563231ec4ae63c44f7b58436fe9f4378869"
+    },
+    {
+      "path": "harness/H5_MicRight_sealed_port_boot.stl",
+      "bytes": 95984,
+      "sha256": "2098bcbb65d4bffc888118541e66f0f31ff51d7381746cba116aa66d916997ec"
+    },
+    {
+      "path": "harness/H5_MicRight_SH_wire_fan.step",
+      "bytes": 25232,
+      "sha256": "fcd50fde7e14ecf5f72cfd73a126c484a25d1aa37120fc9822182c12b987eedc"
+    },
+    {
+      "path": "harness/H5_MicRight_SH_wire_fan.stl",
+      "bytes": 235084,
+      "sha256": "1105367e612107517ab469e381d9044ef87f6b4a99a8de02de76184e92168003"
+    },
+    {
+      "path": "harness/H5_MicRight_solder_tail_1.step",
+      "bytes": 30473,
+      "sha256": "0b23711ecec4caa94f978d81df4e9abdc8f4baac64327e1a6d10747294b6d89a"
+    },
+    {
+      "path": "harness/H5_MicRight_solder_tail_1.stl",
+      "bytes": 631884,
+      "sha256": "0482b23b312505f558adb98cc53a03e8e13096820b68e5494cfbc27bbf9c5fbb"
+    },
+    {
+      "path": "harness/H5_MicRight_solder_tail_2.step",
+      "bytes": 30501,
+      "sha256": "70ee6513b73eb74346c71f040afd4926a11fc3f951f1afe4fc1a92faa32a8e37"
+    },
+    {
+      "path": "harness/H5_MicRight_solder_tail_2.stl",
+      "bytes": 916284,
+      "sha256": "c82fce1dff7be53067fda82182333420f3f5d326a018c4253a02e74e12c0b39e"
+    },
+    {
+      "path": "harness/H5_MicRight_solder_tail_3.step",
+      "bytes": 30477,
+      "sha256": "de31205ea0b07e28395ba4bf71b56b39d28a2b605cbeb6e749ca60bb5b226a46"
+    },
+    {
+      "path": "harness/H5_MicRight_solder_tail_3.stl",
+      "bytes": 1358684,
+      "sha256": "255526003cfa8b952884c4c9e2c5bf943e936710a5e304874b5c01c03894deb7"
+    },
+    {
+      "path": "harness/H5_MicRight_solder_tail_4.step",
+      "bytes": 30534,
+      "sha256": "2033dba1de8ba4bb72052ac4dee5cdda8edd66e7cbf93b8fc1405a350ed92e19"
+    },
+    {
+      "path": "harness/H5_MicRight_solder_tail_4.stl",
+      "bytes": 1074284,
+      "sha256": "548c34a3a6bbf96916db2e9777c33ad625af2406af77007e9c8b7077314ca977"
+    },
+    {
+      "path": "harness/H5_speaker_BTL_pair_to_gland.step",
+      "bytes": 39086,
+      "sha256": "ca9f56b19fb78017a134e45b10794ec61f63cccabaf22184ff00ae102e616fe5"
+    },
+    {
+      "path": "harness/H5_speaker_BTL_pair_to_gland.stl",
+      "bytes": 3365284,
+      "sha256": "2f48931d19d2a14c69069a6a8287090aab07565fe8b1de3259961b52b95e0c47"
+    },
+    {
+      "path": "harness/H5_speaker_gland_lead_1.step",
+      "bytes": 5770,
+      "sha256": "5ef9cb35e29492c3078575832e6d8b882f818e79bdae5f557f1aa46b3644581e"
+    },
+    {
+      "path": "harness/H5_speaker_gland_lead_1.stl",
+      "bytes": 31484,
+      "sha256": "e91f364faf574234f0baafa59cffa5564ac5ec5e8e332fef036948a886ad96a2"
+    },
+    {
+      "path": "harness/H5_speaker_gland_lead_2.step",
+      "bytes": 5770,
+      "sha256": "6697eda6b74635df365c72fa9cdfc00c9b5bd4db81c63c0dbe159cd02b3b5b13"
+    },
+    {
+      "path": "harness/H5_speaker_gland_lead_2.stl",
+      "bytes": 31484,
+      "sha256": "d86730028091dae6479626be822e17f9777d6c28b3c683fa8db49789984b28d7"
+    },
+    {
+      "path": "harness/H5_speaker_PH_wire_fan.step",
+      "bytes": 25622,
+      "sha256": "d00a8f8af1fa094df3cae1e689a3896f5ada8d26a09b650148b80e96dc29dc62"
+    },
+    {
+      "path": "harness/H5_speaker_PH_wire_fan.stl",
+      "bytes": 221984,
+      "sha256": "d26ff9d3906b9be3077d44b035f4f118b187e5172994f1a3bda2ce9dfd8bbf8c"
+    },
+    {
+      "path": "harness/MATED_AudioFrontEnd_J102.step",
+      "bytes": 15927,
+      "sha256": "fbc8543a7b5ac0494c95cf80c329605a5253851f271a6d417ec022b2fd3d4e9b"
+    },
+    {
+      "path": "harness/MATED_AudioFrontEnd_J102.stl",
+      "bytes": 684,
+      "sha256": "866bafb3b38fa01f562379748948ce8d13e8738e7717d793de788954b1f6b624"
+    },
+    {
+      "path": "harness/MATED_AudioFrontEnd_J103.step",
+      "bytes": 15893,
+      "sha256": "ca782068f8f24e0c3178bd3dbab9f921704c3006f9e14be790dd16bed7d08ccd"
+    },
+    {
+      "path": "harness/MATED_AudioFrontEnd_J103.stl",
+      "bytes": 684,
+      "sha256": "0213f4bbcaf584e982bea9222a0f08f79b716309d8a9c13fe43b328c6586bb91"
+    },
+    {
+      "path": "harness/MATED_MainPower_J3.step",
+      "bytes": 15534,
+      "sha256": "a9b0f8149c3dd4e1b2e26ebb2e573de3747558c97068553616ecd43a8846d190"
+    },
+    {
+      "path": "harness/MATED_MainPower_J3.stl",
+      "bytes": 684,
+      "sha256": "3b3c2d171df623dcc1c509c5a6ce6b92e665df6dcecbb6e7f58f40fc668f113c"
+    },
+    {
+      "path": "harness/PCB_MicLeft.step",
+      "bytes": 38095,
+      "sha256": "a141c8eacbb5efdafa5ef2e08012ccd820435968030971e7d6f1d48c471c370c"
+    },
+    {
+      "path": "harness/PCB_MicLeft.stl",
+      "bytes": 127884,
+      "sha256": "c3dd06c8d6d4292c88f255473044dcd802a77f55546ed1139beb6eb886455eb6"
+    },
+    {
+      "path": "harness/PCB_MicRight.step",
+      "bytes": 38087,
+      "sha256": "7d5038a82ca69636bc1b9056706187ed278616f8928b895dda400d4f91ba0ee1"
+    },
+    {
+      "path": "harness/PCB_MicRight.stl",
+      "bytes": 127884,
+      "sha256": "7bd4c90a4e87f09250829e59223c769da17e81769ae16cfd585f811851a8abbf"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C101.step",
+      "bytes": 15634,
+      "sha256": "3263e5d11856f3c0b998adfb78aabbe8ed763f4292815b4c3b9a8ec336df5c66"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C101.stl",
+      "bytes": 684,
+      "sha256": "324ca726b02a0185b70bd6f5ddd7be66e413bd596b2777add13623bc59668621"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C102.step",
+      "bytes": 15634,
+      "sha256": "7a750a8b0e397a5890993098a4daa6e2edc8c32a70d7eba11c17562ddea9cd1a"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C102.stl",
+      "bytes": 684,
+      "sha256": "b10c8ce247faf6234dd41fc58a6344c8394249ff5ecf5e8cc8ab80dce1f54084"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C103.step",
+      "bytes": 15911,
+      "sha256": "55ee0aa9f597fd73a94ed30609da9935b94c9efc0befb0d4635f20eb36ef2f5f"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C103.stl",
+      "bytes": 684,
+      "sha256": "1328ab74181a37ca8d69ef8a47ed0269814254214478f2b5c94b9ca0a4ba35d0"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C104.step",
+      "bytes": 15920,
+      "sha256": "30689332860d6375ddb09e630927d4e52c1820f5ed49cdc2f78bc50706655ebd"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C104.stl",
+      "bytes": 684,
+      "sha256": "ba23f5d3d02778944bd31543b8ac5dcea9a38e78417fd6a76a95feb63ba2615e"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C105.step",
+      "bytes": 15869,
+      "sha256": "8e962bb1db5fc9ce012646cd400efbd4806cc34c47f8fde6ec270a210c8800bf"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C105.stl",
+      "bytes": 684,
+      "sha256": "9d5fd807b020a5bd59f5247e5b52fcf676fa28467e04584aa30cd4b9f40b4b7b"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C106.step",
+      "bytes": 15895,
+      "sha256": "6493d89feed02d8b3d24c8241a243507a7e2098823f3a3f6847127691c2d2407"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C106.stl",
+      "bytes": 684,
+      "sha256": "f8c490222013e8312f9bc03e3a201f3232ce9604e8864b08e853d187604edb39"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C107.step",
+      "bytes": 15877,
+      "sha256": "e260e0ac0ad37a7a248248cd6ead0959cb264515491b8f37241571144e0f5a17"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C107.stl",
+      "bytes": 684,
+      "sha256": "74ffb902b847a4a04fe201386fe283fad92fcc518dcb38b442f9175007a356a0"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C108.step",
+      "bytes": 15920,
+      "sha256": "a5e29ba5c3c231f17aa03712ea5bb3e67fe7f229c470e4c4c3041caeef90e045"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C108.stl",
+      "bytes": 684,
+      "sha256": "cc509cc0032ab052ded20eaffe36a2c57be33ed5e7ea455add9236b204902a0f"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C109.step",
+      "bytes": 15920,
+      "sha256": "6383c5b95407f94701272a7a643140b30f2d0cd84d7ad5e776db7f5b433f3f7f"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C109.stl",
+      "bytes": 684,
+      "sha256": "b6b8649088ace4549e621535a5c66c31d982cb18bf5b63331933c61fbeeae4f3"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C110.step",
+      "bytes": 15920,
+      "sha256": "d02b76c4d0d9609c55c019712843939b403d6d54b454ba03f80983420af04de2"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C110.stl",
+      "bytes": 684,
+      "sha256": "b92da21999edf248c60f073f0a7534d828b05d33aa755d1abe71757848c2268d"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C112.step",
+      "bytes": 15946,
+      "sha256": "868425848117cf839019f6453f7b70c640d350d93ac31cc7ef8a64f29eb0a637"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C112.stl",
+      "bytes": 684,
+      "sha256": "21b4064b4128de5ae78dd5b2347b1b70c66947822f0aae4f6060df6e2e59ad54"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C113.step",
+      "bytes": 15963,
+      "sha256": "fe5cac1c8fbcfeae539848a3b371346192ee6f7639a54b21f514a693df57ad2d"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C113.stl",
+      "bytes": 684,
+      "sha256": "46c233088afa8657eda2f25ba8ec6cca7c56194cb7ba19436f5807d484d9e5c2"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C115.step",
+      "bytes": 15946,
+      "sha256": "2cd2f2aa86120da9f440f457c22048d70a8e905bd490c4e1ba1d89a458df450e"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C115.stl",
+      "bytes": 684,
+      "sha256": "6e75a4acb7e8d3ca8d1c516fa70df139d912f689dccf7016b0cbadee6e39c178"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C116.step",
+      "bytes": 15963,
+      "sha256": "030ce4a00e386d8f955b7eed15be931b514d1bb99d313cc2acda78394848f9b4"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C116.stl",
+      "bytes": 684,
+      "sha256": "2c7aec2d2ec30b8adfd77157ea77666afb68d839b21dc648baef4d7fa51faa8a"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C117.step",
+      "bytes": 15920,
+      "sha256": "5674e5ee3c64be1dd6bc96a7cec88e1d2e33b96ad4b2a353514f0a58785ca4f7"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C117.stl",
+      "bytes": 684,
+      "sha256": "e288536b71491f4b0eefee92711285fd862ba45183ab43bef3a306b099944da1"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C118.step",
+      "bytes": 15895,
+      "sha256": "7b6b0ef1128073d24b1c0b0d00ea0d330ed8627eff4f6d7ae599abbae629ad5a"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C118.stl",
+      "bytes": 684,
+      "sha256": "bf56172fb903145c0657ef33e2a759b5ce44175b54da988da2e89bb6b9788b50"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C119.step",
+      "bytes": 15946,
+      "sha256": "2f353a1d7d053821bcc37dac010ad376c8e13a2cf8a8c7ac2b5cb76ce42184e0"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C119.stl",
+      "bytes": 684,
+      "sha256": "c58b1efab7e2fef52312e933baa5f62ea304466e2b9fba9a15daaacd72df9cd9"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C120.step",
+      "bytes": 15869,
+      "sha256": "5e8ec3cbe6d85aff6b1b9671f2abd52f81773ac822eb317380e9d0af933fd17e"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C120.stl",
+      "bytes": 684,
+      "sha256": "f40b90de012e29d6b3b0fc9e9467d4a83d04914d07d51a0f60bd32922d7e87c4"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C121.step",
+      "bytes": 15946,
+      "sha256": "273f83c0f21e3e8615ab81a7fe1880be3c70bff8a21f693d38e212df17eec7b8"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C121.stl",
+      "bytes": 684,
+      "sha256": "f78635ff32c5f81c8c74684555d6484cac3de856bc8a798420dc3220b8ea4177"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C122.step",
+      "bytes": 15928,
+      "sha256": "9893e3b9121b96ebfe495166b98920aa416701925fc1c3c24907d255409d0ac3"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C122.stl",
+      "bytes": 684,
+      "sha256": "6dc98c6df2ebf64fd660a156928cea5d4fd253679cf18fb02a90695dd0df82c1"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C123.step",
+      "bytes": 15946,
+      "sha256": "365b35eea0439fb7ed49558006701861d3d20ff9cf4ab77c49742d23c826830f"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C123.stl",
+      "bytes": 684,
+      "sha256": "440f32ef1d53dddc4ee97c0b62edc63dd636d25017bf23d0d6077b20efdc0917"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C124.step",
+      "bytes": 15946,
+      "sha256": "7d6929f1a51eb56a30646c088bbeee35f1991a6d17e01f007b494ac6644677b6"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C124.stl",
+      "bytes": 684,
+      "sha256": "f299aef70bd971f365a9e19b7b5fba589d30f3e325dc145890c12c647fbe5cf3"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C125.step",
+      "bytes": 15894,
+      "sha256": "a0498a1ded1915a29f9eff627981a47929daaa1442507f3eb1fd48d72c0a0aed"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C125.stl",
+      "bytes": 684,
+      "sha256": "5d78de5fa41106c9953b3df376bc96e041d97e4392a56483191c4387d229f613"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C126.step",
+      "bytes": 15903,
+      "sha256": "9d9eda6f0b400cb45ec6f914eeb78fded01f3931fa9ab49bb3c77d54bdd1a839"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C126.stl",
+      "bytes": 684,
+      "sha256": "5a7a9e4bba39afdfc867d7889b3000ee099989ed2e15229f78e4289b5e046823"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C127.step",
+      "bytes": 15903,
+      "sha256": "aa0e9e0f450afde00730c88624001013d8adc94ad03cfd109726b93587c3da62"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C127.stl",
+      "bytes": 684,
+      "sha256": "c22fc2f10332819d6a01ba2813f37d4bbf1b40c4e0b437310f6e257676bbdd20"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C128.step",
+      "bytes": 15868,
+      "sha256": "034e8b17fe5ec2516c4ab64ac876ea2103ede17c5dd46eaa8111d17a69c713c0"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C128.stl",
+      "bytes": 684,
+      "sha256": "7c5a6b2ec8699565b42156901f0138b6371003e9f3b96ec9ef5e95156969c5d8"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C129.step",
+      "bytes": 15920,
+      "sha256": "edd9593c844e100d32b0db1d6b7a7f6b236bea5876f6f3e05261b5b6cc050f05"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C129.stl",
+      "bytes": 684,
+      "sha256": "a8905d8a0ab9b207df06bd74005a81388c24737102b73a7e876924942cedec52"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C130.step",
+      "bytes": 15894,
+      "sha256": "363ede26a3543e395cdf2e76b4dfe20654ca174ad60c46f5c59dcb375ea707ec"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C130.stl",
+      "bytes": 684,
+      "sha256": "8af2e93b7ecb9f1bc315600c1df16083d901ded2aadfdf3b9cc4dd69e991f099"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C131.step",
+      "bytes": 15868,
+      "sha256": "0b7203f627391ee2ac8679ab888bfa635dd9177f1aa1e4374a761de75c90f168"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C131.stl",
+      "bytes": 684,
+      "sha256": "83622cec02c847fd6ffda4655b395fb8d34a819b12f0075a8ba6ac8731f176df"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C132.step",
+      "bytes": 15946,
+      "sha256": "e67d1c486ebd72ed031198caff877ca3dbd9734b002d4b23b03b65723992a125"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C132.stl",
+      "bytes": 684,
+      "sha256": "bfb8e49fa65105b5cb49b06acad3a19b5d4c0f0788011e562fde5e309f97fabe"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C133.step",
+      "bytes": 15894,
+      "sha256": "704c666a2f3cd3fb4b0e01f8b2b4754adb79dfdac632140b1e8c06105fe9f1a2"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C133.stl",
+      "bytes": 684,
+      "sha256": "9e1808fa68621a5c2632011b12b82e9a0059cfe5dad344498272391a257f7077"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C134.step",
+      "bytes": 15920,
+      "sha256": "2e4e6e87099eb39d2bda207a9bbf0e484dbc0bbc4914693bcb92a522cd81f27c"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C134.stl",
+      "bytes": 684,
+      "sha256": "ae7bb28a611b4917aa7516af59f757c77768cd0c9119e28a50ebfc48e5ae4d9e"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C135.step",
+      "bytes": 15911,
+      "sha256": "c692fb299d1458289bf1ca24e2d0d7d2877facfa643db83afdd6d3b1efc7ed7c"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C135.stl",
+      "bytes": 684,
+      "sha256": "3c192521fb329296ae2508262c2ec4bf985ca1b5d0b17e7f168f58d03b1a82ee"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C136.step",
+      "bytes": 15894,
+      "sha256": "63c870d242659ae41b5e8bb5c78a705d720de019bb72a1497c0bfdbf6a192e8c"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C136.stl",
+      "bytes": 684,
+      "sha256": "6bccb4db8d26160629118af1d28678d31a2fb4fde42c894fa919558f1efa10df"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C137.step",
+      "bytes": 15920,
+      "sha256": "defc9b3794754855d076e3ef9ca3683a6cbedb8d67cb1e2c57a45437c8ddeed0"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C137.stl",
+      "bytes": 684,
+      "sha256": "c62b916c592c2f4edb126402aff7205ef69b011967b9ca1f0a27b1a7e93966d7"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C138.step",
+      "bytes": 15868,
+      "sha256": "0dbe41ee0364a2a841a092e6cb74666fb992200a02a688cf66903f499879765f"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C138.stl",
+      "bytes": 684,
+      "sha256": "6a1b8c8d9ef2b42d669fbd2f15940d329d5b4ad7645ffdde69c9b76830d82591"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C139.step",
+      "bytes": 15920,
+      "sha256": "64efe3570dcfeeda92bcc24ad07a7e424b2c270f3f47217d09ab382fc3355203"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_C139.stl",
+      "bytes": 684,
+      "sha256": "dea38fa60d777a31bef0ec5ed28ca89d527187e3e0305f83ed93fdbc6b16a0b5"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_J101.step",
+      "bytes": 15871,
+      "sha256": "fa39396b0f961ed6ea395f3230483475addd8f9aee2fac59a20b3ba9e9b585d2"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_J101.stl",
+      "bytes": 684,
+      "sha256": "49077a0d5930eacf0c90a30d22c4afa2e7b5304b1a09c9f48530b3db3ce7faaf"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_J102.step",
+      "bytes": 15980,
+      "sha256": "4e2434dd84c519e02afd68de4d2015f9741267e910b0e8916bc60d7d38904a0d"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_J102.stl",
+      "bytes": 684,
+      "sha256": "20493ce1b418309a285f73641939dbb2576f0cde734630e5c90fcfddc97ed3ee"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_J103.step",
+      "bytes": 15954,
+      "sha256": "b846024e061936eec703cf3e61242bd0417d27f13ca86b7de121e38298566bb8"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_J103.stl",
+      "bytes": 684,
+      "sha256": "ef120e1b8d58dc603e42de2ee32cc2982860fdf8c19995e0858346bae2fcb037"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_R101.step",
+      "bytes": 15914,
+      "sha256": "0e30b9927a77b50e77dbdc285df64a8b518f16b5d3bea7732b87b24b10ca7c12"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_R101.stl",
+      "bytes": 684,
+      "sha256": "029acf1bf53d389a46a476ff5af1ecdce56dc73839417686fd753dec28dcfd51"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_R102.step",
+      "bytes": 15914,
+      "sha256": "19eefd8edfdc4d9fe22885563106e013ab4321a31ea2943f4b84dcbc6f3469d2"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_R102.stl",
+      "bytes": 684,
+      "sha256": "f598c2c0eae1d7e4002f257f2f6a3dcf11943c157a3e0334339e698bc709705e"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_R103.step",
+      "bytes": 15897,
+      "sha256": "2c0436fe61fd5b3e3624ab59ec040ff967a8119e12c2e012b4ca891d50e6f374"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_R103.stl",
+      "bytes": 684,
+      "sha256": "4cc46cfe07e73342b6c1b1023ec9506d8961adaf5f684c58d39a9ce7b0da7574"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_R104.step",
+      "bytes": 15585,
+      "sha256": "f70d36931e11465077ceb79183535b3b29d9765cd6447b9bba51f95475d2ff72"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_R104.stl",
+      "bytes": 684,
+      "sha256": "d11b4b477af3ee2703df701ba497cc5397f99b5597cdd965afa6c192cafade44"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_R105.step",
+      "bytes": 15873,
+      "sha256": "babf4d4beec50e8607549cb8014cbaea30fe10412a59e975050964a6c03f78d7"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_R105.stl",
+      "bytes": 684,
+      "sha256": "f929674c1cf1e0963a7f89f5fc56a0f3035f08ceb120fa244ec6ce09b93f7f0c"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_R106.step",
+      "bytes": 15925,
+      "sha256": "70b6b8c789ca94519f8122eab3a0313f40f08a282f731701f8146c62c794492c"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_R106.stl",
+      "bytes": 684,
+      "sha256": "e69761f59e9e0dc9c293ae192a2b71c9d4c9bfb7ae97b75d859cbe0ccb026466"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_R107.step",
+      "bytes": 15899,
+      "sha256": "e7d3753c7ceea596ccc5fefcf2046edb7e8692958b17234c3dda6fa7e28cfb35"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_R107.stl",
+      "bytes": 684,
+      "sha256": "2f2ab94c55d7418b8b96ffc7ed6117ef23a95b822796ac65380a6bf0538258d6"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_R108.step",
+      "bytes": 15925,
+      "sha256": "6d806709d40afcb6c8357cfe4f6ae5a49438e1b28c468b71e4829eef992feaa2"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_R108.stl",
+      "bytes": 684,
+      "sha256": "bb2331f44cd740af4f5e9474f7f20f6ad5e8bcfa9e603b26de54cfe141954c32"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_R109.step",
+      "bytes": 15925,
+      "sha256": "e723834f35f33db2c5b5ec344e7b8131dc0c596968deff86fd849dfc23336223"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_R109.stl",
+      "bytes": 684,
+      "sha256": "56658855988a0fe0e5f33855da8c1d3b8627cb8052b665f62776251dcedc3470"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_R110.step",
+      "bytes": 15899,
+      "sha256": "f569f7e2a9b1ba33c1019053a90e30602828f9de89c7b4e2bf8243e46e91d56a"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_R110.stl",
+      "bytes": 684,
+      "sha256": "8368440c114817b2140b09ebe569dde67786de3f16b35e4552c1481d00d95943"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_R111.step",
+      "bytes": 15873,
+      "sha256": "feeb8ca59e468954e85e8feafe425f7f715813170c4ec401d4f526c7c7e294b3"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_R111.stl",
+      "bytes": 684,
+      "sha256": "d2090c4ee3b5f710eafea536fb1e2bc924664511ecffbd73cb7969b218e8d15d"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_R112.step",
+      "bytes": 15881,
+      "sha256": "82717f31ef2c9b78dd3a67f9b3e8b73ab7c40de90c30485675ff84a0b2e5fef3"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_R112.stl",
+      "bytes": 684,
+      "sha256": "32bb428526eb4dd4b79b473aeabe91514ac3cb9a2df1837149aba59ce7a96d37"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_R113.step",
+      "bytes": 15873,
+      "sha256": "a950fe36a9ba53c01693861a8389b9983a84abf01fba10d59adef40dbc047ef1"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_R113.stl",
+      "bytes": 684,
+      "sha256": "0d8d5b99f65cf5957fa520699e2467cc1c2bfc8fd48cc54eace26ecf0696b558"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_R114.step",
+      "bytes": 15899,
+      "sha256": "0d9e5b03126628d7282b79a2ad0f82f9ef8d36e8ed9e99f46b0fdc1d9affd2a7"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_R114.stl",
+      "bytes": 684,
+      "sha256": "6943f4872e55adb8e5b8817d5b73ee19316fff1ebb71df93d98e7d723554818b"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_R115.step",
+      "bytes": 15847,
+      "sha256": "4ed9ac7b444163f31b1bb16177258b42f556d61b4263ba15496dfe5a49533b7c"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_R115.stl",
+      "bytes": 684,
+      "sha256": "567e1dc60fcc58e0edd2c94356edd7516740b24f91f32da93d36b00a2dfeb714"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_R116.step",
+      "bytes": 15847,
+      "sha256": "043b04042992eb48716711e41b96994d951b1afc3bc9efb6672a6abb37c93359"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_R116.stl",
+      "bytes": 684,
+      "sha256": "b6279e060a58857ef31c4ba8963840542c1187876c5519e81eebf574c31483cd"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_R117.step",
+      "bytes": 15899,
+      "sha256": "e3be7cb002fbd61f8986730e3fd249ec8d7f5abe34f1f05680a76432501f6794"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_R117.stl",
+      "bytes": 684,
+      "sha256": "eec18b64c893b37cc2fcd5038e366080ac09b083efe014ec3aa69da8375e5d35"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_R118.step",
+      "bytes": 15873,
+      "sha256": "babeb5f6121023e8f3d1ee2b37838d9dbf7ba0c648b027016659bbe4d0627cdd"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_R118.stl",
+      "bytes": 684,
+      "sha256": "fcf3224a25c6278dcd8cd0b5ecc699299f10c12f8cce9fb3c54adfed365e5c68"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_R119.step",
+      "bytes": 15899,
+      "sha256": "9b366130ed78d9920ed618d4a318ad581b13d3cf653fe9922a959fafe6accab5"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_R119.stl",
+      "bytes": 684,
+      "sha256": "1d2cfbce53abd558d223f02e356dac7fb78448d0460c2faca6b679c2390b7732"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_R120.step",
+      "bytes": 15873,
+      "sha256": "2ad84f57e23f2c5442da1c2eccfecfff45c525404595d62f69701f95ecc949be"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_R120.stl",
+      "bytes": 684,
+      "sha256": "9f150af3b0573fcb3e69a72d99b892100abe2c01dad0e931c61300389b4e1826"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_R121.step",
+      "bytes": 15916,
+      "sha256": "f47a77ac344b38a132488131a730bdbce4c5dd36eff5e30e485691d90c8655db"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_R121.stl",
+      "bytes": 684,
+      "sha256": "9720d79fad1fa90ff9a6e1a206a4e2a2034419db2007a7ab38c2450937b39ba6"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_R122.step",
+      "bytes": 15899,
+      "sha256": "e4831d26abbcd0d581ee8f0af64296ca3dda3acc4ed637ee4a902fbb5bd80aa2"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_R122.stl",
+      "bytes": 684,
+      "sha256": "7493be9668e0644492201c3d807a85c76aa7cdc51272416749a207011c9d2e26"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_U101.step",
+      "bytes": 15846,
+      "sha256": "34c6213f5cc5d8cb19e1e95a2ab105eb3945abbdd3e517e3582f2e5e2b62db45"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_U101.stl",
+      "bytes": 684,
+      "sha256": "2419091cd2229f3911b57a9abb2e386add47a52e498e21725ef6c1c99f527ffb"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_U102.step",
+      "bytes": 15924,
+      "sha256": "3adc549a3a8f8a8919a8a9891c5814755f0eaf8e301d4fcc374cfb33dc1c8f20"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_U102.stl",
+      "bytes": 684,
+      "sha256": "10ec673b8cfb44fb85b294db357e624eabfbc4d3ba76e9381d6c1e0610a94b5b"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_U103.step",
+      "bytes": 15897,
+      "sha256": "5ab4865991a5268442a031a6a98b13f8229d848b874e7f067caf69ef7e75073b"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_U103.stl",
+      "bytes": 684,
+      "sha256": "7f96a954fa0a066037c33920a33618612c0236dee42ceacbf232fe2733daa63b"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_U104.step",
+      "bytes": 15888,
+      "sha256": "b70c9aa568355ee28ef64fd0dae5e508d0ccd49522157e18bdfd4ba0f40eb538"
+    },
+    {
+      "path": "internals/ENV_AudioFrontEnd_U104.stl",
+      "bytes": 684,
+      "sha256": "4379bca43f57b259ff74362c980d39686ce73c86d80b3c2297b91c602df5104e"
+    },
+    {
+      "path": "internals/ENV_MainPower_C1.step",
+      "bytes": 15892,
+      "sha256": "b49f30aaef5a7a00022fc8a55d038aa2f2ea784a6356232aa086a0901e248168"
+    },
+    {
+      "path": "internals/ENV_MainPower_C1.stl",
+      "bytes": 684,
+      "sha256": "1b90480fea46c4343f2a6daae172b1f7b976ea039de56810316d6de81961dea9"
+    },
+    {
+      "path": "internals/ENV_MainPower_C10.step",
+      "bytes": 15867,
+      "sha256": "69d9207499187c5de634b13fddea01a6eba1b59f6ebe36a399dd66a620b6e1ac"
+    },
+    {
+      "path": "internals/ENV_MainPower_C10.stl",
+      "bytes": 684,
+      "sha256": "fb29aff2fae68a57bd61d1380875d750c4ecc629982a1f2f3346db0d722d59dc"
+    },
+    {
+      "path": "internals/ENV_MainPower_C11.step",
+      "bytes": 15923,
+      "sha256": "63ee651bd30fbd6493aa819000df0b9bf929d7c8dc5a61a9deee9059a7312201"
+    },
+    {
+      "path": "internals/ENV_MainPower_C11.stl",
+      "bytes": 684,
+      "sha256": "93d4506145c158ef67b55be4de51121b028ca0e2cb2e0a8e7b193b6802dec2d9"
+    },
+    {
+      "path": "internals/ENV_MainPower_C12.step",
+      "bytes": 15923,
+      "sha256": "0f3c1c117099c87eb8ad8b391d7a59d43657687f904ab8b6cb08b85f95f37e9c"
+    },
+    {
+      "path": "internals/ENV_MainPower_C12.stl",
+      "bytes": 684,
+      "sha256": "9e529dcf9836ff7bd46299b318da8b251063dbb592b7af48bd2eb61553a12a61"
+    },
+    {
+      "path": "internals/ENV_MainPower_C14.step",
+      "bytes": 15897,
+      "sha256": "7d612cba1750d7659d449e6c95dd22d4a91002d2e0e26b3f5ef57ce7292b0ec4"
+    },
+    {
+      "path": "internals/ENV_MainPower_C14.stl",
+      "bytes": 684,
+      "sha256": "940cd4f5a56adc93c98bbdecbf84c5a3ff9146763c54e69fc83c2bbd8322613b"
+    },
+    {
+      "path": "internals/ENV_MainPower_C15.step",
+      "bytes": 15919,
+      "sha256": "5c29d89c8f3acefe149bc0e77ba55723f685ced33ecca7dd991e732bb769a477"
+    },
+    {
+      "path": "internals/ENV_MainPower_C15.stl",
+      "bytes": 684,
+      "sha256": "2955da61c2caad5dc112ee4df90798d84e9492de5b5a500e09aa1731479f8f63"
+    },
+    {
+      "path": "internals/ENV_MainPower_C17.step",
+      "bytes": 15871,
+      "sha256": "46888b6e3351f4ce50b36634dbe3529a6771c84b157452427aa58f52b026a604"
+    },
+    {
+      "path": "internals/ENV_MainPower_C17.stl",
+      "bytes": 684,
+      "sha256": "a3632fb858c2fffe85627b4ef2a19abbad671c2e4e4a5be5052e9c2b8fc05955"
+    },
+    {
+      "path": "internals/ENV_MainPower_C18.step",
+      "bytes": 15867,
+      "sha256": "1919784f7158d9aa5f411763e00fae38f958f6f57b98882d093aa2b20e6f6739"
+    },
+    {
+      "path": "internals/ENV_MainPower_C18.stl",
+      "bytes": 684,
+      "sha256": "dce1e3fcdfa9a4ee5b179d206d49f71677714bdb0ccd34d1ffb833d5cdbe833d"
+    },
+    {
+      "path": "internals/ENV_MainPower_C19.step",
+      "bytes": 15883,
+      "sha256": "3a5d33539a4526b0a7f00e07d6c956877df50846469cf419dc103e405a924b22"
+    },
+    {
+      "path": "internals/ENV_MainPower_C19.stl",
+      "bytes": 684,
+      "sha256": "063853de2dfd758377e38c302ae76ffc390dee0e475c988642b945fc647fadae"
+    },
+    {
+      "path": "internals/ENV_MainPower_C2.step",
+      "bytes": 15892,
+      "sha256": "6b2f08f7730d4a9f7ed3d20a525b0fdd5a81920d0f4a658fe6eb478644766bfa"
+    },
+    {
+      "path": "internals/ENV_MainPower_C2.stl",
+      "bytes": 684,
+      "sha256": "e031a9091be7742a120a98cab95273773c123ece311a73f9c1a96f6f131be703"
+    },
+    {
+      "path": "internals/ENV_MainPower_C20.step",
+      "bytes": 15866,
+      "sha256": "b50516387e4f64060d3ba6087125ffeef7adea743eb137710297d4bfa00322b1"
+    },
+    {
+      "path": "internals/ENV_MainPower_C20.stl",
+      "bytes": 684,
+      "sha256": "db044064e092096f7fff17e1243a692ddb6333f7b8ff50a2e2b2cd9bc9c088ac"
+    },
+    {
+      "path": "internals/ENV_MainPower_C21.step",
+      "bytes": 15841,
+      "sha256": "b86d16f9810b76b36372c1d64ee80d60c4ec14297d15537c748f294b98ff4e66"
+    },
+    {
+      "path": "internals/ENV_MainPower_C21.stl",
+      "bytes": 684,
+      "sha256": "90868fe6e71ddb39dc5749f77b17d891dec17e654895db797e4406f189e5d1bf"
+    },
+    {
+      "path": "internals/ENV_MainPower_C22.step",
+      "bytes": 15867,
+      "sha256": "b6cac69b8ec32138fdfc96a5ac2de2398f6c771d12ca874f51a207639325b080"
+    },
+    {
+      "path": "internals/ENV_MainPower_C22.stl",
+      "bytes": 684,
+      "sha256": "5b6ff9d28bc87f3de054ae83e4875822b6ea585513f2d1f25ccaa5fb7ed1a994"
+    },
+    {
+      "path": "internals/ENV_MainPower_C23.step",
+      "bytes": 15581,
+      "sha256": "aee0110dd0b0908e1bd553e13ba601ebdb3e5cf94f0003c1698500a71dc517af"
+    },
+    {
+      "path": "internals/ENV_MainPower_C23.stl",
+      "bytes": 684,
+      "sha256": "8ff17417dae660c4fb28b7282121192f4d7ebfadd8b577339d8a2e76ff19e88d"
+    },
+    {
+      "path": "internals/ENV_MainPower_C24.step",
+      "bytes": 15611,
+      "sha256": "c83003fd1a459b9226b42108e97b435375e20c062cc89e21a4d06eb21ffaf240"
+    },
+    {
+      "path": "internals/ENV_MainPower_C24.stl",
+      "bytes": 684,
+      "sha256": "b67b14339435e94888ce9dae366a37f5d1ccc0032d6c7b85c4d6811add6aed3e"
+    },
+    {
+      "path": "internals/ENV_MainPower_C3.step",
+      "bytes": 15866,
+      "sha256": "0b84c6eaa5e21dc9e6304975882505b694c2bf881112e7163bb1b0e860faae55"
+    },
+    {
+      "path": "internals/ENV_MainPower_C3.stl",
+      "bytes": 684,
+      "sha256": "032820cb8c0f92b802c70672c7d1224b7f574a5f8922907e39a2659e4fe55f93"
+    },
+    {
+      "path": "internals/ENV_MainPower_C4.step",
+      "bytes": 15866,
+      "sha256": "b9d1d6a58ae87dfda7f6365e8f5246b68a604e9c5fdacfddae7e6deed7e5bdd6"
+    },
+    {
+      "path": "internals/ENV_MainPower_C4.stl",
+      "bytes": 684,
+      "sha256": "bf0d816eaa5afcf63e5872d339acf3f2af78745113936a0086a65b6331228da1"
+    },
+    {
+      "path": "internals/ENV_MainPower_C5.step",
+      "bytes": 15866,
+      "sha256": "9a9497012cc5d8fbd63ee9f3736fb2f86db748d433042384db4aa23f956005c1"
+    },
+    {
+      "path": "internals/ENV_MainPower_C5.stl",
+      "bytes": 684,
+      "sha256": "064f8e3649dd2bbaf0e5dbee7c66d0fa5c4fcef97441b1414dd46742487b6a62"
+    },
+    {
+      "path": "internals/ENV_MainPower_C6.step",
+      "bytes": 15892,
+      "sha256": "f5f44e971b77f864544125f10c699e0556ad3abb42beb2ffbb65ab3485b7ce9f"
+    },
+    {
+      "path": "internals/ENV_MainPower_C6.stl",
+      "bytes": 684,
+      "sha256": "3301f6e489bcb1f61d433bfdc54d14598fbb029e222a7a38bebaf745338996ac"
+    },
+    {
+      "path": "internals/ENV_MainPower_C7.step",
+      "bytes": 15866,
+      "sha256": "775de980c17e8b41572906c52343f02d7169ba081c67876e6e267ffb94897954"
+    },
+    {
+      "path": "internals/ENV_MainPower_C7.stl",
+      "bytes": 684,
+      "sha256": "8c836f9582311acd5312b440e65a7a2c777e692dd3aac0c6d6b0f90379ef5b8e"
+    },
+    {
+      "path": "internals/ENV_MainPower_C8.step",
+      "bytes": 15918,
+      "sha256": "6c7b2d0d2c62c5ac83c80801cdfed848a7f85d7853c9381a7956719e1703e9c2"
+    },
+    {
+      "path": "internals/ENV_MainPower_C8.stl",
+      "bytes": 684,
+      "sha256": "c8bd383d9b4287b635752f0cc3839e4f137dbf46cfebc88a9f29097a6a330fc3"
+    },
+    {
+      "path": "internals/ENV_MainPower_C9.step",
+      "bytes": 15915,
+      "sha256": "a0af6dba0946381b4033357e048114148e837ef28eb313b083343005e4938290"
+    },
+    {
+      "path": "internals/ENV_MainPower_C9.stl",
+      "bytes": 684,
+      "sha256": "9fff56a85c1f65fbeefc73fd4a1b70fc2d76b9fd3bf258fe0cf2ff5ce37aba55"
+    },
+    {
+      "path": "internals/ENV_MainPower_D1.step",
+      "bytes": 15897,
+      "sha256": "239c3a90a7ac20f58af875bad196596c4fbc40311cdba39a753435b356b4bd95"
+    },
+    {
+      "path": "internals/ENV_MainPower_D1.stl",
+      "bytes": 684,
+      "sha256": "8a77377d3491ae285ae15868a9c4784f2f9f50692de7fed3add3dce4e1f5de01"
+    },
+    {
+      "path": "internals/ENV_MainPower_D2.step",
+      "bytes": 15905,
+      "sha256": "ad334c12a576e28f88c9a2230576f1c161856a8f38456c876f096b794d2127fb"
+    },
+    {
+      "path": "internals/ENV_MainPower_D2.stl",
+      "bytes": 684,
+      "sha256": "42153acfdb67c8af40ef66c4f49c17ac8ad5ca5da9de40a9b59f314ab11a392b"
+    },
+    {
+      "path": "internals/ENV_MainPower_D3.step",
+      "bytes": 15905,
+      "sha256": "0900a131034f8d2635f999cdb557f5c08bc605c9e5c52d8609bbfdcd4629b283"
+    },
+    {
+      "path": "internals/ENV_MainPower_D3.stl",
+      "bytes": 684,
+      "sha256": "689759305972051aa94f1ba7a5686f25988e0f768894d593dc22d54635d960aa"
+    },
+    {
+      "path": "internals/ENV_MainPower_D4.step",
+      "bytes": 15901,
+      "sha256": "e2f7bc0b8e00dc69bfed50d65555b898d0deac899fa4702428a98ed393bed6c7"
+    },
+    {
+      "path": "internals/ENV_MainPower_D4.stl",
+      "bytes": 684,
+      "sha256": "c79ebe56d0e309e21ecef0bf4d543ece14b2acad7dcd4a98700c6a02e7f5d25a"
+    },
+    {
+      "path": "internals/ENV_MainPower_FB1.step",
+      "bytes": 15910,
+      "sha256": "5a446a877e67e947e8b4921bbca7b75b8fe0f7b012108d39a99b5aaf6e1aaa4d"
+    },
+    {
+      "path": "internals/ENV_MainPower_FB1.stl",
+      "bytes": 684,
+      "sha256": "04ecff450497da0f7fe0903aa7590a3ff76de0bfb783b0ae70121def534c0937"
+    },
+    {
+      "path": "internals/ENV_MainPower_J1.step",
+      "bytes": 15907,
+      "sha256": "d647a29133fb6258aa93110dc2530e34d0423adb2b657102d266e7fd6cafdb0e"
+    },
+    {
+      "path": "internals/ENV_MainPower_J1.stl",
+      "bytes": 684,
+      "sha256": "980a0518f84a93fae3da76a788e6e6986219f5bf1f4b4e322746c15ff439fe9f"
+    },
+    {
+      "path": "internals/ENV_MainPower_J2.step",
+      "bytes": 15574,
+      "sha256": "b8669c59c6f948a52350fb991774e6a0b03c33707048eaaa55cbbbd745721203"
+    },
+    {
+      "path": "internals/ENV_MainPower_J2.stl",
+      "bytes": 684,
+      "sha256": "cbc5dfac719165089b60780d279a7115716e113daf395c0f44843c5acc2321fc"
+    },
+    {
+      "path": "internals/ENV_MainPower_J3.step",
+      "bytes": 15883,
+      "sha256": "8b01e18746d55f55aee281dbb450d1715d46ffb1dc5e739cd51942575143a493"
+    },
+    {
+      "path": "internals/ENV_MainPower_J3.stl",
+      "bytes": 684,
+      "sha256": "ddfae0a5c2954abc2945c64ee83f72b07889f234b5e877d787bf385d1c7dbc58"
+    },
+    {
+      "path": "internals/ENV_MainPower_L1.step",
+      "bytes": 15908,
+      "sha256": "3d0aa963f8ab9659beb7e1c9c8350c6b96ffa97c041259b96b9ee28a45a9b663"
+    },
+    {
+      "path": "internals/ENV_MainPower_L1.stl",
+      "bytes": 684,
+      "sha256": "5a48fd624fd60a8277f911194ed69b570d6dc1180333e8d4b9c992f3a9ed5671"
+    },
+    {
+      "path": "internals/ENV_MainPower_LED1.step",
+      "bytes": 15875,
+      "sha256": "6af6d4663a572ebffe3f48461a5bfb7c13ed453ce4af36da44f74729bb96f86f"
+    },
+    {
+      "path": "internals/ENV_MainPower_LED1.stl",
+      "bytes": 684,
+      "sha256": "42dcd9aa384181dccdf2b2e2b51c9a3a3ddb650c39a3c5fee8d7cfad999e8c58"
+    },
+    {
+      "path": "internals/ENV_MainPower_Q1.step",
+      "bytes": 15871,
+      "sha256": "1a6b2f7e2af2201f463c9cf4645f377933e079b8c5d757166fd4938d6afccafe"
+    },
+    {
+      "path": "internals/ENV_MainPower_Q1.stl",
+      "bytes": 684,
+      "sha256": "68cc9420f76267fe50a7c584fcb7f21d2d8138c71245d5e1f5784b3f609486d2"
+    },
+    {
+      "path": "internals/ENV_MainPower_Q2.step",
+      "bytes": 15862,
+      "sha256": "dc10c2da395bfc98fe73ac0b4f66863ccd99593491b148d61011f7c0fe9686ba"
+    },
+    {
+      "path": "internals/ENV_MainPower_Q2.stl",
+      "bytes": 684,
+      "sha256": "c77b69dc2ba8b768c5aa743673c7a9b70877554aed550dab745e6811593ab413"
+    },
+    {
+      "path": "internals/ENV_MainPower_R1.step",
+      "bytes": 15854,
+      "sha256": "9ff8c179a7ef343f461ae7db0ec354fa0600d2c824193fa814ad3d0dd4c7329d"
+    },
+    {
+      "path": "internals/ENV_MainPower_R1.stl",
+      "bytes": 684,
+      "sha256": "308159b64697aaca7054a71e8f4ba4954b9824844a05e566a6bf0b72e5af38af"
+    },
+    {
+      "path": "internals/ENV_MainPower_R10.step",
+      "bytes": 15871,
+      "sha256": "86f6096e089970d042632dbc93f5a2aa32507185a3cf2be10c4bbb043773c6b0"
+    },
+    {
+      "path": "internals/ENV_MainPower_R10.stl",
+      "bytes": 684,
+      "sha256": "4dff9bb35abb4c4538821c9ec113cdc4aa102a66f4533a5079d0e92c5717eb27"
+    },
+    {
+      "path": "internals/ENV_MainPower_R11.step",
+      "bytes": 15871,
+      "sha256": "fac653a3379e6484c0392faedb9ab4601ca5572fc8a725a48a836efe973acbba"
+    },
+    {
+      "path": "internals/ENV_MainPower_R11.stl",
+      "bytes": 684,
+      "sha256": "00ef81088fab6ea4f23d2d8029d4d4b70cd9af7dd3b980caa773405dd17b3169"
+    },
+    {
+      "path": "internals/ENV_MainPower_R12.step",
+      "bytes": 15862,
+      "sha256": "54ec0a3bb33a2a86531226c5ff23b762967f16419ef7ba57389028537597ef10"
+    },
+    {
+      "path": "internals/ENV_MainPower_R12.stl",
+      "bytes": 684,
+      "sha256": "a8d4f9506a372cbf45586b4b4adf3e1aea37744abd55f668d3d60e90bc47f3e9"
+    },
+    {
+      "path": "internals/ENV_MainPower_R13.step",
+      "bytes": 15871,
+      "sha256": "b5b017be214335f33f7c948089e517f6544d572ebb4d1442475978e6aeb4ab27"
+    },
+    {
+      "path": "internals/ENV_MainPower_R13.stl",
+      "bytes": 684,
+      "sha256": "e91bfe291e213478bc36188ec2c47edc3b738f7ad27e75af1aabacc53124181f"
+    },
+    {
+      "path": "internals/ENV_MainPower_R14.step",
+      "bytes": 15889,
+      "sha256": "e272bc6025dc8117f274b6f62a14cade9403b00cc0f55b606059c2f5b0bb2f35"
+    },
+    {
+      "path": "internals/ENV_MainPower_R14.stl",
+      "bytes": 684,
+      "sha256": "dfba6727c0ff8228f8fc00106e127af9d946287be1bd209b3767ace69adcf994"
+    },
+    {
+      "path": "internals/ENV_MainPower_R15.step",
+      "bytes": 15871,
+      "sha256": "001682b26db1399a076b94e036140a256ba3a4571856514d6dce67adaee956d4"
+    },
+    {
+      "path": "internals/ENV_MainPower_R15.stl",
+      "bytes": 684,
+      "sha256": "893a80dbef9e0dc9955741b9828d4c13976a327c97a59c81f50b16b3e94f115f"
+    },
+    {
+      "path": "internals/ENV_MainPower_R16.step",
+      "bytes": 15880,
+      "sha256": "b538a99ab6bc16e68260c86f68b9fe3d9c2ae02e156d6fde46c091885923fd9e"
+    },
+    {
+      "path": "internals/ENV_MainPower_R16.stl",
+      "bytes": 684,
+      "sha256": "c35698e4e87ee9fc49e705c91a916bbd95076d0adb2e6eecf7059f2eaa00d1eb"
+    },
+    {
+      "path": "internals/ENV_MainPower_R17.step",
+      "bytes": 15854,
+      "sha256": "c22b96582b2115eedff2883daa52b118ff396bf2345d5edb85ee694c1f9da00c"
+    },
+    {
+      "path": "internals/ENV_MainPower_R17.stl",
+      "bytes": 684,
+      "sha256": "513efc6b32a022aaf37761864a57a563d50064c26ee416cf9a1036de5013f8e3"
+    },
+    {
+      "path": "internals/ENV_MainPower_R18.step",
+      "bytes": 15854,
+      "sha256": "e1e453ee884d3d04e638361befcb7a787ca7de467c4e075732601dbac8381816"
+    },
+    {
+      "path": "internals/ENV_MainPower_R18.stl",
+      "bytes": 684,
+      "sha256": "948435e00bd20d51ddc394dff38d193f5cd48f70ce8dfe98c0c44f3bac14a940"
+    },
+    {
+      "path": "internals/ENV_MainPower_R2.step",
+      "bytes": 15854,
+      "sha256": "002c0d06e083f7caf9f583a70c00795190b12517b19c5ab117026fd175700c97"
+    },
+    {
+      "path": "internals/ENV_MainPower_R2.stl",
+      "bytes": 684,
+      "sha256": "b83b34e63082dce492aadcdfe3bbfef141177eecc0f3b13ce0827523cae648b9"
+    },
+    {
+      "path": "internals/ENV_MainPower_R21.step",
+      "bytes": 15836,
+      "sha256": "8e75061ddc5d0363a8cb712d50cfebbd86670f69f2ba0511e20814cabbacc06e"
+    },
+    {
+      "path": "internals/ENV_MainPower_R21.stl",
+      "bytes": 684,
+      "sha256": "0b055ada3eef6a275a879f0af2b5048128490164e15e62fb87821791bb0413bf"
+    },
+    {
+      "path": "internals/ENV_MainPower_R22.step",
+      "bytes": 15836,
+      "sha256": "3c373b69612173a0f7a2d19dc3f4f2abdbfaabb9de34e2331233f1d609f6910b"
+    },
+    {
+      "path": "internals/ENV_MainPower_R22.stl",
+      "bytes": 684,
+      "sha256": "eac5e2a674ba60cca01e5b9c92185eb85a11fcc2fb5b9bbfe6cfd3645dec7275"
+    },
+    {
+      "path": "internals/ENV_MainPower_R23.step",
+      "bytes": 15854,
+      "sha256": "edbeef1f080e6b327ce0c06ee96c71cf3c8393160253ba8421e5e1d035b8c82c"
+    },
+    {
+      "path": "internals/ENV_MainPower_R23.stl",
+      "bytes": 684,
+      "sha256": "729437568ea3a7554d3cc08a0636140e0416e384a6d4425200172120c1d4bc86"
+    },
+    {
+      "path": "internals/ENV_MainPower_R24.step",
+      "bytes": 15845,
+      "sha256": "e9ab3845ebed5040ab41b739b30274c6c23d5046b2c6fd9ad8977fc083f307a7"
+    },
+    {
+      "path": "internals/ENV_MainPower_R24.stl",
+      "bytes": 684,
+      "sha256": "5ac23062e63e7c949748d18662e5b122ac1144863e557347277ab3dc00940835"
+    },
+    {
+      "path": "internals/ENV_MainPower_R25.step",
+      "bytes": 15871,
+      "sha256": "bca6bce67f25b40cc84d1f320cceceadfac23261c14fd0f67dd475f018fdce51"
+    },
+    {
+      "path": "internals/ENV_MainPower_R25.stl",
+      "bytes": 684,
+      "sha256": "d5d058979a4afe2e35ba0d11567b90503a2eea2aac1559f5355cbf421391fcad"
+    },
+    {
+      "path": "internals/ENV_MainPower_R26.step",
+      "bytes": 15845,
+      "sha256": "9879e464fe58ed476bdbcf450e3d6bbe70cb033c6cf74c233edc5de702194423"
+    },
+    {
+      "path": "internals/ENV_MainPower_R26.stl",
+      "bytes": 684,
+      "sha256": "67944a4638217b8950f7c3f2acdb74bee16145553850b6f3312512c173868c5f"
+    },
+    {
+      "path": "internals/ENV_MainPower_R27.step",
+      "bytes": 15854,
+      "sha256": "5757ce65603e962b83ab76aec037cc4ba1caf785aec848965197b1b3db24f7c2"
+    },
+    {
+      "path": "internals/ENV_MainPower_R27.stl",
+      "bytes": 684,
+      "sha256": "4cbab69a726d1265475996ca9f287ceffdb8539dce09981543a8dfe1da5dec7b"
+    },
+    {
+      "path": "internals/ENV_MainPower_R28.step",
+      "bytes": 15854,
+      "sha256": "db4221bc158d3302805accd86007b612dcbcda508e7f06c0469b252d83f974c2"
+    },
+    {
+      "path": "internals/ENV_MainPower_R28.stl",
+      "bytes": 684,
+      "sha256": "7adc0f8961b45e30913e138079158a96c144028f34f4053d7dd837f6b1c861a1"
+    },
+    {
+      "path": "internals/ENV_MainPower_R29.step",
+      "bytes": 15854,
+      "sha256": "d973950da91bf817bd5bcc8e15a456b31cf596d4429e166afb2ae2544c1ac898"
+    },
+    {
+      "path": "internals/ENV_MainPower_R29.stl",
+      "bytes": 684,
+      "sha256": "919876aed8af95f56246c2f9d36a3a37929000a6ba862b1d75cdc82b0230d70c"
+    },
+    {
+      "path": "internals/ENV_MainPower_R3.step",
+      "bytes": 15845,
+      "sha256": "75c51f349e3c4f51c2ecd572579c677ebd9fc52312ad40b15b679891459728c4"
+    },
+    {
+      "path": "internals/ENV_MainPower_R3.stl",
+      "bytes": 684,
+      "sha256": "dfcfbc3a1d74b7404575823ebc307dc1a27d718bde4615f17a2bb5014e467016"
+    },
+    {
+      "path": "internals/ENV_MainPower_R30.step",
+      "bytes": 15880,
+      "sha256": "b5e5e61fe1f7d788a2df5c8255b43eeb8d4760c2928b6497ce9667f3f41a0ece"
+    },
+    {
+      "path": "internals/ENV_MainPower_R30.stl",
+      "bytes": 684,
+      "sha256": "f77498cd82af6b6c019edfb19f09a27b4e8f9eabfc1576983946321c784b0ab9"
+    },
+    {
+      "path": "internals/ENV_MainPower_R31.step",
+      "bytes": 15819,
+      "sha256": "5cadb249657f2feb348e71c5d602e7105d1f4ec29c0c2c3c2a7aabc5d1460129"
+    },
+    {
+      "path": "internals/ENV_MainPower_R31.stl",
+      "bytes": 684,
+      "sha256": "850e24141a21714d0bea317ddc88e95427576906d47f7919a7ba372ad8aa06ec"
+    },
+    {
+      "path": "internals/ENV_MainPower_R32.step",
+      "bytes": 15871,
+      "sha256": "7615f63be1d438a481d3d7843cc00620c6e86c61cbfa284a4f5f05f001a75ad2"
+    },
+    {
+      "path": "internals/ENV_MainPower_R32.stl",
+      "bytes": 684,
+      "sha256": "1a87feb632aa062ebb212757a0195e0f8e1b88ef6f6d961df099e7d5482dc7fd"
+    },
+    {
+      "path": "internals/ENV_MainPower_R33.step",
+      "bytes": 15897,
+      "sha256": "a83e1e567c229ca8c836e41a0cffcbf1e08d8c2824ca758f3e1b844d0f1df0c4"
+    },
+    {
+      "path": "internals/ENV_MainPower_R33.stl",
+      "bytes": 684,
+      "sha256": "f381587aa1224d0af15d1df4d5c145bf5ab3bbc9f04f4e74b398a510ba11ebe8"
+    },
+    {
+      "path": "internals/ENV_MainPower_R34.step",
+      "bytes": 15880,
+      "sha256": "fc794973379337e0b683f8ae09987bad95a9581c1cef1765bd99de01e44fb65d"
+    },
+    {
+      "path": "internals/ENV_MainPower_R34.stl",
+      "bytes": 684,
+      "sha256": "4760d9cbfc8200fb81b12085e04301e19ab798f8b2861bfa1e7a8722349fd54d"
+    },
+    {
+      "path": "internals/ENV_MainPower_R35.step",
+      "bytes": 15880,
+      "sha256": "9d3527c5ac86b5311e6762cb7ab0887c86b4aadb8eb4156eb6f0c94ed9891786"
+    },
+    {
+      "path": "internals/ENV_MainPower_R35.stl",
+      "bytes": 684,
+      "sha256": "672b7e41da5211d9b7705a578397f7241ad2113e583943c0f42abfeaf682d138"
+    },
+    {
+      "path": "internals/ENV_MainPower_R36.step",
+      "bytes": 15854,
+      "sha256": "9d05fcfa35935da9fee853eca3de59e3338646789a97bffadc38487d819e21f6"
+    },
+    {
+      "path": "internals/ENV_MainPower_R36.stl",
+      "bytes": 684,
+      "sha256": "78e2c8b82fbbafc74f0bea61579dbcd9692b56a7f7f966ea9f914c4e9c313efe"
+    },
+    {
+      "path": "internals/ENV_MainPower_R37.step",
+      "bytes": 15854,
+      "sha256": "e12a9785b7487a06cb9c936a9ffeaf2889aa5b342aacbcd0a913d8f7b88be9e2"
+    },
+    {
+      "path": "internals/ENV_MainPower_R37.stl",
+      "bytes": 684,
+      "sha256": "6122e255372d057a070407092b3f9c35aa06714ff4d814eb0b0b3adee8344313"
+    },
+    {
+      "path": "internals/ENV_MainPower_R38.step",
+      "bytes": 15880,
+      "sha256": "32bf5aaff189afed5bd51a8e371df094289db42202b36b55d53fc5a941f9e14e"
+    },
+    {
+      "path": "internals/ENV_MainPower_R38.stl",
+      "bytes": 684,
+      "sha256": "58f72e2c3081af8b5c4986835e2d7d6d22f612a88bebcc6df9beb6e6ec00942c"
+    },
+    {
+      "path": "internals/ENV_MainPower_R39.step",
+      "bytes": 15880,
+      "sha256": "8cfd9fe3ffeda788e45957cf7cb3682bb68f07b3a1d0443ae9beb8d92ac3a5e3"
+    },
+    {
+      "path": "internals/ENV_MainPower_R39.stl",
+      "bytes": 684,
+      "sha256": "c05b0acd059878b613350e0cfe3b232c7564304abfc64a2a75f2dbf74b925fde"
+    },
+    {
+      "path": "internals/ENV_MainPower_R4.step",
+      "bytes": 15871,
+      "sha256": "edf8bd0d080b709c6b4506d73cb7caaae6265e008af9b16dc30d5201f83a048d"
+    },
+    {
+      "path": "internals/ENV_MainPower_R4.stl",
+      "bytes": 684,
+      "sha256": "ce6df8fa32e45bdf32e52d75d4262413588c19ba2f08fb13b6eaedc48174a844"
+    },
+    {
+      "path": "internals/ENV_MainPower_R40.step",
+      "bytes": 15836,
+      "sha256": "c79956f20620d8f950e4d241fb628aac95b6aa5a4e2979a2b0121a04a9b1e7a5"
+    },
+    {
+      "path": "internals/ENV_MainPower_R40.stl",
+      "bytes": 684,
+      "sha256": "0f5703c6cb010a5516baa65958bf999077653367692a5af4c88c5a5403f8ae65"
+    },
+    {
+      "path": "internals/ENV_MainPower_R41.step",
+      "bytes": 15845,
+      "sha256": "0b88e27e28390d14eecc7f500804abedf54db63e75dd2658f1a8fe6436e6789c"
+    },
+    {
+      "path": "internals/ENV_MainPower_R41.stl",
+      "bytes": 684,
+      "sha256": "1268fac90a13feda9e7b33a6c340b64d42ef9dff87ad55eb0de8ca2550bbc8af"
+    },
+    {
+      "path": "internals/ENV_MainPower_R42.step",
+      "bytes": 15845,
+      "sha256": "3f09a711858724057bf1787ae427f672503c6a818ed3e271e0a013de001fb3c1"
+    },
+    {
+      "path": "internals/ENV_MainPower_R42.stl",
+      "bytes": 684,
+      "sha256": "0d2459bfe56b71eea5469e98a7c46cfbb5337f3f3341b562a680ce319d94f128"
+    },
+    {
+      "path": "internals/ENV_MainPower_R43.step",
+      "bytes": 15897,
+      "sha256": "30cfe05f9a049736eb3a5e75e30c694c950999394e3a5d37038fc5a024e07a6b"
+    },
+    {
+      "path": "internals/ENV_MainPower_R43.stl",
+      "bytes": 684,
+      "sha256": "5e98409161389a5c38da90f75439dbc18ac4172586dad54a1aaaf9cbedaec784"
+    },
+    {
+      "path": "internals/ENV_MainPower_R44.step",
+      "bytes": 15871,
+      "sha256": "d347d8c4fa7ed41a2ed915b068ba23591413b6a79780927ee6fd70e4f862f07e"
+    },
+    {
+      "path": "internals/ENV_MainPower_R44.stl",
+      "bytes": 684,
+      "sha256": "cb775cb0b16a636bb999409b0e751b62e540c225e078d71810c02893b90618cf"
+    },
+    {
+      "path": "internals/ENV_MainPower_R5.step",
+      "bytes": 15871,
+      "sha256": "5cb5167c69b691e2021cc50cd466e2e2500428f327a32d82554fe84afa3cd0f4"
+    },
+    {
+      "path": "internals/ENV_MainPower_R5.stl",
+      "bytes": 684,
+      "sha256": "d45fa78a470db4374538204260bab64cc63540348f51507170ee744d052b0be4"
+    },
+    {
+      "path": "internals/ENV_MainPower_R6.step",
+      "bytes": 15871,
+      "sha256": "57609d990f2f69396a4769e3aec32ed92c178d65b498f5111bbb2d629a376719"
+    },
+    {
+      "path": "internals/ENV_MainPower_R6.stl",
+      "bytes": 684,
+      "sha256": "dc43df4db7ec10f25490693cc4af2eaeb0cf42f76cdb79d9554cee83b3e0d356"
+    },
+    {
+      "path": "internals/ENV_MainPower_R7.step",
+      "bytes": 15897,
+      "sha256": "08ea659489d771373015f0a706e03804ff10331ca98767fbd38bdbc5d36e168d"
+    },
+    {
+      "path": "internals/ENV_MainPower_R7.stl",
+      "bytes": 684,
+      "sha256": "181212e9a7f1dbda52eb98d161f9ac133d162bbc7f180e89328b4a877b72143a"
+    },
+    {
+      "path": "internals/ENV_MainPower_R8.step",
+      "bytes": 15871,
+      "sha256": "3ee66701ee26ef1dbf34353fc126f51631f861f4d46b9ac7791f4b3af6727e37"
+    },
+    {
+      "path": "internals/ENV_MainPower_R8.stl",
+      "bytes": 684,
+      "sha256": "51dd2e7def47b0fb2eceb1f7685777147cacd121c651f877169309ff15461a00"
+    },
+    {
+      "path": "internals/ENV_MainPower_R9.step",
+      "bytes": 15871,
+      "sha256": "0377cc9f0340bd4e92c03dfbae7959048367ab7e891ca8c5390dde58cbce3b18"
+    },
+    {
+      "path": "internals/ENV_MainPower_R9.stl",
+      "bytes": 684,
+      "sha256": "c1ebc593d3ee63cc716324238d0244dd83378930b7b77640084248e6bdfe1769"
+    },
+    {
+      "path": "internals/ENV_MainPower_SW1.step",
+      "bytes": 15905,
+      "sha256": "a5e9a6941f96af6063398b16369f7fafeedf9a6ce3a80f7bdd3351225791b096"
+    },
+    {
+      "path": "internals/ENV_MainPower_SW1.stl",
+      "bytes": 684,
+      "sha256": "a3c8595c398349929eaee939fbb6d24f55438f3f3cf54735c00e057bc55af9ac"
+    },
+    {
+      "path": "internals/ENV_MainPower_SW2.step",
+      "bytes": 15931,
+      "sha256": "980188064de9b3eab0eb2eeb995a95b2831561fd64653999713fe1a1dd71bf85"
+    },
+    {
+      "path": "internals/ENV_MainPower_SW2.stl",
+      "bytes": 684,
+      "sha256": "ef9caf68aa8a245eb952662b0bebb06296b24968f42dcb965ef3e8e320135c68"
+    },
+    {
+      "path": "internals/ENV_MainPower_SW3.step",
+      "bytes": 15931,
+      "sha256": "a4d215cb2ff34279df6dbe3b08bb8aaa1d21c6bdc3d1c15d8017370d56e566cb"
+    },
+    {
+      "path": "internals/ENV_MainPower_SW3.stl",
+      "bytes": 684,
+      "sha256": "6e9095e6f3dd197a9dc30f7bd09118211283e47907abd70066611eb23f91e846"
+    },
+    {
+      "path": "internals/ENV_MainPower_SW4.step",
+      "bytes": 15935,
+      "sha256": "4848a44061a616c917180a4348b7a158a33dc1c219a04834326b280879fd780f"
+    },
+    {
+      "path": "internals/ENV_MainPower_SW4.stl",
+      "bytes": 684,
+      "sha256": "107dc6bfe7b4185605a32ddfa3774b7b702bfacebe1bcf4144e5bb453a9a51df"
+    },
+    {
+      "path": "internals/ENV_MainPower_U1.step",
+      "bytes": 15868,
+      "sha256": "8cf2029df764b07440177e229f7df2f7eb65e26da5554eba02568a065840235e"
+    },
+    {
+      "path": "internals/ENV_MainPower_U1.stl",
+      "bytes": 684,
+      "sha256": "1d69b0773f31bcf92bcfc1851a6e583c4d566b96076085a1d116c34b31763651"
+    },
+    {
+      "path": "internals/ENV_MainPower_U2.step",
+      "bytes": 15878,
+      "sha256": "570766e653954e7cd720a78b184832f04d9c6370707f208adb288985a905586b"
+    },
+    {
+      "path": "internals/ENV_MainPower_U2.stl",
+      "bytes": 684,
+      "sha256": "4ae9e0cae5d3bd3b65aea010ea3c93b6da6b7a8400672c5941388b9e127d1610"
+    },
+    {
+      "path": "internals/ENV_MainPower_U4.step",
+      "bytes": 15900,
+      "sha256": "998570d7d5768637c2cff772e340fcca76389e46fac463c35dfa907af7cb024e"
+    },
+    {
+      "path": "internals/ENV_MainPower_U4.stl",
+      "bytes": 684,
+      "sha256": "ba199d42d2bf620a918e117be62321158429ee504851c02731d2bce2fe1b5ca2"
+    },
+    {
+      "path": "internals/ENV_MainPower_U5.step",
+      "bytes": 15852,
+      "sha256": "0454199762789968fbe17fd02933850281a6dff2923bdeb2bd55fd0d55223de3"
+    },
+    {
+      "path": "internals/ENV_MainPower_U5.stl",
+      "bytes": 684,
+      "sha256": "72d2ab5a5846086193b67b60218878604a80b4ecb0669f30d813cdf1e415571d"
+    },
+    {
+      "path": "internals/ENV_MainPower_U6.step",
+      "bytes": 15899,
+      "sha256": "ddbf83735fafc0c523932c61a792234b2818aeda32887b08a20fdd4c48ad7432"
+    },
+    {
+      "path": "internals/ENV_MainPower_U6.stl",
+      "bytes": 684,
+      "sha256": "97caf7151c1734b9e243a0fb576bae6fbab8e5ec7bfc7e2285cab361a796ba8a"
+    },
+    {
+      "path": "internals/ENV_MainPower_U7.step",
+      "bytes": 15810,
+      "sha256": "4c6ce34d48cf6030dd5d2a3a8bc16dea3c851993cb6737ade85ff0bc7e3cd06e"
+    },
+    {
+      "path": "internals/ENV_MainPower_U7.stl",
+      "bytes": 684,
+      "sha256": "6baed1a97ec5f55a4383ca7d6574341c2d8b6c2d0ddde37a088a8c4fe6b81ea9"
+    },
+    {
+      "path": "internals/H4_01_fixed_inner_carrier_cup.step",
+      "bytes": 1207341,
+      "sha256": "31b4c2c471948e66e8c9bb91770b27195ee209ea9d7ff1e1b995cf1458fd7a15"
+    },
+    {
+      "path": "internals/H4_01_fixed_inner_carrier_cup.stl",
+      "bytes": 1302784,
+      "sha256": "f00812f5eb162acca7b0363f07e5252b8f9efa365c3538bc3499241794b998ea"
+    },
+    {
+      "path": "internals/H4_02_removable_audio_stand_cradle.step",
+      "bytes": 696440,
+      "sha256": "081224e488b466d501eb799db46a695161d2bebc3bfcf98e7227261523e70553"
+    },
+    {
+      "path": "internals/H4_02_removable_audio_stand_cradle.stl",
+      "bytes": 706984,
+      "sha256": "7f7bfb92261feabb3a4ecbc5cbc788353ea3370b0af3760622ba4dc2abd7cade"
+    },
+    {
+      "path": "internals/H4_10_main_nylon_nut_-1_-11.step",
+      "bytes": 28226,
+      "sha256": "754a1b492e2e09382a0e3c4c29b35d2f8f77fe59d40c699f791e7f92a0f8bcda"
+    },
+    {
+      "path": "internals/H4_10_main_nylon_nut_-1_-11.stl",
+      "bytes": 26484,
+      "sha256": "d3cefc326705bb2cb02dc464715e2217474ca85c691fe1d391ee4f96eb5036db"
+    },
+    {
+      "path": "internals/H4_10_main_nylon_nut_-1_21.step",
+      "bytes": 28194,
+      "sha256": "17c6e3e850306c7ff97e25a6ceaf9e0e91d678573ee0bf088bfb1ed80ec0c3f9"
+    },
+    {
+      "path": "internals/H4_10_main_nylon_nut_-1_21.stl",
+      "bytes": 26484,
+      "sha256": "0ffad2223e75047060092027e364af58d0eee9ad067913eeab4236bdc7832e8c"
+    },
+    {
+      "path": "internals/H4_10_main_nylon_nut_1_-11.step",
+      "bytes": 28218,
+      "sha256": "a8ea449dbfc403e5cab06acb7c28ee7ce967ad87ca72f7d461b0707ee6fc5998"
+    },
+    {
+      "path": "internals/H4_10_main_nylon_nut_1_-11.stl",
+      "bytes": 26484,
+      "sha256": "958b582e7bb53df33c994776eceda43ed990f08b1c8098582142aa1809d50bb3"
+    },
+    {
+      "path": "internals/H4_10_main_nylon_nut_1_21.step",
+      "bytes": 28186,
+      "sha256": "f5111f75955b5bd30808ae9a9dac4bb142e149127fa97802628aa53ba3dcd602"
+    },
+    {
+      "path": "internals/H4_10_main_nylon_nut_1_21.stl",
+      "bytes": 26484,
+      "sha256": "471e27b8df7f34ab26f6399fa208cbfcd68bfcc23de3d342067c215221ef47c8"
+    },
+    {
+      "path": "internals/H4_11_main_nylon_screw_-1_-11.step",
+      "bytes": 26395,
+      "sha256": "490b4ac414e70f19bfed0246c0e691d7a0255e9b11d1bcb0786d5c14b934d043"
+    },
+    {
+      "path": "internals/H4_11_main_nylon_screw_-1_-11.stl",
+      "bytes": 50984,
+      "sha256": "9237f2451c845ffdd0ac3d6cbf3872fde37b0428d4042d42c9418cd47f740668"
+    },
+    {
+      "path": "internals/H4_11_main_nylon_screw_-1_21.step",
+      "bytes": 26424,
+      "sha256": "def941cefaf601f8fa540ec0d835b7832467a946769a7ed079798d03690f0ee1"
+    },
+    {
+      "path": "internals/H4_11_main_nylon_screw_-1_21.stl",
+      "bytes": 50984,
+      "sha256": "30a182ee14cf8aa3ca7c8ef8ddd899fee75f707266205c303a25876b10050a0a"
+    },
+    {
+      "path": "internals/H4_11_main_nylon_screw_1_-11.step",
+      "bytes": 26364,
+      "sha256": "70dbf8eeb40dc8e1eebb563cb45a9cec71ce5cbc5d792c5f7933baf51d0ae045"
+    },
+    {
+      "path": "internals/H4_11_main_nylon_screw_1_-11.stl",
+      "bytes": 50984,
+      "sha256": "c8d921541a9c2c9c2938944e10a0828a73347717c1f078b09207b81bcb5c70e4"
+    },
+    {
+      "path": "internals/H4_11_main_nylon_screw_1_21.step",
+      "bytes": 26393,
+      "sha256": "26c05c370892c1900e8d3029f9c9f62d180474bc13385f9b4c3d5cecc11f3744"
+    },
+    {
+      "path": "internals/H4_11_main_nylon_screw_1_21.stl",
+      "bytes": 50984,
+      "sha256": "a010984f708e76913588c1e272ed284dbeda13a7728b9c7d18ea2be2f6b5639e"
+    },
+    {
+      "path": "internals/H4_12_cradle_nut_-1_107.step",
+      "bytes": 28249,
+      "sha256": "08374172b3ee9485af5167d982287d42f224e78ed17169cfa54380a7914dde83"
+    },
+    {
+      "path": "internals/H4_12_cradle_nut_-1_107.stl",
+      "bytes": 26484,
+      "sha256": "b76484a0edf37574eac1fb5499377b5a3c2cd23f1cd995b9c61108fe299df112"
+    },
+    {
+      "path": "internals/H4_12_cradle_nut_-1_91.step",
+      "bytes": 28085,
+      "sha256": "3d91360b067948c6862d8864fa9fde33d58f62d63251e7ff9b6e97c70b9c9859"
+    },
+    {
+      "path": "internals/H4_12_cradle_nut_-1_91.stl",
+      "bytes": 26484,
+      "sha256": "e40742b524ebadab1dd19fdb1cde2482000742422f4a1c593c5b32488c0cc17c"
+    },
+    {
+      "path": "internals/H4_12_cradle_nut_1_107.step",
+      "bytes": 28241,
+      "sha256": "b81500d8a9b46c057959ad442bccf437de2bec06386002b48944e6199567496d"
+    },
+    {
+      "path": "internals/H4_12_cradle_nut_1_107.stl",
+      "bytes": 26484,
+      "sha256": "f50a5e578f93429c4745daa31c44c04c8b4be5ce0836c85aecb7e7cfa50fe89e"
+    },
+    {
+      "path": "internals/H4_12_cradle_nut_1_91.step",
+      "bytes": 28077,
+      "sha256": "40ef7030e855faebfddd11cb08d8c55b5c13b35d86223b2261b294884504a00f"
+    },
+    {
+      "path": "internals/H4_12_cradle_nut_1_91.stl",
+      "bytes": 26484,
+      "sha256": "16ed8ccf51d46230d7248418d2ecb59314dfd9cee0231a0e74481717b24aa42b"
+    },
+    {
+      "path": "internals/H4_13_cradle_M2x10_-1_107.step",
+      "bytes": 9575,
+      "sha256": "318c33598811a09ef7e40cfc387e21af16077e27fc8a4aa3e8127dacd75e860c"
+    },
+    {
+      "path": "internals/H4_13_cradle_M2x10_-1_107.stl",
+      "bytes": 50284,
+      "sha256": "674a1dbc011cb76c8b2bf5326d22733a2aa3c7ecc06a323b718a972dec0e2163"
+    },
+    {
+      "path": "internals/H4_13_cradle_M2x10_-1_91.step",
+      "bytes": 9560,
+      "sha256": "a6c2766afe365832badb157a8198392fd01ab8d969d42c9240198f05de28d2a1"
+    },
+    {
+      "path": "internals/H4_13_cradle_M2x10_-1_91.stl",
+      "bytes": 50284,
+      "sha256": "e2b3ccf6dc932cf98f1996e7f258dbe6f57cfeb0f990a82c450b0a46e1af025b"
+    },
+    {
+      "path": "internals/H4_13_cradle_M2x10_1_107.step",
+      "bytes": 9560,
+      "sha256": "af9a6314ab8ef05c9259673caa3c3651314a9922acad7990688d0877a376f5eb"
+    },
+    {
+      "path": "internals/H4_13_cradle_M2x10_1_107.stl",
+      "bytes": 50284,
+      "sha256": "74e6a905cf0b90a35b9ce6cd7558f1496054106ed2f93a08055d1bfe95c3701e"
+    },
+    {
+      "path": "internals/H4_13_cradle_M2x10_1_91.step",
+      "bytes": 9545,
+      "sha256": "9ac88762dc87be1c52a822b6b74e95c54be57e7c1cf429cf7d7e55f6ddd4b868"
+    },
+    {
+      "path": "internals/H4_13_cradle_M2x10_1_91.stl",
+      "bytes": 50284,
+      "sha256": "07f79fe36f64f42d3de1805be1be462a54fb902f6f02160810477e163fb2d87e"
+    },
+    {
+      "path": "internals/H4_14_audio_nut_-13_-9.step",
+      "bytes": 28186,
+      "sha256": "27909f69a2c17a790175e5b5de004a847e44bf1d0ea6f710a565e91de8d0202f"
+    },
+    {
+      "path": "internals/H4_14_audio_nut_-13_-9.stl",
+      "bytes": 26484,
+      "sha256": "64d16a2168903b5b2eacd2eea3e84ed7e12e15c41f3a554202f2778ebb4b7ee1"
+    },
+    {
+      "path": "internals/H4_14_audio_nut_-13_10.step",
+      "bytes": 28162,
+      "sha256": "ee78ca8f0b3fb0168631e46c4dae84b38939c284dcf63297341d88485e6393c2"
+    },
+    {
+      "path": "internals/H4_14_audio_nut_-13_10.stl",
+      "bytes": 26484,
+      "sha256": "d408114cb662b18ce799cb0db9f6eb6dfd885b40e6bd0445674b1d8ab7f5cfea"
+    },
+    {
+      "path": "internals/H4_14_audio_nut_13_-9.step",
+      "bytes": 28178,
+      "sha256": "07c7dc4b45ad4b73e4a6ca45d8c47de34bb7d8b4adf263919253d515c62a2fa4"
+    },
+    {
+      "path": "internals/H4_14_audio_nut_13_-9.stl",
+      "bytes": 26484,
+      "sha256": "89ec927f35bda2da385a1bdf748155fc4dfafe123b6039b59ed7a77f5defc52c"
+    },
+    {
+      "path": "internals/H4_14_audio_nut_13_10.step",
+      "bytes": 28154,
+      "sha256": "1391fa218dc629eec49161cc021c6b59f3d6acbb49f3e5a938ae87e3207595d5"
+    },
+    {
+      "path": "internals/H4_14_audio_nut_13_10.stl",
+      "bytes": 26484,
+      "sha256": "9e0f7161fcaa11d2274ba44e4d907b8b60a7ce5c06d72b0bfce94d34f9e3e7c6"
+    },
+    {
+      "path": "internals/H4_15_audio_M2x6_-13_-9.step",
+      "bytes": 9572,
+      "sha256": "23fb6a4eae46c3be9f119d245e117c7f79b1d7283bce78c5c6a9023e5f8ee51b"
+    },
+    {
+      "path": "internals/H4_15_audio_M2x6_-13_-9.stl",
+      "bytes": 50284,
+      "sha256": "ddb9b45277c35b5dc537365b9ca5fb6d470790af20a109ef4630e8a49947ec79"
+    },
+    {
+      "path": "internals/H4_15_audio_M2x6_-13_10.step",
+      "bytes": 9614,
+      "sha256": "76fe3033f6f2570804eb88a0e96ab5cf73ff6fb4fe4707d8a4d420f2bdd011fa"
+    },
+    {
+      "path": "internals/H4_15_audio_M2x6_-13_10.stl",
+      "bytes": 50284,
+      "sha256": "08763a9fa0348b2190bca3c76f89ee85b92c7e9f1d5cd63010d62d9b6e509f02"
+    },
+    {
+      "path": "internals/H4_15_audio_M2x6_13_-9.step",
+      "bytes": 9561,
+      "sha256": "f151f0bf9471987cd44b66481d09fe81e0a16841a0dc527f2b54e08f23367a49"
+    },
+    {
+      "path": "internals/H4_15_audio_M2x6_13_-9.stl",
+      "bytes": 50284,
+      "sha256": "5b96224a0b0a3d9693dc3c3b0598d3a59303a5086855ae512a413206c1516f4d"
+    },
+    {
+      "path": "internals/H4_15_audio_M2x6_13_10.step",
+      "bytes": 9603,
+      "sha256": "f20a025017a177a4237af40b21e5b7f137224a755a4277733dd12330084813fc"
+    },
+    {
+      "path": "internals/H4_15_audio_M2x6_13_10.stl",
+      "bytes": 50284,
+      "sha256": "800c04c7962fa2a60d7262e3277d5ba773fa8cc929b65b6f0b7e6b6f7d21f147"
+    },
+    {
+      "path": "internals/H4_30_driver_front_gasket.step",
+      "bytes": 10525,
+      "sha256": "cfefe7ce4522f47eedacb93279230e099cb00504e004a74262eed8c67532e23e"
+    },
+    {
+      "path": "internals/H4_30_driver_front_gasket.stl",
+      "bytes": 50484,
+      "sha256": "e785c471b76ee598c27f3df41e2ca717fb59fcb1de1df65fe862c9e1180a6e86"
+    },
+    {
+      "path": "internals/H4_32_driver_radial_sleeve.step",
+      "bytes": 10521,
+      "sha256": "98e579406cdc980ae0d2f94c0d7c82abbecc6441696fe904c69e8d0bc75f9764"
+    },
+    {
+      "path": "internals/H4_32_driver_radial_sleeve.stl",
+      "bytes": 50484,
+      "sha256": "a55b0877ea3bc93e6c87160ae3a709141fe14979150b59f51f8fcb206a38d8f4"
+    },
+    {
+      "path": "internals/H5_16_torso_M2nut_-8.step",
+      "bytes": 28166,
+      "sha256": "187723a1737f7992c5f29bb5d4c1527eae78bea3b3ff09792de8440abc6cd7d3"
+    },
+    {
+      "path": "internals/H5_16_torso_M2nut_-8.stl",
+      "bytes": 26484,
+      "sha256": "bf39649951a36912c35cf6e42bbe618c1a8e6c9b6821bf82dc8a0f1255d084a0"
+    },
+    {
+      "path": "internals/H5_16_torso_M2nut_8.step",
+      "bytes": 28238,
+      "sha256": "489d5756ea8ee5ae6c31e080eedbd2c26102bd7a8605d1d266da5eca4e647556"
+    },
+    {
+      "path": "internals/H5_16_torso_M2nut_8.stl",
+      "bytes": 26484,
+      "sha256": "eed9709a5f5fb6ef2795d2edfaecf2a45a608aef496b51153f9193361a0596f8"
+    },
+    {
+      "path": "internals/H5_17_torso_M2x6_-8.step",
+      "bytes": 32498,
+      "sha256": "238086b59a5d9b0f1c689ba8322400e0ac64e423c6a82abe54e155cfc3cb352b"
+    },
+    {
+      "path": "internals/H5_17_torso_M2x6_-8.stl",
+      "bytes": 51484,
+      "sha256": "06284422bd7fa6e8f3a24f8daab3e87247b341e57fecb0bb08e2ae96e8f6fcee"
+    },
+    {
+      "path": "internals/H5_17_torso_M2x6_8.step",
+      "bytes": 32428,
+      "sha256": "048b92bd25543ef6faae2541e7e09625e12ba068c6ca16ae84eef0d499559896"
+    },
+    {
+      "path": "internals/H5_17_torso_M2x6_8.stl",
+      "bytes": 51484,
+      "sha256": "11ec7df6b86f33d57e3afa8e503f5286df7406c6296040a1ee1c1632b3700ba3"
+    },
+    {
+      "path": "internals/H5_31_speaker_two_wire_gland.step",
+      "bytes": 15219,
+      "sha256": "ca620bc117d04b46eece9b75456f84ca8960453fbcc27f77ee6a97d5a3887bc1"
+    },
+    {
+      "path": "internals/H5_31_speaker_two_wire_gland.stl",
+      "bytes": 75884,
+      "sha256": "410b067684dcb0ced90c67174f38578684b0ed83a26a35aea9595bf7fc15587f"
+    },
+    {
+      "path": "internals/H5_internal_assembly.step",
+      "bytes": 5520076,
+      "sha256": "2e3cb055149252b93e7558127cf6df973724e194c70ad99dded4eadfd519eb25"
+    },
+    {
+      "path": "internals/PCB_AudioFrontEnd.step",
+      "bytes": 34770,
+      "sha256": "3304c4727c6c97126b598cd9775163f7dc50c7251c5184210918ef60f1796185"
+    },
+    {
+      "path": "internals/PCB_AudioFrontEnd.stl",
+      "bytes": 102284,
+      "sha256": "39899072ee0cc9cb4993689284cb81260ff33cb4bd5588740d173de56b8a566a"
+    },
+    {
+      "path": "internals/PCB_MainPower.step",
+      "bytes": 42288,
+      "sha256": "8dd4f41c31109c9adf37952a9942d17d88fb04c0e3332e494fc2fc0f0067e684"
+    },
+    {
+      "path": "internals/PCB_MainPower.stl",
+      "bytes": 102684,
+      "sha256": "c40e305666196dfdd8a041410896580310660b92674af7b80500253aa7f05350"
+    },
+    {
+      "path": "internals/REF_H4_speaker_max_envelope.step",
+      "bytes": 5754,
+      "sha256": "eb7ec999d6c6f3b228cf857e2116485ac1167ca236ef62e6a4ce158910ec98d2"
+    },
+    {
+      "path": "internals/REF_H4_speaker_max_envelope.stl",
+      "bytes": 25084,
+      "sha256": "d82ba77d35cae8350ce3ee52170493577eec14a816300cb2741e2660bf2bd537"
+    }
+  ]
+}

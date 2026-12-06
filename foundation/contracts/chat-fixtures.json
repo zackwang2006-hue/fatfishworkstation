@@ -1,0 +1,308 @@
+{
+  "version": 1,
+  "valid": [
+    {
+      "kind": "conversation",
+      "entity": {
+        "id": "conversation-1",
+        "version": 1,
+        "created_at": 1000,
+        "updated_at": 1000,
+        "title": "鲸鲸聊天",
+        "last_message_seq": 2,
+        "active_run_id": "run-1"
+      }
+    },
+    {
+      "kind": "message",
+      "entity": {
+        "id": "user-1",
+        "version": 1,
+        "created_at": 1000,
+        "updated_at": 1000,
+        "conversation_id": "conversation-1",
+        "seq": 1,
+        "role": "user",
+        "text": "你好鲸鲸",
+        "attachments": [],
+        "run_id": null,
+        "status": "complete"
+      }
+    },
+    {
+      "kind": "message",
+      "entity": {
+        "id": "assistant-1",
+        "version": 1,
+        "created_at": 1000,
+        "updated_at": 1000,
+        "conversation_id": "conversation-1",
+        "seq": 2,
+        "role": "assistant",
+        "text": "你好",
+        "attachments": [],
+        "run_id": "run-1",
+        "status": "streaming"
+      }
+    },
+    {
+      "kind": "run",
+      "entity": {
+        "id": "run-1",
+        "version": 1,
+        "created_at": 1000,
+        "updated_at": 1000,
+        "conversation_id": "conversation-1",
+        "user_message_id": "user-1",
+        "assistant_message_id": "assistant-1",
+        "provider_id": "model-1",
+        "status": "running",
+        "error": null,
+        "usage": null,
+        "last_event_seq": 2
+      }
+    },
+    {
+      "kind": "run",
+      "entity": {
+        "id": "run-1",
+        "version": 1,
+        "created_at": 1000,
+        "updated_at": 1000,
+        "conversation_id": "conversation-1",
+        "user_message_id": "user-1",
+        "assistant_message_id": "assistant-1",
+        "provider_id": "model-1",
+        "status": "completed",
+        "error": null,
+        "usage": {
+          "input_tokens": 5,
+          "output_tokens": 6
+        },
+        "last_event_seq": 2
+      }
+    },
+    {
+      "kind": "run",
+      "entity": {
+        "id": "run-1",
+        "version": 1,
+        "created_at": 1000,
+        "updated_at": 1000,
+        "conversation_id": "conversation-1",
+        "user_message_id": "user-1",
+        "assistant_message_id": "assistant-1",
+        "provider_id": "model-1",
+        "status": "interrupted",
+        "error": {
+          "code": "CHAT_SERVER_RESTARTED",
+          "retryable": true
+        },
+        "usage": null,
+        "last_event_seq": 2
+      }
+    }
+  ],
+  "invalid": [
+    {
+      "kind": "conversation",
+      "entity": {
+        "id": "conversation-1",
+        "version": 0,
+        "created_at": 1000,
+        "updated_at": 1000,
+        "title": "鲸鲸聊天",
+        "last_message_seq": 2,
+        "active_run_id": "run-1"
+      }
+    },
+    {
+      "kind": "conversation",
+      "entity": {
+        "id": "conversation-1",
+        "version": 1,
+        "created_at": 1000,
+        "updated_at": 1000,
+        "title": "鲸鲸聊天",
+        "last_message_seq": 2,
+        "active_run_id": ""
+      }
+    },
+    {
+      "kind": "message",
+      "entity": {
+        "id": "user-1",
+        "version": 1,
+        "created_at": 1000,
+        "updated_at": 1000,
+        "conversation_id": "conversation-1",
+        "seq": 1,
+        "role": "user",
+        "text": "你好鲸鲸",
+        "attachments": [],
+        "run_id": "run-1",
+        "status": "complete"
+      }
+    },
+    {
+      "kind": "message",
+      "entity": {
+        "id": "assistant-1",
+        "version": 1,
+        "created_at": 1000,
+        "updated_at": 1000,
+        "conversation_id": "conversation-1",
+        "seq": 2,
+        "role": "assistant",
+        "text": "你好",
+        "attachments": [
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ],
+        "run_id": "run-1",
+        "status": "complete"
+      }
+    },
+    {
+      "kind": "message",
+      "entity": {
+        "id": "user-1",
+        "version": 1,
+        "created_at": 1000,
+        "updated_at": 1000,
+        "conversation_id": "conversation-1",
+        "seq": 1,
+        "role": "user",
+        "text": "你好鲸鲸",
+        "attachments": [
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+          "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        ],
+        "run_id": null,
+        "status": "complete"
+      }
+    },
+    {
+      "kind": "message",
+      "entity": {
+        "id": "user-1",
+        "version": 1,
+        "created_at": 1000,
+        "updated_at": 1000,
+        "conversation_id": "conversation-1",
+        "seq": 1,
+        "role": "system",
+        "text": "你好鲸鲸",
+        "attachments": [],
+        "run_id": null,
+        "status": "complete"
+      }
+    },
+    {
+      "kind": "run",
+      "entity": {
+        "id": "run-1",
+        "version": 1,
+        "created_at": 1000,
+        "updated_at": 1000,
+        "conversation_id": "conversation-1",
+        "user_message_id": "user-1",
+        "assistant_message_id": "assistant-1",
+        "provider_id": "model-1",
+        "status": "done",
+        "error": null,
+        "usage": null,
+        "last_event_seq": 2
+      }
+    },
+    {
+      "kind": "run",
+      "entity": {
+        "id": "run-1",
+        "version": 1,
+        "created_at": 1000,
+        "updated_at": 1000,
+        "conversation_id": "conversation-1",
+        "user_message_id": "user-1",
+        "assistant_message_id": "assistant-1",
+        "provider_id": "model-1",
+        "status": "running",
+        "error": {
+          "code": "raw-secret-error",
+          "retryable": true
+        },
+        "usage": null,
+        "last_event_seq": 2
+      }
+    },
+    {
+      "kind": "run",
+      "entity": {
+        "id": "run-1",
+        "version": 1,
+        "created_at": 1000,
+        "updated_at": 1000,
+        "conversation_id": "conversation-1",
+        "user_message_id": "user-1",
+        "assistant_message_id": "assistant-1",
+        "provider_id": "model-1",
+        "status": "running",
+        "error": null,
+        "usage": {
+          "api_key": "secret"
+        },
+        "last_event_seq": 2
+      }
+    },
+    {
+      "kind": "run",
+      "entity": {
+        "id": "run-1",
+        "version": 1.5,
+        "created_at": 1000,
+        "updated_at": 1000,
+        "conversation_id": "conversation-1",
+        "user_message_id": "user-1",
+        "assistant_message_id": "assistant-1",
+        "provider_id": "model-1",
+        "status": "running",
+        "error": null,
+        "usage": null,
+        "last_event_seq": 2
+      }
+    },
+    {
+      "kind": "run",
+      "entity": {
+        "id": "run-1",
+        "version": 1,
+        "created_at": 1000,
+        "updated_at": 1000,
+        "conversation_id": "conversation-1",
+        "user_message_id": "user-1",
+        "assistant_message_id": "assistant-1",
+        "provider_id": "model-1",
+        "status": "running",
+        "error": null,
+        "usage": null,
+        "last_event_seq": 2,
+        "unexpected": true
+      }
+    },
+    {
+      "kind": "message",
+      "entity": {
+        "id": "user-1",
+        "version": 1,
+        "created_at": 1000,
+        "updated_at": 1000,
+        "conversation_id": "conversation-1",
+        "seq": 1,
+        "role": "user",
+        "text": "\ud800",
+        "attachments": [],
+        "run_id": null,
+        "status": "complete"
+      }
+    }
+  ]
+}

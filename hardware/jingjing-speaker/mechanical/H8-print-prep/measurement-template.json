@@ -1,0 +1,849 @@
+{
+  "status": "UNMEASURED",
+  "batch": {
+    "resin_SKU": null,
+    "lot": null,
+    "machine": null,
+    "layer_mm": null,
+    "orientation": null,
+    "wash": null,
+    "cure": null,
+    "temperature_C": null,
+    "date": null,
+    "measuring_instrument": null,
+    "purchased_fastener_batch": null
+  },
+  "observation_schema": {
+    "replica": null,
+    "days_after_cure": null,
+    "before_after_paint": null,
+    "dimension": null,
+    "units": null,
+    "value": null,
+    "metal_mate_value": null,
+    "assembly_force_N": null,
+    "free_rotation_deg": null,
+    "damage": null,
+    "photo": null
+  },
+  "measurement_days": [
+    1,
+    3,
+    7
+  ],
+  "features": [
+    {
+      "coupon_id": "C16",
+      "feature_id": "C16-F01",
+      "nominal": {
+        "id": "C16-F01",
+        "kind": "M2p5_printed_captured_nut_pocket",
+        "mode": "current_baseline",
+        "centre_mm": [
+          16,
+          18,
+          2.55
+        ],
+        "nut_axis": [
+          0,
+          0,
+          1
+        ],
+        "entry_from": [
+          1,
+          0,
+          0
+        ],
+        "AF_mm": 5.2,
+        "depth_Z_mm": 2.3,
+        "pocket_Z_interval_mm": [
+          1.4,
+          3.7
+        ],
+        "nominal_nut_AF_mm": 5,
+        "nominal_nut_thickness_mm": 2,
+        "clearance_per_flat_mm": 0.1,
+        "hole_diameter_mm": 2.8,
+        "closed_roof_thickness_over_hole_mm": 1.5,
+        "original_world_axis_mm": [
+          -62,
+          -53
+        ],
+        "profile_translation_from_source_Z_mm": 17,
+        "note": "Pocket Z maps actual -15.6..-13.3 plus17. Coupon roof shortened from original17-high post, pocket and entry section retained."
+      },
+      "actual_observations": [],
+      "fit_result": null,
+      "antirotation_result": null,
+      "damage": null,
+      "notes": null
+    },
+    {
+      "coupon_id": "C16",
+      "feature_id": "C16-F02",
+      "nominal": {
+        "id": "C16-F02",
+        "kind": "M2p5_printed_captured_nut_pocket",
+        "mode": "calibration_candidate",
+        "centre_mm": [
+          16,
+          34,
+          2.55
+        ],
+        "nut_axis": [
+          0,
+          0,
+          1
+        ],
+        "entry_from": [
+          1,
+          0,
+          0
+        ],
+        "AF_mm": 5.3,
+        "depth_Z_mm": 2.3,
+        "pocket_Z_interval_mm": [
+          1.4,
+          3.7
+        ],
+        "nominal_nut_AF_mm": 5,
+        "nominal_nut_thickness_mm": 2,
+        "clearance_per_flat_mm": 0.15,
+        "hole_diameter_mm": 2.8,
+        "closed_roof_thickness_over_hole_mm": 1.5,
+        "original_world_axis_mm": [
+          -62,
+          -53
+        ],
+        "profile_translation_from_source_Z_mm": 17,
+        "note": "Pocket Z maps actual -15.6..-13.3 plus17. Coupon roof shortened from original17-high post, pocket and entry section retained."
+      },
+      "actual_observations": [],
+      "fit_result": null,
+      "antirotation_result": null,
+      "damage": null,
+      "notes": null
+    },
+    {
+      "coupon_id": "C16",
+      "feature_id": "C16-F03",
+      "nominal": {
+        "id": "C16-F03",
+        "kind": "M2p5_printed_captured_nut_pocket",
+        "mode": "calibration_candidate",
+        "centre_mm": [
+          16,
+          50,
+          2.55
+        ],
+        "nut_axis": [
+          0,
+          0,
+          1
+        ],
+        "entry_from": [
+          1,
+          0,
+          0
+        ],
+        "AF_mm": 5.4,
+        "depth_Z_mm": 2.3,
+        "pocket_Z_interval_mm": [
+          1.4,
+          3.7
+        ],
+        "nominal_nut_AF_mm": 5,
+        "nominal_nut_thickness_mm": 2,
+        "clearance_per_flat_mm": 0.2,
+        "hole_diameter_mm": 2.8,
+        "closed_roof_thickness_over_hole_mm": 1.5,
+        "original_world_axis_mm": [
+          -62,
+          -53
+        ],
+        "profile_translation_from_source_Z_mm": 17,
+        "note": "Pocket Z maps actual -15.6..-13.3 plus17. Coupon roof shortened from original17-high post, pocket and entry section retained."
+      },
+      "actual_observations": [],
+      "fit_result": null,
+      "antirotation_result": null,
+      "damage": null,
+      "notes": null
+    },
+    {
+      "coupon_id": "C16",
+      "feature_id": "C16-F04",
+      "nominal": {
+        "id": "C16-F04",
+        "kind": "M2p5_printed_captured_nut_pocket",
+        "mode": "calibration_candidate",
+        "centre_mm": [
+          16,
+          66,
+          2.55
+        ],
+        "nut_axis": [
+          0,
+          0,
+          1
+        ],
+        "entry_from": [
+          1,
+          0,
+          0
+        ],
+        "AF_mm": 5.5,
+        "depth_Z_mm": 2.3,
+        "pocket_Z_interval_mm": [
+          1.4,
+          3.7
+        ],
+        "nominal_nut_AF_mm": 5,
+        "nominal_nut_thickness_mm": 2,
+        "clearance_per_flat_mm": 0.25,
+        "hole_diameter_mm": 2.8,
+        "closed_roof_thickness_over_hole_mm": 1.5,
+        "original_world_axis_mm": [
+          -62,
+          -53
+        ],
+        "profile_translation_from_source_Z_mm": 17,
+        "note": "Pocket Z maps actual -15.6..-13.3 plus17. Coupon roof shortened from original17-high post, pocket and entry section retained."
+      },
+      "actual_observations": [],
+      "fit_result": null,
+      "antirotation_result": null,
+      "damage": null,
+      "notes": null
+    },
+    {
+      "coupon_id": "C16",
+      "feature_id": "C16-F05",
+      "nominal": {
+        "id": "C16-F05",
+        "kind": "M2p5_printed_captured_nut_pocket",
+        "mode": "calibration_candidate",
+        "centre_mm": [
+          16,
+          82,
+          2.55
+        ],
+        "nut_axis": [
+          0,
+          0,
+          1
+        ],
+        "entry_from": [
+          1,
+          0,
+          0
+        ],
+        "AF_mm": 5.6,
+        "depth_Z_mm": 2.3,
+        "pocket_Z_interval_mm": [
+          1.4,
+          3.7
+        ],
+        "nominal_nut_AF_mm": 5,
+        "nominal_nut_thickness_mm": 2,
+        "clearance_per_flat_mm": 0.3,
+        "hole_diameter_mm": 2.8,
+        "closed_roof_thickness_over_hole_mm": 1.5,
+        "original_world_axis_mm": [
+          -62,
+          -53
+        ],
+        "profile_translation_from_source_Z_mm": 17,
+        "note": "Pocket Z maps actual -15.6..-13.3 plus17. Coupon roof shortened from original17-high post, pocket and entry section retained."
+      },
+      "actual_observations": [],
+      "fit_result": null,
+      "antirotation_result": null,
+      "damage": null,
+      "notes": null
+    },
+    {
+      "coupon_id": "C16",
+      "feature_id": "C16-F06",
+      "nominal": {
+        "id": "C16-F06",
+        "kind": "M2p5_printed_captured_nut_pocket",
+        "mode": "calibration_candidate",
+        "centre_mm": [
+          16,
+          98,
+          2.55
+        ],
+        "nut_axis": [
+          0,
+          0,
+          1
+        ],
+        "entry_from": [
+          1,
+          0,
+          0
+        ],
+        "AF_mm": 5.8,
+        "depth_Z_mm": 2.3,
+        "pocket_Z_interval_mm": [
+          1.4,
+          3.7
+        ],
+        "nominal_nut_AF_mm": 5,
+        "nominal_nut_thickness_mm": 2,
+        "clearance_per_flat_mm": 0.4,
+        "hole_diameter_mm": 2.8,
+        "closed_roof_thickness_over_hole_mm": 1.5,
+        "original_world_axis_mm": [
+          -62,
+          -53
+        ],
+        "profile_translation_from_source_Z_mm": 17,
+        "note": "Pocket Z maps actual -15.6..-13.3 plus17. Coupon roof shortened from original17-high post, pocket and entry section retained."
+      },
+      "actual_observations": [],
+      "fit_result": null,
+      "antirotation_result": null,
+      "damage": null,
+      "notes": null
+    },
+    {
+      "coupon_id": "C17",
+      "feature_id": "C17-F01",
+      "nominal": {
+        "id": "C17-F01",
+        "kind": "M2p5_90deg_countersink",
+        "mode": "current_baseline",
+        "centre_lower_face_mm": [
+          16,
+          19,
+          0
+        ],
+        "axis_into_plate": [
+          0,
+          0,
+          1
+        ],
+        "plate_thickness_mm": 2,
+        "through_diameter_mm": 2.8,
+        "mouth_diameter_mm": 5.2,
+        "mouth_cyl_depth_mm": 0.25,
+        "cone_height_mm": 1.2000000000000002,
+        "cone_included_angle_deg": 90,
+        "body_radial_clearance_mm": 0.1499999999999999,
+        "head_radial_clearance_mm": 0.10000000000000009,
+        "nominal_metal_head_OD_mm": 5,
+        "nominal_metal_shank_OD_mm": 2.5,
+        "source_lower_face_Z_mm": -19
+      },
+      "actual_observations": [],
+      "fit_result": null,
+      "antirotation_result": null,
+      "damage": null,
+      "notes": null
+    },
+    {
+      "coupon_id": "C17",
+      "feature_id": "C17-F02",
+      "nominal": {
+        "id": "C17-F02",
+        "kind": "M2p5_90deg_countersink",
+        "mode": "calibration_candidate",
+        "centre_lower_face_mm": [
+          32,
+          19,
+          0
+        ],
+        "axis_into_plate": [
+          0,
+          0,
+          1
+        ],
+        "plate_thickness_mm": 2,
+        "through_diameter_mm": 2.8,
+        "mouth_diameter_mm": 5.3,
+        "mouth_cyl_depth_mm": 0.25,
+        "cone_height_mm": 1.25,
+        "cone_included_angle_deg": 90,
+        "body_radial_clearance_mm": 0.1499999999999999,
+        "head_radial_clearance_mm": 0.1499999999999999,
+        "nominal_metal_head_OD_mm": 5,
+        "nominal_metal_shank_OD_mm": 2.5,
+        "source_lower_face_Z_mm": -19
+      },
+      "actual_observations": [],
+      "fit_result": null,
+      "antirotation_result": null,
+      "damage": null,
+      "notes": null
+    },
+    {
+      "coupon_id": "C17",
+      "feature_id": "C17-F03",
+      "nominal": {
+        "id": "C17-F03",
+        "kind": "M2p5_90deg_countersink",
+        "mode": "calibration_candidate",
+        "centre_lower_face_mm": [
+          48,
+          19,
+          0
+        ],
+        "axis_into_plate": [
+          0,
+          0,
+          1
+        ],
+        "plate_thickness_mm": 2,
+        "through_diameter_mm": 2.9,
+        "mouth_diameter_mm": 5.4,
+        "mouth_cyl_depth_mm": 0.25,
+        "cone_height_mm": 1.2500000000000002,
+        "cone_included_angle_deg": 90,
+        "body_radial_clearance_mm": 0.19999999999999996,
+        "head_radial_clearance_mm": 0.20000000000000018,
+        "nominal_metal_head_OD_mm": 5,
+        "nominal_metal_shank_OD_mm": 2.5,
+        "source_lower_face_Z_mm": -19
+      },
+      "actual_observations": [],
+      "fit_result": null,
+      "antirotation_result": null,
+      "damage": null,
+      "notes": null
+    },
+    {
+      "coupon_id": "C17",
+      "feature_id": "C17-F04",
+      "nominal": {
+        "id": "C17-F04",
+        "kind": "M2p5_90deg_countersink",
+        "mode": "calibration_candidate",
+        "centre_lower_face_mm": [
+          64,
+          19,
+          0
+        ],
+        "axis_into_plate": [
+          0,
+          0,
+          1
+        ],
+        "plate_thickness_mm": 2,
+        "through_diameter_mm": 3.0,
+        "mouth_diameter_mm": 5.5,
+        "mouth_cyl_depth_mm": 0.25,
+        "cone_height_mm": 1.25,
+        "cone_included_angle_deg": 90,
+        "body_radial_clearance_mm": 0.25,
+        "head_radial_clearance_mm": 0.25,
+        "nominal_metal_head_OD_mm": 5,
+        "nominal_metal_shank_OD_mm": 2.5,
+        "source_lower_face_Z_mm": -19
+      },
+      "actual_observations": [],
+      "fit_result": null,
+      "antirotation_result": null,
+      "damage": null,
+      "notes": null
+    },
+    {
+      "coupon_id": "C17",
+      "feature_id": "C17-F05",
+      "nominal": {
+        "id": "C17-F05",
+        "kind": "M2p5_90deg_countersink",
+        "mode": "calibration_candidate",
+        "centre_lower_face_mm": [
+          80,
+          19,
+          0
+        ],
+        "axis_into_plate": [
+          0,
+          0,
+          1
+        ],
+        "plate_thickness_mm": 2,
+        "through_diameter_mm": 3.1,
+        "mouth_diameter_mm": 5.6,
+        "mouth_cyl_depth_mm": 0.25,
+        "cone_height_mm": 1.2499999999999998,
+        "cone_included_angle_deg": 90,
+        "body_radial_clearance_mm": 0.30000000000000004,
+        "head_radial_clearance_mm": 0.2999999999999998,
+        "nominal_metal_head_OD_mm": 5,
+        "nominal_metal_shank_OD_mm": 2.5,
+        "source_lower_face_Z_mm": -19
+      },
+      "actual_observations": [],
+      "fit_result": null,
+      "antirotation_result": null,
+      "damage": null,
+      "notes": null
+    },
+    {
+      "coupon_id": "C17",
+      "feature_id": "C17-F06",
+      "nominal": {
+        "id": "C17-F06",
+        "kind": "M2p5_90deg_countersink",
+        "mode": "calibration_candidate",
+        "centre_lower_face_mm": [
+          96,
+          19,
+          0
+        ],
+        "axis_into_plate": [
+          0,
+          0,
+          1
+        ],
+        "plate_thickness_mm": 2,
+        "through_diameter_mm": 3.3,
+        "mouth_diameter_mm": 5.8,
+        "mouth_cyl_depth_mm": 0.25,
+        "cone_height_mm": 1.25,
+        "cone_included_angle_deg": 90,
+        "body_radial_clearance_mm": 0.3999999999999999,
+        "head_radial_clearance_mm": 0.3999999999999999,
+        "nominal_metal_head_OD_mm": 5,
+        "nominal_metal_shank_OD_mm": 2.5,
+        "source_lower_face_Z_mm": -19
+      },
+      "actual_observations": [],
+      "fit_result": null,
+      "antirotation_result": null,
+      "damage": null,
+      "notes": null
+    },
+    {
+      "coupon_id": "C18",
+      "feature_id": "C18-F01",
+      "nominal": {
+        "id": "C18-F01",
+        "kind": "steel_M3_shank_hole_gauge",
+        "centre_mm": [
+          20,
+          24,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "diameter_mm": 3.4,
+        "depth_mm": 3,
+        "real_functional_thickness_mm": 12,
+        "thickness_not_reproduced": true,
+        "mating_head_diameter_mm": null,
+        "mating_washer_OD_mm": null
+      },
+      "actual_observations": [],
+      "fit_result": null,
+      "antirotation_result": null,
+      "damage": null,
+      "notes": null
+    },
+    {
+      "coupon_id": "C18",
+      "feature_id": "C18-F02",
+      "nominal": {
+        "id": "C18-F02",
+        "kind": "printed_cover_cap_tool_opening",
+        "centre_mm": [
+          40,
+          24,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "diameter_mm": 6.6,
+        "depth_mm": 3,
+        "real_functional_thickness_mm": 2,
+        "thickness_not_reproduced": true,
+        "mating_head_diameter_mm": 5.5,
+        "mating_washer_OD_mm": 6
+      },
+      "actual_observations": [],
+      "fit_result": null,
+      "antirotation_result": null,
+      "damage": null,
+      "notes": null
+    },
+    {
+      "coupon_id": "C18",
+      "feature_id": "C18-F03",
+      "nominal": {
+        "id": "C18-F03",
+        "kind": "metal_washer_ID_gauge",
+        "centre_mm": [
+          60,
+          24,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "diameter_mm": 3.2,
+        "depth_mm": 3,
+        "real_functional_thickness_mm": 0.5,
+        "thickness_not_reproduced": true,
+        "mating_head_diameter_mm": null,
+        "mating_washer_OD_mm": null
+      },
+      "actual_observations": [],
+      "fit_result": null,
+      "antirotation_result": null,
+      "damage": null,
+      "notes": null
+    },
+    {
+      "coupon_id": "C19",
+      "feature_id": "C19-F01",
+      "nominal": {
+        "id": "C19-F01",
+        "kind": "steel_M3_captured_nut_profile_gauge",
+        "opening_centre_mm": [
+          20,
+          20,
+          0
+        ],
+        "axis_into_part": [
+          0,
+          0,
+          1
+        ],
+        "pocket_AF_mm": 5.8,
+        "depth_mm": 3.4,
+        "through_diameter_mm": 3.4,
+        "nominal_metal_nut_AF_mm": 5.5,
+        "nominal_metal_nut_thickness_mm": 2.4,
+        "clearance_per_flat_mm": 0.15,
+        "nominal_axial_free_space_mm": 1,
+        "source_world_axis_mm": [
+          -67,
+          -30
+        ],
+        "source_steel_bottom_Z_mm": -16,
+        "source_bearing_roof_Z_mm": -12.6
+      },
+      "actual_observations": [],
+      "fit_result": null,
+      "antirotation_result": null,
+      "damage": null,
+      "notes": null
+    },
+    {
+      "coupon_id": "C20",
+      "feature_id": "C20-F01",
+      "nominal": {
+        "id": "C20-F01",
+        "kind": "printed_cover_spacer_clearance",
+        "mode": "current_baseline",
+        "centre_mm": [
+          16,
+          20,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "diameter_mm": 8.7,
+        "plate_thickness_mm": 2,
+        "nominal_spacer_OD_mm": 8,
+        "radial_clearance_mm": 0.35,
+        "nominal_hex_head_AF_mm": 5.5,
+        "nominal_hex_corner_diameter_mm": 6.350852961085883,
+        "source_world_axis_mm": [
+          -67,
+          -30
+        ]
+      },
+      "actual_observations": [],
+      "fit_result": null,
+      "antirotation_result": null,
+      "damage": null,
+      "notes": null
+    },
+    {
+      "coupon_id": "C20",
+      "feature_id": "C20-F02",
+      "nominal": {
+        "id": "C20-F02",
+        "kind": "printed_cover_spacer_clearance",
+        "mode": "calibration_candidate",
+        "centre_mm": [
+          32,
+          20,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "diameter_mm": 8.3,
+        "plate_thickness_mm": 2,
+        "nominal_spacer_OD_mm": 8,
+        "radial_clearance_mm": 0.15,
+        "nominal_hex_head_AF_mm": 5.5,
+        "nominal_hex_corner_diameter_mm": 6.350852961085883,
+        "source_world_axis_mm": [
+          -67,
+          -30
+        ]
+      },
+      "actual_observations": [],
+      "fit_result": null,
+      "antirotation_result": null,
+      "damage": null,
+      "notes": null
+    },
+    {
+      "coupon_id": "C20",
+      "feature_id": "C20-F03",
+      "nominal": {
+        "id": "C20-F03",
+        "kind": "printed_cover_spacer_clearance",
+        "mode": "calibration_candidate",
+        "centre_mm": [
+          48,
+          20,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "diameter_mm": 8.4,
+        "plate_thickness_mm": 2,
+        "nominal_spacer_OD_mm": 8,
+        "radial_clearance_mm": 0.2,
+        "nominal_hex_head_AF_mm": 5.5,
+        "nominal_hex_corner_diameter_mm": 6.350852961085883,
+        "source_world_axis_mm": [
+          -67,
+          -30
+        ]
+      },
+      "actual_observations": [],
+      "fit_result": null,
+      "antirotation_result": null,
+      "damage": null,
+      "notes": null
+    },
+    {
+      "coupon_id": "C20",
+      "feature_id": "C20-F04",
+      "nominal": {
+        "id": "C20-F04",
+        "kind": "printed_cover_spacer_clearance",
+        "mode": "calibration_candidate",
+        "centre_mm": [
+          64,
+          20,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "diameter_mm": 8.5,
+        "plate_thickness_mm": 2,
+        "nominal_spacer_OD_mm": 8,
+        "radial_clearance_mm": 0.25,
+        "nominal_hex_head_AF_mm": 5.5,
+        "nominal_hex_corner_diameter_mm": 6.350852961085883,
+        "source_world_axis_mm": [
+          -67,
+          -30
+        ]
+      },
+      "actual_observations": [],
+      "fit_result": null,
+      "antirotation_result": null,
+      "damage": null,
+      "notes": null
+    },
+    {
+      "coupon_id": "C20",
+      "feature_id": "C20-F05",
+      "nominal": {
+        "id": "C20-F05",
+        "kind": "printed_cover_spacer_clearance",
+        "mode": "calibration_candidate",
+        "centre_mm": [
+          80,
+          20,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "diameter_mm": 8.6,
+        "plate_thickness_mm": 2,
+        "nominal_spacer_OD_mm": 8,
+        "radial_clearance_mm": 0.3,
+        "nominal_hex_head_AF_mm": 5.5,
+        "nominal_hex_corner_diameter_mm": 6.350852961085883,
+        "source_world_axis_mm": [
+          -67,
+          -30
+        ]
+      },
+      "actual_observations": [],
+      "fit_result": null,
+      "antirotation_result": null,
+      "damage": null,
+      "notes": null
+    },
+    {
+      "coupon_id": "C20",
+      "feature_id": "C20-F06",
+      "nominal": {
+        "id": "C20-F06",
+        "kind": "printed_cover_spacer_clearance",
+        "mode": "calibration_candidate",
+        "centre_mm": [
+          96,
+          20,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "diameter_mm": 8.8,
+        "plate_thickness_mm": 2,
+        "nominal_spacer_OD_mm": 8,
+        "radial_clearance_mm": 0.4,
+        "nominal_hex_head_AF_mm": 5.5,
+        "nominal_hex_corner_diameter_mm": 6.350852961085883,
+        "source_world_axis_mm": [
+          -67,
+          -30
+        ]
+      },
+      "actual_observations": [],
+      "fit_result": null,
+      "antirotation_result": null,
+      "damage": null,
+      "notes": null
+    }
+  ]
+}

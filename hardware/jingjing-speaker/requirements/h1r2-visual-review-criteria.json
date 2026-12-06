@@ -1,0 +1,42 @@
+{
+  "revision": "H1R2 appearance-led proportion correction",
+  "date": "2026-12-05",
+  "status": "pending_user_visual_review",
+  "supersedes_geometry_freeze": "H1 appearance and dependent H2A placements; historical artifacts are retained",
+  "reason": "User rejected the current body proportions and explicitly made appearance a major requirement alongside function.",
+  "reference_limit": "The supplied illustration primarily shows the upper body. It establishes face, hair, costume and character direction, not an exact full-body leg or skirt ratio.",
+  "observed_h1_problem": {
+    "source": "mechanical/H1/derive_character.py and evidence/derivation-report.json",
+    "body_mapping": "Vertical compression of lower body differs substantially from horizontal/depth scaling; the skirt grows wide while legs and torso are compressed.",
+    "height_mm": 219.952,
+    "skirt_width_mm": 130.077,
+    "skirt_lowest_z_mm": 16.321,
+    "skirt_lowest_z_over_height": 0.0742,
+    "qualification": "Lowest skirt vertex is a reproducible mesh measurement, not an anatomical knee or leg-length measurement. Mesh Head includes accessories and is not a reliable skull-height metric."
+  },
+  "visual_checks": [
+    {"id":"VIS-R2-01","criterion":"Head, neck and shoulders form a natural continuous silhouette; retain the source face and avoid nonuniform facial stretching."},
+    {"id":"VIS-R2-02","criterion":"Waist remains readable; bodice, skirt and visible lower legs form balanced proportions rather than a wide skirt with tiny feet."},
+    {"id":"VIS-R2-03","criterion":"Long blue hair flows downward with coherent curls and preserves a readable shoulder/waist outline; no compression into horizontal stacked rings."},
+    {"id":"VIS-R2-04","criterion":"Retain the recognizable maid headwear, blue/white costume, apron, bows, fin ears and whale motif from the actual community mesh."},
+    {"id":"VIS-R2-05","criterion":"Review opaque, textured actual-model front, side, rear and three-quarter renders; use matched orthographic framing for old/new proportion comparison and label actual dimensions."},
+    {"id":"VIS-R2-06","criterion":"User reviews and accepts the new silhouette before dependent shell and PCB geometry is frozen. Historical acceptance does not imply acceptance of this revision."}
+  ],
+  "engineering_order": [
+    "Generate and inspect new source-derived proportions without stretching the silhouette to fit H2A.",
+    "Read the new surface sections and test real component envelopes; report failures without treating a convex hull as usable cavity.",
+    "Rearrange boards, board outlines, speaker cavity and harness to preserve the selected silhouette.",
+    "Only then design wall thickness, splits, sealed acoustic paths, support structure, ports and final PCB placement."
+  ],
+  "immutable_functional_intent": [
+    "The character body contains the speaker; no separate speaker pedestal.",
+    "USB-C powered voice device with dual microphones, physical mute, network inference and speaker output.",
+    "Existing selected speaker maximum body envelope 40.2 mm diameter by 6.5 mm depth unless a separately reviewed change is made."
+  ],
+  "not_frozen": [
+    "220 mm H1 height", "65x55 mm MainPower outline", "60x25 mm AudioFrontEnd outline",
+    "H2A component coordinates and mounting holes", "65.09 mL conservative cavity estimate",
+    "200 mm harness candidate", "preliminary microphone spacing and port positions"
+  ],
+  "verification_limits": "Aesthetic acceptance, functional envelope feasibility and printable/manufacturable enclosure checks are separate. None may be inferred solely from a rendered image."
+}

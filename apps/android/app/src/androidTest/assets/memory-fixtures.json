@@ -1,0 +1,696 @@
+{
+  "version": 1,
+  "valid": [
+    {
+      "name": "active-user-preference",
+      "kind": "memory",
+      "entity": {
+        "id": "memory1",
+        "version": 1,
+        "created_at": 1000,
+        "updated_at": 1000,
+        "fact_key": "preference.drink",
+        "kind": "preference",
+        "value": "喜欢喝茶",
+        "status": "active",
+        "owner_locked": false,
+        "sources": [
+          {
+            "conversation_id": "conversation1",
+            "message_id": "message1",
+            "message_sha256": "9f3e729b06019743740082c252cf8ebc6acff107b96df2889c46ab966bac8403",
+            "start": 0,
+            "end": 6,
+            "quote": "我喜欢喝茶🐳"
+          }
+        ],
+        "alternatives": []
+      }
+    },
+    {
+      "name": "conflict",
+      "kind": "memory",
+      "entity": {
+        "id": "conflict",
+        "version": 1,
+        "created_at": 1000,
+        "updated_at": 1000,
+        "fact_key": "preference.drink",
+        "kind": "preference",
+        "value": "喜欢喝茶",
+        "status": "conflict",
+        "owner_locked": false,
+        "sources": [
+          {
+            "conversation_id": "conversation1",
+            "message_id": "message1",
+            "message_sha256": "9f3e729b06019743740082c252cf8ebc6acff107b96df2889c46ab966bac8403",
+            "start": 0,
+            "end": 6,
+            "quote": "我喜欢喝茶🐳"
+          }
+        ],
+        "alternatives": [
+          {
+            "value": "喜欢咖啡",
+            "sources": [
+              {
+                "conversation_id": "conversation1",
+                "message_id": "message1",
+                "message_sha256": "9f3e729b06019743740082c252cf8ebc6acff107b96df2889c46ab966bac8403",
+                "start": 0,
+                "end": 6,
+                "quote": "我喜欢喝茶🐳"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "deleted",
+      "kind": "memory",
+      "entity": {
+        "id": "deleted",
+        "version": 1,
+        "created_at": 1000,
+        "updated_at": 1000,
+        "fact_key": "preference.drink",
+        "kind": "preference",
+        "value": "喜欢喝茶",
+        "status": "deleted",
+        "owner_locked": true,
+        "sources": [
+          {
+            "conversation_id": "conversation1",
+            "message_id": "message1",
+            "message_sha256": "9f3e729b06019743740082c252cf8ebc6acff107b96df2889c46ab966bac8403",
+            "start": 0,
+            "end": 6,
+            "quote": "我喜欢喝茶🐳"
+          }
+        ],
+        "alternatives": []
+      }
+    },
+    {
+      "name": "settings",
+      "kind": "settings",
+      "entity": {
+        "id": "memory-settings",
+        "version": 1,
+        "created_at": 1000,
+        "updated_at": 1000,
+        "auto_extract": true,
+        "paused": false,
+        "retrieval_enabled": true,
+        "history_cutoff": 0,
+        "generation": 0,
+        "extractor_version": "1"
+      }
+    },
+    {
+      "name": "suppression",
+      "kind": "suppression",
+      "entity": {
+        "id": "suppress1",
+        "version": 1,
+        "created_at": 1000,
+        "updated_at": 1000,
+        "memory_id": "memory1",
+        "fact_key": "preference.drink",
+        "reason": "corrected",
+        "message_ids": [
+          "message1"
+        ],
+        "history_cutoff": 10
+      }
+    },
+    {
+      "name": "queued-job",
+      "kind": "task",
+      "entity": {
+        "id": "task1",
+        "version": 1,
+        "created_at": 1000,
+        "updated_at": 1000,
+        "conversation_id": "conversation1",
+        "message_id": "message1",
+        "message_sha256": "9f3e729b06019743740082c252cf8ebc6acff107b96df2889c46ab966bac8403",
+        "extractor_version": "1",
+        "provider_id": "test",
+        "status": "queued",
+        "attempt": 0,
+        "generation": 0,
+        "memory_ids": [],
+        "usage": null,
+        "error": null,
+        "started_at": null,
+        "finished_at": null
+      }
+    },
+    {
+      "name": "persona",
+      "kind": "persona",
+      "entity": {
+        "id": "persona",
+        "version": 1,
+        "created_at": 1000,
+        "updated_at": 1000,
+        "package_id": "whale",
+        "package_version": "1.0.0",
+        "name": "鲸鲸",
+        "description": "原创固定人格",
+        "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "available": true,
+        "owner_address": "狗修金"
+      }
+    },
+    {
+      "name": "disabled-skill",
+      "kind": "skill",
+      "entity": {
+        "id": "capture-note",
+        "version": 1,
+        "created_at": 1000,
+        "updated_at": 1000,
+        "package_version": "1.0.0",
+        "name": "记笔记",
+        "description": "待确认",
+        "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "available": true,
+        "enabled": false,
+        "allowed_tools": [
+          "propose_records"
+        ]
+      }
+    },
+    {
+      "name": "interrupted-job",
+      "kind": "task",
+      "entity": {
+        "id": "task1",
+        "version": 1,
+        "created_at": 1000,
+        "updated_at": 1000,
+        "conversation_id": "conversation1",
+        "message_id": "message1",
+        "message_sha256": "9f3e729b06019743740082c252cf8ebc6acff107b96df2889c46ab966bac8403",
+        "extractor_version": "1",
+        "provider_id": "test",
+        "status": "interrupted",
+        "attempt": 1,
+        "generation": 0,
+        "memory_ids": [],
+        "usage": {
+          "input_tokens": 3
+        },
+        "error": {
+          "code": "MEMORY_RESTARTED",
+          "retryable": true
+        },
+        "started_at": 1001,
+        "finished_at": 1002
+      }
+    },
+    {
+      "name": "enabled-skill",
+      "kind": "skill",
+      "entity": {
+        "id": "capture-note",
+        "version": 1,
+        "created_at": 1000,
+        "updated_at": 1000,
+        "package_version": "1.0.0",
+        "name": "记笔记",
+        "description": "待确认",
+        "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "available": true,
+        "enabled": true,
+        "allowed_tools": [
+          "propose_records"
+        ]
+      }
+    }
+  ],
+  "invalid": [
+    {
+      "name": "unknown-field",
+      "kind": "memory",
+      "entity": {
+        "id": "memory1",
+        "version": 1,
+        "created_at": 1000,
+        "updated_at": 1000,
+        "fact_key": "preference.drink",
+        "kind": "preference",
+        "value": "喜欢喝茶",
+        "status": "active",
+        "owner_locked": false,
+        "sources": [
+          {
+            "conversation_id": "conversation1",
+            "message_id": "message1",
+            "message_sha256": "9f3e729b06019743740082c252cf8ebc6acff107b96df2889c46ab966bac8403",
+            "start": 0,
+            "end": 6,
+            "quote": "我喜欢喝茶🐳"
+          }
+        ],
+        "alternatives": [],
+        "extra": true
+      }
+    },
+    {
+      "name": "zero-version",
+      "kind": "memory",
+      "entity": {
+        "id": "memory1",
+        "version": 0,
+        "created_at": 1000,
+        "updated_at": 1000,
+        "fact_key": "preference.drink",
+        "kind": "preference",
+        "value": "喜欢喝茶",
+        "status": "active",
+        "owner_locked": false,
+        "sources": [
+          {
+            "conversation_id": "conversation1",
+            "message_id": "message1",
+            "message_sha256": "9f3e729b06019743740082c252cf8ebc6acff107b96df2889c46ab966bac8403",
+            "start": 0,
+            "end": 6,
+            "quote": "我喜欢喝茶🐳"
+          }
+        ],
+        "alternatives": []
+      }
+    },
+    {
+      "name": "bad-key",
+      "kind": "memory",
+      "entity": {
+        "id": "memory1",
+        "version": 1,
+        "created_at": 1000,
+        "updated_at": 1000,
+        "fact_key": "user/secret",
+        "kind": "preference",
+        "value": "喜欢喝茶",
+        "status": "active",
+        "owner_locked": false,
+        "sources": [
+          {
+            "conversation_id": "conversation1",
+            "message_id": "message1",
+            "message_sha256": "9f3e729b06019743740082c252cf8ebc6acff107b96df2889c46ab966bac8403",
+            "start": 0,
+            "end": 6,
+            "quote": "我喜欢喝茶🐳"
+          }
+        ],
+        "alternatives": []
+      }
+    },
+    {
+      "name": "too-long-value",
+      "kind": "memory",
+      "entity": {
+        "id": "memory1",
+        "version": 1,
+        "created_at": 1000,
+        "updated_at": 1000,
+        "fact_key": "preference.drink",
+        "kind": "preference",
+        "value": "鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸鲸",
+        "status": "active",
+        "owner_locked": false,
+        "sources": [
+          {
+            "conversation_id": "conversation1",
+            "message_id": "message1",
+            "message_sha256": "9f3e729b06019743740082c252cf8ebc6acff107b96df2889c46ab966bac8403",
+            "start": 0,
+            "end": 6,
+            "quote": "我喜欢喝茶🐳"
+          }
+        ],
+        "alternatives": []
+      }
+    },
+    {
+      "name": "unknown-kind",
+      "kind": "memory",
+      "entity": {
+        "id": "memory1",
+        "version": 1,
+        "created_at": 1000,
+        "updated_at": 1000,
+        "fact_key": "preference.drink",
+        "kind": "inference",
+        "value": "喜欢喝茶",
+        "status": "active",
+        "owner_locked": false,
+        "sources": [
+          {
+            "conversation_id": "conversation1",
+            "message_id": "message1",
+            "message_sha256": "9f3e729b06019743740082c252cf8ebc6acff107b96df2889c46ab966bac8403",
+            "start": 0,
+            "end": 6,
+            "quote": "我喜欢喝茶🐳"
+          }
+        ],
+        "alternatives": []
+      }
+    },
+    {
+      "name": "unknown-status",
+      "kind": "memory",
+      "entity": {
+        "id": "memory1",
+        "version": 1,
+        "created_at": 1000,
+        "updated_at": 1000,
+        "fact_key": "preference.drink",
+        "kind": "preference",
+        "value": "喜欢喝茶",
+        "status": "confirmed",
+        "owner_locked": false,
+        "sources": [
+          {
+            "conversation_id": "conversation1",
+            "message_id": "message1",
+            "message_sha256": "9f3e729b06019743740082c252cf8ebc6acff107b96df2889c46ab966bac8403",
+            "start": 0,
+            "end": 6,
+            "quote": "我喜欢喝茶🐳"
+          }
+        ],
+        "alternatives": []
+      }
+    },
+    {
+      "name": "no-source",
+      "kind": "memory",
+      "entity": {
+        "id": "memory1",
+        "version": 1,
+        "created_at": 1000,
+        "updated_at": 1000,
+        "fact_key": "preference.drink",
+        "kind": "preference",
+        "value": "喜欢喝茶",
+        "status": "active",
+        "owner_locked": false,
+        "sources": [],
+        "alternatives": []
+      }
+    },
+    {
+      "name": "bad-sha",
+      "kind": "memory",
+      "entity": {
+        "id": "memory1",
+        "version": 1,
+        "created_at": 1000,
+        "updated_at": 1000,
+        "fact_key": "preference.drink",
+        "kind": "preference",
+        "value": "喜欢喝茶",
+        "status": "active",
+        "owner_locked": false,
+        "sources": [
+          {
+            "conversation_id": "conversation1",
+            "message_id": "message1",
+            "message_sha256": "wrong",
+            "start": 0,
+            "end": 6,
+            "quote": "我喜欢喝茶🐳"
+          }
+        ],
+        "alternatives": []
+      }
+    },
+    {
+      "name": "reversed-span",
+      "kind": "memory",
+      "entity": {
+        "id": "memory1",
+        "version": 1,
+        "created_at": 1000,
+        "updated_at": 1000,
+        "fact_key": "preference.drink",
+        "kind": "preference",
+        "value": "喜欢喝茶",
+        "status": "active",
+        "owner_locked": false,
+        "sources": [
+          {
+            "conversation_id": "conversation1",
+            "message_id": "message1",
+            "message_sha256": "9f3e729b06019743740082c252cf8ebc6acff107b96df2889c46ab966bac8403",
+            "start": 10,
+            "end": 5,
+            "quote": "我喜欢喝茶🐳"
+          }
+        ],
+        "alternatives": []
+      }
+    },
+    {
+      "name": "utf16-span",
+      "kind": "memory",
+      "entity": {
+        "id": "memory1",
+        "version": 1,
+        "created_at": 1000,
+        "updated_at": 1000,
+        "fact_key": "preference.drink",
+        "kind": "preference",
+        "value": "喜欢喝茶",
+        "status": "active",
+        "owner_locked": false,
+        "sources": [
+          {
+            "conversation_id": "conversation1",
+            "message_id": "message1",
+            "message_sha256": "9f3e729b06019743740082c252cf8ebc6acff107b96df2889c46ab966bac8403",
+            "start": 0,
+            "end": 7,
+            "quote": "我喜欢喝茶🐳"
+          }
+        ],
+        "alternatives": []
+      }
+    },
+    {
+      "name": "inferred-source-field",
+      "kind": "memory",
+      "entity": {
+        "id": "memory1",
+        "version": 1,
+        "created_at": 1000,
+        "updated_at": 1000,
+        "fact_key": "preference.drink",
+        "kind": "preference",
+        "value": "喜欢喝茶",
+        "status": "active",
+        "owner_locked": false,
+        "sources": [
+          {
+            "conversation_id": "conversation1",
+            "message_id": "message1",
+            "message_sha256": "9f3e729b06019743740082c252cf8ebc6acff107b96df2889c46ab966bac8403",
+            "start": 0,
+            "end": 6,
+            "quote": "我喜欢喝茶🐳",
+            "role": "assistant"
+          }
+        ],
+        "alternatives": []
+      }
+    },
+    {
+      "name": "duplicate-suppression-ids",
+      "kind": "suppression",
+      "entity": {
+        "id": "suppress1",
+        "version": 1,
+        "created_at": 1000,
+        "updated_at": 1000,
+        "memory_id": "memory1",
+        "fact_key": "preference.drink",
+        "reason": "corrected",
+        "message_ids": [
+          "message1",
+          "message1"
+        ],
+        "history_cutoff": 10
+      }
+    },
+    {
+      "name": "negative-cutoff",
+      "kind": "suppression",
+      "entity": {
+        "id": "suppress1",
+        "version": 1,
+        "created_at": 1000,
+        "updated_at": 1000,
+        "memory_id": "memory1",
+        "fact_key": "preference.drink",
+        "reason": "corrected",
+        "message_ids": [
+          "message1"
+        ],
+        "history_cutoff": -1
+      }
+    },
+    {
+      "name": "bad-settings-id",
+      "kind": "settings",
+      "entity": {
+        "id": "wrong",
+        "version": 1,
+        "created_at": 1000,
+        "updated_at": 1000,
+        "auto_extract": true,
+        "paused": false,
+        "retrieval_enabled": true,
+        "history_cutoff": 0,
+        "generation": 0,
+        "extractor_version": "1"
+      }
+    },
+    {
+      "name": "nonboolean-setting",
+      "kind": "settings",
+      "entity": {
+        "id": "memory-settings",
+        "version": 1,
+        "created_at": 1000,
+        "updated_at": 1000,
+        "auto_extract": true,
+        "paused": "true",
+        "retrieval_enabled": true,
+        "history_cutoff": 0,
+        "generation": 0,
+        "extractor_version": "1"
+      }
+    },
+    {
+      "name": "unknown-task-status",
+      "kind": "task",
+      "entity": {
+        "id": "task1",
+        "version": 1,
+        "created_at": 1000,
+        "updated_at": 1000,
+        "conversation_id": "conversation1",
+        "message_id": "message1",
+        "message_sha256": "9f3e729b06019743740082c252cf8ebc6acff107b96df2889c46ab966bac8403",
+        "extractor_version": "1",
+        "provider_id": "test",
+        "status": "retrying",
+        "attempt": 0,
+        "generation": 0,
+        "memory_ids": [],
+        "usage": null,
+        "error": null,
+        "started_at": null,
+        "finished_at": null
+      }
+    },
+    {
+      "name": "negative-usage",
+      "kind": "task",
+      "entity": {
+        "id": "task1",
+        "version": 1,
+        "created_at": 1000,
+        "updated_at": 1000,
+        "conversation_id": "conversation1",
+        "message_id": "message1",
+        "message_sha256": "9f3e729b06019743740082c252cf8ebc6acff107b96df2889c46ab966bac8403",
+        "extractor_version": "1",
+        "provider_id": "test",
+        "status": "queued",
+        "attempt": 0,
+        "generation": 0,
+        "memory_ids": [],
+        "usage": {
+          "input_tokens": -1
+        },
+        "error": null,
+        "started_at": null,
+        "finished_at": null
+      }
+    },
+    {
+      "name": "unsafe-error",
+      "kind": "task",
+      "entity": {
+        "id": "task1",
+        "version": 1,
+        "created_at": 1000,
+        "updated_at": 1000,
+        "conversation_id": "conversation1",
+        "message_id": "message1",
+        "message_sha256": "9f3e729b06019743740082c252cf8ebc6acff107b96df2889c46ab966bac8403",
+        "extractor_version": "1",
+        "provider_id": "test",
+        "status": "queued",
+        "attempt": 0,
+        "generation": 0,
+        "memory_ids": [],
+        "usage": null,
+        "error": {
+          "code": "secret url text",
+          "retryable": true
+        },
+        "started_at": null,
+        "finished_at": null
+      }
+    },
+    {
+      "name": "skill-tool-escalation",
+      "kind": "skill",
+      "entity": {
+        "id": "capture-note",
+        "version": 1,
+        "created_at": 1000,
+        "updated_at": 1000,
+        "package_version": "1.0.0",
+        "name": "记笔记",
+        "description": "待确认",
+        "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "available": true,
+        "enabled": false,
+        "allowed_tools": [
+          "shell"
+        ]
+      }
+    },
+    {
+      "name": "missing-skill-enabled",
+      "kind": "skill",
+      "entity": {
+        "id": "capture-note",
+        "version": 1,
+        "created_at": 1000,
+        "updated_at": 1000,
+        "package_version": "1.0.0",
+        "name": "记笔记",
+        "description": "待确认",
+        "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "available": false,
+        "enabled": true,
+        "allowed_tools": [
+          "propose_records"
+        ]
+      }
+    }
+  ]
+}

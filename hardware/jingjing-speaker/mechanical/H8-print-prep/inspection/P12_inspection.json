@@ -1,0 +1,316 @@
+{
+  "id": "P12",
+  "name_zh": "右前发束",
+  "source": {
+    "path_from_project_root": "mechanical/H6-body/skin/output/parts/H6_right_frontlock_final.stl",
+    "sha256": "2a25c342b3c619e87375f193a4131a7e9022abe20f9a9dbed56de41c289909b6"
+  },
+  "datum_scheme": {
+    "type": "three non-collinear actual source-surface registration witness patches; not a fabricated plane or full ISO datum fixture",
+    "witnesses": [
+      {
+        "planned_target_world_mm": [
+          18,
+          -0.4,
+          250.5
+        ],
+        "actual_surface_point_world_mm": [
+          18.0,
+          -1.0,
+          250.5
+        ],
+        "source_triangle_index": 11096,
+        "source_triangle_vertices_world_mm": [
+          [
+            18.0,
+            -1.0,
+            249.3000030517578
+          ],
+          [
+            17.88237953186035,
+            -1.0,
+            251.69422912597656
+          ],
+          [
+            18.0,
+            -1.0,
+            251.6999969482422
+          ]
+        ],
+        "normal": [
+          0.0,
+          1.0,
+          -0.0
+        ],
+        "distance_to_planned_target_mm": 0.6,
+        "method": "point on closest among64 centroid-neighbour triangles; actual point, not a global proximity certificate"
+      },
+      {
+        "planned_target_world_mm": [
+          24,
+          -5,
+          250
+        ],
+        "actual_surface_point_world_mm": [
+          20.25336896346047,
+          -3.638716157886943,
+          249.67914710687756
+        ],
+        "source_triangle_index": 11944,
+        "source_triangle_vertices_world_mm": [
+          [
+            20.1580867767334,
+            -4.510923862457275,
+            247.09124755859375
+          ],
+          [
+            20.846271514892578,
+            -1.9854975938796997,
+            249.76988220214844
+          ],
+          [
+            19.95587730407715,
+            -4.437620162963867,
+            249.7634735107422
+          ]
+        ],
+        "normal": [
+          0.9368543903220464,
+          -0.3403924036074815,
+          0.080230062324717
+        ],
+        "distance_to_planned_target_mm": 3.9991604621200674,
+        "method": "point on closest among64 centroid-neighbour triangles; actual point, not a global proximity certificate"
+      },
+      {
+        "planned_target_world_mm": [
+          25,
+          -18,
+          200
+        ],
+        "actual_surface_point_world_mm": [
+          25.64935418903847,
+          -21.01298325404738,
+          201.35649831188016
+        ],
+        "source_triangle_index": 5654,
+        "source_triangle_vertices_world_mm": [
+          [
+            25.34192657470703,
+            -21.81313133239746,
+            201.08285522460938
+          ],
+          [
+            25.64760971069336,
+            -21.01263427734375,
+            201.3581085205078
+          ],
+          [
+            27.08473014831543,
+            -21.300125122070312,
+            200.03160095214844
+          ]
+        ],
+        "normal": [
+          -0.5545146274229658,
+          0.4520061953687386,
+          -0.6987159131737641
+        ],
+        "distance_to_planned_target_mm": 3.367464420320647,
+        "method": "point on closest among64 centroid-neighbour triangles; actual point, not a global proximity certificate"
+      }
+    ],
+    "rank": 2,
+    "fixture_or_scan_registration_validation": null
+  },
+  "features": [
+    {
+      "id": "P12-M01",
+      "name": "right front magnet seat",
+      "design_reference_coordinates_mm": [
+        [
+          18,
+          -0.4,
+          250.5
+        ]
+      ],
+      "actual_local_surface_witnesses": [
+        {
+          "planned_target_world_mm": [
+            18,
+            -0.4,
+            250.5
+          ],
+          "actual_surface_point_world_mm": [
+            18.0,
+            -1.0,
+            250.5
+          ],
+          "source_triangle_index": 11096,
+          "source_triangle_vertices_world_mm": [
+            [
+              18.0,
+              -1.0,
+              249.3000030517578
+            ],
+            [
+              17.88237953186035,
+              -1.0,
+              251.69422912597656
+            ],
+            [
+              18.0,
+              -1.0,
+              251.6999969482422
+            ]
+          ],
+          "normal": [
+            0.0,
+            1.0,
+            -0.0
+          ],
+          "distance_to_planned_target_mm": 0.6,
+          "method": "point on closest among64 centroid-neighbour triangles; actual point, not a global proximity certificate"
+        }
+      ],
+      "inspection_method": "Register on declared datum surface patches; fit actual bore/pin/seat/section. Coordinates identify the specific interface, not overall bbox. Do not interpret a point at a hole axis as a material point.",
+      "nominal_and_function": "Measured Ø2x1 magnet; partial original backing is a separate adhesive/retention risk.",
+      "measured_values": null,
+      "production_acceptance": null
+    }
+  ],
+  "sections": [
+    {
+      "axis": "Y",
+      "coordinate_mm": -0.4,
+      "purpose": "right magnet seat",
+      "segment_count": 675,
+      "file": "inspection/P12_section_01.npz",
+      "sha256": "f9c476fc3442e0ca8c6b886d268d69c006910885359c09d5dc2081cdfc90a8ce",
+      "meaning": "Exact plane/triangle intersection of source STL; not a slicer layer or proof of global wall thickness."
+    },
+    {
+      "axis": "Z",
+      "coordinate_mm": 170,
+      "purpose": "right front lock tip",
+      "segment_count": 22,
+      "file": "inspection/P12_section_02.npz",
+      "sha256": "883f9a320455d5cb4b31d01fa277c86d73a89246b2f22a95b052efa5d2168822",
+      "meaning": "Exact plane/triangle intersection of source STL; not a slicer layer or proof of global wall thickness."
+    },
+    {
+      "axis": "Z",
+      "coordinate_mm": 175,
+      "purpose": "right front lock thin zone",
+      "segment_count": 116,
+      "file": "inspection/P12_section_03.npz",
+      "sha256": "79c1f8f2b498dc2efc26b45c801b3167ab1ea10d28fa01d66e373d5fbb88c703",
+      "meaning": "Exact plane/triangle intersection of source STL; not a slicer layer or proof of global wall thickness."
+    }
+  ],
+  "section_image": {
+    "path": "inspection/P12_actual_sections.png",
+    "sha256": "f05e8887dae1ce49c92646644f96aa6d3ac551eefbd46af9d14efa9ba90a0ca6"
+  },
+  "cleaning_entries": [
+    {
+      "name": "magnet recess",
+      "planned_coordinate_mm": [
+        18,
+        0.1,
+        250.5
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "current_status": "identified design access; connected drain/vent under final build orientation NOT yet slicer-proven"
+    },
+    {
+      "name": "right lock inner open side",
+      "planned_coordinate_mm": [
+        25,
+        -10,
+        200
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "current_status": "identified design access; connected drain/vent under final build orientation NOT yet slicer-proven"
+    }
+  ],
+  "source_boundary_mesh": {
+    "watertight": true,
+    "winding_consistent": true,
+    "surface_connected_components": 1
+  },
+  "candidate_limits": {
+    "supplier_size_reference": "JLC generic +/-0.2mm below100mm, +/-0.3% above100mm; holes separately +/-0.3mm. These are supplier references, NOT functional fit approval.",
+    "CAD_variant_clearance_mm": [
+      0.15,
+      0.2,
+      0.25,
+      0.3,
+      0.4
+    ],
+    "CAD_variant_definition": "Nominal radial or per-side CAD allowance; actual baseline variants are separately identified in each coupon manifest. This is NOT measured or required operating clearance.",
+    "selected_CAD_variant_clearance_mm": null,
+    "measured_trial_clearance_mm": null,
+    "required_min_operating_gap_mm": null,
+    "allowed_max_operating_gap_mm": null,
+    "functional_limit_rule": "Measure same-process male/female specimens and actual purchased metal parts. For a circular pair report measured radial gap=(female_min_diameter-male_max_diameter)/2, separately from selected CAD variant. Approve operating min/max only after insertion/retention/bearing/seal/adhesive tests, aging and coating. A passing nominal variant does not numerically define production minimum clearance.",
+    "multi_pin_budget": "For paired pins/holes also measure both centre patterns and axis direction/straightness over full engagement. After best permissible rigid alignment, the residual centre/axis offset at EACH pin and depth consumes its measured radial gap. Pitch mismatch, angular error, profile and coating allowances must be budgeted without double counting; simultaneous paired insertion is required. Diameter subtraction alone is insufficient.",
+    "additional_required_test_limits": [
+      "insertion and removal force",
+      "retention or anti-rotation under intended load",
+      "remaining wall and bearing area",
+      "seal or adhesive gap where applicable",
+      "paint/cure/time dimensional change"
+    ],
+    "current_nominal_interface_is_not_a_production_pass": true,
+    "profile_trial_review_trigger_mm": 0.2,
+    "profile_limit_basis": "Generic JLC small-feature dimensional reference used only to trigger supplier discussion at local surface targets; it is not a specified form tolerance or production acceptance band.",
+    "final_profile_limit_supplier_confirmation": null,
+    "test_material_SKU_and_process": null,
+    "final_production_numeric_limits": null
+  },
+  "coupon_refs": [
+    "C06",
+    "C11",
+    "C12"
+  ],
+  "paint_mask": "磁体袋和定位键遮蔽；不以漆填充部分背座。",
+  "orientation_candidate": {
+    "assembled_world_to_build_rotation_deg_extrinsic_XYZ": [
+      -30,
+      -15,
+      0
+    ],
+    "rotation_matrix": [
+      [
+        0.9659258262890683,
+        0.12940952255126034,
+        -0.2241438680420134
+      ],
+      [
+        0.0,
+        0.8660254037844387,
+        0.49999999999999994
+      ],
+      [
+        0.25881904510252074,
+        -0.4829629131445341,
+        0.8365163037378079
+      ]
+    ],
+    "translation": null,
+    "meaning": "Rz*Ry*Rx applies to frozen world coordinates, then slicer lifts above platform. Proposal only; no supports generated, no slicer collision/peel simulation."
+  },
+  "support_candidate": "同前束，隐藏内表面支撑；不得打断窄发根与磁体承压边。",
+  "new_drains_authorized": false,
+  "speaker_chamber_drain_prohibition": false,
+  "actual_inspection_results": null
+}

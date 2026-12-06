@@ -1,0 +1,14 @@
+{
+  "revision": "H3I-I1",
+  "status": "INTEGRATION_CANDIDATE_NOT_MANUFACTURING_RELEASE",
+  "units": "mm",
+  "coordinates": "X right, Y rear, Z up; original character soles near zero",
+  "character_scale": 1.2,
+  "main": {"origin": [32.5,40,90], "u": [-1,0,0], "v": [0,-1,0], "w": [0,0,1], "size": [65,55,1.6], "holes": [[5,5],[60,5],[5,50],[60,50]]},
+  "audio": {"origin": [-30,-8,116], "u": [1,0,0], "v": [0,1,0], "w": [0,0,1], "size": [60,25,1.6], "holes": [[4,4],[56,4],[4,21],[56,21]]},
+  "support_interface": {"axis": [0,1,0], "centres_xz": [[0,94],[0,106]], "clearance_diameter": 3.4, "spine_y": [50,53], "spacer_y": [48,50], "frame_boss_y": [42,48], "nut_y": [42.2,44.6], "nut_AF": 5.5, "nut_pocket_AF": 5.8, "screw": "M3x12 socket head candidate; nominal head diameter5.5 height3", "screw_tip_y": 41, "head_y": [53,56], "tool_clearance": {"radius": 3.5, "y": [56,106]}},
+  "speaker": {"centre_xz": [0,150], "maximum_diameter": 40.2, "maximum_depth": 6.5, "driver_y": [27.5,34], "cup_radius": 22, "cup_y": [0,34], "wall": 2.4, "grille_face_y": [42.2,44], "hole_diameter": 2.4, "hole_pitch": 3.2, "speaker_rim": "Actual safe contact rim and terminals not dimensioned by source; retaining detail remains conditional"},
+  "rear_cover": {"levels_z_width": [[82,76],[128,76],[140,56],[182,56]], "y": [42.2,44], "front_bezel_y": 28, "fasteners_xz": [[-33,98],[33,98],[-23,176],[23,176]], "fastener": "M2.5x8 with captive M2.5 nut reference; actual threads/tolerance untested"},
+  "stand": {"base_width":130,"base_depth":120,"base_centre_y":10,"upper_bottom_z":-10,"cover_bottom_z":-12,"ground_z":-15,"feet_xy":[[-55,-40],[55,-40],[-55,60],[55,60]],"ballast_width":106,"ballast_depth":86,"ballast_thickness":5,"ballast_bottom_z":-9,"spine_front_y":50,"spine_thickness":3,"spine_width":16,"spine_top_z":114},
+  "limits": ["Current native boards still contain139 off-board staged parts and are unrouted. References and reserved height zones are constraints, not a verified full PCB assembly.","Face and body aesthetics remain user-review pending.","Acoustic, thermal, RF, sliding, tilt, joint strength, print tolerances and thread retention require later testing.","Do not scale physical PCB, fastener, speaker or connector dimensions with the character."]
+}

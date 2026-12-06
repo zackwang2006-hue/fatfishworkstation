@@ -1,0 +1,4917 @@
+{
+  "schema": "jingjing.h1.current-bom.v1",
+  "generated_at": "2026-12-05T13:57:27.473083+00:00",
+  "status": "engineering_BOM_not_manufacturing_or_procurement_release",
+  "quantity_basis": "one MainPower board plus one AudioFrontEnd board plus one speaker and one set of external harnesses; no assembly overage/spares",
+  "sources": {
+    "main": {
+      "path": "requirements/h1-power-interface.json",
+      "sha256": "da4d55ae804154cf9ae6b81634fbc63f48054d0c239b9de1070821afdeb88373"
+    },
+    "audio": {
+      "path": "requirements/h1-audio-design.json",
+      "sha256": "74709a26bebf5e5e8b1363075d0b748ea44a17d3705a4d683fcf0a6ef9e29ff3"
+    },
+    "native_main_derived": {
+      "path": "verification/h1/h1-main-native-design.json",
+      "sha256": "94f9193e98209a793d8966b6c30b5cdac84df613ee11dede876c240b386e30a0"
+    },
+    "harness": {
+      "path": "requirements/h2a-idc-harness-proposal.json",
+      "sha256": "dea1ed83f9e2239c0005edac82099185fa20aeb19f613f750391af7d5fc5f054"
+    }
+  },
+  "summary": {
+    "pcb_purchased_part_design_instances": 156,
+    "main_design_instances": 88,
+    "audio_design_instances": 68,
+    "default_populated_and_net_procurement_instances": 154,
+    "main_default_populated": 86,
+    "audio_default_populated": 68,
+    "DNP_instances_included_in_156": 2,
+    "DNP_refs": [
+      "MainPower:C13",
+      "MainPower:R19"
+    ],
+    "nonpurchased_copper_test_points": 4,
+    "derived_native_board_instances_with_testpoints": 160,
+    "main_derived_native_instances": 92,
+    "audio_derived_native_instances": 68,
+    "external_speaker_quantity": 1,
+    "external_IDC_motherhead_kits": 2,
+    "external_IDC_harness_assembly_quantity": 1,
+    "harness_parent_not_additive_with_children": true,
+    "unique_PCB_Ccodes": 55
+  },
+  "counting_rules": [
+    "156 counts purchasable component design positions and already includes2DNP; current default procurement is154,not156or158.",
+    "The four nonpurchased TP entries appear in both native components and native_supplements; count each ref once.",
+    "Do not treat the14 source testpoint wishlist nets as14 fabricated pads; onlyTP1..TP4 currently instantiated.",
+    "CAB1 andWH1 name the same harness; no double counting.",
+    "Two C9144 PCB male headers are already inside156; external Omron female kits are separate.",
+    "Optional IDC strain relief comes with purchasedkit but is not installed; required compression cover is included,not a separately purchased part.",
+    "Native Add into BOM=yes does not override frozen DNP=true; excludeC13/R19 from actual assembly purchase/export."
+  ],
+  "pcb_instances": [
+    {
+      "ref": "J1",
+      "code": "C49261571",
+      "mpn": "HX-TYPE-C 16P 180 LT H13.0",
+      "value": "USB-C vertical 16P H13mm",
+      "package": "vertical SMT + 4 shell stakes",
+      "group": "USB",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C49261571.html",
+      "instance_id": "MainPower:J1",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "D1",
+      "code": "C7519",
+      "mpn": "USBLC6-2SC6",
+      "value": "USB data ESD",
+      "package": "SOT-23-6",
+      "group": "USB",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C7519.html",
+      "instance_id": "MainPower:D1",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "D2",
+      "code": "C19224",
+      "mpn": "PESD5V0S1BA,115",
+      "value": "CC ESD bidirectional 5V",
+      "package": "SOD-323",
+      "group": "USB",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C19224.html",
+      "instance_id": "MainPower:D2",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "D3",
+      "code": "C19224",
+      "mpn": "PESD5V0S1BA,115",
+      "value": "CC ESD bidirectional 5V",
+      "package": "SOD-323",
+      "group": "USB",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C19224.html",
+      "instance_id": "MainPower:D3",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "D4",
+      "code": "C84316",
+      "mpn": "SM6T6V8A",
+      "value": "VBUS surge TVS 5.8V standoff",
+      "package": "SMB",
+      "group": "InputProtection",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C84316.html",
+      "instance_id": "MainPower:D4",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "R1",
+      "code": "C23345",
+      "mpn": "0603WAF220JT5E",
+      "value": "22R 1%",
+      "package": "0603",
+      "group": "USB",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C23345.html",
+      "instance_id": "MainPower:R1",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "R2",
+      "code": "C23345",
+      "mpn": "0603WAF220JT5E",
+      "value": "22R 1%",
+      "package": "0603",
+      "group": "USB",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C23345.html",
+      "instance_id": "MainPower:R2",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "C1",
+      "code": "C14663",
+      "mpn": "CC0603KRX7R9BB104",
+      "value": "100nF 50V X7R 10%",
+      "package": "0603",
+      "group": "InputProtection",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C14663.html",
+      "instance_id": "MainPower:C1",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "U6",
+      "code": "C3662807",
+      "mpn": "TPS259474ARPWR",
+      "value": "Adjustable OVLO circuit-breaker eFuse",
+      "package": "VQFN-HR10 RPW 2x2mm",
+      "group": "InputProtection",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C3662807.html",
+      "instance_id": "MainPower:U6",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "R3",
+      "code": "C25962",
+      "mpn": "0603WAF2492T5E",
+      "value": "24.9k 1%",
+      "package": "0603",
+      "group": "InputProtection",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C25962.html",
+      "instance_id": "MainPower:R3",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "R4",
+      "code": "C25804",
+      "mpn": "0603WAF1002T5E",
+      "value": "10k 1%",
+      "package": "0603",
+      "group": "InputProtection",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C25804.html",
+      "instance_id": "MainPower:R4",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "R5",
+      "code": "C861338",
+      "mpn": "RT0603BRD0734K8L",
+      "value": "34.8k 0.1% 25ppm/K",
+      "package": "0603",
+      "group": "InputProtection",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C861338.html",
+      "instance_id": "MainPower:R5",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "R6",
+      "code": "C95204",
+      "mpn": "RT0603BRD0710KL",
+      "value": "10k 0.1% 25ppm/K",
+      "package": "0603",
+      "group": "InputProtection",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C95204.html",
+      "instance_id": "MainPower:R6",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "R7",
+      "code": "C23345",
+      "mpn": "0603WAF220JT5E",
+      "value": "22R 1%",
+      "package": "0603",
+      "group": "InputProtection",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C23345.html",
+      "instance_id": "MainPower:R7",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "R8",
+      "code": "C22845",
+      "mpn": "0603WAF1651T5E",
+      "value": "1.65k 1%",
+      "package": "0603",
+      "group": "InputProtection",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C22845.html",
+      "instance_id": "MainPower:R8",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "C2",
+      "code": "C1621",
+      "mpn": "CL10B472KB8NNNC",
+      "value": "4.7nF 50V X7R 10%",
+      "package": "0603",
+      "group": "InputProtection",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C1621.html",
+      "instance_id": "MainPower:C2",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "C3",
+      "code": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "value": "1uF 50V X5R 10%",
+      "package": "0603",
+      "group": "InputProtection",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C15849.html",
+      "instance_id": "MainPower:C3",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "U7",
+      "code": "C80670",
+      "mpn": "LP5907MFX-3.3/NOPB",
+      "value": "3.3V always-on CC LDO",
+      "package": "SOT-23-5",
+      "group": "AlwaysOn",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C80670.html",
+      "instance_id": "MainPower:U7",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "C4",
+      "code": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "value": "1uF 50V X5R 10%",
+      "package": "0603",
+      "group": "AlwaysOn",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C15849.html",
+      "instance_id": "MainPower:C4",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "C5",
+      "code": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "value": "1uF 50V X5R 10%",
+      "package": "0603",
+      "group": "AlwaysOn",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C15849.html",
+      "instance_id": "MainPower:C5",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "C6",
+      "code": "C14663",
+      "mpn": "CC0603KRX7R9BB104",
+      "value": "100nF 50V X7R 10%",
+      "package": "0603",
+      "group": "AlwaysOn",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C14663.html",
+      "instance_id": "MainPower:C6",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "U4",
+      "code": "C132554",
+      "mpn": "TUSB320LAIRWBR",
+      "value": "USB-C sink current detection GPIO mode",
+      "package": "X2QFN12 RWB 1.6x1.6mm",
+      "group": "TypeC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C132554.html",
+      "instance_id": "MainPower:U4",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "R9",
+      "code": "C407504",
+      "mpn": "0603WAF9003T5E",
+      "value": "900k 1%",
+      "package": "0603",
+      "group": "TypeC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C407504.html",
+      "instance_id": "MainPower:R9",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "C7",
+      "code": "C14663",
+      "mpn": "CC0603KRX7R9BB104",
+      "value": "100nF 50V X7R 10%",
+      "package": "0603",
+      "group": "TypeC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C14663.html",
+      "instance_id": "MainPower:C7",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "R10",
+      "code": "C25804",
+      "mpn": "0603WAF1002T5E",
+      "value": "10k 1%",
+      "package": "0603",
+      "group": "TypeC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C25804.html",
+      "instance_id": "MainPower:R10",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "R11",
+      "code": "C31850",
+      "mpn": "0603WAF2202T5E",
+      "value": "22k 1%",
+      "package": "0603",
+      "group": "TypeC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C31850.html",
+      "instance_id": "MainPower:R11",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "R12",
+      "code": "C25803",
+      "mpn": "0603WAF1003T5E",
+      "value": "100k 1%",
+      "package": "0603",
+      "group": "TypeC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C25803.html",
+      "instance_id": "MainPower:R12",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "Q1",
+      "code": "C20526",
+      "mpn": "MMBT3904(RANGE:100-300)",
+      "value": "OUT1 enable inhibit",
+      "package": "SOT-23",
+      "group": "TypeC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C20526.html",
+      "instance_id": "MainPower:Q1",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "R13",
+      "code": "C25804",
+      "mpn": "0603WAF1002T5E",
+      "value": "10k 1%",
+      "package": "0603",
+      "group": "TypeC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C25804.html",
+      "instance_id": "MainPower:R13",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "R14",
+      "code": "C25803",
+      "mpn": "0603WAF1003T5E",
+      "value": "100k 1%",
+      "package": "0603",
+      "group": "TypeC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C25803.html",
+      "instance_id": "MainPower:R14",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "C8",
+      "code": "C14663",
+      "mpn": "CC0603KRX7R9BB104",
+      "value": "100nF 50V X7R 10%",
+      "package": "0603",
+      "group": "TypeC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C14663.html",
+      "instance_id": "MainPower:C8",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "R15",
+      "code": "C4190",
+      "mpn": "0603WAF2201T5E",
+      "value": "2.2k 1%",
+      "package": "0603",
+      "group": "TypeC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C4190.html",
+      "instance_id": "MainPower:R15",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "LED1",
+      "code": "C2296",
+      "mpn": "KT-0805Y",
+      "value": "Insufficient USB supply yellow LED",
+      "package": "0805",
+      "group": "TypeC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C2296.html",
+      "instance_id": "MainPower:LED1",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "U2",
+      "code": "C141836",
+      "mpn": "TLV62569DBVR",
+      "value": "3.3V synchronous buck",
+      "package": "SOT-23-5",
+      "group": "Buck",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C141836.html",
+      "instance_id": "MainPower:U2",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "L1",
+      "code": "C3039735",
+      "mpn": "XAL4020-222ME",
+      "value": "2.2uH shielded inductor",
+      "package": "4x4mm",
+      "group": "Buck",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C3039735.html",
+      "instance_id": "MainPower:L1",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "C9",
+      "code": "C86039",
+      "mpn": "GRM21BR71A475KA73L",
+      "value": "4.7uF 10V X7R 10%",
+      "package": "0805",
+      "group": "Buck",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C86039.html",
+      "instance_id": "MainPower:C9",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "C10",
+      "code": "C14663",
+      "mpn": "CC0603KRX7R9BB104",
+      "value": "100nF 50V X7R 10%",
+      "package": "0603",
+      "group": "Buck",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C14663.html",
+      "instance_id": "MainPower:C10",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "C11",
+      "code": "C86038",
+      "mpn": "GRM21BR71A106KE51L",
+      "value": "10uF 10V X7R 10%",
+      "package": "0805",
+      "group": "Buck",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C86038.html",
+      "instance_id": "MainPower:C11",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "C12",
+      "code": "C86038",
+      "mpn": "GRM21BR71A106KE51L",
+      "value": "10uF 10V X7R 10%",
+      "package": "0805",
+      "group": "Buck",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C86038.html",
+      "instance_id": "MainPower:C12",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "R16",
+      "code": "C23137",
+      "mpn": "0603WAF3303T5E",
+      "value": "330k 1%",
+      "package": "0603",
+      "group": "Buck",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C23137.html",
+      "instance_id": "MainPower:R16",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "R17",
+      "code": "C25808",
+      "mpn": "0603WAF1203T5E",
+      "value": "120k 1%",
+      "package": "0603",
+      "group": "Buck",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C25808.html",
+      "instance_id": "MainPower:R17",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "R18",
+      "code": "C25803",
+      "mpn": "0603WAF1003T5E",
+      "value": "100k 1%",
+      "package": "0603",
+      "group": "Buck",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C25803.html",
+      "instance_id": "MainPower:R18",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "C13",
+      "code": "C318672",
+      "mpn": "CL10C6R8CB8NNNC",
+      "value": "6.8pF 50V C0G +/-0.25pF",
+      "package": "0603",
+      "group": "Buck",
+      "dnp": true,
+      "source_url": "https://www.lcsc.com/product-detail/C318672.html",
+      "instance_id": "MainPower:C13",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 0,
+      "default_procurement_quantity": 0,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "FB1",
+      "code": "C79382",
+      "mpn": "BLM21PG121SN1D",
+      "value": "120ohm@100MHz 3A DCRmax0.03ohm",
+      "package": "0805",
+      "group": "AudioPower",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C79382.html",
+      "instance_id": "MainPower:FB1",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "C14",
+      "code": "C86038",
+      "mpn": "GRM21BR71A106KE51L",
+      "value": "10uF 10V X7R 10%",
+      "package": "0805",
+      "group": "AudioPower",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C86038.html",
+      "instance_id": "MainPower:C14",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "C15",
+      "code": "C14663",
+      "mpn": "CC0603KRX7R9BB104",
+      "value": "100nF 50V X7R 10%",
+      "package": "0603",
+      "group": "AudioPower",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C14663.html",
+      "instance_id": "MainPower:C15",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "R19",
+      "code": "C21189",
+      "mpn": "0603WAF0000T5E",
+      "value": "0R",
+      "package": "0603",
+      "group": "AudioPower",
+      "dnp": true,
+      "source_url": "https://www.lcsc.com/product-detail/C21189.html",
+      "instance_id": "MainPower:R19",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 0,
+      "default_procurement_quantity": 0,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "U1",
+      "code": "C2913202",
+      "mpn": "ESP32-S3-WROOM-1-N16R8",
+      "value": "ESP32-S3 16MBflash8MBPSRAM",
+      "package": "18x25.5mm PCB antenna module",
+      "group": "MCU",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C2913202.html",
+      "instance_id": "MainPower:U1",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "C17",
+      "code": "C86038",
+      "mpn": "GRM21BR71A106KE51L",
+      "value": "10uF 10V X7R 10%",
+      "package": "0805",
+      "group": "MCU",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C86038.html",
+      "instance_id": "MainPower:C17",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "C18",
+      "code": "C14663",
+      "mpn": "CC0603KRX7R9BB104",
+      "value": "100nF 50V X7R 10%",
+      "package": "0603",
+      "group": "MCU",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C14663.html",
+      "instance_id": "MainPower:C18",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "R21",
+      "code": "C25804",
+      "mpn": "0603WAF1002T5E",
+      "value": "10k 1%",
+      "package": "0603",
+      "group": "MCU",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C25804.html",
+      "instance_id": "MainPower:R21",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "C19",
+      "code": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "value": "1uF 50V X5R 10%",
+      "package": "0603",
+      "group": "MCU",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C15849.html",
+      "instance_id": "MainPower:C19",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "R22",
+      "code": "C25804",
+      "mpn": "0603WAF1002T5E",
+      "value": "10k 1%",
+      "package": "0603",
+      "group": "MCU",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C25804.html",
+      "instance_id": "MainPower:R22",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "R23",
+      "code": "C25804",
+      "mpn": "0603WAF1002T5E",
+      "value": "10k 1%",
+      "package": "0603",
+      "group": "MCU",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C25804.html",
+      "instance_id": "MainPower:R23",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "R24",
+      "code": "C25804",
+      "mpn": "0603WAF1002T5E",
+      "value": "10k 1%",
+      "package": "0603",
+      "group": "MCU",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C25804.html",
+      "instance_id": "MainPower:R24",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "R25",
+      "code": "C25804",
+      "mpn": "0603WAF1002T5E",
+      "value": "10k 1%",
+      "package": "0603",
+      "group": "MCU",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C25804.html",
+      "instance_id": "MainPower:R25",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "C20",
+      "code": "C14663",
+      "mpn": "CC0603KRX7R9BB104",
+      "value": "100nF 50V X7R 10%",
+      "package": "0603",
+      "group": "MCU",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C14663.html",
+      "instance_id": "MainPower:C20",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "SW1",
+      "code": "C318884",
+      "mpn": "TS-1187A-B-A-B",
+      "value": "Normally-open tactile button",
+      "package": "SMD4pad",
+      "group": "MCU",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C318884.html",
+      "instance_id": "MainPower:SW1",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "SW2",
+      "code": "C318884",
+      "mpn": "TS-1187A-B-A-B",
+      "value": "Normally-open tactile button",
+      "package": "SMD4pad",
+      "group": "MCU",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C318884.html",
+      "instance_id": "MainPower:SW2",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "SW3",
+      "code": "C318884",
+      "mpn": "TS-1187A-B-A-B",
+      "value": "Normally-open tactile button",
+      "package": "SMD4pad",
+      "group": "MCU",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C318884.html",
+      "instance_id": "MainPower:SW3",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "R26",
+      "code": "C23197",
+      "mpn": "0603WAF510JT5E",
+      "value": "51R 1%",
+      "package": "0603",
+      "group": "AudioInterface",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C23197.html",
+      "instance_id": "MainPower:R26",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "R27",
+      "code": "C23197",
+      "mpn": "0603WAF510JT5E",
+      "value": "51R 1%",
+      "package": "0603",
+      "group": "AudioInterface",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C23197.html",
+      "instance_id": "MainPower:R27",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "R28",
+      "code": "C23197",
+      "mpn": "0603WAF510JT5E",
+      "value": "51R 1%",
+      "package": "0603",
+      "group": "AudioInterface",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C23197.html",
+      "instance_id": "MainPower:R28",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "R29",
+      "code": "C23197",
+      "mpn": "0603WAF510JT5E",
+      "value": "51R 1%",
+      "package": "0603",
+      "group": "AudioInterface",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C23197.html",
+      "instance_id": "MainPower:R29",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "R30",
+      "code": "C23197",
+      "mpn": "0603WAF510JT5E",
+      "value": "51R 1%",
+      "package": "0603",
+      "group": "AudioInterface",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C23197.html",
+      "instance_id": "MainPower:R30",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "R31",
+      "code": "C23197",
+      "mpn": "0603WAF510JT5E",
+      "value": "51R 1%",
+      "package": "0603",
+      "group": "AudioInterface",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C23197.html",
+      "instance_id": "MainPower:R31",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "SW4",
+      "code": "C2939725",
+      "mpn": "SS-12D07VG3",
+      "value": "Physical microphone privacy SPDT",
+      "package": "THT3pin2mm",
+      "group": "Privacy",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C2939725.html",
+      "instance_id": "MainPower:SW4",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "R32",
+      "code": "C21190",
+      "mpn": "0603WAF1001T5E",
+      "value": "1k 1%",
+      "package": "0603",
+      "group": "Privacy",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C21190.html",
+      "instance_id": "MainPower:R32",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "R33",
+      "code": "C25819",
+      "mpn": "0603WAF4702T5E",
+      "value": "47k 1%",
+      "package": "0603",
+      "group": "Privacy",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C25819.html",
+      "instance_id": "MainPower:R33",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "J2",
+      "code": "C9144",
+      "mpn": "2.54-2*10P弯简牛",
+      "value": "Keyed20pinIDC Audio interface",
+      "package": "2x10 rightangleTHT2.54mm",
+      "group": "AudioInterface",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C9144.html",
+      "instance_id": "MainPower:J2",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "U5",
+      "code": "C112137",
+      "mpn": "PAM8302AADCR",
+      "value": "Mono analog-input classD2Wclean target",
+      "package": "SOP-8",
+      "group": "PowerAmplifier",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C112137.html",
+      "instance_id": "MainPower:U5",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json",
+      "current_function_note": "PAM8302A; default R36/R37=150k, about0.71W at assumed DAC full scale; source value string2W is device capability/old target, not default delivered output."
+    },
+    {
+      "ref": "R34",
+      "code": "C21190",
+      "mpn": "0603WAF1001T5E",
+      "value": "1k 1%",
+      "package": "0603",
+      "group": "PowerAmplifier",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C21190.html",
+      "instance_id": "MainPower:R34",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "R35",
+      "code": "C25804",
+      "mpn": "0603WAF1002T5E",
+      "value": "10k 1%",
+      "package": "0603",
+      "group": "PowerAmplifier",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C25804.html",
+      "instance_id": "MainPower:R35",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "C21",
+      "code": "C14663",
+      "mpn": "CC0603KRX7R9BB104",
+      "value": "100nF 50V X7R 10%",
+      "package": "0603",
+      "group": "PowerAmplifier",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C14663.html",
+      "instance_id": "MainPower:C21",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "C22",
+      "code": "C14663",
+      "mpn": "CC0603KRX7R9BB104",
+      "value": "100nF 50V X7R 10%",
+      "package": "0603",
+      "group": "PowerAmplifier",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C14663.html",
+      "instance_id": "MainPower:C22",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "R36",
+      "code": "C22807",
+      "mpn": "0603WAF1503T5E",
+      "value": "150k 1%",
+      "package": "0603",
+      "group": "PowerAmplifier",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C22807.html",
+      "instance_id": "MainPower:R36",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "R37",
+      "code": "C22807",
+      "mpn": "0603WAF1503T5E",
+      "value": "150k 1%",
+      "package": "0603",
+      "group": "PowerAmplifier",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C22807.html",
+      "instance_id": "MainPower:R37",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "C23",
+      "code": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "value": "1uF 50V X5R 10%",
+      "package": "0603",
+      "group": "PowerAmplifier",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C15849.html",
+      "instance_id": "MainPower:C23",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "C24",
+      "code": "C86038",
+      "mpn": "GRM21BR71A106KE51L",
+      "value": "10uF 10V X7R 10%",
+      "package": "0805",
+      "group": "PowerAmplifier",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C86038.html",
+      "instance_id": "MainPower:C24",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "R38",
+      "code": "C21189",
+      "mpn": "0603WAF0000T5E",
+      "value": "0R",
+      "package": "0603",
+      "group": "PowerAmplifier",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C21189.html",
+      "instance_id": "MainPower:R38",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "R39",
+      "code": "C21189",
+      "mpn": "0603WAF0000T5E",
+      "value": "0R",
+      "package": "0603",
+      "group": "PowerAmplifier",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C21189.html",
+      "instance_id": "MainPower:R39",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "J3",
+      "code": "C131337",
+      "mpn": "B2B-PH-K-S(LF)(SN)",
+      "value": "Speaker connector2mm2pin",
+      "package": "JSTPH verticalTHT",
+      "group": "PowerAmplifier",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C131337.html",
+      "instance_id": "MainPower:J3",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "R40",
+      "code": "C4190",
+      "mpn": "0603WAF2201T5E",
+      "value": "2.2k 1%",
+      "package": "0603",
+      "group": "AudioInterface",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C4190.html",
+      "instance_id": "MainPower:R40",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "R41",
+      "code": "C4190",
+      "mpn": "0603WAF2201T5E",
+      "value": "2.2k 1%",
+      "package": "0603",
+      "group": "AudioInterface",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C4190.html",
+      "instance_id": "MainPower:R41",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "R42",
+      "code": "C25804",
+      "mpn": "0603WAF1002T5E",
+      "value": "10k 1%",
+      "package": "0603",
+      "group": "TypeC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C25804.html",
+      "instance_id": "MainPower:R42",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "R43",
+      "code": "C31850",
+      "mpn": "0603WAF2202T5E",
+      "value": "22k 1%",
+      "package": "0603",
+      "group": "TypeC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C31850.html",
+      "instance_id": "MainPower:R43",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "R44",
+      "code": "C25803",
+      "mpn": "0603WAF1003T5E",
+      "value": "100k 1%",
+      "package": "0603",
+      "group": "TypeC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C25803.html",
+      "instance_id": "MainPower:R44",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "Q2",
+      "code": "C20526",
+      "mpn": "MMBT3904(RANGE:100-300)",
+      "value": "OUT2 enable inhibit",
+      "package": "SOT-23",
+      "group": "TypeC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C20526.html",
+      "instance_id": "MainPower:Q2",
+      "board": "MainPower",
+      "source": "requirements/h1-power-interface.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "verification/h1/h1-main-native-design.json"
+    },
+    {
+      "ref": "U101",
+      "code": "C365743",
+      "mpn": "ES7210",
+      "value": "ES7210",
+      "package": "QFN32-EP 4x4mm",
+      "group": "ADC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C365743.html",
+      "instance_id": "AudioFrontEnd:U101",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "U102",
+      "code": "C962342",
+      "mpn": "ES8311",
+      "value": "ES8311",
+      "package": "QFN20-EP 3x3mm",
+      "group": "DAC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C962342.html",
+      "instance_id": "AudioFrontEnd:U102",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "U103",
+      "code": "C2149796",
+      "mpn": "TPS22919DCKR",
+      "value": "MIC power switch",
+      "package": "SC70-6",
+      "group": "MUTE",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C2149796.html",
+      "instance_id": "AudioFrontEnd:U103",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "U104",
+      "code": "C11133",
+      "mpn": "TS5A23157DGSR",
+      "value": "Dual SPDT microphone signal clamp",
+      "package": "VSSOP10 DGS",
+      "group": "MUTE",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C11133.html",
+      "instance_id": "AudioFrontEnd:U104",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "MIC101",
+      "code": "C481302",
+      "mpn": "ZTS6216",
+      "value": "Analog MEMS microphone",
+      "package": "PROJECT_ZTS6216_TOPPORT_2.75x1.85",
+      "group": "MIC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C481302.html",
+      "instance_id": "AudioFrontEnd:MIC101",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "MIC102",
+      "code": "C481302",
+      "mpn": "ZTS6216",
+      "value": "Analog MEMS microphone",
+      "package": "PROJECT_ZTS6216_TOPPORT_2.75x1.85",
+      "group": "MIC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C481302.html",
+      "instance_id": "AudioFrontEnd:MIC102",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "J101",
+      "code": "C9144",
+      "mpn": "2.54-2*10P",
+      "value": "20-way right-angle keyed IDC header",
+      "package": "THT 2x10 2.54mm right-angle",
+      "group": "INTERCONNECT",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C9144.html",
+      "instance_id": "AudioFrontEnd:J101",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "R101",
+      "code": "C25804",
+      "mpn": "0603WAF1002T5E",
+      "value": "10k 1%",
+      "package": "0603",
+      "group": "ADC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C25804.html",
+      "instance_id": "AudioFrontEnd:R101",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "R102",
+      "code": "C25804",
+      "mpn": "0603WAF1002T5E",
+      "value": "10k 1%",
+      "package": "0603",
+      "group": "ADC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C25804.html",
+      "instance_id": "AudioFrontEnd:R102",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "R103",
+      "code": "C25804",
+      "mpn": "0603WAF1002T5E",
+      "value": "10k 1%",
+      "package": "0603",
+      "group": "DAC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C25804.html",
+      "instance_id": "AudioFrontEnd:R103",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "R104",
+      "code": "C23197",
+      "mpn": "0603WAF510JT5E",
+      "value": "51R 1%",
+      "package": "0603",
+      "group": "ADC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C23197.html",
+      "instance_id": "AudioFrontEnd:R104",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "R105",
+      "code": "C25804",
+      "mpn": "0603WAF1002T5E",
+      "value": "10k 1%",
+      "package": "0603",
+      "group": "MUTE",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C25804.html",
+      "instance_id": "AudioFrontEnd:R105",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "C101",
+      "code": "C14663",
+      "mpn": "CC0603KRX7R9BB104",
+      "value": "100nF 50V X7R 10%",
+      "package": "0603",
+      "group": "ADC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C14663.html",
+      "instance_id": "AudioFrontEnd:C101",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "C102",
+      "code": "C14663",
+      "mpn": "CC0603KRX7R9BB104",
+      "value": "100nF 50V X7R 10%",
+      "package": "0603",
+      "group": "ADC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C14663.html",
+      "instance_id": "AudioFrontEnd:C102",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "C103",
+      "code": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "value": "1uF 50V X5R 10%",
+      "package": "0603",
+      "group": "ADC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C15849.html",
+      "instance_id": "AudioFrontEnd:C103",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "C104",
+      "code": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "value": "1uF 50V X5R 10%",
+      "package": "0603",
+      "group": "ADC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C15849.html",
+      "instance_id": "AudioFrontEnd:C104",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "C105",
+      "code": "C14663",
+      "mpn": "CC0603KRX7R9BB104",
+      "value": "100nF 50V X7R 10%",
+      "package": "0603",
+      "group": "DAC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C14663.html",
+      "instance_id": "AudioFrontEnd:C105",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "C106",
+      "code": "C14663",
+      "mpn": "CC0603KRX7R9BB104",
+      "value": "100nF 50V X7R 10%",
+      "package": "0603",
+      "group": "DAC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C14663.html",
+      "instance_id": "AudioFrontEnd:C106",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "C107",
+      "code": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "value": "1uF 50V X5R 10%",
+      "package": "0603",
+      "group": "DAC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C15849.html",
+      "instance_id": "AudioFrontEnd:C107",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "C108",
+      "code": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "value": "1uF 50V X5R 10%",
+      "package": "0603",
+      "group": "MUTE",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C15849.html",
+      "instance_id": "AudioFrontEnd:C108",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "C109",
+      "code": "C14663",
+      "mpn": "CC0603KRX7R9BB104",
+      "value": "100nF 50V X7R 10%",
+      "package": "0603",
+      "group": "MUTE",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C14663.html",
+      "instance_id": "AudioFrontEnd:C109",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "C110",
+      "code": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "value": "1uF 50V X5R 10%",
+      "package": "0603",
+      "group": "MUTE",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C15849.html",
+      "instance_id": "AudioFrontEnd:C110",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "C111",
+      "code": "C2168319",
+      "mpn": "C1206C104J3GACTU",
+      "value": "100nF 25V C0G 5%",
+      "package": "1206",
+      "group": "MIC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C2168319.html",
+      "instance_id": "AudioFrontEnd:C111",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "R106",
+      "code": "C22775",
+      "mpn": "0603WAF1000T5E",
+      "value": "100R 1%",
+      "package": "0603",
+      "group": "MIC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C22775.html",
+      "instance_id": "AudioFrontEnd:R106",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "R107",
+      "code": "C25803",
+      "mpn": "0603WAF1003T5E",
+      "value": "100k 1%",
+      "package": "0603",
+      "group": "MIC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C25803.html",
+      "instance_id": "AudioFrontEnd:R107",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "C112",
+      "code": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "value": "1uF 50V X5R 10%",
+      "package": "0603",
+      "group": "MIC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C15849.html",
+      "instance_id": "AudioFrontEnd:C112",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "C113",
+      "code": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "value": "1uF 50V X5R 10%",
+      "package": "0603",
+      "group": "MIC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C15849.html",
+      "instance_id": "AudioFrontEnd:C113",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "C114",
+      "code": "C2168319",
+      "mpn": "C1206C104J3GACTU",
+      "value": "100nF 25V C0G 5%",
+      "package": "1206",
+      "group": "MIC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C2168319.html",
+      "instance_id": "AudioFrontEnd:C114",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "R108",
+      "code": "C22775",
+      "mpn": "0603WAF1000T5E",
+      "value": "100R 1%",
+      "package": "0603",
+      "group": "MIC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C22775.html",
+      "instance_id": "AudioFrontEnd:R108",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "R109",
+      "code": "C25803",
+      "mpn": "0603WAF1003T5E",
+      "value": "100k 1%",
+      "package": "0603",
+      "group": "MIC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C25803.html",
+      "instance_id": "AudioFrontEnd:R109",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "C115",
+      "code": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "value": "1uF 50V X5R 10%",
+      "package": "0603",
+      "group": "MIC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C15849.html",
+      "instance_id": "AudioFrontEnd:C115",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "C116",
+      "code": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "value": "1uF 50V X5R 10%",
+      "package": "0603",
+      "group": "MIC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C15849.html",
+      "instance_id": "AudioFrontEnd:C116",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "C117",
+      "code": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "value": "1uF 50V X5R 10%",
+      "package": "0603",
+      "group": "ADC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C15849.html",
+      "instance_id": "AudioFrontEnd:C117",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "C118",
+      "code": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "value": "1uF 50V X5R 10%",
+      "package": "0603",
+      "group": "ADC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C15849.html",
+      "instance_id": "AudioFrontEnd:C118",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "C119",
+      "code": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "value": "1uF 50V X5R 10%",
+      "package": "0603",
+      "group": "ADC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C15849.html",
+      "instance_id": "AudioFrontEnd:C119",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "C120",
+      "code": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "value": "1uF 50V X5R 10%",
+      "package": "0603",
+      "group": "ADC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C15849.html",
+      "instance_id": "AudioFrontEnd:C120",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "C121",
+      "code": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "value": "1uF 50V X5R 10%",
+      "package": "0603",
+      "group": "ADC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C15849.html",
+      "instance_id": "AudioFrontEnd:C121",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "C122",
+      "code": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "value": "1uF 50V X5R 10%",
+      "package": "0603",
+      "group": "ADC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C15849.html",
+      "instance_id": "AudioFrontEnd:C122",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "C123",
+      "code": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "value": "1uF 50V X5R 10%",
+      "package": "0603",
+      "group": "ADC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C15849.html",
+      "instance_id": "AudioFrontEnd:C123",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "C124",
+      "code": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "value": "1uF 50V X5R 10%",
+      "package": "0603",
+      "group": "ADC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C15849.html",
+      "instance_id": "AudioFrontEnd:C124",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "C125",
+      "code": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "value": "1uF 50V X5R 10%",
+      "package": "0603",
+      "group": "ADC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C15849.html",
+      "instance_id": "AudioFrontEnd:C125",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "C126",
+      "code": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "value": "1uF 50V X5R 10%",
+      "package": "0603",
+      "group": "DAC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C15849.html",
+      "instance_id": "AudioFrontEnd:C126",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "C127",
+      "code": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "value": "1uF 50V X5R 10%",
+      "package": "0603",
+      "group": "DAC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C15849.html",
+      "instance_id": "AudioFrontEnd:C127",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "C128",
+      "code": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "value": "1uF 50V X5R 10%",
+      "package": "0603",
+      "group": "DAC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C15849.html",
+      "instance_id": "AudioFrontEnd:C128",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "C129",
+      "code": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "value": "1uF 50V X5R 10%",
+      "package": "0603",
+      "group": "DAC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C15849.html",
+      "instance_id": "AudioFrontEnd:C129",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "R110",
+      "code": "C21189",
+      "mpn": "0603WAF0000T5E",
+      "value": "0R",
+      "package": "0603",
+      "group": "DAC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C21189.html",
+      "instance_id": "AudioFrontEnd:R110",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "R111",
+      "code": "C21189",
+      "mpn": "0603WAF0000T5E",
+      "value": "0R",
+      "package": "0603",
+      "group": "AEC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C21189.html",
+      "instance_id": "AudioFrontEnd:R111",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "R112",
+      "code": "C4190",
+      "mpn": "0603WAF2201T5E",
+      "value": "2.2k 1%",
+      "package": "0603",
+      "group": "AEC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C4190.html",
+      "instance_id": "AudioFrontEnd:R112",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "C130",
+      "code": "C1623",
+      "mpn": "CL10B474KA8NNNC",
+      "value": "470nF 25V X7R 10%",
+      "package": "0603",
+      "group": "AEC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C1623.html",
+      "instance_id": "AudioFrontEnd:C130",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "R113",
+      "code": "C25804",
+      "mpn": "0603WAF1002T5E",
+      "value": "10k 1%",
+      "package": "0603",
+      "group": "AEC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C25804.html",
+      "instance_id": "AudioFrontEnd:R113",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "R114",
+      "code": "C4184",
+      "mpn": "0603WAF2002T5E",
+      "value": "20k 1%",
+      "package": "0603",
+      "group": "AEC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C4184.html",
+      "instance_id": "AudioFrontEnd:R114",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "R115",
+      "code": "C21189",
+      "mpn": "0603WAF0000T5E",
+      "value": "0R",
+      "package": "0603",
+      "group": "AEC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C21189.html",
+      "instance_id": "AudioFrontEnd:R115",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "C131",
+      "code": "C21120",
+      "mpn": "CL10B224KA8NNNC",
+      "value": "220nF 25V X7R 10%",
+      "package": "0603",
+      "group": "AEC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C21120.html",
+      "instance_id": "AudioFrontEnd:C131",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "C132",
+      "code": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "value": "1uF 50V X5R 10%",
+      "package": "0603",
+      "group": "AEC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C15849.html",
+      "instance_id": "AudioFrontEnd:C132",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "C133",
+      "code": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "value": "1uF 50V X5R 10%",
+      "package": "0603",
+      "group": "DAC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C15849.html",
+      "instance_id": "AudioFrontEnd:C133",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "R116",
+      "code": "C21189",
+      "mpn": "0603WAF0000T5E",
+      "value": "0R",
+      "package": "0603",
+      "group": "DAC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C21189.html",
+      "instance_id": "AudioFrontEnd:R116",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "R117",
+      "code": "C21189",
+      "mpn": "0603WAF0000T5E",
+      "value": "0R",
+      "package": "0603",
+      "group": "AEC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C21189.html",
+      "instance_id": "AudioFrontEnd:R117",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "R118",
+      "code": "C4190",
+      "mpn": "0603WAF2201T5E",
+      "value": "2.2k 1%",
+      "package": "0603",
+      "group": "AEC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C4190.html",
+      "instance_id": "AudioFrontEnd:R118",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "C134",
+      "code": "C1623",
+      "mpn": "CL10B474KA8NNNC",
+      "value": "470nF 25V X7R 10%",
+      "package": "0603",
+      "group": "AEC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C1623.html",
+      "instance_id": "AudioFrontEnd:C134",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "R119",
+      "code": "C25804",
+      "mpn": "0603WAF1002T5E",
+      "value": "10k 1%",
+      "package": "0603",
+      "group": "AEC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C25804.html",
+      "instance_id": "AudioFrontEnd:R119",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "R120",
+      "code": "C4184",
+      "mpn": "0603WAF2002T5E",
+      "value": "20k 1%",
+      "package": "0603",
+      "group": "AEC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C4184.html",
+      "instance_id": "AudioFrontEnd:R120",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "R121",
+      "code": "C21189",
+      "mpn": "0603WAF0000T5E",
+      "value": "0R",
+      "package": "0603",
+      "group": "AEC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C21189.html",
+      "instance_id": "AudioFrontEnd:R121",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "C135",
+      "code": "C21120",
+      "mpn": "CL10B224KA8NNNC",
+      "value": "220nF 25V X7R 10%",
+      "package": "0603",
+      "group": "AEC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C21120.html",
+      "instance_id": "AudioFrontEnd:C135",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "C136",
+      "code": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "value": "1uF 50V X5R 10%",
+      "package": "0603",
+      "group": "AEC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C15849.html",
+      "instance_id": "AudioFrontEnd:C136",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "C137",
+      "code": "C57112",
+      "mpn": "0603B103K500NT",
+      "value": "10nF 50V X7R 10%",
+      "package": "0603",
+      "group": "AEC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C57112.html",
+      "instance_id": "AudioFrontEnd:C137",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "C138",
+      "code": "C1604",
+      "mpn": "0603B222K500NT",
+      "value": "2.2nF 50V X7R 10%",
+      "package": "0603",
+      "group": "AEC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C1604.html",
+      "instance_id": "AudioFrontEnd:C138",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "R122",
+      "code": "C23159",
+      "mpn": "0603WAF4301T5E",
+      "value": "4.3k 1%",
+      "package": "0603",
+      "group": "AEC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C23159.html",
+      "instance_id": "AudioFrontEnd:R122",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    },
+    {
+      "ref": "C139",
+      "code": "C14858",
+      "mpn": "CL10C101JB8NNNC",
+      "value": "100pF 50V C0G 5%",
+      "package": "0603",
+      "group": "AEC",
+      "dnp": false,
+      "source_url": "https://www.lcsc.com/product-detail/C14858.html",
+      "instance_id": "AudioFrontEnd:C139",
+      "board": "AudioFrontEnd",
+      "source": "requirements/h1-audio-design.json",
+      "source_design_quantity": 1,
+      "default_assembly_quantity": 1,
+      "default_procurement_quantity": 1,
+      "procurement_category": "purchased_PCB_component",
+      "native_pin_map_source": "requirements/h1-audio-design.json"
+    }
+  ],
+  "pcb_procurement_by_code": [
+    {
+      "code": "C1604",
+      "mpns": [
+        "0603B222K500NT"
+      ],
+      "packages": [
+        "0603"
+      ],
+      "source_value_strings": [
+        "2.2nF 50V X7R 10%"
+      ],
+      "design_instance_ids": [
+        "AudioFrontEnd:C138"
+      ],
+      "populated_instance_ids": [
+        "AudioFrontEnd:C138"
+      ],
+      "dnp_instance_ids": [],
+      "source_urls": [
+        "https://www.lcsc.com/product-detail/C1604.html"
+      ],
+      "design_quantity": 1,
+      "default_procurement_quantity": 1,
+      "dnp_quantity": 0,
+      "unit": "piece",
+      "overage_or_spares_included": false
+    },
+    {
+      "code": "C1621",
+      "mpns": [
+        "CL10B472KB8NNNC"
+      ],
+      "packages": [
+        "0603"
+      ],
+      "source_value_strings": [
+        "4.7nF 50V X7R 10%"
+      ],
+      "design_instance_ids": [
+        "MainPower:C2"
+      ],
+      "populated_instance_ids": [
+        "MainPower:C2"
+      ],
+      "dnp_instance_ids": [],
+      "source_urls": [
+        "https://www.lcsc.com/product-detail/C1621.html"
+      ],
+      "design_quantity": 1,
+      "default_procurement_quantity": 1,
+      "dnp_quantity": 0,
+      "unit": "piece",
+      "overage_or_spares_included": false
+    },
+    {
+      "code": "C1623",
+      "mpns": [
+        "CL10B474KA8NNNC"
+      ],
+      "packages": [
+        "0603"
+      ],
+      "source_value_strings": [
+        "470nF 25V X7R 10%"
+      ],
+      "design_instance_ids": [
+        "AudioFrontEnd:C130",
+        "AudioFrontEnd:C134"
+      ],
+      "populated_instance_ids": [
+        "AudioFrontEnd:C130",
+        "AudioFrontEnd:C134"
+      ],
+      "dnp_instance_ids": [],
+      "source_urls": [
+        "https://www.lcsc.com/product-detail/C1623.html"
+      ],
+      "design_quantity": 2,
+      "default_procurement_quantity": 2,
+      "dnp_quantity": 0,
+      "unit": "piece",
+      "overage_or_spares_included": false
+    },
+    {
+      "code": "C2296",
+      "mpns": [
+        "KT-0805Y"
+      ],
+      "packages": [
+        "0805"
+      ],
+      "source_value_strings": [
+        "Insufficient USB supply yellow LED"
+      ],
+      "design_instance_ids": [
+        "MainPower:LED1"
+      ],
+      "populated_instance_ids": [
+        "MainPower:LED1"
+      ],
+      "dnp_instance_ids": [],
+      "source_urls": [
+        "https://www.lcsc.com/product-detail/C2296.html"
+      ],
+      "design_quantity": 1,
+      "default_procurement_quantity": 1,
+      "dnp_quantity": 0,
+      "unit": "piece",
+      "overage_or_spares_included": false
+    },
+    {
+      "code": "C4184",
+      "mpns": [
+        "0603WAF2002T5E"
+      ],
+      "packages": [
+        "0603"
+      ],
+      "source_value_strings": [
+        "20k 1%"
+      ],
+      "design_instance_ids": [
+        "AudioFrontEnd:R114",
+        "AudioFrontEnd:R120"
+      ],
+      "populated_instance_ids": [
+        "AudioFrontEnd:R114",
+        "AudioFrontEnd:R120"
+      ],
+      "dnp_instance_ids": [],
+      "source_urls": [
+        "https://www.lcsc.com/product-detail/C4184.html"
+      ],
+      "design_quantity": 2,
+      "default_procurement_quantity": 2,
+      "dnp_quantity": 0,
+      "unit": "piece",
+      "overage_or_spares_included": false
+    },
+    {
+      "code": "C4190",
+      "mpns": [
+        "0603WAF2201T5E"
+      ],
+      "packages": [
+        "0603"
+      ],
+      "source_value_strings": [
+        "2.2k 1%"
+      ],
+      "design_instance_ids": [
+        "MainPower:R15",
+        "MainPower:R40",
+        "MainPower:R41",
+        "AudioFrontEnd:R112",
+        "AudioFrontEnd:R118"
+      ],
+      "populated_instance_ids": [
+        "MainPower:R15",
+        "MainPower:R40",
+        "MainPower:R41",
+        "AudioFrontEnd:R112",
+        "AudioFrontEnd:R118"
+      ],
+      "dnp_instance_ids": [],
+      "source_urls": [
+        "https://www.lcsc.com/product-detail/C4190.html"
+      ],
+      "design_quantity": 5,
+      "default_procurement_quantity": 5,
+      "dnp_quantity": 0,
+      "unit": "piece",
+      "overage_or_spares_included": false
+    },
+    {
+      "code": "C7519",
+      "mpns": [
+        "USBLC6-2SC6"
+      ],
+      "packages": [
+        "SOT-23-6"
+      ],
+      "source_value_strings": [
+        "USB data ESD"
+      ],
+      "design_instance_ids": [
+        "MainPower:D1"
+      ],
+      "populated_instance_ids": [
+        "MainPower:D1"
+      ],
+      "dnp_instance_ids": [],
+      "source_urls": [
+        "https://www.lcsc.com/product-detail/C7519.html"
+      ],
+      "design_quantity": 1,
+      "default_procurement_quantity": 1,
+      "dnp_quantity": 0,
+      "unit": "piece",
+      "overage_or_spares_included": false
+    },
+    {
+      "code": "C9144",
+      "mpns": [
+        "2.54-2*10P",
+        "2.54-2*10P弯简牛"
+      ],
+      "packages": [
+        "2x10 rightangleTHT2.54mm",
+        "THT 2x10 2.54mm right-angle"
+      ],
+      "source_value_strings": [
+        "20-way right-angle keyed IDC header",
+        "Keyed20pinIDC Audio interface"
+      ],
+      "design_instance_ids": [
+        "MainPower:J2",
+        "AudioFrontEnd:J101"
+      ],
+      "populated_instance_ids": [
+        "MainPower:J2",
+        "AudioFrontEnd:J101"
+      ],
+      "dnp_instance_ids": [],
+      "source_urls": [
+        "https://www.lcsc.com/product-detail/C9144.html"
+      ],
+      "design_quantity": 2,
+      "default_procurement_quantity": 2,
+      "dnp_quantity": 0,
+      "unit": "piece",
+      "overage_or_spares_included": false
+    },
+    {
+      "code": "C11133",
+      "mpns": [
+        "TS5A23157DGSR"
+      ],
+      "packages": [
+        "VSSOP10 DGS"
+      ],
+      "source_value_strings": [
+        "Dual SPDT microphone signal clamp"
+      ],
+      "design_instance_ids": [
+        "AudioFrontEnd:U104"
+      ],
+      "populated_instance_ids": [
+        "AudioFrontEnd:U104"
+      ],
+      "dnp_instance_ids": [],
+      "source_urls": [
+        "https://www.lcsc.com/product-detail/C11133.html"
+      ],
+      "design_quantity": 1,
+      "default_procurement_quantity": 1,
+      "dnp_quantity": 0,
+      "unit": "piece",
+      "overage_or_spares_included": false
+    },
+    {
+      "code": "C14663",
+      "mpns": [
+        "CC0603KRX7R9BB104"
+      ],
+      "packages": [
+        "0603"
+      ],
+      "source_value_strings": [
+        "100nF 50V X7R 10%"
+      ],
+      "design_instance_ids": [
+        "MainPower:C1",
+        "MainPower:C6",
+        "MainPower:C7",
+        "MainPower:C8",
+        "MainPower:C10",
+        "MainPower:C15",
+        "MainPower:C18",
+        "MainPower:C20",
+        "MainPower:C21",
+        "MainPower:C22",
+        "AudioFrontEnd:C101",
+        "AudioFrontEnd:C102",
+        "AudioFrontEnd:C105",
+        "AudioFrontEnd:C106",
+        "AudioFrontEnd:C109"
+      ],
+      "populated_instance_ids": [
+        "MainPower:C1",
+        "MainPower:C6",
+        "MainPower:C7",
+        "MainPower:C8",
+        "MainPower:C10",
+        "MainPower:C15",
+        "MainPower:C18",
+        "MainPower:C20",
+        "MainPower:C21",
+        "MainPower:C22",
+        "AudioFrontEnd:C101",
+        "AudioFrontEnd:C102",
+        "AudioFrontEnd:C105",
+        "AudioFrontEnd:C106",
+        "AudioFrontEnd:C109"
+      ],
+      "dnp_instance_ids": [],
+      "source_urls": [
+        "https://www.lcsc.com/product-detail/C14663.html"
+      ],
+      "design_quantity": 15,
+      "default_procurement_quantity": 15,
+      "dnp_quantity": 0,
+      "unit": "piece",
+      "overage_or_spares_included": false
+    },
+    {
+      "code": "C14858",
+      "mpns": [
+        "CL10C101JB8NNNC"
+      ],
+      "packages": [
+        "0603"
+      ],
+      "source_value_strings": [
+        "100pF 50V C0G 5%"
+      ],
+      "design_instance_ids": [
+        "AudioFrontEnd:C139"
+      ],
+      "populated_instance_ids": [
+        "AudioFrontEnd:C139"
+      ],
+      "dnp_instance_ids": [],
+      "source_urls": [
+        "https://www.lcsc.com/product-detail/C14858.html"
+      ],
+      "design_quantity": 1,
+      "default_procurement_quantity": 1,
+      "dnp_quantity": 0,
+      "unit": "piece",
+      "overage_or_spares_included": false
+    },
+    {
+      "code": "C15849",
+      "mpns": [
+        "CL10A105KB8NNNC"
+      ],
+      "packages": [
+        "0603"
+      ],
+      "source_value_strings": [
+        "1uF 50V X5R 10%"
+      ],
+      "design_instance_ids": [
+        "MainPower:C3",
+        "MainPower:C4",
+        "MainPower:C5",
+        "MainPower:C19",
+        "MainPower:C23",
+        "AudioFrontEnd:C103",
+        "AudioFrontEnd:C104",
+        "AudioFrontEnd:C107",
+        "AudioFrontEnd:C108",
+        "AudioFrontEnd:C110",
+        "AudioFrontEnd:C112",
+        "AudioFrontEnd:C113",
+        "AudioFrontEnd:C115",
+        "AudioFrontEnd:C116",
+        "AudioFrontEnd:C117",
+        "AudioFrontEnd:C118",
+        "AudioFrontEnd:C119",
+        "AudioFrontEnd:C120",
+        "AudioFrontEnd:C121",
+        "AudioFrontEnd:C122",
+        "AudioFrontEnd:C123",
+        "AudioFrontEnd:C124",
+        "AudioFrontEnd:C125",
+        "AudioFrontEnd:C126",
+        "AudioFrontEnd:C127",
+        "AudioFrontEnd:C128",
+        "AudioFrontEnd:C129",
+        "AudioFrontEnd:C132",
+        "AudioFrontEnd:C133",
+        "AudioFrontEnd:C136"
+      ],
+      "populated_instance_ids": [
+        "MainPower:C3",
+        "MainPower:C4",
+        "MainPower:C5",
+        "MainPower:C19",
+        "MainPower:C23",
+        "AudioFrontEnd:C103",
+        "AudioFrontEnd:C104",
+        "AudioFrontEnd:C107",
+        "AudioFrontEnd:C108",
+        "AudioFrontEnd:C110",
+        "AudioFrontEnd:C112",
+        "AudioFrontEnd:C113",
+        "AudioFrontEnd:C115",
+        "AudioFrontEnd:C116",
+        "AudioFrontEnd:C117",
+        "AudioFrontEnd:C118",
+        "AudioFrontEnd:C119",
+        "AudioFrontEnd:C120",
+        "AudioFrontEnd:C121",
+        "AudioFrontEnd:C122",
+        "AudioFrontEnd:C123",
+        "AudioFrontEnd:C124",
+        "AudioFrontEnd:C125",
+        "AudioFrontEnd:C126",
+        "AudioFrontEnd:C127",
+        "AudioFrontEnd:C128",
+        "AudioFrontEnd:C129",
+        "AudioFrontEnd:C132",
+        "AudioFrontEnd:C133",
+        "AudioFrontEnd:C136"
+      ],
+      "dnp_instance_ids": [],
+      "source_urls": [
+        "https://www.lcsc.com/product-detail/C15849.html"
+      ],
+      "design_quantity": 30,
+      "default_procurement_quantity": 30,
+      "dnp_quantity": 0,
+      "unit": "piece",
+      "overage_or_spares_included": false
+    },
+    {
+      "code": "C19224",
+      "mpns": [
+        "PESD5V0S1BA,115"
+      ],
+      "packages": [
+        "SOD-323"
+      ],
+      "source_value_strings": [
+        "CC ESD bidirectional 5V"
+      ],
+      "design_instance_ids": [
+        "MainPower:D2",
+        "MainPower:D3"
+      ],
+      "populated_instance_ids": [
+        "MainPower:D2",
+        "MainPower:D3"
+      ],
+      "dnp_instance_ids": [],
+      "source_urls": [
+        "https://www.lcsc.com/product-detail/C19224.html"
+      ],
+      "design_quantity": 2,
+      "default_procurement_quantity": 2,
+      "dnp_quantity": 0,
+      "unit": "piece",
+      "overage_or_spares_included": false
+    },
+    {
+      "code": "C20526",
+      "mpns": [
+        "MMBT3904(RANGE:100-300)"
+      ],
+      "packages": [
+        "SOT-23"
+      ],
+      "source_value_strings": [
+        "OUT1 enable inhibit",
+        "OUT2 enable inhibit"
+      ],
+      "design_instance_ids": [
+        "MainPower:Q1",
+        "MainPower:Q2"
+      ],
+      "populated_instance_ids": [
+        "MainPower:Q1",
+        "MainPower:Q2"
+      ],
+      "dnp_instance_ids": [],
+      "source_urls": [
+        "https://www.lcsc.com/product-detail/C20526.html"
+      ],
+      "design_quantity": 2,
+      "default_procurement_quantity": 2,
+      "dnp_quantity": 0,
+      "unit": "piece",
+      "overage_or_spares_included": false
+    },
+    {
+      "code": "C21120",
+      "mpns": [
+        "CL10B224KA8NNNC"
+      ],
+      "packages": [
+        "0603"
+      ],
+      "source_value_strings": [
+        "220nF 25V X7R 10%"
+      ],
+      "design_instance_ids": [
+        "AudioFrontEnd:C131",
+        "AudioFrontEnd:C135"
+      ],
+      "populated_instance_ids": [
+        "AudioFrontEnd:C131",
+        "AudioFrontEnd:C135"
+      ],
+      "dnp_instance_ids": [],
+      "source_urls": [
+        "https://www.lcsc.com/product-detail/C21120.html"
+      ],
+      "design_quantity": 2,
+      "default_procurement_quantity": 2,
+      "dnp_quantity": 0,
+      "unit": "piece",
+      "overage_or_spares_included": false
+    },
+    {
+      "code": "C21189",
+      "mpns": [
+        "0603WAF0000T5E"
+      ],
+      "packages": [
+        "0603"
+      ],
+      "source_value_strings": [
+        "0R"
+      ],
+      "design_instance_ids": [
+        "MainPower:R19",
+        "MainPower:R38",
+        "MainPower:R39",
+        "AudioFrontEnd:R110",
+        "AudioFrontEnd:R111",
+        "AudioFrontEnd:R115",
+        "AudioFrontEnd:R116",
+        "AudioFrontEnd:R117",
+        "AudioFrontEnd:R121"
+      ],
+      "populated_instance_ids": [
+        "MainPower:R38",
+        "MainPower:R39",
+        "AudioFrontEnd:R110",
+        "AudioFrontEnd:R111",
+        "AudioFrontEnd:R115",
+        "AudioFrontEnd:R116",
+        "AudioFrontEnd:R117",
+        "AudioFrontEnd:R121"
+      ],
+      "dnp_instance_ids": [
+        "MainPower:R19"
+      ],
+      "source_urls": [
+        "https://www.lcsc.com/product-detail/C21189.html"
+      ],
+      "design_quantity": 9,
+      "default_procurement_quantity": 8,
+      "dnp_quantity": 1,
+      "unit": "piece",
+      "overage_or_spares_included": false
+    },
+    {
+      "code": "C21190",
+      "mpns": [
+        "0603WAF1001T5E"
+      ],
+      "packages": [
+        "0603"
+      ],
+      "source_value_strings": [
+        "1k 1%"
+      ],
+      "design_instance_ids": [
+        "MainPower:R32",
+        "MainPower:R34"
+      ],
+      "populated_instance_ids": [
+        "MainPower:R32",
+        "MainPower:R34"
+      ],
+      "dnp_instance_ids": [],
+      "source_urls": [
+        "https://www.lcsc.com/product-detail/C21190.html"
+      ],
+      "design_quantity": 2,
+      "default_procurement_quantity": 2,
+      "dnp_quantity": 0,
+      "unit": "piece",
+      "overage_or_spares_included": false
+    },
+    {
+      "code": "C22775",
+      "mpns": [
+        "0603WAF1000T5E"
+      ],
+      "packages": [
+        "0603"
+      ],
+      "source_value_strings": [
+        "100R 1%"
+      ],
+      "design_instance_ids": [
+        "AudioFrontEnd:R106",
+        "AudioFrontEnd:R108"
+      ],
+      "populated_instance_ids": [
+        "AudioFrontEnd:R106",
+        "AudioFrontEnd:R108"
+      ],
+      "dnp_instance_ids": [],
+      "source_urls": [
+        "https://www.lcsc.com/product-detail/C22775.html"
+      ],
+      "design_quantity": 2,
+      "default_procurement_quantity": 2,
+      "dnp_quantity": 0,
+      "unit": "piece",
+      "overage_or_spares_included": false
+    },
+    {
+      "code": "C22807",
+      "mpns": [
+        "0603WAF1503T5E"
+      ],
+      "packages": [
+        "0603"
+      ],
+      "source_value_strings": [
+        "150k 1%"
+      ],
+      "design_instance_ids": [
+        "MainPower:R36",
+        "MainPower:R37"
+      ],
+      "populated_instance_ids": [
+        "MainPower:R36",
+        "MainPower:R37"
+      ],
+      "dnp_instance_ids": [],
+      "source_urls": [
+        "https://www.lcsc.com/product-detail/C22807.html"
+      ],
+      "design_quantity": 2,
+      "default_procurement_quantity": 2,
+      "dnp_quantity": 0,
+      "unit": "piece",
+      "overage_or_spares_included": false
+    },
+    {
+      "code": "C22845",
+      "mpns": [
+        "0603WAF1651T5E"
+      ],
+      "packages": [
+        "0603"
+      ],
+      "source_value_strings": [
+        "1.65k 1%"
+      ],
+      "design_instance_ids": [
+        "MainPower:R8"
+      ],
+      "populated_instance_ids": [
+        "MainPower:R8"
+      ],
+      "dnp_instance_ids": [],
+      "source_urls": [
+        "https://www.lcsc.com/product-detail/C22845.html"
+      ],
+      "design_quantity": 1,
+      "default_procurement_quantity": 1,
+      "dnp_quantity": 0,
+      "unit": "piece",
+      "overage_or_spares_included": false
+    },
+    {
+      "code": "C23137",
+      "mpns": [
+        "0603WAF3303T5E"
+      ],
+      "packages": [
+        "0603"
+      ],
+      "source_value_strings": [
+        "330k 1%"
+      ],
+      "design_instance_ids": [
+        "MainPower:R16"
+      ],
+      "populated_instance_ids": [
+        "MainPower:R16"
+      ],
+      "dnp_instance_ids": [],
+      "source_urls": [
+        "https://www.lcsc.com/product-detail/C23137.html"
+      ],
+      "design_quantity": 1,
+      "default_procurement_quantity": 1,
+      "dnp_quantity": 0,
+      "unit": "piece",
+      "overage_or_spares_included": false
+    },
+    {
+      "code": "C23159",
+      "mpns": [
+        "0603WAF4301T5E"
+      ],
+      "packages": [
+        "0603"
+      ],
+      "source_value_strings": [
+        "4.3k 1%"
+      ],
+      "design_instance_ids": [
+        "AudioFrontEnd:R122"
+      ],
+      "populated_instance_ids": [
+        "AudioFrontEnd:R122"
+      ],
+      "dnp_instance_ids": [],
+      "source_urls": [
+        "https://www.lcsc.com/product-detail/C23159.html"
+      ],
+      "design_quantity": 1,
+      "default_procurement_quantity": 1,
+      "dnp_quantity": 0,
+      "unit": "piece",
+      "overage_or_spares_included": false
+    },
+    {
+      "code": "C23197",
+      "mpns": [
+        "0603WAF510JT5E"
+      ],
+      "packages": [
+        "0603"
+      ],
+      "source_value_strings": [
+        "51R 1%"
+      ],
+      "design_instance_ids": [
+        "MainPower:R26",
+        "MainPower:R27",
+        "MainPower:R28",
+        "MainPower:R29",
+        "MainPower:R30",
+        "MainPower:R31",
+        "AudioFrontEnd:R104"
+      ],
+      "populated_instance_ids": [
+        "MainPower:R26",
+        "MainPower:R27",
+        "MainPower:R28",
+        "MainPower:R29",
+        "MainPower:R30",
+        "MainPower:R31",
+        "AudioFrontEnd:R104"
+      ],
+      "dnp_instance_ids": [],
+      "source_urls": [
+        "https://www.lcsc.com/product-detail/C23197.html"
+      ],
+      "design_quantity": 7,
+      "default_procurement_quantity": 7,
+      "dnp_quantity": 0,
+      "unit": "piece",
+      "overage_or_spares_included": false
+    },
+    {
+      "code": "C23345",
+      "mpns": [
+        "0603WAF220JT5E"
+      ],
+      "packages": [
+        "0603"
+      ],
+      "source_value_strings": [
+        "22R 1%"
+      ],
+      "design_instance_ids": [
+        "MainPower:R1",
+        "MainPower:R2",
+        "MainPower:R7"
+      ],
+      "populated_instance_ids": [
+        "MainPower:R1",
+        "MainPower:R2",
+        "MainPower:R7"
+      ],
+      "dnp_instance_ids": [],
+      "source_urls": [
+        "https://www.lcsc.com/product-detail/C23345.html"
+      ],
+      "design_quantity": 3,
+      "default_procurement_quantity": 3,
+      "dnp_quantity": 0,
+      "unit": "piece",
+      "overage_or_spares_included": false
+    },
+    {
+      "code": "C25803",
+      "mpns": [
+        "0603WAF1003T5E"
+      ],
+      "packages": [
+        "0603"
+      ],
+      "source_value_strings": [
+        "100k 1%"
+      ],
+      "design_instance_ids": [
+        "MainPower:R12",
+        "MainPower:R14",
+        "MainPower:R18",
+        "MainPower:R44",
+        "AudioFrontEnd:R107",
+        "AudioFrontEnd:R109"
+      ],
+      "populated_instance_ids": [
+        "MainPower:R12",
+        "MainPower:R14",
+        "MainPower:R18",
+        "MainPower:R44",
+        "AudioFrontEnd:R107",
+        "AudioFrontEnd:R109"
+      ],
+      "dnp_instance_ids": [],
+      "source_urls": [
+        "https://www.lcsc.com/product-detail/C25803.html"
+      ],
+      "design_quantity": 6,
+      "default_procurement_quantity": 6,
+      "dnp_quantity": 0,
+      "unit": "piece",
+      "overage_or_spares_included": false
+    },
+    {
+      "code": "C25804",
+      "mpns": [
+        "0603WAF1002T5E"
+      ],
+      "packages": [
+        "0603"
+      ],
+      "source_value_strings": [
+        "10k 1%"
+      ],
+      "design_instance_ids": [
+        "MainPower:R4",
+        "MainPower:R10",
+        "MainPower:R13",
+        "MainPower:R21",
+        "MainPower:R22",
+        "MainPower:R23",
+        "MainPower:R24",
+        "MainPower:R25",
+        "MainPower:R35",
+        "MainPower:R42",
+        "AudioFrontEnd:R101",
+        "AudioFrontEnd:R102",
+        "AudioFrontEnd:R103",
+        "AudioFrontEnd:R105",
+        "AudioFrontEnd:R113",
+        "AudioFrontEnd:R119"
+      ],
+      "populated_instance_ids": [
+        "MainPower:R4",
+        "MainPower:R10",
+        "MainPower:R13",
+        "MainPower:R21",
+        "MainPower:R22",
+        "MainPower:R23",
+        "MainPower:R24",
+        "MainPower:R25",
+        "MainPower:R35",
+        "MainPower:R42",
+        "AudioFrontEnd:R101",
+        "AudioFrontEnd:R102",
+        "AudioFrontEnd:R103",
+        "AudioFrontEnd:R105",
+        "AudioFrontEnd:R113",
+        "AudioFrontEnd:R119"
+      ],
+      "dnp_instance_ids": [],
+      "source_urls": [
+        "https://www.lcsc.com/product-detail/C25804.html"
+      ],
+      "design_quantity": 16,
+      "default_procurement_quantity": 16,
+      "dnp_quantity": 0,
+      "unit": "piece",
+      "overage_or_spares_included": false
+    },
+    {
+      "code": "C25808",
+      "mpns": [
+        "0603WAF1203T5E"
+      ],
+      "packages": [
+        "0603"
+      ],
+      "source_value_strings": [
+        "120k 1%"
+      ],
+      "design_instance_ids": [
+        "MainPower:R17"
+      ],
+      "populated_instance_ids": [
+        "MainPower:R17"
+      ],
+      "dnp_instance_ids": [],
+      "source_urls": [
+        "https://www.lcsc.com/product-detail/C25808.html"
+      ],
+      "design_quantity": 1,
+      "default_procurement_quantity": 1,
+      "dnp_quantity": 0,
+      "unit": "piece",
+      "overage_or_spares_included": false
+    },
+    {
+      "code": "C25819",
+      "mpns": [
+        "0603WAF4702T5E"
+      ],
+      "packages": [
+        "0603"
+      ],
+      "source_value_strings": [
+        "47k 1%"
+      ],
+      "design_instance_ids": [
+        "MainPower:R33"
+      ],
+      "populated_instance_ids": [
+        "MainPower:R33"
+      ],
+      "dnp_instance_ids": [],
+      "source_urls": [
+        "https://www.lcsc.com/product-detail/C25819.html"
+      ],
+      "design_quantity": 1,
+      "default_procurement_quantity": 1,
+      "dnp_quantity": 0,
+      "unit": "piece",
+      "overage_or_spares_included": false
+    },
+    {
+      "code": "C25962",
+      "mpns": [
+        "0603WAF2492T5E"
+      ],
+      "packages": [
+        "0603"
+      ],
+      "source_value_strings": [
+        "24.9k 1%"
+      ],
+      "design_instance_ids": [
+        "MainPower:R3"
+      ],
+      "populated_instance_ids": [
+        "MainPower:R3"
+      ],
+      "dnp_instance_ids": [],
+      "source_urls": [
+        "https://www.lcsc.com/product-detail/C25962.html"
+      ],
+      "design_quantity": 1,
+      "default_procurement_quantity": 1,
+      "dnp_quantity": 0,
+      "unit": "piece",
+      "overage_or_spares_included": false
+    },
+    {
+      "code": "C31850",
+      "mpns": [
+        "0603WAF2202T5E"
+      ],
+      "packages": [
+        "0603"
+      ],
+      "source_value_strings": [
+        "22k 1%"
+      ],
+      "design_instance_ids": [
+        "MainPower:R11",
+        "MainPower:R43"
+      ],
+      "populated_instance_ids": [
+        "MainPower:R11",
+        "MainPower:R43"
+      ],
+      "dnp_instance_ids": [],
+      "source_urls": [
+        "https://www.lcsc.com/product-detail/C31850.html"
+      ],
+      "design_quantity": 2,
+      "default_procurement_quantity": 2,
+      "dnp_quantity": 0,
+      "unit": "piece",
+      "overage_or_spares_included": false
+    },
+    {
+      "code": "C57112",
+      "mpns": [
+        "0603B103K500NT"
+      ],
+      "packages": [
+        "0603"
+      ],
+      "source_value_strings": [
+        "10nF 50V X7R 10%"
+      ],
+      "design_instance_ids": [
+        "AudioFrontEnd:C137"
+      ],
+      "populated_instance_ids": [
+        "AudioFrontEnd:C137"
+      ],
+      "dnp_instance_ids": [],
+      "source_urls": [
+        "https://www.lcsc.com/product-detail/C57112.html"
+      ],
+      "design_quantity": 1,
+      "default_procurement_quantity": 1,
+      "dnp_quantity": 0,
+      "unit": "piece",
+      "overage_or_spares_included": false
+    },
+    {
+      "code": "C79382",
+      "mpns": [
+        "BLM21PG121SN1D"
+      ],
+      "packages": [
+        "0805"
+      ],
+      "source_value_strings": [
+        "120ohm@100MHz 3A DCRmax0.03ohm"
+      ],
+      "design_instance_ids": [
+        "MainPower:FB1"
+      ],
+      "populated_instance_ids": [
+        "MainPower:FB1"
+      ],
+      "dnp_instance_ids": [],
+      "source_urls": [
+        "https://www.lcsc.com/product-detail/C79382.html"
+      ],
+      "design_quantity": 1,
+      "default_procurement_quantity": 1,
+      "dnp_quantity": 0,
+      "unit": "piece",
+      "overage_or_spares_included": false
+    },
+    {
+      "code": "C80670",
+      "mpns": [
+        "LP5907MFX-3.3/NOPB"
+      ],
+      "packages": [
+        "SOT-23-5"
+      ],
+      "source_value_strings": [
+        "3.3V always-on CC LDO"
+      ],
+      "design_instance_ids": [
+        "MainPower:U7"
+      ],
+      "populated_instance_ids": [
+        "MainPower:U7"
+      ],
+      "dnp_instance_ids": [],
+      "source_urls": [
+        "https://www.lcsc.com/product-detail/C80670.html"
+      ],
+      "design_quantity": 1,
+      "default_procurement_quantity": 1,
+      "dnp_quantity": 0,
+      "unit": "piece",
+      "overage_or_spares_included": false
+    },
+    {
+      "code": "C84316",
+      "mpns": [
+        "SM6T6V8A"
+      ],
+      "packages": [
+        "SMB"
+      ],
+      "source_value_strings": [
+        "VBUS surge TVS 5.8V standoff"
+      ],
+      "design_instance_ids": [
+        "MainPower:D4"
+      ],
+      "populated_instance_ids": [
+        "MainPower:D4"
+      ],
+      "dnp_instance_ids": [],
+      "source_urls": [
+        "https://www.lcsc.com/product-detail/C84316.html"
+      ],
+      "design_quantity": 1,
+      "default_procurement_quantity": 1,
+      "dnp_quantity": 0,
+      "unit": "piece",
+      "overage_or_spares_included": false
+    },
+    {
+      "code": "C86038",
+      "mpns": [
+        "GRM21BR71A106KE51L"
+      ],
+      "packages": [
+        "0805"
+      ],
+      "source_value_strings": [
+        "10uF 10V X7R 10%"
+      ],
+      "design_instance_ids": [
+        "MainPower:C11",
+        "MainPower:C12",
+        "MainPower:C14",
+        "MainPower:C17",
+        "MainPower:C24"
+      ],
+      "populated_instance_ids": [
+        "MainPower:C11",
+        "MainPower:C12",
+        "MainPower:C14",
+        "MainPower:C17",
+        "MainPower:C24"
+      ],
+      "dnp_instance_ids": [],
+      "source_urls": [
+        "https://www.lcsc.com/product-detail/C86038.html"
+      ],
+      "design_quantity": 5,
+      "default_procurement_quantity": 5,
+      "dnp_quantity": 0,
+      "unit": "piece",
+      "overage_or_spares_included": false
+    },
+    {
+      "code": "C86039",
+      "mpns": [
+        "GRM21BR71A475KA73L"
+      ],
+      "packages": [
+        "0805"
+      ],
+      "source_value_strings": [
+        "4.7uF 10V X7R 10%"
+      ],
+      "design_instance_ids": [
+        "MainPower:C9"
+      ],
+      "populated_instance_ids": [
+        "MainPower:C9"
+      ],
+      "dnp_instance_ids": [],
+      "source_urls": [
+        "https://www.lcsc.com/product-detail/C86039.html"
+      ],
+      "design_quantity": 1,
+      "default_procurement_quantity": 1,
+      "dnp_quantity": 0,
+      "unit": "piece",
+      "overage_or_spares_included": false
+    },
+    {
+      "code": "C95204",
+      "mpns": [
+        "RT0603BRD0710KL"
+      ],
+      "packages": [
+        "0603"
+      ],
+      "source_value_strings": [
+        "10k 0.1% 25ppm/K"
+      ],
+      "design_instance_ids": [
+        "MainPower:R6"
+      ],
+      "populated_instance_ids": [
+        "MainPower:R6"
+      ],
+      "dnp_instance_ids": [],
+      "source_urls": [
+        "https://www.lcsc.com/product-detail/C95204.html"
+      ],
+      "design_quantity": 1,
+      "default_procurement_quantity": 1,
+      "dnp_quantity": 0,
+      "unit": "piece",
+      "overage_or_spares_included": false
+    },
+    {
+      "code": "C112137",
+      "mpns": [
+        "PAM8302AADCR"
+      ],
+      "packages": [
+        "SOP-8"
+      ],
+      "source_value_strings": [
+        "Mono analog-input classD2Wclean target"
+      ],
+      "design_instance_ids": [
+        "MainPower:U5"
+      ],
+      "populated_instance_ids": [
+        "MainPower:U5"
+      ],
+      "dnp_instance_ids": [],
+      "source_urls": [
+        "https://www.lcsc.com/product-detail/C112137.html"
+      ],
+      "design_quantity": 1,
+      "default_procurement_quantity": 1,
+      "dnp_quantity": 0,
+      "unit": "piece",
+      "overage_or_spares_included": false
+    },
+    {
+      "code": "C131337",
+      "mpns": [
+        "B2B-PH-K-S(LF)(SN)"
+      ],
+      "packages": [
+        "JSTPH verticalTHT"
+      ],
+      "source_value_strings": [
+        "Speaker connector2mm2pin"
+      ],
+      "design_instance_ids": [
+        "MainPower:J3"
+      ],
+      "populated_instance_ids": [
+        "MainPower:J3"
+      ],
+      "dnp_instance_ids": [],
+      "source_urls": [
+        "https://www.lcsc.com/product-detail/C131337.html"
+      ],
+      "design_quantity": 1,
+      "default_procurement_quantity": 1,
+      "dnp_quantity": 0,
+      "unit": "piece",
+      "overage_or_spares_included": false
+    },
+    {
+      "code": "C132554",
+      "mpns": [
+        "TUSB320LAIRWBR"
+      ],
+      "packages": [
+        "X2QFN12 RWB 1.6x1.6mm"
+      ],
+      "source_value_strings": [
+        "USB-C sink current detection GPIO mode"
+      ],
+      "design_instance_ids": [
+        "MainPower:U4"
+      ],
+      "populated_instance_ids": [
+        "MainPower:U4"
+      ],
+      "dnp_instance_ids": [],
+      "source_urls": [
+        "https://www.lcsc.com/product-detail/C132554.html"
+      ],
+      "design_quantity": 1,
+      "default_procurement_quantity": 1,
+      "dnp_quantity": 0,
+      "unit": "piece",
+      "overage_or_spares_included": false
+    },
+    {
+      "code": "C141836",
+      "mpns": [
+        "TLV62569DBVR"
+      ],
+      "packages": [
+        "SOT-23-5"
+      ],
+      "source_value_strings": [
+        "3.3V synchronous buck"
+      ],
+      "design_instance_ids": [
+        "MainPower:U2"
+      ],
+      "populated_instance_ids": [
+        "MainPower:U2"
+      ],
+      "dnp_instance_ids": [],
+      "source_urls": [
+        "https://www.lcsc.com/product-detail/C141836.html"
+      ],
+      "design_quantity": 1,
+      "default_procurement_quantity": 1,
+      "dnp_quantity": 0,
+      "unit": "piece",
+      "overage_or_spares_included": false
+    },
+    {
+      "code": "C318672",
+      "mpns": [
+        "CL10C6R8CB8NNNC"
+      ],
+      "packages": [
+        "0603"
+      ],
+      "source_value_strings": [
+        "6.8pF 50V C0G +/-0.25pF"
+      ],
+      "design_instance_ids": [
+        "MainPower:C13"
+      ],
+      "populated_instance_ids": [],
+      "dnp_instance_ids": [
+        "MainPower:C13"
+      ],
+      "source_urls": [
+        "https://www.lcsc.com/product-detail/C318672.html"
+      ],
+      "design_quantity": 1,
+      "default_procurement_quantity": 0,
+      "dnp_quantity": 1,
+      "unit": "piece",
+      "overage_or_spares_included": false
+    },
+    {
+      "code": "C318884",
+      "mpns": [
+        "TS-1187A-B-A-B"
+      ],
+      "packages": [
+        "SMD4pad"
+      ],
+      "source_value_strings": [
+        "Normally-open tactile button"
+      ],
+      "design_instance_ids": [
+        "MainPower:SW1",
+        "MainPower:SW2",
+        "MainPower:SW3"
+      ],
+      "populated_instance_ids": [
+        "MainPower:SW1",
+        "MainPower:SW2",
+        "MainPower:SW3"
+      ],
+      "dnp_instance_ids": [],
+      "source_urls": [
+        "https://www.lcsc.com/product-detail/C318884.html"
+      ],
+      "design_quantity": 3,
+      "default_procurement_quantity": 3,
+      "dnp_quantity": 0,
+      "unit": "piece",
+      "overage_or_spares_included": false
+    },
+    {
+      "code": "C365743",
+      "mpns": [
+        "ES7210"
+      ],
+      "packages": [
+        "QFN32-EP 4x4mm"
+      ],
+      "source_value_strings": [
+        "ES7210"
+      ],
+      "design_instance_ids": [
+        "AudioFrontEnd:U101"
+      ],
+      "populated_instance_ids": [
+        "AudioFrontEnd:U101"
+      ],
+      "dnp_instance_ids": [],
+      "source_urls": [
+        "https://www.lcsc.com/product-detail/C365743.html"
+      ],
+      "design_quantity": 1,
+      "default_procurement_quantity": 1,
+      "dnp_quantity": 0,
+      "unit": "piece",
+      "overage_or_spares_included": false
+    },
+    {
+      "code": "C407504",
+      "mpns": [
+        "0603WAF9003T5E"
+      ],
+      "packages": [
+        "0603"
+      ],
+      "source_value_strings": [
+        "900k 1%"
+      ],
+      "design_instance_ids": [
+        "MainPower:R9"
+      ],
+      "populated_instance_ids": [
+        "MainPower:R9"
+      ],
+      "dnp_instance_ids": [],
+      "source_urls": [
+        "https://www.lcsc.com/product-detail/C407504.html"
+      ],
+      "design_quantity": 1,
+      "default_procurement_quantity": 1,
+      "dnp_quantity": 0,
+      "unit": "piece",
+      "overage_or_spares_included": false
+    },
+    {
+      "code": "C481302",
+      "mpns": [
+        "ZTS6216"
+      ],
+      "packages": [
+        "PROJECT_ZTS6216_TOPPORT_2.75x1.85"
+      ],
+      "source_value_strings": [
+        "Analog MEMS microphone"
+      ],
+      "design_instance_ids": [
+        "AudioFrontEnd:MIC101",
+        "AudioFrontEnd:MIC102"
+      ],
+      "populated_instance_ids": [
+        "AudioFrontEnd:MIC101",
+        "AudioFrontEnd:MIC102"
+      ],
+      "dnp_instance_ids": [],
+      "source_urls": [
+        "https://www.lcsc.com/product-detail/C481302.html"
+      ],
+      "design_quantity": 2,
+      "default_procurement_quantity": 2,
+      "dnp_quantity": 0,
+      "unit": "piece",
+      "overage_or_spares_included": false
+    },
+    {
+      "code": "C861338",
+      "mpns": [
+        "RT0603BRD0734K8L"
+      ],
+      "packages": [
+        "0603"
+      ],
+      "source_value_strings": [
+        "34.8k 0.1% 25ppm/K"
+      ],
+      "design_instance_ids": [
+        "MainPower:R5"
+      ],
+      "populated_instance_ids": [
+        "MainPower:R5"
+      ],
+      "dnp_instance_ids": [],
+      "source_urls": [
+        "https://www.lcsc.com/product-detail/C861338.html"
+      ],
+      "design_quantity": 1,
+      "default_procurement_quantity": 1,
+      "dnp_quantity": 0,
+      "unit": "piece",
+      "overage_or_spares_included": false
+    },
+    {
+      "code": "C962342",
+      "mpns": [
+        "ES8311"
+      ],
+      "packages": [
+        "QFN20-EP 3x3mm"
+      ],
+      "source_value_strings": [
+        "ES8311"
+      ],
+      "design_instance_ids": [
+        "AudioFrontEnd:U102"
+      ],
+      "populated_instance_ids": [
+        "AudioFrontEnd:U102"
+      ],
+      "dnp_instance_ids": [],
+      "source_urls": [
+        "https://www.lcsc.com/product-detail/C962342.html"
+      ],
+      "design_quantity": 1,
+      "default_procurement_quantity": 1,
+      "dnp_quantity": 0,
+      "unit": "piece",
+      "overage_or_spares_included": false
+    },
+    {
+      "code": "C2149796",
+      "mpns": [
+        "TPS22919DCKR"
+      ],
+      "packages": [
+        "SC70-6"
+      ],
+      "source_value_strings": [
+        "MIC power switch"
+      ],
+      "design_instance_ids": [
+        "AudioFrontEnd:U103"
+      ],
+      "populated_instance_ids": [
+        "AudioFrontEnd:U103"
+      ],
+      "dnp_instance_ids": [],
+      "source_urls": [
+        "https://www.lcsc.com/product-detail/C2149796.html"
+      ],
+      "design_quantity": 1,
+      "default_procurement_quantity": 1,
+      "dnp_quantity": 0,
+      "unit": "piece",
+      "overage_or_spares_included": false
+    },
+    {
+      "code": "C2168319",
+      "mpns": [
+        "C1206C104J3GACTU"
+      ],
+      "packages": [
+        "1206"
+      ],
+      "source_value_strings": [
+        "100nF 25V C0G 5%"
+      ],
+      "design_instance_ids": [
+        "AudioFrontEnd:C111",
+        "AudioFrontEnd:C114"
+      ],
+      "populated_instance_ids": [
+        "AudioFrontEnd:C111",
+        "AudioFrontEnd:C114"
+      ],
+      "dnp_instance_ids": [],
+      "source_urls": [
+        "https://www.lcsc.com/product-detail/C2168319.html"
+      ],
+      "design_quantity": 2,
+      "default_procurement_quantity": 2,
+      "dnp_quantity": 0,
+      "unit": "piece",
+      "overage_or_spares_included": false
+    },
+    {
+      "code": "C2913202",
+      "mpns": [
+        "ESP32-S3-WROOM-1-N16R8"
+      ],
+      "packages": [
+        "18x25.5mm PCB antenna module"
+      ],
+      "source_value_strings": [
+        "ESP32-S3 16MBflash8MBPSRAM"
+      ],
+      "design_instance_ids": [
+        "MainPower:U1"
+      ],
+      "populated_instance_ids": [
+        "MainPower:U1"
+      ],
+      "dnp_instance_ids": [],
+      "source_urls": [
+        "https://www.lcsc.com/product-detail/C2913202.html"
+      ],
+      "design_quantity": 1,
+      "default_procurement_quantity": 1,
+      "dnp_quantity": 0,
+      "unit": "piece",
+      "overage_or_spares_included": false
+    },
+    {
+      "code": "C2939725",
+      "mpns": [
+        "SS-12D07VG3"
+      ],
+      "packages": [
+        "THT3pin2mm"
+      ],
+      "source_value_strings": [
+        "Physical microphone privacy SPDT"
+      ],
+      "design_instance_ids": [
+        "MainPower:SW4"
+      ],
+      "populated_instance_ids": [
+        "MainPower:SW4"
+      ],
+      "dnp_instance_ids": [],
+      "source_urls": [
+        "https://www.lcsc.com/product-detail/C2939725.html"
+      ],
+      "design_quantity": 1,
+      "default_procurement_quantity": 1,
+      "dnp_quantity": 0,
+      "unit": "piece",
+      "overage_or_spares_included": false
+    },
+    {
+      "code": "C3039735",
+      "mpns": [
+        "XAL4020-222ME"
+      ],
+      "packages": [
+        "4x4mm"
+      ],
+      "source_value_strings": [
+        "2.2uH shielded inductor"
+      ],
+      "design_instance_ids": [
+        "MainPower:L1"
+      ],
+      "populated_instance_ids": [
+        "MainPower:L1"
+      ],
+      "dnp_instance_ids": [],
+      "source_urls": [
+        "https://www.lcsc.com/product-detail/C3039735.html"
+      ],
+      "design_quantity": 1,
+      "default_procurement_quantity": 1,
+      "dnp_quantity": 0,
+      "unit": "piece",
+      "overage_or_spares_included": false
+    },
+    {
+      "code": "C3662807",
+      "mpns": [
+        "TPS259474ARPWR"
+      ],
+      "packages": [
+        "VQFN-HR10 RPW 2x2mm"
+      ],
+      "source_value_strings": [
+        "Adjustable OVLO circuit-breaker eFuse"
+      ],
+      "design_instance_ids": [
+        "MainPower:U6"
+      ],
+      "populated_instance_ids": [
+        "MainPower:U6"
+      ],
+      "dnp_instance_ids": [],
+      "source_urls": [
+        "https://www.lcsc.com/product-detail/C3662807.html"
+      ],
+      "design_quantity": 1,
+      "default_procurement_quantity": 1,
+      "dnp_quantity": 0,
+      "unit": "piece",
+      "overage_or_spares_included": false
+    },
+    {
+      "code": "C49261571",
+      "mpns": [
+        "HX-TYPE-C 16P 180 LT H13.0"
+      ],
+      "packages": [
+        "vertical SMT + 4 shell stakes"
+      ],
+      "source_value_strings": [
+        "USB-C vertical 16P H13mm"
+      ],
+      "design_instance_ids": [
+        "MainPower:J1"
+      ],
+      "populated_instance_ids": [
+        "MainPower:J1"
+      ],
+      "dnp_instance_ids": [],
+      "source_urls": [
+        "https://www.lcsc.com/product-detail/C49261571.html"
+      ],
+      "design_quantity": 1,
+      "default_procurement_quantity": 1,
+      "dnp_quantity": 0,
+      "unit": "piece",
+      "overage_or_spares_included": false
+    }
+  ],
+  "nonpurchased_copper_features": [
+    {
+      "ref": "TP1",
+      "board": "MainPower",
+      "kind": "PCB_copper_test_pad",
+      "mpn": null,
+      "code": null,
+      "pins": {
+        "1": "UART_TX"
+      },
+      "native_device_uuid": "d45be48edf5f4f4eb9e20c75671b7f3b",
+      "native_package": "Test-Point-0.5mm",
+      "nominal_pad_diameter_mm": 0.5,
+      "nominal_dimension_source": "system-library package name; manufacturing audit not complete",
+      "default_assembly_quantity": 0,
+      "default_procurement_quantity": 0,
+      "copper_feature_quantity": 1,
+      "add_into_bom": false,
+      "dnp": false,
+      "manufacturing_review": "pending actual pad/mask/paste/accessibility/tolerance review",
+      "source": "verification/h1/h1-main-native-design.json",
+      "native_observed": {
+        "device": "b88c9a5c2e148c8b",
+        "footprint": "8bfa12cc2d8bfbbd",
+        "footprint_name": "Test-Point-0.5mm",
+        "add_into_bom": "no",
+        "convert_to_PCB": "yes",
+        "pins": {
+          "1": "UART_TX"
+        },
+        "source": "verification/h1/MainPower-native-netlist.json"
+      }
+    },
+    {
+      "ref": "TP2",
+      "board": "MainPower",
+      "kind": "PCB_copper_test_pad",
+      "mpn": null,
+      "code": null,
+      "pins": {
+        "1": "UART_RX"
+      },
+      "native_device_uuid": "d45be48edf5f4f4eb9e20c75671b7f3b",
+      "native_package": "Test-Point-0.5mm",
+      "nominal_pad_diameter_mm": 0.5,
+      "nominal_dimension_source": "system-library package name; manufacturing audit not complete",
+      "default_assembly_quantity": 0,
+      "default_procurement_quantity": 0,
+      "copper_feature_quantity": 1,
+      "add_into_bom": false,
+      "dnp": false,
+      "manufacturing_review": "pending actual pad/mask/paste/accessibility/tolerance review",
+      "source": "verification/h1/h1-main-native-design.json",
+      "native_observed": {
+        "device": "b88c9a5c2e148c8b",
+        "footprint": "8bfa12cc2d8bfbbd",
+        "footprint_name": "Test-Point-0.5mm",
+        "add_into_bom": "no",
+        "convert_to_PCB": "yes",
+        "pins": {
+          "1": "UART_RX"
+        },
+        "source": "verification/h1/MainPower-native-netlist.json"
+      }
+    },
+    {
+      "ref": "TP3",
+      "board": "MainPower",
+      "kind": "PCB_copper_test_pad",
+      "mpn": null,
+      "code": null,
+      "pins": {
+        "1": "GND"
+      },
+      "native_device_uuid": "d45be48edf5f4f4eb9e20c75671b7f3b",
+      "native_package": "Test-Point-0.5mm",
+      "nominal_pad_diameter_mm": 0.5,
+      "nominal_dimension_source": "system-library package name; manufacturing audit not complete",
+      "default_assembly_quantity": 0,
+      "default_procurement_quantity": 0,
+      "copper_feature_quantity": 1,
+      "add_into_bom": false,
+      "dnp": false,
+      "manufacturing_review": "pending actual pad/mask/paste/accessibility/tolerance review",
+      "source": "verification/h1/h1-main-native-design.json",
+      "native_observed": {
+        "device": "b88c9a5c2e148c8b",
+        "footprint": "8bfa12cc2d8bfbbd",
+        "footprint_name": "Test-Point-0.5mm",
+        "add_into_bom": "no",
+        "convert_to_PCB": "yes",
+        "pins": {
+          "1": "GND"
+        },
+        "source": "verification/h1/MainPower-native-netlist.json"
+      }
+    },
+    {
+      "ref": "TP4",
+      "board": "MainPower",
+      "kind": "PCB_copper_test_pad",
+      "mpn": null,
+      "code": null,
+      "pins": {
+        "1": "3V3_DIG"
+      },
+      "native_device_uuid": "d45be48edf5f4f4eb9e20c75671b7f3b",
+      "native_package": "Test-Point-0.5mm",
+      "nominal_pad_diameter_mm": 0.5,
+      "nominal_dimension_source": "system-library package name; manufacturing audit not complete",
+      "default_assembly_quantity": 0,
+      "default_procurement_quantity": 0,
+      "copper_feature_quantity": 1,
+      "add_into_bom": false,
+      "dnp": false,
+      "manufacturing_review": "pending actual pad/mask/paste/accessibility/tolerance review",
+      "source": "verification/h1/h1-main-native-design.json",
+      "native_observed": {
+        "device": "b88c9a5c2e148c8b",
+        "footprint": "8bfa12cc2d8bfbbd",
+        "footprint_name": "Test-Point-0.5mm",
+        "add_into_bom": "no",
+        "convert_to_PCB": "yes",
+        "pins": {
+          "1": "3V3_DIG"
+        },
+        "source": "verification/h1/MainPower-native-netlist.json"
+      }
+    }
+  ],
+  "external_items": [
+    {
+      "ref": "SPK1",
+      "kind": "external_purchased_speaker",
+      "code": "C50387224",
+      "mpn": "XHXDZ40MM-4Ω3W-TFHM",
+      "quantity": 1,
+      "unit": "piece",
+      "procurement_mode": "buy_part",
+      "source": "requirements/h1-power-interface.json",
+      "source_url": "https://www.lcsc.com/product-detail/C50387224.html",
+      "specification": "40mm nominal diameter,4ohm nominal,3W component rating",
+      "dimensions_mm": {
+        "diameter": 40,
+        "diameter_tolerance": 0.2,
+        "depth": 6.3,
+        "depth_tolerance": 0.2,
+        "magnet_diameter": 16.3
+      },
+      "pins": {
+        "P": "SPK_P",
+        "N": "SPK_N"
+      },
+      "current_output_note": "3W is transducer rating, not promised system output; default nominal estimate0.71W before -3dB firmware cap; acoustic/THD tests pending"
+    },
+    {
+      "ref": "CAB1",
+      "alias": "WH1",
+      "kind": "custom_IDC_harness",
+      "code": null,
+      "mpn": null,
+      "quantity": 1,
+      "unit": "assembly",
+      "procurement_mode": "build_from_children",
+      "parent_procurement_quantity": 0,
+      "do_not_count_parent_and_children_twice": true,
+      "source": "requirements/h2a-idc-harness-proposal.json",
+      "candidate_finished_length_mm": 200,
+      "length_frozen": false,
+      "length_definition": "centre of one IDC termination to centre of the other, along cable; establish in fabrication drawing",
+      "pin_map": {
+        "1": "1",
+        "2": "2",
+        "3": "3",
+        "4": "4",
+        "5": "5",
+        "6": "6",
+        "7": "7",
+        "8": "8",
+        "9": "9",
+        "10": "10",
+        "11": "11",
+        "12": "12",
+        "13": "13",
+        "14": "14",
+        "15": "15",
+        "16": "16",
+        "17": "17",
+        "18": "18",
+        "19": "19",
+        "20": "20"
+      },
+      "children": [
+        {
+          "ref": "CAB1-JA/JB",
+          "code": "C2803444",
+          "mpn": "XG4M-2030-T",
+          "quantity": 2,
+          "unit": "kit",
+          "source_url": "https://www.lcsc.com/product-detail/C2803444.html",
+          "includes": "XG4M-2030 socket plus required open-end cover and optional XG4T-2004 relief",
+          "installed": "socket and required compression cover; optional relief not installed",
+          "separate_cover_purchase_quantity": 0,
+          "note": "Purchase two kits once; do not add board J2/J101 again."
+        },
+        {
+          "ref": "CAB1-WIRE",
+          "code": null,
+          "mpn": null,
+          "quantity": 1,
+          "unit": "cut_length",
+          "specification": "20conductors,AWG28 stranded,1.27mm conductor pitch,UL2651 or verified equivalent,pin1 red edge",
+          "candidate_finished_termination_spacing_mm": 200,
+          "raw_cut_length_mm": null,
+          "status": "actual cable supplier,cut allowance,bend limit and fabrication drawing pending"
+        },
+        {
+          "ref": "CAB1-RESTRAINT",
+          "code": null,
+          "mpn": null,
+          "quantity": null,
+          "unit": "piece",
+          "specification": "separate soft cable restraint designed with enclosure",
+          "status": "mechanical design item,quantity and procurement not frozen"
+        }
+      ]
+    },
+    {
+      "ref": "CAB_SPK",
+      "kind": "custom_speaker_lead",
+      "code": null,
+      "mpn": null,
+      "quantity": 1,
+      "unit": "assembly",
+      "procurement_mode": "build_from_children",
+      "parent_procurement_quantity": 0,
+      "do_not_count_parent_and_children_twice": true,
+      "source": "requirements/h1-power-interface.json components[J3].note and sources/pdf/jst-ph.pdf",
+      "pins": {
+        "1": "SPK_P",
+        "2": "SPK_N"
+      },
+      "length_mm": null,
+      "status": "length/termination/Ccodes not frozen; required external counterpart to included J3",
+      "children": [
+        {
+          "ref": "CAB_SPK-HOUSING",
+          "mpn": "PHR-2",
+          "code": null,
+          "quantity": 1,
+          "unit": "piece",
+          "status": "manufacturer family documented; exact procurement SKU not checked in this batch"
+        },
+        {
+          "ref": "CAB_SPK-CONTACTS",
+          "mpn": "SPH-002T-P0.5S",
+          "code": null,
+          "quantity": 2,
+          "unit": "piece",
+          "status": "manufacturer family documented; exact procurement SKU not checked in this batch"
+        },
+        {
+          "ref": "CAB_SPK-WIRE",
+          "mpn": null,
+          "code": null,
+          "quantity": 2,
+          "unit": "cut_length",
+          "specification": "AWG24 speaker pair,short/twisted; neither BTL output grounded",
+          "length_mm": null,
+          "status": "cut length and speaker-end termination pending"
+        }
+      ]
+    }
+  ],
+  "source_overrides": [
+    {
+      "source_locations": [
+        "requirements/h1-power-interface.json interface.cable",
+        "requirements/h1-power-interface.json external_items[CAB1]",
+        "requirements/h1-audio-design.json connector.cable",
+        "requirements/h1-audio-design.json components[J101].note"
+      ],
+      "old_assumption": "<=50mm IDC cable",
+      "current": "200mm first-sample candidate,actual routing and length not validated",
+      "evidence": "requirements/h2a-idc-harness-proposal.json",
+      "frozen_sources_unchanged": true
+    },
+    {
+      "source_location": "requirements/h1-power-interface.json components[U5].value / external_items[SPK1].note",
+      "old_wording": "2W clean target",
+      "current": "R36/R37=150k default about0.71W theoretical atDAC differential1.8Vrms/4ohm before firmware-3dB; no measured output guarantee",
+      "frozen_sources_unchanged": true
+    }
+  ],
+  "native_identity_checks": [
+    {
+      "board": "MainPower",
+      "path": "verification/h1/MainPower-native-netlist.json",
+      "sha256": "02f86859b1c1956b61193ddae3af943b77063af867cf153a142f46c905522711",
+      "observed_component_count": 92,
+      "frozen_purchased_component_count": 88,
+      "ref_and_supplier_code_mismatches": [],
+      "coverage_scope": "purchased component identity only; not full electrical or manufacturing validation",
+      "testpoints_status": "all4present; Add into BOM=no, Convert to PCB=yes, no Supplier Part, correct1-pin networks",
+      "DNP_native_attributes": [
+        {
+          "ref": "C13",
+          "standard_add_into_bom": "yes",
+          "custom_Jingjing_DNP": "YES",
+          "default_BOM_policy": "exclude from procurement using frozen dnp flag"
+        },
+        {
+          "ref": "R19",
+          "standard_add_into_bom": "yes",
+          "custom_Jingjing_DNP": "YES",
+          "default_BOM_policy": "exclude from procurement using frozen dnp flag"
+        }
+      ],
+      "testpoint_identity_checks": [
+        {
+          "ref": "TP1",
+          "BOM_excluded_and_net_match": true
+        },
+        {
+          "ref": "TP2",
+          "BOM_excluded_and_net_match": true
+        },
+        {
+          "ref": "TP3",
+          "BOM_excluded_and_net_match": true
+        },
+        {
+          "ref": "TP4",
+          "BOM_excluded_and_net_match": true
+        }
+      ]
+    },
+    {
+      "board": "AudioFrontEnd",
+      "path": "verification/h1/AudioFrontEnd-native-netlist.json",
+      "sha256": "6bada2dce109a55b2904aefad1c054b2ac2766130f060bb38601dee53927668b",
+      "observed_component_count": 68,
+      "frozen_purchased_component_count": 68,
+      "ref_and_supplier_code_mismatches": [],
+      "coverage_scope": "purchased component identity only; not full electrical or manufacturing validation",
+      "testpoints_status": "not evaluated here",
+      "DNP_native_attributes": []
+    }
+  ],
+  "manufacturing_limitations": [
+    "not a purchase order and not a manufacturing release",
+    "TP0.5mm is nominal package dimension; pad/mask/paste/probe access not audited",
+    "default C13/R19 DNP must be explicit in actual PCBA export",
+    "solder paste,footprint,pad stacks,placement,PCB route andDRC not validated by BOM",
+    "raw cable andspeaker lead procurement items unresolved",
+    "real supply,thermal,audio,EMC andconnector insertion/bend performance unmeasured"
+  ]
+}

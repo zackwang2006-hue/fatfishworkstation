@@ -1,0 +1,641 @@
+{
+  "revision": "H1C",
+  "source_intent_sha256": "9e0e5b94376e58a02d8a1e6fa0c2089601c6a8250c786f4af9c7181e316d4ba9",
+  "counts": {
+    "native_instances": 164,
+    "procurement_design_instances": 160,
+    "populated_procurement_instances": 158,
+    "dnp_instances": 2,
+    "copper_test_points": 4
+  },
+  "lines": [
+    {
+      "code": "C11133",
+      "mpn": "TS5A23157DGSR",
+      "design_quantity": 1,
+      "populated_quantity": 1,
+      "instances": [
+        "AudioFrontEnd:U104"
+      ]
+    },
+    {
+      "code": "C112137",
+      "mpn": "PAM8302AADCR",
+      "design_quantity": 1,
+      "populated_quantity": 1,
+      "instances": [
+        "MainPower:U5"
+      ]
+    },
+    {
+      "code": "C131337",
+      "mpn": "B2B-PH-K-S(LF)(SN)",
+      "design_quantity": 1,
+      "populated_quantity": 1,
+      "instances": [
+        "MainPower:J3"
+      ]
+    },
+    {
+      "code": "C132554",
+      "mpn": "TUSB320LAIRWBR",
+      "design_quantity": 1,
+      "populated_quantity": 1,
+      "instances": [
+        "MainPower:U4"
+      ]
+    },
+    {
+      "code": "C141836",
+      "mpn": "TLV62569DBVR",
+      "design_quantity": 1,
+      "populated_quantity": 1,
+      "instances": [
+        "MainPower:U2"
+      ]
+    },
+    {
+      "code": "C14663",
+      "mpn": "CC0603KRX7R9BB104",
+      "design_quantity": 15,
+      "populated_quantity": 15,
+      "instances": [
+        "MainPower:C1",
+        "MainPower:C6",
+        "MainPower:C7",
+        "MainPower:C8",
+        "MainPower:C10",
+        "MainPower:C15",
+        "MainPower:C18",
+        "MainPower:C20",
+        "MainPower:C21",
+        "MainPower:C22",
+        "AudioFrontEnd:C101",
+        "AudioFrontEnd:C102",
+        "AudioFrontEnd:C105",
+        "AudioFrontEnd:C106",
+        "AudioFrontEnd:C109"
+      ]
+    },
+    {
+      "code": "C14858",
+      "mpn": "CL10C101JB8NNNC",
+      "design_quantity": 1,
+      "populated_quantity": 1,
+      "instances": [
+        "AudioFrontEnd:C139"
+      ]
+    },
+    {
+      "code": "C15849",
+      "mpn": "CL10A105KB8NNNC",
+      "design_quantity": 30,
+      "populated_quantity": 30,
+      "instances": [
+        "MainPower:C3",
+        "MainPower:C4",
+        "MainPower:C5",
+        "MainPower:C19",
+        "MainPower:C23",
+        "AudioFrontEnd:C103",
+        "AudioFrontEnd:C104",
+        "AudioFrontEnd:C107",
+        "AudioFrontEnd:C108",
+        "AudioFrontEnd:C110",
+        "AudioFrontEnd:C115",
+        "AudioFrontEnd:C116",
+        "AudioFrontEnd:C117",
+        "AudioFrontEnd:C118",
+        "AudioFrontEnd:C119",
+        "AudioFrontEnd:C120",
+        "AudioFrontEnd:C121",
+        "AudioFrontEnd:C122",
+        "AudioFrontEnd:C123",
+        "AudioFrontEnd:C124",
+        "AudioFrontEnd:C125",
+        "AudioFrontEnd:C126",
+        "AudioFrontEnd:C127",
+        "AudioFrontEnd:C128",
+        "AudioFrontEnd:C129",
+        "AudioFrontEnd:C132",
+        "AudioFrontEnd:C133",
+        "AudioFrontEnd:C136",
+        "AudioFrontEnd:C112",
+        "AudioFrontEnd:C113"
+      ]
+    },
+    {
+      "code": "C1604",
+      "mpn": "0603B222K500NT",
+      "design_quantity": 1,
+      "populated_quantity": 1,
+      "instances": [
+        "AudioFrontEnd:C138"
+      ]
+    },
+    {
+      "code": "C160404",
+      "mpn": "SM04B-SRSS-TB(LF)(SN)",
+      "design_quantity": 4,
+      "populated_quantity": 4,
+      "instances": [
+        "AudioFrontEnd:J102",
+        "AudioFrontEnd:J103",
+        "MicLeft:J201",
+        "MicRight:J301"
+      ]
+    },
+    {
+      "code": "C1621",
+      "mpn": "CL10B472KB8NNNC",
+      "design_quantity": 1,
+      "populated_quantity": 1,
+      "instances": [
+        "MainPower:C2"
+      ]
+    },
+    {
+      "code": "C1623",
+      "mpn": "CL10B474KA8NNNC",
+      "design_quantity": 2,
+      "populated_quantity": 2,
+      "instances": [
+        "AudioFrontEnd:C130",
+        "AudioFrontEnd:C134"
+      ]
+    },
+    {
+      "code": "C19224",
+      "mpn": "PESD5V0S1BA,115",
+      "design_quantity": 2,
+      "populated_quantity": 2,
+      "instances": [
+        "MainPower:D2",
+        "MainPower:D3"
+      ]
+    },
+    {
+      "code": "C20526",
+      "mpn": "MMBT3904(RANGE:100-300)",
+      "design_quantity": 2,
+      "populated_quantity": 2,
+      "instances": [
+        "MainPower:Q1",
+        "MainPower:Q2"
+      ]
+    },
+    {
+      "code": "C21120",
+      "mpn": "CL10B224KA8NNNC",
+      "design_quantity": 2,
+      "populated_quantity": 2,
+      "instances": [
+        "AudioFrontEnd:C131",
+        "AudioFrontEnd:C135"
+      ]
+    },
+    {
+      "code": "C21189",
+      "mpn": "0603WAF0000T5E",
+      "design_quantity": 9,
+      "populated_quantity": 8,
+      "instances": [
+        "MainPower:R19",
+        "MainPower:R38",
+        "MainPower:R39",
+        "AudioFrontEnd:R110",
+        "AudioFrontEnd:R111",
+        "AudioFrontEnd:R115",
+        "AudioFrontEnd:R116",
+        "AudioFrontEnd:R117",
+        "AudioFrontEnd:R121"
+      ]
+    },
+    {
+      "code": "C21190",
+      "mpn": "0603WAF1001T5E",
+      "design_quantity": 2,
+      "populated_quantity": 2,
+      "instances": [
+        "MainPower:R32",
+        "MainPower:R34"
+      ]
+    },
+    {
+      "code": "C2149796",
+      "mpn": "TPS22919DCKR",
+      "design_quantity": 1,
+      "populated_quantity": 1,
+      "instances": [
+        "AudioFrontEnd:U103"
+      ]
+    },
+    {
+      "code": "C2168319",
+      "mpn": "C1206C104J3GACTU",
+      "design_quantity": 2,
+      "populated_quantity": 2,
+      "instances": [
+        "MicLeft:C111",
+        "MicRight:C114"
+      ]
+    },
+    {
+      "code": "C22775",
+      "mpn": "0603WAF1000T5E",
+      "design_quantity": 2,
+      "populated_quantity": 2,
+      "instances": [
+        "AudioFrontEnd:R106",
+        "AudioFrontEnd:R108"
+      ]
+    },
+    {
+      "code": "C22807",
+      "mpn": "0603WAF1503T5E",
+      "design_quantity": 2,
+      "populated_quantity": 2,
+      "instances": [
+        "MainPower:R36",
+        "MainPower:R37"
+      ]
+    },
+    {
+      "code": "C22845",
+      "mpn": "0603WAF1651T5E",
+      "design_quantity": 1,
+      "populated_quantity": 1,
+      "instances": [
+        "MainPower:R8"
+      ]
+    },
+    {
+      "code": "C2296",
+      "mpn": "KT-0805Y",
+      "design_quantity": 1,
+      "populated_quantity": 1,
+      "instances": [
+        "MainPower:LED1"
+      ]
+    },
+    {
+      "code": "C23137",
+      "mpn": "0603WAF3303T5E",
+      "design_quantity": 1,
+      "populated_quantity": 1,
+      "instances": [
+        "MainPower:R16"
+      ]
+    },
+    {
+      "code": "C23159",
+      "mpn": "0603WAF4301T5E",
+      "design_quantity": 1,
+      "populated_quantity": 1,
+      "instances": [
+        "AudioFrontEnd:R122"
+      ]
+    },
+    {
+      "code": "C23197",
+      "mpn": "0603WAF510JT5E",
+      "design_quantity": 7,
+      "populated_quantity": 7,
+      "instances": [
+        "MainPower:R26",
+        "MainPower:R27",
+        "MainPower:R28",
+        "MainPower:R29",
+        "MainPower:R30",
+        "MainPower:R31",
+        "AudioFrontEnd:R104"
+      ]
+    },
+    {
+      "code": "C23345",
+      "mpn": "0603WAF220JT5E",
+      "design_quantity": 3,
+      "populated_quantity": 3,
+      "instances": [
+        "MainPower:R7",
+        "MainPower:R1",
+        "MainPower:R2"
+      ]
+    },
+    {
+      "code": "C25803",
+      "mpn": "0603WAF1003T5E",
+      "design_quantity": 6,
+      "populated_quantity": 6,
+      "instances": [
+        "MainPower:R12",
+        "MainPower:R14",
+        "MainPower:R18",
+        "MainPower:R44",
+        "AudioFrontEnd:R109",
+        "AudioFrontEnd:R107"
+      ]
+    },
+    {
+      "code": "C25804",
+      "mpn": "0603WAF1002T5E",
+      "design_quantity": 16,
+      "populated_quantity": 16,
+      "instances": [
+        "MainPower:R4",
+        "MainPower:R10",
+        "MainPower:R13",
+        "MainPower:R21",
+        "MainPower:R22",
+        "MainPower:R23",
+        "MainPower:R24",
+        "MainPower:R25",
+        "MainPower:R35",
+        "MainPower:R42",
+        "AudioFrontEnd:R101",
+        "AudioFrontEnd:R102",
+        "AudioFrontEnd:R103",
+        "AudioFrontEnd:R105",
+        "AudioFrontEnd:R113",
+        "AudioFrontEnd:R119"
+      ]
+    },
+    {
+      "code": "C25808",
+      "mpn": "0603WAF1203T5E",
+      "design_quantity": 1,
+      "populated_quantity": 1,
+      "instances": [
+        "MainPower:R17"
+      ]
+    },
+    {
+      "code": "C25819",
+      "mpn": "0603WAF4702T5E",
+      "design_quantity": 1,
+      "populated_quantity": 1,
+      "instances": [
+        "MainPower:R33"
+      ]
+    },
+    {
+      "code": "C25962",
+      "mpn": "0603WAF2492T5E",
+      "design_quantity": 1,
+      "populated_quantity": 1,
+      "instances": [
+        "MainPower:R3"
+      ]
+    },
+    {
+      "code": "C2913202",
+      "mpn": "ESP32-S3-WROOM-1-N16R8",
+      "design_quantity": 1,
+      "populated_quantity": 1,
+      "instances": [
+        "MainPower:U1"
+      ]
+    },
+    {
+      "code": "C2939725",
+      "mpn": "SS-12D07VG3",
+      "design_quantity": 1,
+      "populated_quantity": 1,
+      "instances": [
+        "MainPower:SW4"
+      ]
+    },
+    {
+      "code": "C3039735",
+      "mpn": "XAL4020-222ME",
+      "design_quantity": 1,
+      "populated_quantity": 1,
+      "instances": [
+        "MainPower:L1"
+      ]
+    },
+    {
+      "code": "C31850",
+      "mpn": "0603WAF2202T5E",
+      "design_quantity": 2,
+      "populated_quantity": 2,
+      "instances": [
+        "MainPower:R11",
+        "MainPower:R43"
+      ]
+    },
+    {
+      "code": "C318672",
+      "mpn": "CL10C6R8CB8NNNC",
+      "design_quantity": 1,
+      "populated_quantity": 0,
+      "instances": [
+        "MainPower:C13"
+      ]
+    },
+    {
+      "code": "C318884",
+      "mpn": "TS-1187A-B-A-B",
+      "design_quantity": 3,
+      "populated_quantity": 3,
+      "instances": [
+        "MainPower:SW1",
+        "MainPower:SW2",
+        "MainPower:SW3"
+      ]
+    },
+    {
+      "code": "C365743",
+      "mpn": "ES7210",
+      "design_quantity": 1,
+      "populated_quantity": 1,
+      "instances": [
+        "AudioFrontEnd:U101"
+      ]
+    },
+    {
+      "code": "C3662807",
+      "mpn": "TPS259474ARPWR",
+      "design_quantity": 1,
+      "populated_quantity": 1,
+      "instances": [
+        "MainPower:U6"
+      ]
+    },
+    {
+      "code": "C407504",
+      "mpn": "0603WAF9003T5E",
+      "design_quantity": 1,
+      "populated_quantity": 1,
+      "instances": [
+        "MainPower:R9"
+      ]
+    },
+    {
+      "code": "C4184",
+      "mpn": "0603WAF2002T5E",
+      "design_quantity": 2,
+      "populated_quantity": 2,
+      "instances": [
+        "AudioFrontEnd:R114",
+        "AudioFrontEnd:R120"
+      ]
+    },
+    {
+      "code": "C4190",
+      "mpn": "0603WAF2201T5E",
+      "design_quantity": 5,
+      "populated_quantity": 5,
+      "instances": [
+        "MainPower:R15",
+        "MainPower:R40",
+        "MainPower:R41",
+        "AudioFrontEnd:R112",
+        "AudioFrontEnd:R118"
+      ]
+    },
+    {
+      "code": "C481302",
+      "mpn": "ZTS6216",
+      "design_quantity": 2,
+      "populated_quantity": 2,
+      "instances": [
+        "MicLeft:MIC101",
+        "MicRight:MIC102"
+      ]
+    },
+    {
+      "code": "C5291559",
+      "mpn": "USB4145-03-0230-C",
+      "design_quantity": 1,
+      "populated_quantity": 1,
+      "instances": [
+        "MainPower:J1"
+      ]
+    },
+    {
+      "code": "C57112",
+      "mpn": "0603B103K500NT",
+      "design_quantity": 1,
+      "populated_quantity": 1,
+      "instances": [
+        "AudioFrontEnd:C137"
+      ]
+    },
+    {
+      "code": "C596730",
+      "mpn": "FH12-20S-0.5SH(55)",
+      "design_quantity": 2,
+      "populated_quantity": 2,
+      "instances": [
+        "MainPower:J2",
+        "AudioFrontEnd:J101"
+      ]
+    },
+    {
+      "code": "C7519",
+      "mpn": "USBLC6-2SC6",
+      "design_quantity": 1,
+      "populated_quantity": 1,
+      "instances": [
+        "MainPower:D1"
+      ]
+    },
+    {
+      "code": "C79382",
+      "mpn": "BLM21PG121SN1D",
+      "design_quantity": 1,
+      "populated_quantity": 1,
+      "instances": [
+        "MainPower:FB1"
+      ]
+    },
+    {
+      "code": "C80670",
+      "mpn": "LP5907MFX-3.3/NOPB",
+      "design_quantity": 1,
+      "populated_quantity": 1,
+      "instances": [
+        "MainPower:U7"
+      ]
+    },
+    {
+      "code": "C84316",
+      "mpn": "SM6T6V8A",
+      "design_quantity": 1,
+      "populated_quantity": 1,
+      "instances": [
+        "MainPower:D4"
+      ]
+    },
+    {
+      "code": "C86038",
+      "mpn": "GRM21BR71A106KE51L",
+      "design_quantity": 5,
+      "populated_quantity": 5,
+      "instances": [
+        "MainPower:C11",
+        "MainPower:C12",
+        "MainPower:C14",
+        "MainPower:C17",
+        "MainPower:C24"
+      ]
+    },
+    {
+      "code": "C86039",
+      "mpn": "GRM21BR71A475KA73L",
+      "design_quantity": 1,
+      "populated_quantity": 1,
+      "instances": [
+        "MainPower:C9"
+      ]
+    },
+    {
+      "code": "C861338",
+      "mpn": "RT0603BRD0734K8L",
+      "design_quantity": 1,
+      "populated_quantity": 1,
+      "instances": [
+        "MainPower:R5"
+      ]
+    },
+    {
+      "code": "C95204",
+      "mpn": "RT0603BRD0710KL",
+      "design_quantity": 1,
+      "populated_quantity": 1,
+      "instances": [
+        "MainPower:R6"
+      ]
+    },
+    {
+      "code": "C962342",
+      "mpn": "ES8311",
+      "design_quantity": 1,
+      "populated_quantity": 1,
+      "instances": [
+        "AudioFrontEnd:U102"
+      ]
+    }
+  ],
+  "external_items": [
+    {
+      "item": "40.2mm4ohm speaker",
+      "quantity": 1,
+      "source": "requirements/h1-bom.json retained speaker candidate; not included in PCB instance count"
+    },
+    {
+      "item": "custom50mm FFC",
+      "quantity": 1,
+      "source": "requirements/h1c-harness-spec.json",
+      "ordered": false
+    },
+    {
+      "item": "4-wire remote microphone harness",
+      "quantity": 2,
+      "source": "requirements/h1c-harness-spec.json",
+      "ordered": false
+    }
+  ],
+  "scope": "No duplicated microphones/JST headers or old IDC sockets. No order/stock guarantee."
+}

@@ -1,0 +1,471 @@
+{
+  "scope": "R3 actual STL and changed-region geometric diagnostic; no printer or stress certification",
+  "source_bindings": [
+    {
+      "path": "mechanical/H6T-tail/output/H6T_P04_tail_enlarged_R4.stl",
+      "sha256": "f4593dfa64da7642cf94018b377c9024fcd2ecc273470383999d1e817eea25f7"
+    },
+    {
+      "path": "mechanical/H6T-tail/evidence/P04-vertex-warp-R4.npz",
+      "sha256": "83b387fbbe53401210275e5b508f13486f649db447bb8a2460a21802732f3083"
+    },
+    {
+      "path": "mechanical/H6T-tail/evidence/tail-deformation-R4.json",
+      "sha256": "675d4b404639a59fe0bd8ae32ffbd0862589dca29e54e3f0969aa1e61fead4af"
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_rear_cover_final.stl",
+      "sha256": "c5bfeca4404abdbf187cd4eb52c498ea9664f0e2c5c2c748016d67e387f0279c"
+    }
+  ],
+  "npz_keys": [
+    "source_vertices_mm",
+    "target_vertices_mm",
+    "faces",
+    "tail_weight",
+    "fin_weight",
+    "changed",
+    "boundary_feather",
+    "root_spatial_gate"
+  ],
+  "actual_npz_triangles_equal": true,
+  "faces": 164122,
+  "single_closed_volume": true,
+  "manifold64_status": "Error.NoError",
+  "actual_volume_mm3": 27142.97901993857,
+  "actual_COM_mm": [
+    6.557156207329918,
+    31.465246425195623,
+    118.15750478998386
+  ],
+  "actual_bounds_mm": [
+    [
+      -45.47844696044922,
+      -0.5183601975440979,
+      72.2
+    ],
+    [
+      72.24730854349909,
+      95.32019526203403,
+      163.85000610351562
+    ]
+  ],
+  "volume_change_mm3": 2540.3433469568117,
+  "changed_vertices": 2086,
+  "affected_faces": 4212,
+  "boundary_edges": 88,
+  "max_boundary_displacement_difference_mm": 0.8346246713843555,
+  "boundary_examples": [
+    {
+      "vertex_ids": [
+        56129,
+        77120
+      ],
+      "old_positions_mm": [
+        [
+          11.262676239013672,
+          38.21976089477539,
+          116.861328125
+        ],
+        [
+          13.444132804870605,
+          40.099857330322266,
+          115.98463439941406
+        ]
+      ],
+      "new_positions_mm": [
+        [
+          11.262676239013672,
+          38.21976089477539,
+          116.861328125
+        ],
+        [
+          13.687510938155512,
+          40.61329576596727,
+          115.37328638140418
+        ]
+      ],
+      "old_edge_mm": 3.010333410796575,
+      "new_edge_mm": 3.7179430776247115,
+      "endpoint_displacement_difference_mm": 0.8346246713843555
+    },
+    {
+      "vertex_ids": [
+        56128,
+        77120
+      ],
+      "old_positions_mm": [
+        [
+          11.550020217895508,
+          37.27639389038086,
+          115.67179870605469
+        ],
+        [
+          13.444132804870605,
+          40.099857330322266,
+          115.98463439941406
+        ]
+      ],
+      "new_positions_mm": [
+        [
+          11.550020217895508,
+          37.27639389038086,
+          115.67179870605469
+        ],
+        [
+          13.687510938155512,
+          40.61329576596727,
+          115.37328638140418
+        ]
+      ],
+      "old_edge_mm": 3.4143043888708715,
+      "new_edge_mm": 3.9740269644855206,
+      "endpoint_displacement_difference_mm": 0.8346246713843555
+    },
+    {
+      "vertex_ids": [
+        77114,
+        77118
+      ],
+      "old_positions_mm": [
+        [
+          10.422719955444336,
+          38.90666198730469,
+          116.34884643554688
+        ],
+        [
+          12.646296501159668,
+          40.829071044921875,
+          115.46338653564453
+        ]
+      ],
+      "new_positions_mm": [
+        [
+          10.422719955444336,
+          38.90666198730469,
+          116.34884643554688
+        ],
+        [
+          12.869948849825652,
+          41.33967075479988,
+          114.86099650015804
+        ]
+      ],
+      "old_edge_mm": 3.0698515393743393,
+      "new_edge_mm": 3.7579460286757524,
+      "endpoint_displacement_difference_mm": 0.8207351531674123
+    },
+    {
+      "vertex_ids": [
+        56125,
+        77118
+      ],
+      "old_positions_mm": [
+        [
+          10.78393268585205,
+          37.705745697021484,
+          114.85401916503906
+        ],
+        [
+          12.646296501159668,
+          40.829071044921875,
+          115.46338653564453
+        ]
+      ],
+      "new_positions_mm": [
+        [
+          10.78393268585205,
+          37.705745697021484,
+          114.85401916503906
+        ],
+        [
+          12.869948849825652,
+          41.33967075479988,
+          114.86099650015804
+        ]
+      ],
+      "old_edge_mm": 3.6871247336865163,
+      "new_edge_mm": 4.190098261987926,
+      "endpoint_displacement_difference_mm": 0.8207351531674123
+    },
+    {
+      "vertex_ids": [
+        57447,
+        57459
+      ],
+      "old_positions_mm": [
+        [
+          19.15937614440918,
+          30.57271385192871,
+          115.76014709472656
+        ],
+        [
+          21.953256607055664,
+          31.688735961914062,
+          116.24629211425781
+        ]
+      ],
+      "new_positions_mm": [
+        [
+          19.15937614440918,
+          30.57271385192871,
+          115.76014709472656
+        ],
+        [
+          22.260216308233005,
+          31.98782645418846,
+          115.76123682797885
+        ]
+      ],
+      "old_edge_mm": 3.0475580994542053,
+      "new_edge_mm": 3.4084827396036337,
+      "endpoint_displacement_difference_mm": 0.647269659000785
+    },
+    {
+      "vertex_ids": [
+        56154,
+        77119
+      ],
+      "old_positions_mm": [
+        [
+          12.37474536895752,
+          36.11223220825195,
+          114.74098205566406
+        ],
+        [
+          13.713345527648926,
+          39.145973205566406,
+          114.7519760131836
+        ]
+      ],
+      "new_positions_mm": [
+        [
+          12.37474536895752,
+          36.11223220825195,
+          114.74098205566406
+        ],
+        [
+          13.899704135633364,
+          39.52019072139972,
+          114.27693534725412
+        ]
+      ],
+      "old_edge_mm": 3.3159547178357385,
+      "new_edge_mm": 3.7623157516327574,
+      "endpoint_displacement_difference_mm": 0.6327968980747846
+    },
+    {
+      "vertex_ids": [
+        56128,
+        77119
+      ],
+      "old_positions_mm": [
+        [
+          11.550020217895508,
+          37.27639389038086,
+          115.67179870605469
+        ],
+        [
+          13.713345527648926,
+          39.145973205566406,
+          114.7519760131836
+        ]
+      ],
+      "new_positions_mm": [
+        [
+          11.550020217895508,
+          37.27639389038086,
+          115.67179870605469
+        ],
+        [
+          13.899704135633364,
+          39.52019072139972,
+          114.27693534725412
+        ]
+      ],
+      "old_edge_mm": 3.00356071986401,
+      "new_edge_mm": 3.5357152772657754,
+      "endpoint_displacement_difference_mm": 0.6327968980747846
+    },
+    {
+      "vertex_ids": [
+        57447,
+        57452
+      ],
+      "old_positions_mm": [
+        [
+          19.15937614440918,
+          30.57271385192871,
+          115.76014709472656
+        ],
+        [
+          20.95635414123535,
+          32.335105895996094,
+          114.99190521240234
+        ]
+      ],
+      "new_positions_mm": [
+        [
+          19.15937614440918,
+          30.57271385192871,
+          115.76014709472656
+        ],
+        [
+          21.235767768360905,
+          32.62769515995483,
+          114.51480190799072
+        ]
+      ],
+      "old_edge_mm": 2.6316062068300545,
+      "new_edge_mm": 3.175725899141765,
+      "endpoint_displacement_difference_mm": 0.6255461737456867
+    },
+    {
+      "vertex_ids": [
+        57445,
+        57457
+      ],
+      "old_positions_mm": [
+        [
+          20.87516975402832,
+          29.114486694335938,
+          116.34884643554688
+        ],
+        [
+          23.279111862182617,
+          30.55652618408203,
+          117.51302337646484
+        ]
+      ],
+      "new_positions_mm": [
+        [
+          20.87516975402832,
+          29.114486694335938,
+          116.34884643554688
+        ],
+        [
+          23.586913753379896,
+          30.826041109059485,
+          117.06879229499262
+        ]
+      ],
+      "old_edge_mm": 3.03541158644254,
+      "new_edge_mm": 3.2865325303596213,
+      "endpoint_displacement_difference_mm": 0.6039218101345625
+    },
+    {
+      "vertex_ids": [
+        57445,
+        57454
+      ],
+      "old_positions_mm": [
+        [
+          20.87516975402832,
+          29.114486694335938,
+          116.34884643554688
+        ],
+        [
+          22.558563232421875,
+          30.85675621032715,
+          115.62870788574219
+        ]
+      ],
+      "new_positions_mm": [
+        [
+          20.87516975402832,
+          29.114486694335938,
+          116.34884643554688
+        ],
+        [
+          22.84250027052608,
+          31.11647120252937,
+          115.1840716558424
+        ]
+      ],
+      "old_edge_mm": 2.5274327291473058,
+      "new_edge_mm": 3.038919482254417,
+      "endpoint_displacement_difference_mm": 0.5880250808609145
+    },
+    {
+      "vertex_ids": [
+        57443,
+        57454
+      ],
+      "old_positions_mm": [
+        [
+          19.434064865112305,
+          29.83550453186035,
+          114.85401916503906
+        ],
+        [
+          22.558563232421875,
+          30.85675621032715,
+          115.62870788574219
+        ]
+      ],
+      "new_positions_mm": [
+        [
+          19.434064865112305,
+          29.83550453186035,
+          114.85401916503906
+        ],
+        [
+          22.84250027052608,
+          31.11647120252937,
+          115.1840716558424
+        ]
+      ],
+      "old_edge_mm": 3.3772159617169977,
+      "new_edge_mm": 3.6561239271841615,
+      "endpoint_displacement_difference_mm": 0.5880250808609145
+    },
+    {
+      "vertex_ids": [
+        56126,
+        77117
+      ],
+      "old_positions_mm": [
+        [
+          11.804717063903809,
+          36.20365524291992,
+          113.68898010253906
+        ],
+        [
+          13.006571769714355,
+          39.628150939941406,
+          113.91056060791016
+        ]
+      ],
+      "new_positions_mm": [
+        [
+          11.804717063903809,
+          36.20365524291992,
+          113.68898010253906
+        ],
+        [
+          13.16110893815098,
+          39.95905435018518,
+          113.48802117639559
+        ]
+      ],
+      "old_edge_mm": 3.636031275052255,
+      "new_edge_mm": 3.997900181516438,
+      "endpoint_displacement_difference_mm": 0.5584965304494008
+    }
+  ],
+  "changed_face_min_area_mm2": 4.370884836692703e-07,
+  "changed_face_min_area_ratio": 0.9942216954429369,
+  "normal_turn_over90_faces": 0,
+  "nonadjacent_bbox_candidate_pairs": 8949,
+  "proper_intersections": [],
+  "new_proper_intersection_count": 0,
+  "old_proper_intersections_among_pairs": [],
+  "passed_limited_shape_screen": true,
+  "limitations": [
+    "Proper edge-through-triangle crossings of affected nonvertex-sharing faces only; shared-vertex overlaps, exact coplanar overlaps and arbitrarily near contacts are not a complete mesh self-intersection proof.",
+    "Large boundary stretch, local thickness and tail-root print strength remain design/process checks; watertightness alone is insufficient.",
+    "Unmoved actual faces match frozen P04 through explicit NPZ correspondence; no whole cover scaling."
+  ],
+  "all_sources_stable": true,
+  "created_utc": "2026-12-06T11:24:49.438150+00:00"
+}

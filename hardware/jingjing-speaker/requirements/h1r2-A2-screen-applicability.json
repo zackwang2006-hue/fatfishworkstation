@@ -1,0 +1,53 @@
+{
+  "revision": "H1R2 A2",
+  "date": "2026-12-05",
+  "status": "unchanged_surface_screen_applicable_only",
+  "appearance_approved": false,
+  "installation_approved": false,
+  "manufacturing_approved": false,
+  "inputs": [
+    {
+      "path": "requirements/h1r2-A-hardware-space-screen.json",
+      "sha256": "c24c0ad210087a86327fafa849c960919e84fb8fabae35d0ec252d1aab5d6688"
+    },
+    {
+      "path": "mechanical/H1R2/evidence/final-independent-readback.json",
+      "sha256": "34315cf16a9798c938f2ce7f51606fc4798eb307b300dea5dce479a044ad1504"
+    }
+  ],
+  "unchanged_mesh_checks": [
+    {
+      "source": "Body",
+      "vertices": 16299,
+      "triangles": 30627,
+      "A1_max_coordinate_delta_mm": 0.0,
+      "A1_coordinates_identical": true,
+      "topology_matches_fresh_original_source_bake": true,
+      "UV_matches_source": true
+    },
+    {
+      "source": "Spring_59_skirt",
+      "vertices": 8155,
+      "triangles": 13388,
+      "A1_max_coordinate_delta_mm": 0.0,
+      "A1_coordinates_identical": true,
+      "topology_matches_fresh_original_source_bake": true,
+      "UV_matches_source": true
+    },
+    {
+      "source": "Head",
+      "vertices": 8911,
+      "triangles": 16649,
+      "A1_max_coordinate_delta_mm": 0.0,
+      "A1_coordinates_identical": true,
+      "topology_matches_fresh_original_source_bake": true,
+      "UV_matches_source": true
+    }
+  ],
+  "scope": "The A1 necessary external-surface screening also applies to the exactly unchanged Body, Head and skirt meshes in A2. Only six front hair meshes changed.",
+  "limits": [
+    "The source surfaces remain non-watertight and overlap. No usable cavity is inferred.",
+    "Speaker placement, sealed chamber, board assembly, fasteners, cabling, sound paths, RF and thermal performance remain unverified.",
+    "The 30x50 mm probe represents an empty board envelope only, not a completed electrical layout."
+  ]
+}

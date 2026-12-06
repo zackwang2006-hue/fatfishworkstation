@@ -1,0 +1,15 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'cn.jingjing.workstation'
+    compileSdkVersion 'android-37.0'
+    defaultConfig {
+        applicationId 'cn.jingjing.workstation.dev'
+        minSdk 26
+        targetSdk 37
+        versionCode 24
+        versionName '0.8.1-alpha.8'
+        testInstrumentationRunner 'cn.jingjing.workstation.FoundationInstrumentation'
+    }
+    buildTypes { debug { debuggable true }; release { minifyEnabled false } }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}

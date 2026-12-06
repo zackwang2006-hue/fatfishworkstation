@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="X-UA-Compatible" content="IE=Edge,chrome=1">
+
+
+<title>Guangdong Fenghua Advanced Technology Holding Co.,Ltd.</title>
+<meta name="keywords" content="Fenghua,MLCC">
+<meta name="description" content="Guangdong Fenghua Advanced Technology Holding Co.,Ltd">
+<link rel="Shortcut Icon" href="/favicon.ico?v=1.0.8234" type="image/x-icon" />
+
+
+<link rel="stylesheet" href="/static/libs/fontawesome-free/css/all.min.css" />
+<link rel="stylesheet" href="/static/libs/bootstrap/css/bootstrap.min.css" />
+<!--轮播图-->
+<link rel="stylesheet" href="/static/module/index/default/css/swiper.min.css">
+
+<!--演示：开发者模式下一直刷新浏览器缓存，$site.dev=='enable'表示开发者模式，$site.version是版本号，非开发者模式下更改版本号刷新浏览器缓存。-->
+<link rel="stylesheet" href="/static/module/index/default/css/style.css?v=1.0.8234" />
+<link rel="stylesheet" href="/static/module/index/default/css/index_css/iconfont.css">
+<link rel="stylesheet" href="/static/module/index/default/css/common.css">
+<style>
+    .header-two .logo img {
+        height: 35px;
+    }
+    .footer-wrap .nav-section:not(:last-child) {
+        padding: 10px;
+        width: 100% !important;
+    }
+    .footer-wrap .nav-section {
+        padding: 10px;
+        width: 100% !important;
+    }
+    .footer-wrap .nav-section a{
+        white-space: nowrap;
+    }
+</style>
+
+
+<script>
+    var _hmt = _hmt || [];
+    (function() {
+        var hm = document.createElement("script");
+        hm.src = "https://hm.baidu.com/hm.js?be145501e2aab3783ceba289ecf7477a";
+        var s = document.getElementsByTagName("script")[0];
+        s.parentNode.insertBefore(hm, s);
+    })();
+</script>
+
+
+<script>
+    var _hmt = _hmt || [];
+    (function() {
+        var hm = document.createElement("script");
+        hm.src = "https://hm.baidu.com/hm.js?f34cc62fd324798ad31da8c6cd2f074c";
+        var s = document.getElementsByTagName("script")[0];
+        s.parentNode.insertBefore(hm, s);
+    })();
+</script>
+
+
+    <link rel="stylesheet" href="/static/module/index/default/css/category_product_info.css">
+    <link rel="stylesheet" href="/static/module/index/default/css/font/iconfont.css">
+    <script src="/static/module/index/default/js/html2canvas.min.js"></script>
+    <script src="/static/module/index/default/js/jspdf.min.js"></script>
+    <script src="/static/libs/vue/Chart.2.7.2.js?v=1.0.8234"></script>
+    <script src="/static/libs/vue/chartjs-plugin-annotation.js"></script>
+    <script src="/static/libs/vue/vue.js"></script>
+    <script src="/static/libs/vue/axios.js"></script>
+    <script src="/static/libs/vue/request.js?v=1.0.8234"></script>
+    <script src="/static/libs/vue/chart.js?v=1.0.8234"></script>
+    <style>
+        .sec{
+            width: 100%;
+        }
+        .sec_content{
+            display: flex;
+            justify-content: space-between;
+        }
+        #charts{
+            margin-top:15px;
+            display: none;
+        }
+        .box-container{
+            margin:0 -15px;
+        }
+        .box{
+            display: inline-block;
+            width: calc(50% - 30px);
+            padding: 10px;
+            border: 1px solid #eee;
+            margin:15px;
+        }
+        .box .title{
+            text-align: center;
+        }
+        .box .title h3{
+            font-size: 16px;
+        }
+        .chart-box{
+
+
+        }
+        .info_main{
+            float: none;
+        }
+        .info_part_sub{
+            float: none;
+            position:absolute;
+            right: 10px;
+            margin-top: 180px;
+        }
+        .logo_part_sub{
+            float: none;
+            position: absolute;
+            right: 30px;
+            margin-top: 50px;
+            display: none;
+        }
+        .logo_part_sub img{
+            height:60px;
+            width: auto;
+        }
+        .product_box h3{
+            margin-top: 15px;
+        }
+        .btn_down_pdf{
+            background-color: #143C68;
+        }
+        /* error */
+        .error {
+            text-align:center;
+        }
+        .error #wrap{padding-bottom:80px; box-sizing:border-box;}
+        .error .container{position:relative; height:100%;}
+        .error .contents{position:absolute; left:0; top:50%; width:100%; height:270px; margin-top:-205px; text-align:center;}
+        .error .txt1{margin-bottom:15px; font-size:38px; line-height:1; color:#000;}
+        .error .txt1:before{display:block; width:73px; height:73px; margin:0 auto 30px; background:url(/resources/cn/images/common/error_ico.png) 0 0 no-repeat; content:"";}
+        .error .txt2{margin-bottom:40px; font-size:16px; color:#666;}
+        .error .btn_area{text-align:center;}
+        .error .btn_area a{width:170px; background:#1785c9; border-radius:0;display: inline-block;color: #fff;height: 40px;line-height: 40px;}
+        .error .footer{position:fixed; left:0; bottom:0; width:100%; height:80px;}
+    </style>
+</head>
+<body>
+<div id="main">
+    <header id="header" class="header-two" >
+    <div class="site-navigation ">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <nav class="navbar navbar-expand-lg navbar-light p-0">
+                        <div class="logo">
+                            <a class="d-block" href="/" title="FengHua"><img loading="lazy" src="/uploads/20240527/fenghua_en.png?v=1.0.8234" alt="FengHua"></a>
+                        </div>
+
+                        <div class="logo_right">
+                            <div class="lang-select">
+                                <a href="javascript:void(0)" >
+                                    <span class="iconfont">&#xe76c;</span>
+                                                                                                                    <span class="change_lange_text">English</span>
+                                                                                                        </a>
+                            </div>
+
+                            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target=".navbar-collapse" aria-controls="navbar-collapse" aria-expanded="false" aria-label="Toggle navigation">
+                                <span class="navbar-toggler-icon"></span>
+                            </button>
+                        </div>
+                        <div id="m-lang"  class="collapse m_lang_list pc-not-show">
+                            <ul class="nav navbar-nav ml-auto align-items-center  main-menu">
+                            <li class="nav-item dropdown">
+                                <!--获取语言列表-->
+                                <ul class="dropdown-menu show" role="menu">
+                                                                        
+                                    <li class=" user_change_lange_cookie"><a href="/zh-cn/"  title="zh-cn">中文简体</a></li>
+                                                                        
+                                    <li class="active user_change_lange_cookie"><a href="/en/"  title="en">English</a></li>
+                                                                    </ul>
+                            </li>
+                            </ul>
+                        </div>
+
+                        <div id="navbar-collapse" class="collapse navbar-collapse">
+                            <ul class="nav navbar-nav mr-auto align-items-center main-menu">
+                                
+                                                                    <!--这里是没有下级的栏目-->
+                                    <li class="nav-item ">
+                                        
+                                        <a class="nav-link" href="/" target="_self">Home</a>
+                                    </li>
+                                                                                                        <!--这里是没有下级的栏目-->
+                                    <li class="nav-item ">
+                                        
+                                        <a class="nav-link" href="/search/product" target="_self">Product Search</a>
+                                    </li>
+                                                                                                        <!--有下级的栏目-->
+                                    <li class="nav-item dropdown full-menu ">
+                                        <a class="nav-link dropdown-toggle" href="/en/chanpinmulu/" target="_self">Product Center</a>
+                                        <ul class="dropdown-menu" role="menu">
+                                            <div class="dropdown-body">
+                                                <!--获取下级栏目-->
+                                                
+                                                                                                    <!--没有下级栏目-->
+                                                    <li class=""><a href="/en/new/" target="/en/new/">New Product</a></li>
+                                                                                                                                                        <!--没有下级栏目-->
+                                                    <li class=""><a href="/en/chanpinmulu/" target="/en/chanpinmulu/">Product Catalog</a></li>
+                                                                                                                                                        <!--没有下级栏目-->
+                                                    <li class=""><a href="https://lib.fhcomp.com/" target="https://lib.fhcomp.com/">Product Characteristics</a></li>
+                                                                                                                                                </div>
+                                        </ul>
+                                    </li>
+                                                                                                        <!--有下级的栏目-->
+                                    <li class="nav-item dropdown full-menu ">
+                                        <a class="nav-link dropdown-toggle" href="/en/network/" target="_self">Application</a>
+                                        <ul class="dropdown-menu" role="menu">
+                                            <div class="dropdown-body">
+                                                <!--获取下级栏目-->
+                                                
+                                                                                                    <!--没有下级栏目-->
+                                                    <li class=""><a href="/en/network/" target="/en/network/">Network Communication</a></li>
+                                                                                                                                                        <!--没有下级栏目-->
+                                                    <li class=""><a href="/en/digital/" target="/en/digital/">Digital Products</a></li>
+                                                                                                                                                        <!--没有下级栏目-->
+                                                    <li class=""><a href="/en/automobile/" target="/en/automobile/">Automobile Electronics</a></li>
+                                                                                                                                                        <!--没有下级栏目-->
+                                                    <li class=""><a href="/en/materials/" target="/en/materials/">Functional Materials</a></li>
+                                                                                                                                                        <!--没有下级栏目-->
+                                                    <li class=""><a href="/en/house/" target="/en/house/">Home Appliance Industry</a></li>
+                                                                                                                                                        <!--没有下级栏目-->
+                                                    <li class=""><a href="/en/els/" target="/en/els/">Lighting Devices</a></li>
+                                                                                                                                                </div>
+                                        </ul>
+                                    </li>
+                                                                                                        <!--有下级的栏目-->
+                                    <li class="nav-item dropdown full-menu ">
+                                        <a class="nav-link dropdown-toggle" href="/en/cp/" target="_self">About Us</a>
+                                        <ul class="dropdown-menu" role="menu">
+                                            <div class="dropdown-body">
+                                                <!--获取下级栏目-->
+                                                
+                                                                                                    <!--没有下级栏目-->
+                                                    <li class=""><a href="/en/cp/" target="/en/cp/">Company Information</a></li>
+                                                                                                                                                </div>
+                                        </ul>
+                                    </li>
+                                                                                                        <!--有下级的栏目-->
+                                    <li class="nav-item dropdown full-menu ">
+                                        <a class="nav-link dropdown-toggle" href="/en/etxrzpsdz0308/" target="_self">File Download</a>
+                                        <ul class="dropdown-menu" role="menu">
+                                            <div class="dropdown-body">
+                                                <!--获取下级栏目-->
+                                                
+                                                                                                    <li class="dropdown-submenu ">
+                                                        <a class="dropdown-toggle"  href="/en/etxrzpsdz0308/" target="_self">Management System Certification</a>
+                                                        <ul class="dropdown-panel">
+                                                            <!--获取下级栏目，第3级-->
+                                
+                                                                                                                        <li class=""><a href="/en/etxrzpsdz0308/" target="_self">Chip Resistor</a></li>
+                                                                                                                        <li class=""><a href="/en/etxrzpsdy0308/" target="_self">Chip Capacitor</a></li>
+                                                                                                                        <li class=""><a href="/en/etxrzdg0308/" target="_self">Inductor</a></li>
+                                                                                                                        <li class=""><a href="/en/etxrzbhyj0308/" target="_self">Protective Component</a></li>
+                                                                                                                        <li class=""><a href="/en/etxrzqjdy0308/" target="_self">Ceramic Disc Capacitor</a></li>
+                                                                                                                        <li class=""><a href="/en/etxrzcy0308/" target="_self">Super Capacitor</a></li>
+                                                                                                                        <li class=""><a href="/en/etxrzdzcl0308/" target="_self">Electronic Material</a></li>
+                                                                                                                        <li class=""><a href="/en/etxrzldjdy3004/" target="_self">Aluminium Electrolytic Capacitor</a></li>
+                                                                                                                    </ul>
+                                                    </li>
+                                                                                                                                                        <li class="dropdown-submenu ">
+                                                        <a class="dropdown-toggle"  href="/en/ehjrzpsdz/" target="_self">Environment Certification</a>
+                                                        <ul class="dropdown-panel">
+                                                            <!--获取下级栏目，第3级-->
+                                
+                                                                                                                        <li class=""><a href="/en/ehjrzpsdz/" target="_self">Chip Resistor</a></li>
+                                                                                                                        <li class=""><a href="/en/ehzrzpsdy0307/" target="_self">Chip Capacitor</a></li>
+                                                                                                                        <li class=""><a href="/en/ehzrzdg0307/" target="_self">Inductor</a></li>
+                                                                                                                        <li class=""><a href="/en/ehzrzbhyj0307/" target="_self">Protective Component</a></li>
+                                                                                                                        <li class=""><a href="/en/ehzrzqjdy0307/" target="_self">Ceramic Disc Capacitor</a></li>
+                                                                                                                        <li class=""><a href="/en/ehzrzldjdy3004/" target="_self">Aluminium Electrolytic Capacitor</a></li>
+                                                                                                                        <li class=""><a href="/en/ehzrzcy0307/" target="_self">Super Capacitor</a></li>
+                                                                                                                        <li class=""><a href="/en/ehzrzdzcl0307/" target="_self">Electronic Material</a></li>
+                                                                                                                    </ul>
+                                                    </li>
+                                                                                                                                                        <li class="dropdown-submenu ">
+                                                        <a class="dropdown-toggle"  href="/en/eagpsdz0307/" target="_self">Industry and Safety Certification</a>
+                                                        <ul class="dropdown-panel">
+                                                            <!--获取下级栏目，第3级-->
+                                
+                                                                                                                        <li class=""><a href="/en/eagpsdz0307/" target="_self">Chip Resistor</a></li>
+                                                                                                                        <li class=""><a href="/en/eagpsdy0307/" target="_self">Chip Capacitor</a></li>
+                                                                                                                        <li class=""><a href="/en/eagdg0307/" target="_self">Inductor</a></li>
+                                                                                                                        <li class=""><a href="/en/eagbhyj0307/" target="_self">Protective Component</a></li>
+                                                                                                                        <li class=""><a href="/en/eagqjdy0307/" target="_self">Ceramic Disc Capacitor</a></li>
+                                                                                                                        <li class=""><a href="/en/eagldjdy3004/" target="_self">Aluminium Electrolytic Capacitor</a></li>
+                                                                                                                        <li class=""><a href="/en/eagcy0307/" target="_self">Super Capacitor</a></li>
+                                                                                                                        <li class=""><a href="/en/eagdzcl0307/" target="_self">Electronic Material</a></li>
+                                                                                                                        <li class=""><a href="/en/ebhqz0310/" target="_self">Protective Component</a></li>
+                                                                                                                    </ul>
+                                                    </li>
+                                                                                                                                                        <li class="dropdown-submenu ">
+                                                        <a class="dropdown-toggle"  href="/en/ejszlpsdz0307/" target="_self">Technical Data</a>
+                                                        <ul class="dropdown-panel">
+                                                            <!--获取下级栏目，第3级-->
+                                
+                                                                                                                        <li class=""><a href="/en/ejszlpsdz0307/" target="_self">Chip Resistor</a></li>
+                                                                                                                        <li class=""><a href="/en/ezlwdpsdy0307/" target="_self">Chip Capacitor</a></li>
+                                                                                                                        <li class=""><a href="/en/ejszldg0307/" target="_self">Inductor</a></li>
+                                                                                                                        <li class=""><a href="/en/ezlwdqjdy0307/" target="_self">Ceramic Disc Capacitor</a></li>
+                                                                                                                        <li class=""><a href="/en/ezlwdldjdy3004/" target="_self">Aluminium Electrolytic Capacitor</a></li>
+                                                                                                                        <li class=""><a href="/en/ezlwdcy0307/" target="_self">Super Capacitor</a></li>
+                                                                                                                        <li class=""><a href="/en/edzclzdzcl030/" target="_self">Electronic Material</a></li>
+                                                                                                                        <li class=""><a href="/en/ebhqz03101/" target="_self">Protective Component</a></li>
+                                                                                                                    </ul>
+                                                    </li>
+                                                                                                                                                </div>
+                                        </ul>
+                                    </li>
+                                                                                                        <!--有下级的栏目-->
+                                    <li class="nav-item dropdown full-menu ">
+                                        <a class="nav-link dropdown-toggle" href="/en/us/" target="_self">Contact Us</a>
+                                        <ul class="dropdown-menu" role="menu">
+                                            <div class="dropdown-body">
+                                                <!--获取下级栏目-->
+                                                
+                                                                                                    <!--没有下级栏目-->
+                                                    <li class=""><a href="/en/msg/" target="/en/msg/">Leave Messages</a></li>
+                                                                                                                                                        <!--没有下级栏目-->
+                                                    <li class=""><a href="/en/sale/" target="/en/sale/">Sales Office</a></li>
+                                                                                                                                                        <!--没有下级栏目-->
+                                                    <li class=""><a href="/en/distributor/" target="/en/distributor/">Distributors</a></li>
+                                                                                                                                                </div>
+                                        </ul>
+                                    </li>
+                                                                                                </ul>
+
+                            <ul class="nav navbar-nav ml-auto align-items-center">
+                                <!--开启多语言后显示-->
+                                <li class="nav-item dropdown m-not-show">
+                                    <!--获取当前语言-->
+                                                                                                            <!--$item.key是语言标识-->
+                                    <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown" title="en"><span class="iconfont">&#xe76c;</span>&nbsp;English <i class="fa fa-angle-down"></i></a>
+                                                                        
+
+                                    <!--获取语言列表-->
+                                    <ul class="dropdown-menu" role="menu">
+                                                                                
+                                        <li class=" user_change_lange_cookie"><a href="/zh-cn/"  title="zh-cn">中文简体</a></li>
+                                                                                
+                                        <li class="active user_change_lange_cookie"><a href="/en/"  title="en">English</a></li>
+                                                                            </ul>
+                                </li>
+
+                                <li class="nav-item">
+                                    <a href="" class="nav-link navbar-pc">&nbsp;&nbsp;&nbsp;&nbsp;</a>
+                                    <!--手机端-->
+                                    <div class="navbar-mobile">
+                                        <form class="search-form" action="/search.html?lang=en" method="get">
+                                            <input type="text" class="form-control search-field" name="keyword" placeholder="Enter a keyword and press Enter to search">
+                                        </form>
+                                    </div>
+                                    <!--PC端-->
+                                    <div class="navbar-pc">
+                                        <div class="nav-search">
+                                            <span id="search"><i class="fa fa-search"></i></span>
+                                        </div>
+                                        <div class="search-block" style="display: none;">
+                                            <div class="search-body">
+                                                <div class="search-inner">
+                                                    <form class="search-form" action="/search.html?lang=en" method="get">
+                                                        <label for="search-field" class="w-100 mb-0">
+                                                            <!--name固定为keyword-->
+                                                            <input type="text" class="form-control" name="keyword" id="search-field" placeholder="Enter a keyword and press Enter to search">
+                                                        </label>
+                                                        <span class="search-btn" onclick="$('.search-form').submit()"><i class="fa fa-search"></i></span>
+                                                        <span class="search-close">×</span>
+                                                    </form>
+                                                    <div class="search-bar">
+                                                        <a href="/search/product" class="btn" target="_blank" rel="noopener noreferrer">Product Search</a>
+                                                        <a href="http://cdl.fhcomp.com" class="btn" target="_blank" rel="noopener noreferrer">Characteristic Database</a>
+                                                                                                                <a href="/en/distributor/" class="btn">Sales Partners</a><br>
+                                                                                                            </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+<script>
+    var current_lang = 'en';
+</script>
+<!--获取内页横幅的第一张-->
+<!--获取内页横幅的结束-->
+
+
+    <div id="content" class="contents error" >
+        <div class="error_section contCn on" id="contCn">
+            <p class="txt1">服务器暂时无法加载您的请求</p>
+            <p class="txt2">服务器因某些技术问题无法完成您的请求。<br>请稍后再试。</p>
+            <div class="btn_area">
+                <a href="javascript:window.history.back();" class="btn_default btn_blue">返回</a>
+
+            </div>
+        </div>
+    </div>
+    <footer>
+    <div class="footer-wrap">
+        <div class="footer-content">
+            <div class="clearfix">
+                <div class="footer-info">
+                    <img src="/uploads/20240527/fenghua_en.png" alt="" class="logo">
+                    <div class="company-name">Guangdong Fenghua Advanced Technology Holding Co.Ltd.</div>
+                    <div style="min-width: 200px;">Dedicated To Becoming A Leader In High-end Electronic Components</div>
+                </div>
+                <div class="nav-img" style="text-align: center">
+                    <img src="/static/module/index/default/img/QRcodeWeChat.png" style="width: 100px;height: 100px;">
+                    <div></div>
+                </div>
+                <div class="nav-info">
+                                                                                    <div class="nav-section">
+                            <div class="nav-title">Product Center</div>
+                            <ul>
+                                                                <li class="nav-item"><a href="/en/new/" target="/en/new/">New Product</a></li>
+                                                                <li class="nav-item"><a href="/en/chanpinmulu/" target="/en/chanpinmulu/">Product Catalog</a></li>
+                                                                <li class="nav-item"><a href="https://lib.fhcomp.com/" target="https://lib.fhcomp.com/">Product Characteristics</a></li>
+                                                            </ul>
+                        </div>
+                                                                    <div class="nav-section">
+                            <div class="nav-title">Application</div>
+                            <ul>
+                                                                <li class="nav-item"><a href="/en/network/" target="/en/network/">Network Communication</a></li>
+                                                                <li class="nav-item"><a href="/en/digital/" target="/en/digital/">Digital Products</a></li>
+                                                                <li class="nav-item"><a href="/en/automobile/" target="/en/automobile/">Automobile Electronics</a></li>
+                                                                <li class="nav-item"><a href="/en/materials/" target="/en/materials/">Functional Materials</a></li>
+                                                                <li class="nav-item"><a href="/en/house/" target="/en/house/">Home Appliance Industry</a></li>
+                                                                <li class="nav-item"><a href="/en/els/" target="/en/els/">Lighting Devices</a></li>
+                                                            </ul>
+                        </div>
+                                                                    <div class="nav-section">
+                            <div class="nav-title">About Us</div>
+                            <ul>
+                                                                <li class="nav-item"><a href="/en/cp/" target="/en/cp/">Company Information</a></li>
+                                                            </ul>
+                        </div>
+                                                                    <div class="nav-section">
+                            <div class="nav-title">File Download</div>
+                            <ul>
+                                                                <li class="nav-item"><a href="/en/etxrzpsdz0308/" target="/en/etxrzpsdz0308/">Management System Certification</a></li>
+                                                                <li class="nav-item"><a href="/en/ehjrzpsdz/" target="/en/ehjrzpsdz/">Environment Certification</a></li>
+                                                                <li class="nav-item"><a href="/en/eagpsdz0307/" target="/en/eagpsdz0307/">Industry and Safety Certification</a></li>
+                                                                <li class="nav-item"><a href="/en/ejszlpsdz0307/" target="/en/ejszlpsdz0307/">Technical Data</a></li>
+                                                            </ul>
+                        </div>
+                                                                    <div class="nav-section">
+                            <div class="nav-title">Contact Us</div>
+                            <ul>
+                                                                <li class="nav-item"><a href="/en/msg/" target="/en/msg/">Leave Messages</a></li>
+                                                                <li class="nav-item"><a href="/en/sale/" target="/en/sale/">Sales Office</a></li>
+                                                                <li class="nav-item"><a href="/en/distributor/" target="/en/distributor/">Distributors</a></li>
+                                                            </ul>
+                        </div>
+                                                            </div>
+            </div>
+            <div class="record-info">
+                Copyright ©  2024 FengHua                <a href="" target="_blank" rel="noopener noreferrer"> </a>
+                &nbsp;
+                <a href="admin" target="_blank" rel="noopener noreferrer"></a>
+				
+				            </div>
+            
+        </div>
+    </div>
+        <div class="cookie-agreement" >
+        <div class="cookie-agreement-container">
+            <div class="cookie-agreement-content">
+                <p>
+                    We use cookies to offer a better browsing experience. If you continue to browse this website, you are agreeing with our terms and privacy policy</p>
+                <div class="cookie-agreement-close">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18.4" height="18.492" viewBox="0 0 18.4 18.492">
+                        <path id="dacha" d="M155.567,152.211l8.04,8.04a.562.562,0,1,1-.8.8l-8.04-8.04-8.04,8.04a.562.562,0,1,1-.8-.8l8.04-8.04-8.04-8.04a.562.562,0,0,1,.8-.8l8.04,8.04,8.04-8.04a.562.562,0,1,1,.8.8Z" transform="translate(-145.571 -142.965)" stroke="#ffffff" stroke-width="0.4"></path>
+                    </svg>
+                </div>
+            </div>
+            <div class="cookie-agreement-button">
+                <span>Accept</span>
+                <svg xmlns="http://www.w3.org/2000/svg" width="12.414" height="22.828" viewBox="0 0 12.414 22.828">
+                    <path id="path_366" data-name="path 366" class="cls-1" d="M859.586,413.551l-10,10-10-10" transform="translate(-412.137 861) rotate(-90)"></path>
+                </svg>
+            </div>
+        </div>
+    </div>
+    
+<!--libs库目录-->
+<script src="/static/libs/jquery/jquery.min.js"></script>
+<script src="/static/libs/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="/static/libs/layer/layer.js"></script>
+<script src="/static/module/index/default/js/cookie.js"></script>
+<script src="/static/module/index/default/js/common.js"></script>
+</footer>
+
+<!--事件底部定义，部分插件所需-->
+</div>
+</body>
+<script type="text/javascript">
+
+
+</script>
+</html>
+

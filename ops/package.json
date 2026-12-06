@@ -1,0 +1,1 @@
+{"name":"jingjing-server-ops","version":"0.8.0-alpha.1","private":true,"type":"module","engines":{"node":">=24.0.0"},"scripts":{"start":"node cli.mjs serve","test":"node --test tests/*.test.mjs","verify":"node verify.mjs"}}

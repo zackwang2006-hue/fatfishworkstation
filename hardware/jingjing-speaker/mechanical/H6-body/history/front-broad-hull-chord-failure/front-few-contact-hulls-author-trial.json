@@ -1,0 +1,741 @@
+{
+  "status": "AUTHOR_ANALYTIC_HULL_DIAGNOSTIC_NOT_RELEASE",
+  "sources": [
+    {
+      "path": "mechanical/H6-body/joints/construction/H6_front_simple_sleeve_relief.stl",
+      "sha256": "a2f6b9449acca6a5ec5b5aec3f24e1660d8b9bbc228a1ab0293df1d51f1660b9"
+    },
+    {
+      "path": "mechanical/H6-body/arm-joints/output/H6_front_torso_arm_mount.stl",
+      "sha256": "a087bfbfcbd185ba46719920fa4bee0d6fdf974b29095f14b6ac4507faab0609"
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_Left_arm_with_shoulder_fragment.stl",
+      "sha256": "4aa105f6ee1832ffc8655a81f883d84f8a7f8744fe053be8d996868c37e8250b"
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_Right_arm_with_shoulder_fragment.stl",
+      "sha256": "04d13cf678bc214145d9f9a8d601bdca6d66dbf04a63b2ecfbee263f3346f70e"
+    }
+  ],
+  "local_cutters": [
+    {
+      "key": "Left_long",
+      "cutter_bounds": [
+        -28.9863582263115,
+        5.284663055419922,
+        203.88876232910155,
+        -24.173000000000002,
+        16.3037908836013,
+        215.38746865590886
+      ],
+      "front_removed_mm3": 151.86841588142912,
+      "base_cut_mm3": 137.47901811419152,
+      "max_sampled_base_depth_mm": 1.3151893139177602,
+      "base_bounds": [
+        [
+          -28.419445037841797,
+          5.287808097724013,
+          203.97141885508788
+        ],
+        [
+          -24.259513198814535,
+          15.847150758056737,
+          215.14088412508096
+        ]
+      ]
+    },
+    {
+      "key": "Left_rear",
+      "cutter_bounds": [
+        -26.402990673713138,
+        4.998,
+        215.0116640173115,
+        -24.198,
+        5.797281063099337,
+        217.26093030296488
+      ],
+      "front_removed_mm3": 0.09822697720025197,
+      "base_cut_mm3": 0.02410553590914643,
+      "max_sampled_base_depth_mm": 0.09699764489824583,
+      "base_bounds": [
+        [
+          -25.322205606765504,
+          4.998,
+          215.6723861479858
+        ],
+        [
+          -24.732421780511157,
+          5.606202397302389,
+          216.35892819265823
+        ]
+      ]
+    },
+    {
+      "key": "Right_rear",
+      "cutter_bounds": [
+        24.148,
+        5.277857635498047,
+        204.83494458007812,
+        30.002,
+        16.924850069141826,
+        217.66264915891594
+      ],
+      "front_removed_mm3": 214.65420087016838,
+      "base_cut_mm3": 203.1173586444607,
+      "max_sampled_base_depth_mm": 1.486420866119787,
+      "base_bounds": [
+        [
+          24.19503602045435,
+          5.281429040751359,
+          204.9458511182555
+        ],
+        [
+          29.483425376633605,
+          16.73057247560226,
+          217.3882566482604
+        ]
+      ]
+    },
+    {
+      "key": "Right_front_213",
+      "cutter_bounds": [
+        25.290615211408017,
+        -2.866295998992233,
+        213.4884405997651,
+        26.106289455642802,
+        -2.1446581821441653,
+        213.78694262695313
+      ],
+      "front_removed_mm3": 0.003111836548056024,
+      "base_cut_mm3": 0.0031118849387514256,
+      "max_sampled_base_depth_mm": 0.030476718592530056,
+      "base_bounds": [
+        [
+          25.290615211408017,
+          -2.866295998992233,
+          213.48946680136785
+        ],
+        [
+          26.106289455642802,
+          -2.1446581821441653,
+          213.78694262695313
+        ]
+      ]
+    },
+    {
+      "key": "Right_front_215",
+      "cutter_bounds": [
+        24.79131223101509,
+        -1.3478078028832061,
+        215.20179638671874,
+        25.046097463247822,
+        -0.33699947526095336,
+        215.47918670885895
+      ],
+      "front_removed_mm3": 0.004313757296213504,
+      "base_cut_mm3": 0.004446721172658062,
+      "max_sampled_base_depth_mm": 0.06126795221343228,
+      "base_bounds": [
+        [
+          24.79131223101509,
+          -1.3478078028832061,
+          215.20179638671874
+        ],
+        [
+          25.046097463247822,
+          -0.33699947526095336,
+          215.47918670885895
+        ]
+      ]
+    },
+    {
+      "key": "Right_front_214",
+      "cutter_bounds": [
+        24.756124062407636,
+        -2.249836351394653,
+        214.51212963867187,
+        25.83246577159699,
+        -1.1439357423449463,
+        215.31023297643705
+      ],
+      "front_removed_mm3": 0.0053890020293779215,
+      "base_cut_mm3": 0.005417661468965483,
+      "max_sampled_base_depth_mm": 0.029911848497363603,
+      "base_bounds": [
+        [
+          24.756124062407636,
+          -2.249836351394653,
+          214.51212963867187
+        ],
+        [
+          25.83246577159699,
+          -1.1439357423449463,
+          215.30835121948235
+        ]
+      ]
+    }
+  ],
+  "retained_contacts": [
+    {
+      "side": "Left",
+      "offset_mm": 0.525,
+      "volume_mm3": 2.579484166297468e-06,
+      "bounds_mm": [
+        [
+          -24.96002506307202,
+          -1.872056484222412,
+          213.71608313493917
+        ],
+        [
+          -24.870974459319736,
+          -1.8553763783615496,
+          213.72871680149015
+        ]
+      ],
+      "reason": "Pre-existing unmodified subthreshold decorative contact outside repair region."
+    },
+    {
+      "side": "Left",
+      "offset_mm": 0.55,
+      "volume_mm3": 3.6735016132087524e-06,
+      "bounds_mm": [
+        [
+          -24.99194401964279,
+          -1.872056484222412,
+          213.7146628223963
+        ],
+        [
+          -24.879052214987563,
+          -1.8542186346738825,
+          213.73176521057627
+        ]
+      ],
+      "reason": "Pre-existing unmodified subthreshold decorative contact outside repair region."
+    },
+    {
+      "side": "Left",
+      "offset_mm": 0.55,
+      "volume_mm3": 5.151410702344873e-06,
+      "bounds_mm": [
+        [
+          -24.595794105663167,
+          -1.599481227253689,
+          213.933364405951
+        ],
+        [
+          -24.554518753323027,
+          -1.4266213754376649,
+          214.1127211852193
+        ]
+      ],
+      "reason": "Pre-existing unmodified subthreshold decorative contact outside repair region."
+    },
+    {
+      "side": "Left",
+      "offset_mm": 0.575,
+      "volume_mm3": 3.2590518994709045e-06,
+      "bounds_mm": [
+        [
+          -25.02386297621326,
+          -1.872056484222412,
+          213.7132425098534
+        ],
+        [
+          -24.886870400863216,
+          -1.8527767619295992,
+          213.7350157027179
+        ]
+      ],
+      "reason": "Pre-existing unmodified subthreshold decorative contact outside repair region."
+    },
+    {
+      "side": "Left",
+      "offset_mm": 0.575,
+      "volume_mm3": 6.627675439603304e-06,
+      "bounds_mm": [
+        [
+          -24.616768719920206,
+          -1.5893728901048856,
+          213.94235428025073
+        ],
+        [
+          -24.575,
+          -1.4192041654719578,
+          214.1209536461477
+        ]
+      ],
+      "reason": "Pre-existing unmodified subthreshold decorative contact outside repair region."
+    },
+    {
+      "side": "Left",
+      "offset_mm": 0.625,
+      "volume_mm3": 4.725895324505872e-05,
+      "bounds_mm": [
+        [
+          -25.08769284434133,
+          -1.872056484222412,
+          213.68661651348896
+        ],
+        [
+          -24.743354113117714,
+          -1.7446923824509544,
+          213.80104049420922
+        ]
+      ],
+      "reason": "Pre-existing unmodified subthreshold decorative contact outside repair region."
+    },
+    {
+      "side": "Left",
+      "offset_mm": 0.65,
+      "volume_mm3": 0.00011354786021396152,
+      "bounds_mm": [
+        [
+          -25.119603757247337,
+          -1.872056484222412,
+          213.6421913585619
+        ],
+        [
+          -24.739536879824456,
+          -1.6513240040562347,
+          213.84009181921027
+        ]
+      ],
+      "reason": "Pre-existing unmodified subthreshold decorative contact outside repair region."
+    },
+    {
+      "side": "Left",
+      "offset_mm": 0.675,
+      "volume_mm3": 0.00018737151662434848,
+      "bounds_mm": [
+        [
+          -25.140375200577246,
+          -1.872056484222412,
+          213.64053837672267
+        ],
+        [
+          -24.738095081188767,
+          -1.6429265278492196,
+          213.89472622189382
+        ]
+      ],
+      "reason": "Pre-existing unmodified subthreshold decorative contact outside repair region."
+    },
+    {
+      "side": "Left",
+      "offset_mm": 0.7,
+      "volume_mm3": 0.0002489260090289627,
+      "bounds_mm": [
+        [
+          -25.155320842076872,
+          -1.872056484222412,
+          213.63888539488354
+        ],
+        [
+          -24.732028408717987,
+          -1.5588433110317488,
+          213.97273624121394
+        ]
+      ],
+      "reason": "Pre-existing unmodified subthreshold decorative contact outside repair region."
+    },
+    {
+      "side": "Left",
+      "offset_mm": 0.725,
+      "volume_mm3": 0.00028530154087167065,
+      "bounds_mm": [
+        [
+          -25.17026648357654,
+          -1.872056484222412,
+          213.63723241304436
+        ],
+        [
+          -24.744314926086048,
+          -1.5134348062496628,
+          214.0202957285478
+        ]
+      ],
+      "reason": "Pre-existing unmodified subthreshold decorative contact outside repair region."
+    },
+    {
+      "side": "Left",
+      "offset_mm": 0.75,
+      "volume_mm3": 0.0002751230850522532,
+      "bounds_mm": [
+        [
+          -25.185212125076205,
+          -1.872056484222412,
+          213.6355794312052
+        ],
+        [
+          -24.75660144345415,
+          -1.4770854959409243,
+          214.05864795247388
+        ]
+      ],
+      "reason": "Pre-existing unmodified subthreshold decorative contact outside repair region."
+    },
+    {
+      "side": "Left",
+      "offset_mm": 0.775,
+      "volume_mm3": 0.00018019899901265416,
+      "bounds_mm": [
+        [
+          -25.200157766575867,
+          -1.872056484222412,
+          213.63393084116495
+        ],
+        [
+          -24.775,
+          -1.4855356534313051,
+          214.05146908706465
+        ]
+      ],
+      "reason": "Pre-existing unmodified subthreshold decorative contact outside repair region."
+    },
+    {
+      "side": "Left",
+      "offset_mm": 0.825,
+      "volume_mm3": 8.491202851235506e-05,
+      "bounds_mm": [
+        [
+          -25.14289621888777,
+          -1.872056484222412,
+          213.62852153662038
+        ],
+        [
+          -24.825,
+          -1.6031557343486509,
+          213.9469353892181
+        ]
+      ],
+      "reason": "Pre-existing unmodified subthreshold decorative contact outside repair region."
+    },
+    {
+      "side": "Left",
+      "offset_mm": 0.85,
+      "volume_mm3": 0.00010823138895909497,
+      "bounds_mm": [
+        [
+          -25.15523023275776,
+          -1.872056484222412,
+          213.62686904866644
+        ],
+        [
+          -24.85,
+          -1.604501083998966,
+          213.89584497450383
+        ]
+      ],
+      "reason": "Pre-existing unmodified subthreshold decorative contact outside repair region."
+    },
+    {
+      "side": "Left",
+      "offset_mm": 0.875,
+      "volume_mm3": 9.538419215434316e-05,
+      "bounds_mm": [
+        [
+          -25.167564246627435,
+          -1.872056484222412,
+          213.62402952182572
+        ],
+        [
+          -24.875,
+          -1.5966132023054187,
+          213.84475455978946
+        ]
+      ],
+      "reason": "Pre-existing unmodified subthreshold decorative contact outside repair region."
+    },
+    {
+      "side": "Left",
+      "offset_mm": 0.9,
+      "volume_mm3": 7.222095674004478e-05,
+      "bounds_mm": [
+        [
+          -25.179898260497744,
+          -1.872056484222412,
+          213.62089734215814
+        ],
+        [
+          -24.9,
+          -1.587831558881608,
+          213.79366414507513
+        ]
+      ],
+      "reason": "Pre-existing unmodified subthreshold decorative contact outside repair region."
+    },
+    {
+      "side": "Left",
+      "offset_mm": 0.925,
+      "volume_mm3": 5.8140929187759805e-05,
+      "bounds_mm": [
+        [
+          -25.192232274367733,
+          -1.870795737682476,
+          213.6180136594217
+        ],
+        [
+          -24.925,
+          -1.579997181892395,
+          213.77119717332874
+        ]
+      ],
+      "reason": "Pre-existing unmodified subthreshold decorative contact outside repair region."
+    },
+    {
+      "side": "Left",
+      "offset_mm": 0.95,
+      "volume_mm3": 4.2540661066361797e-05,
+      "bounds_mm": [
+        [
+          -25.20456628823804,
+          -1.8683978421825416,
+          213.61756773646394
+        ],
+        [
+          -24.95,
+          -1.579997181892395,
+          213.7610025638746
+        ]
+      ],
+      "reason": "Pre-existing unmodified subthreshold decorative contact outside repair region."
+    },
+    {
+      "side": "Left",
+      "offset_mm": 0.975,
+      "volume_mm3": 2.3036907930810254e-05,
+      "bounds_mm": [
+        [
+          -25.216900302108034,
+          -1.8659999466826067,
+          213.61783493209938
+        ],
+        [
+          -24.975,
+          -1.579997181892395,
+          213.7508079544206
+        ]
+      ],
+      "reason": "Pre-existing unmodified subthreshold decorative contact outside repair region."
+    },
+    {
+      "side": "Left",
+      "offset_mm": 1.025,
+      "volume_mm3": 1.0271682438592714e-05,
+      "bounds_mm": [
+        [
+          -25.142895820129386,
+          -1.861204155682738,
+          213.64794039479898
+        ],
+        [
+          -25.025,
+          -1.6729067668305841,
+          213.71492744632707
+        ]
+      ],
+      "reason": "Pre-existing unmodified subthreshold decorative contact outside repair region."
+    },
+    {
+      "side": "Left",
+      "offset_mm": 1.05,
+      "volume_mm3": 1.5183916857572029e-05,
+      "bounds_mm": [
+        [
+          -25.155229811645818,
+          -1.858806260182803,
+          213.65098767231046
+        ],
+        [
+          -25.05,
+          -1.681421430963254,
+          213.71366612166017
+        ]
+      ],
+      "reason": "Pre-existing unmodified subthreshold decorative contact outside repair region."
+    },
+    {
+      "side": "Left",
+      "offset_mm": 1.075,
+      "volume_mm3": 1.571504454831181e-05,
+      "bounds_mm": [
+        [
+          -25.167563803161602,
+          -1.8564083646828686,
+          213.6540258723866
+        ],
+        [
+          -25.075,
+          -1.6899107310414077,
+          213.71240479699324
+        ]
+      ],
+      "reason": "Pre-existing unmodified subthreshold decorative contact outside repair region."
+    },
+    {
+      "side": "Left",
+      "offset_mm": 1.1,
+      "volume_mm3": 1.3065215182056121e-05,
+      "bounds_mm": [
+        [
+          -25.17989779467803,
+          -1.8540104691829338,
+          213.65706407246262
+        ],
+        [
+          -25.1,
+          -1.6984000311191803,
+          213.71114347232634
+        ]
+      ],
+      "reason": "Pre-existing unmodified subthreshold decorative contact outside repair region."
+    },
+    {
+      "side": "Left",
+      "offset_mm": 1.125,
+      "volume_mm3": 8.580687293945217e-06,
+      "bounds_mm": [
+        [
+          -25.192231786194135,
+          -1.8516125736829994,
+          213.6601045993912
+        ],
+        [
+          -25.125,
+          -1.7068958328587431,
+          213.7098821476594
+        ]
+      ],
+      "reason": "Pre-existing unmodified subthreshold decorative contact outside repair region."
+    },
+    {
+      "side": "Left",
+      "offset_mm": 1.15,
+      "volume_mm3": 4.240339441149611e-06,
+      "bounds_mm": [
+        [
+          -25.204565777710243,
+          -1.8359620792165952,
+          213.66314579060193
+        ],
+        [
+          -25.15,
+          -1.7153934907272557,
+          213.70381882065777
+        ]
+      ],
+      "reason": "Pre-existing unmodified subthreshold decorative contact outside repair region."
+    },
+    {
+      "side": "Left",
+      "offset_mm": 1.175,
+      "volume_mm3": 1.4976225912835383e-06,
+      "bounds_mm": [
+        [
+          -25.21689976922667,
+          -1.8165196290839047,
+          213.66618698181267
+        ],
+        [
+          -25.175,
+          -1.7238911485956627,
+          213.69743578460344
+        ]
+      ],
+      "reason": "Pre-existing unmodified subthreshold decorative contact outside repair region."
+    }
+  ],
+  "output": {
+    "path": "mechanical/H6-body/joints/construction/H6_front_few_contact_hulls_trial.stl",
+    "sha256": "ba8ab112079d28c9258add2506c7c2b7d378fff466b6018cfbb54f7c6b2e1049",
+    "closed": false,
+    "components": 16,
+    "faces": 527362,
+    "volume_mm3": 26705.063797707655,
+    "part_data": [
+      {
+        "faces": 527152,
+        "closed": true,
+        "volume_mm3": 26705.06344185831
+      },
+      {
+        "faces": 6,
+        "closed": true,
+        "volume_mm3": 7.393239958104332e-13
+      },
+      {
+        "faces": 34,
+        "closed": false,
+        "volume_mm3": -6.894059337767394e-06
+      },
+      {
+        "faces": 4,
+        "closed": false,
+        "volume_mm3": -3.864663735936996e-06
+      },
+      {
+        "faces": 6,
+        "closed": true,
+        "volume_mm3": 5.597972288264493e-11
+      },
+      {
+        "faces": 8,
+        "closed": true,
+        "volume_mm3": 5.975059394018138e-11
+      },
+      {
+        "faces": 8,
+        "closed": false,
+        "volume_mm3": -1.4699389594419188e-08
+      },
+      {
+        "faces": 18,
+        "closed": true,
+        "volume_mm3": 1.2283448096122843e-06
+      },
+      {
+        "faces": 88,
+        "closed": true,
+        "volume_mm3": 8.468668687794331e-05
+      },
+      {
+        "faces": 4,
+        "closed": true,
+        "volume_mm3": 4.207844084853861e-09
+      },
+      {
+        "faces": 4,
+        "closed": true,
+        "volume_mm3": 1.1182591311276191e-11
+      },
+      {
+        "faces": 14,
+        "closed": true,
+        "volume_mm3": 0.0002807033501656629
+      },
+      {
+        "faces": 2,
+        "closed": false,
+        "volume_mm3": 0.0
+      },
+      {
+        "faces": 2,
+        "closed": false,
+        "volume_mm3": 0.0
+      },
+      {
+        "faces": 8,
+        "closed": true,
+        "volume_mm3": 3.935892121479749e-12
+      },
+      {
+        "faces": 4,
+        "closed": true,
+        "volume_mm3": 4.215147247989675e-11
+      }
+    ]
+  },
+  "base_missing_mm3": 342.10857008379685,
+  "created_utc": "2026-12-05T23:38:26.033956+00:00"
+}

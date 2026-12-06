@@ -1,0 +1,259 @@
+{
+  "status": "DIRECTED_THIN_FEATURE_REVIEW_NOT_PRINT_RELEASE",
+  "regions": [
+    {
+      "id": "left_front_hair_tip",
+      "part_id": "P11",
+      "source": {
+        "path_from_project_root": "mechanical/H6-body/skin/output/parts/H6_front_bang_leftlock_final.stl",
+        "sha256": "f6c3f87c6f051ca496e0f2fcaee43d2b68be3b0347d07ac8934638c3763050a1"
+      },
+      "ROI_definition_world_mm": "Z169.49..178",
+      "selection": "Every eligible face enumerated; at most256 evenly indexed samples after lexicographic face-centre sort. No random sampling.",
+      "eligible_face_count": 1126,
+      "probes_requested": 256,
+      "probes_with_exit": 256,
+      "initial_inward_offset_mm": 0.0005,
+      "normal_chord_min_mm": 0.026582204366038902,
+      "normal_chord_percentiles_mm": [
+        0.11107468569827347,
+        0.731710198392884,
+        1.2676336267825066
+      ],
+      "opposing_wall_like_count": 235,
+      "opposing_wall_like_min_mm": 0.026582204366038902,
+      "below_0p8_count": 142,
+      "below_0p3_count": 43,
+      "qualification": "LOCAL_DIRECTED_GEOMETRY_WARNING_ONLY_NOT_MINIMUM_WALL_CERTIFICATE",
+      "limits": [
+        "Terminal/curved/grazing surfaces may produce small chords; even an opposing normal is not a structural thickness guarantee.",
+        "256 samples cannot prove unprobed faces or final slicer feature resolution.",
+        "0.8mm is a generic SLA review trigger from JLC service guidance, not selected resin approval; long hairs and large skins may need more.",
+        "No automatic thickening, clipping or appearance changes applied."
+      ]
+    },
+    {
+      "id": "right_front_hair_tip",
+      "part_id": "P12",
+      "source": {
+        "path_from_project_root": "mechanical/H6-body/skin/output/parts/H6_right_frontlock_final.stl",
+        "sha256": "2a25c342b3c619e87375f193a4131a7e9022abe20f9a9dbed56de41c289909b6"
+      },
+      "ROI_definition_world_mm": "Z169.49..178",
+      "selection": "Every eligible face enumerated; at most256 evenly indexed samples after lexicographic face-centre sort. No random sampling.",
+      "eligible_face_count": 1134,
+      "probes_requested": 256,
+      "probes_with_exit": 256,
+      "initial_inward_offset_mm": 0.0005,
+      "normal_chord_min_mm": 0.010318271963428835,
+      "normal_chord_percentiles_mm": [
+        0.09438169570910598,
+        0.772032916896674,
+        1.9110726378366654
+      ],
+      "opposing_wall_like_count": 238,
+      "opposing_wall_like_min_mm": 0.010318271963428835,
+      "below_0p8_count": 137,
+      "below_0p3_count": 46,
+      "qualification": "LOCAL_DIRECTED_GEOMETRY_WARNING_ONLY_NOT_MINIMUM_WALL_CERTIFICATE",
+      "limits": [
+        "Terminal/curved/grazing surfaces may produce small chords; even an opposing normal is not a structural thickness guarantee.",
+        "256 samples cannot prove unprobed faces or final slicer feature resolution.",
+        "0.8mm is a generic SLA review trigger from JLC service guidance, not selected resin approval; long hairs and large skins may need more.",
+        "No automatic thickening, clipping or appearance changes applied."
+      ]
+    },
+    {
+      "id": "rear_hair_low_tips",
+      "part_id": "P13",
+      "source": {
+        "path_from_project_root": "mechanical/H6-body/skin/output/parts/H6_rear_hair_final.stl",
+        "sha256": "bc05db57b5e1f2de7f4e05b4e7f7fa798feb476819fab5ac9a39a2b078f2087c"
+      },
+      "ROI_definition_world_mm": "Z142.95..153",
+      "selection": "Every eligible face enumerated; at most256 evenly indexed samples after lexicographic face-centre sort. No random sampling.",
+      "eligible_face_count": 2498,
+      "probes_requested": 256,
+      "probes_with_exit": 256,
+      "initial_inward_offset_mm": 0.0005,
+      "normal_chord_min_mm": 0.012489600257943418,
+      "normal_chord_percentiles_mm": [
+        0.13639389938414148,
+        0.882932140734316,
+        2.2332660783146077
+      ],
+      "opposing_wall_like_count": 225,
+      "opposing_wall_like_min_mm": 0.012489600257943418,
+      "below_0p8_count": 81,
+      "below_0p3_count": 30,
+      "qualification": "LOCAL_DIRECTED_GEOMETRY_WARNING_ONLY_NOT_MINIMUM_WALL_CERTIFICATE",
+      "limits": [
+        "Terminal/curved/grazing surfaces may produce small chords; even an opposing normal is not a structural thickness guarantee.",
+        "256 samples cannot prove unprobed faces or final slicer feature resolution.",
+        "0.8mm is a generic SLA review trigger from JLC service guidance, not selected resin approval; long hairs and large skins may need more.",
+        "No automatic thickening, clipping or appearance changes applied."
+      ]
+    },
+    {
+      "id": "accepted_enlarged_tail_distal",
+      "part_id": "P04",
+      "source": {
+        "path_from_project_root": "mechanical/H6T-tail/output/H6T_P04_tail_enlarged_R4.stl",
+        "sha256": "f4593dfa64da7642cf94018b377c9024fcd2ecc273470383999d1e817eea25f7"
+      },
+      "ROI_definition_world_mm": "X>40,Y>60",
+      "selection": "Every eligible face enumerated; at most256 evenly indexed samples after lexicographic face-centre sort. No random sampling.",
+      "eligible_face_count": 2239,
+      "probes_requested": 256,
+      "probes_with_exit": 256,
+      "initial_inward_offset_mm": 0.0005,
+      "normal_chord_min_mm": 0.9285241859706393,
+      "normal_chord_percentiles_mm": [
+        1.3556297237457995,
+        1.633249686707492,
+        2.4346530135495748
+      ],
+      "opposing_wall_like_count": 248,
+      "opposing_wall_like_min_mm": 0.9285241859706393,
+      "below_0p8_count": 0,
+      "below_0p3_count": 0,
+      "qualification": "LOCAL_DIRECTED_GEOMETRY_WARNING_ONLY_NOT_MINIMUM_WALL_CERTIFICATE",
+      "limits": [
+        "Terminal/curved/grazing surfaces may produce small chords; even an opposing normal is not a structural thickness guarantee.",
+        "256 samples cannot prove unprobed faces or final slicer feature resolution.",
+        "0.8mm is a generic SLA review trigger from JLC service guidance, not selected resin approval; long hairs and large skins may need more.",
+        "No automatic thickening, clipping or appearance changes applied."
+      ]
+    },
+    {
+      "id": "upper_thermal_relief_edges",
+      "part_id": "P04",
+      "source": {
+        "path_from_project_root": "mechanical/H6T-tail/output/H6T_P04_tail_enlarged_R4.stl",
+        "sha256": "f4593dfa64da7642cf94018b377c9024fcd2ecc273470383999d1e817eea25f7"
+      },
+      "ROI_definition_world_mm": "X4.4..9.6,Y8..32,Z151..155.3",
+      "selection": "Every eligible face enumerated; at most256 evenly indexed samples after lexicographic face-centre sort. No random sampling.",
+      "eligible_face_count": 1011,
+      "probes_requested": 256,
+      "probes_with_exit": 256,
+      "initial_inward_offset_mm": 0.0005,
+      "normal_chord_min_mm": 0.008574449759038316,
+      "normal_chord_percentiles_mm": [
+        0.057433062705468794,
+        1.1999969482421875,
+        6.137805430902014
+      ],
+      "opposing_wall_like_count": 198,
+      "opposing_wall_like_min_mm": 0.008574449759038316,
+      "below_0p8_count": 68,
+      "below_0p3_count": 29,
+      "qualification": "LOCAL_DIRECTED_GEOMETRY_WARNING_ONLY_NOT_MINIMUM_WALL_CERTIFICATE",
+      "limits": [
+        "Terminal/curved/grazing surfaces may produce small chords; even an opposing normal is not a structural thickness guarantee.",
+        "256 samples cannot prove unprobed faces or final slicer feature resolution.",
+        "0.8mm is a generic SLA review trigger from JLC service guidance, not selected resin approval; long hairs and large skins may need more.",
+        "No automatic thickening, clipping or appearance changes applied."
+      ]
+    },
+    {
+      "id": "speaker_rim_outer_wall",
+      "part_id": "E01",
+      "source": {
+        "path_from_project_root": "mechanical/H6-body/internals/H6_01_carrier_with_leg_keys.stl",
+        "sha256": "97750ad19d61ff6e7acfbf18854f3f32b64ccf0b67efcc1d94319df484b63fc5"
+      },
+      "ROI_definition_world_mm": "R_XZ=21.90..22.05 around(0,131),Y4.6..8.4",
+      "selection": "Every eligible face enumerated; at most256 evenly indexed samples after lexicographic face-centre sort. No random sampling.",
+      "eligible_face_count": 87,
+      "probes_requested": 87,
+      "probes_with_exit": 87,
+      "initial_inward_offset_mm": 0.0005,
+      "normal_chord_min_mm": 1.49179719022258,
+      "normal_chord_percentiles_mm": [
+        1.500185840790351,
+        1.5017916366118764,
+        1.5039953814903184
+      ],
+      "opposing_wall_like_count": 87,
+      "opposing_wall_like_min_mm": 1.49179719022258,
+      "below_0p8_count": 0,
+      "below_0p3_count": 0,
+      "qualification": "LOCAL_DIRECTED_GEOMETRY_WARNING_ONLY_NOT_MINIMUM_WALL_CERTIFICATE",
+      "limits": [
+        "Terminal/curved/grazing surfaces may produce small chords; even an opposing normal is not a structural thickness guarantee.",
+        "256 samples cannot prove unprobed faces or final slicer feature resolution.",
+        "0.8mm is a generic SLA review trigger from JLC service guidance, not selected resin approval; long hairs and large skins may need more.",
+        "No automatic thickening, clipping or appearance changes applied."
+      ]
+    },
+    {
+      "id": "upper_torso_load_post",
+      "part_id": "E01",
+      "source": {
+        "path_from_project_root": "mechanical/H6-body/internals/H6_01_carrier_with_leg_keys.stl",
+        "sha256": "97750ad19d61ff6e7acfbf18854f3f32b64ccf0b67efcc1d94319df484b63fc5"
+      },
+      "ROI_definition_world_mm": "nearX=+/-8,Y=-6,Z161.8..165.5",
+      "selection": "Every eligible face enumerated; at most256 evenly indexed samples after lexicographic face-centre sort. No random sampling.",
+      "eligible_face_count": 2454,
+      "probes_requested": 256,
+      "probes_with_exit": 256,
+      "initial_inward_offset_mm": 0.0005,
+      "normal_chord_min_mm": 0.0538008579997022,
+      "normal_chord_percentiles_mm": [
+        1.0480918504805514,
+        2.2994698769843307,
+        10.5
+      ],
+      "opposing_wall_like_count": 248,
+      "opposing_wall_like_min_mm": 0.0538008579997022,
+      "below_0p8_count": 6,
+      "below_0p3_count": 2,
+      "qualification": "LOCAL_DIRECTED_GEOMETRY_WARNING_ONLY_NOT_MINIMUM_WALL_CERTIFICATE",
+      "limits": [
+        "Terminal/curved/grazing surfaces may produce small chords; even an opposing normal is not a structural thickness guarantee.",
+        "256 samples cannot prove unprobed faces or final slicer feature resolution.",
+        "0.8mm is a generic SLA review trigger from JLC service guidance, not selected resin approval; long hairs and large skins may need more.",
+        "No automatic thickening, clipping or appearance changes applied."
+      ]
+    },
+    {
+      "id": "base_roof_top",
+      "part_id": "E05",
+      "source": {
+        "path_from_project_root": "mechanical/H6-body/support/output/S6_01_upper_case.stl",
+        "sha256": "e0d0ca19ecfcaed2f8e025be132fd549ea421bde5ebdbcc969b43feb733572f5"
+      },
+      "ROI_definition_world_mm": "Z~0,X-70..70,Y-50..70",
+      "selection": "Every eligible face enumerated; at most256 evenly indexed samples after lexicographic face-centre sort. No random sampling.",
+      "eligible_face_count": 17,
+      "probes_requested": 17,
+      "probes_with_exit": 17,
+      "initial_inward_offset_mm": 0.0005,
+      "normal_chord_min_mm": 2.0,
+      "normal_chord_percentiles_mm": [
+        2.0,
+        2.0,
+        2.0
+      ],
+      "opposing_wall_like_count": 17,
+      "opposing_wall_like_min_mm": 2.0,
+      "below_0p8_count": 0,
+      "below_0p3_count": 0,
+      "qualification": "LOCAL_DIRECTED_GEOMETRY_WARNING_ONLY_NOT_MINIMUM_WALL_CERTIFICATE",
+      "limits": [
+        "Terminal/curved/grazing surfaces may produce small chords; even an opposing normal is not a structural thickness guarantee.",
+        "256 samples cannot prove unprobed faces or final slicer feature resolution.",
+        "0.8mm is a generic SLA review trigger from JLC service guidance, not selected resin approval; long hairs and large skins may need more.",
+        "No automatic thickening, clipping or appearance changes applied."
+      ]
+    }
+  ],
+  "source_geometry_modified": false,
+  "pending": [
+    "Supplier feature-resolution/support-removal review of actual thin regions.",
+    "Actual SLA material/print/cure coupon result; no blanket strengthening assumption.",
+    "Complete layer-based islands/suction cups and global wall-thickness analysis remain unperformed."
+  ]
+}

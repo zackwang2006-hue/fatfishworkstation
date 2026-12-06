@@ -1,0 +1,155 @@
+{
+  "status": "CURRENT_NATIVE_PLACEMENT_BOUND_TO_NOMINAL_CLEARANCE_SCREEN",
+  "created_utc": "2026-12-06T14:39:13.314409+00:00",
+  "replaces_object": "ENV_MainPower_C1",
+  "baseline_assembly": "mechanical/H6-body/H6_engineering_assembly.step",
+  "native_C1": {
+    "ref": "C1",
+    "code": "C14663",
+    "layer": 2,
+    "x_mm": 11.5,
+    "y_mm": 13.300000000000002,
+    "rotation": 270,
+    "pins": [
+      {
+        "async": true,
+        "primitiveType": "ComponentPad",
+        "layer": 2,
+        "padNumber": "2",
+        "x": 452.8,
+        "y": 496.1,
+        "rotation": -90.00000000000001,
+        "pad": [
+          "RECT",
+          31.5,
+          35.4,
+          0
+        ],
+        "net": "GND",
+        "hole": null,
+        "holeOffsetX": 0,
+        "holeOffsetY": 0,
+        "holeRotation": 0,
+        "metallization": true,
+        "padType": 0,
+        "specialPad": [],
+        "solderMaskAndPasteMaskExpansion": {
+          "topSolderMask": 0,
+          "bottomSolderMask": 0,
+          "topPasteMask": 0,
+          "bottomPasteMask": 0
+        },
+        "heatWelding": null,
+        "primitiveLock": false,
+        "primitiveId": "40e9a1acc522ab7de14",
+        "parentComponentPrimitiveId": "40e9a1acc522ab7d"
+      },
+      {
+        "async": true,
+        "primitiveType": "ComponentPad",
+        "layer": 2,
+        "padNumber": "1",
+        "x": 452.8,
+        "y": 551.2,
+        "rotation": -90.00000000000001,
+        "pad": [
+          "RECT",
+          31.5,
+          35.4,
+          0
+        ],
+        "net": "USB_VBUS_RAW",
+        "hole": null,
+        "holeOffsetX": 0,
+        "holeOffsetY": 0,
+        "holeRotation": 0,
+        "metallization": true,
+        "padType": 0,
+        "specialPad": [],
+        "solderMaskAndPasteMaskExpansion": {
+          "topSolderMask": 0,
+          "bottomSolderMask": 0,
+          "topPasteMask": 0,
+          "bottomPasteMask": 0
+        },
+        "heatWelding": null,
+        "primitiveLock": false,
+        "primitiveId": "40e9a1acc522ab7de15",
+        "parentComponentPrimitiveId": "40e9a1acc522ab7d"
+      }
+    ]
+  },
+  "world_allocated_body_bounds_mm": [
+    [
+      13.05,
+      10.849999999999998,
+      84.35
+    ],
+    [
+      13.95,
+      12.549999999999997,
+      85.4
+    ]
+  ],
+  "world_from_board": [
+    [
+      -1,
+      0,
+      0,
+      25
+    ],
+    [
+      0,
+      -1,
+      0,
+      25
+    ],
+    [
+      0,
+      0,
+      1,
+      87
+    ],
+    [
+      0,
+      0,
+      0,
+      1
+    ]
+  ],
+  "files": [
+    {
+      "path": "mechanical/H8-pcb-placement/ENV_MainPower_C1_H1G.step",
+      "sha256": "d749530734ae6b6e8bcac7ab1bd7928c6223796de0630eb5066920731e45b548"
+    },
+    {
+      "path": "mechanical/H8-pcb-placement/ENV_MainPower_C1_H1G.stl",
+      "sha256": "140e097c599e79c69d85f1a46748241750a48f7abe5e9d972650279c0b181229"
+    }
+  ],
+  "source_bindings": [
+    {
+      "path": "verification/cli/20261206T143548441948Z_h1g-MainPower-routed-capture.json",
+      "sha256": "797aa9a374704e67acc18f21dab421c57d752b90fae42105563d1e948ae4f648"
+    },
+    {
+      "path": "requirements/h1e-mechanical-interface.json",
+      "sha256": "3fe0577869d14abd1eb8e49954435096ffcc2050e66e9c5b1c2c68321e04a14b"
+    },
+    {
+      "path": "mechanical/H8-print-prep/evidence/C1-candidate-mechanical-screen.json",
+      "sha256": "9793186db536cc86db1b5115c28c26c1c5260ba4bf116213ebe4b32120021f02"
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_C1.step",
+      "sha256": "13e41174357b9dc6463e15e7e7f725e62e73d028e53f20b28d6cfc2c657c313a"
+    }
+  ],
+  "instructions": "Replace only the old named C1 envelope with this world-coordinate solid. Do not add both old and new C1. Other mechanical items/character meshes remain frozen. Existing full assemblies and historical previews retain old C1 unless this explicit overlay is applied.",
+  "limits": [
+    "Engineering allocated rectangular component body, not certified manufacturer solid or solder-volume model.",
+    "The .90mm source height plus .15mm allowance is retained. No appearance geometry changed.",
+    "Candidate collision screen covers the bound nominal pose and unchanged surroundings, not printed tolerance or physical fit.",
+    "Final reopened native equivalence must be bound in final H1G acceptance."
+  ]
+}

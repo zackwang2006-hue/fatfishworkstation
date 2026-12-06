@@ -1,0 +1,14 @@
+import {mkdtemp,mkdir,writeFile,readFile} from 'node:fs/promises';
+import {randomUUID,createHash} from 'node:crypto';
+import {resolve,join} from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {createProviderRegistry} from '../foundation/providers/index.mjs';
+import {initializeCodexHome,CODEX_VERSION} from '../foundation/providers/codex.mjs';
+const root=fileURLToPath(new URL('../',import.meta.url)),version='0.6.0-alpha.1';
+const executable=process.argv[2];if(!executable)throw Error('Pass the installed Codex executable path; this probe never copies login credentials.');
+const privateRoot=join(root,'foundation/evidence/private');await mkdir(privateRoot,{recursive:true});const home=await mkdtemp(join(privateRoot,'codex-text-probe-'));
+initializeCodexHome(home);
+const registry=createProviderRegistry({config:{version:1,providers:[{id:'codex',name:'Codex',kind:'codex_app_server',executable:resolve(executable),home,timeout_ms:20000}]}});
+const started=Date.now(),probes=[await registry.probe('codex'),await registry.probe('codex')];
+const report={version,run_id:randomUUID(),at:new Date().toISOString(),cli_version:CODEX_VERSION,duration_ms:Date.now()-started,passed:probes.every(probe=>probe.code==='PROVIDER_AUTH_REQUIRED'&&probe.scope==='local_cli_handshake_and_auth_only_no_generation'),probes,scope:'Actual installed CLI, a new dedicated auth home with no copied credentials; initialize/config-read/auth-read twice including generated system-skills on second launch. No model request, no real logged-in server integration.',private_home:home,source_sha256:createHash('sha256').update(await readFile(join(root,'foundation/providers/codex.mjs'))).digest('hex')};
+const out=join(root,'foundation/evidence',version);await mkdir(out,{recursive:true});await writeFile(join(out,'codex-native-handshake-'+report.run_id+'.json'),JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify(report));if(!report.passed)process.exitCode=1;

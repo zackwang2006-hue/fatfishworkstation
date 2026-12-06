@@ -1,0 +1,501 @@
+{
+  "revision": "MECH-H2A-20261205",
+  "status": "INTERNAL_ENGINEERING_PROTOTYPE_NOT_PRINTABLE_CHARACTER_ASSEMBLY",
+  "created_utc": "2026-12-05T14:04:36.829303+00:00",
+  "approved_H1_all_frozen_artifacts_unchanged": true,
+  "load_path_to_ground": "NOT_BUILT; see H2B proposal",
+  "mic_native_rotation_required_deg": 180,
+  "mic_native_readback": "VERIFIED_A_SIDE_180_DEGREES_PORT_POSITION_ONLY_DFM_NOT_RELEASED",
+  "usb_release": "C49261571_NATIVE_LOCATOR_TO_SHELL_COPPER_MANUFACTURING_BLOCKED_H2A_GEOMETRY_CANDIDATE_ONLY",
+  "cad_and_mesh_units": "STEP/STL mm; Blender m with millimetre display",
+  "critical_open_items": [
+    "Decorative shell thickening/splitting/ports",
+    "Frame-to-shoes continuous load path and tipping",
+    "27x1.2mm actual ribbon route and exact mate fit",
+    "J1 connector replacement/approved footprint and revised USB support if required",
+    "Mic copper/stencil DFM and final sealed ports",
+    "Fasteners/gaskets/speaker clamp land/thermal/acoustic/RF qualification"
+  ],
+  "files": [
+    {
+      "path": "analyze_sections.py",
+      "bytes": 1773,
+      "sha256": "46886f37a2562ffdd3fdc262b3ffc9a0900a730cca78a8ed435999148d68296f"
+    },
+    {
+      "path": "check_surface_envelope.py",
+      "bytes": 2279,
+      "sha256": "c02e457afa736a87a94db959841f69612085b7a8a8c780eb2954539e00ab3352"
+    },
+    {
+      "path": "compose_review.py",
+      "bytes": 1623,
+      "sha256": "b725302d16e1c25888f28e8ae290c6085036bf1a9cae831047bb1e1757359235"
+    },
+    {
+      "path": "evidence/character-sections.json",
+      "bytes": 35731,
+      "sha256": "0cd4ce5995f46e3d1b27b7be6d779cf123242c0dbd40319b0489ce1cfd9965c6"
+    },
+    {
+      "path": "evidence/component-drawing-evidence.json",
+      "bytes": 2411,
+      "sha256": "45aad99430a756f2886c2ec09fd15aafc5c745b2ff62d1164905dc576258792e"
+    },
+    {
+      "path": "evidence/extract-character.log",
+      "bytes": 291,
+      "sha256": "596322d37fa8238f28cb850a058c222e7b9556b0fd7d57d3cda9e80d7159797f"
+    },
+    {
+      "path": "evidence/generate-structure.log",
+      "bytes": 2855,
+      "sha256": "c5441c96db509a5b339a60821813b2374d7f7331c2331d8d7d8e6144ced3a0b4"
+    },
+    {
+      "path": "evidence/H2B-load-path-proposal.json",
+      "bytes": 1230,
+      "sha256": "82dfb6c082346d4673b533cf2fdf3091edffeee9a8f498ee696de0731910f35d"
+    },
+    {
+      "path": "evidence/independent-step-verification.json",
+      "bytes": 7656,
+      "sha256": "4d977a6043f4d5abef966e464ead8fa6cd123d33b736d1e2135dd298bdc1e3f7"
+    },
+    {
+      "path": "evidence/independent-step-verification.log",
+      "bytes": 596,
+      "sha256": "9f25d7e5ffbd482f8bb45255ac9086c473860a86f5b8ff908141cee938f72d3c"
+    },
+    {
+      "path": "evidence/packaging-input-geometry-snapshot.json",
+      "bytes": 12616,
+      "sha256": "3ce9893908632ba19215c962a096c23bd968283d5fecd96afb5786171dd83f07"
+    },
+    {
+      "path": "evidence/render-assembly-final.log",
+      "bytes": 1635,
+      "sha256": "a18566d02e8fdbc2d18e63673137685e9dd7d07b621f02709920bde5bcb3af1e"
+    },
+    {
+      "path": "evidence/render-assembly-release.log",
+      "bytes": 1635,
+      "sha256": "5b4f637c35a010c0ba6abb9819b6bae8d29fed79ce4bb5754bf539a2d910b5fb"
+    },
+    {
+      "path": "evidence/render-assembly.log",
+      "bytes": 1635,
+      "sha256": "6bb433b634f49ff3bcc19c9434a42081b404450915a16b52de12c1a93bb5a17f"
+    },
+    {
+      "path": "evidence/roundtrip-tolerance-initial.log",
+      "bytes": 629,
+      "sha256": "46fc0d42048fe4478f9430a497dae4b55e3598c0c78fe94578aa1216c0b899b5"
+    },
+    {
+      "path": "evidence/structure-report.json",
+      "bytes": 20309,
+      "sha256": "545b2f12c620c39fa56f7d45a59a248da9d08964c4fb246013d0301600804b04"
+    },
+    {
+      "path": "evidence/surface-envelope-check.json",
+      "bytes": 518,
+      "sha256": "c4b823edb6ab55dd89328ba4b2f1739bf7cd6c69e4a8a03bfba41001e2db7a3d"
+    },
+    {
+      "path": "evidence/surface-envelope-check.log",
+      "bytes": 487,
+      "sha256": "15d531ea92ca5ff4d5a0a0bc22b2dcc0c7ba9fd2f6f40dcad04c995a3ff3a54f"
+    },
+    {
+      "path": "extract_character.py",
+      "bytes": 1676,
+      "sha256": "2b1b81c0322bbaafdb8ed43becb43d2153e736331275645fe878dc5974ec2105"
+    },
+    {
+      "path": "finalize_artifacts.py",
+      "bytes": 3444,
+      "sha256": "10bd2682fa04650720ae8319a8822f51d530cdf5016eb8721818003f67139964"
+    },
+    {
+      "path": "generate_structure.py",
+      "bytes": 14849,
+      "sha256": "6d793e275ebee6726ae6ed8a61c43f14b6c8b3fe50051c8b00fd1f6cc5347eb0"
+    },
+    {
+      "path": "load_path_proposal.py",
+      "bytes": 3925,
+      "sha256": "5771357f3fcd08069fb256e4b2a78905392536fe8b71daf392088c31db97ce05"
+    },
+    {
+      "path": "output/H2A_approved_skin_internal_assembly.blend",
+      "bytes": 35096668,
+      "sha256": "2fd88aafe08661930f3ba8c53d74c74e2c17b0afa8f69fc3282a6dd991fb8fad"
+    },
+    {
+      "path": "output/H2A_internal_engineering_assembly.step",
+      "bytes": 1602496,
+      "sha256": "d90d2488b78054f2846e99b27978b5f53efbe6880c405b3637421afd3934d068"
+    },
+    {
+      "path": "output/step/01_internal_load_frame.step",
+      "bytes": 420767,
+      "sha256": "43036e5baca5bee5f9a5ff5d7d0ed5f8c3a729b0a403e6881092faeac27a735e"
+    },
+    {
+      "path": "output/step/02_separate_wedge_acoustic_cup.step",
+      "bytes": 424530,
+      "sha256": "ed81906fd17e175bf5744f44dfcdee787da194f6034217e6ed8453d575cc6cb1"
+    },
+    {
+      "path": "output/step/03_speaker_retaining_ring.step",
+      "bytes": 45194,
+      "sha256": "99c764b3dfe091b856de09d5107eaa4b43c0542c6ff6628500ad76686ed7ea10"
+    },
+    {
+      "path": "output/step/04_speaker_closed_cell_gasket.step",
+      "bytes": 42277,
+      "sha256": "c53e4d994a9cc75e25792d9d2f270a7b013ad2d93503104619ed081127d663d4"
+    },
+    {
+      "path": "output/step/05_rear_service_cover_USB_support.step",
+      "bytes": 122871,
+      "sha256": "9ec87c27588d2d3fcf5525d030ca83413f6f008c8cb097e0b4e0d17a86437dec"
+    },
+    {
+      "path": "output/step/06_rear_spacer_1.step",
+      "bytes": 11182,
+      "sha256": "e763cc165fda28f67d4093f8f057a76b7bac14836e5d2ff7d2fbd8f9fe1c8563"
+    },
+    {
+      "path": "output/step/06_rear_spacer_2.step",
+      "bytes": 11202,
+      "sha256": "1aa729db9bbc4f7077a93ee5a7f0c83dafd511dcc2a7fb656f735128aab2c473"
+    },
+    {
+      "path": "output/step/06_rear_spacer_3.step",
+      "bytes": 11301,
+      "sha256": "f6b3eca16c4e986b7ef4f3e5558ae4de76b09ab6416999bee2f6c1e850b2b020"
+    },
+    {
+      "path": "output/step/06_rear_spacer_4.step",
+      "bytes": 11287,
+      "sha256": "b977cc02531895195257ab7df7d0d4ced559c6e24103808c4237df3c1b5a597c"
+    },
+    {
+      "path": "output/step/07_USB_compliant_support_pad.step",
+      "bytes": 16672,
+      "sha256": "afc774388c5d859d883f1133c068d12e091d625f2d960bf338ccff659d0f4ef2"
+    },
+    {
+      "path": "output/step/08_mic_boot_short_duct_1.step",
+      "bytes": 99928,
+      "sha256": "8d183d3c471c18c00af0b56489602bd62c05c3791d7e2d531e64af852fab2b46"
+    },
+    {
+      "path": "output/step/08_mic_boot_short_duct_2.step",
+      "bytes": 99971,
+      "sha256": "00c563d4434eb2517406bb5a4173188c6749bf324897804f1d73a9496d60360f"
+    },
+    {
+      "path": "output/step/CLEARANCE_J101_mating.step",
+      "bytes": 15616,
+      "sha256": "d75583fe7c9fc400338691eb509aa0e367797ec6856eaf099450d59c81080649"
+    },
+    {
+      "path": "output/step/CLEARANCE_J2_mating.step",
+      "bytes": 16584,
+      "sha256": "89b9a435e30bd2ac2c42b10bc7c6f469b6549f10f085c0a2994bd238a040f39a"
+    },
+    {
+      "path": "output/step/CLEARANCE_right_wire_corridor.step",
+      "bytes": 15472,
+      "sha256": "f423856988aceaeaf8b8cbd5d85d5f894fae15d629dbdce084c575e25b65c960"
+    },
+    {
+      "path": "output/step/REF_audio_PCB_60x25.step",
+      "bytes": 34798,
+      "sha256": "84f70c3087b651bb023f7d8cdd01603773520c5c61a6c971a5a2771eaa26d221"
+    },
+    {
+      "path": "output/step/REF_J101_C9144_body.step",
+      "bytes": 15646,
+      "sha256": "76e61744cedf05b3574e98d5a95248a84407d62ff285560d0bba095fe299e4eb"
+    },
+    {
+      "path": "output/step/REF_J1_USB_C49261571.step",
+      "bytes": 16600,
+      "sha256": "36288cc4bb22c0778d5ba1851d0d642349fd9a4e9c1c8f0b5b88a1e8e0ef0ac8"
+    },
+    {
+      "path": "output/step/REF_J2_C9144_body.step",
+      "bytes": 16663,
+      "sha256": "9cf0699b4c94eea53eca8aa5d5926b3a1201851f4254d4041f20520ba7718017"
+    },
+    {
+      "path": "output/step/REF_main_PCB_65x55.step",
+      "bytes": 36726,
+      "sha256": "055e94e71c8fd68cdd56fd1e50a72b347e6de41ddd3295654cd9b44eb696be0d"
+    },
+    {
+      "path": "output/step/REF_speaker_C50387224.step",
+      "bytes": 5722,
+      "sha256": "11a807626f23ad79638b69804129bb65e61019c6b9604332c961351c180b84e7"
+    },
+    {
+      "path": "output/step/REF_SW4_mute_switch.step",
+      "bytes": 16578,
+      "sha256": "39db7ded86911f234e0cd0814fb0f56d2c1546cb215d404617fd5f7ed626d1b2"
+    },
+    {
+      "path": "output/step/RF_external_metal_cable_keepout.step",
+      "bytes": 16569,
+      "sha256": "c59addfb3e530d14a5c2e7669e041a571a290c106437a32f1436fba54d4a645c"
+    },
+    {
+      "path": "output/stl/01_internal_load_frame.stl",
+      "bytes": 363684,
+      "sha256": "b0f146aff560ebc68106a032342d384a47849a78839a7ca651b43951ed8bc784"
+    },
+    {
+      "path": "output/stl/01_internal_load_frame__section_X0.stl",
+      "bytes": 182984,
+      "sha256": "913cc2ed920f1c1223b66b29ec8175e059882847a816419a5b85642a58394fd5"
+    },
+    {
+      "path": "output/stl/02_separate_wedge_acoustic_cup.stl",
+      "bytes": 238084,
+      "sha256": "fc2d910acf0c1fe58e91b19af43483d26cd03e968c85837a2f1e548a63ab6aeb"
+    },
+    {
+      "path": "output/stl/02_separate_wedge_acoustic_cup__section_X0.stl",
+      "bytes": 143184,
+      "sha256": "abdc81ffb0293796239f87a827b102d33e229f612184e1931d7bb294bf326458"
+    },
+    {
+      "path": "output/stl/03_speaker_retaining_ring.stl",
+      "bytes": 126884,
+      "sha256": "c7689ca4d2883c2bc05f839f595efb18f8e08eec4d21b5bc5db1956c7ae8570a"
+    },
+    {
+      "path": "output/stl/03_speaker_retaining_ring__section_X0.stl",
+      "bytes": 64884,
+      "sha256": "087dd19972088903d520be33b08cfc3a5ec55cfc2091898bbdfd8a777a0c4553"
+    },
+    {
+      "path": "output/stl/04_speaker_closed_cell_gasket.stl",
+      "bytes": 43084,
+      "sha256": "45d3c8af84f67ff2654b2d46d4fffe56e42b91ac926c9d78d8a32bbb9f270f95"
+    },
+    {
+      "path": "output/stl/04_speaker_closed_cell_gasket__section_X0.stl",
+      "bytes": 21884,
+      "sha256": "d89dfcd59d91b8ad97ef274e18a22b6a317c49b43a2d657eda7387c991a9646c"
+    },
+    {
+      "path": "output/stl/05_rear_service_cover_USB_support.stl",
+      "bytes": 56684,
+      "sha256": "b1ee94c6a8c83cfcd7f090d4364908bd73aea926194257f3b979f7e6f497fc7d"
+    },
+    {
+      "path": "output/stl/05_rear_service_cover_USB_support__section_X0.stl",
+      "bytes": 27484,
+      "sha256": "40f79eea0fe024f2b6ae15357a90650be77c301d9b9fae31fa1f702e2b44c11b"
+    },
+    {
+      "path": "output/stl/06_rear_spacer_1.stl",
+      "bytes": 25284,
+      "sha256": "d0529f988955c37db41a7618cd447e45fa39b4af2b25202553601af0d9f4fb9d"
+    },
+    {
+      "path": "output/stl/06_rear_spacer_2.stl",
+      "bytes": 25284,
+      "sha256": "35a5f1c81552e648b77eb85e2a5c9bb6d60e1a205472165c40e4a6c92fa332b4"
+    },
+    {
+      "path": "output/stl/06_rear_spacer_2__section_X0.stl",
+      "bytes": 25284,
+      "sha256": "35a5f1c81552e648b77eb85e2a5c9bb6d60e1a205472165c40e4a6c92fa332b4"
+    },
+    {
+      "path": "output/stl/06_rear_spacer_3.stl",
+      "bytes": 25284,
+      "sha256": "cae536cf847a778b33c79cba23c4521214b295290ffbc5e64eca7ee48e5ed45e"
+    },
+    {
+      "path": "output/stl/06_rear_spacer_4.stl",
+      "bytes": 25284,
+      "sha256": "4cae772aef721ff24fa9300b2591ce2f2055b88a057aeafe216339e58968cb5c"
+    },
+    {
+      "path": "output/stl/06_rear_spacer_4__section_X0.stl",
+      "bytes": 25284,
+      "sha256": "4cae772aef721ff24fa9300b2591ce2f2055b88a057aeafe216339e58968cb5c"
+    },
+    {
+      "path": "output/stl/07_USB_compliant_support_pad.stl",
+      "bytes": 684,
+      "sha256": "07089ac32a46e4349d3a62767c1c1da386fcf141b30c590019e3eda5f950c8ee"
+    },
+    {
+      "path": "output/stl/08_mic_boot_short_duct_1.stl",
+      "bytes": 48684,
+      "sha256": "7f96120535d20fb0cf2a81261e94b475e8297a3ae6ecab2efca311a1b5593690"
+    },
+    {
+      "path": "output/stl/08_mic_boot_short_duct_2.stl",
+      "bytes": 48584,
+      "sha256": "9ab99e1d02ee1492e335c2e0f9c7c964d362817d0ed105290c4e7ecd576f49c9"
+    },
+    {
+      "path": "output/stl/08_mic_boot_short_duct_2__section_X0.stl",
+      "bytes": 48584,
+      "sha256": "9ab99e1d02ee1492e335c2e0f9c7c964d362817d0ed105290c4e7ecd576f49c9"
+    },
+    {
+      "path": "output/stl/CLEARANCE_J101_mating.stl",
+      "bytes": 684,
+      "sha256": "be22a4336837677fda27184f5af58025dd6b0ea286f169f40d5e405c1c3107f0"
+    },
+    {
+      "path": "output/stl/CLEARANCE_J2_mating.stl",
+      "bytes": 684,
+      "sha256": "bccca7bbf6195efcc6186d55bf9906c6c2087fb2542be6e06715b806a0d33193"
+    },
+    {
+      "path": "output/stl/CLEARANCE_right_wire_corridor.stl",
+      "bytes": 684,
+      "sha256": "60a5856806a605dc73c02ccd47a93c02c2057cb2da772174a98a5b6bd7ebdfe7"
+    },
+    {
+      "path": "output/stl/REF_audio_PCB_60x25.stl",
+      "bytes": 51884,
+      "sha256": "8e1595d7666c3b42bba2e15174af22578067d35f6ef1625bf7444694a3c8eac9"
+    },
+    {
+      "path": "output/stl/REF_audio_PCB_60x25__section_X0.stl",
+      "bytes": 26284,
+      "sha256": "f3763e7da1b53f70da37a566544b04fd10f6092cbf5726e6d4679bfc2d542969"
+    },
+    {
+      "path": "output/stl/REF_J101_C9144_body.stl",
+      "bytes": 684,
+      "sha256": "15c30ef96e9778304927492e7561a21f2ceb5057f19b493ad348c8d5097c2f65"
+    },
+    {
+      "path": "output/stl/REF_J101_C9144_body__section_X0.stl",
+      "bytes": 684,
+      "sha256": "42fb166f19538cb99ac482bc9d21e14c2eb1b512c3bdf31b515c76ebd0f43383"
+    },
+    {
+      "path": "output/stl/REF_J1_USB_C49261571.stl",
+      "bytes": 684,
+      "sha256": "0e5a8887f0952b3b44f73d925fba52eee942c8a94eb0cf8b1e9b98bc91904bc4"
+    },
+    {
+      "path": "output/stl/REF_J2_C9144_body.stl",
+      "bytes": 684,
+      "sha256": "b908cd9de8cb570f452291a557da342ef721a3419f93bca58c3d567e6e174bef"
+    },
+    {
+      "path": "output/stl/REF_J2_C9144_body__section_X0.stl",
+      "bytes": 684,
+      "sha256": "e4c9c0c4905dd2ffcae59da1e358627363ffa3a0a48fb5085ef34781313685d0"
+    },
+    {
+      "path": "output/stl/REF_main_PCB_65x55.stl",
+      "bytes": 51884,
+      "sha256": "c261e750852806b7730bd9ef957128f0db438b9ec8ec575944ca8d42faeb9a76"
+    },
+    {
+      "path": "output/stl/REF_main_PCB_65x55__section_X0.stl",
+      "bytes": 26284,
+      "sha256": "dfe27a163baed5a0f306eec263d8c4c2e66e0f0f4d5d7e65881740e4f3186785"
+    },
+    {
+      "path": "output/stl/REF_speaker_C50387224.stl",
+      "bytes": 12484,
+      "sha256": "d29360e009f12d3f7ec3143fd85ed06d96e76d01b0f4936bacf49b6df6a109e3"
+    },
+    {
+      "path": "output/stl/REF_speaker_C50387224__section_X0.stl",
+      "bytes": 6484,
+      "sha256": "2c445301fd652cb3e1cf5251e3c4b3564cbca144d2c50f124d7b7fcd9c147187"
+    },
+    {
+      "path": "output/stl/REF_SW4_mute_switch.stl",
+      "bytes": 684,
+      "sha256": "2164759f7a60c92c553c1fe77b1ba5d24bc30077aa0a806a37d8f41b0ae5ccee"
+    },
+    {
+      "path": "output/stl/REF_SW4_mute_switch__section_X0.stl",
+      "bytes": 684,
+      "sha256": "2164759f7a60c92c553c1fe77b1ba5d24bc30077aa0a806a37d8f41b0ae5ccee"
+    },
+    {
+      "path": "output/stl/RF_external_metal_cable_keepout.stl",
+      "bytes": 684,
+      "sha256": "379709cb01593117f42de48e25f475776d63dc76d53c719c06bc8b3dd4658dbc"
+    },
+    {
+      "path": "package_structure.py",
+      "bytes": 8516,
+      "sha256": "31533f62d0e1e57e90209b237074601b3cff2eea0f9432613345217a90a1d583"
+    },
+    {
+      "path": "parameters.json",
+      "bytes": 4541,
+      "sha256": "b5745454ab7d0e46425043832634ead29b746355c772e28c7283f7584964613c"
+    },
+    {
+      "path": "preview/H2A_assembly_under_approved_skin.png",
+      "bytes": 1482894,
+      "sha256": "add79339f707bf1904e1b4546c60a4a3d29446f89f4c79b37057807a805fcdf1"
+    },
+    {
+      "path": "preview/H2A_engineering_review.png",
+      "bytes": 2021217,
+      "sha256": "27354ad2be1a65dd63eed6af7f3d4c0d237cff2bfbc39c2034b8fb2e1172ecad"
+    },
+    {
+      "path": "preview/H2A_internal_front.png",
+      "bytes": 1305248,
+      "sha256": "ed535e6753fda7a154b33a0d03859d924ce0d9d7d932bf0bcb4f47dad6dac025"
+    },
+    {
+      "path": "preview/H2A_internal_rear_service.png",
+      "bytes": 1146869,
+      "sha256": "5683d065fb6d70c9c3ab6896aa0a33e8d38ed11e4cbd8c0153cbfc9d942f69d5"
+    },
+    {
+      "path": "preview/H2A_internal_service_review.png",
+      "bytes": 1729343,
+      "sha256": "205646665dd68b7b2454b9a58dda737dd84929b363f53302071e66e560bf16db"
+    },
+    {
+      "path": "preview/H2A_section_X0.png",
+      "bytes": 1335038,
+      "sha256": "9568427478f9ab36b82463b424daaa7e84b7404bf564be4adbecbc091e501c4e"
+    },
+    {
+      "path": "preview/H2B_load_path_proposal_NOT_BUILT.png",
+      "bytes": 232808,
+      "sha256": "c620162e62c1efb7af99e47f0bfe7755d165528dd1d00b456f4c6fa345ff5eb2"
+    },
+    {
+      "path": "README.md",
+      "bytes": 10572,
+      "sha256": "4f2a548d8d30171e953ad7d108a6fa5226870107e066763e9d07f5bd64bf819a"
+    },
+    {
+      "path": "render_assembly.py",
+      "bytes": 7509,
+      "sha256": "e8a235905a4805537f2a963d6b2e48cc3c42e977d2fd25728fa45c8222f1e0c8"
+    },
+    {
+      "path": "verify_structure.py",
+      "bytes": 3139,
+      "sha256": "afa3d953b42150f6c2f34ce6da57d3503a995f24ce8a943e6942a488f87ce889"
+    }
+  ]
+}

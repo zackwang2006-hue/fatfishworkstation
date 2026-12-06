@@ -1,0 +1,2167 @@
+{
+  "status": "PASS_CURRENT_REFERENCED_ENGINEERING_STL_AND_DELIVERY_BINDINGS",
+  "parts": 307,
+  "rows": [
+    {
+      "name": "PCB_MainPower",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "c40e305666196dfdd8a041410896580310660b92674af7b80500253aa7f05350"
+    },
+    {
+      "name": "ENV_MainPower_U1",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "1d69b0773f31bcf92bcfc1851a6e583c4d566b96076085a1d116c34b31763651"
+    },
+    {
+      "name": "ENV_MainPower_J2",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "cbc5dfac719165089b60780d279a7115716e113daf395c0f44843c5acc2321fc"
+    },
+    {
+      "name": "ENV_MainPower_J1",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "980a0518f84a93fae3da76a788e6e6986219f5bf1f4b4e322746c15ff439fe9f"
+    },
+    {
+      "name": "ENV_MainPower_J3",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "ddfae0a5c2954abc2945c64ee83f72b07889f234b5e877d787bf385d1c7dbc58"
+    },
+    {
+      "name": "ENV_MainPower_U5",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "72d2ab5a5846086193b67b60218878604a80b4ecb0669f30d813cdf1e415571d"
+    },
+    {
+      "name": "ENV_MainPower_U2",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "4ae9e0cae5d3bd3b65aea010ea3c93b6da6b7a8400672c5941388b9e127d1610"
+    },
+    {
+      "name": "ENV_MainPower_L1",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "5a48fd624fd60a8277f911194ed69b570d6dc1180333e8d4b9c992f3a9ed5671"
+    },
+    {
+      "name": "ENV_MainPower_U6",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "97caf7151c1734b9e243a0fb576bae6fbab8e5ec7bfc7e2285cab361a796ba8a"
+    },
+    {
+      "name": "ENV_MainPower_U7",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "6baed1a97ec5f55a4383ca7d6574341c2d8b6c2d0ddde37a088a8c4fe6b81ea9"
+    },
+    {
+      "name": "ENV_MainPower_U4",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "ba199d42d2bf620a918e117be62321158429ee504851c02731d2bce2fe1b5ca2"
+    },
+    {
+      "name": "ENV_MainPower_D1",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "8a77377d3491ae285ae15868a9c4784f2f9f50692de7fed3add3dce4e1f5de01"
+    },
+    {
+      "name": "ENV_MainPower_D4",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "c79ebe56d0e309e21ecef0bf4d543ece14b2acad7dcd4a98700c6a02e7f5d25a"
+    },
+    {
+      "name": "ENV_MainPower_FB1",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "04ecff450497da0f7fe0903aa7590a3ff76de0bfb783b0ae70121def534c0937"
+    },
+    {
+      "name": "ENV_MainPower_SW4",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "107dc6bfe7b4185605a32ddfa3774b7b702bfacebe1bcf4144e5bb453a9a51df"
+    },
+    {
+      "name": "ENV_MainPower_SW1",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "a3c8595c398349929eaee939fbb6d24f55438f3f3cf54735c00e057bc55af9ac"
+    },
+    {
+      "name": "ENV_MainPower_SW2",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "ef9caf68aa8a245eb952662b0bebb06296b24968f42dcb965ef3e8e320135c68"
+    },
+    {
+      "name": "ENV_MainPower_SW3",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "6e9095e6f3dd197a9dc30f7bd09118211283e47907abd70066611eb23f91e846"
+    },
+    {
+      "name": "ENV_MainPower_Q1",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "68cc9420f76267fe50a7c584fcb7f21d2d8138c71245d5e1f5784b3f609486d2"
+    },
+    {
+      "name": "ENV_MainPower_Q2",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "c77b69dc2ba8b768c5aa743673c7a9b70877554aed550dab745e6811593ab413"
+    },
+    {
+      "name": "ENV_MainPower_C9",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "9fff56a85c1f65fbeefc73fd4a1b70fc2d76b9fd3bf258fe0cf2ff5ce37aba55"
+    },
+    {
+      "name": "ENV_MainPower_C11",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "93d4506145c158ef67b55be4de51121b028ca0e2cb2e0a8e7b193b6802dec2d9"
+    },
+    {
+      "name": "ENV_MainPower_C12",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "9e529dcf9836ff7bd46299b318da8b251063dbb592b7af48bd2eb61553a12a61"
+    },
+    {
+      "name": "ENV_MainPower_C14",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "940cd4f5a56adc93c98bbdecbf84c5a3ff9146763c54e69fc83c2bbd8322613b"
+    },
+    {
+      "name": "ENV_MainPower_C17",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "a3632fb858c2fffe85627b4ef2a19abbad671c2e4e4a5be5052e9c2b8fc05955"
+    },
+    {
+      "name": "ENV_MainPower_C24",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "b67b14339435e94888ce9dae366a37f5d1ccc0032d6c7b85c4d6811add6aed3e"
+    },
+    {
+      "name": "ENV_MainPower_LED1",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "42dcd9aa384181dccdf2b2e2b51c9a3a3ddb650c39a3c5fee8d7cfad999e8c58"
+    },
+    {
+      "name": "ENV_MainPower_D2",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "42153acfdb67c8af40ef66c4f49c17ac8ad5ca5da9de40a9b59f314ab11a392b"
+    },
+    {
+      "name": "ENV_MainPower_D3",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "689759305972051aa94f1ba7a5686f25988e0f768894d593dc22d54635d960aa"
+    },
+    {
+      "name": "ENV_MainPower_R3",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "dfcfbc3a1d74b7404575823ebc307dc1a27d718bde4615f17a2bb5014e467016"
+    },
+    {
+      "name": "ENV_MainPower_R4",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "ce6df8fa32e45bdf32e52d75d4262413588c19ba2f08fb13b6eaedc48174a844"
+    },
+    {
+      "name": "ENV_MainPower_R5",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "d45fa78a470db4374538204260bab64cc63540348f51507170ee744d052b0be4"
+    },
+    {
+      "name": "ENV_MainPower_R6",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "dc43df4db7ec10f25490693cc4af2eaeb0cf42f76cdb79d9554cee83b3e0d356"
+    },
+    {
+      "name": "ENV_MainPower_R7",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "181212e9a7f1dbda52eb98d161f9ac133d162bbc7f180e89328b4a877b72143a"
+    },
+    {
+      "name": "ENV_MainPower_R8",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "51dd2e7def47b0fb2eceb1f7685777147cacd121c651f877169309ff15461a00"
+    },
+    {
+      "name": "ENV_MainPower_R9",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "c1ebc593d3ee63cc716324238d0244dd83378930b7b77640084248e6bdfe1769"
+    },
+    {
+      "name": "ENV_MainPower_R10",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "4dff9bb35abb4c4538821c9ec113cdc4aa102a66f4533a5079d0e92c5717eb27"
+    },
+    {
+      "name": "ENV_MainPower_R11",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "00ef81088fab6ea4f23d2d8029d4d4b70cd9af7dd3b980caa773405dd17b3169"
+    },
+    {
+      "name": "ENV_MainPower_R12",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "a8d4f9506a372cbf45586b4b4adf3e1aea37744abd55f668d3d60e90bc47f3e9"
+    },
+    {
+      "name": "ENV_MainPower_R13",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "e91bfe291e213478bc36188ec2c47edc3b738f7ad27e75af1aabacc53124181f"
+    },
+    {
+      "name": "ENV_MainPower_R14",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "dfba6727c0ff8228f8fc00106e127af9d946287be1bd209b3767ace69adcf994"
+    },
+    {
+      "name": "ENV_MainPower_R15",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "893a80dbef9e0dc9955741b9828d4c13976a327c97a59c81f50b16b3e94f115f"
+    },
+    {
+      "name": "ENV_MainPower_R16",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "c35698e4e87ee9fc49e705c91a916bbd95076d0adb2e6eecf7059f2eaa00d1eb"
+    },
+    {
+      "name": "ENV_MainPower_R17",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "513efc6b32a022aaf37761864a57a563d50064c26ee416cf9a1036de5013f8e3"
+    },
+    {
+      "name": "ENV_MainPower_R18",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "948435e00bd20d51ddc394dff38d193f5cd48f70ce8dfe98c0c44f3bac14a940"
+    },
+    {
+      "name": "ENV_MainPower_R21",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "0b055ada3eef6a275a879f0af2b5048128490164e15e62fb87821791bb0413bf"
+    },
+    {
+      "name": "ENV_MainPower_R22",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "eac5e2a674ba60cca01e5b9c92185eb85a11fcc2fb5b9bbfe6cfd3645dec7275"
+    },
+    {
+      "name": "ENV_MainPower_R23",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "729437568ea3a7554d3cc08a0636140e0416e384a6d4425200172120c1d4bc86"
+    },
+    {
+      "name": "ENV_MainPower_R24",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "5ac23062e63e7c949748d18662e5b122ac1144863e557347277ab3dc00940835"
+    },
+    {
+      "name": "ENV_MainPower_R25",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "d5d058979a4afe2e35ba0d11567b90503a2eea2aac1559f5355cbf421391fcad"
+    },
+    {
+      "name": "ENV_MainPower_R32",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "1a87feb632aa062ebb212757a0195e0f8e1b88ef6f6d961df099e7d5482dc7fd"
+    },
+    {
+      "name": "ENV_MainPower_R33",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "f381587aa1224d0af15d1df4d5c145bf5ab3bbc9f04f4e74b398a510ba11ebe8"
+    },
+    {
+      "name": "ENV_MainPower_R34",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "4760d9cbfc8200fb81b12085e04301e19ab798f8b2861bfa1e7a8722349fd54d"
+    },
+    {
+      "name": "ENV_MainPower_R35",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "672b7e41da5211d9b7705a578397f7241ad2113e583943c0f42abfeaf682d138"
+    },
+    {
+      "name": "ENV_MainPower_R36",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "78e2c8b82fbbafc74f0bea61579dbcd9692b56a7f7f966ea9f914c4e9c313efe"
+    },
+    {
+      "name": "ENV_MainPower_R37",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "6122e255372d057a070407092b3f9c35aa06714ff4d814eb0b0b3adee8344313"
+    },
+    {
+      "name": "ENV_MainPower_R38",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "58f72e2c3081af8b5c4986835e2d7d6d22f612a88bebcc6df9beb6e6ec00942c"
+    },
+    {
+      "name": "ENV_MainPower_R39",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "c05b0acd059878b613350e0cfe3b232c7564304abfc64a2a75f2dbf74b925fde"
+    },
+    {
+      "name": "ENV_MainPower_R42",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "0d2459bfe56b71eea5469e98a7c46cfbb5337f3f3341b562a680ce319d94f128"
+    },
+    {
+      "name": "ENV_MainPower_R43",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "5e98409161389a5c38da90f75439dbc18ac4172586dad54a1aaaf9cbedaec784"
+    },
+    {
+      "name": "ENV_MainPower_R44",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "cb775cb0b16a636bb999409b0e751b62e540c225e078d71810c02893b90618cf"
+    },
+    {
+      "name": "ENV_MainPower_R1",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "308159b64697aaca7054a71e8f4ba4954b9824844a05e566a6bf0b72e5af38af"
+    },
+    {
+      "name": "ENV_MainPower_R2",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "b83b34e63082dce492aadcdfe3bbfef141177eecc0f3b13ce0827523cae648b9"
+    },
+    {
+      "name": "ENV_MainPower_R26",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "67944a4638217b8950f7c3f2acdb74bee16145553850b6f3312512c173868c5f"
+    },
+    {
+      "name": "ENV_MainPower_R27",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "4cbab69a726d1265475996ca9f287ceffdb8539dce09981543a8dfe1da5dec7b"
+    },
+    {
+      "name": "ENV_MainPower_R28",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "7adc0f8961b45e30913e138079158a96c144028f34f4053d7dd837f6b1c861a1"
+    },
+    {
+      "name": "ENV_MainPower_R29",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "919876aed8af95f56246c2f9d36a3a37929000a6ba862b1d75cdc82b0230d70c"
+    },
+    {
+      "name": "ENV_MainPower_R30",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "f77498cd82af6b6c019edfb19f09a27b4e8f9eabfc1576983946321c784b0ab9"
+    },
+    {
+      "name": "ENV_MainPower_R31",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "850e24141a21714d0bea317ddc88e95427576906d47f7919a7ba372ad8aa06ec"
+    },
+    {
+      "name": "ENV_MainPower_R40",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "0f5703c6cb010a5516baa65958bf999077653367692a5af4c88c5a5403f8ae65"
+    },
+    {
+      "name": "ENV_MainPower_R41",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "1268fac90a13feda9e7b33a6c340b64d42ef9dff87ad55eb0de8ca2550bbc8af"
+    },
+    {
+      "name": "ENV_MainPower_C1",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "1b90480fea46c4343f2a6daae172b1f7b976ea039de56810316d6de81961dea9"
+    },
+    {
+      "name": "ENV_MainPower_C2",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "e031a9091be7742a120a98cab95273773c123ece311a73f9c1a96f6f131be703"
+    },
+    {
+      "name": "ENV_MainPower_C3",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "032820cb8c0f92b802c70672c7d1224b7f574a5f8922907e39a2659e4fe55f93"
+    },
+    {
+      "name": "ENV_MainPower_C4",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "bf0d816eaa5afcf63e5872d339acf3f2af78745113936a0086a65b6331228da1"
+    },
+    {
+      "name": "ENV_MainPower_C5",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "064f8e3649dd2bbaf0e5dbee7c66d0fa5c4fcef97441b1414dd46742487b6a62"
+    },
+    {
+      "name": "ENV_MainPower_C6",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "3301f6e489bcb1f61d433bfdc54d14598fbb029e222a7a38bebaf745338996ac"
+    },
+    {
+      "name": "ENV_MainPower_C7",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "8c836f9582311acd5312b440e65a7a2c777e692dd3aac0c6d6b0f90379ef5b8e"
+    },
+    {
+      "name": "ENV_MainPower_C8",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "c8bd383d9b4287b635752f0cc3839e4f137dbf46cfebc88a9f29097a6a330fc3"
+    },
+    {
+      "name": "ENV_MainPower_C10",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "fb29aff2fae68a57bd61d1380875d750c4ecc629982a1f2f3346db0d722d59dc"
+    },
+    {
+      "name": "ENV_MainPower_C15",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "2955da61c2caad5dc112ee4df90798d84e9492de5b5a500e09aa1731479f8f63"
+    },
+    {
+      "name": "ENV_MainPower_C18",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "dce1e3fcdfa9a4ee5b179d206d49f71677714bdb0ccd34d1ffb833d5cdbe833d"
+    },
+    {
+      "name": "ENV_MainPower_C19",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "063853de2dfd758377e38c302ae76ffc390dee0e475c988642b945fc647fadae"
+    },
+    {
+      "name": "ENV_MainPower_C20",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "db044064e092096f7fff17e1243a692ddb6333f7b8ff50a2e2b2cd9bc9c088ac"
+    },
+    {
+      "name": "ENV_MainPower_C21",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "90868fe6e71ddb39dc5749f77b17d891dec17e654895db797e4406f189e5d1bf"
+    },
+    {
+      "name": "ENV_MainPower_C22",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "5b6ff9d28bc87f3de054ae83e4875822b6ea585513f2d1f25ccaa5fb7ed1a994"
+    },
+    {
+      "name": "ENV_MainPower_C23",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "8ff17417dae660c4fb28b7282121192f4d7ebfadd8b577339d8a2e76ff19e88d"
+    },
+    {
+      "name": "PCB_AudioFrontEnd",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "39899072ee0cc9cb4993689284cb81260ff33cb4bd5588740d173de56b8a566a"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_U101",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "2419091cd2229f3911b57a9abb2e386add47a52e498e21725ef6c1c99f527ffb"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_U102",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "10ec673b8cfb44fb85b294db357e624eabfbc4d3ba76e9381d6c1e0610a94b5b"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_U103",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "7f96a954fa0a066037c33920a33618612c0236dee42ceacbf232fe2733daa63b"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_U104",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "4379bca43f57b259ff74362c980d39686ce73c86d80b3c2297b91c602df5104e"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_J101",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "49077a0d5930eacf0c90a30d22c4afa2e7b5304b1a09c9f48530b3db3ce7faaf"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_J102",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "20493ce1b418309a285f73641939dbb2576f0cde734630e5c90fcfddc97ed3ee"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_J103",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "ef120e1b8d58dc603e42de2ee32cc2982860fdf8c19995e0858346bae2fcb037"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R101",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "029acf1bf53d389a46a476ff5af1ecdce56dc73839417686fd753dec28dcfd51"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R102",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "f598c2c0eae1d7e4002f257f2f6a3dcf11943c157a3e0334339e698bc709705e"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R103",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "4cc46cfe07e73342b6c1b1023ec9506d8961adaf5f684c58d39a9ce7b0da7574"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R104",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "d11b4b477af3ee2703df701ba497cc5397f99b5597cdd965afa6c192cafade44"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R105",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "f929674c1cf1e0963a7f89f5fc56a0f3035f08ceb120fa244ec6ce09b93f7f0c"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R109",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "56658855988a0fe0e5f33855da8c1d3b8627cb8052b665f62776251dcedc3470"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R110",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "8368440c114817b2140b09ebe569dde67786de3f16b35e4552c1481d00d95943"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R111",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "d2090c4ee3b5f710eafea536fb1e2bc924664511ecffbd73cb7969b218e8d15d"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R112",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "32bb428526eb4dd4b79b473aeabe91514ac3cb9a2df1837149aba59ce7a96d37"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R113",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "0d8d5b99f65cf5957fa520699e2467cc1c2bfc8fd48cc54eace26ecf0696b558"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R114",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "6943f4872e55adb8e5b8817d5b73ee19316fff1ebb71df93d98e7d723554818b"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R115",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "567e1dc60fcc58e0edd2c94356edd7516740b24f91f32da93d36b00a2dfeb714"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R116",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "b6279e060a58857ef31c4ba8963840542c1187876c5519e81eebf574c31483cd"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R117",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "eec18b64c893b37cc2fcd5038e366080ac09b083efe014ec3aa69da8375e5d35"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R118",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "fcf3224a25c6278dcd8cd0b5ecc699299f10c12f8cce9fb3c54adfed365e5c68"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R119",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "1d2cfbce53abd558d223f02e356dac7fb78448d0460c2faca6b679c2390b7732"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R120",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "9f150af3b0573fcb3e69a72d99b892100abe2c01dad0e931c61300389b4e1826"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R121",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "9720d79fad1fa90ff9a6e1a206a4e2a2034419db2007a7ab38c2450937b39ba6"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R122",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "7493be9668e0644492201c3d807a85c76aa7cdc51272416749a207011c9d2e26"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R106",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "e69761f59e9e0dc9c293ae192a2b71c9d4c9bfb7ae97b75d859cbe0ccb026466"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R107",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "2f2ab94c55d7418b8b96ffc7ed6117ef23a95b822796ac65380a6bf0538258d6"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_R108",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "bb2331f44cd740af4f5e9474f7f20f6ad5e8bcfa9e603b26de54cfe141954c32"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C101",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "324ca726b02a0185b70bd6f5ddd7be66e413bd596b2777add13623bc59668621"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C102",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "b10c8ce247faf6234dd41fc58a6344c8394249ff5ecf5e8cc8ab80dce1f54084"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C103",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "1328ab74181a37ca8d69ef8a47ed0269814254214478f2b5c94b9ca0a4ba35d0"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C104",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "ba23f5d3d02778944bd31543b8ac5dcea9a38e78417fd6a76a95feb63ba2615e"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C105",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "9d5fd807b020a5bd59f5247e5b52fcf676fa28467e04584aa30cd4b9f40b4b7b"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C106",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "f8c490222013e8312f9bc03e3a201f3232ce9604e8864b08e853d187604edb39"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C107",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "74ffb902b847a4a04fe201386fe283fad92fcc518dcb38b442f9175007a356a0"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C108",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "cc509cc0032ab052ded20eaffe36a2c57be33ed5e7ea455add9236b204902a0f"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C109",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "b6b8649088ace4549e621535a5c66c31d982cb18bf5b63331933c61fbeeae4f3"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C110",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "b92da21999edf248c60f073f0a7534d828b05d33aa755d1abe71757848c2268d"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C115",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "6e75a4acb7e8d3ca8d1c516fa70df139d912f689dccf7016b0cbadee6e39c178"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C116",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "2c7aec2d2ec30b8adfd77157ea77666afb68d839b21dc648baef4d7fa51faa8a"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C117",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "e288536b71491f4b0eefee92711285fd862ba45183ab43bef3a306b099944da1"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C118",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "bf56172fb903145c0657ef33e2a759b5ce44175b54da988da2e89bb6b9788b50"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C119",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "c58b1efab7e2fef52312e933baa5f62ea304466e2b9fba9a15daaacd72df9cd9"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C120",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "f40b90de012e29d6b3b0fc9e9467d4a83d04914d07d51a0f60bd32922d7e87c4"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C121",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "f78635ff32c5f81c8c74684555d6484cac3de856bc8a798420dc3220b8ea4177"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C122",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "6dc98c6df2ebf64fd660a156928cea5d4fd253679cf18fb02a90695dd0df82c1"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C123",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "440f32ef1d53dddc4ee97c0b62edc63dd636d25017bf23d0d6077b20efdc0917"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C124",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "f299aef70bd971f365a9e19b7b5fba589d30f3e325dc145890c12c647fbe5cf3"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C125",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "5d78de5fa41106c9953b3df376bc96e041d97e4392a56483191c4387d229f613"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C126",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "5a7a9e4bba39afdfc867d7889b3000ee099989ed2e15229f78e4289b5e046823"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C127",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "c22fc2f10332819d6a01ba2813f37d4bbf1b40c4e0b437310f6e257676bbdd20"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C128",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "7c5a6b2ec8699565b42156901f0138b6371003e9f3b96ec9ef5e95156969c5d8"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C129",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "a8905d8a0ab9b207df06bd74005a81388c24737102b73a7e876924942cedec52"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C130",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "8af2e93b7ecb9f1bc315600c1df16083d901ded2aadfdf3b9cc4dd69e991f099"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C131",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "83622cec02c847fd6ffda4655b395fb8d34a819b12f0075a8ba6ac8731f176df"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C132",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "bfb8e49fa65105b5cb49b06acad3a19b5d4c0f0788011e562fde5e309f97fabe"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C133",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "9e1808fa68621a5c2632011b12b82e9a0059cfe5dad344498272391a257f7077"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C134",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "ae7bb28a611b4917aa7516af59f757c77768cd0c9119e28a50ebfc48e5ae4d9e"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C135",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "3c192521fb329296ae2508262c2ec4bf985ca1b5d0b17e7f168f58d03b1a82ee"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C136",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "6bccb4db8d26160629118af1d28678d31a2fb4fde42c894fa919558f1efa10df"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C137",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "c62b916c592c2f4edb126402aff7205ef69b011967b9ca1f0a27b1a7e93966d7"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C138",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "6a1b8c8d9ef2b42d669fbd2f15940d329d5b4ad7645ffdde69c9b76830d82591"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C139",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "dea38fa60d777a31bef0ec5ed28ca89d527187e3e0305f83ed93fdbc6b16a0b5"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C112",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "21b4064b4128de5ae78dd5b2347b1b70c66947822f0aae4f6060df6e2e59ad54"
+    },
+    {
+      "name": "ENV_AudioFrontEnd_C113",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "46c233088afa8657eda2f25ba8ec6cca7c56194cb7ba19436f5807d484d9e5c2"
+    },
+    {
+      "name": "H4_01_fixed_inner_carrier_cup",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "f00812f5eb162acca7b0363f07e5252b8f9efa365c3538bc3499241794b998ea"
+    },
+    {
+      "name": "H4_02_removable_audio_stand_cradle",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "7f7bfb92261feabb3a4ecbc5cbc788353ea3370b0af3760622ba4dc2abd7cade"
+    },
+    {
+      "name": "H5_16_torso_M2nut_-8",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "bf39649951a36912c35cf6e42bbe618c1a8e6c9b6821bf82dc8a0f1255d084a0"
+    },
+    {
+      "name": "H5_17_torso_M2x6_-8",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "06284422bd7fa6e8f3a24f8daab3e87247b341e57fecb0bb08e2ae96e8f6fcee"
+    },
+    {
+      "name": "H5_16_torso_M2nut_8",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "eed9709a5f5fb6ef2795d2edfaecf2a45a608aef496b51153f9193361a0596f8"
+    },
+    {
+      "name": "H5_17_torso_M2x6_8",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "11ec7df6b86f33d57e3afa8e503f5286df7406c6296040a1ee1c1632b3700ba3"
+    },
+    {
+      "name": "H4_10_main_nylon_nut_-1_-11",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "d3cefc326705bb2cb02dc464715e2217474ca85c691fe1d391ee4f96eb5036db"
+    },
+    {
+      "name": "H4_11_main_nylon_screw_-1_-11",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "9237f2451c845ffdd0ac3d6cbf3872fde37b0428d4042d42c9418cd47f740668"
+    },
+    {
+      "name": "H4_10_main_nylon_nut_-1_21",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "0ffad2223e75047060092027e364af58d0eee9ad067913eeab4236bdc7832e8c"
+    },
+    {
+      "name": "H4_11_main_nylon_screw_-1_21",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "30a182ee14cf8aa3ca7c8ef8ddd899fee75f707266205c303a25876b10050a0a"
+    },
+    {
+      "name": "H4_12_cradle_nut_-1_91",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "e40742b524ebadab1dd19fdb1cde2482000742422f4a1c593c5b32488c0cc17c"
+    },
+    {
+      "name": "H4_13_cradle_M2x10_-1_91",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "e2b3ccf6dc932cf98f1996e7f258dbe6f57cfeb0f990a82c450b0a46e1af025b"
+    },
+    {
+      "name": "H4_12_cradle_nut_-1_107",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "b76484a0edf37574eac1fb5499377b5a3c2cd23f1cd995b9c61108fe299df112"
+    },
+    {
+      "name": "H4_13_cradle_M2x10_-1_107",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "674a1dbc011cb76c8b2bf5326d22733a2aa3c7ecc06a323b718a972dec0e2163"
+    },
+    {
+      "name": "H4_10_main_nylon_nut_1_-11",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "958b582e7bb53df33c994776eceda43ed990f08b1c8098582142aa1809d50bb3"
+    },
+    {
+      "name": "H4_11_main_nylon_screw_1_-11",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "c8d921541a9c2c9c2938944e10a0828a73347717c1f078b09207b81bcb5c70e4"
+    },
+    {
+      "name": "H4_10_main_nylon_nut_1_21",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "471e27b8df7f34ab26f6399fa208cbfcd68bfcc23de3d342067c215221ef47c8"
+    },
+    {
+      "name": "H4_11_main_nylon_screw_1_21",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "a010984f708e76913588c1e272ed284dbeda13a7728b9c7d18ea2be2f6b5639e"
+    },
+    {
+      "name": "H4_12_cradle_nut_1_91",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "16ed8ccf51d46230d7248418d2ecb59314dfd9cee0231a0e74481717b24aa42b"
+    },
+    {
+      "name": "H4_13_cradle_M2x10_1_91",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "07f79fe36f64f42d3de1805be1be462a54fb902f6f02160810477e163fb2d87e"
+    },
+    {
+      "name": "H4_12_cradle_nut_1_107",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "f50a5e578f93429c4745daa31c44c04c8b4be5ce0836c85aecb7e7cfa50fe89e"
+    },
+    {
+      "name": "H4_13_cradle_M2x10_1_107",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "74e6a905cf0b90a35b9ce6cd7558f1496054106ed2f93a08055d1bfe95c3701e"
+    },
+    {
+      "name": "H4_14_audio_nut_-13_-9",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "64d16a2168903b5b2eacd2eea3e84ed7e12e15c41f3a554202f2778ebb4b7ee1"
+    },
+    {
+      "name": "H4_15_audio_M2x6_-13_-9",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "ddb9b45277c35b5dc537365b9ca5fb6d470790af20a109ef4630e8a49947ec79"
+    },
+    {
+      "name": "H4_14_audio_nut_-13_10",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "d408114cb662b18ce799cb0db9f6eb6dfd885b40e6bd0445674b1d8ab7f5cfea"
+    },
+    {
+      "name": "H4_15_audio_M2x6_-13_10",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "08763a9fa0348b2190bca3c76f89ee85b92c7e9f1d5cd63010d62d9b6e509f02"
+    },
+    {
+      "name": "H4_14_audio_nut_13_-9",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "89ec927f35bda2da385a1bdf748155fc4dfafe123b6039b59ed7a77f5defc52c"
+    },
+    {
+      "name": "H4_15_audio_M2x6_13_-9",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "5b96224a0b0a3d9693dc3c3b0598d3a59303a5086855ae512a413206c1516f4d"
+    },
+    {
+      "name": "H4_14_audio_nut_13_10",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "9e0f7161fcaa11d2274ba44e4d907b8b60a7ce5c06d72b0bfce94d34f9e3e7c6"
+    },
+    {
+      "name": "H4_15_audio_M2x6_13_10",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "800c04c7962fa2a60d7262e3277d5ba773fa8cc929b65b6f0b7e6b6f7d21f147"
+    },
+    {
+      "name": "REF_H4_speaker_max_envelope",
+      "role": "allocated_driver_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "d82ba77d35cae8350ce3ee52170493577eec14a816300cb2741e2660bf2bd537"
+    },
+    {
+      "name": "H4_30_driver_front_gasket",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "e785c471b76ee598c27f3df41e2ca717fb59fcb1de1df65fe862c9e1180a6e86"
+    },
+    {
+      "name": "H4_32_driver_radial_sleeve",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "a55b0877ea3bc93e6c87160ae3a709141fe14979150b59f51f8fcb206a38d8f4"
+    },
+    {
+      "name": "H5_31_speaker_two_wire_gland",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "410b067684dcb0ced90c67174f38578684b0ed83a26a35aea9595bf7fc15587f"
+    },
+    {
+      "name": "H5_FFC_20way_fold_envelope",
+      "role": "allocated_harness_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "1ca7a2279d5c68acbf23e723e6b7091b29b41d56e4e24ba56d1cf04eba53161c"
+    },
+    {
+      "name": "PCB_MicLeft",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "c3dd06c8d6d4292c88f255473044dcd802a77f55546ed1139beb6eb886455eb6"
+    },
+    {
+      "name": "ENV_MicLeft_MIC101",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "ba904abf60b3f1f5144f75c7d3fc743a877d91a1abdf377fa05c925e2426b95e"
+    },
+    {
+      "name": "ENV_MicLeft_C111",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "1f45f41917b22b2179cbecc652446928ba1e1b9bb21123d6e09c2c339d266277"
+    },
+    {
+      "name": "H5_MicLeft_MIC_front_cradle",
+      "role": "integrated_shell_construction_feature",
+      "watertight": true,
+      "winding": true,
+      "sha256": "7f154fcbc00c50aebff432dda29fe6de7f3a80efcad4a06cdd3a20ef05df44cc"
+    },
+    {
+      "name": "H5_MicLeft_MIC_rear_pressure_plate",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "19dbd6bd2171cae6f628005b7bf283c4443039ae00d33f676ba8685848415db9"
+    },
+    {
+      "name": "H5_MicLeft_MIC_M2_nut",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "755e1a5978825c547104327a23d2c432d7b0a2888099f2b93b10fca348ba8a79"
+    },
+    {
+      "name": "H5_MicLeft_MIC_M2x5_rear_screw",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "7efb299454032c71d95945b2319e0d74031e365fcca0210196a72e60c536acdf"
+    },
+    {
+      "name": "H5_MicLeft_MIC_edge_pad_L",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "da9d976186c1dec24b5415bee6b95afd110a0c0b527df40e998d0a169c49a69c"
+    },
+    {
+      "name": "H5_MicLeft_MIC_edge_pad_R",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "f2c9b39c3803d0cebe4451d5411dedf341a0eca3521d1cc3c30ae008e2170d56"
+    },
+    {
+      "name": "H5_MicLeft_CHECK_solder_A_1",
+      "role": "allocated_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "a3fe3483458a33a59bdba6d19a4d41f22f798665a8e4dcf868d04a0decd08fcb"
+    },
+    {
+      "name": "H5_MicLeft_CHECK_solder_B_1",
+      "role": "allocated_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "725749911fff297a4b4a30db74b7754069d7ed3884811f32779ece5ba54f5877"
+    },
+    {
+      "name": "H5_MicLeft_CHECK_solder_A_2",
+      "role": "allocated_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "7b1c773d010ac908a045031ab6bc63cddd052a348f27ff5539066f0410e39b46"
+    },
+    {
+      "name": "H5_MicLeft_CHECK_solder_B_2",
+      "role": "allocated_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "c66c2602ec493b37578dabf6d2a44598e563c04af808c0278e450cf9bbbfb54f"
+    },
+    {
+      "name": "H5_MicLeft_CHECK_solder_A_3",
+      "role": "allocated_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "c95839c906273ea63726d9bc01f876c2872e7778e28ba55052da0894d0dfbff1"
+    },
+    {
+      "name": "H5_MicLeft_CHECK_solder_B_3",
+      "role": "allocated_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "b7a4b0d16485c4f399cc9cee3e1b313ace40a1509b79c8cad2f368354d531535"
+    },
+    {
+      "name": "H5_MicLeft_CHECK_solder_A_4",
+      "role": "allocated_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "f7f20b68aa86c76428bce752c529776a549bc1ae42219e3afe56ba12866a2341"
+    },
+    {
+      "name": "H5_MicLeft_CHECK_solder_B_4",
+      "role": "allocated_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "4ff5fc73d4ef26e5c13d277aa51b3ba9935a47635903b145af3d2ccab3d36479"
+    },
+    {
+      "name": "H5_MicLeft_sealed_port_boot",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "fbb4429001f759e43fa66c5c0b01101cf1013107907ad61eb95af880a8aa9a45"
+    },
+    {
+      "name": "H5_MicLeft_solder_tail_1",
+      "role": "allocated_harness_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "41e7bfffe51521e2c947708b9ad78362a16793cee228ea06e2e265ddf64b1c93"
+    },
+    {
+      "name": "H5_MicLeft_solder_tail_2",
+      "role": "allocated_harness_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "d3c84c3ccb1c2a616e57ea7a52b4c8c336dba4bea1a6f7d1e2077da1c9d9d93e"
+    },
+    {
+      "name": "H5_MicLeft_solder_tail_3",
+      "role": "allocated_harness_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "aa033917633914075fd953270ab3f41a6961233cf9ae59e0b280ccdbdeff904d"
+    },
+    {
+      "name": "H5_MicLeft_solder_tail_4",
+      "role": "allocated_harness_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "9389bbf2a71d314b39bb99c3026649aa36218de39d48e80c65e0f98e2a12cdad"
+    },
+    {
+      "name": "H5_MicLeft_bonded_wire_relief_1",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "ea487fcadd7795ec15f0b8c40b06d87f91d581a4d6f79ffedd3fe9cb3bdbfef2"
+    },
+    {
+      "name": "H5_MicLeft_bonded_wire_relief_2",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "8d29f7bad550338595f1e3394afae71c6b369d74729fc87ea53d4c3dae9e98fe"
+    },
+    {
+      "name": "H5_MicLeft_SH_wire_fan",
+      "role": "allocated_harness_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "2c95dea0da97fe029e63839a5162800e362d5dcb5c41377cd5888325dce1425b"
+    },
+    {
+      "name": "H5_MicLeft_four_wire_bundle",
+      "role": "allocated_harness_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "04a7385690a55c1c69c309e360c84cfe8c7329c2a3a8ea42ef87caa316fafd2b"
+    },
+    {
+      "name": "PCB_MicRight",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "7bd4c90a4e87f09250829e59223c769da17e81769ae16cfd585f811851a8abbf"
+    },
+    {
+      "name": "ENV_MicRight_MIC102",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "ed1613016d9678725f8eeb42fd743ac2ec3ece427126615a5ef8b447c24c234e"
+    },
+    {
+      "name": "ENV_MicRight_C114",
+      "role": "allocated_component_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "3ed8e0f945f81fa7e2c95c181ec40473bc52169dd308435f5917df9723e89f98"
+    },
+    {
+      "name": "H5_MicRight_MIC_front_cradle",
+      "role": "integrated_shell_construction_feature",
+      "watertight": true,
+      "winding": true,
+      "sha256": "c5fd7d0ce15bd2b838ce7e83bc89d4855116b372e141bbb4960af5978be3396e"
+    },
+    {
+      "name": "H5_MicRight_MIC_rear_pressure_plate",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "e2646275bd0c9cf568d55a01aaaa33b27962930f45363be2bb4f4373dd6a937e"
+    },
+    {
+      "name": "H5_MicRight_MIC_M2_nut",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "df7948d666293a6fabcfcf6f7612df9879a9b2de71fbd81dbee61ae51c808d92"
+    },
+    {
+      "name": "H5_MicRight_MIC_M2x5_rear_screw",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "ac36f3fc918c36a69c3901cbf294a0de6af2664ca790ab799da22b345591111d"
+    },
+    {
+      "name": "H5_MicRight_MIC_edge_pad_L",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "310d2fd0cbca8e5195829f753fa97d0db1f7536007a9e7b7435688df414f8b2e"
+    },
+    {
+      "name": "H5_MicRight_MIC_edge_pad_R",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "f4d46d4f1900708acdbd35c6331349c837f8bcc1a1321e720daddb3a8c3f602c"
+    },
+    {
+      "name": "H5_MicRight_CHECK_solder_A_1",
+      "role": "allocated_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "f5c2838f77d4a2226c928e336d054ec1ab436393a4568e143fa6cbdd40024f6e"
+    },
+    {
+      "name": "H5_MicRight_CHECK_solder_B_1",
+      "role": "allocated_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "4dacf5fb4390a054b97484239178c89afe06564f7cb798de7d593e3c46016151"
+    },
+    {
+      "name": "H5_MicRight_CHECK_solder_A_2",
+      "role": "allocated_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "af2a121065bd976fbfdab31b281a2f7a3a67df9c17caa1c87dbf8870fb350996"
+    },
+    {
+      "name": "H5_MicRight_CHECK_solder_B_2",
+      "role": "allocated_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "e7df12454fa6a6ef64ee52259321d5b25bbf1c715a6df4ba19067f43e045dc5e"
+    },
+    {
+      "name": "H5_MicRight_CHECK_solder_A_3",
+      "role": "allocated_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "2d53764aed4daf9dbf0fd399fbc6af5f73c7d1786e81b41aad3f6c99c61fe5f4"
+    },
+    {
+      "name": "H5_MicRight_CHECK_solder_B_3",
+      "role": "allocated_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "91faa394b0a0c8cf0cf868b326f387ffd2270359e21379c820e8b66227ee61c9"
+    },
+    {
+      "name": "H5_MicRight_CHECK_solder_A_4",
+      "role": "allocated_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "a3a2708f872c4ac3076bb63b93eaef3bed9bac858fb6f80636935b2853b644ee"
+    },
+    {
+      "name": "H5_MicRight_CHECK_solder_B_4",
+      "role": "allocated_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "ced54ce98c64ad8c3554352e9eceafe46b7da70923a01e1853623d77ccdf6f64"
+    },
+    {
+      "name": "H5_MicRight_sealed_port_boot",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "2098bcbb65d4bffc888118541e66f0f31ff51d7381746cba116aa66d916997ec"
+    },
+    {
+      "name": "H5_MicRight_solder_tail_1",
+      "role": "allocated_harness_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "0482b23b312505f558adb98cc53a03e8e13096820b68e5494cfbc27bbf9c5fbb"
+    },
+    {
+      "name": "H5_MicRight_solder_tail_2",
+      "role": "allocated_harness_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "c82fce1dff7be53067fda82182333420f3f5d326a018c4253a02e74e12c0b39e"
+    },
+    {
+      "name": "H5_MicRight_solder_tail_3",
+      "role": "allocated_harness_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "255526003cfa8b952884c4c9e2c5bf943e936710a5e304874b5c01c03894deb7"
+    },
+    {
+      "name": "H5_MicRight_solder_tail_4",
+      "role": "allocated_harness_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "548c34a3a6bbf96916db2e9777c33ad625af2406af77007e9c8b7077314ca977"
+    },
+    {
+      "name": "H5_MicRight_bonded_wire_relief_1",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "01e8c0c4ac4dd4651e3f1f1f870400fad58aefd9e6be17d2db87387cba5684c8"
+    },
+    {
+      "name": "H5_MicRight_bonded_wire_relief_2",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "ab4dd914314670af30cc5fe73ca2e05714e2183cd59407f9fd9b221a2d1e6644"
+    },
+    {
+      "name": "H5_MicRight_SH_wire_fan",
+      "role": "allocated_harness_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "1105367e612107517ab469e381d9044ef87f6b4a99a8de02de76184e92168003"
+    },
+    {
+      "name": "H5_MicRight_four_wire_bundle",
+      "role": "allocated_harness_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "cbe926b0adfbaab8f705d15c32bc190f076f135674ae4154290ddda6f1ee517e"
+    },
+    {
+      "name": "MATED_AudioFrontEnd_J102",
+      "role": "allocated_mate_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "866bafb3b38fa01f562379748948ce8d13e8738e7717d793de788954b1f6b624"
+    },
+    {
+      "name": "MATED_AudioFrontEnd_J103",
+      "role": "allocated_mate_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "0213f4bbcaf584e982bea9222a0f08f79b716309d8a9c13fe43b328c6586bb91"
+    },
+    {
+      "name": "MATED_MainPower_J3",
+      "role": "allocated_mate_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "3b3c2d171df623dcc1c509c5a6ce6b92e665df6dcecbb6e7f58f40fc668f113c"
+    },
+    {
+      "name": "H5_speaker_PH_wire_fan",
+      "role": "allocated_harness_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "d26ff9d3906b9be3077d44b035f4f118b187e5172994f1a3bda2ce9dfd8bbf8c"
+    },
+    {
+      "name": "H5_speaker_BTL_pair_to_gland",
+      "role": "allocated_harness_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "2f48931d19d2a14c69069a6a8287090aab07565fe8b1de3259961b52b95e0c47"
+    },
+    {
+      "name": "H5_speaker_gland_lead_1",
+      "role": "allocated_harness_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "e91f364faf574234f0baafa59cffa5564ac5ec5e8e332fef036948a886ad96a2"
+    },
+    {
+      "name": "H5_speaker_gland_lead_2",
+      "role": "allocated_harness_envelope",
+      "watertight": true,
+      "winding": true,
+      "sha256": "d86730028091dae6479626be822e17f9777d6c28b3c683fa8db49789984b28d7"
+    },
+    {
+      "name": "S4_01_upper_case",
+      "role": null,
+      "watertight": true,
+      "winding": true,
+      "sha256": "e0dbc34aabaf1298b244b2c4be587c8e05e65c069e485fd7dfa77ec7d3863b29"
+    },
+    {
+      "name": "S4_02_bottom_cover",
+      "role": null,
+      "watertight": true,
+      "winding": true,
+      "sha256": "bd445b9f68f6046ac2a7c6e2e6fa7da7ecc515cdbf5760653c3c8a1b70bd6fc7"
+    },
+    {
+      "name": "S4_03_steel_ballast_9mm",
+      "role": null,
+      "watertight": true,
+      "winding": true,
+      "sha256": "e7521b334e3ef37fda17a8aeb387810ec2d41a5db5ae764d58d478609df1120d"
+    },
+    {
+      "name": "S4_04_rear_angle",
+      "role": null,
+      "watertight": true,
+      "winding": true,
+      "sha256": "f6308589f979690e2226648f0d78d69ebe181f77c5372db382644050f6f16f56"
+    },
+    {
+      "name": "S4_05_hidden_upper_fork",
+      "role": null,
+      "watertight": true,
+      "winding": true,
+      "sha256": "cb8886181cec8cb2f9471d77037a516834b9609c3608156c76692e41a654c1f5"
+    },
+    {
+      "name": "S4_10_root_washer_1",
+      "role": null,
+      "watertight": true,
+      "winding": true,
+      "sha256": "9cb783d430d583cabf48980497566481e23912d5476c91db4dc08b8527f01825"
+    },
+    {
+      "name": "S4_11_M3x16_root_screw_1",
+      "role": null,
+      "watertight": true,
+      "winding": true,
+      "sha256": "79913a92cf3d74967c39ae8b83fb3e66462530a92e416d5ab4d97f9afc75395e"
+    },
+    {
+      "name": "S4_10_root_washer_2",
+      "role": null,
+      "watertight": true,
+      "winding": true,
+      "sha256": "7e6410fc7c308223138839ee3253c379b5c24f3f13cd7d1476428d181bde12cb"
+    },
+    {
+      "name": "S4_11_M3x16_root_screw_2",
+      "role": null,
+      "watertight": true,
+      "winding": true,
+      "sha256": "15f32dc21c0cbadac5c9dc20d86803fe33295ae7a310516aa515604da1a36d22"
+    },
+    {
+      "name": "S4_10_root_washer_3",
+      "role": null,
+      "watertight": true,
+      "winding": true,
+      "sha256": "3e8e8ead53371b97ac2eae7f4807b0dd13d0c253447fb9fbc89737e0543e8046"
+    },
+    {
+      "name": "S4_11_M3x16_root_screw_3",
+      "role": null,
+      "watertight": true,
+      "winding": true,
+      "sha256": "6d265d049b2ecdc0fe81d9d2319dd85c0d89874ea9db4a8095dc09e640f54058"
+    },
+    {
+      "name": "S4_10_root_washer_4",
+      "role": null,
+      "watertight": true,
+      "winding": true,
+      "sha256": "40bb92eb98e90f99e2ff30c2ac205dada31e81af35ea1e136b2e6551aeae339f"
+    },
+    {
+      "name": "S4_11_M3x16_root_screw_4",
+      "role": null,
+      "watertight": true,
+      "winding": true,
+      "sha256": "7f841d5dd5bbfa10e133eefe59f0d4307d986e4f5679fa41bb3d272d0ab18fa3"
+    },
+    {
+      "name": "S4_12_M3x10_root_countersunk_1",
+      "role": null,
+      "watertight": true,
+      "winding": true,
+      "sha256": "9f790497a4d3c8fa2865385582e742a47c11d8d98df91d8c656803ff60685607"
+    },
+    {
+      "name": "S4_12_M3x10_root_countersunk_2",
+      "role": null,
+      "watertight": true,
+      "winding": true,
+      "sha256": "d0a223dcf21f0cc680cd89f14a4f73cffbff6ebbd4ab9a30db68dcf1b3fd49e4"
+    },
+    {
+      "name": "S4_13_cover_nut_1",
+      "role": null,
+      "watertight": true,
+      "winding": true,
+      "sha256": "278a10c94f37a9b45a9698073aca741de074ac17af114ffcedf7d39cae4b1c12"
+    },
+    {
+      "name": "S4_14_M2p5x6_cover_screw_1",
+      "role": null,
+      "watertight": true,
+      "winding": true,
+      "sha256": "50b98e551aa474f7b95077dce84610bc6ed9937d4f7f21314951f2143209b223"
+    },
+    {
+      "name": "S4_13_cover_nut_2",
+      "role": null,
+      "watertight": true,
+      "winding": true,
+      "sha256": "9f77e512bd8e6aab7dc2a9a09fa4dc59661d3c1df7dfd5e25958de0ec971da2a"
+    },
+    {
+      "name": "S4_14_M2p5x6_cover_screw_2",
+      "role": null,
+      "watertight": true,
+      "winding": true,
+      "sha256": "b350af6ab1768f35e16e15a14901a16001684b8c923bd470ba162c53f39e145f"
+    },
+    {
+      "name": "S4_13_cover_nut_3",
+      "role": null,
+      "watertight": true,
+      "winding": true,
+      "sha256": "b2d3f670dabd5fba9090b18a0153559c2752692169ed0893debcf9d112eb81ec"
+    },
+    {
+      "name": "S4_14_M2p5x6_cover_screw_3",
+      "role": null,
+      "watertight": true,
+      "winding": true,
+      "sha256": "f5174ba5a069b129f08c73d848ed111a34b3844cfe5236dd21949b7a4bf24a2e"
+    },
+    {
+      "name": "S4_13_cover_nut_4",
+      "role": null,
+      "watertight": true,
+      "winding": true,
+      "sha256": "7dbe11481238e1c2b31f85ed8070ed295bb8b170df561b887eab4b968099baf4"
+    },
+    {
+      "name": "S4_14_M2p5x6_cover_screw_4",
+      "role": null,
+      "watertight": true,
+      "winding": true,
+      "sha256": "def53b1b64f170bd459538175cbb537233451a5923835075c4ef04d08c5fd957"
+    },
+    {
+      "name": "S4_06_foot_pad_1",
+      "role": null,
+      "watertight": true,
+      "winding": true,
+      "sha256": "9984120a6213f41f19fe4c681daa8ea328295d4ff613912aa79ff055350a9e22"
+    },
+    {
+      "name": "S4_07_level_stud_1",
+      "role": null,
+      "watertight": true,
+      "winding": true,
+      "sha256": "2a8768f3827c08567a7ee52bf56895c5faa0dbb3647cadd7c9cfc7bad16e6f92"
+    },
+    {
+      "name": "S4_08_level_nut_1",
+      "role": null,
+      "watertight": true,
+      "winding": true,
+      "sha256": "b361cbc5942ad9b7d8c233e05bbcedab6467e128c91fec06a3987c38f32a40df"
+    },
+    {
+      "name": "S4_06_foot_pad_2",
+      "role": null,
+      "watertight": true,
+      "winding": true,
+      "sha256": "0c0f0356b2cda0f452a53d1eee764e7ebef0ee812db448d151aae2c45e41810a"
+    },
+    {
+      "name": "S4_07_level_stud_2",
+      "role": null,
+      "watertight": true,
+      "winding": true,
+      "sha256": "98830c81995cbd523c392c549251e275016635391cb21af880ef9a378c9fafe7"
+    },
+    {
+      "name": "S4_08_level_nut_2",
+      "role": null,
+      "watertight": true,
+      "winding": true,
+      "sha256": "7d248027322774df2c9dc9ad133ad22923631ec8c4c19a7c437563ab60399131"
+    },
+    {
+      "name": "S4_06_foot_pad_3",
+      "role": null,
+      "watertight": true,
+      "winding": true,
+      "sha256": "59c4b5b0d475a7cf1e87e0771b8ca4036bc1dce7a226f4c76146b27c88b250c1"
+    },
+    {
+      "name": "S4_07_level_stud_3",
+      "role": null,
+      "watertight": true,
+      "winding": true,
+      "sha256": "f0de32890ab77ef01520fdaa12a4ea5818ea9fbcab8ece2341a5a2643b2fffa6"
+    },
+    {
+      "name": "S4_08_level_nut_3",
+      "role": null,
+      "watertight": true,
+      "winding": true,
+      "sha256": "d0aedfa0c844cc95c610567a37a0b8291f5fd1793cbfc6a416b31d7fb3616e7f"
+    },
+    {
+      "name": "S4_06_foot_pad_4",
+      "role": null,
+      "watertight": true,
+      "winding": true,
+      "sha256": "24a3a6a166fafcfab6e74576038772828561cc270b8b3abe9e3ee439a00126bf"
+    },
+    {
+      "name": "S4_07_level_stud_4",
+      "role": null,
+      "watertight": true,
+      "winding": true,
+      "sha256": "0b58bc60145104683f927770751610bd084fabb5ee678c5c26aa24e2231664be"
+    },
+    {
+      "name": "S4_08_level_nut_4",
+      "role": null,
+      "watertight": true,
+      "winding": true,
+      "sha256": "6108c967b1ccfee0be42401b1eb1a97c4bd3fc6a50bfeae51e6e5ae9dd6c81b6"
+    },
+    {
+      "name": "S4_20_upper_spacer_1",
+      "role": null,
+      "watertight": true,
+      "winding": true,
+      "sha256": "ea4221e7737954e8e1e93fa412ebd0ec80cd90f4f8f6b425efe01763f015d5ff"
+    },
+    {
+      "name": "S4_21_upper_M3_nut_1",
+      "role": null,
+      "watertight": true,
+      "winding": true,
+      "sha256": "3093f6ff958a19da687eda4e5827c53547b0718cbbbba5de6a7976cdda5a9c60"
+    },
+    {
+      "name": "S4_22_M3x12_upper_screw_1",
+      "role": null,
+      "watertight": true,
+      "winding": true,
+      "sha256": "9d293aaee9ac372914af0e159d3deefbfab653ddbfc6888e749258ed5c11654b"
+    },
+    {
+      "name": "S4_20_upper_spacer_2",
+      "role": null,
+      "watertight": true,
+      "winding": true,
+      "sha256": "b5521f7b878b65d93b4b2b99f5aa5745e12a80e0b92debeea1e91f654caf680c"
+    },
+    {
+      "name": "S4_21_upper_M3_nut_2",
+      "role": null,
+      "watertight": true,
+      "winding": true,
+      "sha256": "215a07023a98cc1570a888eac4779748aa7c31e658a9075c86e63f5c075a6ce0"
+    },
+    {
+      "name": "S4_22_M3x12_upper_screw_2",
+      "role": null,
+      "watertight": true,
+      "winding": true,
+      "sha256": "fa0e6293d0ac6a5b8b0206bfe9bf61d08570d1dd21f836217004c14aae154df3"
+    },
+    {
+      "name": "S4_20_upper_spacer_3",
+      "role": null,
+      "watertight": true,
+      "winding": true,
+      "sha256": "4cb974721ba5c95f38d502b0f1684d8c679bb93dbdcfe527ab9c26d269ce89a7"
+    },
+    {
+      "name": "S4_21_upper_M3_nut_3",
+      "role": null,
+      "watertight": true,
+      "winding": true,
+      "sha256": "c6080b372d17d51ce058c2149648b35e5c4e8b70477c5e269f3d2f0ff84d8740"
+    },
+    {
+      "name": "S4_22_M3x12_upper_screw_3",
+      "role": null,
+      "watertight": true,
+      "winding": true,
+      "sha256": "949c9f82d27f70a329912db78df2247591437f329da2965174376c094e91625b"
+    },
+    {
+      "name": "S4_20_upper_spacer_4",
+      "role": null,
+      "watertight": true,
+      "winding": true,
+      "sha256": "559b2f1d41c21056cdc40701a991f872b36c5eba0bd8664815d3c099e905e4d7"
+    },
+    {
+      "name": "S4_21_upper_M3_nut_4",
+      "role": null,
+      "watertight": true,
+      "winding": true,
+      "sha256": "22c50c2df46800385bd82c5cf8c5a7e9f78000faebcaf2ef5516448d3677e365"
+    },
+    {
+      "name": "S4_22_M3x12_upper_screw_4",
+      "role": null,
+      "watertight": true,
+      "winding": true,
+      "sha256": "f13619012efc8956cc65c1cd7a04f1d6629909024df7867faf5bf701f1402373"
+    },
+    {
+      "name": "H4_cover_M2x8_1",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "a04019e65e7726b18d558298e3836124b4ea10060174721b484703b4095f01fd"
+    },
+    {
+      "name": "H4_cover_M2nut_1",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "f9cda417a8d790cbbef537a1b368d1593cfc68c3ae1a67f3b77eac23bb7cd8e3"
+    },
+    {
+      "name": "H4_cover_M2x8_2",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "2d4c5d8254be9694690706af4cdc35408df82714a1d0b64035615e08f58534c6"
+    },
+    {
+      "name": "H4_cover_M2nut_2",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "db9c3d609306613559313bd8efda84a2fb586267389b868d3f5653c30d9b4c30"
+    },
+    {
+      "name": "H4_cover_M2x10_3",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "451f75daa165f0c2d69d9e4df9481163d3c5ec9abb5f569543f0db9a6246d620"
+    },
+    {
+      "name": "H4_cover_M2nut_3",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "753fe6b44d1c2b0f8b6252fa6fa6cde82f4359ecbddf3fd938e17558ea82be3c"
+    },
+    {
+      "name": "H4_cover_M2x10_4",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "c1a3257e53c29add2505b174c7c47b30cae4c9b655a24d77fd6e691e9ae7833e"
+    },
+    {
+      "name": "H4_cover_M2nut_4",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "592ceaa41394f656b181bd3ab2894cbc74950b0e8376f4d3e0cbecabac71b573"
+    },
+    {
+      "name": "H5_torso_rear_M2x8_1",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "ca0f3084c8f58e7b1972509862b3fcf4a1c0488d4b02a62dcecf029cec2862f4"
+    },
+    {
+      "name": "H5_torso_rear_M2nut_1",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "09c118f47a62534ceb5dac823cf74140404ed4fff74065eaca0d9a348e292ce8"
+    },
+    {
+      "name": "H5_torso_rear_M2x20_2",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "20ce486b555af7ec7dadf9a04cd88b93714ca6c8da140d73f55d5897f4176ee0"
+    },
+    {
+      "name": "H5_torso_rear_M2nut_2",
+      "role": "physical",
+      "watertight": true,
+      "winding": true,
+      "sha256": "0e22bd738ab838b76c071f74d25f6db5b8acfb845c85596fc31cb966f3c59586"
+    }
+  ],
+  "checks": [
+    "Internal parts and cable geometry bind the same current native mechanical interface.",
+    "Combined STEP binds current five engineering reports and has305 reread solids.",
+    "Frozen rendered character assembly binds current engineering reports; every skin delivery file hash matches.",
+    "Wire specification binds current cable geometry and connector positions."
+  ],
+  "native_interface_sha256": "8590c58f1ec22730ac92b64cf6277200a7c2e64e24d8c2cec0b12bd535e715d0",
+  "limits": [
+    "This includes declared occupied envelopes; it does not certify actual component geometry or printing.",
+    "Full decorative figure manufacture and physical tests remain separate gates.",
+    "Native electrical route completion is not inferred from matching mechanical placement."
+  ]
+}

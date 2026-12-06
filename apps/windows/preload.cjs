@@ -1,0 +1,15 @@
+const { contextBridge, ipcRenderer } = require('electron');
+const allowed = new Set(['searchRecords','queryBills','readSummaries','readRecord','retainedSnapshots','chooseBackground','clearBackground','getBackground','connectionAction','companionShow','companionValidate','companionVoice','wakeStart','wakeStop','wakeStatus','wakeAudio','voiceState','voiceBegin','voiceSubmit','voiceRefresh','voiceContinue','voiceCancel','voiceAbandon','voiceEdit','voiceReview','voiceConsume','voiceRetained','voicePermissionStatus','openMicrophoneSettings','releaseMicrophone','syncMemory','memoryDetail','prepareMemoryChange','confirmMemoryChange','retryMemoryRequest','resetMemoryHistory','retainedMemory','snapshot', 'retainedAgent','syncAgent', 'prepareAgentReview', 'agentReviewPage', 'agentResults', 'agentAction', 'retryAgentRequest', 'resetAgentHistory', 'refreshAgentBusiness', 'saveChatDraft', 'sendChat', 'chatAction', 'retryChatRequest', 'resetChatHistory', 'retainedChatDrafts', 'syncChat', 'probeChatProvider', 'stageChatFile', 'saveBillRecord', 'deleteBillRecord', 'restoreBillRecord', 'resolveBillRecord', 'billImportAction', 'billImportPage', 'billSources', 'billReport', 'stageBillFile', 'sync', 'saveLifeRecord', 'deleteLifeRecord', 'copyLifeRecord', 'restoreLifeRecord', 'resolveLifeRecord', 'previewLifeBranch', 'applyLifeBranch', 'saveNote', 'deleteNote', 'copyNote', 'resolveNote', 'restoreNote', 'saveRelation', 'deleteRelation', 'stageImage', 'attachmentImage', 'attachmentsBind', 'externalLink', 'networkOnline', 'saveRecord', 'saveEvent', 'changeEvent', 'timeline', 'retryReminder', 'deleteRecord', 'retry', 'resolve', 'settings', 'resetCache', 'createProposal', 'decide', 'undo', 'retryOperation', 'importCredentials', 'attachmentsRefresh', 'attachmentsUpload', 'attachmentsCache', 'attachmentsOpen', 'attachmentsRetry']);
+contextBridge.exposeInMainWorld('whale', Object.freeze({
+  onCompanionOpen:callback=>{if(typeof callback==='function')ipcRenderer.on('whale:companion-open',(_e,target)=>callback(target));},
+  onWakeState: callback => { if(typeof callback==='function')ipcRenderer.on('whale:wake-state',(_e,state)=>callback(state)); },
+  onWakeHit: callback => { if(typeof callback==='function')ipcRenderer.on('whale:wake-hit',()=>callback()); },
+  onVoiceStop: callback => { if(typeof callback==='function')ipcRenderer.on('whale:voice-stop',()=>callback()); },
+  invoke: (action, payload) => allowed.has(action) ? ipcRenderer.invoke('whale:invoke', action, payload) : Promise.resolve({ ok: false, error: 'IPC_REJECTED' }),
+  onFlush: callback => { if (typeof callback !== 'function') return; ipcRenderer.on('whale:flush-request', async (_event, id) => { try { await callback(); ipcRenderer.send('whale:flush-result', { id, ok: true }); } catch { ipcRenderer.send('whale:flush-result', { id, ok: false }); } }); },
+  onChanged: callback => {
+    if (typeof callback !== 'function') return () => {};
+    const listener = () => callback(); ipcRenderer.on('whale:changed', listener);
+    return () => ipcRenderer.removeListener('whale:changed', listener);
+  }
+}));

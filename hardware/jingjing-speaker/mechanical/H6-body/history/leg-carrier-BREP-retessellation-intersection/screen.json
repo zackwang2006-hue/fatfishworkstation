@@ -1,0 +1,182 @@
+{
+  "status": "CANDIDATE_NOT_APPLIED",
+  "source": {
+    "path": "mechanical/H5-body/internals/H4_01_fixed_inner_carrier_cup.step",
+    "sha256": "25009f95f667ede713ab52e53c3f6db8488bbce597e1ba8bd30c6631765e8479"
+  },
+  "native_interface_unchanged": true,
+  "new_part_name": "H6_01_carrier_with_leg_keys",
+  "bridges": [
+    {
+      "side": "Right",
+      "bounds_mm": [
+        [
+          11.1400682,
+          1.3751571,
+          80.2
+        ],
+        [
+          29.0,
+          9.575157099999998,
+          82.6
+        ]
+      ],
+      "attachment": "Actual union with carrier side rail X+/-28 atY6..12; no external skirt bulge."
+    },
+    {
+      "side": "Left",
+      "bounds_mm": [
+        [
+          -29.0,
+          1.1391054,
+          80.2
+        ],
+        [
+          -11.1136887,
+          9.3391054,
+          82.6
+        ]
+      ],
+      "attachment": "Actual union with carrier side rail X+/-28 atY6..12; no external skirt bulge."
+    }
+  ],
+  "keys": [
+    {
+      "name": "Right_front_short",
+      "side": "Right",
+      "x_mm": 13.6400682,
+      "y_mm": 2.9751570999999997,
+      "pin_diameter_mm": 3,
+      "pin_tip_z_mm": 76.2,
+      "pin_root_z_mm": 80.2,
+      "receiving_hole_diameter_mm": 3.3,
+      "receiving_hole_z_range_mm": [
+        76.0,
+        80.0
+      ],
+      "nominal_radial_glue_gap_mm": 0.15,
+      "nominal_pin_tip_gap_mm": 0.2,
+      "nominal_end_face_glue_gap_mm": 0.2
+    },
+    {
+      "name": "Right_rear_long",
+      "side": "Right",
+      "x_mm": 13.6400682,
+      "y_mm": 7.9751571,
+      "pin_diameter_mm": 3,
+      "pin_tip_z_mm": 72.2,
+      "pin_root_z_mm": 80.2,
+      "receiving_hole_diameter_mm": 3.3,
+      "receiving_hole_z_range_mm": [
+        72.0,
+        80.0
+      ],
+      "nominal_radial_glue_gap_mm": 0.15,
+      "nominal_pin_tip_gap_mm": 0.2,
+      "nominal_end_face_glue_gap_mm": 0.2
+    },
+    {
+      "name": "Left_front_short",
+      "side": "Left",
+      "x_mm": -13.6136887,
+      "y_mm": 2.7391053999999997,
+      "pin_diameter_mm": 3,
+      "pin_tip_z_mm": 76.2,
+      "pin_root_z_mm": 80.2,
+      "receiving_hole_diameter_mm": 3.3,
+      "receiving_hole_z_range_mm": [
+        76.0,
+        80.0
+      ],
+      "nominal_radial_glue_gap_mm": 0.15,
+      "nominal_pin_tip_gap_mm": 0.2,
+      "nominal_end_face_glue_gap_mm": 0.2
+    },
+    {
+      "name": "Left_rear_long",
+      "side": "Left",
+      "x_mm": -13.6136887,
+      "y_mm": 7.7391054,
+      "pin_diameter_mm": 3,
+      "pin_tip_z_mm": 72.2,
+      "pin_root_z_mm": 80.2,
+      "receiving_hole_diameter_mm": 3.3,
+      "receiving_hole_z_range_mm": [
+        72.0,
+        80.0
+      ],
+      "nominal_radial_glue_gap_mm": 0.15,
+      "nominal_pin_tip_gap_mm": 0.2,
+      "nominal_end_face_glue_gap_mm": 0.2
+    }
+  ],
+  "original_volume_mm3": 14915.394741552049,
+  "new_volume_mm3": 15744.296481737842,
+  "added_volume_mm3": 828.9017401857927,
+  "static_intersections_over_0p01_mm3": [
+    {
+      "name": "H4_32_driver_radial_sleeve",
+      "intersection_mm3": 0.19794145080071338
+    },
+    {
+      "name": "H5_removable_curved_bezel",
+      "intersection_mm3": 0.024140891504790294
+    }
+  ],
+  "tiny_intersections": [
+    {
+      "name": "H5_31_speaker_two_wire_gland",
+      "intersection_mm3": 0.0005409616870482785
+    }
+  ],
+  "inputs": [
+    {
+      "path": "mechanical/H6-body/internals-report.json",
+      "sha256": "59d483a30d10f05bf85ecb4d678e58ce6df5893d7a06c05a6af85cc246990c47"
+    },
+    {
+      "path": "mechanical/H6-body/harness-report.json",
+      "sha256": "65c72ff8bbf270f753fc82e3f7015477b8dec457380f9b208ab0140e49f28322"
+    },
+    {
+      "path": "mechanical/H6-body/support/cad-report.json",
+      "sha256": "7eb8bb5116e6f0f0e73e17c4761f74efef6d52ac3886bfee198ab112ca481d52"
+    },
+    {
+      "path": "mechanical/H6-body/cover-hardware-report.json",
+      "sha256": "14a0226622cb0edfe10fbf666fda3e45400f0899b5846b23b48e4f947a454b83"
+    },
+    {
+      "path": "mechanical/H6-body/torso-hardware-report.json",
+      "sha256": "ae7bef58ef7f78d454a6eb239aa915c8d82fb25558a6a040c97a72fce3b28a8f"
+    },
+    {
+      "path": "mechanical/H5-body/skin/output/H5_skirt_shell_clearance.stl",
+      "sha256": "6461c15792fb83f52ff335535feb814faa148888f9a9695abe61d296e934a1a8"
+    },
+    {
+      "path": "mechanical/H5-body/skin/output/H5_torso_front_integrated_clearance.stl",
+      "sha256": "a6b77d35bbeeb24096feef31c95ad68f5a2634cffc96d73d40a789b6a45504b5"
+    },
+    {
+      "path": "mechanical/H5-body/skin/output/H5_torso_rear_clearance.stl",
+      "sha256": "b5a4d65c9d24c058a039990fff67c2d92c563baec9606cee66f412027ea874ca"
+    },
+    {
+      "path": "mechanical/H5-body/skin/output/H5_curved_perforated_cover_with_duct.stl",
+      "sha256": "a66d395e048edecb38a334dca43ed6092546a6a70c1691591d59114d5ec6cea3"
+    },
+    {
+      "path": "mechanical/H5-body/skin/output/H5_removable_curved_bezel.stl",
+      "sha256": "704a14aaa1559ac82d9e9ce735d6e5a89693c5bed14355e39704b71414795fa3"
+    }
+  ],
+  "new_STEP_sha256": "5e37eddc5b964a5956765a62abba3be1e62452df8f2e7cdb7f30de9da3e8f996",
+  "new_STL_sha256": "636ea923a0256f9cf809ad0137dcaa36adec3ae3effdd768a194974c057cf646",
+  "limits": [
+    "Frontshort/rearlong geometry is based on real leg-wall screen; glue cure, adhesion, shrinkage and breaking load untested.",
+    "Carrier is a one-piece reprint with integrated bridges. Do not print old carrier plus separate overlaid bridge objects.",
+    "Selected main-board removal path needs independent retest; nominal static clearance alone is insufficient.",
+    "Source skirts and artwork are separate, and final decorative geometry still needs joint review."
+  ]
+}

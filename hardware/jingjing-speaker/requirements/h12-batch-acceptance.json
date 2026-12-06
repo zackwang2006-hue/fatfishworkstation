@@ -1,0 +1,122 @@
+{
+  "revision": "H12-batch-acceptance-01",
+  "client_date": "2026-12-07",
+  "status": "COMPLETE_WITH_OPEN_PRODUCT_ISSUES",
+  "engineering_file_batch_complete": true,
+  "fixture_assembly_ready": false,
+  "physical_tests_performed": false,
+  "manufacturing_release": false,
+  "criteria": [
+    {
+      "id": "H12-VOICE-01",
+      "status": "PASS32_SYNTHETIC_LOOPBACK_TESTS_ONLY",
+      "details": "Real two-hop HTTP, exact frame/tail WAV, cancel/reconnect/identity/stale reply/silent expiry verified using real foundation task logic with memory SQLite and injected fake provider. No device DSP or TLS/authentication."
+    },
+    {
+      "id": "H12-ANALYSIS-01",
+      "status": "PASS13_SYNTHETIC_HOST_TESTS_ONLY",
+      "details": "Source-bound offline channel/window amplitude analysis. Timing is nominal sample index only, physical timing and acoustics remain null."
+    },
+    {
+      "id": "H12-PROCESS-01",
+      "status": "DOCUMENTS_COMPLETE_PHYSICAL_PROCESS_PENDING",
+      "details": "22 classes/44 unchanged source geometry files, original20 classes/60 planned identities retained; C21/C22 separate.167 source checks,33 synthetic logic regressions. Empty record returns INCOMPLETE_EVIDENCE."
+    },
+    {
+      "id": "H12-FIXTURE-01",
+      "status": "DOCUMENTS_COMPLETE_ACTUAL_ASSEMBLY_BLOCKED",
+      "details": "Six conditional assembly plans and332 blank measurement rows;92 document checks pass. Actual interface geometry36/72 pass,36 fail;12 positive interference observations are not approval. Final-hole/refilled-seat, axial retention and real thread/insert interfaces unresolved."
+    },
+    {
+      "id": "H12-LOOK-01",
+      "status": "PASS13_FROZEN_APPEARANCE_REFERENCES",
+      "details": "Current character/tail/PCB/source models remain unchanged. No new geometry introduced."
+    },
+    {
+      "id": "H12-HISTORY-01",
+      "status": "FINAL_PACKAGE_GATE_RECORDED_SEPARATELY",
+      "details": "3129 old hardware files and34 original/8 MAN IDs retained. Final CRC/memberSHA/preservation status in package-validation."
+    }
+  ],
+  "source_bindings": [
+    {
+      "path": "verification/h12/voice/delivery-manifest.json",
+      "sha256": "d159fdd23ebd5b3656e75633a302688e17eaeb5b6b53c5f10555db332547c300",
+      "bytes": 9938
+    },
+    {
+      "path": "verification/h12/analysis/delivery-manifest.json",
+      "sha256": "d9dfc30f0e0224e0e5832f0e03b28998911d4b4a7edf0f65739c96e3dc60d007",
+      "bytes": 4470
+    },
+    {
+      "path": "mechanical/H12-process-plan/delivery-manifest.json",
+      "sha256": "96a53cc2b9845ff4973d9c8f8759e2bef845d9ad76f383fa4267491d08c891fa",
+      "bytes": 20371
+    },
+    {
+      "path": "verification/h12/fixtures/delivery-manifest.json",
+      "sha256": "554840975e673fe19c130b6418b3a2b4bc43c5908a2d18aab8ffd5d4a9d5eaa9",
+      "bytes": 113001
+    },
+    {
+      "path": "requirements/h12-current-delivery-index.json",
+      "sha256": "a32e25803ff26f983641a1f6cd90fbc710ffc17344a9cccbaa9c59fd5f772b49",
+      "bytes": 8913
+    }
+  ],
+  "original_34_ids_preserved": [
+    "H0-TOOL-01",
+    "H0-SRC-01",
+    "H0-PART-01",
+    "H0-MECH-01",
+    "H0-IF-01",
+    "H1-SCH-01",
+    "H1-PIN-01",
+    "H1-PWR-01",
+    "H1-AUD-01",
+    "H1-ERC-01",
+    "H2-LAY-01",
+    "H2-DRC-01",
+    "H2-MECH-01",
+    "H3-ENG-01",
+    "H3-LIC-01",
+    "H3-MESH-01",
+    "H3-VIS-01",
+    "HW-DES-01",
+    "HW-DES-02",
+    "HW-DES-03",
+    "HW-DES-04",
+    "HW-DES-05",
+    "HW-DES-06",
+    "H4-PKG-01",
+    "H4-JLC-01",
+    "F1-FW-01",
+    "F1-NET-01",
+    "HW-PWR-01",
+    "HW-THM-01",
+    "HW-AUD-01",
+    "HW-WAKE-01",
+    "HW-LAT-01",
+    "HW-MECH-01",
+    "HW-SYS-01"
+  ],
+  "original_manual_ids_preserved": [
+    "MAN-AI-03",
+    "MAN-AI-06",
+    "MAN-AI-07",
+    "MAN-AI-09",
+    "MAN-OPS-01",
+    "MAN-OPS-02",
+    "MAN-OPS-05",
+    "MAN-VIS-04"
+  ],
+  "next_priority": "Correct fixture final holes, locator retention and fastener interfaces in a separate revision; keep appearance and tail.",
+  "open_items": [
+    "36 actual fixture interface conditions fail; no assembly/manufacturing approval.",
+    "C22 original thin terminal not repaired or physically printed; material/process-specific acceptance limits remain pending.",
+    "ESP32 network framing adapter and trusted TLS/pairing/voice-scoped backend authorization are not implemented by the host simulation.",
+    "Actual voice response/acoustics/AEC/VAD, power/temperature, fit and stand stability remain unmeasured.",
+    "Main transient RF tool allocation, actual machine/strain/cleanliness/preload and prior manufacturing issues remain open."
+  ]
+}

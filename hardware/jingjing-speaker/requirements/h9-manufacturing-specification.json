@@ -1,0 +1,850 @@
+{
+  "revision": "H9-MFG-01",
+  "created_utc": "2026-12-06T15:18:27.049463+00:00",
+  "status": "READY_FOR_MANUFACTURER_REVIEW_NOT_APPROVED_FOR_PRODUCTION",
+  "native_or_CAM_changed": false,
+  "factory_contacted": false,
+  "ordered": false,
+  "controlled_baseline": {
+    "path": "verification/h1g/H1G-delivery-manifest.json",
+    "sha256": "fba381abb557756e2166e718c0b4af5722b2c7767888cff832a36860c1e2ed3e",
+    "bytes": 126996
+  },
+  "consistency_evidence": {
+    "path": "verification/h9/manufacturing/consistency-report.json",
+    "sha256": "a1811c3d434a0692f7ed450000fee1969eedcb8ced67933a116067ca5875c080",
+    "bytes": 91218
+  },
+  "board_counts_first_functional_unit": {
+    "MainPower": 1,
+    "AudioFrontEnd": 1,
+    "MicLeft": 1,
+    "MicRight": 1
+  },
+  "board_data": {
+    "MainPower": {
+      "zip": "verification/h1g/cam/normalized-final/MainPower-H1G-normalized-Gerber.zip",
+      "members": {
+        "Gerber_TopLayer.GTL": "ecd3cbdbf56d513c7b2df370957d2b1d3df27db48557de521628627e01e4654d",
+        "Gerber_BottomLayer.GBL": "5f0d43367ce136b804b24e4699c745d830c79866e655d211eee52a521d580276",
+        "Gerber_TopSilkscreenLayer.GTO": "0e7145a662fd90a7e82cf71f4e93915984e2f3bd5356afc6470e10fc6f8bbc7b",
+        "Gerber_BottomSilkscreenLayer.GBO": "b186b72d8311190d3bfa42340ce2ef0b8e4bed25cb8f855fabdb2bc3284b7e2b",
+        "Gerber_TopSolderMaskLayer.GTS": "ef3ff8fac242758b108f956aff1a36fc2d57cba03babaa5eb6a2dae7b0479e41",
+        "Gerber_BottomSolderMaskLayer.GBS": "b8101c1424f9dabad9e27a4516666549996fc48b9985100eb2df7e778aea6c42",
+        "Gerber_TopPasteMaskLayer.GTP": "8744717c0dc7b90d54f19b029f2f55c8b31671ee86f71e15ad90724a98864410",
+        "Gerber_BottomPasteMaskLayer.GBP": "1aee1d03fd60ce75e96ebc6610492522acf0e6b0d623bd43fa7829353c4d292c",
+        "Gerber_BoardOutlineLayer.GKO": "ac78fd8287d384d8d0e501e473a124d932262d21382b76f446b060af4c7c95a1",
+        "Gerber_DocumentLayer.GDL": "38b81c4ac6831fb7abeac1bb00cfdafeb0564b25882efa3f47c001d1bc441bc9",
+        "Gerber_InnerLayer1.G1": "189a6fbbd1899cac8b1726a8509f0f772ed2ad07dd50da53d2e576a31ca3cc7a",
+        "Gerber_InnerLayer2.G2": "612239972f79af2adc1789d46f134d5ad5a5851aa894b00663050048068101b7",
+        "Gerber_InnerLayer3.G3": "51771022f82fe74f28fdc1b1a3e624d85b398f17248d0306af6c8437712506cc",
+        "Gerber_InnerLayer4.G4": "595950405d2b96374ff736ba48953e8d073f130ae66c92922f410314cd31fad2",
+        "Gerber_DrillDrawingLayer.GDD": "1f4068a7ae9a62f9c2fea89bdbae54a75699e795d72f63c39c54df8ffe633e9f",
+        "Drill_PTH_Through.DRL": "cbb2710ae78196de8450829905960f1ca547945b7a919c2bd647b089f53c9d9e",
+        "Drill_NPTH_Through.DRL": "97cac6ed4ccca42f2e61944a88241b0df2d00d146ce0108581e00c90c9cd22f1",
+        "Drill_PTH_Through_Via.DRL": "87a15654dde8ba082fdb631ba5acba5b21dc6e630866011f4a645cd4df254c13",
+        "FlyingProbeTesting.json": "06378e2430188b15c79a3e72baa90403b7f720accd0bf5c7d62948a0ba65292d",
+        "PCB下单必读.txt": "dcb3ee1c645c17a009d70726ad9ab708b68a074556fabcf75a4a059d3b43ec59"
+      },
+      "outline_bounds_mm": [
+        0.0,
+        0.0,
+        50.0,
+        40.0
+      ],
+      "PTH_round_count": 203,
+      "via_subset_count": 198,
+      "NPTH": [
+        [
+          8.32,
+          2.4,
+          0.71
+        ],
+        [
+          16.32,
+          2.4,
+          0.71
+        ],
+        [
+          4.0,
+          4.0,
+          2.7
+        ],
+        [
+          46.0,
+          4.0,
+          2.7
+        ],
+        [
+          4.0,
+          36.0,
+          2.7
+        ],
+        [
+          46.0,
+          36.0,
+          2.7
+        ]
+      ],
+      "slots": [
+        {
+          "centre_mm": [
+            16.31999,
+            0.97011
+          ],
+          "width_mm": 0.6,
+          "total_length_mm": 1.2000000000000015
+        },
+        {
+          "centre_mm": [
+            16.31999,
+            3.82989
+          ],
+          "width_mm": 0.6,
+          "total_length_mm": 1.2000000000000015
+        },
+        {
+          "centre_mm": [
+            8.32001,
+            3.82989
+          ],
+          "width_mm": 0.6,
+          "total_length_mm": 1.2000000000000015
+        },
+        {
+          "centre_mm": [
+            8.32001,
+            0.97011
+          ],
+          "width_mm": 0.6,
+          "total_length_mm": 1.2000000000000015
+        },
+        {
+          "centre_mm": [
+            41.45011,
+            2.6
+          ],
+          "width_mm": 1.0,
+          "total_length_mm": 2.0
+        },
+        {
+          "centre_mm": [
+            33.14989,
+            2.6
+          ],
+          "width_mm": 1.0,
+          "total_length_mm": 2.0
+        }
+      ],
+      "via_drill_histogram": {
+        "0.2032": 175,
+        "0.3048": 23
+      },
+      "component_PTH_round_count": 5
+    },
+    "AudioFrontEnd": {
+      "zip": "verification/h1g/cam/normalized-final/AudioFrontEnd-H1G-normalized-Gerber.zip",
+      "members": {
+        "Gerber_TopLayer.GTL": "a5d1188caedacbdcd7b1a87b3f2bef6dd8065d78d10c85c683d8bf32eb5aa862",
+        "Gerber_BottomLayer.GBL": "d2f0d096591c8209b595e6ea0f9331a421eaaf51ba3cc10b465e9b1e06159130",
+        "Gerber_TopSilkscreenLayer.GTO": "a5ff72251e53cf926df18677d488f06eb8d145f67c6c93d846abde1484241c18",
+        "Gerber_BottomSilkscreenLayer.GBO": "47d636389ffbc34dbf3ed172e683ec849045f74a2e7de4e35238d8bf4b0c5cd8",
+        "Gerber_TopSolderMaskLayer.GTS": "feb1b9541d42aed8b99e4712c3633b7d5e5eb9043edeec3decfa8c49181c1227",
+        "Gerber_BottomSolderMaskLayer.GBS": "a2aefbd1b1d15e3138d4677960295dec29b06255a7d4232606e6e2b8831da457",
+        "Gerber_TopPasteMaskLayer.GTP": "fcd15e0f975e08d91d45b22957af18f9d5d7174de0828e57bccf7d61e5eb84ec",
+        "Gerber_BottomPasteMaskLayer.GBP": "7a456081a3c27e510f2ea0a403940cb2de6e94d166185c00b6f3fe97dff46807",
+        "Gerber_BoardOutlineLayer.GKO": "a5c4dcd2cb44bb53fda36f004cfa82f290ad45ca58956868bfae2283ad96a487",
+        "Gerber_DocumentLayer.GDL": "5e1790edf3be00b8f10eafe246c63c7331f84beaf0f8a0c17c74b3fec5c15993",
+        "Gerber_InnerLayer1.G1": "920be10389871ce5736b577e0c00c4c70e63ee77efe0b5125998b280779d6f99",
+        "Gerber_InnerLayer2.G2": "8a5bdcac749bbb2370a255bcf4d90a609b469fafbc564a768cee5c01121bd39c",
+        "Gerber_InnerLayer3.G3": "ca60c7545935a3f5a62dcdfc4e2a6d2fff66524d041583a7c019ae3853bb1f27",
+        "Gerber_InnerLayer4.G4": "5d1cd1e7f33adc63a5a9e7ec2e8ad94a6f73256bebc5bbf7a49a85a5b1749637",
+        "Gerber_DrillDrawingLayer.GDD": "7e71e15978dc42453d10d1664e1ec9c18d775a7c4e40aaef80a6b4c8f08ebe8a",
+        "Drill_PTH_Through.DRL": "dd5078c8092be9f5f4ccd674be3e116c8bb31ba5d21a130765d496638791d505",
+        "Drill_NPTH_Through.DRL": "eaddd3c3b99deb847c0b7d98e4693a26dabff362c230c464aa2017aa51f0e0dd",
+        "Drill_PTH_Through_Via.DRL": "5dcc540d328228ba50d97209ecac6105756d8ec62faa2a1d57d40de5d387b5a9",
+        "FlyingProbeTesting.json": "eba27d3d4502374354594a01f2d07cf3208bf408826b6b134621fd6ceedc6415",
+        "PCB下单必读.txt": "dcb3ee1c645c17a009d70726ad9ab708b68a074556fabcf75a4a059d3b43ec59"
+      },
+      "outline_bounds_mm": [
+        0.0,
+        0.0,
+        32.0,
+        25.0
+      ],
+      "PTH_round_count": 172,
+      "via_subset_count": 172,
+      "NPTH": [
+        [
+          3.0,
+          3.0,
+          2.2
+        ],
+        [
+          29.0,
+          3.0,
+          2.2
+        ],
+        [
+          3.0,
+          22.0,
+          2.2
+        ],
+        [
+          29.0,
+          22.0,
+          2.2
+        ]
+      ],
+      "slots": [],
+      "via_drill_histogram": {
+        "0.2032": 172
+      },
+      "component_PTH_round_count": 0
+    },
+    "MicLeft": {
+      "zip": "verification/h1e/cam/normalized-final-v4/MicLeft-H1E-normalized-Gerber.zip",
+      "members": {
+        "Gerber_TopLayer.GTL": "028f9ae7a7560a4372e4229530fc7d985ce6ae23af7c5d18e2d817f1710563a4",
+        "Gerber_BottomLayer.GBL": "9738ed8d970be6911f8cd49f682d28711d9157bb0a0fdda3c3d3fb3c89c3f529",
+        "Gerber_TopSilkscreenLayer.GTO": "fea26674868667b196c1b2640a24955b42134283983fe071f3e644821eb5ed61",
+        "Gerber_BottomSilkscreenLayer.GBO": "c782a064da7fdf5e120cf9102652654c86fa01b9b63845bdc1c67f033c1da84b",
+        "Gerber_TopSolderMaskLayer.GTS": "69dfecaa96c0f5aeb1d174d879d21b17f5050e21455699dec39414cd7846b805",
+        "Gerber_BottomSolderMaskLayer.GBS": "9c7386d198d79b0c9ca119d895487f0b20143bb1fb7b404ba40fcdd54f1c44e4",
+        "Gerber_TopPasteMaskLayer.GTP": "154761f029b14f4d0a7305c5198a7d917b93f925613fc6ce1249105311f5a844",
+        "Gerber_BottomPasteMaskLayer.GBP": "4b94589743542fd9496a2abd0337cfbee60558d78c2fccd2fa0f748ee3946e37",
+        "Gerber_BoardOutlineLayer.GKO": "add6aeabbd94a2e3735f59c089052142168723610a5267560e100f4001c816bf",
+        "Gerber_DocumentLayer.GDL": "e31f429b3105cfeb105255bc911420be41be9c20b6c159000e3a790e8e0add83",
+        "Gerber_DrillDrawingLayer.GDD": "8f99229eb0ab7428ed585913c02f5a33bc15e040a4dbe5677bfe1879eb51635c",
+        "Drill_PTH_Through.DRL": "452bacec9484a68cc4f3e5f27c194634efab0eae6286bf12fadd8af1c026883f",
+        "Drill_PTH_Through_Via.DRL": "e7ffa6a6931def2e163b23f921c33b240996915425ed2d9a6158557a12ec1d3c",
+        "FlyingProbeTesting.json": "91818d480e5ea0fb0a6fa2f2e004a227c9ea44184bb947d58e9cf281f12a0596",
+        "PCB下单必读.txt": "dcb3ee1c645c17a009d70726ad9ab708b68a074556fabcf75a4a059d3b43ec59"
+      },
+      "outline_bounds_mm": [
+        0.0,
+        0.0,
+        6.0,
+        8.0
+      ],
+      "PTH_round_count": 6,
+      "via_subset_count": 2,
+      "NPTH": [],
+      "slots": [],
+      "via_drill_histogram": {
+        "0.29972": 2
+      },
+      "component_PTH_round_count": 4
+    },
+    "MicRight": {
+      "zip": "verification/h1e/cam/normalized-final-v4/MicRight-H1E-normalized-Gerber.zip",
+      "members": {
+        "Gerber_TopLayer.GTL": "3231f34b07bc0db2bc1a7b0a0a5985d4c02c47375a0d518ba1f89bd0a864aee2",
+        "Gerber_BottomLayer.GBL": "c1ea50a16fe8c6881a4decd08f510754c4e634bd2fa4820431681c87a9283957",
+        "Gerber_TopSilkscreenLayer.GTO": "41c5e5377efa7917784b88e2b4e7c0c19e7cd2222d2b667fc47f205e66ebf7ac",
+        "Gerber_BottomSilkscreenLayer.GBO": "b962444d19209d7311d145febe1996eb0f34a023ee281589091db2e29c2c6423",
+        "Gerber_TopSolderMaskLayer.GTS": "4d0fab4302fb1ef1e11785b409babd14a886d66d17dbe88140afe86ec80c4704",
+        "Gerber_BottomSolderMaskLayer.GBS": "0f4341981f6bcafbd5777490e063925e80578b303c5ea34d06fb7f30cf98eaad",
+        "Gerber_TopPasteMaskLayer.GTP": "02a1c8cd94332496df3424ae0568e4e73763c814e9dbeb3bb71dec27eb297d7c",
+        "Gerber_BottomPasteMaskLayer.GBP": "68a77d49c5552e564b6dd1054f11daa52055006430f09b1aadd2763d0b052c03",
+        "Gerber_BoardOutlineLayer.GKO": "dea7fd81e338fc9f41ab2fb69d3d0e49e498f66ebcb951afeb12932e20b4177e",
+        "Gerber_DocumentLayer.GDL": "a75eceff0b96da5240471f480022b3335dbaeed72ffa24e5827adfc861ad8ae3",
+        "Gerber_DrillDrawingLayer.GDD": "a3eeb0250932228acd07c4593c296c136ac28862f0e72870eb67c9745f3d2db6",
+        "Drill_PTH_Through.DRL": "775cb8092fb8f23c01a96cc3c21f1bffd1e8d8f0f861e811c4cf075db9a2278c",
+        "Drill_PTH_Through_Via.DRL": "dbf757753ec81d2a93f7173258a6c353618d70dc414c2c7e1ea5bf31c5c2d4ad",
+        "FlyingProbeTesting.json": "25335dd99df32218e516522847551d819f48fe6aa5db1b3289d15ffbef356703",
+        "PCB下单必读.txt": "dcb3ee1c645c17a009d70726ad9ab708b68a074556fabcf75a4a059d3b43ec59"
+      },
+      "outline_bounds_mm": [
+        0.0,
+        0.0,
+        6.0,
+        8.0
+      ],
+      "PTH_round_count": 6,
+      "via_subset_count": 2,
+      "NPTH": [],
+      "slots": [],
+      "via_drill_histogram": {
+        "0.29972": 2
+      },
+      "component_PTH_round_count": 4
+    }
+  },
+  "actual_stack": {
+    "MainPower": [
+      {
+        "native_id": 1,
+        "thickness_mm": 0.035,
+        "material": null,
+        "er": null
+      },
+      {
+        "native_id": 361,
+        "thickness_mm": 0.0994,
+        "material": "3313 / JLC06161H-3313",
+        "er": null
+      },
+      {
+        "native_id": 15,
+        "thickness_mm": 0.0152,
+        "material": null,
+        "er": null
+      },
+      {
+        "native_id": 362,
+        "thickness_mm": 0.55,
+        "material": "FR4 core / JLC06161H-3313",
+        "er": null
+      },
+      {
+        "native_id": 16,
+        "thickness_mm": 0.0152,
+        "material": null,
+        "er": null
+      },
+      {
+        "native_id": 363,
+        "thickness_mm": 0.10879999999999998,
+        "material": "2116 / JLC06161H-3313",
+        "er": null
+      },
+      {
+        "native_id": 17,
+        "thickness_mm": 0.0152,
+        "material": null,
+        "er": null
+      },
+      {
+        "native_id": 364,
+        "thickness_mm": 0.55,
+        "material": "FR4 core / JLC06161H-3313",
+        "er": null
+      },
+      {
+        "native_id": 18,
+        "thickness_mm": 0.0152,
+        "material": null,
+        "er": null
+      },
+      {
+        "native_id": 365,
+        "thickness_mm": 0.0994,
+        "material": "3313 / JLC06161H-3313",
+        "er": null
+      },
+      {
+        "native_id": 2,
+        "thickness_mm": 0.035,
+        "material": null,
+        "er": null
+      }
+    ],
+    "AudioFrontEnd": [
+      {
+        "native_id": 1,
+        "thickness_mm": 0.035,
+        "material": null,
+        "er": null
+      },
+      {
+        "native_id": 361,
+        "thickness_mm": 0.0994,
+        "material": "3313 / JLC06161H-3313",
+        "er": null
+      },
+      {
+        "native_id": 15,
+        "thickness_mm": 0.0152,
+        "material": null,
+        "er": null
+      },
+      {
+        "native_id": 362,
+        "thickness_mm": 0.55,
+        "material": "FR4 core / JLC06161H-3313",
+        "er": null
+      },
+      {
+        "native_id": 16,
+        "thickness_mm": 0.0152,
+        "material": null,
+        "er": null
+      },
+      {
+        "native_id": 363,
+        "thickness_mm": 0.10879999999999998,
+        "material": "2116 / JLC06161H-3313",
+        "er": null
+      },
+      {
+        "native_id": 17,
+        "thickness_mm": 0.0152,
+        "material": null,
+        "er": null
+      },
+      {
+        "native_id": 364,
+        "thickness_mm": 0.55,
+        "material": "FR4 core / JLC06161H-3313",
+        "er": null
+      },
+      {
+        "native_id": 18,
+        "thickness_mm": 0.0152,
+        "material": null,
+        "er": null
+      },
+      {
+        "native_id": 365,
+        "thickness_mm": 0.0994,
+        "material": "3313 / JLC06161H-3313",
+        "er": null
+      },
+      {
+        "native_id": 2,
+        "thickness_mm": 0.035,
+        "material": null,
+        "er": null
+      }
+    ],
+    "MicLeft": [
+      {
+        "native_id": 5,
+        "thickness_mm": 0.0100076,
+        "material": ""
+      },
+      {
+        "native_id": 1,
+        "thickness_mm": 0.0350266,
+        "material": null
+      },
+      {
+        "native_id": 361,
+        "thickness_mm": 0.9099569999999999,
+        "material": "FR4"
+      },
+      {
+        "native_id": 2,
+        "thickness_mm": 0.035001199999999996,
+        "material": null
+      },
+      {
+        "native_id": 6,
+        "thickness_mm": 0.0100076,
+        "material": ""
+      }
+    ],
+    "MicRight": [
+      {
+        "native_id": 5,
+        "thickness_mm": 0.0100076,
+        "material": ""
+      },
+      {
+        "native_id": 1,
+        "thickness_mm": 0.0350266,
+        "material": null
+      },
+      {
+        "native_id": 361,
+        "thickness_mm": 0.9099569999999999,
+        "material": "FR4"
+      },
+      {
+        "native_id": 2,
+        "thickness_mm": 0.035001199999999996,
+        "material": null
+      },
+      {
+        "native_id": 6,
+        "thickness_mm": 0.0100076,
+        "material": ""
+      }
+    ]
+  },
+  "assembly_counts": {
+    "MainPower": {
+      "Top": 28,
+      "Bottom": 58
+    },
+    "AudioFrontEnd": {
+      "Top": 12,
+      "Bottom": 54
+    },
+    "MicLeft": {
+      "Bottom": 1,
+      "Top": 1
+    },
+    "MicRight": {
+      "Bottom": 1,
+      "Top": 1
+    }
+  },
+  "instance_categories": {
+    "ASSEMBLED_PCB_COMPONENT": 156,
+    "DNP": 2,
+    "COPPER_TESTPOINT": 4,
+    "WIREPAD_NONPURCHASED": 2
+  },
+  "engineering_requirements": [
+    {
+      "id": "H9-MFG-01",
+      "title": "受控文件与加工入口",
+      "engineering_instruction": "按冻结 H1G 清单加工；主/音板使用 H1G normalized-final，麦板使用明确继承 H1E ZIP。未经版本升级不得修改电路、单板形、安装孔、器件身份/位置。原始导出与规范化派生都保留。",
+      "official_capability_support": "CPL 官方要求位号、mm 坐标、面别、角度；本包有真实原生派生表，尚未与生产机库对齐。",
+      "official_source_ids": [
+        "JLC-pick-place"
+      ],
+      "factory_confirmation_required": "收件清单/版本/4板用量与所有代料先书面确认；工厂 CAM 工程补偿后返回差异及校验和。",
+      "factory_approved": false,
+      "status": "ENGINEERING_SPECIFIED_FACTORY_REVIEW_OPEN"
+    },
+    {
+      "id": "H9-MFG-02",
+      "title": "材料、层叠、板厚、表面",
+      "engineering_instruction": "Main/Audio：6层，JLC06161H-3313 候选，成品1.6mm，外1oz/内0.5oz；L2/L5连续GND，L3/L4为信号且彼此无地隔。Mic：2层、1.0mm、外1oz。四板指定绿色阻焊/ENIG候选；不可擅换黑白油、2oz或HASL。",
+      "official_capability_support": "官方当前列出该3313层叠、6层受控阻抗与对应铜厚；绿色1oz桥距支持0.10mm。",
+      "official_source_ids": [
+        "JLC-stackup",
+        "JLC-rigid-capabilities"
+      ],
+      "factory_confirmation_required": "确认实际材料牌号/Tg/Dk/Df、成品铜厚和板厚公差、ENIG厚度及环保等级。原生11层铜/介质字段和1.5384mm，不把它替代成品1.6mm控制；原生阻焊Er/厚度模板不是材料证书。",
+      "factory_approved": false,
+      "status": "ENGINEERING_SPECIFIED_FACTORY_REVIEW_OPEN"
+    },
+    {
+      "id": "H9-MFG-03",
+      "title": "USB差分阻抗与测试券",
+      "engineering_instruction": "Main USB_DP/DM_CONN及USB_DP/DM至U1：目标90Ω±10%。共同D1→R段Bottom 0.127mm宽/0.15494mm边距，L5参考；保留原Top支路及其L2参考。要求与实板同压合/铜/阻焊的外层差分测试券，记录TDR曲线、实测值、范围、批次和coupon对应层。",
+      "official_capability_support": "官方受控阻抗能力为±10%，有阻抗计算/测试券TDR流程；能力页面并非本版接受。",
+      "official_source_ids": [
+        "JLC-rigid-capabilities",
+        "JLC-impedance-calculator-guide",
+        "JLC-impedance-testing"
+      ],
+      "factory_confirmation_required": "厂家按真实叠层评估现W/S，明确蚀刻补偿及测试券W/S；任何需改成品几何/线间距的建议先回工程审。端口分叉/ESD焊盘/局部扇出非均匀，测试券通过不能替代整通道SI测试。",
+      "factory_approved": false,
+      "status": "ENGINEERING_SPECIFIED_FACTORY_REVIEW_OPEN"
+    },
+    {
+      "id": "H9-MFG-04",
+      "title": "过孔填孔盖铜与分类",
+      "engineering_instruction": "Main198孔和Audio172孔按 actual-via-process-list.csv：非导电树脂填孔、磨平、电镀盖铜。不是绿油塞孔/仅盖油。Mic各2普通via另议盖油；J201/J301手焊PTH及所有器件PTH/NPTH绝不填塞。",
+      "official_capability_support": "官方6层及以上支持树脂填孔盖铜、孔径0.15–0.55mm；当前0.2032/0.3048mm属于能力范围，小焊盘/小孔仍可能收费。",
+      "official_source_ids": [
+        "JLC-via-covering",
+        "JLC-rigid-capabilities"
+      ],
+      "factory_confirmation_required": "逐孔核对钻径、盖铜平整/凹陷、孔壁镀铜最低/平均值和验收截面；页面18µm为平均孔铜，不能作为最小保证。确认POFV、普通PTH/NPTH三类独立处理并返图。",
+      "factory_approved": false,
+      "status": "ENGINEERING_SPECIFIED_FACTORY_REVIEW_OPEN"
+    },
+    {
+      "id": "H9-MFG-05",
+      "title": "孔、槽、边框和分板",
+      "engineering_instruction": "以实际GKO和DRL加工。Main50×40且后两角2×2倒角；Audio32×25；Mic6×8。J1四1.2×0.6mm plated slots与两Ø0.71NPTH保留；SW4两2×1mm plated slots保留；不能删定位孔解决加工。",
+      "official_capability_support": "官方区分普通PTH/via/NPTH公差及最小孔距；当前槽长宽比2:1。",
+      "official_source_ids": [
+        "JLC-rigid-capabilities"
+      ],
+      "factory_confirmation_required": "声明Excellon孔径是设计成孔要求，确认钻头补偿/成品公差；若Ø.71定位孔或小麦焊孔需收紧公差，先核接插件实体/线股径再报价。总PTH文件已包含via，via-only是工艺参考子集，禁止再钻一次。",
+      "factory_approved": false,
+      "status": "ENGINEERING_SPECIFIED_FACTORY_REVIEW_OPEN"
+    },
+    {
+      "id": "H9-MFG-06",
+      "title": "铜线、阻焊和数值边界",
+      "engineering_instruction": "一般信号4mil/4mil工程规则；不以此降低USB公共间距或已定功率线宽。真实Main/Audio外铜按1oz；不将内0.5oz当等载流。SMD阻焊1:1，绿色1oz桥≥0.10mm、开窗至异网铜≥0.09mm。",
+      "official_capability_support": "官网多层1oz线/距最低0.09/0.09mm、via孔到异网铜0.20mm；via环规则与器件PTH环规则不同，不能混用。",
+      "official_source_ids": [
+        "JLC-rigid-capabilities"
+      ],
+      "factory_confirmation_required": "接受真实量化坐标和制造公差后再审最紧处；当前CAM名义间距合格不是蚀刻/对位保证。不得自动删窄桥、放大mask或缩细功率颈部而不回传差异。",
+      "factory_approved": false,
+      "status": "ENGINEERING_SPECIFIED_FACTORY_REVIEW_OPEN"
+    },
+    {
+      "id": "H9-MFG-07",
+      "title": "钢网、EP和焊膏转印",
+      "engineering_instruction": "以当前GTP/GBP为几何基线；U101.33单窗面积5.0175104mm²约64%铜land，U102.21单窗1.8496544mm²约64%；U1.41为九分铜land/九窗，不误算每窗仅11%覆盖。麦每铜盘.60×.54、开口.55×.49，无穿板声孔。",
+      "official_capability_support": "TI指出EP印满可能浮件，厚度与开口共同决定焊膏量，要求结合工艺与最敏感器件温度曲线。0.10mm仅本工程分析基准，并非已批准钢网厚度。",
+      "official_source_ids": [
+        "TI-QFN-SON-SLUA271C",
+        "JLC-assembly-capabilities"
+      ],
+      "factory_confirmation_required": "按U101 0.4mm脚距及所有双面器件提供钢网厚度/阶梯/切割/电抛光、开口面积比、EP是否分窗、合金粒度、SPI目标、空洞标准与MSL/回流温度/次数方案；任何EP/窗变更返图审核。",
+      "factory_approved": false,
+      "status": "ENGINEERING_SPECIFIED_FACTORY_REVIEW_OPEN"
+    },
+    {
+      "id": "H9-MFG-08",
+      "title": "DNP与禁止打膏位置",
+      "engineering_instruction": "默认C13/R19不装；本批建议首样也不打膏，须厂家从原钢网候选显式生成去除这四个窗的派生并返图/SHA，当前冻结CAM仍含四窗，未声称已去除。4铜TP和J201/J301焊线PTH无膏，禁止自动补窗。",
+      "official_capability_support": "PCB/钢网/贴装BOM分属不同文件，DNP不自动消除钢网窗。",
+      "official_source_ids": [
+        "JLC-pick-place",
+        "TI-QFN-SON-SLUA271C"
+      ],
+      "factory_confirmation_required": "确认DNP stencil overlay、首件目检和实装BOM；若需预留锡量采用别的方案须明确批准，不把空位误当漏装。",
+      "factory_approved": false,
+      "status": "ENGINEERING_SPECIFIED_FACTORY_REVIEW_OPEN"
+    },
+    {
+      "id": "H9-MFG-09",
+      "title": "双面位置、极性与机器角度",
+      "engineering_instruction": "提供164原生实例表、156实装件位置及pin1复核表；坐标单位mm、板本地基准和面别保留。不要对Bottom盲套镜像或180减角。当前是native origin/rotation，不承诺均为真吸取中心或机库零角。",
+      "official_capability_support": "CPL官方定义mm中心、面别和逆时针正角；当前双面装配由Standard PCBA支持。",
+      "official_source_ids": [
+        "JLC-pick-place",
+        "JLC-assembly-capabilities"
+      ],
+      "factory_confirmation_required": "厂家逐位号将MPN/封装/吸取中心、0°/底面规则及pin1/二极管/LED极性与装配图对齐，返上下视图。J1、SW4、MIC101/102与所有IC必须人工交叉确认；不可只凭DRC或C号。",
+      "factory_approved": false,
+      "status": "ENGINEERING_SPECIFIED_FACTORY_REVIEW_OPEN"
+    },
+    {
+      "id": "H9-MFG-10",
+      "title": "拼板、轨道、Fiducial及夹具",
+      "engineering_instruction": "四板均有双面件；要求Standard PCBA或等效双面能力。单板尺寸保持，Main/Audio各自拼板，左右Mic可同一已区分位置的专用面板。工程初值≥70×70mm、≤250×250mm，约5mm工艺边、Ø2工具孔、Ø1基准点；具体拼板图未生成。",
+      "official_capability_support": "当前官方Standard双面且面板最小70×70mm；工艺边指引给5mm轨道、2mm工具孔、1mm基准点。旧1.152mm工具孔教程不与当前推荐混作统一必须值。",
+      "official_source_ids": [
+        "JLC-assembly-capabilities",
+        "JLC-process-edges",
+        "JLC-panelization"
+      ],
+      "factory_confirmation_required": "厂家出面板/支撑/桥位/分板方式、数量和面板CPL转换。避ESP天线边、FFC/USB开口、Mic顶声口与4线焊接区，不得改变单板铜或安装尺寸。禁止把板上安装孔当唯一传送定位、或默认6×8小板可散板机贴。",
+      "factory_approved": false,
+      "status": "ENGINEERING_SPECIFIED_FACTORY_REVIEW_OPEN"
+    },
+    {
+      "id": "H9-MFG-11",
+      "title": "双面焊接顺序与麦小板工装",
+      "engineering_instruction": "Main Top28/Bottom58；Audio Top12/Bottom54；每Mic上MIC/下C0G各1件。供评审的顺序为底面小件→顶面，重/通孔接插件末序补焊或受支撑回流；这是候选不是已验证工艺。",
+      "official_capability_support": "官方Standard双面能力不代表当前零件能承受任意双回流，实际温度按焊膏/器件MSL及原厂曲线。",
+      "official_source_ids": [
+        "JLC-assembly-capabilities",
+        "TI-QFN-SON-SLUA271C"
+      ],
+      "factory_confirmation_required": "确认托盘支点不压背面C0G/天线模块；麦声口不能吸取、进清洗液/胶/锡屑。Mic四PTH手焊后做线束卸力、显微镜/声口检查；激光/铣分板防粉尘。锁定实际线股与焊点凸起，不用板厚名义值证明夹具适配。",
+      "factory_approved": false,
+      "status": "ENGINEERING_SPECIFIED_FACTORY_REVIEW_OPEN"
+    },
+    {
+      "id": "H9-MFG-12",
+      "title": "检验、返图与放行",
+      "engineering_instruction": "要求净表电测、AOI、细间距/EP X-ray或可接受替代、SPI和首件极性确认；返工不可磨去Mic声口或天线净空。保留Main J1及两Mic共3条原理图ATTRMATCHCODE警告，不能压掉当消除。",
+      "official_capability_support": "官网列Standard SPI/AOI及部分器件X-ray能力，具体覆盖须协商；无采购记录证明本单会执行。",
+      "official_source_ids": [
+        "JLC-assembly-capabilities",
+        "JLC-impedance-testing"
+      ],
+      "factory_confirmation_required": "先返DFM+阻抗/填孔/钢网/拼板/位置图确认，再制造首件；实际通电与语音验收沿原34+8编号，不由本表代签。",
+      "factory_approved": false,
+      "status": "ENGINEERING_SPECIFIED_FACTORY_REVIEW_OPEN"
+    }
+  ],
+  "official_sources": {
+    "JLC-rigid-capabilities": {
+      "id": "JLC-rigid-capabilities",
+      "url": "https://jlcpcb.com/capabilities/pcb-capabilities",
+      "resolved_url": "https://jlcpcb.com/capabilities/pcb-capabilities",
+      "retrieved_utc": "2026-12-06T15:12:42.231916+00:00",
+      "http_status": 200,
+      "path": "verification/h9/manufacturing/sources/JLC-rigid-capabilities.html",
+      "sha256": "92f8865c43b21e8d1adbce923a7728d899c917442f81949d7ad5b50bfd33ec3f",
+      "text_path": "verification/h9/manufacturing/sources/JLC-rigid-capabilities.txt",
+      "text_sha256": "1f1f972a47a6a9b23612420082b68b6b0acf96440e92c8ec5119b954e82f976f"
+    },
+    "JLC-assembly-capabilities": {
+      "id": "JLC-assembly-capabilities",
+      "url": "https://jlcpcb.com/capabilities/pcb-assembly-capabilities",
+      "resolved_url": "https://jlcpcb.com/capabilities/pcb-assembly-capabilities",
+      "retrieved_utc": "2026-12-06T15:12:42.233915+00:00",
+      "http_status": 200,
+      "path": "verification/h9/manufacturing/sources/JLC-assembly-capabilities.html",
+      "sha256": "45799e9bb2ba415cc9f338d761a5822cd72349c5acf73f3da8ec776588a45ebe",
+      "text_path": "verification/h9/manufacturing/sources/JLC-assembly-capabilities.txt",
+      "text_sha256": "67421328280d975d5e27688c2cf90c9e1f8c9e0ca5939f310ead9fd83feba9d5"
+    },
+    "JLC-stackup": {
+      "id": "JLC-stackup",
+      "url": "https://jlcpcb.com/impedance",
+      "resolved_url": "https://jlcpcb.com/impedance",
+      "retrieved_utc": "2026-12-06T15:12:42.234919+00:00",
+      "http_status": 200,
+      "path": "verification/h9/manufacturing/sources/JLC-stackup.html",
+      "sha256": "d3b76e2325457d381dbfe1163e83635981e9e1829f83ae817b45dc5f69ed09e2",
+      "text_path": "verification/h9/manufacturing/sources/JLC-stackup.txt",
+      "text_sha256": "42fac0337b790268957ee1ed146a10c63722c6714b112fc3b5348f7c06cb4333"
+    },
+    "JLC-via-covering": {
+      "id": "JLC-via-covering",
+      "url": "https://jlcpcb.com/help/article/pcb-via-covering",
+      "resolved_url": "https://jlcpcb.com/help/article/pcb-via-covering",
+      "retrieved_utc": "2026-12-06T15:12:42.235919+00:00",
+      "http_status": 200,
+      "path": "verification/h9/manufacturing/sources/JLC-via-covering.html",
+      "sha256": "2fe943e7754aaad903983edf80a2d4029027ab896b321d4db4711bea8b92daad",
+      "text_path": "verification/h9/manufacturing/sources/JLC-via-covering.txt",
+      "text_sha256": "6643d32b8d47ab79c6ce631821a08f9cc622a5726c294bdece4b85a1f42e6ac3"
+    },
+    "JLC-impedance-calculator-guide": {
+      "id": "JLC-impedance-calculator-guide",
+      "url": "https://jlcpcb.com/help/article/user-guide-to-the-jlcpcb-impedance-calculator",
+      "resolved_url": "https://jlcpcb.com/help/article/user-guide-to-the-jlcpcb-impedance-calculator",
+      "retrieved_utc": "2026-12-06T15:12:42.235919+00:00",
+      "http_status": 200,
+      "path": "verification/h9/manufacturing/sources/JLC-impedance-calculator-guide.html",
+      "sha256": "d8d2f23dc4969400f3e4f68b52711081a54585c971eaba78c40dcc3cdd61e90a",
+      "text_path": "verification/h9/manufacturing/sources/JLC-impedance-calculator-guide.txt",
+      "text_sha256": "3a4d6632891d83211a1e46523516f1280c96d6f4c1acf9bd4b2e95a105a87e00"
+    },
+    "JLC-impedance-testing": {
+      "id": "JLC-impedance-testing",
+      "url": "https://jlcpcb.com/blog/pcb-impedance-testing",
+      "resolved_url": "https://jlcpcb.com/blog/pcb-impedance-testing",
+      "retrieved_utc": "2026-12-06T15:12:44.880304+00:00",
+      "http_status": 200,
+      "path": "verification/h9/manufacturing/sources/JLC-impedance-testing.html",
+      "sha256": "3f3bb991f53b14e8c1fb83cb705ed909473aa52948e23090a399e5953eac32f0",
+      "text_path": "verification/h9/manufacturing/sources/JLC-impedance-testing.txt",
+      "text_sha256": "dc8a3da884e4d4b5019053f1e5dca06bd8b2061560e82a237afdce876688b997"
+    },
+    "JLC-pick-place": {
+      "id": "JLC-pick-place",
+      "url": "https://jlcpcb.com/help/article/pick-place-file-for-pcb-assembly",
+      "resolved_url": "https://jlcpcb.com/help/article/pick-place-file-for-pcb-assembly",
+      "retrieved_utc": "2026-12-06T15:12:44.987163+00:00",
+      "http_status": 200,
+      "path": "verification/h9/manufacturing/sources/JLC-pick-place.html",
+      "sha256": "589a37764f1298132ae0268dde0f0947ef37f056916907f53a4a3d42b01e27e3",
+      "text_path": "verification/h9/manufacturing/sources/JLC-pick-place.txt",
+      "text_sha256": "8a3e901d1ff70bfc377d3b64013dbf2420fad1ac1441e918fe9d6d141dd484d7"
+    },
+    "JLC-process-edges": {
+      "id": "JLC-process-edges",
+      "url": "https://jlcpcb.com/help/article/specifications-for-adding-process-edges-and-positioning-holes",
+      "resolved_url": "https://jlcpcb.com/help/article/specifications-for-adding-process-edges-and-positioning-holes",
+      "retrieved_utc": "2026-12-06T15:12:45.267443+00:00",
+      "http_status": 200,
+      "path": "verification/h9/manufacturing/sources/JLC-process-edges.html",
+      "sha256": "4647a3b90bb966acd93dffc1b90460e65090ba98571b5446e1c429b70852ed96",
+      "text_path": "verification/h9/manufacturing/sources/JLC-process-edges.txt",
+      "text_sha256": "270444f502d2b61f94431e12a8a15aded8f24d846633ec70838c1a8991de8cfa"
+    },
+    "JLC-panelization": {
+      "id": "JLC-panelization",
+      "url": "https://jlcpcb.com/help/article/pcb-panelization",
+      "resolved_url": "https://jlcpcb.com/help/article/pcb-panelization",
+      "retrieved_utc": "2026-12-06T15:12:45.300524+00:00",
+      "http_status": 200,
+      "path": "verification/h9/manufacturing/sources/JLC-panelization.html",
+      "sha256": "3594df8c9344053305b5dca1ce9e863d148b29dac6ea8727e869a4f62bed22e6",
+      "text_path": "verification/h9/manufacturing/sources/JLC-panelization.txt",
+      "text_sha256": "dbc1db07990b4ccf2f1a000947df6769a656c011afe4ebc98e67a9346cd8d753"
+    },
+    "TI-QFN-SON-SLUA271C": {
+      "id": "TI-QFN-SON-SLUA271C",
+      "url": "https://www.ti.com/lit/an/slua271c/slua271c.pdf",
+      "resolved_url": "https://www.ti.com/lit/an/slua271c/slua271c.pdf",
+      "retrieved_utc": "2026-12-06T15:12:46.067460+00:00",
+      "http_status": 200,
+      "path": "verification/h9/manufacturing/sources/TI-QFN-SON-SLUA271C.pdf",
+      "sha256": "4693fd4df14f57f67088d881b9509a56db4a084a333caac53f81bc5c800b23ce"
+    }
+  },
+  "original_34_ids_unchanged": [
+    "H0-TOOL-01",
+    "H0-SRC-01",
+    "H0-PART-01",
+    "H0-MECH-01",
+    "H0-IF-01",
+    "H1-SCH-01",
+    "H1-PIN-01",
+    "H1-PWR-01",
+    "H1-AUD-01",
+    "H1-ERC-01",
+    "H2-LAY-01",
+    "H2-DRC-01",
+    "H2-MECH-01",
+    "H3-ENG-01",
+    "H3-LIC-01",
+    "H3-MESH-01",
+    "H3-VIS-01",
+    "HW-DES-01",
+    "HW-DES-02",
+    "HW-DES-03",
+    "HW-DES-04",
+    "HW-DES-05",
+    "HW-DES-06",
+    "H4-PKG-01",
+    "H4-JLC-01",
+    "F1-FW-01",
+    "F1-NET-01",
+    "HW-PWR-01",
+    "HW-THM-01",
+    "HW-AUD-01",
+    "HW-WAKE-01",
+    "HW-LAT-01",
+    "HW-MECH-01",
+    "HW-SYS-01"
+  ],
+  "original_8_manual_ids_unchanged": [
+    "MAN-AI-03",
+    "MAN-AI-06",
+    "MAN-AI-07",
+    "MAN-AI-09",
+    "MAN-OPS-01",
+    "MAN-OPS-02",
+    "MAN-OPS-05",
+    "MAN-VIS-04"
+  ],
+  "warnings_retained": {
+    "MainPower": [
+      {
+        "type": "warn",
+        "rule": "ATTRMATCHCODE",
+        "primitives": [
+          {
+            "primitiveId": "08ab8a225fccfcfc",
+            "sheet": "73a86dbe8b4f1e6a",
+            "name": "J1($1I49)"
+          }
+        ]
+      }
+    ],
+    "AudioFrontEnd": [],
+    "MicLeft_inherited": [
+      {
+        "type": "warn",
+        "rule": "ATTRMATCHCODE",
+        "primitives": [
+          {
+            "primitiveId": "3952f0c77e71dda8",
+            "sheet": "d3f9292078e8b449",
+            "name": "MIC101($1I1)"
+          }
+        ]
+      }
+    ],
+    "MicRight_inherited": [
+      {
+        "type": "warn",
+        "rule": "ATTRMATCHCODE",
+        "primitives": [
+          {
+            "primitiveId": "c4290d300ffb523b",
+            "sheet": "290698c2beb1cc57",
+            "name": "MIC102($1I1)"
+          }
+        ]
+      }
+    ]
+  },
+  "source_binding_notes": [
+    "CAPABILITY_SUPPORT is not quotation/order/DFM acceptance.",
+    "All engineering choices requiring factory process input remain explicitly unapproved.",
+    "H1G PCB designs, current normalized CAM, and all historical failure evidence unchanged."
+  ]
+}

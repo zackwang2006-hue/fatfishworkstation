@@ -1,0 +1,22 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { DatabaseSync } from 'node:sqlite';
+import { createHash } from 'node:crypto';
+import { mkdirSync, mkdtempSync, readFileSync, writeFileSync, existsSync } from 'node:fs';
+import { join, resolve } from 'node:path';
+import { snapshotBeforeUpgrade } from './snapshot-before-upgrade.mjs';
+test('pre-upgrade snapshot keeps old schema/epoch/history, validates files, and refuses reuse', () => {
+  const evidence = resolve('foundation/evidence/private'); mkdirSync(evidence,{recursive:true});
+  const root=mkdtempSync(join(evidence,'upgrade-snapshot-')), source=join(root,'source');mkdirSync(source);
+  const bytes=Buffer.from('图片占位测试'), id=createHash('sha256').update(bytes).digest('hex');mkdirSync(join(source,'attachments','objects'),{recursive:true});writeFileSync(join(source,'attachments','objects',id),bytes);
+  const db=new DatabaseSync(join(source,'jingjing.sqlite'));
+  db.exec("CREATE TABLE metadata(key TEXT,value TEXT); INSERT INTO metadata VALUES('epoch','unchanged'); CREATE TABLE records(id TEXT,title TEXT); INSERT INTO records VALUES('one','旧日程'); CREATE TABLE attachments(id TEXT,size INTEGER,status TEXT); PRAGMA user_version=2;");
+  db.prepare('INSERT INTO attachments VALUES(?,?,?)').run(id,bytes.length,'complete');
+  const report=snapshotBeforeUpgrade(source,join(root,'snapshot'));
+  assert.equal(report.schema,2);assert.equal(report.source_epoch,'unchanged');assert.equal(report.counts.records,1);assert.equal(report.attachments.length,1);
+  assert.deepEqual(readFileSync(join(report.destination,'attachments','objects',id)),bytes);assert(!existsSync(join(report.destination,'.snapshot-incomplete')));
+  assert.equal(db.prepare('PRAGMA user_version').get().user_version,2);assert.equal(db.prepare('SELECT title FROM records').get().title,'旧日程');
+  assert.throws(()=>snapshotBeforeUpgrade(source,report.destination),/DESTINATION_EXISTS/);
+  writeFileSync(join(source,'attachments','objects',id),'corrupt');assert.throws(()=>snapshotBeforeUpgrade(source,join(root,'bad')),/ATTACHMENT_INTEGRITY_FAILED/);
+  assert(existsSync(join(root,'bad','.snapshot-incomplete')));db.close();
+});

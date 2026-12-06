@@ -1,0 +1,1392 @@
+{
+  "status": "AUTHOR_CANDIDATE_PENDING_FULL_SERVICE_AND_INDEPENDENT_REVIEW",
+  "panel": "Audio-75x75",
+  "orientation": "A-up",
+  "panel_size_mm": [
+    75,
+    75,
+    1.6
+  ],
+  "source_bindings": [
+    {
+      "path": "mechanical/H11-panel-fixtures/runs/current04/Audio-75x75/A-up/fixture-report.json",
+      "sha256": "c6674dbf9d749afed62505ae7a0a51924773dee5b43251a5f4d56bdcd31be05e",
+      "bytes": 56588
+    },
+    {
+      "path": "mechanical/H11-panel-fixtures/runs/current04/Audio-75x75/A-up/locating_pin_0.step",
+      "sha256": "4fa6648990ccdfc9e70acb5df128f52f6eb74bcb17733a2e2663e838fc45e144",
+      "bytes": 5738
+    },
+    {
+      "path": "mechanical/H11-panel-fixtures/runs/current04/Audio-75x75/A-up/locating_pin_1.step",
+      "sha256": "fac49ce7ec966e0a1bddf930d92cfeffc21d190981969ba7858f9e19eef118f4",
+      "bytes": 17830
+    },
+    {
+      "path": "mechanical/H11-panel-fixtures/runs/current04/Audio-75x75/A-up/measured_thickness_shim_15.0.step",
+      "sha256": "7f84cd8572bd5e6cc5740fcc9971081f860c703b3011b085f220dee87876495b",
+      "bytes": 20178
+    },
+    {
+      "path": "mechanical/H11-panel-fixtures/runs/current04/Audio-75x75/A-up/measured_thickness_shim_60.0.step",
+      "sha256": "605dce6f36a6843c8223aac1ab655a29e143d7e062e9da8f1583077fd6818785",
+      "bytes": 20178
+    },
+    {
+      "path": "mechanical/H11-panel-fixtures/runs/current04/Audio-75x75/A-up/removable_upper_comb.step",
+      "sha256": "202476dfb3c6426541b83494477ebfd4567aa630082b83bd2d54e820b377d5f3",
+      "bytes": 157298
+    },
+    {
+      "path": "mechanical/H11-panel-fixtures/runs/current04/Audio-75x75/A-up/monolithic_lower_nest.step",
+      "sha256": "e86df06426809a6dd446234dc3f705ebee64f609fe02487cc026d93c06a49c1a",
+      "bytes": 300673
+    },
+    {
+      "path": "mechanical/H11-panel-fixtures/runs/current04/Audio-75x75/A-up/H10_panel_reference.step",
+      "sha256": "464042c40b34815c4eafb4e1b4412aab75ae5192ef2389c375a6ab7095e6c9ff",
+      "bytes": 117449
+    },
+    {
+      "path": "mechanical/H11-panel-fixtures/runs/current04/Audio-75x75/A-up/assembled_component_clearance_envelopes.step",
+      "sha256": "838552196f24f0ff8aa69ff8997c1813517112a0981592fc1a3fd79630156a0e",
+      "bytes": 1136168
+    },
+    {
+      "path": "mechanical/H11-panel-fixtures/runs/current04/Audio-75x75/A-up/continuous_tool_sweeps.step",
+      "sha256": "8b509310383e9842baf0c7143c4712c794272553a3e4264b84305226a60dd82e",
+      "bytes": 6353426
+    }
+  ],
+  "references": {
+    "H10_panel_reference": {
+      "path": "mechanical/H11-panel-fixtures/runs/current04/Audio-75x75/A-up/H10_panel_reference.step",
+      "sha256": "464042c40b34815c4eafb4e1b4412aab75ae5192ef2389c375a6ab7095e6c9ff",
+      "bytes": 117449
+    },
+    "assembled_component_clearance_envelopes": {
+      "path": "mechanical/H11-panel-fixtures/runs/current04/Audio-75x75/A-up/assembled_component_clearance_envelopes.step",
+      "sha256": "838552196f24f0ff8aa69ff8997c1813517112a0981592fc1a3fd79630156a0e",
+      "bytes": 1136168
+    },
+    "continuous_tool_sweeps": {
+      "path": "mechanical/H11-panel-fixtures/runs/current04/Audio-75x75/A-up/continuous_tool_sweeps.step",
+      "sha256": "8b509310383e9842baf0c7143c4712c794272553a3e4264b84305226a60dd82e",
+      "bytes": 6353426
+    }
+  },
+  "exports": [
+    {
+      "name": "locating_pin_0",
+      "role": "custom_drawing_part",
+      "note": "",
+      "step": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Audio-75x75/A-up/locating_pin_0.step",
+        "sha256": "178096a9b92d9e25e5aea2e58b6c821c0737dd3a2294145304dfb0720352f43f",
+        "bytes": 10201
+      },
+      "stl": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Audio-75x75/A-up/locating_pin_0.stl",
+        "sha256": "0003545e1e9e0be53758d21c74bdea77957f9e443e60c1ad7abc7c060454c3bf",
+        "bytes": 63084
+      },
+      "valid": true,
+      "solids": 1,
+      "STL_is_volume": true,
+      "STL_components": 1,
+      "volume_mm3": 79.8340543382551,
+      "bbox_mm": [
+        8.0,
+        1.85,
+        -21.95,
+        12.0,
+        5.85,
+        0.4
+      ]
+    },
+    {
+      "name": "locating_pin_1",
+      "role": "custom_drawing_part",
+      "note": "",
+      "step": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Audio-75x75/A-up/locating_pin_1.step",
+        "sha256": "5590e3c381a5c8ac59f1250c4225e0daa9cc4f8ba430ac6bec231d91699bdaa7",
+        "bytes": 38052
+      },
+      "stl": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Audio-75x75/A-up/locating_pin_1.stl",
+        "sha256": "15bd1926a1cbc4a767c647f6909bb0ca19865dbfea457cb53838155fb2d67079",
+        "bytes": 52684
+      },
+      "valid": true,
+      "solids": 1,
+      "STL_is_volume": true,
+      "STL_components": 1,
+      "volume_mm3": 77.37600572539043,
+      "bbox_mm": [
+        63.299999999999876,
+        1.85,
+        -21.95,
+        66.70000000000012,
+        5.85,
+        0.40000000000000013
+      ]
+    },
+    {
+      "name": "monolithic_lower_nest",
+      "role": "fixture",
+      "note": "",
+      "step": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Audio-75x75/A-up/monolithic_lower_nest.step",
+        "sha256": "fbbd63ec193cd63cd2c0c1bc1d112a0ec019c96049a2ed0c6c4debc3243d1984",
+        "bytes": 369920
+      },
+      "stl": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Audio-75x75/A-up/monolithic_lower_nest.stl",
+        "sha256": "d9cbc58c07a7310a3fa97ba658ec111cb7da56b8123fd9a6dce0be91da95d4b3",
+        "bytes": 489484
+      },
+      "valid": true,
+      "solids": 1,
+      "STL_is_volume": true,
+      "STL_components": 1,
+      "volume_mm3": 50385.481087676846,
+      "bbox_mm": [
+        -12.0,
+        -12.0,
+        -22.0,
+        87.0,
+        87.0,
+        2.5
+      ]
+    },
+    {
+      "name": "removable_upper_comb",
+      "role": "fixture",
+      "note": "",
+      "step": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Audio-75x75/A-up/removable_upper_comb.step",
+        "sha256": "c85841b97dd1c8521a0f244eb1a570e8b926016a6850ec54dcbe0844e4c64a10",
+        "bytes": 172352
+      },
+      "stl": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Audio-75x75/A-up/removable_upper_comb.stl",
+        "sha256": "b2aa32147128f78da0b75bbe9cc54ee6786aa9d397dc404f2d4e2ca3ce1c63a8",
+        "bytes": 72684
+      },
+      "valid": true,
+      "solids": 1,
+      "STL_is_volume": true,
+      "STL_components": 1,
+      "volume_mm3": 1381.8463778490016,
+      "bbox_mm": [
+        11.0,
+        -9.0,
+        0.0,
+        64.0,
+        44.3,
+        7.0
+      ]
+    },
+    {
+      "name": "bottom_retaining_plate_with_feet",
+      "role": "fixture",
+      "note": "",
+      "step": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Audio-75x75/A-up/bottom_retaining_plate_with_feet.step",
+        "sha256": "aa05cd8b4888cbe9c12735ab75515f312200f53ed8640f2408cf5336fc507015",
+        "bytes": 123630
+      },
+      "stl": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Audio-75x75/A-up/bottom_retaining_plate_with_feet.stl",
+        "sha256": "e1cbc17f5ce10043745afbfbebdcb72852773193412a76ec0a79a0e8fd0cf11f",
+        "bytes": 321884
+      },
+      "valid": true,
+      "solids": 1,
+      "STL_is_volume": true,
+      "STL_components": 1,
+      "volume_mm3": 21738.319559347543,
+      "bbox_mm": [
+        -12.0,
+        -12.0,
+        -32.0,
+        87.0,
+        87.0,
+        -22.0
+      ]
+    },
+    {
+      "name": "measured_thickness_shim_15.0",
+      "role": "setup_shim",
+      "note": "",
+      "step": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Audio-75x75/A-up/measured_thickness_shim_15.0.step",
+        "sha256": "34c97760a91f02f8cf2c01515b0525c2eaf4ca3aff3cb5bdd0e46e7325e9ef5c",
+        "bytes": 20205
+      },
+      "stl": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Audio-75x75/A-up/measured_thickness_shim_15.0.stl",
+        "sha256": "10ba0a85164c17b52b0d8b5d2f0de8c358bd94a94cd6dd6d03cd587d5c4ae2f4",
+        "bytes": 32484
+      },
+      "valid": true,
+      "solids": 1,
+      "STL_is_volume": true,
+      "STL_components": 1,
+      "volume_mm3": 13.460398615563069,
+      "bbox_mm": [
+        12.0,
+        -8.0,
+        2.5,
+        18.0,
+        -2.0,
+        3.0
+      ]
+    },
+    {
+      "name": "measured_thickness_shim_60.0",
+      "role": "setup_shim",
+      "note": "",
+      "step": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Audio-75x75/A-up/measured_thickness_shim_60.0.step",
+        "sha256": "b5cb1d85b1fcabab9b94e76cca8d2a096b1178a963f22d1d0238b5abca55ae1f",
+        "bytes": 20203
+      },
+      "stl": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Audio-75x75/A-up/measured_thickness_shim_60.0.stl",
+        "sha256": "0ccf2eb1afaed1c27a0046b90a36985f834fd6d3866af038e6cd64766a47bc09",
+        "bytes": 32484
+      },
+      "valid": true,
+      "solids": 1,
+      "STL_is_volume": true,
+      "STL_components": 1,
+      "volume_mm3": 13.460398615563061,
+      "bbox_mm": [
+        57.0,
+        -8.0,
+        2.5,
+        63.0,
+        -2.0,
+        3.0
+      ]
+    },
+    {
+      "name": "comb_screw_0",
+      "role": "purchased_hardware_envelope",
+      "note": "M3x0.5 standards define thread; cylindrical major/minor envelopes intentionally overlap mating nut. Not CAD thread qualification.",
+      "step": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Audio-75x75/A-up/comb_screw_0.step",
+        "sha256": "4f1c1386113e787b10f98f3bbd92c5dc6bd4488c4708e38407aba673d20ac2d4",
+        "bytes": 32483
+      },
+      "stl": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Audio-75x75/A-up/comb_screw_0.stl",
+        "sha256": "4ee3cb696da39fe2f1483ec6d5db231b347f947b7c626887f37bd04922527287",
+        "bytes": 64284
+      },
+      "valid": true,
+      "solids": 1,
+      "STL_is_volume": true,
+      "STL_components": 1,
+      "volume_mm3": 276.2959310398901,
+      "bbox_mm": [
+        12.25,
+        -7.75,
+        -22.5,
+        17.75,
+        -2.25,
+        10.5
+      ]
+    },
+    {
+      "name": "comb_washer_0",
+      "role": "purchased_hardware_envelope",
+      "note": "",
+      "step": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Audio-75x75/A-up/comb_washer_0.step",
+        "sha256": "ac6ee5089c9f95591102a96a6b9d7f3028bcdded6258f5c75af3feab4ec2d21e",
+        "bytes": 10435
+      },
+      "stl": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Audio-75x75/A-up/comb_washer_0.stl",
+        "sha256": "4c7235ef8aa70d1c3de890ca54675fd07c20e1d8ab42f5627a80b8d9225c3e8e",
+        "bytes": 63284
+      },
+      "valid": true,
+      "solids": 1,
+      "STL_is_volume": true,
+      "STL_components": 1,
+      "volume_mm3": 15.221016406642878,
+      "bbox_mm": [
+        11.5,
+        -8.5,
+        7.0,
+        18.5,
+        -1.5,
+        7.5
+      ]
+    },
+    {
+      "name": "captured_nut_0",
+      "role": "purchased_hardware_envelope",
+      "note": "M3x0.5 standards define thread; cylindrical major/minor envelopes intentionally overlap mating nut. Not CAD thread qualification.",
+      "step": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Audio-75x75/A-up/captured_nut_0.step",
+        "sha256": "0a9e589c69eed6108ffc0370ffc3004bb68d3817ecd84c6b5fd75a0871acfecb",
+        "bytes": 28429
+      },
+      "stl": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Audio-75x75/A-up/captured_nut_0.stl",
+        "sha256": "96bf7d5889cde803e829bc1654e441f13167452131de14d4dd44934b97f226ac",
+        "bytes": 32884
+      },
+      "valid": true,
+      "solids": 1,
+      "STL_is_volume": true,
+      "STL_components": 1,
+      "volume_mm3": 51.09247186378176,
+      "bbox_mm": [
+        11.824573519456793,
+        -7.750000000000002,
+        -21.85,
+        18.175426480543205,
+        -2.2499999999999996,
+        -19.45
+      ]
+    },
+    {
+      "name": "comb_screw_1",
+      "role": "purchased_hardware_envelope",
+      "note": "M3x0.5 standards define thread; cylindrical major/minor envelopes intentionally overlap mating nut. Not CAD thread qualification.",
+      "step": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Audio-75x75/A-up/comb_screw_1.step",
+        "sha256": "30ba384a2c09192774439fe2714cb8baf94bd5db0853d9ffcaf2b45d33d29616",
+        "bytes": 32477
+      },
+      "stl": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Audio-75x75/A-up/comb_screw_1.stl",
+        "sha256": "15ba6741c91335a53cde18a2eb26f139ca2b2008df487d78343281f1dfc4e8f3",
+        "bytes": 64284
+      },
+      "valid": true,
+      "solids": 1,
+      "STL_is_volume": true,
+      "STL_components": 1,
+      "volume_mm3": 276.2959310398901,
+      "bbox_mm": [
+        57.25,
+        -7.75,
+        -22.5,
+        62.75,
+        -2.25,
+        10.5
+      ]
+    },
+    {
+      "name": "comb_washer_1",
+      "role": "purchased_hardware_envelope",
+      "note": "",
+      "step": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Audio-75x75/A-up/comb_washer_1.step",
+        "sha256": "e95f4a98d43c10f32b71b1e87b3f5ba85132ddbc93af4675aed12227312ad827",
+        "bytes": 10507
+      },
+      "stl": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Audio-75x75/A-up/comb_washer_1.stl",
+        "sha256": "2cbaee5fd4dc8a1e1ed8ef2823cbe73fa0cbdbbad830fe111f766461a83f6f46",
+        "bytes": 63284
+      },
+      "valid": true,
+      "solids": 1,
+      "STL_is_volume": true,
+      "STL_components": 1,
+      "volume_mm3": 15.221016406642882,
+      "bbox_mm": [
+        56.5,
+        -8.5,
+        7.0,
+        63.5,
+        -1.5,
+        7.5
+      ]
+    },
+    {
+      "name": "captured_nut_1",
+      "role": "purchased_hardware_envelope",
+      "note": "M3x0.5 standards define thread; cylindrical major/minor envelopes intentionally overlap mating nut. Not CAD thread qualification.",
+      "step": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Audio-75x75/A-up/captured_nut_1.step",
+        "sha256": "bb6fe5412193f042c30acf94843f8085733b3ec658bd1650310f1c119f5a6be8",
+        "bytes": 28413
+      },
+      "stl": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Audio-75x75/A-up/captured_nut_1.stl",
+        "sha256": "05ea17453d6b3442bf847c723a0892c197167f79749870b5a5667f2333cb3e51",
+        "bytes": 32884
+      },
+      "valid": true,
+      "solids": 1,
+      "STL_is_volume": true,
+      "STL_components": 1,
+      "volume_mm3": 51.09247186378182,
+      "bbox_mm": [
+        56.82457351945679,
+        -7.750000000000002,
+        -21.85,
+        63.17542648054321,
+        -2.2499999999999996,
+        -19.45
+      ]
+    },
+    {
+      "name": "cover_screw_0",
+      "role": "purchased_hardware_envelope",
+      "note": "M3x0.5 standards define thread; cylindrical major/minor envelopes intentionally overlap mating nut. Not CAD thread qualification.",
+      "step": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Audio-75x75/A-up/cover_screw_0.step",
+        "sha256": "194bdd57d7046878a8de91c1bf3d6fb000103e8939fc25783d138d925a83b77d",
+        "bytes": 32528
+      },
+      "stl": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Audio-75x75/A-up/cover_screw_0.stl",
+        "sha256": "167f43c19b9e5fe686182d82ea5783e16e75a21027b138c3a0e0ba9e1b0d4375",
+        "bytes": 64284
+      },
+      "valid": true,
+      "solids": 1,
+      "STL_is_volume": true,
+      "STL_components": 1,
+      "volume_mm3": 134.9242616283454,
+      "bbox_mm": [
+        -8.75,
+        16.0,
+        -27.5,
+        -3.25,
+        21.5,
+        -14.5
+      ]
+    },
+    {
+      "name": "cover_top_washer_0",
+      "role": "purchased_hardware_envelope",
+      "note": "",
+      "step": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Audio-75x75/A-up/cover_top_washer_0.step",
+        "sha256": "ed51045c8cb67add2e5ca6e0307ed5569574a1bb9cc81bd3b20aa8928cd2d78f",
+        "bytes": 10489
+      },
+      "stl": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Audio-75x75/A-up/cover_top_washer_0.stl",
+        "sha256": "6551be2b1b2bae527c823bbd47b511271938922327c5a61e03033283fe818bdc",
+        "bytes": 63284
+      },
+      "valid": true,
+      "solids": 1,
+      "STL_is_volume": true,
+      "STL_components": 1,
+      "volume_mm3": 15.221016406642883,
+      "bbox_mm": [
+        -9.5,
+        15.25,
+        -18.0,
+        -2.5,
+        22.25,
+        -17.5
+      ]
+    },
+    {
+      "name": "cover_bottom_washer_0",
+      "role": "purchased_hardware_envelope",
+      "note": "",
+      "step": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Audio-75x75/A-up/cover_bottom_washer_0.step",
+        "sha256": "8dbff7373264886ef03425664c28e162204397abfb9a53605effb1c031ed6361",
+        "bytes": 10493
+      },
+      "stl": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Audio-75x75/A-up/cover_bottom_washer_0.stl",
+        "sha256": "6c09ff461a35878a7aa54285f93c523fa4320ec745d7c6bbdb400301f8664f6d",
+        "bytes": 63284
+      },
+      "valid": true,
+      "solids": 1,
+      "STL_is_volume": true,
+      "STL_components": 1,
+      "volume_mm3": 15.221016406642883,
+      "bbox_mm": [
+        -9.5,
+        15.25,
+        -24.5,
+        -2.5,
+        22.25,
+        -24.0
+      ]
+    },
+    {
+      "name": "cover_nut_0",
+      "role": "purchased_hardware_envelope",
+      "note": "M3x0.5 standards define thread; cylindrical major/minor envelopes intentionally overlap mating nut. Not CAD thread qualification.",
+      "step": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Audio-75x75/A-up/cover_nut_0.step",
+        "sha256": "c8d66b47bcbe9fb1c8e1b95da7a848f3853fa639aa7d50649537bbf7535a6039",
+        "bytes": 28389
+      },
+      "stl": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Audio-75x75/A-up/cover_nut_0.stl",
+        "sha256": "043f154df9e84d849b565d1cb89c6506a6408cb584a050a680d385eacee1f260",
+        "bytes": 32884
+      },
+      "valid": true,
+      "solids": 1,
+      "STL_is_volume": true,
+      "STL_components": 1,
+      "volume_mm3": 51.092471863781704,
+      "bbox_mm": [
+        -9.175426480543207,
+        15.999999999999998,
+        -26.9,
+        -2.824573519456793,
+        21.5,
+        -24.5
+      ]
+    },
+    {
+      "name": "cover_screw_1",
+      "role": "purchased_hardware_envelope",
+      "note": "M3x0.5 standards define thread; cylindrical major/minor envelopes intentionally overlap mating nut. Not CAD thread qualification.",
+      "step": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Audio-75x75/A-up/cover_screw_1.step",
+        "sha256": "7f26924dfbcddb70ba73b8d53990989951ca8ee1b460f186064fbccbc28ec8c7",
+        "bytes": 32602
+      },
+      "stl": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Audio-75x75/A-up/cover_screw_1.stl",
+        "sha256": "3148135e8aa65839da8b492d0ab29abfcfcda0e1ed5f799add93cb37be297bcb",
+        "bytes": 64284
+      },
+      "valid": true,
+      "solids": 1,
+      "STL_is_volume": true,
+      "STL_components": 1,
+      "volume_mm3": 134.92426162834536,
+      "bbox_mm": [
+        -8.75,
+        53.5,
+        -27.5,
+        -3.25,
+        59.0,
+        -14.5
+      ]
+    },
+    {
+      "name": "cover_top_washer_1",
+      "role": "purchased_hardware_envelope",
+      "note": "",
+      "step": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Audio-75x75/A-up/cover_top_washer_1.step",
+        "sha256": "cb21c72ee55cacebb53e43429dd948c49fbb310557bf846be3103146d928d135",
+        "bytes": 10493
+      },
+      "stl": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Audio-75x75/A-up/cover_top_washer_1.stl",
+        "sha256": "5fb0d07b701cc1055a7a18473e7fe94babc4f5e4803da1f8113115a1ac70ad3f",
+        "bytes": 63284
+      },
+      "valid": true,
+      "solids": 1,
+      "STL_is_volume": true,
+      "STL_components": 1,
+      "volume_mm3": 15.221016406642883,
+      "bbox_mm": [
+        -9.5,
+        52.75,
+        -18.0,
+        -2.5,
+        59.75,
+        -17.5
+      ]
+    },
+    {
+      "name": "cover_bottom_washer_1",
+      "role": "purchased_hardware_envelope",
+      "note": "",
+      "step": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Audio-75x75/A-up/cover_bottom_washer_1.step",
+        "sha256": "79ac6cb96702cfd8ac2cc0795f56bbaeeb8d3e293e96ea4987290bb636dfb75b",
+        "bytes": 10497
+      },
+      "stl": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Audio-75x75/A-up/cover_bottom_washer_1.stl",
+        "sha256": "6da33767c9b2ba993cb8ff8c4c6e366b26868d4a65ff80c143f369333e56253d",
+        "bytes": 63284
+      },
+      "valid": true,
+      "solids": 1,
+      "STL_is_volume": true,
+      "STL_components": 1,
+      "volume_mm3": 15.221016406642883,
+      "bbox_mm": [
+        -9.5,
+        52.75,
+        -24.5,
+        -2.5,
+        59.75,
+        -24.0
+      ]
+    },
+    {
+      "name": "cover_nut_1",
+      "role": "purchased_hardware_envelope",
+      "note": "M3x0.5 standards define thread; cylindrical major/minor envelopes intentionally overlap mating nut. Not CAD thread qualification.",
+      "step": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Audio-75x75/A-up/cover_nut_1.step",
+        "sha256": "19738be679b4ce53246e28d1074b4c378d359560a62d5ae12dc970217fc61d32",
+        "bytes": 28381
+      },
+      "stl": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Audio-75x75/A-up/cover_nut_1.stl",
+        "sha256": "fe6d6e8b94fd39b2441eb9d7a7af2c25bc8652556530655c5cb9fa001eabafc0",
+        "bytes": 32884
+      },
+      "valid": true,
+      "solids": 1,
+      "STL_is_volume": true,
+      "STL_components": 1,
+      "volume_mm3": 51.09247186378169,
+      "bbox_mm": [
+        -9.175426480543207,
+        53.5,
+        -26.9,
+        -2.824573519456793,
+        59.0,
+        -24.5
+      ]
+    },
+    {
+      "name": "cover_screw_2",
+      "role": "purchased_hardware_envelope",
+      "note": "M3x0.5 standards define thread; cylindrical major/minor envelopes intentionally overlap mating nut. Not CAD thread qualification.",
+      "step": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Audio-75x75/A-up/cover_screw_2.step",
+        "sha256": "0fbe07dc984b1c95dee46ccbc58863ed84ff8a3ffae7ae1578d4b3d7ed33eb30",
+        "bytes": 32575
+      },
+      "stl": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Audio-75x75/A-up/cover_screw_2.stl",
+        "sha256": "133d22cf1e2602a870ef8f6b4e17fc9ded50a201d6b99e715064f6f8d9bb5e0a",
+        "bytes": 64284
+      },
+      "valid": true,
+      "solids": 1,
+      "STL_is_volume": true,
+      "STL_components": 1,
+      "volume_mm3": 134.92426162834536,
+      "bbox_mm": [
+        78.25,
+        16.0,
+        -27.5,
+        83.75,
+        21.5,
+        -14.5
+      ]
+    },
+    {
+      "name": "cover_top_washer_2",
+      "role": "purchased_hardware_envelope",
+      "note": "",
+      "step": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Audio-75x75/A-up/cover_top_washer_2.step",
+        "sha256": "ee642555c6f18cdea03112d55b63b9168d83209a350d19281b769a8ba0f86b3b",
+        "bytes": 10493
+      },
+      "stl": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Audio-75x75/A-up/cover_top_washer_2.stl",
+        "sha256": "ee4a8a982474b033c181436f1e10d707ee9328dac64a6cde5ee5412efe8c2046",
+        "bytes": 63284
+      },
+      "valid": true,
+      "solids": 1,
+      "STL_is_volume": true,
+      "STL_components": 1,
+      "volume_mm3": 15.221016406642896,
+      "bbox_mm": [
+        77.5,
+        15.25,
+        -18.0,
+        84.5,
+        22.25,
+        -17.5
+      ]
+    },
+    {
+      "name": "cover_bottom_washer_2",
+      "role": "purchased_hardware_envelope",
+      "note": "",
+      "step": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Audio-75x75/A-up/cover_bottom_washer_2.step",
+        "sha256": "5e0b2edced0c0a96029cc759c676aba3ce3c89eef921af386606f3948c345021",
+        "bytes": 10497
+      },
+      "stl": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Audio-75x75/A-up/cover_bottom_washer_2.stl",
+        "sha256": "341062dcd318b5d0e9cc9b15f030e1f1c2d9c2bb7643b3de2555447d34bb2488",
+        "bytes": 63284
+      },
+      "valid": true,
+      "solids": 1,
+      "STL_is_volume": true,
+      "STL_components": 1,
+      "volume_mm3": 15.221016406642896,
+      "bbox_mm": [
+        77.5,
+        15.25,
+        -24.5,
+        84.5,
+        22.25,
+        -24.0
+      ]
+    },
+    {
+      "name": "cover_nut_2",
+      "role": "purchased_hardware_envelope",
+      "note": "M3x0.5 standards define thread; cylindrical major/minor envelopes intentionally overlap mating nut. Not CAD thread qualification.",
+      "step": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Audio-75x75/A-up/cover_nut_2.step",
+        "sha256": "e06535264417cedaabdb541ad26fea02050a4625e6e6ad71a25b6b468e4b8420",
+        "bytes": 28399
+      },
+      "stl": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Audio-75x75/A-up/cover_nut_2.stl",
+        "sha256": "c155205dfef8d8aa8bfb46322112d57d47d258b14fb65b17a859a1cc7e25b570",
+        "bytes": 32884
+      },
+      "valid": true,
+      "solids": 1,
+      "STL_is_volume": true,
+      "STL_components": 1,
+      "volume_mm3": 51.09247186378165,
+      "bbox_mm": [
+        77.82457351945679,
+        15.999999999999998,
+        -26.9,
+        84.17542648054321,
+        21.5,
+        -24.5
+      ]
+    },
+    {
+      "name": "cover_screw_3",
+      "role": "purchased_hardware_envelope",
+      "note": "M3x0.5 standards define thread; cylindrical major/minor envelopes intentionally overlap mating nut. Not CAD thread qualification.",
+      "step": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Audio-75x75/A-up/cover_screw_3.step",
+        "sha256": "ae897a887a04965df368499800e465c2252927f6ce1e7669682f8827eba15c89",
+        "bytes": 32595
+      },
+      "stl": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Audio-75x75/A-up/cover_screw_3.stl",
+        "sha256": "7f3d515247e6a235d577ec6ef9a2e8af6e8adc1a410061abc46ecb3438a89f75",
+        "bytes": 64284
+      },
+      "valid": true,
+      "solids": 1,
+      "STL_is_volume": true,
+      "STL_components": 1,
+      "volume_mm3": 134.92426162834536,
+      "bbox_mm": [
+        78.25,
+        53.5,
+        -27.5,
+        83.75,
+        59.0,
+        -14.5
+      ]
+    },
+    {
+      "name": "cover_top_washer_3",
+      "role": "purchased_hardware_envelope",
+      "note": "",
+      "step": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Audio-75x75/A-up/cover_top_washer_3.step",
+        "sha256": "b5c880364253cb6b5f95d419089dc07bace163fa8ff2bb112532d80d4e10ea3d",
+        "bytes": 10491
+      },
+      "stl": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Audio-75x75/A-up/cover_top_washer_3.stl",
+        "sha256": "d6c1524cd5dc7ef1d34008564103d4210cabb9ffcde0e7702644ad34dd9850bb",
+        "bytes": 63284
+      },
+      "valid": true,
+      "solids": 1,
+      "STL_is_volume": true,
+      "STL_components": 1,
+      "volume_mm3": 15.221016406642896,
+      "bbox_mm": [
+        77.5,
+        52.75,
+        -18.0,
+        84.5,
+        59.75,
+        -17.5
+      ]
+    },
+    {
+      "name": "cover_bottom_washer_3",
+      "role": "purchased_hardware_envelope",
+      "note": "",
+      "step": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Audio-75x75/A-up/cover_bottom_washer_3.step",
+        "sha256": "b64e0dc87a3d8ec0c756d702666704ac7f824e24af8cd19d043f2cdd699fd2a1",
+        "bytes": 10495
+      },
+      "stl": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Audio-75x75/A-up/cover_bottom_washer_3.stl",
+        "sha256": "a9a31aaa70e92f3839e87fc108836f8357dd190c0dda340a9f0366f1f28b5b5d",
+        "bytes": 63284
+      },
+      "valid": true,
+      "solids": 1,
+      "STL_is_volume": true,
+      "STL_components": 1,
+      "volume_mm3": 15.221016406642896,
+      "bbox_mm": [
+        77.5,
+        52.75,
+        -24.5,
+        84.5,
+        59.75,
+        -24.0
+      ]
+    },
+    {
+      "name": "cover_nut_3",
+      "role": "purchased_hardware_envelope",
+      "note": "M3x0.5 standards define thread; cylindrical major/minor envelopes intentionally overlap mating nut. Not CAD thread qualification.",
+      "step": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Audio-75x75/A-up/cover_nut_3.step",
+        "sha256": "fdb230984d915c35cc0508e24b3962649e2d2990053d908272cbbb82462e38d6",
+        "bytes": 28399
+      },
+      "stl": {
+        "path": "mechanical/H13-fixtures/runs/candidate01/Audio-75x75/A-up/cover_nut_3.stl",
+        "sha256": "98407d7cb51bada27dbe6e42fb1876bc246a019db8074ba7458113db9e9deea5",
+        "bytes": 32884
+      },
+      "valid": true,
+      "solids": 1,
+      "STL_is_volume": true,
+      "STL_components": 1,
+      "volume_mm3": 51.092471863781654,
+      "bbox_mm": [
+        77.82457351945679,
+        53.5,
+        -26.9,
+        84.17542648054321,
+        59.0,
+        -24.5
+      ]
+    }
+  ],
+  "assembly": {
+    "path": "mechanical/H13-fixtures/runs/candidate01/Audio-75x75/A-up/fixture-assembly.step",
+    "sha256": "bd34b6ac51f0112b63e61aa4eaab2a0720eff414296d8b2993ad3ab8873249c4",
+    "bytes": 2501132
+  },
+  "locators": [
+    {
+      "index": 0,
+      "xy_mm": [
+        10.0,
+        3.85
+      ],
+      "type": "round",
+      "guide_diameter_mm": 1.85,
+      "guide_bore_mm": 1.9,
+      "guide_z_mm": [
+        -19.9,
+        -1.6
+      ],
+      "flange_diameter_mm": 4,
+      "flange_z_mm": [
+        -21.95,
+        -19.95
+      ],
+      "pocket_z_mm": [
+        -22,
+        -19.9
+      ],
+      "axial_float_nominal_mm": 0.1,
+      "flange_width_flat_mm": null,
+      "pocket_flat_mm": null,
+      "procurement": "CUSTOM MACHINED DRAWING PART, no SKU",
+      "material": "Stainless steel candidate; grade/hardness/surface qualification pending"
+    },
+    {
+      "index": 1,
+      "xy_mm": [
+        65.0,
+        3.85
+      ],
+      "type": "relieved_diamond_keyed",
+      "guide_diameter_mm": 1.85,
+      "guide_bore_mm": 1.9,
+      "guide_z_mm": [
+        -19.9,
+        -1.6
+      ],
+      "flange_diameter_mm": 4,
+      "flange_z_mm": [
+        -21.95,
+        -19.95
+      ],
+      "pocket_z_mm": [
+        -22,
+        -19.9
+      ],
+      "axial_float_nominal_mm": 0.1,
+      "flange_width_flat_mm": 3.4,
+      "pocket_flat_mm": 3.6,
+      "procurement": "CUSTOM MACHINED DRAWING PART, no SKU",
+      "material": "Stainless steel candidate; grade/hardness/surface qualification pending"
+    }
+  ],
+  "comb_fastener_xy_mm": [
+    [
+      15.0,
+      -5
+    ],
+    [
+      60.0,
+      -5
+    ]
+  ],
+  "cover_fastener_xy_mm": [
+    [
+      -6,
+      18.75
+    ],
+    [
+      -6,
+      56.25
+    ],
+    [
+      81,
+      18.75
+    ],
+    [
+      81,
+      56.25
+    ]
+  ],
+  "machine_mount_xy_mm": [
+    [
+      -6,
+      -6
+    ],
+    [
+      81,
+      -6
+    ],
+    [
+      -6,
+      81
+    ],
+    [
+      81,
+      81
+    ]
+  ],
+  "contacts": [
+    {
+      "board": "panel_frame",
+      "patch_panel_xy_mm": [
+        13.0,
+        1.5,
+        17.0,
+        5
+      ],
+      "upper_plane_z_mm": 0,
+      "lower_plane_z_mm": -1.6,
+      "area_mm2": 14,
+      "paired_support": true
+    },
+    {
+      "board": "panel_frame",
+      "patch_panel_xy_mm": [
+        58.0,
+        1.5,
+        62.0,
+        5
+      ],
+      "upper_plane_z_mm": 0,
+      "lower_plane_z_mm": -1.6,
+      "area_mm2": 14,
+      "paired_support": true
+    },
+    {
+      "board": "AudioFrontEnd",
+      "patch_panel_xy_mm": [
+        22.9,
+        29.8,
+        24.1,
+        32.8
+      ],
+      "upper_plane_z_mm": 0,
+      "lower_plane_z_mm": -1.6,
+      "area_mm2": 3.600000000000004,
+      "paired_support": true
+    },
+    {
+      "board": "AudioFrontEnd",
+      "patch_panel_xy_mm": [
+        22.9,
+        41.3,
+        24.1,
+        44.3
+      ],
+      "upper_plane_z_mm": 0,
+      "lower_plane_z_mm": -1.6,
+      "area_mm2": 3.6000000000000085,
+      "paired_support": true
+    },
+    {
+      "board": "AudioFrontEnd",
+      "patch_panel_xy_mm": [
+        50.9,
+        29.8,
+        52.1,
+        32.8
+      ],
+      "upper_plane_z_mm": 0,
+      "lower_plane_z_mm": -1.6,
+      "area_mm2": 3.600000000000004,
+      "paired_support": true
+    },
+    {
+      "board": "AudioFrontEnd",
+      "patch_panel_xy_mm": [
+        50.9,
+        41.3,
+        52.1,
+        44.3
+      ],
+      "upper_plane_z_mm": 0,
+      "lower_plane_z_mm": -1.6,
+      "area_mm2": 3.6000000000000085,
+      "paired_support": true
+    }
+  ],
+  "keepouts": [],
+  "tool_allocation": {
+    "cutter_diameter_mm": 1,
+    "cutter_z_mm": [
+      -2.2,
+      2.3
+    ],
+    "flute_length_mm": 4.5,
+    "shaft_diameter_mm": 3.175,
+    "shaft_z_mm": [
+      2.3,
+      25
+    ],
+    "coaxial_extractor_outer_diameter_mm": 8,
+    "extractor_z_mm": [
+      8,
+      18
+    ],
+    "collet_diameter_mm": 12,
+    "collet_z_mm": [
+      25,
+      45
+    ],
+    "dimensional_reference": "UNION TOOL RCM FT 1.0 X 4.5, product code 1555100, total length38.1mm, shank3.175; official shop snapshot shows stock x, not procurement availability. Cutter tolerance/transition/chucking/extractor unapproved.",
+    "selected_tool_purchase": null,
+    "spindle_feed_runout_vacuum": null,
+    "continuous_sweep": true,
+    "nominal_cut_paths": [
+      {
+        "tab": 0,
+        "points_mm": [
+          [
+            21.0,
+            28.9
+          ],
+          [
+            21.0,
+            34.1
+          ]
+        ]
+      },
+      {
+        "tab": 1,
+        "points_mm": [
+          [
+            54.0,
+            28.9
+          ],
+          [
+            54.0,
+            34.1
+          ]
+        ]
+      },
+      {
+        "tab": 2,
+        "points_mm": [
+          [
+            21.0,
+            40.4
+          ],
+          [
+            21.0,
+            45.6
+          ]
+        ]
+      },
+      {
+        "tab": 3,
+        "points_mm": [
+          [
+            54.0,
+            40.4
+          ],
+          [
+            54.0,
+            45.6
+          ]
+        ]
+      }
+    ]
+  },
+  "flip_contract": {
+    "operation": "Physical 180 degree rotation about Y through (W/2,0,-t/2), after unclamping and removing tooling pins. Do not flip the clamped fixture.",
+    "point_map": [
+      "W-x",
+      "y",
+      "-t-z"
+    ],
+    "CPL_rewrite": false,
+    "A_up": "depanel candidate",
+    "B_up": "clamped visual/second-side geometry review only; not approved reflow/printing carrier"
+  },
+  "checks": [
+    {
+      "name": "readback:locating_pin_0",
+      "pass_": true
+    },
+    {
+      "name": "readback:locating_pin_1",
+      "pass_": true
+    },
+    {
+      "name": "readback:monolithic_lower_nest",
+      "pass_": true
+    },
+    {
+      "name": "readback:removable_upper_comb",
+      "pass_": true
+    },
+    {
+      "name": "readback:bottom_retaining_plate_with_feet",
+      "pass_": true
+    },
+    {
+      "name": "readback:measured_thickness_shim_15.0",
+      "pass_": true
+    },
+    {
+      "name": "readback:measured_thickness_shim_60.0",
+      "pass_": true
+    },
+    {
+      "name": "readback:comb_screw_0",
+      "pass_": true
+    },
+    {
+      "name": "readback:comb_washer_0",
+      "pass_": true
+    },
+    {
+      "name": "readback:captured_nut_0",
+      "pass_": true
+    },
+    {
+      "name": "readback:comb_screw_1",
+      "pass_": true
+    },
+    {
+      "name": "readback:comb_washer_1",
+      "pass_": true
+    },
+    {
+      "name": "readback:captured_nut_1",
+      "pass_": true
+    },
+    {
+      "name": "readback:cover_screw_0",
+      "pass_": true
+    },
+    {
+      "name": "readback:cover_top_washer_0",
+      "pass_": true
+    },
+    {
+      "name": "readback:cover_bottom_washer_0",
+      "pass_": true
+    },
+    {
+      "name": "readback:cover_nut_0",
+      "pass_": true
+    },
+    {
+      "name": "readback:cover_screw_1",
+      "pass_": true
+    },
+    {
+      "name": "readback:cover_top_washer_1",
+      "pass_": true
+    },
+    {
+      "name": "readback:cover_bottom_washer_1",
+      "pass_": true
+    },
+    {
+      "name": "readback:cover_nut_1",
+      "pass_": true
+    },
+    {
+      "name": "readback:cover_screw_2",
+      "pass_": true
+    },
+    {
+      "name": "readback:cover_top_washer_2",
+      "pass_": true
+    },
+    {
+      "name": "readback:cover_bottom_washer_2",
+      "pass_": true
+    },
+    {
+      "name": "readback:cover_nut_2",
+      "pass_": true
+    },
+    {
+      "name": "readback:cover_screw_3",
+      "pass_": true
+    },
+    {
+      "name": "readback:cover_top_washer_3",
+      "pass_": true
+    },
+    {
+      "name": "readback:cover_bottom_washer_3",
+      "pass_": true
+    },
+    {
+      "name": "readback:cover_nut_3",
+      "pass_": true
+    },
+    {
+      "name": "IF01_full_upper_clearance:15.0",
+      "pass_": true
+    },
+    {
+      "name": "new_lower_through_clearance:15.0",
+      "pass_": true
+    },
+    {
+      "name": "IF01_full_upper_clearance:60.0",
+      "pass_": true
+    },
+    {
+      "name": "new_lower_through_clearance:60.0",
+      "pass_": true
+    },
+    {
+      "name": "IF02_seat:0",
+      "pass_": true
+    },
+    {
+      "name": "IF03_pin_seated:0",
+      "pass_": true,
+      "lower_overlap_mm3": 0,
+      "plate_overlap_mm3": 0
+    },
+    {
+      "name": "IF02_seat:1",
+      "pass_": true
+    },
+    {
+      "name": "IF03_pin_seated:1",
+      "pass_": true,
+      "lower_overlap_mm3": 0,
+      "plate_overlap_mm3": 0
+    },
+    {
+      "name": "monolithic_lower_nest:assembled_component_clearance_envelopes",
+      "pass_": true,
+      "overlap_mm3": 0
+    },
+    {
+      "name": "monolithic_lower_nest:continuous_tool_sweeps",
+      "pass_": true,
+      "overlap_mm3": 0
+    },
+    {
+      "name": "removable_upper_comb:assembled_component_clearance_envelopes",
+      "pass_": true,
+      "overlap_mm3": 0
+    },
+    {
+      "name": "removable_upper_comb:continuous_tool_sweeps",
+      "pass_": true,
+      "overlap_mm3": 0
+    },
+    {
+      "name": "bottom_retaining_plate_with_feet:assembled_component_clearance_envelopes",
+      "pass_": true,
+      "overlap_mm3": 0
+    },
+    {
+      "name": "bottom_retaining_plate_with_feet:continuous_tool_sweeps",
+      "pass_": true,
+      "overlap_mm3": 0
+    }
+  ],
+  "passed": 43,
+  "count": 43,
+  "all_checks_pass": true,
+  "thread_model": {
+    "type": "nominal bolt major cylinder and nut minor bore, intentionally overlapping thread zone",
+    "pair": "Accu SSCF-M3-30-A2 / SSCF-M3-10-A2 with HPN-M3-A2, M3x0.5 right hand",
+    "CAD_helical_threads": false,
+    "physical_thread_gauge_and_preload": null
+  },
+  "geometry_parameters": {
+    "upper_bearing_z_mm": 7,
+    "comb_underhead_nominal_z_mm": 7.5,
+    "nut_roof_z_mm": -19.45,
+    "nut_height_nominal_mm": 2.4,
+    "bottom_plate_z_mm": [
+      -24,
+      -22
+    ],
+    "feet_bottom_z_mm": -32,
+    "upper_clearance_mm": 3.4,
+    "nut_pocket_AF_mm": 5.7,
+    "long_bolt_end_plate_clearance_mm": 3.6,
+    "cover_fastener_length_mm": 10,
+    "shim_range_mm": [
+      0.34,
+      0.66
+    ]
+  },
+  "limitations": [
+    "Machine mount bolt and table pattern unselected; old four Ø5.5 hole axes retained and feet added below.",
+    "No preload, strain, dust, dynamic stiffness, thread gauging or material qualification.",
+    "All source electrical/role geometry frozen."
+  ]
+}

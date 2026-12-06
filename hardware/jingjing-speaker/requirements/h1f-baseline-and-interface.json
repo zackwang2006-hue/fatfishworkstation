@@ -1,0 +1,22 @@
+{
+  "revision": "H1F",
+  "electrical_function_changed": false,
+  "mechanical_geometry_changed": false,
+  "native_component_pad_placement_exact_equal": true,
+  "reference_files": [
+    {
+      "path": "requirements/h1e-electrical-design.json",
+      "sha256": "2d439c0d2c188cdf85a87d208df9a64b32614648115a55ac858a43bde21961a8"
+    },
+    {
+      "path": "requirements/h1e-mechanical-interface.json",
+      "sha256": "3fe0577869d14abd1eb8e49954435096ffcc2050e66e9c5b1c2c68321e04a14b"
+    },
+    {
+      "path": "requirements/h1e-current-review.md",
+      "sha256": "9a883ad28b296a48eeb792537af780b7232980c549b73055a88c82d408799554"
+    }
+  ],
+  "proof": "verification/h1f/final-native-delta-and-inheritance-v2.json",
+  "only_change": "Six through GND vias on MainPower, no occupied component envelope change. Board-facing physical footprints and copper stack unchanged."
+}

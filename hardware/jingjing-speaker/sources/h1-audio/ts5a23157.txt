@@ -1,0 +1,3026 @@
+
+=== PDF PAGE 1 ===
+NC1
+COM1
+IN1
+NO1
+NC2
+COM2
+IN2
+NO2
+Product
+Folder
+Order
+Now
+Technical
+Documents
+Tools &
+Software
+Support &
+Community
+Reference
+Design
+An IMPORTANT NOTICE at the end of this data sheet addresses availability, warranty, changes, use in safety-critical applications,
+intellectual property matters and other important disclaimers. PRODUCTION DATA.
+TS5A23157
+SCDS165F –MAY 2004–REVISED JANUARY 2019
+TS5A23157 Dual 10-ΩSPDT Analog Switch
+1
+1
+Features
+1•
+Low ON-State Resistance (15 Ωat 125℃)
+•
+125℃Operation
+•
+Control Inputs are 5-V Tolerant
+•
+Specified Break-Before-Make Switching
+•
+Low Charge Injection
+•
+Excellent ON-Resistance Matching
+•
+Low Total Harmonic Distortion
+•
+1.8-V to 5.5-V Single-Supply Operation
+•
+Latch-Up Performance Exceeds 100 mA Per
+JESD 78, Class II
+•
+ESD Performance Tested Per JESD 22
+–
+2000-V Human-Body Model
+(A114-B, Class II)
+–
+1000-V Charged-Device Model (C101)
+2
+Applications
+•
+Sample-and-Hold Circuits
+•
+Battery-Powered Equipment
+•
+Audio and Video Signal Routing
+•
+Communication Circuits
+3
+Description
+The TS5A23157 device is a dual single-pole double-
+throw (SPDT) analog switch designed to operate from
+1.65 V to 5.5 V. This device can handle both digital
+and analog signals. Signals up to 5.5 V (peak) can be
+transmitted in either direction.
+Device Information(1)
+PART NUMBER
+PACKAGE
+BODY SIZE (NOM)
+TS5A23157DGS
+VSSOP (10)
+3.00 mm × 3.00 mm
+TS5A23157RSE
+UQFN (10)
+2.00 mm × 1.50 mm
+(1) For all available packages, see the orderable addendum at
+the end of the data sheet.
+Block Diagram
+
+
+=== PDF PAGE 2 ===
+2
+TS5A23157
+SCDS165F –MAY 2004–REVISED JANUARY 2019
+www.ti.com
+Product Folder Links: TS5A23157
+Submit Documentation Feedback
+Copyright © 2004–2019, Texas Instruments Incorporated
+Table of Contents
+1
+Features.................................................................. 1
+2
+Applications ........................................................... 1
+3
+Description ............................................................. 1
+4
+Revision History..................................................... 2
+5
+Pin Configuration and Functions......................... 3
+6
+Specifications......................................................... 4
+6.1
+Absolute Maximum Ratings ...................................... 4
+6.2
+ESD Ratings.............................................................. 4
+6.3
+Recommended Operating Conditions....................... 4
+6.4
+Thermal Information.................................................. 4
+6.5
+Electrical Characteristics for 5-V Supply................... 5
+6.6
+Electrical Characteristics for 3.3-V Supply................ 7
+6.7
+Electrical Characteristics for 2.5-V Supply................ 8
+6.8
+Electrical Characteristics for 1.8-V Supply................ 9
+6.9
+Typical Characteristics............................................ 10
+7
+Parameter Measurement Information ................ 12
+8
+Detailed Description ............................................ 16
+8.1
+Overview ................................................................. 16
+8.2
+Functional Block Diagram ....................................... 16
+8.3
+Feature Description................................................. 16
+8.4
+Device Functional Modes........................................ 16
+9
+Application and Implementation ........................ 17
+9.1
+Application Information............................................ 17
+9.2
+Typical Application ................................................. 17
+10
+Power Supply Recommendations ..................... 18
+11
+Layout................................................................... 19
+11.1
+Layout Guidelines ................................................. 19
+11.2
+Layout Example .................................................... 19
+12
+Device and Documentation Support ................. 20
+12.1
+Device Support .................................................... 20
+12.2
+Documentation Support ....................................... 21
+12.3
+Community Resources.......................................... 21
+12.4
+Trademarks........................................................... 21
+12.5
+Electrostatic Discharge Caution............................ 21
+12.6
+Glossary................................................................ 21
+13
+Mechanical, Packaging, and Orderable
+Information ........................................................... 21
+4
+Revision History
+NOTE: Page numbers for previous revisions may differ from page numbers in the current version.
+Changes from Revision E (June 2015) to Revision F
+Page
+•
+Changed Feature From: Low ON-State Resistance (10 Ω) To: Low ON-State Resistance (15 Ωat 125℃) ........................ 1
+•
+Added Feature : 125℃Operation .......................................................................................................................................... 1
+•
+Added Junction Temperature To the Absolute Maximum Ratings table................................................................................ 4
+•
+Changed the Operating temperature MAX value From: 85°C To: 125°C in the Recommended Operating Conditions
+table........................................................................................................................................................................................ 4
+•
+Changed the Thermal Information table................................................................................................................................. 4
+•
+Changed ron in the Electrical Characteristics for 5-V Supply table......................................................................................... 5
+•
+Changed VIH in the Electrical Characteristics for 5-V Supply table........................................................................................ 5
+•
+Changed tON and tOFF in the Electrical Characteristics for 5-V Supply table .......................................................................... 5
+•
+Changed ron in the Electrical Characteristics for 3.3-V Supply table...................................................................................... 7
+•
+Changed tON and tOFF in the Electrical Characteristics for 3.3-V Supply table ....................................................................... 7
+•
+Changed ron in the Electrical Characteristics for 2.5-V Supply table...................................................................................... 8
+•
+Changed tON and tOFF in the Electrical Characteristics for 2.5-V Supply table ....................................................................... 8
+•
+Changed ron in the Electrical Characteristics for 1.8-V Supply table...................................................................................... 9
+•
+Changed tON and tOFF in the Electrical Characteristics for 1.8-V Supply table ....................................................................... 9
+Changes from Revision D (October 2013) to Revision E
+Page
+•
+Added Pin Configuration and Functions section, ESD Ratings table, Feature Description section, Device Functional
+Modes, Application and Implementation section, Power Supply Recommendations section, Layout section, Device
+and Documentation Support section, and Mechanical, Packaging, and Orderable Information section .............................. 1
+
+
+=== PDF PAGE 3 ===
+NC1
+V+
+NC2
+COM2
+IN1
+NO1
+GND
+NO2
+COM1
+IN2
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+IN2
+1
+2
+3
+4
+5
+10
+9
+8
+7
+6
+IN1
+NO1
+GND
+NO2
+V+
+NC1
+COM1
+NC2
+COM2
+3
+TS5A23157
+www.ti.com
+SCDS165F –MAY 2004–REVISED JANUARY 2019
+Product Folder Links: TS5A23157
+Submit Documentation Feedback
+Copyright © 2004–2019, Texas Instruments Incorporated
+5
+Pin Configuration and Functions
+DGS Package
+10-Pin VSSOP
+Top View
+RSE Package
+10-Pin UQFN
+Top View
+Pin Functions
+PIN
+I/O
+DESCRIPTION
+NO.
+NAME
+1
+IN1
+I
+Select pin for switch 1
+2
+NO1
+I/O
+Normally open I/O for switch 1
+3
+GND
+—
+Ground
+4
+NO2
+I/O
+Normally open I/O for switch 2
+5
+IN2
+I
+Select pin for switch 2
+6
+COM2
+I/O
+Common I/O for switch 2
+7
+NC2
+I/O
+Normally closed I/O for switch 2
+8
+V+
+—
+Power supply pin
+9
+NC1
+I/O
+Normally closed I/O for switch 1
+10
+COM1
+I/O
+Common I/O for switch 1
+
+
+=== PDF PAGE 4 ===
+4
+TS5A23157
+SCDS165F –MAY 2004–REVISED JANUARY 2019
+www.ti.com
+Product Folder Links: TS5A23157
+Submit Documentation Feedback
+Copyright © 2004–2019, Texas Instruments Incorporated
+(1)
+Stresses beyond those listed under Absolute Maximum Ratings may cause permanent damage to the device. These are stress ratings
+only, and functional operation of the device at these or any other conditions beyond those indicated under Recommended Operating
+Conditions is not implied. Exposure to absolute-maximum-rated conditions for extended periods may affect device reliability.
+(2)
+All voltages are with respect to ground, unless otherwise specified.
+(3)
+The input and output voltage ratings may be exceeded if the input and output clamp-current ratings are observed.
+(4)
+This value is limited to 5.5 V maximum.
+6
+Specifications
+6.1
+Absolute Maximum Ratings
+over operating free-air temperature range (unless otherwise noted)(1)
+MIN
+MAX
+UNIT
+V+
+Supply voltage(2)
+–0.5
+6.5
+V
+VNC
+VNO
+VCOM
+Analog voltage(2)(3)(4)
+–0.5
+V+ + 0.5
+V
+II/OK
+Analog port diode current
+VNC, VNO, VCOM < 0 or VNC, VNO, VCOM > V+
+±50
+mA
+INC
+INO
+ICOM
+On-state switch current
+VNC, VNO, VCOM = 0 to V+
+±50
+mA
+VIN
+Digital input voltage(2)(3)
+–0.5
+6.5
+V
+IIK
+Digital input clamp current
+VIN < 0
+–50
+mA
+Continuous current through V+ or GND
+±100
+mA
+TJ
+Junction Temperature
+150
+°C
+Tstg
+Storage temperature
+–65
+150
+°C
+(1)
+JEDEC document JEP155 states that 500-V HBM allows safe manufacturing with a standard ESD control process.
+(2)
+JEDEC document JEP157 states that 250-V CDM allows safe manufacturing with a standard ESD control process.
+6.2
+ESD Ratings
+VALUE
+UNIT
+V(ESD)
+Electrostatic
+discharge
+Human body model (HBM), per ANSI/ESDA/JEDEC JS-001(1)
+±2000
+V
+Charged-device model (CDM), per JEDEC specification JESD22-C101(2)
+±1000
+6.3
+Recommended Operating Conditions
+over operating free-air temperature range (unless otherwise noted)
+MIN
+MAX
+UNIT
+VI/O
+Switch input/output voltage
+0
+V+
+V
+V+
+Supply voltage
+1.65
+5.5
+V
+VI
+Control input voltage
+0
+5.5
+V
+TA
+Operating temperature
+–40
+125
+°C
+(1)
+For more information about traditional and new thermal metrics, see the Semiconductor and IC Package Thermal Metrics application
+report.
+6.4
+Thermal Information
+THERMAL METRIC(1)
+TS5A23157
+UNIT
+DGS (VSSOP)
+RSE (UQFN)
+10 PINS
+10 PINS
+RθJA
+Junction-to-ambient thermal resistance
+210.5
+215.4
+°C/W
+RθJCtop
+Junction-to-case (top) thermal resistance
+99.1
+140.2
+°C/W
+RθJB
+Junction-to-board thermal resistance
+132.4
+137.9
+°C/W
+ψJT
+Junction-to-top characterization parameter
+29.1
+13.7
+°C/W
+ψJB
+Junction-to-board characterization parameter
+130.5
+137.6
+°C/W
+
+
+=== PDF PAGE 5 ===
+5
+TS5A23157
+www.ti.com
+SCDS165F –MAY 2004–REVISED JANUARY 2019
+Product Folder Links: TS5A23157
+Submit Documentation Feedback
+Copyright © 2004–2019, Texas Instruments Incorporated
+(1)
+TA = 25°C.
+(2)
+All unused digital inputs of the device must be held at V+ or GND to ensure proper device operation. Refer to the TI application report,
+Implications of Slow or Floating CMOS Inputs, SCBA004.
+6.5
+Electrical Characteristics for 5-V Supply
+V+ = 4.5 V to 5.5 V, TA = –40°C to 85°C (unless otherwise noted)
+PARAMETER
+TEST CONDITIONS
+TA
+V+
+MIN
+TYP(1)
+MAX
+UNIT
+ANALOG SWITCH
+VCOM, VNO,
+VNC
+Analog signal range
+0
+V+
+V
+ron
+ON-state resistance
+0 ≤VNO or VNC ≤V+,
+ICOM = –30 mA,
+Switch ON,
+see Figure 9
+Full
+4.5 V
+10
+Ω
+-40 to
+125°C
+15
+Δron
+ON-state resistance
+match between
+channels
+VNO or VNC = 3.15 V,
+ICOM = –30 mA,
+Switch ON,
+see Figure 9
+25°C
+4.5 V
+0.15
+Ω
+ron(flat)
+ON-state resistance
+flatness
+0 ≤VNO or VNC ≤V+,
+ICOM = –30 mA,
+Switch ON,
+see Figure 9
+25°C
+4.5 V
+4
+Ω
+INC(OFF),
+INO(OFF)
+NC, NO
+OFF leakage current
+VNC or VNO = 0 to V+,
+VCOM = 0 to V+,
+Switch OFF,
+see Figure 10
+25°C
+5.5 V
+–1
+0.05
+1
+µA
+Full
+–1
+1
+INC(ON),
+INO(ON)
+NC, NO
+ON leakage current
+VNC or VNO = 0 to V+,
+VCOM = Open,
+Switch ON,
+see Figure 10
+25°C
+5.5 V
+–0.1
+0.1
+µA
+Full
+–1
+1
+ICOM(ON)
+COM
+ON leakage current
+VNC or VNO = Open,
+VCOM = 0 to V+,
+Switch ON,
+see Figure 10
+25°C
+5.5 V
+–0.1
+0.1
+µA
+Full
+–1
+1
+DIGITAL INPUTS (IN12, IN2)(2)
+VIH
+Input logic high
+Full
+V+ × 0.7
+V
+-40 to
+125°C
+4.75
+V to
+5.25
+V
+3.1
+VIL
+Input logic low
+Full
+V+ × 0.3
+V
+IIH, IIL
+Input leakage current
+VIN = 5.5 V or 0
+25°C
+5.5 V
+–1
+0.05
+1
+µA
+Full
+–1
+1
+DYNAMIC
+tON
+Turnon time
+VNC = GND and VNO = V+
+or
+VNC = V+ and VNO = GND,
+RL = 500 Ω,
+CL = 50 pF,
+see Figure 12
+Full
+4.5 V
+to
+5.5 V
+1.7
+5.7
+ns
+-40 to
+125°C
+4.75
+V to
+5.25
+V
+1.2
+8.7
+ns
+tOFF
+Turnoff time
+VNC = GND and VNO = V+
+or
+VNC = V+ and VNO = GND,
+RL = 500 Ω,
+CL = 50 pF,
+see Figure 12
+Full
+4.5 V
+to
+5.5 V
+0.8
+3.8
+ns
+-40 to
+125°C
+4.75
+V to
+5.25
+V
+0.5
+6.8
+ns
+tBBM
+Break-before-make time
+VNC = VNO = V+/2,
+RL = 50 Ω,
+CL = 35 pF,
+see Figure 13
+Full
+4.5 V
+to
+5.5 V
+0.5
+ns
+QC
+Charge injection
+VNC = VNO = V+/2,
+RL = 50 Ω,
+See Figure 17
+25°C
+5 V
+7
+pC
+CNC(OFF),
+CNO(OFF)
+NC, NO
+OFF capacitance
+VNC or VNO = V+ or GND,
+Switch OFF,
+see Figure 11
+25°C
+5 V
+5.5
+pF
+CNC(ON),
+CNO(ON)
+NC, NO
+ON capacitance
+VNC or VNO = V+ or GND,
+Switch ON,
+see Figure 11
+25°C
+5 V
+17.5
+pF
+CCOM(ON)
+COM
+ON capacitance
+VCOM = V+ or GND,
+Switch ON,
+see Figure 11
+25°C
+5 V
+17.5
+pF
+CIN
+Digital input
+capacitance
+VIN = V+ or GND,
+See Figure 11
+25°C
+5 V
+2.8
+pF
+BW
+Bandwidth
+RL = 50 Ω,
+Switch ON,
+see Figure 14
+25°C
+4.5 V
+220
+MHz
+
+
+=== PDF PAGE 6 ===
+6
+TS5A23157
+SCDS165F –MAY 2004–REVISED JANUARY 2019
+www.ti.com
+Product Folder Links: TS5A23157
+Submit Documentation Feedback
+Copyright © 2004–2019, Texas Instruments Incorporated
+Electrical Characteristics for 5-V Supply (continued)
+V+ = 4.5 V to 5.5 V, TA = –40°C to 85°C (unless otherwise noted)
+PARAMETER
+TEST CONDITIONS
+TA
+V+
+MIN
+TYP(1)
+MAX
+UNIT
+OISO
+OFF isolation
+RL = 50 Ω,
+f = 10 MHz,
+Switch OFF,
+see Figure 15
+25°C
+4.5 V
+–65
+dB
+XTALK
+Crosstalk
+RL = 50 Ω,
+f = 10 MHz,
+Switch ON,
+see Figure 16
+25°C
+4.5 V
+–66
+dB
+THD
+Total harmonic
+distortion
+RL = 600 Ω,
+CL = 50 pF,
+f = 600 Hz to
+20 kHz,
+see Figure 18
+25°C
+4.5 V
+0.01%
+SUPPLY
+I+
+Positive supply
+current
+VIN = V+ or GND,
+Switch ON or OFF
+25°C
+5.5 V
+1
+µA
+Full
+10
+ΔI+
+Change in
+supply current
+VIN = V+ – 0.6 V
+Full
+5.5 V
+500
+µA
+
+
+=== PDF PAGE 7 ===
+7
+TS5A23157
+www.ti.com
+SCDS165F –MAY 2004–REVISED JANUARY 2019
+Product Folder Links: TS5A23157
+Submit Documentation Feedback
+Copyright © 2004–2019, Texas Instruments Incorporated
+(1)
+TA = 25°C.
+(2)
+All unused digital inputs of the device must be held at V+ or GND to ensure proper device operation. Refer to the TI application report,
+Implications of Slow or Floating CMOS Inputs, SCBA004.
+6.6
+Electrical Characteristics for 3.3-V Supply
+V+ = 3 V to 3.6 V, TA = –40°C to 85°C (unless otherwise noted)
+PARAMETER
+TEST CONDITIONS
+TA
+V+
+MIN
+TYP(1)
+MAX
+UNIT
+ANALOG SWITCH
+VCOM, VNO,
+VNC
+Analog signal range
+0
+V+
+V
+ron
+ON-state resistance
+0 ≤VNO or VNC ≤V+,
+ICOM = –24 mA,
+Switch ON,
+see Figure 9
+Full
+3 V
+18
+Ω
+-40 to
+125°C
+23
+Δron
+ON-state resistance
+match between
+channels
+VNO or VNC = 2.1 V,
+ICOM = –24 mA,
+Switch ON,
+see Figure 9
+25°C
+3 V
+0.2
+Ω
+ron(flat)
+ON-state resistance
+flatness
+0 ≤VNO or VNC ≤V+,
+ICOM = –24 mA,
+Switch ON,
+see Figure 11
+25°C
+3 V
+9
+Ω
+INC(OFF),
+INO(OFF)
+NC, NO
+OFF leakage current
+VNC or VNO = 0 to V+,
+VCOM = 0 to V+,
+Switch OFF,
+see Figure 10
+25°C
+3.6 V
+–1
+0.05
+1
+µA
+Full
+–1
+1
+INC(ON),
+INO(ON)
+NC, NO
+ON leakage current
+VNC or VNO = 0 to V+,
+VCOM = Open,
+Switch ON,
+see Figure 10
+25°C
+3.6 V
+–0.1
+0.1
+µA
+Full
+–1
+1
+ICOM(ON)
+COM
+ON leakage current
+VNC or VNO = Open,
+VCOM = 0 to V+,
+Switch ON,
+see Figure 10
+25°C
+3.6 V
+–0.1
+0.1
+µA
+Full
+–1
+1
+DIGITAL INPUTS (IN12, IN2)(2)
+VIH
+Input logic high
+Full
+V+ × 0.7
+V
+VIL
+Input logic low
+Full
+V+ ×
+0.3
+V
+IIH, IIL
+Input leakage current
+VIN = 5.5 V or 0
+25°C
+3.6 V
+–1
+0.05
+1
+µA
+Full
+–1
+1
+DYNAMIC
+tON
+Turn-on time
+VNC = GND and VNO = V+
+or
+VNC = V+ and VNO = GND,
+RL = 500 Ω,
+CL = 50 pF,
+see Figure 12
+Full
+3 V to
+3.6 V
+2.5
+7.6
+ns
+-40 to
+125°C
+2.0
+10.6
+ns
+tOFF
+Turnoff time
+VNC = GND and VNO = V+
+or
+VNC = V+ and VNO = GND,
+RL = 500 Ω,
+CL = 50 pF,
+see Figure 12
+Full
+3 V to
+3.6 V
+1.5
+5.3
+ns
+-40 to
+125°C
+1.0
+8.3
+ns
+tBBM
+Break-before-make time
+VNC = VNO = V+/2,
+RL = 50 Ω,
+CL = 35 pF,
+see Figure 13
+Full
+3 V to
+3.6 V
+0.5
+ns
+QC
+Charge injection
+RL = 50 Ω,
+CL = 0.1 nF,
+see Figure 17
+25°C
+3.3 V
+3
+pC
+BW
+Bandwidth
+RL = 50 Ω,
+Switch ON,
+see Figure 14
+25°C
+3 V
+220
+MHz
+OISO
+OFF isolation
+RL = 50 Ω,
+f = 10 MHz,
+Switch OFF,
+see Figure 15
+25°C
+3 V
+–65
+dB
+XTALK
+Crosstalk
+RL = 50 Ω,
+f = 10 MHz,
+Switch ON,
+see Figure 16
+25°C
+3 V
+–66
+dB
+THD
+Total harmonic
+distortion
+RL = 600 Ω,
+CL = 50 pF,
+f = 600 Hz to
+20 kHz,
+see Figure 18
+25°C
+3 V
+0.015%
+SUPPLY
+I+
+Positive supply
+current
+VIN = V+ or GND,
+Switch ON or OFF
+25°C
+3.6 V
+1
+µA
+Full
+10
+ΔI+
+Change in
+supply current
+VIN = V+ – 0.6 V
+Full
+3.6 V
+500
+µA
+
+
+=== PDF PAGE 8 ===
+8
+TS5A23157
+SCDS165F –MAY 2004–REVISED JANUARY 2019
+www.ti.com
+Product Folder Links: TS5A23157
+Submit Documentation Feedback
+Copyright © 2004–2019, Texas Instruments Incorporated
+(1)
+TA = 25°C.
+(2)
+All unused digital inputs of the device must be held at V+ or GND to ensure proper device operation. Refer to the TI application report,
+Implications of Slow or Floating CMOS Inputs, SCBA004.
+6.7
+Electrical Characteristics for 2.5-V Supply
+V+ = 2.3 V to 2.7 V, TA = –40°C to 85°C (unless otherwise noted)
+PARAMETER
+TEST CONDITIONS
+TA
+V+
+MIN
+TYP(1)
+MAX
+UNIT
+ANALOG SWITCH
+VCOM, VNO,
+VNC
+Analog signal range
+0
+V+
+V
+ron
+ON-state resistance
+0 ≤VNO or VNC ≤V+,
+ICOM = –8 mA,
+Switch ON,
+see Figure 9
+Full
+2.3 V
+45
+Ω
+-40 to
+125°C
+50
+Δron
+ON-state resistance
+match
+between channels
+VNO or VNC = 1.6 V,
+ICOM = –8 mA,
+Switch ON,
+see Figure 9
+25°C
+2.3 V
+0.5
+Ω
+ron(flat)
+ON-state resistance
+flatness
+0 ≤VNO or VNC ≤V+,
+ICOM = –8 mA,
+Switch ON,
+see Figure 9
+25°C
+2.3 V
+27
+Ω
+INC(OFF),
+INO(OFF)
+NC, NO
+OFF leakage current
+VNC or VNO = 0 to V+,
+VCOM = 0 to V+,
+Switch OFF,
+see Figure 10
+25°C
+2.7 V
+–1
+0.05
+1
+µA
+Full
+–1
+1
+INC(ON),
+INO(ON)
+NC, NO
+ON leakage current
+VNC or VNO = 0 to V+,
+VCOM = Open,
+Switch ON,
+see Figure 10
+25°C
+2.7 V
+–0.1
+0.1
+µA
+Full
+–1
+1
+ICOM(ON)
+COM
+ON leakage current
+VNC or VNO = Open,
+VCOM = 0 to V+,
+Switch ON,
+see Figure 10
+25°C
+2.7 V
+–0.1
+0.1
+µA
+Full
+–1
+1
+DIGITAL INPUTS (IN12, IN2)(2)
+VIH
+Input logic high
+Full
+V+ × 0.7
+V
+VIL
+Input logic low
+Full
+V+ ×
+0.3
+V
+IIH, IIL
+Input leakage current
+VIN = 5.5 V or 0
+25°C
+2.7 V
+–1
+0.05
+1
+µA
+Full
+–1
+1
+DYNAMIC
+tON
+Turnon time
+VNC = GND and VNO = V+
+or
+VNC = V+ and VNO = GND,
+RL = 500 Ω,
+CL = 50 pF,
+see Figure 12
+Full
+2.3 V
+to
+2.7 V
+3.5
+14
+ns
+-40 to
+125°C
+2.5
+17
+tOFF
+Turnoff time
+VNC = GND and VNO = V+
+or
+VNC = V+ and VNO = GND,
+RL = 500 Ω,
+CL = 50 pF,
+see Figure 12
+Full
+2.3 V
+to
+2.7 V
+2
+7.5
+ns
+-40 to
+125°C
+1.5
+10.5
+ns
+tBBM
+Break-before-make time
+VNC = VNO = V+/2,
+RL = 50 Ω,
+CL = 35 pF,
+see Figure 13
+Full
+2.3 V
+to
+2.7 V
+0.5
+ns
+BW
+Bandwidth
+RL = 50 Ω,
+Switch ON,
+see Figure 14
+25°C
+2.3 V
+220
+MHz
+OISO
+OFF isolation
+RL = 50 Ω,
+f = 10 MHz,
+Switch OFF,
+see Figure 15
+25°C
+2.3 V
+–65
+dB
+XTALK
+Crosstalk
+RL = 50 Ω,
+f = 10 MHz,
+Switch ON,
+see Figure 16
+25°C
+2.3 V
+–66
+dB
+THD
+Total harmonic
+distortion
+RL = 600 Ω,
+CL = 50 pF,
+f = 600 Hz to
+20 kHz,
+see Figure 18
+25°C
+2.3 V
+0.025%
+SUPPLY
+I+
+Positive supply
+current
+VIN = V+ or GND,
+Switch ON or OFF
+25°C
+2.7 V
+1
+µA
+Full
+10
+ΔI+
+Change in
+supply current
+VIN = V+ – 0.6 V
+Full
+2.7 V
+500
+µA
+
+
+=== PDF PAGE 9 ===
+9
+TS5A23157
+www.ti.com
+SCDS165F –MAY 2004–REVISED JANUARY 2019
+Product Folder Links: TS5A23157
+Submit Documentation Feedback
+Copyright © 2004–2019, Texas Instruments Incorporated
+(1)
+TA = 25°C.
+(2)
+All unused digital inputs of the device must be held at V+ or GND to ensure proper device operation. Refer to the TI application report,
+Implications of Slow or Floating CMOS Inputs, SCBA004.
+6.8
+Electrical Characteristics for 1.8-V Supply
+V+ = 1.65 V to 1.95 V, TA = –40°C to 85°C (unless otherwise noted)
+PARAMETER
+TEST CONDITIONS
+TA
+V+
+MIN
+TYP(1)
+MAX
+UNIT
+ANALOG SWITCH
+VCOM,
+VNO, VNC
+Analog signal range
+0
+V+
+V
+ron
+ON-state resistance
+0 ≤VNO or VNC ≤V+,
+ICOM = –4 mA,
+Switch ON,
+see Figure 9
+Full
+1.65 V
+140
+Ω
+-40 to
+125°C
+180
+Δron
+ON-state resistance
+match between channels
+VNO or VNC = 1.15 V,
+ICOM = –4 mA,
+Switch ON,
+see Figure 9
+25°C
+1.65 V
+1
+Ω
+ron(flat)
+ON-state resistance
+flatness
+0 ≤VNO or VNC ≤V+,
+ICOM = –4 mA,
+Switch ON,
+see Figure 9
+25°C
+1.65 V
+110
+Ω
+INC(OFF),
+INO(OFF)
+NC, NO
+OFF leakage current
+VNC or VNO = 0 to V+,
+VCOM = 0 to V+,
+Switch OFF,
+see Figure 10
+25°C
+1.95 V
+–1
+0.05
+1
+µA
+Full
+–1
+1
+INC(ON),
+INO(ON)
+NC, NO
+ON leakage current
+VNC or VNO = 0 to V+,
+VCOM = Open,
+Switch ON,
+see Figure 10
+25°C
+1.95 V
+–0.1
+0.1
+µA
+Full
+–1
+1
+ICOM(ON)
+COM
+ON leakage current
+VNC or VNO = Open,
+VCOM = 0 to V+,
+Switch ON,
+see Figure 10
+25°C
+1.95 V
+–0.1
+0.1
+µA
+Full
+–1
+1
+DIGITAL INPUTS (IN12, IN2)(2)
+VIH
+Input logic high
+Full
+V+ × 0.75
+V
+VIL
+Input logic low
+Full
+V+ × 0.25
+V
+IIH, IIL
+Input leakage current
+VIN = 5.5 V or 0
+25°C
+1.95 V
+–1
+0.05
+1
+µA
+Full
+–1
+1
+DYNAMIC
+tON
+Turnon time
+VNC = GND and VNO = V+
+or
+VNC = V+ and VNO = GND,
+RL = 500 Ω,
+CL = 50 pF,
+see Figure 12
+Full
+1.65 V
+to
+1.95 V
+7
+24
+ns
+-40 to
+125°C
+5.5
+27
+ns
+tOFF
+Turnoff time
+VNC = GND and VNO = V+
+or
+VNC = V+ and VNO = GND,
+RL = 500 Ω,
+CL = 50 pF,
+see Figure 12
+Full
+1.65 V
+to
+1.95 V
+3
+13
+ns
+-40 to
+125°C
+2
+16
+tBBM
+Break-before-make time
+VNC = VNO = V+/2,
+RL = 50 Ω,
+CL = 35 pF,
+see Figure 13
+Full
+1.65 V
+to
+1.95 V
+0.5
+ns
+BW
+Bandwidth
+RL = 50 Ω,
+Switch ON,
+see Figure 14
+25°C
+1.8 V
+220
+MHz
+OISO
+OFF isolation
+RL = 50 Ω,
+f = 10 MHz,
+Switch OFF,
+see Figure 15
+25°C
+1.8 V
+–60
+dB
+XTALK
+Crosstalk
+RL = 50 Ω,
+f = 10 MHz,
+Switch ON,
+see Figure 16
+25°C
+1.8 V
+–66
+dB
+THD
+Total harmonic
+distortion
+RL = 600 Ω,
+CL = 50 pF,
+f = 600 Hz to
+20 kHz,
+see Figure 18
+25°C
+1.8 V
+0.015%
+SUPPLY
+I+
+Positive supply
+current
+VIN = V+ or GND,
+Switch ON or OFF
+25°C
+1.95 V
+1
+µA
+Full
+10
+ΔI+
+Change in
+supply current
+VIN = V+ – 0.6 V
+Full
+1.95 V
+500
+µA
+
+
+=== PDF PAGE 10 ===
+tON
+tOFF
+0
+2
+4
+6
+8
+10
+12
+1.5
+2
+2.5
+3
+3.5
+4
+4.5
+5
+5.5
+V+ −Supply Voltage −V
+tON/tOFF −ns
+TA = 25°C
+0
+1
+2
+3
+4
+5
+−60
+−40
+−20
+0
+20
+40
+60
+80
+100
+tON
+tOFF
+TA −Temperature −°C
+tON/tOFF −ns
+4
+6
+8
+10
+0
+1
+2
+3
+4
+5
+VCOM −V
+ron −Ω
+TA = +85°C
+TA = +25°C
+TA = −40°C
+Temperature −°C
+Leakage −nA
+−1
+0
+1
+2
+3
+4
+5
+−60
+−40
+−20
+0
+20
+40
+60
+80
+100
+INC(OFF), INO(OFF),
+INC(ON), INO(ON), and
+ICOM(ON)
+OFF
+ON
+0
+20
+40
+60
+80
+100
+120
+140
+0
+1
+2
+3
+4
+5
+VCOM −V
+V+ = 1.65 V
+V+ = 2.3 V
+V+ = 3 V
+V+ = 4.5 V
+ron −Ω
+TA = 25°C
+4
+8
+12
+16
+20
+0
+0.5
+1
+1.5
+2
+2.5
+3
+3.5
+TA = +85 C
+°
+TA = +25°C
+TA =
+40
+–
+°C
+VCOM −V
+ron −Ω
+10
+TS5A23157
+SCDS165F –MAY 2004–REVISED JANUARY 2019
+www.ti.com
+Product Folder Links: TS5A23157
+Submit Documentation Feedback
+Copyright © 2004–2019, Texas Instruments Incorporated
+6.9
+Typical Characteristics
+Figure 1. ron vs VCOM
+Figure 2. ron vs VCOM (V+ = 3 V)
+Figure 3. ron vs VCOM (V+ = 5 V)
+Figure 4. Leakage Current vs Temperature
+(V+ = 5.5 V)
+Figure 5. tON and tOFF vs V+
+Figure 6. tON and tOFF vs Temperature (V+ = 5 V)
+
+
+=== PDF PAGE 11 ===
+−100
+−90
+−80
+−70
+−60
+−50
+−40
+−30
+−20
+−10
+0
+10
+0.1
+1
+10
+100
+1000
+Frequency −MHz
+Loss −dB
+Bandwidth
+Off-Isolation
+Crosstalk
+TA = 25°C
+Frequency −Hz
+THD + Noise −%
+0.0000
+0.0002
+0.0004
+0.0006
+0.0008
+0.0010
+0.0012
+0.0014
+0.0016
+0.0018
+0.0020
+100
+1000
+10000
+TA = 25°C
+11
+TS5A23157
+www.ti.com
+SCDS165F –MAY 2004–REVISED JANUARY 2019
+Product Folder Links: TS5A23157
+Submit Documentation Feedback
+Copyright © 2004–2019, Texas Instruments Incorporated
+Typical Characteristics (continued)
+Figure 7. Frequency Response (V+ = 3 V)
+Figure 8. Total Harmonic Distortion
+(THD) vs Frequency (V+ = 3 V)
+
+
+=== PDF PAGE 12 ===
+V+
+GND
+IN
+VBIAS
+VIN
+VIN = VIH or VIL
+VBIAS = V+ or GND
+Capacitance is measured at NC,
+NO, COM, and IN inputs during
+ON and OFF conditions.
+Capacitance
+Meter
+VNO
+VNC
+VCOM
+V+
+GND
+Channel OFF
+NC
+IN
+VNC
+VIN
+NO
+COM
+VCOM
+VCOM = 0 to V+
+OFF-State Leakage Current
+or
+VIN = VIH or VIL
+VNC or VNO = 0 to V+
+Channel ON
+VNC or VNO = Open, VCOM = 0 to V+
+ON-State Leakage Current
+or
+VIN = VIH or VIL
+VNC or VNO = 0 to V+, VCOM = Open
+VNO
+V+
+ICOM
+ron
+VCOM
+VNO /NC
+ICOM
+GND
+Channel ON
+NC
+IN
+VIN
+NO
+COM
+VCOM
+VIN = VIH or VIL
+VNO
+VNC
+=
+Ω
+12
+TS5A23157
+SCDS165F –MAY 2004–REVISED JANUARY 2019
+www.ti.com
+Product Folder Links: TS5A23157
+Submit Documentation Feedback
+Copyright © 2004–2019, Texas Instruments Incorporated
+7
+Parameter Measurement Information
+Figure 9. ON-State Resistance (ron)
+Figure 10. ON- and OFF-State Leakage Current (ICOM(ON), INC(OFF), INO(OFF), INC(ON), INO(ON))
+Figure 11. Capacitance (CIN, CCOM(ON), CNC(OFF), CNO(OFF), CNC(ON), CNO(ON))
+
+
+=== PDF PAGE 13 ===
+V+
+GND
+NC
+IN
+VIN
+NO
+COM
+50 Ω
+50 Ω
+VNC
+VCOM
+Gain = 20 log
+VCOM
+VNC
+dB
+Channel ON: NC to COM
+Network Analyzer Setup
+Source Power = 0 dBM
+DC Bias = 350 mV
+Network Analyzer
+Source
+Signal
+V+
+GND
+NC or NO
+IN
+VI
+VIN
+NC or NO
+COM
+VCOM
+RL
+CL
+VCOM
+tBBM
+0
+50%
+90%
+90%
+VIN
+tr < 5 ns
+tf < 5 ns
+VI = V+/2
+RL = 50 Ω
+CL = 35 pF
+Logic
+Input
+Logic
+Input
+Switch
+Output
+V+
+GND
+NC or NO
+IN
+VNC or VNO
+VIN
+NC or NO
+COM
+VCOM
+RL
+CL
+GND
+V+
+VNC
+500 Ω
+RL
+CL
+50 pF
+V+
+GND
+VNO
+tON
+TEST
+GND
+V+
+500 Ω
+50 pF
+V+
+GND
+tOFF
+50%
+tON
+tOFF
+VIN
+VCOM
+50%
+90%
+Logic
+Input
+90%
+Logic
+Input
+Switch
+Output
+13
+TS5A23157
+www.ti.com
+SCDS165F –MAY 2004–REVISED JANUARY 2019
+Product Folder Links: TS5A23157
+Submit Documentation Feedback
+Copyright © 2004–2019, Texas Instruments Incorporated
+Parameter Measurement Information (continued)
+Figure 12. Turnon (tON) and Turnoff (tOFF) Time
+Figure 13. Break-Before-Make (tBBM) Time
+Figure 14. Frequency Response (BW)
+
+
+=== PDF PAGE 14 ===
+V+
+GND
+NC or NO
+IN
+RGEN
+VIN
+NC or NO
+COM
+VOUT
+RL
+CL
+OFF
+VIN
+VOUT
+ON
+OFF
+DVOUT
+VGEN
++
+VIN = VIH or VIL
+RL = 1 MΩ
+CL = 35 pF
+VGEN = 0
+RGEN = 0
+QC = CL × ΔVOUT
+Logic
+Input
+VINH
+VINL
+Logic
+Input
+NC
+NO
+50 Ω
+50 Ω
+VNC
+VCOM
+Crosstalk = 20 log
+VNO
+VNC
+dB
+Channel ON: NC to COM
+Network Analyzer Setup
+Source Power = 0 dBM
+DC Bias = 350 mV
+50 Ω
+V+
+GND
+VNO
+Source
+Signal
+Channel OFF: NO to COM
+Network Analyzer
+NC
+NO
+COM
+VNC
+VCOM
+OFF Isolation = 20 log
+VCOM
+VNC
+dB
+Channel OFF: NC to COM
+Network Analyzer Setup
+Source Power = 0 dBM
+DC Bias = 350 mV
+50 Ω
+V+
+GND
+50 Ω
+50 Ω
+Network Analyzer
+Source
+Signal
+14
+TS5A23157
+SCDS165F –MAY 2004–REVISED JANUARY 2019
+www.ti.com
+Product Folder Links: TS5A23157
+Submit Documentation Feedback
+Copyright © 2004–2019, Texas Instruments Incorporated
+Parameter Measurement Information (continued)
+Figure 15. OFF Isolation (OISO)
+Figure 16. Crosstalk (XTALK)
+Figure 17. Charge Injection (QC)
+
+
+=== PDF PAGE 15 ===
+V+
+GND
+NC
+NO
+COM
+10 µF
+RL
+CL
+RL = 600 Ω
+CL = 50 pF
+VSOURCE = 0.5 V P-P
+fSOURCE = 600 Hz to 20 kHz
+RL
+VSOURCE
+V+/2
+Analyzer
+10 µF
+Channel ON: COM to NC
+VO
+15
+TS5A23157
+www.ti.com
+SCDS165F –MAY 2004–REVISED JANUARY 2019
+Product Folder Links: TS5A23157
+Submit Documentation Feedback
+Copyright © 2004–2019, Texas Instruments Incorporated
+Parameter Measurement Information (continued)
+Figure 18. Total Harmonic Distortion (THD)
+
+
+=== PDF PAGE 16 ===
+NC1
+COM1
+IN1
+NO1
+NC2
+COM2
+IN2
+NO2
+16
+TS5A23157
+SCDS165F –MAY 2004–REVISED JANUARY 2019
+www.ti.com
+Product Folder Links: TS5A23157
+Submit Documentation Feedback
+Copyright © 2004–2019, Texas Instruments Incorporated
+8
+Detailed Description
+8.1
+Overview
+The TS5A23157 is a dual single-pole-double-throw (SPDT) solid-state analog switch. The TS5A23157, like all
+analog switches, is bidirectional. When powered on, each COM pin is connected to its respective NC pin when
+the IN pin is low. For this device, NC stands for normally closed and NO stands for normally open. If IN is low,
+COM is connected to NC. If IN is high, COM is connected to NO.
+The TS5A23157 is a break-before-make switch. This means that during switching, a connection is broken before
+a new connection is established. The NC and NO pins are never connected to each other.
+8.2
+Functional Block Diagram
+8.3
+Feature Description
+The low ON-state resistance, ON-state resistance matching, and charge injection in the TS5A23157 make this
+switch an excellent choice for analog signals that require minimal distortion. In addition, the low THD allows
+audio signals to be preserved more clearly as they pass through the device.
+The 1.65-V to 5.5-V operation allows compatibility with more logic levels, and the bidirectional I/Os can pass
+analog signals from 0 V to V+ with low distortion. The control inputs are 5-V tolerant, allowing control signals to
+be present without VCC.
+8.4
+Device Functional Modes
+Table 1 lists the functional modes for TS5A23157.
+Table 1. Function Table
+IN
+NC TO COM,
+COM TO NC
+NO TO COM,
+COM TO NO
+L
+ON
+OFF
+H
+OFF
+ON
+
+
+=== PDF PAGE 17 ===
+MCU or 
+System Logic 
+1
+ 
+COM1
+NO1
+NC1
+GND
+5 V
+IN1
+V+
+To/From 
+System 1
+ 
+COM2
+NO2
+NC2
+IN2
+To/From 
+System 2
+MCU or 
+System Logic 
+2
+17
+TS5A23157
+www.ti.com
+SCDS165F –MAY 2004–REVISED JANUARY 2019
+Product Folder Links: TS5A23157
+Submit Documentation Feedback
+Copyright © 2004–2019, Texas Instruments Incorporated
+9
+Application and Implementation
+NOTE
+Information in the following applications sections is not part of the TI component
+specification, and TI does not warrant its accuracy or completeness. TI’s customers are
+responsible for determining suitability of components for their purposes. Customers should
+validate and test their design implementation to confirm system functionality.
+9.1
+Application Information
+The TS5A3157 can be used in a variety of customer systems. The TS5A3157 can be used anywhere multiple
+analog or digital signals must be selected to pass across a single line.
+9.2
+Typical Application
+Figure 19. System Schematic for TS5A23157
+9.2.1
+Design Requirements
+In this particular application, V+ was 5 V, although V+ is allowed to be any voltage specified in Recommended
+Operating
+Conditions.
+A
+decoupling
+capacitor
+is
+recommended
+on
+the
+V+
+pin.
+See
+Power
+Supply
+Recommendations for more details.
+9.2.2
+Detailed Design Procedure
+In this application, IN is, by default, pulled low to GND. Choose the resistor size based on the current driving
+strength of the GPIO, the desired power consumption, and the switching frequency (if applicable). If the GPIO is
+open-drain, use pullup resistors instead.
+
+
+=== PDF PAGE 18 ===
+10
+20
+30
+40
+50
+60
+70
+80
+90
+100
+−60
+−40
+−20
+0
+20
+40
+60
+80
+100
+0
+TA −Temperature −°C
+ICC+ −nA
+18
+TS5A23157
+SCDS165F –MAY 2004–REVISED JANUARY 2019
+www.ti.com
+Product Folder Links: TS5A23157
+Submit Documentation Feedback
+Copyright © 2004–2019, Texas Instruments Incorporated
+Typical Application (continued)
+9.2.3
+Application Curve
+Figure 20. Power-Supply Current vs Temperature (V+ = 5 V)
+10
+Power Supply Recommendations
+The power supply can be any voltage between the minimum and maximum supply voltage rating located in the
+Recommended Operating Conditions.
+Each VCC terminal should have a good bypass capacitor to prevent power disturbance. For devices with a single
+supply, a 0.1-μF bypass capacitor is recommended. If there are multiple pins labeled VCC, then a 0.01-μF or
+0.022-μF capacitor is recommended for each VCC because the VCC pins will be tied together internally. For
+devices with dual supply pins operating at different voltages, for example VCC and VDD, a 0.1-µF bypass
+capacitor is recommended for each supply pin. It is acceptable to parallel multiple bypass capacitors to reject
+different frequencies of noise. 0.1-μF and 1-μF capacitors are commonly used in parallel. The bypass capacitor
+should be installed as close to the power terminal as possible for best results.
+
+
+=== PDF PAGE 19 ===
+WORST
+BETTER
+BEST
+1W min.
+W
+2W
+19
+TS5A23157
+www.ti.com
+SCDS165F –MAY 2004–REVISED JANUARY 2019
+Product Folder Links: TS5A23157
+Submit Documentation Feedback
+Copyright © 2004–2019, Texas Instruments Incorporated
+11
+Layout
+11.1
+Layout Guidelines
+Reflections and matching are closely related to loop antenna theory, but different enough to warrant their own
+discussion. When a PCB trace turns a corner at a 90° angle, a reflection can occur. This is primarily due to the
+change of width of the trace. At the apex of the turn, the trace width is increased to 1.414 times its width. This
+upsets the transmission line characteristics, especially the distributed capacitance and self–inductance of the
+trace — resulting in the reflection. It is a given that not all PCB traces can be straight, and so they will have to
+turn corners. Below figure shows progressively better techniques of rounding corners. Only the last example
+maintains constant trace width and minimizes reflections.
+Unused switch I/Os, such as NO, NC, and COM, can be left floating or tied to GND. However, the IN pin must be
+driven high or low. Due to partial transistor turnon when control inputs are at threshold levels, floating control
+inputs can cause increased ICC or unknown switch selection states.
+11.2
+Layout Example
+Figure 21. Trace Example
+
+
+=== PDF PAGE 20 ===
+20
+TS5A23157
+SCDS165F –MAY 2004–REVISED JANUARY 2019
+www.ti.com
+Product Folder Links: TS5A23157
+Submit Documentation Feedback
+Copyright © 2004–2019, Texas Instruments Incorporated
+12
+Device and Documentation Support
+12.1
+Device Support
+12.1.1
+Device Nomenclature
+Table 2. Parameter Description
+SYMBOL
+DESCRIPTION
+VCOM
+Voltage at COM
+VNC
+Voltage at NC
+VNO
+Voltage at NO
+ron
+Resistance between COM and NC or COM and NO ports when the channel is ON
+Δron
+Difference of ron between channels
+ron(flat)
+Difference between the maximum and minimum value of ron in a channel over the specified range of conditions
+INC(OFF)
+Leakage current measured at the NC port, with the corresponding channel (NC to COM) in the OFF state under worst-
+case input and output conditions
+INO(OFF)
+Leakage current measured at the NO port, with the corresponding channel (NO to COM) in the OFF state under worst-
+case input and output conditions
+INC(ON)
+Leakage current measured at the NC port, with the corresponding channel (NC to COM) in the ON state and the output
+(COM) being open
+INO(ON)
+Leakage current measured at the NO port, with the corresponding channel (NO to COM) in the ON state and the output
+(COM) being open
+ICOM(ON)
+Leakage current measured at the COM port, with the corresponding channel (NO to COM or NC to COM) in the ON state
+and the output (NC or NO) being open
+VIH
+Minimum input voltage for logic high for the control input (IN)
+VIL
+Minimum input voltage for logic low for the control input (IN)
+VIN
+Voltage at IN
+IIH, IIL
+Leakage current measured at IN
+tON
+Turnon time for the switch. This parameter is measured under the specified range of conditions and by the propagation
+delay between the digital control (IN) signal and analog outputs (COM/NC/NO) signal when the switch is turning ON.
+tOFF
+Turnoff time for the switch. This parameter is measured under the specified range of conditions and by the propagation
+delay between the digital control (IN) signal and analog outputs (COM/NC/NO) signal when the switch is turning OFF.
+tBBM
+Break-before-make time. This parameter is measured under the specified range of conditions and by the propagation
+delay between the output of two adjacent analog channels (NC and NO) when the control signal changes state.
+QC
+Charge injection is a measurement of unwanted signal coupling from the control (IN) input to the analog (NC, NO, or
+COM) output. This is measured in coulombs (C) and measured by the total charge induced due to switching of the
+control input. Charge injection, QC = CL× ΔVO, CL is the load capacitance and ΔVO is the change in analog output
+voltage.
+CNC(OFF)
+Capacitance at the NC port when the corresponding channel (NC to COM) is OFF
+CNO(OFF)
+Capacitance at the NO port when the corresponding channel (NC to COM) is OFF
+CNC(ON)
+Capacitance at the NC port when the corresponding channel (NC to COM) is ON
+CNO(ON)
+Capacitance at the NO port when the corresponding channel (NC to COM) is ON
+CCOM(ON)
+Capacitance at the COM port when the corresponding channel (COM to NC or COM to NO) is ON
+CIN
+Capacitance of IN
+OISO
+OFF isolation of the switch is a measurement of OFF-state switch impedance. This is measured in dB in a specific
+frequency, with the corresponding channel (NC to COM or NO to COM) in the OFF state. OFF isolation, OISO = 20 LOG
+(VNC/VCOM) dB, VCOM is the input and VNC is the output.
+XTALK
+Crosstalk is a measurement of unwanted signal coupling from an ON channel to an OFF channel (NC to NO or NO to
+NC). This is measured at a specific frequency and in dB. Crosstalk, XTALK = 20 log (VNC1/VNO1), VNO1 is the input and
+VNC1 is the output.
+BW
+Bandwidth of the switch. This is the frequency where the gain of an ON channel is –3 dB below the dc gain. Gain is
+measured from the equation, 20 log (VNC/VCOM) dB, where VNC is the output and VCOM is the input.
+I+
+Static power-supply current with the control (IN) pin at V+ or GND
+ΔI+
+This is the increase in I+ for each control (IN) input that is at the specified voltage, rather than at V+ or GND.
+
+
+=== PDF PAGE 21 ===
+21
+TS5A23157
+www.ti.com
+SCDS165F –MAY 2004–REVISED JANUARY 2019
+Product Folder Links: TS5A23157
+Submit Documentation Feedback
+Copyright © 2004–2019, Texas Instruments Incorporated
+Table 3. Summary of Characteristics
+CONFIGURATION
+2:1 MULTIPLEXER/DEMULTIPLEXER
+(2 × SPDT)
+Number of channels
+2
+ON-state resistance (ron)
+10 Ω
+ON-state resistance match between channels (Δron)
+0.15 Ω
+ON-state resistance flatness (ron(flat))
+4 Ω
+Turnon/turnoff time (tON/tOFF)
+5.7 ns/3.8 ns
+Break-before-make time (tBBM)
+0.5 ns
+Charge injection (QC)
+7 pC
+Bandwidth (BW)
+220 MHz
+OFF isolation (OSIO)
+–65 dB at 10 MHz
+Crosstalk 9XTALK)
+–66 dB at 10 MHz
+Total harmo nic distortion (THD)
+0.01%
+Leakage current (ICOM(OFF)/INC(OFF))
+±1 µA
+Package options
+10-pin DGS and RSE
+12.2
+Documentation Support
+12.2.1
+Related Documentation
+For related documentation, see the following:
+•
+Implications of Slow or Floating CMOS Inputs, SCBA004
+12.3
+Community Resources
+The following links connect to TI community resources. Linked contents are provided "AS IS" by the respective
+contributors. They do not constitute TI specifications and do not necessarily reflect TI's views; see TI's Terms of
+Use.
+TI E2E™Online Community TI's Engineer-to-Engineer (E2E) Community. Created to foster collaboration
+among engineers. At e2e.ti.com, you can ask questions, share knowledge, explore ideas and help
+solve problems with fellow engineers.
+Design Support TI's Design Support Quickly find helpful E2E forums along with design support tools and
+contact information for technical support.
+12.4
+Trademarks
+E2E is a trademark of Texas Instruments.
+All other trademarks are the property of their respective owners.
+12.5
+Electrostatic Discharge Caution
+These devices have limited built-in ESD protection. The leads should be shorted together or the device placed in conductive foam
+during storage or handling to prevent electrostatic damage to the MOS gates.
+12.6
+Glossary
+SLYZ022 — TI Glossary.
+This glossary lists and explains terms, acronyms, and definitions.
+13
+Mechanical, Packaging, and Orderable Information
+The following pages include mechanical, packaging, and orderable information. This information is the most
+current data available for the designated devices. This data is subject to change without notice and revision of
+this document. For browser-based versions of this data sheet, refer to the left-hand navigation.
+
+
+=== PDF PAGE 22 ===
+PACKAGE OPTION ADDENDUM
+www.ti.com
+8-Apr-2026
+PACKAGING INFORMATION
+Orderable part number
+Status
+(1)
+Material type
+(2)
+Package | Pins
+Package qty | Carrier
+RoHS
+(3)
+Lead finish/
+Ball material
+(4)
+MSL rating/
+Peak reflow
+(5)
+Op temp (°C)
+Part marking
+(6)
+TS5A23157DGSR
+Active
+Production
+VSSOP (DGS) | 10
+2500 | LARGE T&R
+Yes
+NIPDAU | SN
+Level-1-260C-UNLIM
+-40 to 125
+(3BR, JBR)
+TS5A23157DGSR.B
+Active
+Production
+VSSOP (DGS) | 10
+2500 | LARGE T&R
+Yes
+SN
+Level-1-260C-UNLIM
+-40 to 125
+(3BR, JBR)
+TS5A23157DGSRG4
+Active
+Production
+VSSOP (DGS) | 10
+2500 | null
+Yes
+NIPDAU
+Level-1-260C-UNLIM
+-40 to 125
+JBR
+TS5A23157DGSRG4.B
+Active
+Production
+VSSOP (DGS) | 10
+2500 | null
+Yes
+NIPDAU
+Level-1-260C-UNLIM
+-40 to 125
+JBR
+TS5A23157RSER
+Active
+Production
+UQFN (RSE) | 10
+3000 | LARGE T&R
+Yes
+NIPDAU
+Level-1-260C-UNLIM
+-40 to 125
+JBO
+TS5A23157RSER.B
+Active
+Production
+UQFN (RSE) | 10
+3000 | LARGE T&R
+Yes
+NIPDAU
+Level-1-260C-UNLIM
+-40 to 125
+JBO
+TS5A23157RSERG4.B
+Active
+Production
+UQFN (RSE) | 10
+3000 | LARGE T&R
+Yes
+NIPDAU
+Level-1-260C-UNLIM
+-40 to 125
+JBO
+ 
+(1) Status:  For more details on status, see our product life cycle.
+ 
+(2) Material type:  When designated, preproduction parts are prototypes/experimental devices, and are not yet approved or released for full production. Testing and final process, including without limitation quality assurance,
+reliability performance testing, and/or process qualification, may not yet be complete, and this item is subject to further changes or possible discontinuation. If available for ordering, purchases will be subject to an additional
+waiver at checkout, and are intended for early internal evaluation purposes only. These items are sold without warranties of any kind.
+ 
+(3) RoHS values:  Yes, No, RoHS Exempt. See the TI RoHS Statement for additional information and value definition.
+ 
+(4) Lead finish/Ball material:  Parts may have multiple material finish options. Finish options are separated by a vertical ruled line. Lead finish/Ball material values may wrap to two lines if the finish value exceeds the maximum
+column width.
+ 
+(5) MSL rating/Peak reflow:  The moisture sensitivity level ratings and peak solder (reflow) temperatures. In the event that a part has multiple moisture sensitivity ratings, only the lowest level per JEDEC standards is shown.
+Refer to the shipping label for the actual reflow temperature that will be used to mount the part to the printed circuit board.
+ 
+(6) Part marking:  There may be an additional marking, which relates to the logo, the lot trace code information, or the environmental category of the part.
+ 
+Multiple part markings will be inside parentheses. Only one part marking contained in parentheses and separated by a "~" will appear on a part. If a line is indented then it is a continuation of the previous line and the two
+combined represent the entire part marking for that device.
+ 
+Important Information and Disclaimer:The information provided on this page represents TI's knowledge and belief as of the date that it is provided. TI bases its knowledge and belief on information provided by third parties, and
+makes no representation or warranty as to the accuracy of such information. Efforts are underway to better integrate information from third parties. TI has taken and continues to take reasonable steps to provide representative
+and accurate information but may not have conducted destructive testing or chemical analysis on incoming materials and chemicals. TI and TI suppliers consider certain information to be proprietary, and thus CAS numbers
+and other limited information may not be available for release.
+ 
+In no event shall TI's liability arising out of such information exceed the total purchase price of the TI part(s) at issue in this document sold by TI to Customer on an annual basis.
+Addendum-Page 1
+
+
+=== PDF PAGE 23 ===
+PACKAGE OPTION ADDENDUM
+www.ti.com
+8-Apr-2026
+ 
+ OTHER QUALIFIED VERSIONS OF TS5A23157 :
+• Automotive : TS5A23157-Q1
+ NOTE: Qualified Version Definitions:
+• Automotive - Q100 devices qualified for high-reliability automotive applications targeting zero defects
+Addendum-Page 2
+
+
+=== PDF PAGE 24 ===
+PACKAGE MATERIALS INFORMATION
+ 
+ 
+www.ti.com
+14-Dec-2024
+TAPE AND REEL INFORMATION
+Reel Width (W1)
+REEL DIMENSIONS
+A0
+B0
+K0
+W
+Dimension designed to accommodate the component length
+Dimension designed to accommodate the component thickness
+Overall width of the carrier tape
+Pitch between successive cavity centers
+Dimension designed to accommodate the component width
+TAPE DIMENSIONS
+K0
+ P1
+B0 W
+A0
+Cavity
+QUADRANT ASSIGNMENTS FOR PIN 1 ORIENTATION IN TAPE
+Pocket Quadrants
+Sprocket Holes
+Q1
+Q1
+Q2
+Q2
+Q3
+Q3
+Q4
+Q4
+User Direction of Feed
+P1
+Reel
+Diameter
+ 
+*All dimensions are nominal
+Device
+Package
+Type
+Package
+Drawing
+Pins
+SPQ
+Reel
+Diameter
+(mm)
+Reel
+Width
+W1 (mm)
+A0
+(mm)
+B0
+(mm)
+K0
+(mm)
+P1
+(mm)
+W
+(mm)
+Pin1
+Quadrant
+TS5A23157DGSR
+VSSOP
+DGS
+10
+2500
+330.0
+12.4
+5.25
+3.35
+1.25
+8.0
+12.0
+Q1
+TS5A23157RSER
+UQFN
+RSE
+10
+3000
+180.0
+9.5
+1.7
+2.2
+0.75
+4.0
+8.0
+Q1
+Pack Materials-Page 1
+
+
+=== PDF PAGE 25 ===
+PACKAGE MATERIALS INFORMATION
+ 
+ 
+www.ti.com
+14-Dec-2024
+TAPE AND REEL BOX DIMENSIONS
+Width (mm)
+W
+L
+H
+ 
+*All dimensions are nominal
+Device
+Package Type
+Package Drawing
+Pins
+SPQ
+Length (mm)
+Width (mm)
+Height (mm)
+TS5A23157DGSR
+VSSOP
+DGS
+10
+2500
+366.0
+364.0
+50.0
+TS5A23157RSER
+UQFN
+RSE
+10
+3000
+189.0
+185.0
+36.0
+Pack Materials-Page 2
+
+
+=== PDF PAGE 26 ===
+www.ti.com
+PACKAGE OUTLINE
+C
+ TYP
+5.05
+4.75
+1.1 MAX
+8X 0.5
+10X 0.27
+0.17
+2X
+2
+0.15
+0.05
+ TYP
+0.23
+0.13
+0 - 8
+0.25
+GAGE PLANE
+0.7
+0.4
+A
+NOTE 3
+3.1
+2.9
+B
+NOTE 4
+3.1
+2.9
+4221984/A   05/2015
+VSSOP - 1.1 mm max height
+DGS0010A
+SMALL OUTLINE PACKAGE
+NOTES: 
+ 
+1. All linear dimensions are in millimeters. Any dimensions in parenthesis are for reference only. Dimensioning and tolerancing
+    per ASME Y14.5M. 
+2. This drawing is subject to change without notice. 
+3. This dimension does not include mold flash, protrusions, or gate burrs. Mold flash, protrusions, or gate burrs shall not
+    exceed 0.15 mm per side. 
+4. This dimension does not include interlead flash. Interlead flash shall not exceed 0.25 mm per side.
+5. Reference JEDEC registration MO-187, variation BA.
+ 
+1
+10
+0.1
+C A
+B
+6
+5
+PIN 1 ID
+AREA
+SEATING PLANE
+0.1 C
+ SEE DETAIL A
+DETAIL A
+TYPICAL
+SCALE  3.200
+
+
+=== PDF PAGE 27 ===
+www.ti.com
+EXAMPLE BOARD LAYOUT
+(4.4)
+0.05 MAX
+ALL AROUND
+0.05 MIN
+ALL AROUND
+10X (1.45)
+10X (0.3)
+8X (0.5)
+(R
+)
+TYP
+0.05
+4221984/A   05/2015
+VSSOP - 1.1 mm max height
+DGS0010A
+SMALL OUTLINE PACKAGE
+SYMM
+SYMM
+LAND PATTERN EXAMPLE
+SCALE:10X
+1
+5
+6
+10
+NOTES: (continued)
+ 
+6. Publication IPC-7351 may have alternate designs. 
+7. Solder mask tolerances between and around signal pads can vary based on board fabrication site.
+ 
+METAL
+SOLDER MASK
+OPENING
+NON SOLDER MASK
+DEFINED
+SOLDER MASK DETAILS
+NOT TO SCALE
+SOLDER MASK
+OPENING
+METAL UNDER
+SOLDER MASK
+SOLDER MASK
+DEFINED
+
+
+=== PDF PAGE 28 ===
+www.ti.com
+EXAMPLE STENCIL DESIGN
+(4.4)
+8X (0.5)
+10X (0.3)
+10X (1.45)
+(R
+) TYP
+0.05
+4221984/A   05/2015
+VSSOP - 1.1 mm max height
+DGS0010A
+SMALL OUTLINE PACKAGE
+NOTES: (continued)
+ 
+8. Laser cutting apertures with trapezoidal walls and rounded corners may offer better paste release. IPC-7525 may have alternate
+    design recommendations.   
+9. Board assembly site may have different recommendations for stencil design.
+ 
+SYMM
+SYMM
+1
+5
+6
+10
+SOLDER PASTE EXAMPLE
+BASED ON 0.125 mm THICK STENCIL
+SCALE:10X
+
+
+=== PDF PAGE 29 ===
+www.ti.com
+PACKAGE OUTLINE
+C
+0.6
+0.5
+0.05
+0.00
+2X
+1.5
+6X 0.5
+8X 0.4
+0.3
+4X 0.3
+0.2
+2X 0.45
+0.35
+4X 0.25
+0.15
+2X 0.35
+0.25
+B
+1.55
+1.45
+A
+2.05
+1.95
+(0.12)
+TYP
+UQFN - 0.6 mm max height
+RSE0010A
+PLASTIC QUAD FLATPACK - NO LEAD
+4220307/A   03/2020
+PIN 1 INDEX AREA
+SEATING PLANE
+0.05 C
+1
+4
+5
+10
+0.1
+C A B
+0.05
+C
+6
+9
+SYMM
+SYMM
+0.1
+C A B
+0.05
+C
+0.1
+C A B
+0.05
+C
+PIN 1 ID
+(45 X 0.1)
+NOTES:
+ 
+1. All linear dimensions are in millimeters. Any dimensions in parenthesis are for reference only. Dimensioning and tolerancing
+    per ASME Y14.5M. 
+2. This drawing is subject to change without notice.
+SCALE  7.000
+
+
+=== PDF PAGE 30 ===
+www.ti.com
+EXAMPLE BOARD LAYOUT
+2X (0.6)
+2X (0.3)
+4X
+(0.2)
+0.07 MIN
+ALL AROUND
+0.07 MAX
+ALL AROUND
+8X (0.55)
+4X (0.25)
+6X (0.5)
+(1.35)
+(1.8)
+(R0.05) TYP
+UQFN - 0.6 mm max height
+RSE0010A
+PLASTIC QUAD FLATPACK - NO LEAD
+4220307/A   03/2020
+SYMM
+1
+4
+6
+10
+SYMM
+LAND PATTERN EXAMPLE
+EXPOSED METAL SHOWN
+SCALE:30X
+5
+9
+NOTES: (continued)
+ 
+3. For more information, see Texas Instruments literature number SLUA271 (www.ti.com/lit/slua271).
+ 
+ 
+METAL
+SOLDER MASK
+OPENING
+SOLDER MASK DETAILS
+NOT TO SCALE
+NON SOLDER MASK
+DEFINED
+(PREFERRED)
+EXPOSED
+METAL
+SOLDER MASK
+OPENING
+METAL
+UNDER
+SOLDER MASK
+SOLDER MASK
+DEFINED
+EXPOSED
+METAL
+
+
+=== PDF PAGE 31 ===
+www.ti.com
+EXAMPLE STENCIL DESIGN
+8X (0.55)
+4X (0.25)
+2X (0.6)
+2X
+(0.3)
+(1.35)
+(1.8)
+4X (0.2)
+6X (0.5)
+(R0.05) TYP
+UQFN - 0.6 mm max height
+RSE0010A
+PLASTIC QUAD FLATPACK - NO LEAD
+4220307/A   03/2020
+NOTES: (continued)
+ 
+5. Laser cutting apertures with trapezoidal walls and rounded corners may offer better paste release. IPC-7525 may have alternate
+   design recommendations. 
+ 
+SYMM
+1
+4
+5
+6
+9
+10
+SYMM
+SOLDER PASTE EXAMPLE
+BASED ON 0.1 mm THICKNESS
+SCALE: 30X
+
+
+=== PDF PAGE 32 ===
+IMPORTANT NOTICE AND DISCLAIMER
+TI PROVIDES TECHNICAL AND RELIABILITY DATA (INCLUDING DATASHEETS), DESIGN RESOURCES (INCLUDING REFERENCE 
+DESIGNS), APPLICATION OR OTHER DESIGN ADVICE, WEB TOOLS, SAFETY INFORMATION, AND OTHER RESOURCES “AS IS” 
+AND WITH ALL FAULTS, AND DISCLAIMS ALL WARRANTIES, EXPRESS AND IMPLIED, INCLUDING WITHOUT LIMITATION ANY 
+IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE OR NON-INFRINGEMENT OF THIRD 
+PARTY INTELLECTUAL PROPERTY RIGHTS.
+These resources are intended for skilled developers designing with TI products. You are solely responsible for (1) selecting the appropriate 
+TI products for your application, (2) designing, validating and testing your application, and (3) ensuring your application meets applicable 
+standards, and any other safety, security, regulatory or other requirements.
+These resources are subject to change without notice. TI grants you permission to use these resources only for development of an 
+application that uses the TI products described in the resource. Other reproduction and display of these resources is prohibited. No license 
+is granted to any other TI intellectual property right or to any third party intellectual property right. TI disclaims responsibility for, and you fully 
+indemnify TI and its representatives against any claims, damages, costs, losses, and liabilities arising out of your use of these resources.
+TI’s products are provided subject to TI’s Terms of Sale, TI’s General Quality Guidelines, or other applicable terms available either on 
+ti.com or provided in conjunction with such TI products. TI’s provision of these resources does not expand or otherwise alter TI’s applicable 
+warranties or warranty disclaimers for TI products. Unless TI explicitly designates a product as custom or customer-specified, TI products 
+are standard, catalog, general purpose devices.
+TI objects to and rejects any additional or different terms you may propose.
+IMPORTANT NOTICE
+Copyright © 2026, Texas Instruments Incorporated
+Last updated 10/2025

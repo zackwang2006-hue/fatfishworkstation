@@ -1,0 +1,1507 @@
+{
+  "revision": "S6-three-point-01",
+  "source_parameters_sha256": "fdfbb77c8970b848bebddd10bc526c3ef1e662db0224d2469461d8b5f0a55873",
+  "source_H5_report_sha256": "38c8560eba42a7cf63fdb0ef2006b5a1b199720ab14b0b9d553dbd5147454785",
+  "parts": [
+    {
+      "name": "S6_01_upper_case",
+      "kind": "polymer",
+      "role": "physical",
+      "density_g_cm3": 1.15,
+      "volume_mm3": 91953.96424732462,
+      "mass_estimate_g": 105.7470588844233,
+      "com_mm": [
+        0.06353179058473721,
+        9.750823140823249,
+        -5.166983445441643
+      ],
+      "bounds_mm": [
+        [
+          -80.00346977132286,
+          -65.00346977132286,
+          -17.00346977132285
+        ],
+        [
+          80.00346977132286,
+          85.00346977132286,
+          5.000000100000004
+        ]
+      ],
+      "color": [
+        0.018,
+        0.035,
+        0.085
+      ],
+      "note": "Flat top z0 unchanged; cavity-side captive nuts loaded before steel.2mm roof,5mm sidewalls; rounded18mm corners.",
+      "source": null
+    },
+    {
+      "name": "S6_02_bottom_cover",
+      "kind": "polymer",
+      "role": "physical",
+      "density_g_cm3": 1.15,
+      "volume_mm3": 46972.463915442175,
+      "mass_estimate_g": 54.018333502758495,
+      "com_mm": [
+        6.050717177955058e-16,
+        9.8489807211199,
+        -17.991285985673414
+      ],
+      "bounds_mm": [
+        [
+          -80.00346977132286,
+          -65.00346977132286,
+          -19.00346977132285
+        ],
+        [
+          80.00346977132286,
+          85.00346977132286,
+          -15.9999999
+        ]
+      ],
+      "color": [
+        0.018,
+        0.035,
+        0.085
+      ],
+      "note": "Cover has three8.7mm stud-access openings, root-bolt access, and four captive-nut fixings. Nominal 0.35mm radial clearance to8mm foot stud heads.",
+      "source": null
+    },
+    {
+      "name": "S6_03_steel_ballast_12mm",
+      "kind": "steel",
+      "role": "physical",
+      "density_g_cm3": 7.9,
+      "volume_mm3": 233173.2568798818,
+      "mass_estimate_g": 1842.0687293510664,
+      "com_mm": [
+        5.153549299766038e-16,
+        9.954300971677878,
+        -9.996446139172951
+      ],
+      "bounds_mm": [
+        [
+          -73.00231321421523,
+          -58.002313214215235,
+          -16.00231321421524
+        ],
+        [
+          73.00231321421523,
+          78.00231321421523,
+          -3.997686785784762
+        ]
+      ],
+      "color": [
+        0.3,
+        0.34,
+        0.4
+      ],
+      "note": "CNC/waterjet outline plus underside milled hex pockets. Nut top bears directly against steel roof atz-12.6; nominal radial nut clearance0.15mm. Flatness and pocket tolerances must be supplied to machinist.",
+      "source": null
+    },
+    {
+      "name": "S4_04_rear_angle",
+      "kind": "aluminium",
+      "role": "physical",
+      "density_g_cm3": 2.7,
+      "volume_mm3": 5013.900826081721,
+      "mass_estimate_g": 13.537532230420647,
+      "com_mm": [
+        -2.197142495902459e-14,
+        37.730281212060824,
+        6.109623947574633
+      ],
+      "bounds_mm": [
+        [
+          -10.000000100000014,
+          30.799703394655094,
+          -4.000389370044237
+        ],
+        [
+          10.000000100000014,
+          52.80000010000001,
+          24.00000010000001
+        ]
+      ],
+      "color": [
+        0.3,
+        0.34,
+        0.4
+      ],
+      "note": "M3 thread-major cylinders for reference; real threaded aluminium engagement must be machined and tested.",
+      "source": {
+        "path": "mechanical/H5-body/support/output/S4_04_rear_angle.step",
+        "sha256": "73d49ac39a1fb4ee5446c88fe84b0b2c52f3b78aab0cb94deef73e345094fc75"
+      }
+    },
+    {
+      "name": "S4_05_hidden_upper_fork",
+      "kind": "steel",
+      "role": "physical",
+      "density_g_cm3": 7.9,
+      "volume_mm3": 5611.129411448955,
+      "mass_estimate_g": 44.32792235044674,
+      "com_mm": [
+        -2.8527423941680293e-13,
+        28.573277367629657,
+        57.36897510893892
+      ],
+      "bounds_mm": [
+        [
+          -24.500000100001376,
+          17.999999899999334,
+          -1.0000000710542735e-07
+        ],
+        [
+          24.500000100002747,
+          33.2890626,
+          110.00000010000066
+        ]
+      ],
+      "color": [
+        0.018,
+        0.035,
+        0.085
+      ],
+      "note": "H5derivative ofS4 fork:two2.65R underside shallow pockets for raisedMainM2.5 heads;originalS4axes/material/upperM3 holes unchanged. Machine fromunderside beforeassembly;strength/torque untested.",
+      "source": {
+        "path": "mechanical/H5-body/support/output/S4_05_hidden_upper_fork.step",
+        "sha256": "e626dd153e496f791ee477d00a6ed5c9a7ec70d00d874fea166aecbe9b5ce44c"
+      }
+    },
+    {
+      "name": "S4_12_M3x10_root_countersunk_1",
+      "kind": "steel",
+      "role": "physical",
+      "density_g_cm3": 7.9,
+      "volume_mm3": 84.90722979112192,
+      "mass_estimate_g": 0.6707671153498631,
+      "com_mm": [
+        2.605337907465998e-14,
+        32.049501092589395,
+        8.00000000000002
+      ],
+      "bounds_mm": [
+        [
+          -3.005119793226774,
+          27.799406889310198,
+          4.994880206773225
+        ],
+        [
+          3.005385596659429,
+          37.8002966053449,
+          11.00538559665943
+        ]
+      ],
+      "color": [
+        0.3,
+        0.34,
+        0.4
+      ],
+      "note": "Length includes head; six mm angle engagement, one mm tip protrusion. Actual head per BN20, not genericISO.",
+      "source": {
+        "path": "mechanical/H5-body/support/output/S4_12_M3x10_root_countersunk_1.step",
+        "sha256": "27a73a153868479179e37b2cce1584a49ec9f3980a32b634c76e95973900e49f"
+      }
+    },
+    {
+      "name": "S4_12_M3x10_root_countersunk_2",
+      "kind": "steel",
+      "role": "physical",
+      "density_g_cm3": 7.9,
+      "volume_mm3": 84.90722979112194,
+      "mass_estimate_g": 0.6707671153498633,
+      "com_mm": [
+        2.6122680382039676e-14,
+        32.04950109258938,
+        20.00000000000002
+      ],
+      "bounds_mm": [
+        [
+          -3.005119793226775,
+          27.799406889310198,
+          16.994880206773225
+        ],
+        [
+          3.00538559665943,
+          37.8002966053449,
+          23.00538559665943
+        ]
+      ],
+      "color": [
+        0.3,
+        0.34,
+        0.4
+      ],
+      "note": "Length includes head; six mm angle engagement, one mm tip protrusion. Actual head per BN20, not genericISO.",
+      "source": {
+        "path": "mechanical/H5-body/support/output/S4_12_M3x10_root_countersunk_2.step",
+        "sha256": "b8dc1f212df2cd234f4658bde1a3035478758a021f8c9ffcdd6301457f6ef2d5"
+      }
+    },
+    {
+      "name": "S4_20_upper_spacer_1",
+      "kind": "aluminium",
+      "role": "physical",
+      "density_g_cm3": 2.7,
+      "volume_mm3": 38.390262226868124,
+      "mass_estimate_g": 0.10365370801254395,
+      "com_mm": [
+        -20.99999999999995,
+        18.999999999999996,
+        93.99999999999997
+      ],
+      "bounds_mm": [
+        [
+          -24.000593110689817,
+          17.999406889310183,
+          90.99999989999998
+        ],
+        [
+          -17.999406889310183,
+          20.000593110689817,
+          97.00000010000002
+        ]
+      ],
+      "color": [
+        0.3,
+        0.34,
+        0.4
+      ],
+      "note": "OD6 ID3.4 length2; avoids the top forward relief.",
+      "source": {
+        "path": "mechanical/H5-body/support/output/S4_20_upper_spacer_1.step",
+        "sha256": "501cfae9272a77210c15be8165f21c92949f2093866c9bcca8c7ff3a66819d4f"
+      }
+    },
+    {
+      "name": "S4_21_upper_M3_nut_1",
+      "kind": "steel",
+      "role": "physical",
+      "density_g_cm3": 7.9,
+      "volume_mm3": 45.90884398544598,
+      "mass_estimate_g": 0.3626798674850233,
+      "com_mm": [
+        -20.999999999992937,
+        13.499999999999996,
+        93.99999999999997
+      ],
+      "bounds_mm": [
+        [
+          -24.175426580541313,
+          12.299703394655083,
+          91.24999989999868
+        ],
+        [
+          -17.824573419448686,
+          14.700296605344917,
+          96.75000010000132
+        ]
+      ],
+      "color": [
+        0.3,
+        0.34,
+        0.4
+      ],
+      "note": "",
+      "source": {
+        "path": "mechanical/H5-body/support/output/S4_21_upper_M3_nut_1.step",
+        "sha256": "3b85d42fe67f942ff7a9d9a7b39506420d554f10f8b6172b7f797d9961245103"
+      }
+    },
+    {
+      "name": "S4_22_M3x12_upper_screw_1",
+      "kind": "steel",
+      "role": "physical",
+      "density_g_cm3": 7.9,
+      "volume_mm3": 99.04439673227093,
+      "mass_estimate_g": 0.7824507341849403,
+      "com_mm": [
+        -21.00000000000005,
+        17.78696201750336,
+        94.00000000000004
+      ],
+      "bounds_mm": [
+        [
+          -24.005119793226683,
+          10.9997033946551,
+          90.99488020677332
+        ],
+        [
+          -17.994614403340663,
+          23.000593110689803,
+          97.00538559665934
+        ]
+      ],
+      "color": [
+        0.3,
+        0.34,
+        0.4
+      ],
+      "note": "Upper screw length includes6mm head;2.4mm nut engagement and1.3mm front protrusion; load carrier must provide side nut entry.",
+      "source": {
+        "path": "mechanical/H5-body/support/output/S4_22_M3x12_upper_screw_1.step",
+        "sha256": "7d48e378ef3fdafda2c045dd579a27ad02f4a9202c721110740ba2f932e9e84a"
+      }
+    },
+    {
+      "name": "S4_20_upper_spacer_2",
+      "kind": "aluminium",
+      "role": "physical",
+      "density_g_cm3": 2.7,
+      "volume_mm3": 38.39026222686812,
+      "mass_estimate_g": 0.10365370801254392,
+      "com_mm": [
+        21.000000000000053,
+        18.999999999999996,
+        93.99999999999999
+      ],
+      "bounds_mm": [
+        [
+          17.999406889310183,
+          17.999406889310183,
+          90.99999989999998
+        ],
+        [
+          24.000593110689817,
+          20.000593110689817,
+          97.00000010000002
+        ]
+      ],
+      "color": [
+        0.3,
+        0.34,
+        0.4
+      ],
+      "note": "OD6 ID3.4 length2; avoids the top forward relief.",
+      "source": {
+        "path": "mechanical/H5-body/support/output/S4_20_upper_spacer_2.step",
+        "sha256": "4bf3ca004303d9a161cb6fcdc2159397420c4e76954e3353da4f69dcbf9bddb1"
+      }
+    },
+    {
+      "name": "S4_21_upper_M3_nut_2",
+      "kind": "steel",
+      "role": "physical",
+      "density_g_cm3": 7.9,
+      "volume_mm3": 45.90884398536019,
+      "mass_estimate_g": 0.36267986748434555,
+      "com_mm": [
+        21.000000000000018,
+        13.500000000000005,
+        94.00000000000003
+      ],
+      "bounds_mm": [
+        [
+          17.824573419456843,
+          12.299703394655083,
+          91.24999989999984
+        ],
+        [
+          24.175426580543157,
+          14.700296605344917,
+          96.75000010000016
+        ]
+      ],
+      "color": [
+        0.3,
+        0.34,
+        0.4
+      ],
+      "note": "",
+      "source": {
+        "path": "mechanical/H5-body/support/output/S4_21_upper_M3_nut_2.step",
+        "sha256": "a8a4f9434619eac207bbe25eac8c3216f940a60df11f9379116d6a3dd67c4f74"
+      }
+    },
+    {
+      "name": "S4_22_M3x12_upper_screw_2",
+      "kind": "steel",
+      "role": "physical",
+      "density_g_cm3": 7.9,
+      "volume_mm3": 99.04439673226307,
+      "mass_estimate_g": 0.7824507341848782,
+      "com_mm": [
+        21.00000000000003,
+        17.786962017502997,
+        94.00000000000001
+      ],
+      "bounds_mm": [
+        [
+          17.994880206773317,
+          10.9997033946551,
+          90.99488020677332
+        ],
+        [
+          24.005385596659337,
+          23.000593110689803,
+          97.00538559665934
+        ]
+      ],
+      "color": [
+        0.3,
+        0.34,
+        0.4
+      ],
+      "note": "Upper screw length includes6mm head;2.4mm nut engagement and1.3mm front protrusion; load carrier must provide side nut entry.",
+      "source": {
+        "path": "mechanical/H5-body/support/output/S4_22_M3x12_upper_screw_2.step",
+        "sha256": "5f8aea2e935482252cb7df8e27798b12267ba027daba2d21b2e539afb2b7124e"
+      }
+    },
+    {
+      "name": "S4_20_upper_spacer_3",
+      "kind": "aluminium",
+      "role": "physical",
+      "density_g_cm3": 2.7,
+      "volume_mm3": 38.390262226868124,
+      "mass_estimate_g": 0.10365370801254395,
+      "com_mm": [
+        -20.99999999999995,
+        18.999999999999996,
+        103.99999999999999
+      ],
+      "bounds_mm": [
+        [
+          -24.000593110689817,
+          17.999406889310183,
+          100.99999989999998
+        ],
+        [
+          -17.999406889310183,
+          20.000593110689817,
+          107.00000010000002
+        ]
+      ],
+      "color": [
+        0.3,
+        0.34,
+        0.4
+      ],
+      "note": "OD6 ID3.4 length2; avoids the top forward relief.",
+      "source": {
+        "path": "mechanical/H5-body/support/output/S4_20_upper_spacer_3.step",
+        "sha256": "a27e989d3bbd25846a5ce0a514844437d4de19030cb67def3dc5845a36bcdc18"
+      }
+    },
+    {
+      "name": "S4_21_upper_M3_nut_3",
+      "kind": "steel",
+      "role": "physical",
+      "density_g_cm3": 7.9,
+      "volume_mm3": 45.90884398544598,
+      "mass_estimate_g": 0.3626798674850233,
+      "com_mm": [
+        -20.999999999992937,
+        13.499999999999996,
+        103.99999999999994
+      ],
+      "bounds_mm": [
+        [
+          -24.175426580541313,
+          12.299703394655083,
+          101.24999989999868
+        ],
+        [
+          -17.824573419448686,
+          14.700296605344917,
+          106.75000010000132
+        ]
+      ],
+      "color": [
+        0.3,
+        0.34,
+        0.4
+      ],
+      "note": "",
+      "source": {
+        "path": "mechanical/H5-body/support/output/S4_21_upper_M3_nut_3.step",
+        "sha256": "8e8973dee1a3c5046c5bc97d2df3f139b2f1348bb88fdbb365ce002251d758dd"
+      }
+    },
+    {
+      "name": "S4_22_M3x12_upper_screw_3",
+      "kind": "steel",
+      "role": "physical",
+      "density_g_cm3": 7.9,
+      "volume_mm3": 99.04439673227093,
+      "mass_estimate_g": 0.7824507341849403,
+      "com_mm": [
+        -21.00000000000005,
+        17.78696201750336,
+        104.00000000000007
+      ],
+      "bounds_mm": [
+        [
+          -24.005119793226683,
+          10.9997033946551,
+          100.99488020677332
+        ],
+        [
+          -17.994614403340663,
+          23.000593110689803,
+          107.00538559665934
+        ]
+      ],
+      "color": [
+        0.3,
+        0.34,
+        0.4
+      ],
+      "note": "Upper screw length includes6mm head;2.4mm nut engagement and1.3mm front protrusion; load carrier must provide side nut entry.",
+      "source": {
+        "path": "mechanical/H5-body/support/output/S4_22_M3x12_upper_screw_3.step",
+        "sha256": "caaaca54e9985b48f061a11f0ac57bcb54ad983a3192af11b7db17686899b3fa"
+      }
+    },
+    {
+      "name": "S4_20_upper_spacer_4",
+      "kind": "aluminium",
+      "role": "physical",
+      "density_g_cm3": 2.7,
+      "volume_mm3": 38.39026222686812,
+      "mass_estimate_g": 0.10365370801254392,
+      "com_mm": [
+        21.000000000000053,
+        18.999999999999996,
+        103.99999999999999
+      ],
+      "bounds_mm": [
+        [
+          17.999406889310183,
+          17.999406889310183,
+          100.99999989999998
+        ],
+        [
+          24.000593110689817,
+          20.000593110689817,
+          107.00000010000002
+        ]
+      ],
+      "color": [
+        0.3,
+        0.34,
+        0.4
+      ],
+      "note": "OD6 ID3.4 length2; avoids the top forward relief.",
+      "source": {
+        "path": "mechanical/H5-body/support/output/S4_20_upper_spacer_4.step",
+        "sha256": "3c0e7e9b0e1cdfee4912c3f58099d927a99db967b95bc876223e5b340502fcfc"
+      }
+    },
+    {
+      "name": "S4_21_upper_M3_nut_4",
+      "kind": "steel",
+      "role": "physical",
+      "density_g_cm3": 7.9,
+      "volume_mm3": 45.90884398536019,
+      "mass_estimate_g": 0.36267986748434555,
+      "com_mm": [
+        21.000000000000018,
+        13.500000000000005,
+        104.00000000000004
+      ],
+      "bounds_mm": [
+        [
+          17.824573419456843,
+          12.299703394655083,
+          101.24999989999984
+        ],
+        [
+          24.175426580543157,
+          14.700296605344917,
+          106.75000010000016
+        ]
+      ],
+      "color": [
+        0.3,
+        0.34,
+        0.4
+      ],
+      "note": "",
+      "source": {
+        "path": "mechanical/H5-body/support/output/S4_21_upper_M3_nut_4.step",
+        "sha256": "2a5a690dc19bee660d31d2ba6bc84657f1ab66aaebb53a75a2180c2b2ea84e35"
+      }
+    },
+    {
+      "name": "S4_22_M3x12_upper_screw_4",
+      "kind": "steel",
+      "role": "physical",
+      "density_g_cm3": 7.9,
+      "volume_mm3": 99.04439673226307,
+      "mass_estimate_g": 0.7824507341848782,
+      "com_mm": [
+        21.00000000000003,
+        17.786962017502997,
+        104.0
+      ],
+      "bounds_mm": [
+        [
+          17.994880206773317,
+          10.9997033946551,
+          100.99488020677332
+        ],
+        [
+          24.005385596659337,
+          23.000593110689803,
+          107.00538559665934
+        ]
+      ],
+      "color": [
+        0.3,
+        0.34,
+        0.4
+      ],
+      "note": "Upper screw length includes6mm head;2.4mm nut engagement and1.3mm front protrusion; load carrier must provide side nut entry.",
+      "source": {
+        "path": "mechanical/H5-body/support/output/S4_22_M3x12_upper_screw_4.step",
+        "sha256": "f697b5a04410e2b1be3a47efcd64d5951a0ab1236fde329bf75b1a08adbf72d5"
+      }
+    },
+    {
+      "name": "S6_10_root_washer_1",
+      "kind": "steel",
+      "role": "physical",
+      "density_g_cm3": 7.9,
+      "volume_mm3": 10.115928344559133,
+      "mass_estimate_g": 0.07991583392201716,
+      "com_mm": [
+        -4.999999999999999,
+        36.0,
+        -16.249999999999996
+      ],
+      "bounds_mm": [
+        [
+          -8.000593110689811,
+          32.99999989999999,
+          -16.50059311068981
+        ],
+        [
+          -1.9994068893101888,
+          39.00000010000001,
+          -15.999406889310189
+        ]
+      ],
+      "color": [
+        0.3,
+        0.34,
+        0.4
+      ],
+      "note": "",
+      "source": null
+    },
+    {
+      "name": "S6_11_M3x18_root_screw_1",
+      "kind": "steel",
+      "role": "physical",
+      "density_g_cm3": 7.9,
+      "volume_mm3": 190.39039763822598,
+      "mass_estimate_g": 1.5040841413419852,
+      "com_mm": [
+        -5.000000000000001,
+        36.0,
+        -10.951054603029172
+      ],
+      "bounds_mm": [
+        [
+          -7.750543693132325,
+          33.24999989999999,
+          -19.500543693132325
+        ],
+        [
+          -2.2494563068676743,
+          38.75000010000001,
+          1.500296605344908
+        ]
+      ],
+      "color": [
+        0.3,
+        0.34,
+        0.4
+      ],
+      "note": "18mm under-head length:0.5 washer+12 steel+5.5 aluminium engagement; tip ends0.5mm below top of6mm angle foot. Nominal lowest headz-19.5 leaves2.5mm ground clearance. M3x18 DIN912 catalog candidate Accu SSC-M3-18-A2, https://www.accu.co.uk/metric-cap-head-screws/2801-SSC-M3-18-A2 ; actual thread/preload/tolerance pending.",
+      "source": null
+    },
+    {
+      "name": "S6_10_root_washer_2",
+      "kind": "steel",
+      "role": "physical",
+      "density_g_cm3": 7.9,
+      "volume_mm3": 10.115928344559133,
+      "mass_estimate_g": 0.07991583392201716,
+      "com_mm": [
+        5.0,
+        36.0,
+        -16.249999999999996
+      ],
+      "bounds_mm": [
+        [
+          1.9994068893101888,
+          32.99999989999999,
+          -16.50059311068981
+        ],
+        [
+          8.000593110689811,
+          39.00000010000001,
+          -15.999406889310189
+        ]
+      ],
+      "color": [
+        0.3,
+        0.34,
+        0.4
+      ],
+      "note": "",
+      "source": null
+    },
+    {
+      "name": "S6_11_M3x18_root_screw_2",
+      "kind": "steel",
+      "role": "physical",
+      "density_g_cm3": 7.9,
+      "volume_mm3": 190.39039763822598,
+      "mass_estimate_g": 1.5040841413419852,
+      "com_mm": [
+        4.999999999999999,
+        36.00000000000001,
+        -10.951054603029172
+      ],
+      "bounds_mm": [
+        [
+          2.2494563068676743,
+          33.24999989999999,
+          -19.500543693132325
+        ],
+        [
+          7.750543693132325,
+          38.75000010000001,
+          1.500296605344908
+        ]
+      ],
+      "color": [
+        0.3,
+        0.34,
+        0.4
+      ],
+      "note": "18mm under-head length:0.5 washer+12 steel+5.5 aluminium engagement; tip ends0.5mm below top of6mm angle foot. Nominal lowest headz-19.5 leaves2.5mm ground clearance. M3x18 DIN912 catalog candidate Accu SSC-M3-18-A2, https://www.accu.co.uk/metric-cap-head-screws/2801-SSC-M3-18-A2 ; actual thread/preload/tolerance pending.",
+      "source": null
+    },
+    {
+      "name": "S6_10_root_washer_3",
+      "kind": "steel",
+      "role": "physical",
+      "density_g_cm3": 7.9,
+      "volume_mm3": 10.115928344559133,
+      "mass_estimate_g": 0.07991583392201716,
+      "com_mm": [
+        -4.999999999999999,
+        48.00000000000001,
+        -16.249999999999996
+      ],
+      "bounds_mm": [
+        [
+          -8.000593110689811,
+          44.99999989999999,
+          -16.50059311068981
+        ],
+        [
+          -1.9994068893101888,
+          51.00000010000001,
+          -15.999406889310189
+        ]
+      ],
+      "color": [
+        0.3,
+        0.34,
+        0.4
+      ],
+      "note": "",
+      "source": null
+    },
+    {
+      "name": "S6_11_M3x18_root_screw_3",
+      "kind": "steel",
+      "role": "physical",
+      "density_g_cm3": 7.9,
+      "volume_mm3": 190.39039763822598,
+      "mass_estimate_g": 1.5040841413419852,
+      "com_mm": [
+        -5.000000000000001,
+        48.0,
+        -10.951054603029172
+      ],
+      "bounds_mm": [
+        [
+          -7.750543693132325,
+          45.24999989999999,
+          -19.500543693132325
+        ],
+        [
+          -2.2494563068676743,
+          50.75000010000001,
+          1.500296605344908
+        ]
+      ],
+      "color": [
+        0.3,
+        0.34,
+        0.4
+      ],
+      "note": "18mm under-head length:0.5 washer+12 steel+5.5 aluminium engagement; tip ends0.5mm below top of6mm angle foot. Nominal lowest headz-19.5 leaves2.5mm ground clearance. M3x18 DIN912 catalog candidate Accu SSC-M3-18-A2, https://www.accu.co.uk/metric-cap-head-screws/2801-SSC-M3-18-A2 ; actual thread/preload/tolerance pending.",
+      "source": null
+    },
+    {
+      "name": "S6_10_root_washer_4",
+      "kind": "steel",
+      "role": "physical",
+      "density_g_cm3": 7.9,
+      "volume_mm3": 10.115928344559133,
+      "mass_estimate_g": 0.07991583392201716,
+      "com_mm": [
+        5.0,
+        48.00000000000001,
+        -16.249999999999996
+      ],
+      "bounds_mm": [
+        [
+          1.9994068893101888,
+          44.99999989999999,
+          -16.50059311068981
+        ],
+        [
+          8.000593110689811,
+          51.00000010000001,
+          -15.999406889310189
+        ]
+      ],
+      "color": [
+        0.3,
+        0.34,
+        0.4
+      ],
+      "note": "",
+      "source": null
+    },
+    {
+      "name": "S6_11_M3x18_root_screw_4",
+      "kind": "steel",
+      "role": "physical",
+      "density_g_cm3": 7.9,
+      "volume_mm3": 190.39039763822598,
+      "mass_estimate_g": 1.5040841413419852,
+      "com_mm": [
+        4.999999999999999,
+        48.0,
+        -10.951054603029172
+      ],
+      "bounds_mm": [
+        [
+          2.2494563068676743,
+          45.24999989999999,
+          -19.500543693132325
+        ],
+        [
+          7.750543693132325,
+          50.75000010000001,
+          1.500296605344908
+        ]
+      ],
+      "color": [
+        0.3,
+        0.34,
+        0.4
+      ],
+      "note": "18mm under-head length:0.5 washer+12 steel+5.5 aluminium engagement; tip ends0.5mm below top of6mm angle foot. Nominal lowest headz-19.5 leaves2.5mm ground clearance. M3x18 DIN912 catalog candidate Accu SSC-M3-18-A2, https://www.accu.co.uk/metric-cap-head-screws/2801-SSC-M3-18-A2 ; actual thread/preload/tolerance pending.",
+      "source": null
+    },
+    {
+      "name": "S6_13_cover_nut_1",
+      "kind": "steel",
+      "role": "physical",
+      "density_g_cm3": 7.9,
+      "volume_mm3": 33.48379314675381,
+      "mass_estimate_g": 0.2645219658593551,
+      "com_mm": [
+        -61.99999999999998,
+        -52.99999999999999,
+        -14.499999999999998
+      ],
+      "bounds_mm": [
+        [
+          -64.88675144594815,
+          -55.500000100000015,
+          -15.500247187787425
+        ],
+        [
+          -59.11324855405186,
+          -50.499999899999985,
+          -13.499752812212572
+        ]
+      ],
+      "color": [
+        0.3,
+        0.34,
+        0.4
+      ],
+      "note": "",
+      "source": null
+    },
+    {
+      "name": "S6_14_M2p5x6_cover_screw_1",
+      "kind": "steel",
+      "role": "physical",
+      "density_g_cm3": 7.9,
+      "volume_mm3": 39.75637016024126,
+      "mass_estimate_g": 0.31407532426590595,
+      "com_mm": [
+        -62.0,
+        -53.00000000000001,
+        -16.649809326743554
+      ],
+      "bounds_mm": [
+        [
+          -64.50448801388244,
+          -55.5039938383076,
+          -19.000494275574848
+        ],
+        [
+          -59.49551198611756,
+          -50.4960061616924,
+          -12.999752812212574
+        ]
+      ],
+      "color": [
+        0.3,
+        0.34,
+        0.4
+      ],
+      "note": "Original nominal BN20-style head envelope translated3mm down; flush with bottom cover,3mm above floor.",
+      "source": null
+    },
+    {
+      "name": "S6_13_cover_nut_2",
+      "kind": "steel",
+      "role": "physical",
+      "density_g_cm3": 7.9,
+      "volume_mm3": 33.48379314675381,
+      "mass_estimate_g": 0.2645219658593551,
+      "com_mm": [
+        62.00000000000001,
+        -52.99999999999999,
+        -14.499999999999998
+      ],
+      "bounds_mm": [
+        [
+          59.11324855405186,
+          -55.500000100000015,
+          -15.500247187787425
+        ],
+        [
+          64.88675144594815,
+          -50.499999899999985,
+          -13.499752812212572
+        ]
+      ],
+      "color": [
+        0.3,
+        0.34,
+        0.4
+      ],
+      "note": "",
+      "source": null
+    },
+    {
+      "name": "S6_14_M2p5x6_cover_screw_2",
+      "kind": "steel",
+      "role": "physical",
+      "density_g_cm3": 7.9,
+      "volume_mm3": 39.75637016024128,
+      "mass_estimate_g": 0.3140753242659061,
+      "com_mm": [
+        61.99999999999998,
+        -52.999999999999986,
+        -16.64980932674355
+      ],
+      "bounds_mm": [
+        [
+          59.49551198611756,
+          -55.5039938383076,
+          -19.000494275574848
+        ],
+        [
+          64.50448801388244,
+          -50.4960061616924,
+          -12.999752812212574
+        ]
+      ],
+      "color": [
+        0.3,
+        0.34,
+        0.4
+      ],
+      "note": "Original nominal BN20-style head envelope translated3mm down; flush with bottom cover,3mm above floor.",
+      "source": null
+    },
+    {
+      "name": "S6_13_cover_nut_3",
+      "kind": "steel",
+      "role": "physical",
+      "density_g_cm3": 7.9,
+      "volume_mm3": 33.48379314675382,
+      "mass_estimate_g": 0.26452196585935517,
+      "com_mm": [
+        -61.99999999999998,
+        73.0,
+        -14.499999999999998
+      ],
+      "bounds_mm": [
+        [
+          -64.88675144594815,
+          70.49999989999998,
+          -15.500247187787433
+        ],
+        [
+          -59.11324855405186,
+          75.50000010000002,
+          -13.499752812212563
+        ]
+      ],
+      "color": [
+        0.3,
+        0.34,
+        0.4
+      ],
+      "note": "",
+      "source": null
+    },
+    {
+      "name": "S6_14_M2p5x6_cover_screw_3",
+      "kind": "steel",
+      "role": "physical",
+      "density_g_cm3": 7.9,
+      "volume_mm3": 39.75637016024125,
+      "mass_estimate_g": 0.31407532426590584,
+      "com_mm": [
+        -62.0,
+        73.0,
+        -16.64980932674357
+      ],
+      "bounds_mm": [
+        [
+          -64.50448801388244,
+          70.49600616169239,
+          -19.000494275574855
+        ],
+        [
+          -59.495511986117556,
+          75.50399383830761,
+          -12.999752812212565
+        ]
+      ],
+      "color": [
+        0.3,
+        0.34,
+        0.4
+      ],
+      "note": "Original nominal BN20-style head envelope translated3mm down; flush with bottom cover,3mm above floor.",
+      "source": null
+    },
+    {
+      "name": "S6_13_cover_nut_4",
+      "kind": "steel",
+      "role": "physical",
+      "density_g_cm3": 7.9,
+      "volume_mm3": 33.48379314675381,
+      "mass_estimate_g": 0.2645219658593551,
+      "com_mm": [
+        62.00000000000001,
+        73.00000000000001,
+        -14.500000000000002
+      ],
+      "bounds_mm": [
+        [
+          59.11324855405186,
+          70.49999989999998,
+          -15.500247187787433
+        ],
+        [
+          64.88675144594815,
+          75.50000010000002,
+          -13.499752812212563
+        ]
+      ],
+      "color": [
+        0.3,
+        0.34,
+        0.4
+      ],
+      "note": "",
+      "source": null
+    },
+    {
+      "name": "S6_14_M2p5x6_cover_screw_4",
+      "kind": "steel",
+      "role": "physical",
+      "density_g_cm3": 7.9,
+      "volume_mm3": 39.75637016024126,
+      "mass_estimate_g": 0.31407532426590595,
+      "com_mm": [
+        61.99999999999999,
+        72.99999999999999,
+        -16.649809326743554
+      ],
+      "bounds_mm": [
+        [
+          59.495511986117556,
+          70.49600616169239,
+          -19.00049427557485
+        ],
+        [
+          64.50448801388244,
+          75.50399383830761,
+          -12.999752812212565
+        ]
+      ],
+      "color": [
+        0.3,
+        0.34,
+        0.4
+      ],
+      "note": "Original nominal BN20-style head envelope translated3mm down; flush with bottom cover,3mm above floor.",
+      "source": null
+    },
+    {
+      "name": "S6_06_foot_pad_1",
+      "kind": "rubber",
+      "role": "physical",
+      "density_g_cm3": 1.15,
+      "volume_mm3": 157.07963267948963,
+      "mass_estimate_g": 0.18064157758141305,
+      "com_mm": [
+        -67.0,
+        -30.000000000000004,
+        -21.000000000000004
+      ],
+      "bounds_mm": [
+        [
+          -72.00098845114968,
+          -35.000000100000015,
+          -22.000988451149684
+        ],
+        [
+          -61.99901154885031,
+          -24.999999899999988,
+          -19.999011548850316
+        ]
+      ],
+      "color": [
+        0.1,
+        0.11,
+        0.13
+      ],
+      "note": "Bonded10mm contact pad; three centres define conservative polygon. Material friction, adhesive and compression are untested.",
+      "source": null
+    },
+    {
+      "name": "S6_07_level_stud_1",
+      "kind": "steel",
+      "role": "physical",
+      "density_g_cm3": 7.9,
+      "volume_mm3": 120.95131716320701,
+      "mass_estimate_g": 0.9555154055893353,
+      "com_mm": [
+        -67.00000000000001,
+        -30.000000000000004,
+        -16.285714285714285
+      ],
+      "bounds_mm": [
+        [
+          -71.00079078091976,
+          -34.000000100000015,
+          -20.00079078091975
+        ],
+        [
+          -62.99920921908025,
+          -25.999999899999988,
+          -8.999703394655082
+        ]
+      ],
+      "color": [
+        0.3,
+        0.34,
+        0.4
+      ],
+      "note": "M3 reference stud. Nominal +/-0.5mm equal adjustment envelope; exact commercial or machined component pending. Three points remove the four-corner coplanarity constraint.",
+      "source": null
+    },
+    {
+      "name": "S6_08_level_nut_1",
+      "kind": "steel",
+      "role": "physical",
+      "density_g_cm3": 7.9,
+      "volume_mm3": 45.9088439853653,
+      "mass_estimate_g": 0.3626798674843859,
+      "com_mm": [
+        -67.0,
+        -30.000000000000007,
+        -13.800000000000002
+      ],
+      "bounds_mm": [
+        [
+          -70.17542658054295,
+          -32.750000100000015,
+          -15.000296605344921
+        ],
+        [
+          -63.824573419457046,
+          -27.249999899999985,
+          -12.599703394655085
+        ]
+      ],
+      "color": [
+        0.3,
+        0.34,
+        0.4
+      ],
+      "note": "M3 nominal thread envelope; nut inserted from below before stud. Top face contacts steel pocket roof and transfers vertical load directly into ballast.",
+      "source": null
+    },
+    {
+      "name": "S6_06_foot_pad_2",
+      "kind": "rubber",
+      "role": "physical",
+      "density_g_cm3": 1.15,
+      "volume_mm3": 157.0796326794897,
+      "mass_estimate_g": 0.18064157758141314,
+      "com_mm": [
+        66.99999999999999,
+        -29.999999999999993,
+        -20.999999999999996
+      ],
+      "bounds_mm": [
+        [
+          61.99901154885031,
+          -35.000000100000015,
+          -22.000988451149684
+        ],
+        [
+          72.00098845114968,
+          -24.999999899999988,
+          -19.999011548850316
+        ]
+      ],
+      "color": [
+        0.1,
+        0.11,
+        0.13
+      ],
+      "note": "Bonded10mm contact pad; three centres define conservative polygon. Material friction, adhesive and compression are untested.",
+      "source": null
+    },
+    {
+      "name": "S6_07_level_stud_2",
+      "kind": "steel",
+      "role": "physical",
+      "density_g_cm3": 7.9,
+      "volume_mm3": 120.95131716320704,
+      "mass_estimate_g": 0.9555154055893356,
+      "com_mm": [
+        67.0,
+        -30.000000000000004,
+        -16.285714285714285
+      ],
+      "bounds_mm": [
+        [
+          62.99920921908024,
+          -34.00000010000002,
+          -20.000790780919758
+        ],
+        [
+          71.00079078091976,
+          -25.99999989999998,
+          -8.999703394655082
+        ]
+      ],
+      "color": [
+        0.3,
+        0.34,
+        0.4
+      ],
+      "note": "M3 reference stud. Nominal +/-0.5mm equal adjustment envelope; exact commercial or machined component pending. Three points remove the four-corner coplanarity constraint.",
+      "source": null
+    },
+    {
+      "name": "S6_08_level_nut_2",
+      "kind": "steel",
+      "role": "physical",
+      "density_g_cm3": 7.9,
+      "volume_mm3": 45.908843985365316,
+      "mass_estimate_g": 0.362679867484386,
+      "com_mm": [
+        67.0,
+        -29.999999999999996,
+        -13.799999999999999
+      ],
+      "bounds_mm": [
+        [
+          63.824573419457046,
+          -32.750000100000015,
+          -15.000296605344921
+        ],
+        [
+          70.17542658054295,
+          -27.249999899999985,
+          -12.599703394655085
+        ]
+      ],
+      "color": [
+        0.3,
+        0.34,
+        0.4
+      ],
+      "note": "M3 nominal thread envelope; nut inserted from below before stud. Top face contacts steel pocket roof and transfers vertical load directly into ballast.",
+      "source": null
+    },
+    {
+      "name": "S6_06_foot_pad_3",
+      "kind": "rubber",
+      "role": "physical",
+      "density_g_cm3": 1.15,
+      "volume_mm3": 157.07963267948963,
+      "mass_estimate_g": 0.18064157758141305,
+      "com_mm": [
+        -2.714073328182201e-16,
+        76.0,
+        -21.0
+      ],
+      "bounds_mm": [
+        [
+          -5.000988451149683,
+          70.99999989999999,
+          -22.000988451149684
+        ],
+        [
+          5.000988451149683,
+          81.00000010000001,
+          -19.999011548850316
+        ]
+      ],
+      "color": [
+        0.1,
+        0.11,
+        0.13
+      ],
+      "note": "Bonded10mm contact pad; three centres define conservative polygon. Material friction, adhesive and compression are untested.",
+      "source": null
+    },
+    {
+      "name": "S6_07_level_stud_3",
+      "kind": "steel",
+      "role": "physical",
+      "density_g_cm3": 7.9,
+      "volume_mm3": 120.95131716320705,
+      "mass_estimate_g": 0.9555154055893357,
+      "com_mm": [
+        -5.874617593467967e-17,
+        76.0,
+        -16.285714285714285
+      ],
+      "bounds_mm": [
+        [
+          -4.000790780919753,
+          71.99999989999998,
+          -20.000790780919754
+        ],
+        [
+          4.000790780919753,
+          80.00000010000002,
+          -8.999703394655086
+        ]
+      ],
+      "color": [
+        0.3,
+        0.34,
+        0.4
+      ],
+      "note": "M3 reference stud. Nominal +/-0.5mm equal adjustment envelope; exact commercial or machined component pending. Three points remove the four-corner coplanarity constraint.",
+      "source": null
+    },
+    {
+      "name": "S6_08_level_nut_3",
+      "kind": "steel",
+      "role": "physical",
+      "density_g_cm3": 7.9,
+      "volume_mm3": 45.90884398536536,
+      "mass_estimate_g": 0.36267986748438635,
+      "com_mm": [
+        -2.079755703458792e-16,
+        76.00000000000001,
+        -13.799999999999999
+      ],
+      "bounds_mm": [
+        [
+          -3.175426580542956,
+          73.24999989999999,
+          -15.000296605344909
+        ],
+        [
+          3.175426580542956,
+          78.75000010000001,
+          -12.59970339465508
+        ]
+      ],
+      "color": [
+        0.3,
+        0.34,
+        0.4
+      ],
+      "note": "M3 nominal thread envelope; nut inserted from below before stud. Top face contacts steel pocket roof and transfers vertical load directly into ballast.",
+      "source": null
+    }
+  ],
+  "all_single_solids_valid_STEP_reread": true,
+  "assembly_reread_solids": 44,
+  "nominal_physical_overlap_pairs": [],
+  "mass_g": 2079.1831474020664,
+  "com_mm": [
+    0.003231220880350866,
+    10.637055587477134,
+    -8.163665142325314
+  ],
+  "ground_z": -22,
+  "foot_centres_xy": [
+    [
+      -67,
+      -30
+    ],
+    [
+      67,
+      -30
+    ],
+    [
+      0,
+      76
+    ]
+  ],
+  "stability_target": {
+    "force_world_z": 300,
+    "minimum_calculated_tipping_threshold_N": 1.5,
+    "independent_incline_target_deg": 10,
+    "loaded_foot_model": "three specified contact centres; losing any one foot is a failure mode"
+  },
+  "limits": [
+    "Three specified contact centres form the support polygon; do not promise stability after losing one of three feet.",
+    "Steel insert carries the three captive foot nuts directly; printed cover is not the ballast-to-foot load path.",
+    "Keep the complete character and upper fork at their frozen H5 world coordinates.",
+    "Only the base grows from130x120x16 to160x150x19mm; ground moves from-19 to-22.",
+    "Density, material and thread envelopes are design assumptions; purchase tolerances, torque, friction and testing pending."
+  ],
+  "assembly_order": [
+    "Fit the four captive cover nuts from the inner cavity.",
+    "Insert three M3 foot nuts into underside steel hex pockets; install studs/pads.",
+    "Place steel insert into case; fasten rear angle through12mm plate with fourM3x18 and0.5mm washers.",
+    "Install unchanged upper fork/carrier and electrical assembly.",
+    "Attach bottom cover using four M2.5x6 screws; verify all three pads contact, stud setting and tip/ground clearance."
+  ]
+}

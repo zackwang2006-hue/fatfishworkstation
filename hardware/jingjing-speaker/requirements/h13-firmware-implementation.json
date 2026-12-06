@@ -1,0 +1,186 @@
+{
+  "hardware_observation_boundary": {
+    "cc_status_to_mcu": false,
+    "vin_adc_to_mcu": false,
+    "efuse_pg_to_mcu": false,
+    "efuse_ilm_to_mcu": false,
+    "buck_enable_owned_by_mcu": false,
+    "mic_hardware_run_mcu_override": false,
+    "gpio5_and_gpio7_installed_leds": false,
+    "power_loss_is_not_a_guaranteed_software_callback": true
+  },
+  "hardware_gate": {
+    "U4_mode": "ADDR pin5 NC, PORT pin3 GND: GPIO sink",
+    "OUT1_OUT2": {
+      "11": "unattached, Buck off",
+      "10": "attached default, Buck off",
+      "01": "1.5A, Buck off",
+      "00": "3A, Buck permitted"
+    },
+    "pa_5v_supply": "direct 5V_SYS; not downstream of Buck",
+    "pa_hardware_default": "R35 10k to GND; GPIO48 via R34 1k",
+    "fault_part": "TPS259474A circuit-breaker auto-retry, not a steady current clamp"
+  },
+  "gpio": {
+    "mclk": {
+      "gpio": 16,
+      "module_pad": "9",
+      "net": "MCU_MCLK"
+    },
+    "i2c_sda": {
+      "gpio": 17,
+      "module_pad": "10",
+      "net": "I2C_SDA"
+    },
+    "i2c_scl": {
+      "gpio": 18,
+      "module_pad": "11",
+      "net": "I2C_SCL"
+    },
+    "adc_bclk": {
+      "gpio": 11,
+      "module_pad": "19",
+      "net": "MCU_ADC_BCLK"
+    },
+    "adc_lrck": {
+      "gpio": 12,
+      "module_pad": "20",
+      "net": "MCU_ADC_LRCK"
+    },
+    "adc_din": {
+      "gpio": 10,
+      "module_pad": "18",
+      "net": "ADC_SDOUT"
+    },
+    "dac_bclk": {
+      "gpio": 9,
+      "module_pad": "17",
+      "net": "MCU_DAC_BCLK"
+    },
+    "dac_lrck": {
+      "gpio": 14,
+      "module_pad": "22",
+      "net": "MCU_DAC_LRCK"
+    },
+    "dac_dout": {
+      "gpio": 8,
+      "module_pad": "12",
+      "net": "MCU_DAC_SDIN"
+    },
+    "pa_enable": {
+      "gpio": 48,
+      "module_pad": "25",
+      "net": "MCU_PA_ENABLE"
+    },
+    "mic_run_sense": {
+      "gpio": 6,
+      "module_pad": "6",
+      "net": "MIC_MUTE_SENSE"
+    },
+    "user_key_n": {
+      "gpio": 4,
+      "module_pad": "4",
+      "net": "USER_KEY_N"
+    },
+    "usb_dm": {
+      "gpio": 19,
+      "module_pad": "13",
+      "net": "USB_DM_MCU"
+    },
+    "usb_dp": {
+      "gpio": 20,
+      "module_pad": "14",
+      "net": "USB_DP_MCU"
+    }
+  },
+  "original_34_ids_preserved": [
+    "H0-TOOL-01",
+    "H0-SRC-01",
+    "H0-PART-01",
+    "H0-MECH-01",
+    "H0-IF-01",
+    "H1-SCH-01",
+    "H1-PIN-01",
+    "H1-PWR-01",
+    "H1-AUD-01",
+    "H1-ERC-01",
+    "H2-LAY-01",
+    "H2-DRC-01",
+    "H2-MECH-01",
+    "H3-ENG-01",
+    "H3-LIC-01",
+    "H3-MESH-01",
+    "H3-VIS-01",
+    "HW-DES-01",
+    "HW-DES-02",
+    "HW-DES-03",
+    "HW-DES-04",
+    "HW-DES-05",
+    "HW-DES-06",
+    "H4-PKG-01",
+    "H4-JLC-01",
+    "F1-FW-01",
+    "F1-NET-01",
+    "HW-PWR-01",
+    "HW-THM-01",
+    "HW-AUD-01",
+    "HW-WAKE-01",
+    "HW-LAT-01",
+    "HW-MECH-01",
+    "HW-SYS-01"
+  ],
+  "original_manual_ids_preserved": [
+    "MAN-AI-03",
+    "MAN-AI-06",
+    "MAN-AI-07",
+    "MAN-AI-09",
+    "MAN-OPS-01",
+    "MAN-OPS-02",
+    "MAN-OPS-05",
+    "MAN-VIS-04"
+  ],
+  "schema": "H13-framing-implementation-v1",
+  "status": "LOCALLY_COMPILED_AFE_FRAMING_DEVICE_PENDING",
+  "default_mode": "RAW4 diagnostic; PA off; AFE requires explicit nonce and three distinct operator-attested slots",
+  "real_implementation": {
+    "basis": "H11 actual ESP-SR 2.6.2 create/feed/fetch; pins, codecs, AFE configuration and model unchanged",
+    "input": "get_feed_chunksize/get_feed_channel_num/get_fetch_chunksize queried from actual instance; fetch result bytes validated before framing",
+    "frame": "H13F version1 20-byte LE header, session uint32/generation uint32/sequence uint32/count uint16/short_tail flag; PCM16LE mono16k",
+    "capture_window": "Explicit 1..16000 processed samples; default afe1000 is16000. Final fetch chunk beyond requested endpoint is intentionally outside capture window; no claim of arbitrarily long complete recording. No VAD gating or cache prepending (would duplicate continuously consumed fetch data).",
+    "core_bound": "Pure C core accepts target1..960000, push1..4096, partial320; host exercised all960000. Board sink only50 records/33000B and mono32000B, not60s device capture.",
+    "tail": "Full frames320; exact short tail1..319; no empty tail, padding, or truncation within requested window",
+    "sink": "Synchronous bounded memory sink under same gate mutex; synthetic local receipt, not network ACK/authentication",
+    "revocation": "Session/generation/sequence/count receipt check; stale sink completion cannot advance or cancel replacement context; mute/cancel/clear/link_reset revoke current buffers and no automatic retransmit/transcribe",
+    "diagnostic": "framedump consumes completed current buffer; per-byte privacy/context check; abort invalidates partial dump; afedump alternative consumes same capture",
+    "context": "Random nonzero32-bit session is correlation only, not authentication. Boot nonce remains command guard, not cryptographic identity. Reconnect core stays REVOKED until explicit begin; no actual sockets in firmware.",
+    "deadline": "Inherited cooperative5s worker deadline before queue receive. No hard deadline when vendor call/scheduler/output blocks.",
+    "clear": "Own feed/packet/mono/frame/partial buffers explicitly zeroed; no secure-erasure guarantee for FreeRTOS queue backing/vendorDSP/allocator/stdout",
+    "PA": "GPIO48 earliest app low, hardware pulldown retained; AFE commands cancel PA, arm/tone cancel AFE"
+  },
+  "implemented_but_device_pending": [
+    "Codec register readback",
+    "Actual 4-slot order and reference polarity/scale",
+    "RX/TX/MCLK rates and drift",
+    "PSRAM initialization and measured AFE heap/stack/runtime",
+    "Queue load and reset/mute races under real RTOS",
+    "AFE output quality and AEC convergence/double-talk",
+    "Readback after brownout and no stale playback",
+    "Actual AFE chunk sizes -> exact current-context framedump on ESP32",
+    "Device resource use/PSRAM extra33000B frame storage and100B lengths",
+    "Real output cancellation latency, diagnostic UART throughput and console concurrency"
+  ],
+  "not_implemented": [
+    "Wake word and speech recognizer",
+    "Networking, ASR/TTS, paid-task retries",
+    "Concurrent firmware-driven speaker stimulus during AFE capture (safe tone command cancels AFE)",
+    "Automatic CC/VBUS/PG/ILM telemetry absent from PCB",
+    "Guaranteed DSP memory erasure or hard real-time cancellation during blocked library call",
+    "ESP32 WiFi/TLS/mTLS/real device credentials or gateway transport",
+    "Device HTTP/task upload/start/query/retry/transcription",
+    "Long device recording beyond the1-second diagnostic sink",
+    "Authenticated ACKs, persistent replay protection, cryptographic session uniqueness"
+  ],
+  "physical_tests_executed": 0,
+  "acceptance_boundary": "Host C regression and actual local ELF/BIN/MAP/model build only. Root host mTLS interoperability does not certify ESP32 networking or real acoustic AFE.",
+  "host_C_assertions_passed": 182592
+}

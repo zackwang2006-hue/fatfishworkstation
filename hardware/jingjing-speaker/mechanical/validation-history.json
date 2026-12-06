@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-05",
+  "failures_preserved": [
+    {"id": "MECH-H0-FAIL-01", "issue": "OpenCascade ellipsoid neck cut followed by half-space split returned an empty rear head half despite a valid input BRep", "resolution": "Split ellipsoid shell first, then cut neck hole in each half"},
+    {"id": "MECH-H0-FAIL-02", "issue": "Ellipsoid shoulder union and neck boolean lost front skirt body; only four bosses remained", "resolution": "Replace shoulder with rounded-rectangle hollow loft; require one connected solid for each structural shell"},
+    {"id": "MECH-H0-FAIL-03", "issue": "Matplotlib shaded polygon renderer errored on empty edge colors and clipped polygons; per-object painter ordering also produced misleading hidden surfaces", "resolution": "Use offline software z-buffer rasterization of exact CAD tessellation for all delivered images"},
+    {"id": "MECH-H0-FAIL-04", "issue": "Audio-board support-post fusion regressed an otherwise complete front shell to a valid 3.843mm3 BRep fragment; validity and interference-only checks did not catch missing geometry", "resolution": "Remove unstable support fusion, leave audio bracket detailing pending, add front/rear minimum volume and XYZ extent assertions, preserve failed STEP/report/image in evidence/audio-post-boolean-failure, visually recheck closed assembled H0R1 view"}
+  ],
+  "required_followups": ["Review latest geometry_report.json and interface_clearance_report.json", "User confirms Q character proportions", "Detailed attachments, print tolerances and real package interference verification"]
+}

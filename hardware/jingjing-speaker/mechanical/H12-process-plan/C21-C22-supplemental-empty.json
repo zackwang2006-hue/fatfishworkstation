@@ -1,0 +1,166 @@
+{
+  "status": "SUPPLEMENTAL_PLANNING_ONLY",
+  "legacy_specimens_unchanged": 60,
+  "requests": [
+    {
+      "coupon_id": "C21",
+      "planned_quantity": null,
+      "quantity_approval_ref": null,
+      "recipe_id": null,
+      "source_STL": {
+        "path": "mechanical/H10-r3-coupon/output/C21_R3_AF4p2_post_and_root.stl",
+        "sha256": "a3e1de1d7e27480fdcf2291d4b2b02284b47bd1bd79ae74756123f30e1a9d2bf",
+        "bytes": 281184
+      },
+      "physical_records": [],
+      "original_empty_form": {
+        "id": "C21",
+        "source_coupon_SHA256": "73bbd7024d1e0149f2ba51c747dc99fced7a2956d3702cd5cfa4d7ea2121227a",
+        "records": [],
+        "blank_record": {
+          "sample_id": null,
+          "material_SKU_batch": null,
+          "machine_layer_orientation": null,
+          "support_map_ref": null,
+          "wash_dry_cure_log": null,
+          "measurement_temperature_C": null,
+          "hours_after_cure": null,
+          "paint_state": "UNPAINTED",
+          "nut_actual_AF_mm": null,
+          "nut_actual_thickness_mm": null,
+          "screw_actual_length_mm": null,
+          "pocket_AF_mm": null,
+          "pocket_depth_mm": null,
+          "bore_diameter_mm": null,
+          "roof_thickness_mm": null,
+          "end_web_left_mm": null,
+          "end_web_right_mm": null,
+          "top_plane_flatness_mm": null,
+          "insertion_force_N": null,
+          "fixture_preload_record": null,
+          "spacer_actual_thickness_mm": null,
+          "applied_screw_torque_Nm": null,
+          "axial_load_N": null,
+          "hold_duration_h": null,
+          "roof_displacement_initial_mm": null,
+          "roof_displacement_final_mm": null,
+          "residual_displacement_after_unload_mm": null,
+          "visible_crack_whitening": null,
+          "nut_rotation_deg": null,
+          "unload_removal_force_N": null,
+          "failure_photo_refs": [],
+          "acceptance_limit_source": null,
+          "result": "NOT_MEASURED"
+        }
+      },
+      "specimen_prefix": "C21-H12-S",
+      "note": "Allocate separately after material/process and replicate count are agreed. Never overwrite legacy C01-R1..C20-R3 or reuse a damaged/glued specimen as an untouched repeat."
+    },
+    {
+      "coupon_id": "C22",
+      "planned_quantity": null,
+      "quantity_approval_ref": null,
+      "recipe_id": null,
+      "source_STL": {
+        "path": "mechanical/H11-thermal-coupon/output/C22_formal_P04_thermal_channel.stl",
+        "sha256": "01ffa782af4d3caf1f8a88e64f24a8bc1acd75a4e88db4d960dcd3a215ba7c13",
+        "bytes": 1004452
+      },
+      "physical_records": [],
+      "original_empty_form": {
+        "coupon_id": "C22",
+        "authoritative_STL_SHA256": "01ffa782af4d3caf1f8a88e64f24a8bc1acd75a4e88db4d960dcd3a215ba7c13",
+        "records": [],
+        "blank_record": {
+          "sample_id": null,
+          "set_id": null,
+          "material_SKU_batch": null,
+          "machine_id": null,
+          "layer_height_mm": null,
+          "build_orientation_matrix": null,
+          "support_map_ref": null,
+          "wash_fluid_batch": null,
+          "wash_process_ref": null,
+          "drying_process_ref": null,
+          "postcure_process_ref": null,
+          "measurement_temperature_C": null,
+          "time_after_cure_h": null,
+          "instrument_id_resolution_uncertainty": null,
+          "stage_photos": {
+            "after_wash_dry": [],
+            "after_cure": [],
+            "after_support_removal": []
+          },
+          "edge_observations": [
+            {
+              "id": "C22-E01",
+              "measured_edge_position_mm": null,
+              "measured_local_profile_ref": null,
+              "edge_survival_or_loss": null,
+              "chip_size_mm": null,
+              "residual_support_or_resin": null,
+              "instrument_resolves_feature": null
+            },
+            {
+              "id": "C22-E02",
+              "measured_edge_position_mm": null,
+              "measured_local_profile_ref": null,
+              "edge_survival_or_loss": null,
+              "chip_size_mm": null,
+              "residual_support_or_resin": null,
+              "instrument_resolves_feature": null
+            },
+            {
+              "id": "C22-E03",
+              "measured_edge_position_mm": null,
+              "measured_local_profile_ref": null,
+              "edge_survival_or_loss": null,
+              "chip_size_mm": null,
+              "residual_support_or_resin": null,
+              "instrument_resolves_feature": null
+            },
+            {
+              "id": "C22-E04",
+              "measured_edge_position_mm": null,
+              "measured_local_profile_ref": null,
+              "edge_survival_or_loss": null,
+              "chip_size_mm": null,
+              "residual_support_or_resin": null,
+              "instrument_resolves_feature": null
+            }
+          ],
+          "channel_observations": [
+            {
+              "id": "C22-V12",
+              "entry_width_height_mm": null,
+              "outlet_clear": null,
+              "visible_residual_resin": null,
+              "dry_state_verified": null,
+              "inspection_method": null,
+              "inspection_blind_spots": null,
+              "flow_test_method_and_load": null,
+              "observed_result": null
+            },
+            {
+              "id": "C22-V15",
+              "entry_width_height_mm": null,
+              "outlet_clear": null,
+              "visible_residual_resin": null,
+              "dry_state_verified": null,
+              "inspection_method": null,
+              "inspection_blind_spots": null,
+              "flow_test_method_and_load": null,
+              "observed_result": null
+            }
+          ],
+          "fixture_damage": null,
+          "paint_state": "UNPAINTED",
+          "acceptance_limit_and_approver_ref": null,
+          "result": "NOT_MEASURED"
+        }
+      },
+      "specimen_prefix": "C22-H12-S",
+      "note": "Allocate separately after material/process and replicate count are agreed. Never overwrite legacy C01-R1..C20-R3 or reuse a damaged/glued specimen as an untouched repeat."
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "source_kind": null,
+  "coupon_id": "C13",
+  "feature_id": "C13-F01",
+  "recipe_id": null,
+  "specimen_ids": [],
+  "condition_id": null,
+  "measurement_evidence": [],
+  "limits": {
+    "approval_id": null,
+    "condition_id": null,
+    "required_min_gap_mm": null,
+    "allowed_max_gap_mm": null
+  },
+  "dimensions_include_coating": null,
+  "additional_coating_allowance_mm": null,
+  "paired_pins": true,
+  "common_rigid_alignment_record": null,
+  "measurements": [
+    {
+      "pin_id": "short",
+      "depth_id": "mouth",
+      "female_min_mm": null,
+      "female_max_mm": null,
+      "male_min_mm": null,
+      "male_max_mm": null,
+      "residual_offset_mm": null,
+      "unmodeled_allowance_mm": null,
+      "combined_radial_uncertainty_mm": null,
+      "depth_mm": null,
+      "observed_specimen_ids": []
+    },
+    {
+      "pin_id": "short",
+      "depth_id": "engaged_end",
+      "female_min_mm": null,
+      "female_max_mm": null,
+      "male_min_mm": null,
+      "male_max_mm": null,
+      "residual_offset_mm": null,
+      "unmodeled_allowance_mm": null,
+      "combined_radial_uncertainty_mm": null,
+      "depth_mm": null,
+      "observed_specimen_ids": []
+    },
+    {
+      "pin_id": "long",
+      "depth_id": "mouth",
+      "female_min_mm": null,
+      "female_max_mm": null,
+      "male_min_mm": null,
+      "male_max_mm": null,
+      "residual_offset_mm": null,
+      "unmodeled_allowance_mm": null,
+      "combined_radial_uncertainty_mm": null,
+      "depth_mm": null,
+      "observed_specimen_ids": []
+    },
+    {
+      "pin_id": "long",
+      "depth_id": "engaged_end",
+      "female_min_mm": null,
+      "female_max_mm": null,
+      "male_min_mm": null,
+      "male_max_mm": null,
+      "residual_offset_mm": null,
+      "unmodeled_allowance_mm": null,
+      "combined_radial_uncertainty_mm": null,
+      "depth_mm": null,
+      "observed_specimen_ids": []
+    }
+  ],
+  "functional_tests": [
+    {
+      "name": "simultaneous_insertion",
+      "required": true,
+      "approved_criterion": null,
+      "evidence": null,
+      "passed": null
+    },
+    {
+      "name": "endface_and_tip_gaps",
+      "required": true,
+      "approved_criterion": null,
+      "evidence": null,
+      "passed": null
+    },
+    {
+      "name": "assembly_force",
+      "required": true,
+      "approved_criterion": null,
+      "evidence": null,
+      "passed": null
+    },
+    {
+      "name": "adhesive_or_retention",
+      "required": true,
+      "approved_criterion": null,
+      "evidence": null,
+      "passed": null
+    },
+    {
+      "name": "no_cracks",
+      "required": true,
+      "approved_criterion": null,
+      "evidence": null,
+      "passed": null
+    }
+  ],
+  "proposed_CAD_variant_mm": null,
+  "note": "CAD variant is traceability only, never reused as measured/operating minimum. Evaluator is a conservative radial-gap screen, not universal coupon release.",
+  "engagement_depth_mm": {
+    "short": null,
+    "long": null
+  }
+}

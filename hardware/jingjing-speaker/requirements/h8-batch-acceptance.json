@@ -1,0 +1,277 @@
+{
+  "revision": "H8-H1G-batch-acceptance-01",
+  "client_date": "2026-12-06",
+  "created_utc": "2026-12-06T14:57:59.472587+00:00",
+  "batch_work_status": "COMPLETE_WITH_OPEN_PRODUCT_ISSUES",
+  "engineering_review_batch_complete": true,
+  "product_manufacturing_release": false,
+  "physical_tests_performed": false,
+  "native_UI_or_slicer_started": false,
+  "criteria": [
+    {
+      "id": "H8-USB-01",
+      "status": "PASS_CHANGED_ROUTING_GEOMETRY_ONLY",
+      "result": "Actual saved common D1-to-series-resistor branch is Bottom, 5 mil width / 6.1 mil parallel edge gap, no signal via in that branch. Full connector A/B geometric P-minus-N estimates +0.073279 / -0.075720 mm omit resistor internal and via vertical lengths; old 5.33-5.48 mm mismatch removed. Factory impedance and inherited branch discontinuities remain open.",
+      "evidence": [
+        "native",
+        "signal_summary"
+      ]
+    },
+    {
+      "id": "H8-AUD-01",
+      "status": "PASS_CHANGED_ROUTING_GEOMETRY_ONLY",
+      "result": "Removed original 6.061429 mm same-layer MCLK/MIC2 near run. MIC2 branch now Bottom with L5 GND between it and L3 MCLK; SCL exchanged to L3 with L2 GND reference. No Audio component/via addition. Full new-trace projections outside own via antipads have zero missing reference area. One short 88.025-degree SCL/ADC_MIC3N adjacent-layer crossing remains explicit; no measured noise result.",
+      "evidence": [
+        "native",
+        "signal_summary"
+      ]
+    },
+    {
+      "id": "H8-CAM-01",
+      "status": "PASS_SAVED_REOPENED_AND_ACTUAL_CAM_SCOPE",
+      "result": "Main/Audio reopened PCB DRC zero. Actual normalized CAM: 64/61 functional nets connected, no alien-net/NC shorts or unseeded copper, each GND one connected component. 370 actual via drills checked, 517 paste windows and 529 pad lands checked. Two Mic boards and SCH byte-identical to H1F. Three inherited ATTRMATCHCODE warnings retained, no zero-ERC claim.",
+      "evidence": [
+        "native",
+        "signal_manifest",
+        "signal_summary",
+        "ecad_delivery"
+      ]
+    },
+    {
+      "id": "H8-PWR-01",
+      "status": "PASS_DECLARED_DC_MODEL_ONLY",
+      "result": "Only USB_VBUS_RAW and SPK_N_RAW changed within Main power nets; other eight Main networks exact unchanged. At declared 1.5 A USB load, finite-copper model drop unchanged 30.950479 mV. At 0.56 A speaker-path load, SPK_N_RAW model drop 34.046462 to 9.675988 mV; full centerline/barrel loss 5.929519 mW assumes 35um outer copper and 18um via plating, not a hot/minimum-copper worst-case bound. No thermal, PWM, transient or ground-impedance qualification.",
+      "evidence": [
+        "power",
+        "signal_summary"
+      ]
+    },
+    {
+      "id": "H8-BASE-01",
+      "status": "PASS_FILES_NOT_PHYSICAL_FIT",
+      "result": "C16-C20 five new STEP/closed STL coupons, 22 feature groups tied to ten actual S6 STEP sources. 225 independent checks passed, including nominal metal fit and nut insertion geometry. C18/C19 are gauges, not polymer replacements for load-bearing metal. C16 AF5.8 rotation-risk challenge retained.",
+      "evidence": [
+        "print_manifest",
+        "base_source",
+        "base_independent"
+      ]
+    },
+    {
+      "id": "H8-PRINT-01",
+      "status": "PASS_INSPECTION_ARTIFACTS_WITH_PROCESS_GAPS",
+      "result": "19 part plans, 28 measurement groups, 117 checked source-surface witnesses, 56 actual sections and 896 sampled section endpoints; 634 checks passed. Arm male pins and torso female sockets additionally verified by 24 solid-angle checks. CAD variant, actual measured gap and operating limits separated. Blank measurement templates remain blank; slicing, support, resin compensation and physical fit pending.",
+      "evidence": [
+        "print_manifest",
+        "inspection_independent",
+        "arm_winding",
+        "thin_review",
+        "cleaning"
+      ]
+    },
+    {
+      "id": "H8-LOOK-01",
+      "status": "PASS_EXISTING_GEOMETRY_UNCHANGED",
+      "result": "Current character/accepted larger tail and base source geometries unchanged. Directed local thin-region and cleaning studies recorded; no automatic hair-tip thickening, rescaling or thermal-slot closure.",
+      "evidence": [
+        "inputs",
+        "print_manifest",
+        "thin_actions"
+      ]
+    },
+    {
+      "id": "H8-ASSY-01",
+      "status": "PASS_CURRENT_ALLOCATED_COMPONENT_ASSEMBLY",
+      "result": "C1 final saved pose is bound to current mechanical allocation. Four bbox-selected actual engineering/character solids have zero C1 intersection. Current engineering STEP has 313 valid solids, only C1 changed; 312 other source hashes preserved, readback position/volume matched. This STEP contains engineering solids/allocated envelopes, not full character freeform or vendor component models.",
+      "evidence": [
+        "C1_overlay",
+        "engineering_assembly"
+      ]
+    }
+  ],
+  "open_issues": [
+    {
+      "id": "H8-OPEN-USB",
+      "item": "Exact factory stackup / 90 ohm / full USB connector branches and reference discontinuities; geometry is not propagation, eye or compliance."
+    },
+    {
+      "id": "H8-OPEN-AUDIO",
+      "item": "Short SCL/ADC crossing, existing MIC2 endpoint return-via distance, inherited PA_INN reference gap, FFC coupling, AEC and actual noise."
+    },
+    {
+      "id": "H8-OPEN-PRINT",
+      "item": "Hair tips and upper thermal/connection local thin regions, machine slicing/supports and every cavity cleaning/drain; local chord screening is not global wall/strength validation."
+    },
+    {
+      "id": "H8-OPEN-FIT",
+      "item": "Measured resin/cure/coating compensation and nut/screw/preload fit. Existing steel load path retained; no printed load/stability testing performed."
+    },
+    {
+      "id": "H8-OPEN-FACTORY",
+      "item": "Filled capped vias, stencil/EP/paste transfer/DNP policy, mask registration, exact layer materials and two-sided placement/rotation review."
+    },
+    {
+      "id": "H8-OPEN-PHYSICAL",
+      "item": "Power transient, C1 decoupling loop, thermal/acoustic/USB/voice latency and stability tests remain under original criteria."
+    }
+  ],
+  "H7_issue_progress": {
+    "H7-OPEN-01": "Pairing and geometric mismatch fixed within defined segment; full impedance/reference/factory approval open.",
+    "H7-OPEN-02": "Target same-layer near run removed; new short adjacent-layer crossing and measured analog performance open.",
+    "H7-OPEN-03": "Measurement/selection rules clarified; no real measured compensation.",
+    "H7-OPEN-04": "Base coupons, datums, dimensional records and actual sections added; supports/slicing/complete cleaning and strength not qualified.",
+    "H7-OPEN-05": "Factory and physical qualification still open."
+  },
+  "source_bindings": {
+    "inputs": {
+      "path": "verification/h8/input-baseline.json",
+      "sha256": "9e0741867e1e0a07b858f87b6a8aec14ef4186113e818323716cdadd15c7bf97"
+    },
+    "authorization": {
+      "path": "requirements/h8-user-authorization.json",
+      "sha256": "97212604fab5b942c13208bd88076c1b7838593f073e69cd7864e2ee975114ef"
+    },
+    "native": {
+      "path": "verification/h1g/final-native-intent-and-inheritance-v3.json",
+      "sha256": "b558822255af4a39b30c934623e826159e0275b0bb56e58598f24d559b8cf5a5"
+    },
+    "ecad_delivery": {
+      "path": "verification/h1g/H1G-delivery-manifest.json",
+      "sha256": "fba381abb557756e2166e718c0b4af5722b2c7767888cff832a36860c1e2ed3e"
+    },
+    "signal_manifest": {
+      "path": "verification/h8/signal/H1G-final-signal-review-manifest.json",
+      "sha256": "2f2837ae8bb7cb1627e8d72c002d38f091823f1de5e3c27e703381ad1dd9377e"
+    },
+    "signal_summary": {
+      "path": "verification/h8/signal/H1G-final-signal-summary.json",
+      "sha256": "05367d9d0fa1b0d41b6e2e267e7d857d289a82cfceee3cb91eb219d0e5ce397e"
+    },
+    "power": {
+      "path": "verification/h8/power/final-changed-power-paths.json",
+      "sha256": "3f9abaad270f345c005c093e58913497b00db4aded7736fe5ab7a1e54a222378"
+    },
+    "print_manifest": {
+      "path": "mechanical/H8-print-prep/delivery-manifest.json",
+      "sha256": "40a04c56d6521b9de6393558259183f5d16c8bde531ba225fbef3ba1736c24ec"
+    },
+    "base_source": {
+      "path": "mechanical/H8-print-prep/base-interface-source.json",
+      "sha256": "1bbf1f3e60e0e970fcf92772cb3b4d783712aafa9334752873c2deda3390eda9"
+    },
+    "base_independent": {
+      "path": "verification/h8/base-coupons-independent.json",
+      "sha256": "d6d690945ec61c9782490d675550a25dae0d410cf530f6d36431bffed58f277e"
+    },
+    "inspection_independent": {
+      "path": "verification/h8/print-inspection-independent-v2.json",
+      "sha256": "ce5b498af650ba5bc07db156ebd9d6d6605c4a6bd0f842a2e8700c7d21ff51c7"
+    },
+    "arm_winding": {
+      "path": "verification/h8/arm-ownership-winding-independent.json",
+      "sha256": "787668af15a35183c5f08658dda62b02a4842297703402ab7ce415e0551282b3"
+    },
+    "thin_review": {
+      "path": "mechanical/H8-print-prep/directed-thin-feature-review.json",
+      "sha256": "290ca0292e80e1b2e928948c204c4f351795d3c92d73effe5e0bc65c6fa33b4f"
+    },
+    "thin_actions": {
+      "path": "mechanical/H8-print-prep/thin-feature-action-plan.json",
+      "sha256": "9ff9a50f5a475fb569d25646d85387b431d5a859c5bde8bac58eafb0e5245bc0"
+    },
+    "cleaning": {
+      "path": "mechanical/H8-print-prep/cleaning-access-review.json",
+      "sha256": "fed73641fbcce5a6f36fee29fdfdab5b4cc47816eb6ee8661d72110d444c8f01"
+    },
+    "C1_overlay": {
+      "path": "mechanical/H8-pcb-placement/current-placement-overlay-v2.json",
+      "sha256": "b1301ff2836f6359901acbfa5568c8bb91e93f8633b4fdf6a78e694892224d32"
+    },
+    "engineering_assembly": {
+      "path": "mechanical/H8-engineering-assembly/current-assembly-manifest.json",
+      "sha256": "eef7fca51263880fd9ede1153d6b5c9e387bdb98297ee7d88e75eaf9a1e1ff3b"
+    }
+  },
+  "original_34_ids_preserved": [
+    "H0-TOOL-01",
+    "H0-SRC-01",
+    "H0-PART-01",
+    "H0-MECH-01",
+    "H0-IF-01",
+    "H1-SCH-01",
+    "H1-PIN-01",
+    "H1-PWR-01",
+    "H1-AUD-01",
+    "H1-ERC-01",
+    "H2-LAY-01",
+    "H2-DRC-01",
+    "H2-MECH-01",
+    "H3-ENG-01",
+    "H3-LIC-01",
+    "H3-MESH-01",
+    "H3-VIS-01",
+    "HW-DES-01",
+    "HW-DES-02",
+    "HW-DES-03",
+    "HW-DES-04",
+    "HW-DES-05",
+    "HW-DES-06",
+    "H4-PKG-01",
+    "H4-JLC-01",
+    "F1-FW-01",
+    "F1-NET-01",
+    "HW-PWR-01",
+    "HW-THM-01",
+    "HW-AUD-01",
+    "HW-WAKE-01",
+    "HW-LAT-01",
+    "HW-MECH-01",
+    "HW-SYS-01"
+  ],
+  "original_manual_ids_preserved": [
+    "MAN-AI-03",
+    "MAN-AI-06",
+    "MAN-AI-07",
+    "MAN-AI-09",
+    "MAN-OPS-01",
+    "MAN-OPS-02",
+    "MAN-OPS-05",
+    "MAN-VIS-04"
+  ],
+  "historical_evidence_corrections": [
+    {
+      "retained": "verification/h1g/final-native-intent-and-inheritance.json and -v2.json",
+      "current": "verification/h1g/final-native-intent-and-inheritance-v3.json",
+      "reason": "Explicit native save quantization and through-via null/empty default reconciled only for new specified objects; no broad geometry exclusion."
+    },
+    {
+      "retained": "verification/h8/print-inspection-independent.json",
+      "current": "verification/h8/print-inspection-independent-v2.json",
+      "reason": "Final inspection plan corrects arm male/torso female ownership; source geometry unchanged."
+    },
+    {
+      "retained": "verification/h8/print-inspection-independent-v2.json",
+      "additional": "verification/h8/arm-ownership-winding-independent.json",
+      "reason": "Ray-predicate numerical warnings preserved in winding evidence. Independent 24-point solid-angle verification passes without ray predicate or mesh healing."
+    },
+    {
+      "retained": "verification/h8/signal/final-freeze-initial-classification-failure.json",
+      "current": "verification/h8/signal/H1G-final-signal-review-manifest.json",
+      "reason": "Nonpad mask apertures explicitly classified inside actual NPTH rather than ignored."
+    },
+    {
+      "retained": "verification/h8/power/changed-power-paths.json and mechanical/H8-pcb-placement/current-placement-overlay.json",
+      "current": [
+        "verification/h8/power/final-changed-power-paths.json",
+        "mechanical/H8-pcb-placement/current-placement-overlay-v2.json"
+      ],
+      "reason": "Final checks bind to actual last saved/reopened native coordinates."
+    },
+    {
+      "retained": "verification/h8/report-history/h8-batch-acceptance-before-model-scope-clarification.json",
+      "current": "requirements/h8-batch-acceptance.json",
+      "reason": "Final read-only reviewer requested explicit via vertical-length omission and copper-thickness assumptions; numerical results unchanged."
+    }
+  ],
+  "post_package_evidence": "verification/h8/package-validation.json",
+  "next_plan": "requirements/h8-next-batch-plan.md"
+}

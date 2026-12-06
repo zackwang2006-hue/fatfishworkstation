@@ -1,0 +1,50 @@
+{
+  "status": "SECTION_SCREEN_ONLY_NO_STRUCTURE_RELEASE",
+  "cad_source_sha256": "9c69665d232805529db35c8f0314ac583b2d8878a6c44955ea7e1d670e21339c",
+  "spine_width_mm": 16,
+  "spine_thickness_mm": 3,
+  "ideal_free_length_mm": 106,
+  "E_assumed_MPa": 200000.0,
+  "full_I_mm4": 36.0,
+  "net_I_mm4": 28.349999999999998,
+  "load_model": "All character group masses at upper ends and forward COM endpoints for gravity moment; rigid character transfers 1N at given height into upper mount. Ideal fixed root, bending about thin axis only.",
+  "cases": [
+    {
+      "horizontal_force_N": 1.0,
+      "force_height_above_character_sole_mm": 200,
+      "gravity_moment_bound_Nmm": 208.23440609999997,
+      "root_moment_bound_Nmm": 408.2344061,
+      "nominal_net_section_bending_MPa": 21.59970402645503,
+      "ideal_mount_deflection_mm_using_net_section": 0.369481168748348,
+      "qualification": "Ideal cantilever calculation with conservative net width; excludes real clamp/joint flexibility and stress concentration. Not a strength pass."
+    },
+    {
+      "horizontal_force_N": 1.0,
+      "force_height_above_character_sole_mm": 250,
+      "gravity_moment_bound_Nmm": 208.23440609999997,
+      "root_moment_bound_Nmm": 458.2344061,
+      "nominal_net_section_bending_MPa": 24.245206671957675,
+      "ideal_mount_deflection_mm_using_net_section": 0.4190226149564609,
+      "qualification": "Ideal cantilever calculation with conservative net width; excludes real clamp/joint flexibility and stress concentration. Not a strength pass."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Outokumpu Core range datasheet, table7 p10",
+      "url": "https://www.outokumpu.com/-/media/files/products/core/outokumpu-core-range-datasheet.pdf",
+      "used": "Core304 nominal E200GPa and density7.9g/cm3; no actual material procurement confirmed"
+    },
+    {
+      "title": "University of Cambridge DoITPoMS, beam deflection",
+      "url": "https://www.doitpoms.ac.uk/tlplib/beam_bending/beam_deflection.php",
+      "used": "Euler-Bernoulli cantilever integration; F L^3/(3 E I), plus end-moment term M L^2/(2 E I)"
+    }
+  ],
+  "unverified": [
+    "Actual metal grade, cut edge quality, hole stress concentration and fatigue",
+    "M3/M2.5 threads, screw preload, bearing, pullout, anti-loosening and joint slip",
+    "Future internal load frame and its connection to the upper mount; decorative skin cannot be assumed load-bearing",
+    "Printed shell anisotropy, creep and temperature",
+    "Dynamic vibration and acoustic transmission through bracket; actual loading and impact tests"
+  ]
+}

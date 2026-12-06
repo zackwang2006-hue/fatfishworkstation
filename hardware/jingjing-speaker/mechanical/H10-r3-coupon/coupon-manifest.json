@@ -1,0 +1,212 @@
+{
+  "status": "C21_TRUE_GEOMETRY_COUPON_NOT_FULL_CARRIER_LOAD_VALIDATION",
+  "source_path_base": "project-relative",
+  "source": {
+    "path": "mechanical/H9-hidden-reinforcement/output/H9_E01_slot_terminal_relief_R3_candidate.step",
+    "sha256": "e0e06a556dc80885f460701b3a52a2b44db2ea2ad5927231b148fbc6192bf842",
+    "bytes": 1301661
+  },
+  "id": "C21",
+  "files": [
+    {
+      "path": "mechanical/H10-r3-coupon/output/C21_R3_AF4p2_post_and_root.step",
+      "sha256": "73bbd7024d1e0149f2ba51c747dc99fced7a2956d3702cd5cfa4d7ea2121227a",
+      "bytes": 178478
+    },
+    {
+      "path": "mechanical/H10-r3-coupon/output/C21_R3_AF4p2_post_and_root.stl",
+      "sha256": "a3e1de1d7e27480fdcf2291d4b2b02284b47bd1bd79ae74756123f30e1a9d2bf",
+      "bytes": 281184
+    }
+  ],
+  "world_to_coupon_matrix": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      -8.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      6.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      -148.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "source_representative_ROI_world_mm": [
+    [
+      3.5,
+      -11,
+      152
+    ],
+    [
+      12.5,
+      7,
+      166
+    ]
+  ],
+  "source_representative_volume_mm3": 590.8012364238964,
+  "nonrepresentative_region": "Clamp flange Z0..4 in coupon coordinates. Representative source starts at Z4. This changes the global restraint; it does not reproduce cup/rails/whole-carrier flexure.",
+  "source_added_inside_representative_mm3": 0.0,
+  "source_removed_inside_representative_mm3": 0.0,
+  "candidate": {
+    "volume_mm3": 3103.5667336228803,
+    "bounds_mm": [
+      [
+        -11.0,
+        -11.0,
+        0.0
+      ],
+      [
+        11.0,
+        19.0,
+        18.0000001
+      ]
+    ],
+    "valid": true,
+    "solids": 1
+  },
+  "STL_single_closed_body": true,
+  "features": [
+    {
+      "id": "C21-F01",
+      "type": "actual_R3_side_entry_hex_nut_pocket",
+      "centre_mm": [
+        0,
+        0,
+        15
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "AF_mm": 4.2,
+      "Z_range_mm": [
+        14,
+        16
+      ],
+      "entry_axis": [
+        0,
+        1,
+        0
+      ],
+      "mouth_Y_mm": 1.25,
+      "nominal_end_side_web_mm": 0.8191742076555051
+    },
+    {
+      "id": "C21-F02",
+      "type": "actual_R3_bore",
+      "centre_mm": [
+        0,
+        0,
+        16
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "diameter_mm": 2.4,
+      "Z_range_mm": [
+        13.8,
+        18
+      ]
+    },
+    {
+      "id": "C21-F03",
+      "type": "actual_R3_bearing_roof",
+      "Z_range_mm": [
+        16,
+        18
+      ],
+      "top_datum_Z_mm": 18,
+      "post_diameter_mm": 7
+    },
+    {
+      "id": "C21-F04",
+      "type": "exact_source_lower_root",
+      "source_Z_range_mm": [
+        152,
+        160
+      ],
+      "coupon_Z_range_mm": [
+        4,
+        12
+      ],
+      "warning": "Contains actual curved transverse support and open horizontal interface; not a generic solid cylinder."
+    },
+    {
+      "id": "C21-J01",
+      "type": "nonrepresentative_fixture_holes",
+      "centres_mm": [
+        [
+          -8,
+          16
+        ],
+        [
+          8,
+          16
+        ]
+      ],
+      "diameter_mm": 4.5,
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "Z_range_mm": [
+        0,
+        4
+      ],
+      "not_an_M4_fit_calibration": true
+    }
+  ],
+  "actual_nut": {
+    "source": {
+      "path": "mechanical/H6-body/internals/H5_16_torso_M2nut_8.step",
+      "sha256": "5b64a2c921447b0336e76262f33790bf1b46e117601c5c04855c82d1ae0ac6fb",
+      "bytes": 28238
+    },
+    "assembled_intersection_mm3": 0.0,
+    "coupon_Z_range_mm": [
+      14.2,
+      15.8
+    ]
+  },
+  "test_boundary": {
+    "datum_A": "Clamp flange underside Z0 rests on a rigid flat support across its whole footprint.",
+    "fixture_fastening": "Two bench fasteners through C21-J01, with rigid washers. Fixture preload is a separately recorded variable, not a qualified torque.",
+    "metal_test_spacer": {
+      "nominal_OD_mm": 6,
+      "nominal_ID_mm": 2.4,
+      "thickness_mm": 2,
+      "placement_Z_mm": [
+        18,
+        20
+      ],
+      "source": "Test fixture allocation, not selected procurement SKU or the real torso tab."
+    },
+    "test_screw": "Real M2x6 source assembly geometry; screw head bears at coupon Z20. Use actual measured screw/nut and record them.",
+    "scope": "Metal spacer isolates post roof/nut behavior. It does not test the actual resin torso tab or full character load path.",
+    "creep_load": "Select and record axial load/torque/time from the actual material test plan; no safe load, torque or duration is prefilled.",
+    "reaction_path": "Screw/spacer -> original post roof and nut capture -> exact cropped root -> nonrepresentative flange -> rigid fixture."
+  },
+  "limits": [
+    "Exact CAD interface does not prove SLA accuracy or repeatable fit.",
+    "No face, shell, tail, or current engineering assembly is modified by producing this coupon.",
+    "Do not confuse legacy C05 AF4.3 with C21 exact AF4.2."
+  ]
+}

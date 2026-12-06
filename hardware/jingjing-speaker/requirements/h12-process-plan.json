@@ -1,0 +1,148 @@
+{
+  "revision": "H12-process-preparation-01",
+  "status": "DOCUMENTS_READY_PHYSICAL_WORK_NOT_DONE",
+  "source_path_base": "project-relative",
+  "source_catalog": "mechanical/H12-process-plan/coupon-catalog.json",
+  "process_families": {
+    "SLA": {
+      "selection": null,
+      "role": "Candidate for fine character surfaces; no material SKU or process is approved.",
+      "record": [
+        "resin version/batch",
+        "build axis and platform position",
+        "layer and actual exposure profile in slicer project",
+        "support contact map",
+        "wash-fluid/process and drain access",
+        "verified dry state",
+        "material-version-specific cure and support-removal sequence"
+      ],
+      "do_not_transfer": [
+        "Do not reuse FDM dimensional compensation or thermal treatment.",
+        "Generic wash/cure times are not supplied; bind the selected resin/machine official procedure.",
+        "Any opaque channel with unverified resin/solvent removal remains pending."
+      ]
+    },
+    "FDM": {
+      "selection": null,
+      "role": "Separate filament-process experiment, not an equivalent substitute for SLA results.",
+      "record": [
+        "filament SKU/batch and moisture conditioning",
+        "nozzle and extrusion width",
+        "layer axes/raster/perimeters/infill",
+        "nozzle/bed/chamber profile",
+        "cooling",
+        "support type/removal and any soluble-support cleaning",
+        "annealing only when applicable and documented"
+      ],
+      "do_not_transfer": [
+        "No resin wash/UV cure is implied for FDM. Optional dissolvable-support cleaning or annealing requires its own applicability and source.",
+        "Tiny lips that disappear in the actual toolpath are recorded as unprintable under that recipe, not silently repaired or globally enlarged.",
+        "FDM strength/size is not validated by SLA data or vice versa."
+      ]
+    }
+  },
+  "first_round": [
+    {
+      "stage": 1,
+      "action": "Select one explicit material/machine/recipe and a slicer/support review; different family/material/axis/batch changes require separate traceable records.",
+      "gate": "No print request is released while recipe and slice/support evidence are missing."
+    },
+    {
+      "stage": 2,
+      "action": "Reuse original C01-C20 and all60 legacy planned IDs. Plan C21/C22 quantities separately; keep unprinted states.",
+      "gate": "Never fabricate physical results or equate 3 repeats with process capability."
+    },
+    {
+      "stage": 3,
+      "action": "Inspect actual toolpath islands/overhangs, open pockets and channels before supplier printing. No source geometry edit or automatic compensation.",
+      "gate": "C22 original thin tip must be represented or explicitly recorded as lost under this recipe; no unapproved smoothing/thickening."
+    },
+    {
+      "stage": 4,
+      "action": "Print and postprocess under selected recipe; document each stage with matched sample identity and source hash.",
+      "gate": "Unobserved, damaged, blocked or changed surfaces cannot inherit CAD PASS."
+    },
+    {
+      "stage": 5,
+      "action": "Measure fit/functional evidence using original88 templates; C21 uses actual AF4.2/roof/load boundary, C22 uses exact directional witnesses and channel inspection.",
+      "gate": "Unknown material/torque/creep/fit/edge-loss limits remain null and prevent qualification."
+    },
+    {
+      "stage": 6,
+      "action": "Engineering reviews measured limits, repeat consistency, coating/assembly and local compensation candidates.",
+      "gate": "Checker may only declare record readiness for authorized review, never production release or visible geometry change."
+    }
+  ],
+  "special_coupon_rules": {
+    "C05_C21": "C05 AF4.3 ladder cannot substitute for C21 actual AF4.2 and trimmed R3 roof/support.",
+    "C13_C14": "Keep5mm pitch, simultaneous rigid alignment, measured .2 shoulder spacer and both depth/axis budgets; diameter subtraction alone is insufficient.",
+    "C18_C19_C20": "Polymer gauges cannot approve the original steel load path, metal properties or sleeve preload bypass.",
+    "C21": "Clamp only nonrepresentative flange; record fixture preload, spacer and actual M2 hardware. Roof displacement/torque/hold time limits stay unset pending material plan. This does not test complete carrier/torso load path.",
+    "C22": "Retain formalP04 f459 tip and original airway. Never substitute rejected H10 trim. The8.574um directional chord is not a manufacturable minimum or global wall thickness. Fixture/crop changes restraint/thermal surroundings; no full-cover thermal/convection inference.",
+    "thin_features": "Record stage of loss/warping, size/location and instrument capability. A feature below instrument resolution is indeterminate, not a zero measurement."
+  },
+  "coating": "Mask bores, slots, seating/mating surfaces, sound/thermal/microphone paths. Record paint state and same-point before/after measurements; do not mistake total gap or two-sided coating for radial/per-side values.",
+  "observation_ages_h": [
+    24,
+    72,
+    168
+  ],
+  "age_note": "Inherited observation targets only, not universal cure duration. Record actual age and origin timestamp; FDM uses documented conditioning completion, SLA documented postprocess completion. Never pool different origins as identical.",
+  "quantitative_limits": null,
+  "legacy_specimens": {
+    "count": 60,
+    "sets": 20,
+    "path": "mechanical/H12-process-plan/legacy-60-specimen-plan.json"
+  },
+  "supplemental_requests": "mechanical/H12-process-plan/C21-C22-supplemental-empty.json",
+  "original_34_ids": [
+    "H0-TOOL-01",
+    "H0-SRC-01",
+    "H0-PART-01",
+    "H0-MECH-01",
+    "H0-IF-01",
+    "H1-SCH-01",
+    "H1-PIN-01",
+    "H1-PWR-01",
+    "H1-AUD-01",
+    "H1-ERC-01",
+    "H2-LAY-01",
+    "H2-DRC-01",
+    "H2-MECH-01",
+    "H3-ENG-01",
+    "H3-LIC-01",
+    "H3-MESH-01",
+    "H3-VIS-01",
+    "HW-DES-01",
+    "HW-DES-02",
+    "HW-DES-03",
+    "HW-DES-04",
+    "HW-DES-05",
+    "HW-DES-06",
+    "H4-PKG-01",
+    "H4-JLC-01",
+    "F1-FW-01",
+    "F1-NET-01",
+    "HW-PWR-01",
+    "HW-THM-01",
+    "HW-AUD-01",
+    "HW-WAKE-01",
+    "HW-LAT-01",
+    "HW-MECH-01",
+    "HW-SYS-01"
+  ],
+  "original_manual_ids": [
+    "MAN-AI-03",
+    "MAN-AI-06",
+    "MAN-AI-07",
+    "MAN-AI-09",
+    "MAN-OPS-01",
+    "MAN-OPS-02",
+    "MAN-OPS-05",
+    "MAN-VIS-04"
+  ],
+  "physical_printed_count": 0,
+  "geometry_modifications": [],
+  "actual_slicing_executed": false,
+  "next_step": "Select actual process/material and allocate C21/C22 quantities; fill recipe and slicer evidence before any printing. Preserve source geometry until evidence supports a separately reviewed hidden compensation."
+}

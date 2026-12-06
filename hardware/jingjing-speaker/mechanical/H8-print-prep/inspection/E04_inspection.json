@@ -1,0 +1,289 @@
+{
+  "id": "E04",
+  "name_zh": "右Mic后压片",
+  "source": {
+    "path_from_project_root": "mechanical/H6-body/harness/H5_MicRight_MIC_rear_pressure_plate.stl",
+    "sha256": "e2646275bd0c9cf568d55a01aaaa33b27962930f45363be2bb4f4373dd6a937e"
+  },
+  "datum_scheme": {
+    "type": "three non-collinear actual source-surface registration witness patches; not a fabricated plane or full ISO datum fixture",
+    "witnesses": [
+      {
+        "planned_target_world_mm": [
+          19.25231834190003,
+          6.430587337635994,
+          205.1634218090363
+        ],
+        "actual_surface_point_world_mm": [
+          19.773901212721455,
+          7.06022857878707,
+          205.97179651831442
+        ],
+        "source_triangle_index": 741,
+        "source_triangle_vertices_world_mm": [
+          [
+            19.78986358642578,
+            7.0664520263671875,
+            205.95664978027344
+          ],
+          [
+            20.343896865844727,
+            6.275211811065674,
+            206.21546936035156
+          ],
+          [
+            19.75794219970703,
+            7.054008483886719,
+            205.9869384765625
+          ]
+        ],
+        "normal": [
+          -0.4536418396832059,
+          -0.5476245999535186,
+          -0.7030763676974112
+        ],
+        "distance_to_planned_target_mm": 1.1497680002039907,
+        "method": "point on closest among64 centroid-neighbour triangles; actual point, not a global proximity certificate"
+      },
+      {
+        "planned_target_world_mm": [
+          16.280036462297648,
+          5.445105392602546,
+          212.3769068034201
+        ],
+        "actual_surface_point_world_mm": [
+          16.03429136093405,
+          5.273032984727217,
+          212.37690672650302
+        ],
+        "source_triangle_index": 1064,
+        "source_triangle_vertices_world_mm": [
+          [
+            17.34819984436035,
+            3.396575689315796,
+            211.7483673095703
+          ],
+          [
+            15.485016822814941,
+            6.0574774742126465,
+            215.95083618164062
+          ],
+          [
+            16.212434768676758,
+            5.018618106842041,
+            211.21778869628906
+          ]
+        ],
+        "normal": [
+          -0.8191523020433842,
+          -0.5735760682393909,
+          -2.5639089563626574e-07
+        ],
+        "distance_to_planned_target_mm": 0.2999992806595132,
+        "method": "point on closest among64 centroid-neighbour triangles; actual point, not a global proximity certificate"
+      },
+      {
+        "planned_target_world_mm": [
+          20.60113870583286,
+          9.73461261029544,
+          216.2406101085764
+        ],
+        "actual_surface_point_world_mm": [
+          20.6011389638354,
+          9.73461224182965,
+          216.24061022910442
+        ],
+        "source_triangle_index": 803,
+        "source_triangle_vertices_world_mm": [
+          [
+            21.018404006958008,
+            10.184764862060547,
+            216.72357177734375
+          ],
+          [
+            15.120509147644043,
+            6.055014133453369,
+            216.72357177734375
+          ],
+          [
+            20.358970642089844,
+            9.470256805419922,
+            215.95083618164062
+          ]
+        ],
+        "normal": [
+          0.5540320707992998,
+          -0.7912397422990025,
+          0.25882066133222026
+        ],
+        "distance_to_planned_target_mm": 4.656816019406136e-07,
+        "method": "point on closest among64 centroid-neighbour triangles; actual point, not a global proximity certificate"
+      }
+    ],
+    "rank": 2,
+    "fixture_or_scan_registration_validation": null
+  },
+  "features": [
+    {
+      "id": "E04-M01",
+      "name": "Mic rear M2 axis",
+      "design_reference_coordinates_mm": [
+        [
+          19.52933448851119,
+          6.034967280017882,
+          205.29283133158756
+        ]
+      ],
+      "actual_local_surface_witnesses": [
+        {
+          "planned_target_world_mm": [
+            19.52933448851119,
+            6.034967280017882,
+            205.29283133158756
+          ],
+          "actual_surface_point_world_mm": [
+            19.007750924764586,
+            5.405326654902106,
+            204.48445614511914
+          ],
+          "source_triangle_index": 581,
+          "source_triangle_vertices_world_mm": [
+            [
+              18.746694564819336,
+              5.80716609954834,
+              204.33990478515625
+            ],
+            [
+              19.2688045501709,
+              5.003482341766357,
+              204.62901306152344
+            ],
+            [
+              19.30072593688965,
+              5.015925884246826,
+              204.59872436523438
+            ]
+          ],
+          "normal": [
+            0.45364231905693736,
+            0.5476239153286397,
+            0.7030765916461555
+          ],
+          "distance_to_planned_target_mm": 1.1497683126894092,
+          "method": "point on closest among64 centroid-neighbour triangles; actual point, not a global proximity certificate"
+        }
+      ],
+      "inspection_method": "Register on declared datum surface patches; fit actual bore/pin/seat/section. Coordinates identify the specific interface, not overall bbox. Do not interpret a point at a hole axis as a material point.",
+      "nominal_and_function": "Ø2.3; confirm pressure edge and tongue fit on actual small assembly.",
+      "measured_values": null,
+      "production_acceptance": null
+    }
+  ],
+  "sections": [
+    {
+      "axis": "Z",
+      "coordinate_mm": 205.29283133158756,
+      "purpose": "Mic screw section",
+      "segment_count": 48,
+      "file": "inspection/E04_section_01.npz",
+      "sha256": "0f2786051ae7aa76e8120f55c9939912f2a4b2fa7b53db202799fd2837e672ef",
+      "meaning": "Exact plane/triangle intersection of source STL; not a slicer layer or proof of global wall thickness."
+    },
+    {
+      "axis": "Z",
+      "coordinate_mm": 213.21342310715792,
+      "purpose": "Mic rear plate/PCB edge section",
+      "segment_count": 42,
+      "file": "inspection/E04_section_02.npz",
+      "sha256": "04877ffab449c6c09d9ba1787f0362c3a1ac526e12ca00cb05e7fa39a97c144b",
+      "meaning": "Exact plane/triangle intersection of source STL; not a slicer layer or proof of global wall thickness."
+    }
+  ],
+  "section_image": {
+    "path": "inspection/E04_actual_sections.png",
+    "sha256": "e7651c3b12d4af160b91903c1eab72e267df5a00a3a66871eb24701adfa13ca5"
+  },
+  "cleaning_entries": [
+    {
+      "name": "small pressure plate screw opening",
+      "planned_coordinate_mm": [
+        19.25231834190003,
+        6.430587337635994,
+        205.1634218090363
+      ],
+      "direction": "local+w",
+      "current_status": "identified design access; connected drain/vent under final build orientation NOT yet slicer-proven"
+    }
+  ],
+  "source_boundary_mesh": {
+    "watertight": true,
+    "winding_consistent": true,
+    "surface_connected_components": 1
+  },
+  "candidate_limits": {
+    "supplier_size_reference": "JLC generic +/-0.2mm below100mm, +/-0.3% above100mm; holes separately +/-0.3mm. These are supplier references, NOT functional fit approval.",
+    "CAD_variant_clearance_mm": [
+      0.15,
+      0.2,
+      0.25,
+      0.3,
+      0.4
+    ],
+    "CAD_variant_definition": "Nominal radial or per-side CAD allowance; actual baseline variants are separately identified in each coupon manifest. This is NOT measured or required operating clearance.",
+    "selected_CAD_variant_clearance_mm": null,
+    "measured_trial_clearance_mm": null,
+    "required_min_operating_gap_mm": null,
+    "allowed_max_operating_gap_mm": null,
+    "functional_limit_rule": "Measure same-process male/female specimens and actual purchased metal parts. For a circular pair report measured radial gap=(female_min_diameter-male_max_diameter)/2, separately from selected CAD variant. Approve operating min/max only after insertion/retention/bearing/seal/adhesive tests, aging and coating. A passing nominal variant does not numerically define production minimum clearance.",
+    "multi_pin_budget": "For paired pins/holes also measure both centre patterns and axis direction/straightness over full engagement. After best permissible rigid alignment, the residual centre/axis offset at EACH pin and depth consumes its measured radial gap. Pitch mismatch, angular error, profile and coating allowances must be budgeted without double counting; simultaneous paired insertion is required. Diameter subtraction alone is insufficient.",
+    "additional_required_test_limits": [
+      "insertion and removal force",
+      "retention or anti-rotation under intended load",
+      "remaining wall and bearing area",
+      "seal or adhesive gap where applicable",
+      "paint/cure/time dimensional change"
+    ],
+    "current_nominal_interface_is_not_a_production_pass": true,
+    "profile_trial_review_trigger_mm": 0.2,
+    "profile_limit_basis": "Generic JLC small-feature dimensional reference used only to trigger supplier discussion at local surface targets; it is not a specified form tolerance or production acceptance band.",
+    "final_profile_limit_supplier_confirmation": null,
+    "test_material_SKU_and_process": null,
+    "final_production_numeric_limits": null
+  },
+  "coupon_refs": [
+    "C05",
+    "C07",
+    "C12"
+  ],
+  "paint_mask": "全片裸件；不开未定义孔。",
+  "orientation_candidate": {
+    "assembled_world_to_build_rotation_deg_extrinsic_XYZ": [
+      20,
+      0,
+      0
+    ],
+    "rotation_matrix": [
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.9396926207859084,
+        -0.3420201433256687
+      ],
+      [
+        0.0,
+        0.3420201433256687,
+        0.9396926207859084
+      ]
+    ],
+    "translation": null,
+    "meaning": "Rz*Ry*Rx applies to frozen world coordinates, then slicer lifts above platform. Proposal only; no supports generated, no slicer collision/peel simulation."
+  },
+  "support_candidate": "与左片相同工艺方向，保留左右件编号。",
+  "new_drains_authorized": false,
+  "speaker_chamber_drain_prohibition": false,
+  "actual_inspection_results": null
+}

@@ -1,0 +1,1246 @@
+[
+  {
+    "id": "A",
+    "label": "Refined elongated Q",
+    "target_height_m": 0.25,
+    "nominal_neck_to_crown_units": 3.8,
+    "waist_z_m": 0.137,
+    "skirt_hem_z_m": 0.057,
+    "body_xy_lower": 0.135,
+    "body_xy_upper": 0.158,
+    "skirt_xy_lower": 0.093,
+    "hair_lower_x_factor": 0.72,
+    "hair_lower_y_factor": 0.56,
+    "head_uniform_scale": 0.18896451175610404,
+    "neck_z_m": 0.1842105263157895,
+    "upper_arm_global_y_degrees": {
+      "L": 64,
+      "R": -64
+    },
+    "tail_uniform_relative_scale": 0.5,
+    "measurements": {
+      "overall": {
+        "min_mm": [
+          -52.319,
+          -30.289,
+          0.0
+        ],
+        "max_mm": [
+          52.319,
+          73.604,
+          249.962
+        ],
+        "size_mm": [
+          104.638,
+          103.893,
+          249.962
+        ]
+      },
+      "skirt": {
+        "min_mm": [
+          -46.384,
+          -29.676,
+          57.0
+        ],
+        "max_mm": [
+          46.385,
+          39.919,
+          137.0
+        ],
+        "size_mm": [
+          92.77,
+          69.595,
+          80.0
+        ]
+      },
+      "head": {
+        "min_mm": [
+          -38.285,
+          -17.082,
+          189.271
+        ],
+        "max_mm": [
+          38.22,
+          17.152,
+          241.101
+        ],
+        "size_mm": [
+          76.505,
+          34.234,
+          51.831
+        ]
+      },
+      "hair": {
+        "min_mm": [
+          -52.319,
+          -30.289,
+          113.619
+        ],
+        "max_mm": [
+          52.319,
+          73.604,
+          249.962
+        ],
+        "size_mm": [
+          104.638,
+          103.893,
+          136.343
+        ]
+      }
+    },
+    "meshes": 66,
+    "vertices": 54068,
+    "mesh_provenance": [
+      {
+        "source": "Body",
+        "source_vertices": 16299,
+        "derived_vertices": 16299,
+        "topology_and_uv_preserved": true,
+        "topology": "e89956bb8a65e368b5e3633248536745382daec6a191f963e0f3287dc8ac9857",
+        "uv": "92c78d7bdef0074a6621dcbf257f0627025806140807d65374a7e89a94993bd6"
+      },
+      {
+        "source": "Spring_62_ribbon_right_loop",
+        "source_vertices": 264,
+        "derived_vertices": 264,
+        "topology_and_uv_preserved": true,
+        "topology": "9198b9621d14d63ff2fa1758e46d8a32eecafa785f927969c253ad6b2ccf8225",
+        "uv": "a37541e4a649844076405d210f22e0324df3bc7d4ad257d6b747bc714658b290"
+      },
+      {
+        "source": "Spring_60_whale_tail",
+        "source_vertices": 1537,
+        "derived_vertices": 1537,
+        "topology_and_uv_preserved": true,
+        "topology": "151c6dae233e10319c201318e7eb3cb34a95819cc83d97e3146cab0b1ef3d201",
+        "uv": "76267ac273d0fd92fca436964efc34db90d3642b09bd87bf5411e4aa5ba78895"
+      },
+      {
+        "source": "Spring_59_skirt",
+        "source_vertices": 8155,
+        "derived_vertices": 8155,
+        "topology_and_uv_preserved": true,
+        "topology": "5e4f727deb471c9b6e16aba79688c91eee3598534452733f7b1c59b3063e5c11",
+        "uv": "91a4efff77478210d00074e05ce610b79c7b6baf418dc485e8459bb4c6ec3716"
+      },
+      {
+        "source": "Spring_61_ribbon_left_loop",
+        "source_vertices": 264,
+        "derived_vertices": 264,
+        "topology_and_uv_preserved": true,
+        "topology": "524c6c37b997e3a65bf8ab3f4ebe5784e6fdece04600fa6107ef7f4dc459db16",
+        "uv": "d66a87cac5a43144de0e04c8b506b08a7d23151e86b7b47f35578aff688f3a94"
+      },
+      {
+        "source": "Spring_63_ribbon_left_tail",
+        "source_vertices": 507,
+        "derived_vertices": 507,
+        "topology_and_uv_preserved": true,
+        "topology": "3841ad60848881f3b276f02aa88f8995356627904e27b76908b7bdb625cf45b3",
+        "uv": "9799d97a93a92c97bd27a1297987439f8b007eaf6b2c2bb3df995e78181422d1"
+      },
+      {
+        "source": "Spring_64_ribbon_right_tail",
+        "source_vertices": 506,
+        "derived_vertices": 506,
+        "topology_and_uv_preserved": true,
+        "topology": "a12fe05cd21715de7119f15252e99de1240ca03babb4b13445f4ab28f06dfc5d",
+        "uv": "c9ef10dcf8fa98c8498ac3669f92c94e95aa21180fa00439e42907e13aaf2854"
+      },
+      {
+        "source": "Head",
+        "source_vertices": 8911,
+        "derived_vertices": 8911,
+        "topology_and_uv_preserved": true,
+        "topology": "563e873242a4b050dd135231fdf47101fdfdc9f35c79e0fdb5afd6ed81dd1fc7",
+        "uv": "80cdcb3310895861ee58e2486afecee9fb275522042b418cec581d24a2e6f0bf"
+      },
+      {
+        "source": "Spring_19_hair_00031",
+        "source_vertices": 110,
+        "derived_vertices": 110,
+        "topology_and_uv_preserved": true,
+        "topology": "613839028ef7dca574bd89423dbc3cf74c5921b7fcbc1120e35a3cfc9ed548b2",
+        "uv": "cb4c1d35992fbc92df0a08c14d5d4f0b45b714c1412a34152a77ebe217e89c4d"
+      },
+      {
+        "source": "Spring_32_hair_00047",
+        "source_vertices": 86,
+        "derived_vertices": 86,
+        "topology_and_uv_preserved": true,
+        "topology": "8b10388fdee7b5110d72485b406af484c00a1ea42073fc7c82ed2147ad11b6ef",
+        "uv": "b51509dd9b2e4c74ec60cd98b2dadfc838b7186e6466193e1e63e0e1e4b30d65"
+      },
+      {
+        "source": "Spring_39_hair_00054",
+        "source_vertices": 76,
+        "derived_vertices": 76,
+        "topology_and_uv_preserved": true,
+        "topology": "dc8efddd6185a1c4522da26edfbe7964ce3a527bbc11394951f47554d5f3a5b9",
+        "uv": "984364e73e590b7c97bab7764badb561cb5c584b18ae19b3d82f23b9fe7cc89b"
+      },
+      {
+        "source": "Spring_48_hair_00065",
+        "source_vertices": 53,
+        "derived_vertices": 53,
+        "topology_and_uv_preserved": true,
+        "topology": "4332de6eac8bb0ac90133853d3b1ff4572789fa28d092a97c37d0216ea5d4299",
+        "uv": "f934608c6816b94c43af4b78f7a21984e3914dca1ef87e7e59fac7e69122b81e"
+      },
+      {
+        "source": "Spring_28_hair_00043",
+        "source_vertices": 89,
+        "derived_vertices": 89,
+        "topology_and_uv_preserved": true,
+        "topology": "a1fd1df40c3b742eb79b5d9abd14863e30322f5fe62e59ee43cdc18046bb153d",
+        "uv": "ae4b34a7b654af79b4d20307e3de2395e9bf46dcec8d444f14d3322ef8a196aa"
+      },
+      {
+        "source": "Spring_06_hair_00010",
+        "source_vertices": 269,
+        "derived_vertices": 269,
+        "topology_and_uv_preserved": true,
+        "topology": "b8eeaaa322590cdaa5cc13f913da6127cf9b50191dda775deff2a827f1823f6d",
+        "uv": "1ea2d05b113d7e066c4ca458288c6601446ed2999f1f7fa2e3cfc91c9a92a1a0"
+      },
+      {
+        "source": "Spring_07_hair_00012",
+        "source_vertices": 200,
+        "derived_vertices": 200,
+        "topology_and_uv_preserved": true,
+        "topology": "464112c12620962a913407aa630292455047482fde0dcbd3a3e5e3a55d023908",
+        "uv": "aa2cdc2d91985e679f8b813510e13235adb709fe7960d9dc4c9e71f0a181721e"
+      },
+      {
+        "source": "Spring_16_hair_00028",
+        "source_vertices": 116,
+        "derived_vertices": 116,
+        "topology_and_uv_preserved": true,
+        "topology": "9408de04971612937a9388168601ef50d4dad12dcc3b7e33462867b337cb9dbe",
+        "uv": "8a54815d9c0baefffa866313418c940273da8622fb7479346d6f52a44fa2d35c"
+      },
+      {
+        "source": "Spring_44_hair_00061",
+        "source_vertices": 63,
+        "derived_vertices": 63,
+        "topology_and_uv_preserved": true,
+        "topology": "20595fd8a261d634cf1316dfc4e42e8132446fae9bb06b3fb3f2719205f8ea15",
+        "uv": "6d053a644edd1f4fa38494c7d4e1f3f4862de72e1c7f7584015b2eee77f29351"
+      },
+      {
+        "source": "Spring_12_hair_00021",
+        "source_vertices": 132,
+        "derived_vertices": 132,
+        "topology_and_uv_preserved": true,
+        "topology": "342c000175857f283b682091c4ff8eff20ffd90bf91de1a04ad63ebb84550e18",
+        "uv": "3148f11bfe56c925850298bba9e549ba78f96bae88134b0a187dc575c27f9969"
+      },
+      {
+        "source": "Spring_04_hair_00008",
+        "source_vertices": 689,
+        "derived_vertices": 689,
+        "topology_and_uv_preserved": true,
+        "topology": "c5ea5b4ac4d3df20dbf87b05dce3c2bac0ccb2230f4e23dd339731a63a3824d6",
+        "uv": "8deee3a07f5d328c45eac32cc61691db356344c779fe8046d52e236bb8b41f40"
+      },
+      {
+        "source": "Spring_05_hair_00009",
+        "source_vertices": 271,
+        "derived_vertices": 271,
+        "topology_and_uv_preserved": true,
+        "topology": "5a6be8ad073bc432e58cafdb43247f1857bc5a631eee2faf055102b30a8686a3",
+        "uv": "168c6b1835c324a1d70a4f8050fc9e3dc0e3a9177171492da093dd8fd633e93a"
+      },
+      {
+        "source": "Spring_15_hair_00027",
+        "source_vertices": 118,
+        "derived_vertices": 118,
+        "topology_and_uv_preserved": true,
+        "topology": "db60ed75ca0899aa71d33ed28632a91edbff8b77c041596f438d7a6326c9c00f",
+        "uv": "f102af6abbf0c61081520189c093a21fc314188f95394bb348d546354b900171"
+      },
+      {
+        "source": "Spring_27_hair_00042",
+        "source_vertices": 89,
+        "derived_vertices": 89,
+        "topology_and_uv_preserved": true,
+        "topology": "f3b8efd46700c6530f02e924aef094f217b9fba858505d870ee52b10f38abdcf",
+        "uv": "49ace90a9455afcc461dd8c039f6d1f46c9ae12100ac3fa2166b4fe10a38bec5"
+      },
+      {
+        "source": "Spring_43_hair_00060",
+        "source_vertices": 66,
+        "derived_vertices": 66,
+        "topology_and_uv_preserved": true,
+        "topology": "458b4bcabab8e0529ffeba546c1ee0b5092048694d76dda19b087f677ba8b4e8",
+        "uv": "5bd40c7956f11d11def0a87ba1999e6729d2144984884339b726cdbf11c0f4a0"
+      },
+      {
+        "source": "Spring_11_hair_00020",
+        "source_vertices": 136,
+        "derived_vertices": 136,
+        "topology_and_uv_preserved": true,
+        "topology": "4d7fe1a51cf44961155adc7516bd1af3e0c69a990195a862144a7bac3628d7f9",
+        "uv": "1baeacf18b4b83b472c1c718587358798c6daa4ff41b44b013153f189e4b4294"
+      },
+      {
+        "source": "Spring_55_hair_00074",
+        "source_vertices": 30,
+        "derived_vertices": 30,
+        "topology_and_uv_preserved": true,
+        "topology": "d36b60ad98b402d8db96c1ac98e5a510dcba9d50cf69e17f031d419fc42e6836",
+        "uv": "991dd0d198a34f20875bfe8771f835e74cd8321c330bcd529c877a0f63a2826d"
+      },
+      {
+        "source": "Spring_22_hair_00037",
+        "source_vertices": 98,
+        "derived_vertices": 98,
+        "topology_and_uv_preserved": true,
+        "topology": "fb687de517da15932b4c09e2b62cc0f436da16460547bdbc0910664063ba29f7",
+        "uv": "c0397b740423a83f9bf977e70eb827f8eda3cc3112c5247d4670901e7e5ed5dd"
+      },
+      {
+        "source": "Spring_51_hair_00068",
+        "source_vertices": 869,
+        "derived_vertices": 869,
+        "topology_and_uv_preserved": true,
+        "topology": "22919c25b7e307f000fe9e33384d6c6bf2673c2622bcf43505bf00545db9f896",
+        "uv": "c044f50097ad90b72c318194174f68284149b4c1a935d8c72aa79e5f094e1079"
+      },
+      {
+        "source": "Spring_38_hair_00053",
+        "source_vertices": 77,
+        "derived_vertices": 77,
+        "topology_and_uv_preserved": true,
+        "topology": "955b7ce8614bb1f1bc5af497961ca9dabc0fad29eb11aa25731c6260f6a5c9c4",
+        "uv": "d27f77fe50d9f159233ae3510bb2c790f86c753ae56df0d0d9ec2273b9308732"
+      },
+      {
+        "source": "Spring_18_hair_00030",
+        "source_vertices": 111,
+        "derived_vertices": 111,
+        "topology_and_uv_preserved": true,
+        "topology": "6f236169c9f38337f963bcaa492a8382399107748e05a04cc1d99a240aceaee5",
+        "uv": "5137280f5e9d8c06f104438044d3fc327efeb635e6f701bd7b5d5e8c6fde661f"
+      },
+      {
+        "source": "Spring_31_hair_00046",
+        "source_vertices": 1071,
+        "derived_vertices": 1071,
+        "topology_and_uv_preserved": true,
+        "topology": "15dba3ac2798d85253c41d2e3904b0ca2009cec8b8702606906bc60ea7d24bda",
+        "uv": "c57a9ed1e964c84a37bd27b684c84afc695199818ab16ab3e5a2b77db6a76c6a"
+      },
+      {
+        "source": "Spring_09_hair_00018",
+        "source_vertices": 142,
+        "derived_vertices": 142,
+        "topology_and_uv_preserved": true,
+        "topology": "62dfee820314ebc0b1ff02a17fead6998b9c8200a8fe41a1f3796b79f66196c6",
+        "uv": "92d789fade49545fb3b4cf1e6e9a4578dd7105904ae245fa70bad5d3eaa934c2"
+      },
+      {
+        "source": "Spring_58_hair_00083",
+        "source_vertices": 822,
+        "derived_vertices": 822,
+        "topology_and_uv_preserved": true,
+        "topology": "f4ea92db3393038bc88a90106770a56a21681b456d48f1364db8bb1d75ac51e5",
+        "uv": "24c6e45d82ded73258eb4e121f53da58a22daa45bbea9b0b1de1cd257733a400"
+      },
+      {
+        "source": "Hair",
+        "source_vertices": 3432,
+        "derived_vertices": 3432,
+        "topology_and_uv_preserved": true,
+        "topology": "b5992fa9e0117f87cbf4d418ba52064e92c06c9e2dc8c629994fd99b092ce741",
+        "uv": "4665a3ae63c14796ed48468a31d7d9482cde9d8ae08e10cef7ae391de0594a33"
+      },
+      {
+        "source": "Spring_26_hair_00041",
+        "source_vertices": 92,
+        "derived_vertices": 92,
+        "topology_and_uv_preserved": true,
+        "topology": "3e992fefd2d9a358e7e6d45aca889bdfcb0e865028e558e9c233306984780425",
+        "uv": "3af55bb97ffd8cb4826fb6bc56438569c5c2d7a241ffaa69610debb8df48101c"
+      },
+      {
+        "source": "Spring_54_hair_00071",
+        "source_vertices": 47,
+        "derived_vertices": 47,
+        "topology_and_uv_preserved": true,
+        "topology": "bc670e2b1133e9c112ebb62b2541451aacf2d5a0bf1140b82444eddfd644ee7a",
+        "uv": "e910e952d9cfdc67c32d68535e012c112e6df9ef4e020281c7007f6cc6aa0a43"
+      },
+      {
+        "source": "Spring_10_hair_00019",
+        "source_vertices": 139,
+        "derived_vertices": 139,
+        "topology_and_uv_preserved": true,
+        "topology": "762d6af1d88408b1b13cf4eac80c1b1394b495c3d42f9ad3fb2fcd0558a87c6d",
+        "uv": "9c9ad151c85d81ed16710cbcd44fe8ad4bb47cfc0cf46fe5bd313e24d13fd242"
+      },
+      {
+        "source": "Spring_37_hair_00052",
+        "source_vertices": 77,
+        "derived_vertices": 77,
+        "topology_and_uv_preserved": true,
+        "topology": "bce4d2fbc7e10f9f77ceeb662b2b8553777c908365df43e5abf7e7f3dc57b00b",
+        "uv": "ecfcdda457b367924cbe88f323e47e32404c67c28f917da1d28b60f3cd284ac3"
+      },
+      {
+        "source": "Spring_21_hair_00036",
+        "source_vertices": 100,
+        "derived_vertices": 100,
+        "topology_and_uv_preserved": true,
+        "topology": "f180b292caeb415d88cdb18c57e48d76157fc554ca43bf102a6682373bac3596",
+        "uv": "7d51430883c9367e1298979f924fed2e652a69eca4e8f1afbf9d14eb777609a7"
+      },
+      {
+        "source": "Spring_50_hair_00067",
+        "source_vertices": 51,
+        "derived_vertices": 51,
+        "topology_and_uv_preserved": true,
+        "topology": "808a2ef0afda20f0447a33df86a25022982aa3c9f2c765c1a441a2cee00dfafc",
+        "uv": "b277f33926a038b277637ac8fec86730cfb8161f4cdc0fec77b5751cd00c6b6d"
+      },
+      {
+        "source": "Spring_46_hair_00063",
+        "source_vertices": 68,
+        "derived_vertices": 68,
+        "topology_and_uv_preserved": true,
+        "topology": "21e0e370e518f9122bad46e9b4d7ade9d9ed7a545ab64b52fdabbed69253ace5",
+        "uv": "19c47f29d4220a1292166fda2d9ff77c429e48206d7ebbd6493bcdc20ca6ffb6"
+      },
+      {
+        "source": "Spring_17_hair_00029",
+        "source_vertices": 113,
+        "derived_vertices": 113,
+        "topology_and_uv_preserved": true,
+        "topology": "726c327eaadcaa723bd585516c03377a834e30b6945a99b615c63a764b8fc337",
+        "uv": "b659bb57e5f4060e10d51b115439a3e5c600bfa5c903eb4110cbd92034002490"
+      },
+      {
+        "source": "Spring_02_hair_00003",
+        "source_vertices": 799,
+        "derived_vertices": 799,
+        "topology_and_uv_preserved": true,
+        "topology": "113a99bfda1ace04f874d4d9dc16be099e919c134630678892ec8435874e6adc",
+        "uv": "5bdc4f6bfd78f4ee7b4aa3d89f8a367f02ffe3a812639822c7a2e82debfe70c9"
+      },
+      {
+        "source": "Spring_30_hair_00045",
+        "source_vertices": 86,
+        "derived_vertices": 86,
+        "topology_and_uv_preserved": true,
+        "topology": "26c813159e01ce74f2d2d7ecc84a6eae5433ccc43568892f42617eeb050f8fe0",
+        "uv": "4ffb61cbb112cb9816ffbab3ef45cdee95580c54c6f2efd27d6286a49c4f63dc"
+      },
+      {
+        "source": "Spring_14_hair_00026",
+        "source_vertices": 125,
+        "derived_vertices": 125,
+        "topology_and_uv_preserved": true,
+        "topology": "47c964b32ed9bf7bf9242689f91b1adbc5bcc1c3804ea17641ebbc9d35e8a3e0",
+        "uv": "b163d207deb1d7c192dd6b2a651be15a086313a0b7c6fc432fd8f5c53040809e"
+      },
+      {
+        "source": "Spring_13_hair_00025",
+        "source_vertices": 125,
+        "derived_vertices": 125,
+        "topology_and_uv_preserved": true,
+        "topology": "83d4cca2819609fb6317f82806d9e1513dec6f0904a739ce7a6d618fce3ae2f8",
+        "uv": "5ea4056f0a5767893cb2ed608f8770059b0ada43b1ad4531112891381a238de7"
+      },
+      {
+        "source": "Spring_24_hair_00039",
+        "source_vertices": 86,
+        "derived_vertices": 86,
+        "topology_and_uv_preserved": true,
+        "topology": "5fedcab024964c69d41e4e5b045d11473f5aaae31ba36830485ac73b139ca3a1",
+        "uv": "4fe66a5399116fec4dca54bb85a883bfbac8ab81d78987f5e134568e64e31dcb"
+      },
+      {
+        "source": "Spring_53_hair_00070",
+        "source_vertices": 46,
+        "derived_vertices": 46,
+        "topology_and_uv_preserved": true,
+        "topology": "8a4fe708e40f646479c01294bf3f6e929069de7b9676f7297c1a936598e2d4dc",
+        "uv": "7526eaaa6cbc2681d2103f0cc2852a50c291e95c44598e416c4c1ce7d564f250"
+      },
+      {
+        "source": "Spring_25_hair_00040",
+        "source_vertices": 93,
+        "derived_vertices": 93,
+        "topology_and_uv_preserved": true,
+        "topology": "e00afebd7fe859999411115611afce1e433283128684e63b0589dead360f3ef5",
+        "uv": "a64bb24589a9e9805a57af7f62cd646f52dc81aa66e328947f18c86157d9d6fa"
+      },
+      {
+        "source": "Spring_57_hair_00081",
+        "source_vertices": 10,
+        "derived_vertices": 10,
+        "topology_and_uv_preserved": true,
+        "topology": "de19ad53d4303053451b4eabbd692258cd9ec85df17ee6a8fdf1ff22fed1cdd0",
+        "uv": "28bca903d35df25c0833b3fe1ff81bf1384d2efac8b9a49c8dcc29cc97b1735a"
+      },
+      {
+        "source": "Spring_08_hair_00017",
+        "source_vertices": 141,
+        "derived_vertices": 141,
+        "topology_and_uv_preserved": true,
+        "topology": "a7612851dd2ffb937c8ea04e5478fcf3188acd901558593433ffc7dcf3b5d72f",
+        "uv": "80db7c48ae1035d3596d24128234a0ffdfe2732e93cb18ab9fb06f0b2d72fe47"
+      },
+      {
+        "source": "Spring_36_hair_00051",
+        "source_vertices": 77,
+        "derived_vertices": 77,
+        "topology_and_uv_preserved": true,
+        "topology": "a63b8c33dfb15ca956471925a818b7444e19b5730e115abc6f3e4f78da78e738",
+        "uv": "5ba8441af0117b1939dc358f4947452cb31c557b6c896ab0a6b03f211ceb4411"
+      },
+      {
+        "source": "Spring_20_hair_00034",
+        "source_vertices": 104,
+        "derived_vertices": 104,
+        "topology_and_uv_preserved": true,
+        "topology": "d10bad2b6d058c77c6506dd9b492d781667c112db00de567703a90f672a14d5e",
+        "uv": "36429efa40e5de13dd293441e5802cc1e0fcd1aeeaee97ab59a26cc9af918423"
+      },
+      {
+        "source": "Spring_41_hair_00058",
+        "source_vertices": 71,
+        "derived_vertices": 71,
+        "topology_and_uv_preserved": true,
+        "topology": "222ea2b9e8f35116f310ed69a2d3a09f537bd4b18e73f12f032be9c6ab5eb19b",
+        "uv": "7a59708278965eafa6f20f7de0c8c53b87a7c390f9853c81551b00f5e8614f9b"
+      },
+      {
+        "source": "Spring_49_hair_00066",
+        "source_vertices": 51,
+        "derived_vertices": 51,
+        "topology_and_uv_preserved": true,
+        "topology": "7fb9c75cf97cca9670f5f735d15fc6ea5a642fa38eddea9cf2a458fba286856c",
+        "uv": "d6fcf222b383560083926d3038343504ed630dda5333fdcbb891c7fb6266b228"
+      },
+      {
+        "source": "Spring_34_hair_00049",
+        "source_vertices": 80,
+        "derived_vertices": 80,
+        "topology_and_uv_preserved": true,
+        "topology": "7511c0a20c436b4098f4479f2ca78c0c3f0b5bdc73f45cf0ec05832a21bdb0cc",
+        "uv": "7257c8312d938ce7ad36d6a6d1f093dea86cffffa7585d640a5ef54586a16c10"
+      },
+      {
+        "source": "Spring_42_hair_00059",
+        "source_vertices": 71,
+        "derived_vertices": 71,
+        "topology_and_uv_preserved": true,
+        "topology": "7a1fcc4c66b23e5fd02e423aed6d861917f25134aec723315954d1f39ee233e1",
+        "uv": "fca0fa71fba8d220e2e4e89f7939c7e4941ea828b9c24a04f54408a4ba8ae124"
+      },
+      {
+        "source": "Spring_33_hair_00048",
+        "source_vertices": 80,
+        "derived_vertices": 80,
+        "topology_and_uv_preserved": true,
+        "topology": "f5046a4627e2532e8d25bab1109fe94e085b3fe1f02a8a6fb1890acace5928f8",
+        "uv": "185d27e4cf82b203e070536d7041cc88ec792532abfbd116844b91d39c2fa2ea"
+      },
+      {
+        "source": "Spring_01_hair_00002",
+        "source_vertices": 2591,
+        "derived_vertices": 2591,
+        "topology_and_uv_preserved": true,
+        "topology": "f9e8d987c0517005d2e9668728a75ee8be86cfd9817dc3f53495322f2b490c80",
+        "uv": "99b9c53ac49639329f725ebd6e4c0be08888e6fb37d700ea4b5bdc63b953aab4"
+      },
+      {
+        "source": "Spring_29_hair_00044",
+        "source_vertices": 88,
+        "derived_vertices": 88,
+        "topology_and_uv_preserved": true,
+        "topology": "992bcf94391c5f640b61af95b360bc22ab295dd14be51310f19bef88ef9a9dc9",
+        "uv": "360f163eaab93da49e0a1a92c4953c48767d5fe9586131c715cfd9fe4322030e"
+      },
+      {
+        "source": "Spring_40_hair_00057",
+        "source_vertices": 1102,
+        "derived_vertices": 1102,
+        "topology_and_uv_preserved": true,
+        "topology": "a48611848cf2f4614ee8dfcdc29958da5a70d56488dd807bdf3973fa4173eaeb",
+        "uv": "7229b1951919525c5e545eac0a56c48a92414a91396171e5fe2ae772f1e5b436"
+      },
+      {
+        "source": "Spring_23_hair_00038",
+        "source_vertices": 86,
+        "derived_vertices": 86,
+        "topology_and_uv_preserved": true,
+        "topology": "34589998c0e90865858807607d530a00c163bff85a36e894e599a941d2417080",
+        "uv": "562ea1c8e4d04e3355e857797d229f26a9426723d63ca6818170e8d84b0c25c2"
+      },
+      {
+        "source": "Spring_52_hair_00069",
+        "source_vertices": 64,
+        "derived_vertices": 64,
+        "topology_and_uv_preserved": true,
+        "topology": "3c757ce092418c56f81d06363c41556b51a86165dd72a55ba8b8994005659c59",
+        "uv": "dab12baf4eabc3e17b056312ea7c2043143133df26dc4d316e7f5f8fa8222b62"
+      },
+      {
+        "source": "Spring_47_hair_00064",
+        "source_vertices": 53,
+        "derived_vertices": 53,
+        "topology_and_uv_preserved": true,
+        "topology": "0cced13252bec18cc9cd492e4f88111dfe59f4013adb08f8fd73b30e4e82eb2e",
+        "uv": "e7487376052cf74e29e5ea82973358c3f8d8f35a8a5364416bbcedab8c61559c"
+      },
+      {
+        "source": "Spring_56_hair_00079",
+        "source_vertices": 890,
+        "derived_vertices": 890,
+        "topology_and_uv_preserved": true,
+        "topology": "2e46205614de74d5a331c8a61d71040114d49dd0b02df9fefcc89eecc2f6a25c",
+        "uv": "a7f155910099cd77407353031eef12f9e38bf7578940df6cce502be88df77256"
+      },
+      {
+        "source": "Spring_35_hair_00050",
+        "source_vertices": 114,
+        "derived_vertices": 114,
+        "topology_and_uv_preserved": true,
+        "topology": "5709d4643364ff1fd2294726293f06c012a3a4fbd74f52e30aa4413a0723283c",
+        "uv": "c0cfda099491c5ae0b557d439bea965be9bab532ab5d2257853770c097f53c5c"
+      },
+      {
+        "source": "Spring_03_hair_00007",
+        "source_vertices": 690,
+        "derived_vertices": 690,
+        "topology_and_uv_preserved": true,
+        "topology": "66747dfce8bf712025b5a3002480aa38aeebcbdce6b4c488e0be18b2ecd6532b",
+        "uv": "4aab63909a990685a521791e1df7c7fa8906e3d7446a0762d94d77dad4ff6cb7"
+      }
+    ]
+  },
+  {
+    "id": "B",
+    "label": "Closer to original girl proportions",
+    "target_height_m": 0.26,
+    "nominal_neck_to_crown_units": 4.5,
+    "waist_z_m": 0.153,
+    "skirt_hem_z_m": 0.064,
+    "body_xy_lower": 0.143,
+    "body_xy_upper": 0.161,
+    "skirt_xy_lower": 0.092,
+    "hair_lower_x_factor": 0.75,
+    "hair_lower_y_factor": 0.6,
+    "head_uniform_scale": 0.16595283343558295,
+    "neck_z_m": 0.20222222222222222,
+    "upper_arm_global_y_degrees": {
+      "L": 64,
+      "R": -64
+    },
+    "tail_uniform_relative_scale": 0.5,
+    "measurements": {
+      "overall": {
+        "min_mm": [
+          -46.672,
+          -29.357,
+          0.0
+        ],
+        "max_mm": [
+          48.23,
+          65.891,
+          259.967
+        ],
+        "size_mm": [
+          94.902,
+          95.248,
+          259.967
+        ]
+      },
+      "skirt": {
+        "min_mm": [
+          -45.886,
+          -29.357,
+          64.0
+        ],
+        "max_mm": [
+          45.887,
+          39.49,
+          153.0
+        ],
+        "size_mm": [
+          91.772,
+          68.847,
+          89.0
+        ]
+      },
+      "head": {
+        "min_mm": [
+          -33.623,
+          -15.002,
+          206.666
+        ],
+        "max_mm": [
+          33.565,
+          15.063,
+          252.185
+        ],
+        "size_mm": [
+          67.188,
+          30.065,
+          45.519
+        ]
+      },
+      "hair": {
+        "min_mm": [
+          -46.672,
+          -27.876,
+          140.227
+        ],
+        "max_mm": [
+          46.672,
+          64.949,
+          259.967
+        ],
+        "size_mm": [
+          93.345,
+          92.825,
+          119.74
+        ]
+      }
+    },
+    "meshes": 66,
+    "vertices": 54068,
+    "mesh_provenance": [
+      {
+        "source": "Body",
+        "source_vertices": 16299,
+        "derived_vertices": 16299,
+        "topology_and_uv_preserved": true,
+        "topology": "e89956bb8a65e368b5e3633248536745382daec6a191f963e0f3287dc8ac9857",
+        "uv": "92c78d7bdef0074a6621dcbf257f0627025806140807d65374a7e89a94993bd6"
+      },
+      {
+        "source": "Spring_62_ribbon_right_loop",
+        "source_vertices": 264,
+        "derived_vertices": 264,
+        "topology_and_uv_preserved": true,
+        "topology": "9198b9621d14d63ff2fa1758e46d8a32eecafa785f927969c253ad6b2ccf8225",
+        "uv": "a37541e4a649844076405d210f22e0324df3bc7d4ad257d6b747bc714658b290"
+      },
+      {
+        "source": "Spring_60_whale_tail",
+        "source_vertices": 1537,
+        "derived_vertices": 1537,
+        "topology_and_uv_preserved": true,
+        "topology": "151c6dae233e10319c201318e7eb3cb34a95819cc83d97e3146cab0b1ef3d201",
+        "uv": "76267ac273d0fd92fca436964efc34db90d3642b09bd87bf5411e4aa5ba78895"
+      },
+      {
+        "source": "Spring_59_skirt",
+        "source_vertices": 8155,
+        "derived_vertices": 8155,
+        "topology_and_uv_preserved": true,
+        "topology": "5e4f727deb471c9b6e16aba79688c91eee3598534452733f7b1c59b3063e5c11",
+        "uv": "91a4efff77478210d00074e05ce610b79c7b6baf418dc485e8459bb4c6ec3716"
+      },
+      {
+        "source": "Spring_61_ribbon_left_loop",
+        "source_vertices": 264,
+        "derived_vertices": 264,
+        "topology_and_uv_preserved": true,
+        "topology": "524c6c37b997e3a65bf8ab3f4ebe5784e6fdece04600fa6107ef7f4dc459db16",
+        "uv": "d66a87cac5a43144de0e04c8b506b08a7d23151e86b7b47f35578aff688f3a94"
+      },
+      {
+        "source": "Spring_63_ribbon_left_tail",
+        "source_vertices": 507,
+        "derived_vertices": 507,
+        "topology_and_uv_preserved": true,
+        "topology": "3841ad60848881f3b276f02aa88f8995356627904e27b76908b7bdb625cf45b3",
+        "uv": "9799d97a93a92c97bd27a1297987439f8b007eaf6b2c2bb3df995e78181422d1"
+      },
+      {
+        "source": "Spring_64_ribbon_right_tail",
+        "source_vertices": 506,
+        "derived_vertices": 506,
+        "topology_and_uv_preserved": true,
+        "topology": "a12fe05cd21715de7119f15252e99de1240ca03babb4b13445f4ab28f06dfc5d",
+        "uv": "c9ef10dcf8fa98c8498ac3669f92c94e95aa21180fa00439e42907e13aaf2854"
+      },
+      {
+        "source": "Head",
+        "source_vertices": 8911,
+        "derived_vertices": 8911,
+        "topology_and_uv_preserved": true,
+        "topology": "563e873242a4b050dd135231fdf47101fdfdc9f35c79e0fdb5afd6ed81dd1fc7",
+        "uv": "80cdcb3310895861ee58e2486afecee9fb275522042b418cec581d24a2e6f0bf"
+      },
+      {
+        "source": "Spring_19_hair_00031",
+        "source_vertices": 110,
+        "derived_vertices": 110,
+        "topology_and_uv_preserved": true,
+        "topology": "613839028ef7dca574bd89423dbc3cf74c5921b7fcbc1120e35a3cfc9ed548b2",
+        "uv": "cb4c1d35992fbc92df0a08c14d5d4f0b45b714c1412a34152a77ebe217e89c4d"
+      },
+      {
+        "source": "Spring_32_hair_00047",
+        "source_vertices": 86,
+        "derived_vertices": 86,
+        "topology_and_uv_preserved": true,
+        "topology": "8b10388fdee7b5110d72485b406af484c00a1ea42073fc7c82ed2147ad11b6ef",
+        "uv": "b51509dd9b2e4c74ec60cd98b2dadfc838b7186e6466193e1e63e0e1e4b30d65"
+      },
+      {
+        "source": "Spring_39_hair_00054",
+        "source_vertices": 76,
+        "derived_vertices": 76,
+        "topology_and_uv_preserved": true,
+        "topology": "dc8efddd6185a1c4522da26edfbe7964ce3a527bbc11394951f47554d5f3a5b9",
+        "uv": "984364e73e590b7c97bab7764badb561cb5c584b18ae19b3d82f23b9fe7cc89b"
+      },
+      {
+        "source": "Spring_48_hair_00065",
+        "source_vertices": 53,
+        "derived_vertices": 53,
+        "topology_and_uv_preserved": true,
+        "topology": "4332de6eac8bb0ac90133853d3b1ff4572789fa28d092a97c37d0216ea5d4299",
+        "uv": "f934608c6816b94c43af4b78f7a21984e3914dca1ef87e7e59fac7e69122b81e"
+      },
+      {
+        "source": "Spring_28_hair_00043",
+        "source_vertices": 89,
+        "derived_vertices": 89,
+        "topology_and_uv_preserved": true,
+        "topology": "a1fd1df40c3b742eb79b5d9abd14863e30322f5fe62e59ee43cdc18046bb153d",
+        "uv": "ae4b34a7b654af79b4d20307e3de2395e9bf46dcec8d444f14d3322ef8a196aa"
+      },
+      {
+        "source": "Spring_06_hair_00010",
+        "source_vertices": 269,
+        "derived_vertices": 269,
+        "topology_and_uv_preserved": true,
+        "topology": "b8eeaaa322590cdaa5cc13f913da6127cf9b50191dda775deff2a827f1823f6d",
+        "uv": "1ea2d05b113d7e066c4ca458288c6601446ed2999f1f7fa2e3cfc91c9a92a1a0"
+      },
+      {
+        "source": "Spring_07_hair_00012",
+        "source_vertices": 200,
+        "derived_vertices": 200,
+        "topology_and_uv_preserved": true,
+        "topology": "464112c12620962a913407aa630292455047482fde0dcbd3a3e5e3a55d023908",
+        "uv": "aa2cdc2d91985e679f8b813510e13235adb709fe7960d9dc4c9e71f0a181721e"
+      },
+      {
+        "source": "Spring_16_hair_00028",
+        "source_vertices": 116,
+        "derived_vertices": 116,
+        "topology_and_uv_preserved": true,
+        "topology": "9408de04971612937a9388168601ef50d4dad12dcc3b7e33462867b337cb9dbe",
+        "uv": "8a54815d9c0baefffa866313418c940273da8622fb7479346d6f52a44fa2d35c"
+      },
+      {
+        "source": "Spring_44_hair_00061",
+        "source_vertices": 63,
+        "derived_vertices": 63,
+        "topology_and_uv_preserved": true,
+        "topology": "20595fd8a261d634cf1316dfc4e42e8132446fae9bb06b3fb3f2719205f8ea15",
+        "uv": "6d053a644edd1f4fa38494c7d4e1f3f4862de72e1c7f7584015b2eee77f29351"
+      },
+      {
+        "source": "Spring_12_hair_00021",
+        "source_vertices": 132,
+        "derived_vertices": 132,
+        "topology_and_uv_preserved": true,
+        "topology": "342c000175857f283b682091c4ff8eff20ffd90bf91de1a04ad63ebb84550e18",
+        "uv": "3148f11bfe56c925850298bba9e549ba78f96bae88134b0a187dc575c27f9969"
+      },
+      {
+        "source": "Spring_04_hair_00008",
+        "source_vertices": 689,
+        "derived_vertices": 689,
+        "topology_and_uv_preserved": true,
+        "topology": "c5ea5b4ac4d3df20dbf87b05dce3c2bac0ccb2230f4e23dd339731a63a3824d6",
+        "uv": "8deee3a07f5d328c45eac32cc61691db356344c779fe8046d52e236bb8b41f40"
+      },
+      {
+        "source": "Spring_05_hair_00009",
+        "source_vertices": 271,
+        "derived_vertices": 271,
+        "topology_and_uv_preserved": true,
+        "topology": "5a6be8ad073bc432e58cafdb43247f1857bc5a631eee2faf055102b30a8686a3",
+        "uv": "168c6b1835c324a1d70a4f8050fc9e3dc0e3a9177171492da093dd8fd633e93a"
+      },
+      {
+        "source": "Spring_15_hair_00027",
+        "source_vertices": 118,
+        "derived_vertices": 118,
+        "topology_and_uv_preserved": true,
+        "topology": "db60ed75ca0899aa71d33ed28632a91edbff8b77c041596f438d7a6326c9c00f",
+        "uv": "f102af6abbf0c61081520189c093a21fc314188f95394bb348d546354b900171"
+      },
+      {
+        "source": "Spring_27_hair_00042",
+        "source_vertices": 89,
+        "derived_vertices": 89,
+        "topology_and_uv_preserved": true,
+        "topology": "f3b8efd46700c6530f02e924aef094f217b9fba858505d870ee52b10f38abdcf",
+        "uv": "49ace90a9455afcc461dd8c039f6d1f46c9ae12100ac3fa2166b4fe10a38bec5"
+      },
+      {
+        "source": "Spring_43_hair_00060",
+        "source_vertices": 66,
+        "derived_vertices": 66,
+        "topology_and_uv_preserved": true,
+        "topology": "458b4bcabab8e0529ffeba546c1ee0b5092048694d76dda19b087f677ba8b4e8",
+        "uv": "5bd40c7956f11d11def0a87ba1999e6729d2144984884339b726cdbf11c0f4a0"
+      },
+      {
+        "source": "Spring_11_hair_00020",
+        "source_vertices": 136,
+        "derived_vertices": 136,
+        "topology_and_uv_preserved": true,
+        "topology": "4d7fe1a51cf44961155adc7516bd1af3e0c69a990195a862144a7bac3628d7f9",
+        "uv": "1baeacf18b4b83b472c1c718587358798c6daa4ff41b44b013153f189e4b4294"
+      },
+      {
+        "source": "Spring_55_hair_00074",
+        "source_vertices": 30,
+        "derived_vertices": 30,
+        "topology_and_uv_preserved": true,
+        "topology": "d36b60ad98b402d8db96c1ac98e5a510dcba9d50cf69e17f031d419fc42e6836",
+        "uv": "991dd0d198a34f20875bfe8771f835e74cd8321c330bcd529c877a0f63a2826d"
+      },
+      {
+        "source": "Spring_22_hair_00037",
+        "source_vertices": 98,
+        "derived_vertices": 98,
+        "topology_and_uv_preserved": true,
+        "topology": "fb687de517da15932b4c09e2b62cc0f436da16460547bdbc0910664063ba29f7",
+        "uv": "c0397b740423a83f9bf977e70eb827f8eda3cc3112c5247d4670901e7e5ed5dd"
+      },
+      {
+        "source": "Spring_51_hair_00068",
+        "source_vertices": 869,
+        "derived_vertices": 869,
+        "topology_and_uv_preserved": true,
+        "topology": "22919c25b7e307f000fe9e33384d6c6bf2673c2622bcf43505bf00545db9f896",
+        "uv": "c044f50097ad90b72c318194174f68284149b4c1a935d8c72aa79e5f094e1079"
+      },
+      {
+        "source": "Spring_38_hair_00053",
+        "source_vertices": 77,
+        "derived_vertices": 77,
+        "topology_and_uv_preserved": true,
+        "topology": "955b7ce8614bb1f1bc5af497961ca9dabc0fad29eb11aa25731c6260f6a5c9c4",
+        "uv": "d27f77fe50d9f159233ae3510bb2c790f86c753ae56df0d0d9ec2273b9308732"
+      },
+      {
+        "source": "Spring_18_hair_00030",
+        "source_vertices": 111,
+        "derived_vertices": 111,
+        "topology_and_uv_preserved": true,
+        "topology": "6f236169c9f38337f963bcaa492a8382399107748e05a04cc1d99a240aceaee5",
+        "uv": "5137280f5e9d8c06f104438044d3fc327efeb635e6f701bd7b5d5e8c6fde661f"
+      },
+      {
+        "source": "Spring_31_hair_00046",
+        "source_vertices": 1071,
+        "derived_vertices": 1071,
+        "topology_and_uv_preserved": true,
+        "topology": "15dba3ac2798d85253c41d2e3904b0ca2009cec8b8702606906bc60ea7d24bda",
+        "uv": "c57a9ed1e964c84a37bd27b684c84afc695199818ab16ab3e5a2b77db6a76c6a"
+      },
+      {
+        "source": "Spring_09_hair_00018",
+        "source_vertices": 142,
+        "derived_vertices": 142,
+        "topology_and_uv_preserved": true,
+        "topology": "62dfee820314ebc0b1ff02a17fead6998b9c8200a8fe41a1f3796b79f66196c6",
+        "uv": "92d789fade49545fb3b4cf1e6e9a4578dd7105904ae245fa70bad5d3eaa934c2"
+      },
+      {
+        "source": "Spring_58_hair_00083",
+        "source_vertices": 822,
+        "derived_vertices": 822,
+        "topology_and_uv_preserved": true,
+        "topology": "f4ea92db3393038bc88a90106770a56a21681b456d48f1364db8bb1d75ac51e5",
+        "uv": "24c6e45d82ded73258eb4e121f53da58a22daa45bbea9b0b1de1cd257733a400"
+      },
+      {
+        "source": "Hair",
+        "source_vertices": 3432,
+        "derived_vertices": 3432,
+        "topology_and_uv_preserved": true,
+        "topology": "b5992fa9e0117f87cbf4d418ba52064e92c06c9e2dc8c629994fd99b092ce741",
+        "uv": "4665a3ae63c14796ed48468a31d7d9482cde9d8ae08e10cef7ae391de0594a33"
+      },
+      {
+        "source": "Spring_26_hair_00041",
+        "source_vertices": 92,
+        "derived_vertices": 92,
+        "topology_and_uv_preserved": true,
+        "topology": "3e992fefd2d9a358e7e6d45aca889bdfcb0e865028e558e9c233306984780425",
+        "uv": "3af55bb97ffd8cb4826fb6bc56438569c5c2d7a241ffaa69610debb8df48101c"
+      },
+      {
+        "source": "Spring_54_hair_00071",
+        "source_vertices": 47,
+        "derived_vertices": 47,
+        "topology_and_uv_preserved": true,
+        "topology": "bc670e2b1133e9c112ebb62b2541451aacf2d5a0bf1140b82444eddfd644ee7a",
+        "uv": "e910e952d9cfdc67c32d68535e012c112e6df9ef4e020281c7007f6cc6aa0a43"
+      },
+      {
+        "source": "Spring_10_hair_00019",
+        "source_vertices": 139,
+        "derived_vertices": 139,
+        "topology_and_uv_preserved": true,
+        "topology": "762d6af1d88408b1b13cf4eac80c1b1394b495c3d42f9ad3fb2fcd0558a87c6d",
+        "uv": "9c9ad151c85d81ed16710cbcd44fe8ad4bb47cfc0cf46fe5bd313e24d13fd242"
+      },
+      {
+        "source": "Spring_37_hair_00052",
+        "source_vertices": 77,
+        "derived_vertices": 77,
+        "topology_and_uv_preserved": true,
+        "topology": "bce4d2fbc7e10f9f77ceeb662b2b8553777c908365df43e5abf7e7f3dc57b00b",
+        "uv": "ecfcdda457b367924cbe88f323e47e32404c67c28f917da1d28b60f3cd284ac3"
+      },
+      {
+        "source": "Spring_21_hair_00036",
+        "source_vertices": 100,
+        "derived_vertices": 100,
+        "topology_and_uv_preserved": true,
+        "topology": "f180b292caeb415d88cdb18c57e48d76157fc554ca43bf102a6682373bac3596",
+        "uv": "7d51430883c9367e1298979f924fed2e652a69eca4e8f1afbf9d14eb777609a7"
+      },
+      {
+        "source": "Spring_50_hair_00067",
+        "source_vertices": 51,
+        "derived_vertices": 51,
+        "topology_and_uv_preserved": true,
+        "topology": "808a2ef0afda20f0447a33df86a25022982aa3c9f2c765c1a441a2cee00dfafc",
+        "uv": "b277f33926a038b277637ac8fec86730cfb8161f4cdc0fec77b5751cd00c6b6d"
+      },
+      {
+        "source": "Spring_46_hair_00063",
+        "source_vertices": 68,
+        "derived_vertices": 68,
+        "topology_and_uv_preserved": true,
+        "topology": "21e0e370e518f9122bad46e9b4d7ade9d9ed7a545ab64b52fdabbed69253ace5",
+        "uv": "19c47f29d4220a1292166fda2d9ff77c429e48206d7ebbd6493bcdc20ca6ffb6"
+      },
+      {
+        "source": "Spring_17_hair_00029",
+        "source_vertices": 113,
+        "derived_vertices": 113,
+        "topology_and_uv_preserved": true,
+        "topology": "726c327eaadcaa723bd585516c03377a834e30b6945a99b615c63a764b8fc337",
+        "uv": "b659bb57e5f4060e10d51b115439a3e5c600bfa5c903eb4110cbd92034002490"
+      },
+      {
+        "source": "Spring_02_hair_00003",
+        "source_vertices": 799,
+        "derived_vertices": 799,
+        "topology_and_uv_preserved": true,
+        "topology": "113a99bfda1ace04f874d4d9dc16be099e919c134630678892ec8435874e6adc",
+        "uv": "5bdc4f6bfd78f4ee7b4aa3d89f8a367f02ffe3a812639822c7a2e82debfe70c9"
+      },
+      {
+        "source": "Spring_30_hair_00045",
+        "source_vertices": 86,
+        "derived_vertices": 86,
+        "topology_and_uv_preserved": true,
+        "topology": "26c813159e01ce74f2d2d7ecc84a6eae5433ccc43568892f42617eeb050f8fe0",
+        "uv": "4ffb61cbb112cb9816ffbab3ef45cdee95580c54c6f2efd27d6286a49c4f63dc"
+      },
+      {
+        "source": "Spring_14_hair_00026",
+        "source_vertices": 125,
+        "derived_vertices": 125,
+        "topology_and_uv_preserved": true,
+        "topology": "47c964b32ed9bf7bf9242689f91b1adbc5bcc1c3804ea17641ebbc9d35e8a3e0",
+        "uv": "b163d207deb1d7c192dd6b2a651be15a086313a0b7c6fc432fd8f5c53040809e"
+      },
+      {
+        "source": "Spring_13_hair_00025",
+        "source_vertices": 125,
+        "derived_vertices": 125,
+        "topology_and_uv_preserved": true,
+        "topology": "83d4cca2819609fb6317f82806d9e1513dec6f0904a739ce7a6d618fce3ae2f8",
+        "uv": "5ea4056f0a5767893cb2ed608f8770059b0ada43b1ad4531112891381a238de7"
+      },
+      {
+        "source": "Spring_24_hair_00039",
+        "source_vertices": 86,
+        "derived_vertices": 86,
+        "topology_and_uv_preserved": true,
+        "topology": "5fedcab024964c69d41e4e5b045d11473f5aaae31ba36830485ac73b139ca3a1",
+        "uv": "4fe66a5399116fec4dca54bb85a883bfbac8ab81d78987f5e134568e64e31dcb"
+      },
+      {
+        "source": "Spring_53_hair_00070",
+        "source_vertices": 46,
+        "derived_vertices": 46,
+        "topology_and_uv_preserved": true,
+        "topology": "8a4fe708e40f646479c01294bf3f6e929069de7b9676f7297c1a936598e2d4dc",
+        "uv": "7526eaaa6cbc2681d2103f0cc2852a50c291e95c44598e416c4c1ce7d564f250"
+      },
+      {
+        "source": "Spring_25_hair_00040",
+        "source_vertices": 93,
+        "derived_vertices": 93,
+        "topology_and_uv_preserved": true,
+        "topology": "e00afebd7fe859999411115611afce1e433283128684e63b0589dead360f3ef5",
+        "uv": "a64bb24589a9e9805a57af7f62cd646f52dc81aa66e328947f18c86157d9d6fa"
+      },
+      {
+        "source": "Spring_57_hair_00081",
+        "source_vertices": 10,
+        "derived_vertices": 10,
+        "topology_and_uv_preserved": true,
+        "topology": "de19ad53d4303053451b4eabbd692258cd9ec85df17ee6a8fdf1ff22fed1cdd0",
+        "uv": "28bca903d35df25c0833b3fe1ff81bf1384d2efac8b9a49c8dcc29cc97b1735a"
+      },
+      {
+        "source": "Spring_08_hair_00017",
+        "source_vertices": 141,
+        "derived_vertices": 141,
+        "topology_and_uv_preserved": true,
+        "topology": "a7612851dd2ffb937c8ea04e5478fcf3188acd901558593433ffc7dcf3b5d72f",
+        "uv": "80db7c48ae1035d3596d24128234a0ffdfe2732e93cb18ab9fb06f0b2d72fe47"
+      },
+      {
+        "source": "Spring_36_hair_00051",
+        "source_vertices": 77,
+        "derived_vertices": 77,
+        "topology_and_uv_preserved": true,
+        "topology": "a63b8c33dfb15ca956471925a818b7444e19b5730e115abc6f3e4f78da78e738",
+        "uv": "5ba8441af0117b1939dc358f4947452cb31c557b6c896ab0a6b03f211ceb4411"
+      },
+      {
+        "source": "Spring_20_hair_00034",
+        "source_vertices": 104,
+        "derived_vertices": 104,
+        "topology_and_uv_preserved": true,
+        "topology": "d10bad2b6d058c77c6506dd9b492d781667c112db00de567703a90f672a14d5e",
+        "uv": "36429efa40e5de13dd293441e5802cc1e0fcd1aeeaee97ab59a26cc9af918423"
+      },
+      {
+        "source": "Spring_41_hair_00058",
+        "source_vertices": 71,
+        "derived_vertices": 71,
+        "topology_and_uv_preserved": true,
+        "topology": "222ea2b9e8f35116f310ed69a2d3a09f537bd4b18e73f12f032be9c6ab5eb19b",
+        "uv": "7a59708278965eafa6f20f7de0c8c53b87a7c390f9853c81551b00f5e8614f9b"
+      },
+      {
+        "source": "Spring_49_hair_00066",
+        "source_vertices": 51,
+        "derived_vertices": 51,
+        "topology_and_uv_preserved": true,
+        "topology": "7fb9c75cf97cca9670f5f735d15fc6ea5a642fa38eddea9cf2a458fba286856c",
+        "uv": "d6fcf222b383560083926d3038343504ed630dda5333fdcbb891c7fb6266b228"
+      },
+      {
+        "source": "Spring_34_hair_00049",
+        "source_vertices": 80,
+        "derived_vertices": 80,
+        "topology_and_uv_preserved": true,
+        "topology": "7511c0a20c436b4098f4479f2ca78c0c3f0b5bdc73f45cf0ec05832a21bdb0cc",
+        "uv": "7257c8312d938ce7ad36d6a6d1f093dea86cffffa7585d640a5ef54586a16c10"
+      },
+      {
+        "source": "Spring_42_hair_00059",
+        "source_vertices": 71,
+        "derived_vertices": 71,
+        "topology_and_uv_preserved": true,
+        "topology": "7a1fcc4c66b23e5fd02e423aed6d861917f25134aec723315954d1f39ee233e1",
+        "uv": "fca0fa71fba8d220e2e4e89f7939c7e4941ea828b9c24a04f54408a4ba8ae124"
+      },
+      {
+        "source": "Spring_33_hair_00048",
+        "source_vertices": 80,
+        "derived_vertices": 80,
+        "topology_and_uv_preserved": true,
+        "topology": "f5046a4627e2532e8d25bab1109fe94e085b3fe1f02a8a6fb1890acace5928f8",
+        "uv": "185d27e4cf82b203e070536d7041cc88ec792532abfbd116844b91d39c2fa2ea"
+      },
+      {
+        "source": "Spring_01_hair_00002",
+        "source_vertices": 2591,
+        "derived_vertices": 2591,
+        "topology_and_uv_preserved": true,
+        "topology": "f9e8d987c0517005d2e9668728a75ee8be86cfd9817dc3f53495322f2b490c80",
+        "uv": "99b9c53ac49639329f725ebd6e4c0be08888e6fb37d700ea4b5bdc63b953aab4"
+      },
+      {
+        "source": "Spring_29_hair_00044",
+        "source_vertices": 88,
+        "derived_vertices": 88,
+        "topology_and_uv_preserved": true,
+        "topology": "992bcf94391c5f640b61af95b360bc22ab295dd14be51310f19bef88ef9a9dc9",
+        "uv": "360f163eaab93da49e0a1a92c4953c48767d5fe9586131c715cfd9fe4322030e"
+      },
+      {
+        "source": "Spring_40_hair_00057",
+        "source_vertices": 1102,
+        "derived_vertices": 1102,
+        "topology_and_uv_preserved": true,
+        "topology": "a48611848cf2f4614ee8dfcdc29958da5a70d56488dd807bdf3973fa4173eaeb",
+        "uv": "7229b1951919525c5e545eac0a56c48a92414a91396171e5fe2ae772f1e5b436"
+      },
+      {
+        "source": "Spring_23_hair_00038",
+        "source_vertices": 86,
+        "derived_vertices": 86,
+        "topology_and_uv_preserved": true,
+        "topology": "34589998c0e90865858807607d530a00c163bff85a36e894e599a941d2417080",
+        "uv": "562ea1c8e4d04e3355e857797d229f26a9426723d63ca6818170e8d84b0c25c2"
+      },
+      {
+        "source": "Spring_52_hair_00069",
+        "source_vertices": 64,
+        "derived_vertices": 64,
+        "topology_and_uv_preserved": true,
+        "topology": "3c757ce092418c56f81d06363c41556b51a86165dd72a55ba8b8994005659c59",
+        "uv": "dab12baf4eabc3e17b056312ea7c2043143133df26dc4d316e7f5f8fa8222b62"
+      },
+      {
+        "source": "Spring_47_hair_00064",
+        "source_vertices": 53,
+        "derived_vertices": 53,
+        "topology_and_uv_preserved": true,
+        "topology": "0cced13252bec18cc9cd492e4f88111dfe59f4013adb08f8fd73b30e4e82eb2e",
+        "uv": "e7487376052cf74e29e5ea82973358c3f8d8f35a8a5364416bbcedab8c61559c"
+      },
+      {
+        "source": "Spring_56_hair_00079",
+        "source_vertices": 890,
+        "derived_vertices": 890,
+        "topology_and_uv_preserved": true,
+        "topology": "2e46205614de74d5a331c8a61d71040114d49dd0b02df9fefcc89eecc2f6a25c",
+        "uv": "a7f155910099cd77407353031eef12f9e38bf7578940df6cce502be88df77256"
+      },
+      {
+        "source": "Spring_35_hair_00050",
+        "source_vertices": 114,
+        "derived_vertices": 114,
+        "topology_and_uv_preserved": true,
+        "topology": "5709d4643364ff1fd2294726293f06c012a3a4fbd74f52e30aa4413a0723283c",
+        "uv": "c0cfda099491c5ae0b557d439bea965be9bab532ab5d2257853770c097f53c5c"
+      },
+      {
+        "source": "Spring_03_hair_00007",
+        "source_vertices": 690,
+        "derived_vertices": 690,
+        "topology_and_uv_preserved": true,
+        "topology": "66747dfce8bf712025b5a3002480aa38aeebcbdce6b4c488e0be18b2ecd6532b",
+        "uv": "4aab63909a990685a521791e1df7c7fa8906e3d7446a0762d94d77dad4ff6cb7"
+      }
+    ]
+  }
+]

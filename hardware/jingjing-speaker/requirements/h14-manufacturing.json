@@ -1,0 +1,36 @@
+{
+  "batch": "H14",
+  "status": "COMPLETE_DOCUMENT_REVIEW_WITH_OPEN_MANUFACTURING_GATES",
+  "entry": "requirements/h14-manufacturing.md",
+  "CAD_changed": false,
+  "six_fixtures": 6,
+  "review_drawings": 8,
+  "blank_measurements": 168,
+  "document_checks": {
+    "passed": 1070,
+    "count": 1070,
+    "scope": "source integrity and arithmetic only"
+  },
+  "manufacturing_status": "NOT_APPROVED_NOT_MEASURED",
+  "open_gates": [
+    "Axial closure tolerances need measured selection",
+    "Two-pin NPTH contract/actual fit unknown; sensitivity negative",
+    "Shim/contact error range exceeds inherited scope",
+    "Actual thread flanks/tools/preload unqualified",
+    "Monolithic lower ESD stock thickness unconfirmed"
+  ],
+  "outputs": {
+    "dimensions": "mechanical/H14-manufacturing/dimensions.json",
+    "calculations": "verification/h14/manufacturing/tolerance-stack-results.json",
+    "selection": "mechanical/H14-manufacturing/correction-and-selection-plan.json",
+    "procurement": "mechanical/H14-manufacturing/procurement.json",
+    "first_article": "mechanical/H14-manufacturing/first-article-blank.json"
+  },
+  "independent_review": {
+    "path": "verification/h14/independent/independent-review-manifest.json",
+    "sha256": "ab73f6025c1745fe0f7029ff91e73123fc7c5e9d0a6ee339a18bedce26d6487e",
+    "bytes": 97153
+  },
+  "preserved": "H13 original36 closed nominal interfaces, raw198/234 service representation failures and later bounded supplement remain unchanged; original34+8 manual acceptance IDs retained.",
+  "next": "Confirm material/tool/NPTH contracts; machine one Mic first article and paired functional gauge; measure selection and strain/dust before other five."
+}

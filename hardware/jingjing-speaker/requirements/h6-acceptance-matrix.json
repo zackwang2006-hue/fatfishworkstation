@@ -1,0 +1,1038 @@
+{
+  "schema_version": 1,
+  "revision": "H6-final13-nominal-review-with-explicit-physical-and-factory-gaps",
+  "status": "in_progress",
+  "supplements_original_34_checks": true,
+  "original_34_ids": [
+    "H0-TOOL-01",
+    "H0-SRC-01",
+    "H0-PART-01",
+    "H0-MECH-01",
+    "H0-IF-01",
+    "H1-SCH-01",
+    "H1-PIN-01",
+    "H1-PWR-01",
+    "H1-AUD-01",
+    "H1-ERC-01",
+    "H2-LAY-01",
+    "H2-DRC-01",
+    "H2-MECH-01",
+    "H3-ENG-01",
+    "H3-LIC-01",
+    "H3-MESH-01",
+    "H3-VIS-01",
+    "HW-DES-01",
+    "HW-DES-02",
+    "HW-DES-03",
+    "HW-DES-04",
+    "HW-DES-05",
+    "HW-DES-06",
+    "H4-PKG-01",
+    "H4-JLC-01",
+    "F1-FW-01",
+    "F1-NET-01",
+    "HW-PWR-01",
+    "HW-THM-01",
+    "HW-AUD-01",
+    "HW-WAKE-01",
+    "HW-LAT-01",
+    "HW-MECH-01",
+    "HW-SYS-01"
+  ],
+  "original_manual_ids": [
+    "MAN-AI-03",
+    "MAN-AI-06",
+    "MAN-AI-07",
+    "MAN-AI-09",
+    "MAN-OPS-01",
+    "MAN-OPS-02",
+    "MAN-OPS-05",
+    "MAN-VIS-04"
+  ],
+  "input_baseline": {
+    "path": "verification/h6/input-baseline.json",
+    "sha256": "01f3af33f325756966a19e4cd096b8c36a62dbabbb1efa4f9b019e4d0d1aeab9"
+  },
+  "policy": "Initial checks pending. Only executed evidence advances the specific written scope; model/file completion is not factory/physical/user approval. All attempts and historical failures retained.",
+  "checks": [
+    {
+      "id": "H6-IN-01",
+      "title": "冻结输入与历史保全",
+      "status": "passed",
+      "pass_criteria": "H5/H1D全部基线SHA不变；原34项ID/通过条件/必需字段和8MAN不变；H6新增结果与旧失败并存。",
+      "evidence_type": "file",
+      "required_for_file_review": true,
+      "required_for_complete_product": true,
+      "owner": "integration",
+      "evidence": [
+        {
+          "path": "verification/h6/baseline-validation.json",
+          "sha256": "662c1d866d9d20cc4e71a8f15221bbce18bccaee9b017ddb0dd923c6f48fa2ee"
+        }
+      ],
+      "attempts": [
+        {
+          "at_utc": "2026-12-05T20:52:25.930110+00:00",
+          "status": "in_progress",
+          "scope": "H6 initial executed subset; current manufacturing/part inputs still changing, no final-product pass."
+        },
+        {
+          "at_utc": "2026-12-06T00:03:07.546780+00:00",
+          "status": "passed",
+          "scope": "Executed3861 old-input/acceptance identity checks pass; H6 current design remains in progress.",
+          "evidence": [
+            {
+              "path": "verification/h6/history/attempt-baseline-validation-5118cabc33a9af906b78a4b9df7b6836ec98731fd0622ca9f87f2022120d348a.json",
+              "sha256": "5118cabc33a9af906b78a4b9df7b6836ec98731fd0622ca9f87f2022120d348a"
+            }
+          ]
+        },
+        {
+          "at_utc": "2026-12-06T00:22:44.871111+00:00",
+          "status": "passed",
+          "scope": "Final full old-input rehash preserves3852 files,original34 IDs/criteria and8 MAN; no old ZIP or H5/H1D mutation.",
+          "evidence": [
+            {
+              "path": "verification/h6/history/attempt-baseline-validation-662c1d866d9d20cc4e71a8f15221bbce18bccaee9b017ddb0dd923c6f48fa2ee.json",
+              "sha256": "662c1d866d9d20cc4e71a8f15221bbce18bccaee9b017ddb0dd923c6f48fa2ee"
+            }
+          ]
+        }
+      ],
+      "current_scope": "Final full old-input rehash preserves3852 files,original34 IDs/criteria and8 MAN; no old ZIP or H5/H1D mutation."
+    },
+    {
+      "id": "H6-NET-01",
+      "title": "原生逐脚电气一致",
+      "status": "passed",
+      "pass_criteria": "H1E保存关闭重开后，164实例、541逻辑脚、31NC及所有真实焊盘与冻结功能源一致；新增机械孔/封装派生显式列明。",
+      "evidence_type": "file",
+      "required_for_file_review": true,
+      "required_for_complete_product": true,
+      "owner": "integration",
+      "evidence": [
+        {
+          "path": "verification/h6/manufacturing/final-v4-native-inventory-independent.json",
+          "sha256": "0d7666c4f1c4fdea81fee14f211758cdc05bb30d220530e2e3209b7f75060879"
+        }
+      ],
+      "attempts": [
+        {
+          "at_utc": "2026-12-05T21:16:08.464650+00:00",
+          "status": "passed",
+          "scope": "Final v4 executed written file subset; mask uses1oz green/red/yellow/blue/purple .10mm bridge and .09mm opening-to-other-net-copper. Factory process, physical tests and user acceptance remain separate.",
+          "retained_limits": [
+            "Main ground polygon strict H1D CAM equality remains false due1e-5mm coordinate quantization; actual native electrical fields/own lands and final functional copper graph checked independently.",
+            "Stencil transfer/foil/EP process qualification and full drilling manufacturing tolerances remain pending."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H6-DRC-01",
+      "title": "原生规则与警告",
+      "status": "passed",
+      "pass_criteria": "四板完整DRC实际执行；原理图3个封装属性警告逐项披露；不以原生DRC替代实际CAM。",
+      "evidence_type": "file",
+      "required_for_file_review": true,
+      "required_for_complete_product": true,
+      "owner": "integration",
+      "evidence": [
+        {
+          "path": "verification/cli/20261205T210831974797Z_h1e-v4-final-reopened-native-capture.json",
+          "sha256": "b13240646bee1316b7b82654802f825d2aba0e6f1ddba9afe96daa0ad1000dde"
+        }
+      ],
+      "attempts": [
+        {
+          "at_utc": "2026-12-05T21:16:08.488184+00:00",
+          "status": "passed",
+          "scope": "Final v4 executed written file subset; mask uses1oz green/red/yellow/blue/purple .10mm bridge and .09mm opening-to-other-net-copper. Factory process, physical tests and user acceptance remain separate.",
+          "retained_limits": [
+            "Main ground polygon strict H1D CAM equality remains false due1e-5mm coordinate quantization; actual native electrical fields/own lands and final functional copper graph checked independently.",
+            "Stencil transfer/foil/EP process qualification and full drilling manufacturing tolerances remain pending."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H6-CAMNET-01",
+      "title": "实际制造铜连通",
+      "status": "passed",
+      "pass_criteria": "最终每层Gerber加PTH钻孔独立连通图：全部功能网单组、无跨网短接、所有必需焊盘有铜，绑定最终ZIP及原生源。",
+      "evidence_type": "file",
+      "required_for_file_review": true,
+      "required_for_complete_product": true,
+      "owner": "integration",
+      "evidence": [
+        {
+          "path": "verification/h6/manufacturing/final-v4-CAM-copper-mask-independent.json",
+          "sha256": "74b192ae3c9eb73d2601c9af813567e8aace43ed2b85a29efb58733868063022"
+        }
+      ],
+      "attempts": [
+        {
+          "at_utc": "2026-12-05T21:16:08.489183+00:00",
+          "status": "passed",
+          "scope": "Final v4 executed written file subset; mask uses1oz green/red/yellow/blue/purple .10mm bridge and .09mm opening-to-other-net-copper. Factory process, physical tests and user acceptance remain separate.",
+          "retained_limits": [
+            "Main ground polygon strict H1D CAM equality remains false due1e-5mm coordinate quantization; actual native electrical fields/own lands and final functional copper graph checked independently.",
+            "Stencil transfer/foil/EP process qualification and full drilling manufacturing tolerances remain pending."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H6-PASTE-01",
+      "title": "钢网逐焊盘",
+      "status": "in_progress",
+      "pass_criteria": "每个实际膏窗映射自身铜land并在其内；EP多窗/面积比/MEMS禁膏与缩膏有明确出处；保留严格数值差。",
+      "evidence_type": "file",
+      "required_for_file_review": true,
+      "required_for_complete_product": true,
+      "owner": "integration",
+      "evidence": [
+        {
+          "path": "verification/h6/manufacturing/final-v4-paste-mask-independent.json",
+          "sha256": "e1a77f12b903212ca939c272cd0f1062bed98f79f266f857a883dc48d0c3a2a9"
+        }
+      ],
+      "attempts": [
+        {
+          "at_utc": "2026-12-05T20:52:25.931110+00:00",
+          "status": "in_progress",
+          "scope": "H6 initial executed subset; current manufacturing/part inputs still changing, no final-product pass."
+        },
+        {
+          "at_utc": "2026-12-05T21:16:08.490183+00:00",
+          "status": "in_progress",
+          "scope": "Final v4 executed written file subset; mask uses1oz green/red/yellow/blue/purple .10mm bridge and .09mm opening-to-other-net-copper. Factory process, physical tests and user acceptance remain separate.",
+          "retained_limits": [
+            "Main ground polygon strict H1D CAM equality remains false due1e-5mm coordinate quantization; actual native electrical fields/own lands and final functional copper graph checked independently.",
+            "Stencil transfer/foil/EP process qualification and full drilling manufacturing tolerances remain pending."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H6-MASK-01",
+      "title": "阻焊宏与开窗",
+      "status": "passed",
+      "pass_criteria": "实际特殊宏、参数表达式、旋转、曝光极性及圆弧均被独立解析；逐pad开窗、阻焊桥/开窗间距按明确工艺规则核查。",
+      "evidence_type": "file",
+      "required_for_file_review": true,
+      "required_for_complete_product": true,
+      "owner": "integration",
+      "evidence": [
+        {
+          "path": "verification/h6/manufacturing/final-v4-paste-mask-independent.json",
+          "sha256": "e1a77f12b903212ca939c272cd0f1062bed98f79f266f857a883dc48d0c3a2a9"
+        },
+        {
+          "path": "verification/h6/manufacturing/final-v4-CAM-copper-mask-independent.json",
+          "sha256": "74b192ae3c9eb73d2601c9af813567e8aace43ed2b85a29efb58733868063022"
+        }
+      ],
+      "attempts": [
+        {
+          "at_utc": "2026-12-05T20:52:25.931110+00:00",
+          "status": "in_progress",
+          "scope": "H6 initial executed subset; current manufacturing/part inputs still changing, no final-product pass."
+        },
+        {
+          "at_utc": "2026-12-05T21:16:08.492183+00:00",
+          "status": "passed",
+          "scope": "Final v4 executed written file subset; mask uses1oz green/red/yellow/blue/purple .10mm bridge and .09mm opening-to-other-net-copper. Factory process, physical tests and user acceptance remain separate.",
+          "retained_limits": [
+            "Main ground polygon strict H1D CAM equality remains false due1e-5mm coordinate quantization; actual native electrical fields/own lands and final functional copper graph checked independently.",
+            "Stencil transfer/foil/EP process qualification and full drilling manufacturing tolerances remain pending."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H6-DRILL-01",
+      "title": "NPTH/PTH及槽孔",
+      "status": "in_progress",
+      "pass_criteria": "实际钻孔孔径/位置/槽长/环宽/孔铜距逐项审；NPTH不得生成暗铜flash；若派生CAM处理则白名单、精确差分与原生ZIP同时交付。",
+      "evidence_type": "file",
+      "required_for_file_review": true,
+      "required_for_complete_product": true,
+      "owner": "integration",
+      "evidence": [
+        {
+          "path": "verification/h6/manufacturing/final-v4-normalization-independent.json",
+          "sha256": "be41d2377c5c5e05ea1bd59d37f56976596f389973e4547a7fc02b05f82d34ef"
+        },
+        {
+          "path": "verification/h6/manufacturing/final-v4-CAM-copper-mask-independent.json",
+          "sha256": "74b192ae3c9eb73d2601c9af813567e8aace43ed2b85a29efb58733868063022"
+        }
+      ],
+      "attempts": [
+        {
+          "at_utc": "2026-12-05T21:16:08.493699+00:00",
+          "status": "in_progress",
+          "scope": "Final v4 executed written file subset; mask uses1oz green/red/yellow/blue/purple .10mm bridge and .09mm opening-to-other-net-copper. Factory process, physical tests and user acceptance remain separate.",
+          "retained_limits": [
+            "Main ground polygon strict H1D CAM equality remains false due1e-5mm coordinate quantization; actual native electrical fields/own lands and final functional copper graph checked independently.",
+            "Stencil transfer/foil/EP process qualification and full drilling manufacturing tolerances remain pending."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H6-PROCESS-01",
+      "title": "生产工艺包",
+      "status": "pending",
+      "pass_criteria": "真实6/6/2/2层、POFV/阻抗/厚度/钢网/双面贴装/拼板工艺边基准点/MEMS分板约束齐全并经制造方DFM；单板DRC不代表PCBA可生产。",
+      "evidence_type": "factory",
+      "required_for_file_review": false,
+      "required_for_complete_product": true,
+      "owner": "integration",
+      "evidence": [],
+      "attempts": []
+    },
+    {
+      "id": "H6-SIGNAL-01",
+      "title": "USB/时钟/回流",
+      "status": "pending",
+      "pass_criteria": "实际路径USB宽距/长度差/参考地、时钟换层与邻近回流孔逐段核对；阻抗模型与工厂确认/示波器实测分开。",
+      "evidence_type": "file",
+      "required_for_file_review": true,
+      "required_for_complete_product": true,
+      "owner": "integration",
+      "evidence": [],
+      "attempts": []
+    },
+    {
+      "id": "H6-POWER-01",
+      "title": "功率路径",
+      "status": "in_progress",
+      "pass_criteria": "从最终铜核输入/eFuse/Buck/PA路径宽度、颈长、过孔和电流分配；2A不能套给所有支路，温升/负载瞬态仍待实测。",
+      "evidence_type": "file",
+      "required_for_file_review": true,
+      "required_for_complete_product": true,
+      "owner": "integration",
+      "evidence": [
+        {
+          "path": "verification/h6/power-route-measurements.json",
+          "sha256": "dfdc5d07162da407d73ab23188b31a800761c016db5607ab6e205c700581a6ea"
+        }
+      ],
+      "attempts": [
+        {
+          "at_utc": "2026-12-05T21:54:15.003994+00:00",
+          "status": "in_progress",
+          "scope": "Frozen actual native power nets measured by layer/width/length and each via/pad. This is not branch-current, source-to-load neck or thermal qualification; no power-path pass."
+        }
+      ]
+    },
+    {
+      "id": "H6-COVERAGE-01",
+      "title": "可打印分件覆盖",
+      "status": "passed",
+      "pass_criteria": "67源艺术网格及393片段有逐项归属：实体/融合/可靠固定细件/明确未完成；旧mass覆盖被替换不双计；不得静默丢弃可见碎片。",
+      "evidence_type": "file",
+      "required_for_file_review": true,
+      "required_for_complete_product": true,
+      "owner": "integration",
+      "evidence": [
+        {
+          "path": "verification/h6/source-accounting-independent.json",
+          "sha256": "ba96a7c02a20119a921bb5fab8dc2d8370b4fac7cf078a14653c2312149d6df3"
+        }
+      ],
+      "attempts": [
+        {
+          "at_utc": "2026-12-06T00:03:07.546780+00:00",
+          "status": "passed",
+          "scope": "Executed67 meshes/393 component fingerprints and disposition mapping926checks pass. This is attribution/accounting, not visual approval or print process qualification.",
+          "evidence": [
+            {
+              "path": "verification/h6/history/attempt-source-accounting-independent-ba96a7c02a20119a921bb5fab8dc2d8370b4fac7cf078a14653c2312149d6df3.json",
+              "sha256": "ba96a7c02a20119a921bb5fab8dc2d8370b4fac7cf078a14653c2312149d6df3"
+            }
+          ]
+        }
+      ],
+      "current_scope": "Executed67 meshes/393 component fingerprints and disposition mapping926checks pass. This is attribution/accounting, not visual approval or print process qualification."
+    },
+    {
+      "id": "H6-SOLID-01",
+      "title": "打印实体有效性",
+      "status": "passed",
+      "pass_criteria": "交付每个实际打印件从最终STL/STEP独立回读为有效闭体；无零体积/漂浮碎片；源外表面差异有量化。",
+      "evidence_type": "file",
+      "required_for_file_review": true,
+      "required_for_complete_product": true,
+      "owner": "integration",
+      "evidence": [
+        {
+          "path": "verification/h6/final-print-static-independent.json",
+          "sha256": "34bd64919bf8ac19669855aac59c0aa0ea2f60c281115f8ae65943a439c8fdd5"
+        },
+        {
+          "path": "verification/h6/final-geometry-source-binding.json",
+          "sha256": "70b8057119c4c07b5e551c36a808adc0ffe4e2eac12e483d06b7d26a7acf7dc2"
+        },
+        {
+          "path": "verification/h6/front-final-independent-manifest.json",
+          "sha256": "5dea85321243896de7282ed03fa3aa2dac521db0601eddc6f6a3b7c67c2a9294"
+        },
+        {
+          "path": "mechanical/H6-body/skin/current-print-parts.json",
+          "sha256": "ab0076978dc566fcb5305fade1106c725efea4db4d25e5463081364c71e2c282"
+        }
+      ],
+      "attempts": [
+        {
+          "at_utc": "2026-12-05T21:54:15.003994+00:00",
+          "status": "failed",
+          "scope": "Arm trial06 actual STL reload: Left11/Right23/front27 boundary components; nonwatertight. Rear single closed solid. Producer is repairing and archiving residuals; no local manifold-only pass accepted.",
+          "evidence": [
+            {
+              "path": "verification/h6/history/attempt-arm-trial06-STL-readback-failure-292e4bf158d33405b33613b2a9918bbb64a365fc527f80dfe4f848224946ad71.json",
+              "sha256": "292e4bf158d33405b33613b2a9918bbb64a365fc527f80dfe4f848224946ad71",
+              "original_live_path": "verification/h6/arm-trial06-STL-readback-failure.json"
+            }
+          ]
+        },
+        {
+          "at_utc": "2026-12-06T00:03:07.546780+00:00",
+          "status": "in_progress",
+          "scope": "Candidate13 print parts and all referenced engineering objects read as single closed solids; final head/service corrections and final manifest remain to bind.",
+          "evidence": [
+            {
+              "path": "verification/h6/history/attempt-candidate2-whole-print-static-48fd83276c5ecaa4eb4b5f05c4f59a96c3d026411247b8218c6939c38280eb7b.json",
+              "sha256": "48fd83276c5ecaa4eb4b5f05c4f59a96c3d026411247b8218c6939c38280eb7b"
+            },
+            {
+              "path": "verification/h6/history/attempt-front-final-independent-manifest-5dea85321243896de7282ed03fa3aa2dac521db0601eddc6f6a3b7c67c2a9294.json",
+              "sha256": "5dea85321243896de7282ed03fa3aa2dac521db0601eddc6f6a3b7c67c2a9294"
+            }
+          ]
+        },
+        {
+          "at_utc": "2026-12-06T00:22:44.871111+00:00",
+          "status": "passed",
+          "scope": "Final13 actual print solids and referenced313 engineering/4magnet objects independently read single closed; exact geometry hashes bind executed330-object screen. Source modifications, assigned fragments and narrow numeric differences remain explicit; this is no print-process approval.",
+          "evidence": [
+            {
+              "path": "verification/h6/history/attempt-final-print-static-independent-34bd64919bf8ac19669855aac59c0aa0ea2f60c281115f8ae65943a439c8fdd5.json",
+              "sha256": "34bd64919bf8ac19669855aac59c0aa0ea2f60c281115f8ae65943a439c8fdd5"
+            },
+            {
+              "path": "verification/h6/history/attempt-final-geometry-source-binding-70b8057119c4c07b5e551c36a808adc0ffe4e2eac12e483d06b7d26a7acf7dc2.json",
+              "sha256": "70b8057119c4c07b5e551c36a808adc0ffe4e2eac12e483d06b7d26a7acf7dc2"
+            },
+            {
+              "path": "verification/h6/history/attempt-front-final-independent-manifest-5dea85321243896de7282ed03fa3aa2dac521db0601eddc6f6a3b7c67c2a9294.json",
+              "sha256": "5dea85321243896de7282ed03fa3aa2dac521db0601eddc6f6a3b7c67c2a9294"
+            },
+            {
+              "path": "verification/h6/history/attempt-current-print-parts-ab0076978dc566fcb5305fade1106c725efea4db4d25e5463081364c71e2c282.json",
+              "sha256": "ab0076978dc566fcb5305fade1106c725efea4db4d25e5463081364c71e2c282"
+            }
+          ]
+        }
+      ],
+      "current_scope": "Final13 actual print solids and referenced313 engineering/4magnet objects independently read single closed; exact geometry hashes bind executed330-object screen. Source modifications, assigned fragments and narrow numeric differences remain explicit; this is no print-process approval."
+    },
+    {
+      "id": "H6-PRINT-01",
+      "title": "打印工艺与壁厚",
+      "status": "pending",
+      "pass_criteria": "指定材料/工艺/方向/支撑拆除/最薄壁和小特征下限；全件扫描非局部抽样；螺孔/插接公差与收缩由工艺验证。",
+      "evidence_type": "factory",
+      "required_for_file_review": false,
+      "required_for_complete_product": true,
+      "owner": "integration",
+      "evidence": [],
+      "attempts": []
+    },
+    {
+      "id": "H6-JOINT-01",
+      "title": "孔位夹紧与受力",
+      "status": "in_progress",
+      "pass_criteria": "真实孔同轴、螺钉夹紧长度/螺母捕获入口/垫片承压/承力连接清楚；不由薄装饰皮独自承担重件；实际线程/预紧强度另验。",
+      "evidence_type": "file",
+      "required_for_file_review": true,
+      "required_for_complete_product": true,
+      "owner": "integration",
+      "evidence": [
+        {
+          "path": "verification/h6/front-final-independent-manifest.json",
+          "sha256": "5dea85321243896de7282ed03fa3aa2dac521db0601eddc6f6a3b7c67c2a9294"
+        },
+        {
+          "path": "verification/h6/candidate4-neck-interface-independent.json",
+          "sha256": "892f012603a370eafaa1d9ae60e78941c7f20d83c2c07bba8b0062c9fda18fc0"
+        },
+        {
+          "path": "verification/h6/candidate4-head-interfaces-independent.json",
+          "sha256": "03dc9b177312b2653caea055045f30cb0f5adbca4e9f3bf95eec0965bbb34c6d"
+        },
+        {
+          "path": "verification/h6/right-magnet-backing-prior-comparison.json",
+          "sha256": "bea177aa0713c1f24175ff1f3632afd9fde604b01d55d3d0eb39b63850776c2f"
+        }
+      ],
+      "attempts": [
+        {
+          "at_utc": "2026-12-05T21:27:45.166327+00:00",
+          "status": "in_progress",
+          "scope": "Final laced leg candidates: 8 geometric checks pass for actual paired pins/socket air and selected insertion/Main-service delta. Neck retention is now mechanical M2; full final hair and tool/service route still pending. No adhesive/strength/print-tolerance approval.",
+          "evidence": [
+            {
+              "path": "verification/h6/history/attempt-leg-interfaces-independent-c441bb80d3979346ddc6732b2fc82320f8f963a8107b076ba1b22c21c2d4370c.json",
+              "sha256": "c441bb80d3979346ddc6732b2fc82320f8f963a8107b076ba1b22c21c2d4370c",
+              "original_live_path": "verification/h6/leg-interfaces-independent.json"
+            }
+          ]
+        },
+        {
+          "at_utc": "2026-12-06T00:03:07.546780+00:00",
+          "status": "in_progress",
+          "scope": "Executed actual local interfaces retained, but current whole-head withdrawal still fails and is under finite repair; no overall assembly approval.",
+          "evidence": [
+            {
+              "path": "verification/h6/history/attempt-front-final-independent-manifest-5dea85321243896de7282ed03fa3aa2dac521db0601eddc6f6a3b7c67c2a9294.json",
+              "sha256": "5dea85321243896de7282ed03fa3aa2dac521db0601eddc6f6a3b7c67c2a9294"
+            },
+            {
+              "path": "verification/h6/history/attempt-s6-interfaces-independent-60497b21077e59db92ea644b9e5bc184c7973c19079b104989fa75508b100601.json",
+              "sha256": "60497b21077e59db92ea644b9e5bc184c7973c19079b104989fa75508b100601"
+            },
+            {
+              "path": "verification/h6/history/attempt-four-head-subset-independent-7f065da5fc5cba0d0fc42c949a0720e65c3d456f34650b7889294784b4c5618c.json",
+              "sha256": "7f065da5fc5cba0d0fc42c949a0720e65c3d456f34650b7889294784b4c5618c"
+            }
+          ]
+        },
+        {
+          "at_utc": "2026-12-06T00:22:44.871111+00:00",
+          "status": "in_progress",
+          "scope": "Actual arm/neck/rear-hair holes and bearing measured. Right cosmetic magnet retains original partial backing2.4282/3.14145mm2; strict full-disk diagnostic false retained. Adhesive/retention, actual thread/torque, material strength and purchased tolerances remain unqualified.",
+          "evidence": [
+            {
+              "path": "verification/h6/history/attempt-front-final-independent-manifest-5dea85321243896de7282ed03fa3aa2dac521db0601eddc6f6a3b7c67c2a9294.json",
+              "sha256": "5dea85321243896de7282ed03fa3aa2dac521db0601eddc6f6a3b7c67c2a9294"
+            },
+            {
+              "path": "verification/h6/history/attempt-candidate4-neck-interface-independent-892f012603a370eafaa1d9ae60e78941c7f20d83c2c07bba8b0062c9fda18fc0.json",
+              "sha256": "892f012603a370eafaa1d9ae60e78941c7f20d83c2c07bba8b0062c9fda18fc0"
+            },
+            {
+              "path": "verification/h6/history/attempt-candidate4-head-interfaces-independent-03dc9b177312b2653caea055045f30cb0f5adbca4e9f3bf95eec0965bbb34c6d.json",
+              "sha256": "03dc9b177312b2653caea055045f30cb0f5adbca4e9f3bf95eec0965bbb34c6d"
+            },
+            {
+              "path": "verification/h6/history/attempt-right-magnet-backing-prior-comparison-bea177aa0713c1f24175ff1f3632afd9fde604b01d55d3d0eb39b63850776c2f.json",
+              "sha256": "bea177aa0713c1f24175ff1f3632afd9fde604b01d55d3d0eb39b63850776c2f"
+            }
+          ]
+        }
+      ],
+      "current_scope": "Actual arm/neck/rear-hair holes and bearing measured. Right cosmetic magnet retains original partial backing2.4282/3.14145mm2; strict full-disk diagnostic false retained. Adhesive/retention, actual thread/torque, material strength and purchased tolerances remain unqualified."
+    },
+    {
+      "id": "H6-FIT-01",
+      "title": "全件装箱与公差",
+      "status": "in_progress",
+      "pass_criteria": "最终原生逐件包络/真实五金/线束/所有新打印件同一世界坐标，无未声明干涉；未知max高度或公差不当0，也不以名义零相交替代worstcase。",
+      "evidence_type": "file",
+      "required_for_file_review": true,
+      "required_for_complete_product": true,
+      "owner": "integration",
+      "evidence": [
+        {
+          "path": "verification/h6/final-print-static-independent.json",
+          "sha256": "34bd64919bf8ac19669855aac59c0aa0ea2f60c281115f8ae65943a439c8fdd5"
+        },
+        {
+          "path": "verification/h6/final-geometry-source-binding.json",
+          "sha256": "70b8057119c4c07b5e551c36a808adc0ffe4e2eac12e483d06b7d26a7acf7dc2"
+        }
+      ],
+      "attempts": [
+        {
+          "at_utc": "2026-12-05T21:27:45.166327+00:00",
+          "status": "failed",
+          "scope": "Earlier two-part removable head candidate: two Mic bundles intersect head by 7.09/6.34 mm3; rigid +Z head lift blocked by torso, wires and Mic hardware. Root/models are replacing it with separately removable front hair. Failure is retained; no current final-head approval.",
+          "evidence": [
+            {
+              "path": "verification/h6/history/attempt-head-lift-independent-3e7eb1f19cd535051df6d0c2994f0c442287245f4bf2ef2d984ed75174eaa7ac.json",
+              "sha256": "3e7eb1f19cd535051df6d0c2994f0c442287245f4bf2ef2d984ed75174eaa7ac",
+              "original_live_path": "verification/h6/head-lift-independent.json"
+            },
+            {
+              "path": "verification/h6/history/attempt-head-wire-static-localization-26ab37b692b09bcbfc59001557fd1fb53486bb460d89cdb08cd2b9273b821dac.json",
+              "sha256": "26ab37b692b09bcbfc59001557fd1fb53486bb460d89cdb08cd2b9273b821dac",
+              "original_live_path": "verification/h6/head-wire-static-localization.json"
+            }
+          ]
+        },
+        {
+          "at_utc": "2026-12-06T00:03:07.546780+00:00",
+          "status": "in_progress",
+          "scope": "Candidate330 objects;4199 considered print-involving pairs,913 real broad-phase pairs,0 unlisted >0.01mm3 static collisions. Final source/tolerance/unsourced max fields not closed.",
+          "evidence": [
+            {
+              "path": "verification/h6/history/attempt-candidate2-whole-print-static-48fd83276c5ecaa4eb4b5f05c4f59a96c3d026411247b8218c6939c38280eb7b.json",
+              "sha256": "48fd83276c5ecaa4eb4b5f05c4f59a96c3d026411247b8218c6939c38280eb7b"
+            }
+          ]
+        },
+        {
+          "at_utc": "2026-12-06T00:22:44.871111+00:00",
+          "status": "in_progress",
+          "scope": "Final330 nominal objects:4199 print-involving pairs,913 bbox-near pairs,zero undeclared volume>0.01mm3; not a worst-case tolerance or every vendor-max closure. Bound package allocations remain explicit rather than zero height.",
+          "evidence": [
+            {
+              "path": "verification/h6/history/attempt-final-print-static-independent-34bd64919bf8ac19669855aac59c0aa0ea2f60c281115f8ae65943a439c8fdd5.json",
+              "sha256": "34bd64919bf8ac19669855aac59c0aa0ea2f60c281115f8ae65943a439c8fdd5"
+            },
+            {
+              "path": "verification/h6/history/attempt-final-geometry-source-binding-70b8057119c4c07b5e551c36a808adc0ffe4e2eac12e483d06b7d26a7acf7dc2.json",
+              "sha256": "70b8057119c4c07b5e551c36a808adc0ffe4e2eac12e483d06b7d26a7acf7dc2"
+            }
+          ]
+        }
+      ],
+      "current_scope": "Final330 nominal objects:4199 print-involving pairs,913 bbox-near pairs,zero undeclared volume>0.01mm3; not a worst-case tolerance or every vendor-max closure. Bound package allocations remain explicit rather than zero height."
+    },
+    {
+      "id": "H6-SERVICE-01",
+      "title": "装拆和工具",
+      "status": "in_progress",
+      "pass_criteria": "按真实顺序逐步扫掠盖/边框/支架/线束/托盘/Main/分壳；手工具入口与预置件说明；闭合孔不能穿越大头部，柔线停车与手指空间未证即保留。",
+      "evidence_type": "file",
+      "required_for_file_review": true,
+      "required_for_complete_product": true,
+      "owner": "integration",
+      "evidence": [
+        {
+          "path": "verification/h6/final-geometry-source-binding.json",
+          "sha256": "70b8057119c4c07b5e551c36a808adc0ffe4e2eac12e483d06b7d26a7acf7dc2"
+        },
+        {
+          "path": "verification/h6/candidate4-head-service-independent.json",
+          "sha256": "4fa4e530186a1f2fd0a159e92b32e88ecb22869987effef30dfed9efdfc294fe"
+        },
+        {
+          "path": "verification/h6/candidate2-body-service-independent.json",
+          "sha256": "4b872e974686db0daa6ac1aee588dda4fb21bdb77d25ea1aee89c9a21b005157"
+        },
+        {
+          "path": "verification/h6/rear-shoulder-repair-independent.json",
+          "sha256": "1e2bb1594c2337366d0bf4a61ece3c02bbb499b39aa77cc2f2056635aac407d1"
+        },
+        {
+          "path": "verification/h6/cover-exit-repair-independent.json",
+          "sha256": "0ab4af3e2686b907ebe51b361efdfb8c8ded5a5467ea4810c78ebc787da2ff53"
+        },
+        {
+          "path": "verification/h6/whole-support-service-independent.json",
+          "sha256": "f0c227392b5cfc8b18c91b56c8bab85293a3fb2f33d5a5341bcb68058ffd7db3"
+        }
+      ],
+      "attempts": [
+        {
+          "at_utc": "2026-12-05T21:27:45.166327+00:00",
+          "status": "failed",
+          "scope": "Earlier two-part removable head candidate: two Mic bundles intersect head by 7.09/6.34 mm3; rigid +Z head lift blocked by torso, wires and Mic hardware. Root/models are replacing it with separately removable front hair. Failure is retained; no current final-head approval.",
+          "evidence": [
+            {
+              "path": "verification/h6/history/attempt-head-lift-independent-3e7eb1f19cd535051df6d0c2994f0c442287245f4bf2ef2d984ed75174eaa7ac.json",
+              "sha256": "3e7eb1f19cd535051df6d0c2994f0c442287245f4bf2ef2d984ed75174eaa7ac",
+              "original_live_path": "verification/h6/head-lift-independent.json"
+            },
+            {
+              "path": "verification/h6/history/attempt-head-wire-static-localization-26ab37b692b09bcbfc59001557fd1fb53486bb460d89cdb08cd2b9273b821dac.json",
+              "sha256": "26ab37b692b09bcbfc59001557fd1fb53486bb460d89cdb08cd2b9273b821dac",
+              "original_live_path": "verification/h6/head-wire-static-localization.json"
+            }
+          ]
+        },
+        {
+          "at_utc": "2026-12-05T21:54:15.003994+00:00",
+          "status": "failed",
+          "scope": "Initial three-head-module candidate retained: static module/magnet/sleeve/Mic intersections and sampled front-module/main-head path conflicts. Four-module revision pending. Expensive path checks now stop when initial static geometry fails.",
+          "evidence": [
+            {
+              "path": "verification/h6/history/attempt-head-modules-independent-5300d59080f4af9765be716a82e947632ba0314645e70ed2117b98243444d4a3.json",
+              "sha256": "5300d59080f4af9765be716a82e947632ba0314645e70ed2117b98243444d4a3",
+              "original_live_path": "verification/h6/head-modules-independent.json"
+            }
+          ]
+        },
+        {
+          "at_utc": "2026-12-06T00:03:07.546780+00:00",
+          "status": "in_progress",
+          "scope": "Executed head6 checks:3pass/3fail. Body12 checks:10pass/2fail. Every physical failure localized; rear,cover and front-head author repairs in progress. Flexible-lead parking/hand reach remain unqualified.",
+          "evidence": [
+            {
+              "path": "verification/h6/history/attempt-candidate-head-service-independent-a9aa0ea8ec2d98906653c58039ff33875b41fe2b4d5e7166b78f64aae4d24314.json",
+              "sha256": "a9aa0ea8ec2d98906653c58039ff33875b41fe2b4d5e7166b78f64aae4d24314"
+            },
+            {
+              "path": "verification/h6/history/attempt-candidate2-body-service-independent-4b872e974686db0daa6ac1aee588dda4fb21bdb77d25ea1aee89c9a21b005157.json",
+              "sha256": "4b872e974686db0daa6ac1aee588dda4fb21bdb77d25ea1aee89c9a21b005157"
+            },
+            {
+              "path": "verification/h6/history/attempt-body-contact-localization-rear-b9a0a3fea4604bafe8c938e0c41477f207ef35b1785f1a5b06cb4f7f64d829f9.json",
+              "sha256": "b9a0a3fea4604bafe8c938e0c41477f207ef35b1785f1a5b06cb4f7f64d829f9"
+            },
+            {
+              "path": "verification/h6/history/attempt-body-contact-localization-cover-cfa17f6d89b39fd497169933278930f967b415282c63daf8f4788624b0856f02.json",
+              "sha256": "cfa17f6d89b39fd497169933278930f967b415282c63daf8f4788624b0856f02"
+            }
+          ]
+        },
+        {
+          "at_utc": "2026-12-06T00:22:44.871111+00:00",
+          "status": "in_progress",
+          "scope": "Head6 actual stages passed; body10 originally passed+2 affected repaired pairs now passed. Final bezel201/support126 sampled poses passed with43 moving/267 retained. Screw heads and loose spacers follow fork; threads alternately loosen before pull. Actual hand/tool rotation, body service fixture, flexible lead parking and printed tolerance still pending; no complete physical service release.",
+          "evidence": [
+            {
+              "path": "verification/h6/history/attempt-final-geometry-source-binding-70b8057119c4c07b5e551c36a808adc0ffe4e2eac12e483d06b7d26a7acf7dc2.json",
+              "sha256": "70b8057119c4c07b5e551c36a808adc0ffe4e2eac12e483d06b7d26a7acf7dc2"
+            },
+            {
+              "path": "verification/h6/history/attempt-candidate4-head-service-independent-4fa4e530186a1f2fd0a159e92b32e88ecb22869987effef30dfed9efdfc294fe.json",
+              "sha256": "4fa4e530186a1f2fd0a159e92b32e88ecb22869987effef30dfed9efdfc294fe"
+            },
+            {
+              "path": "verification/h6/history/attempt-candidate2-body-service-independent-4b872e974686db0daa6ac1aee588dda4fb21bdb77d25ea1aee89c9a21b005157.json",
+              "sha256": "4b872e974686db0daa6ac1aee588dda4fb21bdb77d25ea1aee89c9a21b005157"
+            },
+            {
+              "path": "verification/h6/history/attempt-rear-shoulder-repair-independent-1e2bb1594c2337366d0bf4a61ece3c02bbb499b39aa77cc2f2056635aac407d1.json",
+              "sha256": "1e2bb1594c2337366d0bf4a61ece3c02bbb499b39aa77cc2f2056635aac407d1"
+            },
+            {
+              "path": "verification/h6/history/attempt-cover-exit-repair-independent-0ab4af3e2686b907ebe51b361efdfb8c8ded5a5467ea4810c78ebc787da2ff53.json",
+              "sha256": "0ab4af3e2686b907ebe51b361efdfb8c8ded5a5467ea4810c78ebc787da2ff53"
+            },
+            {
+              "path": "verification/h6/history/attempt-whole-support-service-independent-f0c227392b5cfc8b18c91b56c8bab85293a3fb2f33d5a5341bcb68058ffd7db3.json",
+              "sha256": "f0c227392b5cfc8b18c91b56c8bab85293a3fb2f33d5a5341bcb68058ffd7db3"
+            }
+          ]
+        }
+      ],
+      "current_scope": "Head6 actual stages passed; body10 originally passed+2 affected repaired pairs now passed. Final bezel201/support126 sampled poses passed with43 moving/267 retained. Screw heads and loose spacers follow fork; threads alternately loosen before pull. Actual hand/tool rotation, body service fixture, flexible lead parking and printed tolerance still pending; no complete physical service release."
+    },
+    {
+      "id": "H6-MICPOSE-01",
+      "title": "双麦与完整固定",
+      "status": "in_progress",
+      "pass_criteria": "两真实声孔间距40–65mm建议范围、完整夹具/卸力线不外露，实际固定母座融入承力闭壳；原生板姿态和模型源绑定。",
+      "evidence_type": "file",
+      "required_for_file_review": true,
+      "required_for_complete_product": true,
+      "owner": "integration",
+      "evidence": [
+        {
+          "path": "verification/h6/final-print-airpaths-independent.json",
+          "sha256": "2e4e80d5611a40f00645d30ab0248efac8cd5aa8bedd7d7df84a96d02ed056d4"
+        },
+        {
+          "path": "verification/h6/front-final-independent-manifest.json",
+          "sha256": "5dea85321243896de7282ed03fa3aa2dac521db0601eddc6f6a3b7c67c2a9294"
+        },
+        {
+          "path": "mechanical/H6-body/skin/current-print-parts.json",
+          "sha256": "ab0076978dc566fcb5305fade1106c725efea4db4d25e5463081364c71e2c282"
+        }
+      ],
+      "attempts": [
+        {
+          "at_utc": "2026-12-06T00:22:44.871111+00:00",
+          "status": "in_progress",
+          "scope": "Final actual nominal port spacing42.031744mm,installed allocation42.197893mm. Integrated cradles and actual final13 geometry bound; visual review/material fit and acoustic coupling remain separate, no inferred user approval.",
+          "evidence": [
+            {
+              "path": "verification/h6/history/attempt-final-print-airpaths-independent-2e4e80d5611a40f00645d30ab0248efac8cd5aa8bedd7d7df84a96d02ed056d4.json",
+              "sha256": "2e4e80d5611a40f00645d30ab0248efac8cd5aa8bedd7d7df84a96d02ed056d4"
+            },
+            {
+              "path": "verification/h6/history/attempt-front-final-independent-manifest-5dea85321243896de7282ed03fa3aa2dac521db0601eddc6f6a3b7c67c2a9294.json",
+              "sha256": "5dea85321243896de7282ed03fa3aa2dac521db0601eddc6f6a3b7c67c2a9294"
+            },
+            {
+              "path": "verification/h6/history/attempt-current-print-parts-ab0076978dc566fcb5305fade1106c725efea4db4d25e5463081364c71e2c282.json",
+              "sha256": "ab0076978dc566fcb5305fade1106c725efea4db4d25e5463081364c71e2c282"
+            }
+          ]
+        }
+      ],
+      "current_scope": "Final actual nominal port spacing42.031744mm,installed allocation42.197893mm. Integrated cradles and actual final13 geometry bound; visual review/material fit and acoustic coupling remain separate, no inferred user approval."
+    },
+    {
+      "id": "H6-AIR-01",
+      "title": "实际声路",
+      "status": "in_progress",
+      "pass_criteria": "内部空气体积和截面连续，不以空心boot实体差集代替空气；外口多方向射线及后喇叭全孔净空检查，密封声杯与电子通风隔离。",
+      "evidence_type": "file",
+      "required_for_file_review": true,
+      "required_for_complete_product": true,
+      "owner": "integration",
+      "evidence": [
+        {
+          "path": "verification/h6/final-print-airpaths-independent.json",
+          "sha256": "2e4e80d5611a40f00645d30ab0248efac8cd5aa8bedd7d7df84a96d02ed056d4"
+        },
+        {
+          "path": "mechanical/H6-body/skin/evidence/thermal-side-channel-independent-review.json",
+          "sha256": "2309b128474a7fd4d1ac3e84b9f4301813055208e7d7c3bb5d5783947d1966cc"
+        }
+      ],
+      "attempts": [
+        {
+          "at_utc": "2026-12-06T00:03:07.546780+00:00",
+          "status": "in_progress",
+          "scope": "Actual81speaker holes area sampled; nominal circle-vs-faceted Mic bore residual and lateral nearby body/hair are explicitly retained. Geometry is not acoustic response/AEC or thermal qualification.",
+          "evidence": [
+            {
+              "path": "verification/h6/history/attempt-candidate2-print-airpaths-independent-26ef19d501872347de0c7631e6d6887120c89df602fa44cb11bc7733e3fb79d5.json",
+              "sha256": "26ef19d501872347de0c7631e6d6887120c89df602fa44cb11bc7733e3fb79d5"
+            },
+            {
+              "path": "verification/h6/history/attempt-H6-cover-aperture-independent-5565381a7a082b7f9f67abccbc9499da658ba3bc4b8049224b51e9a5eb024df9.json",
+              "sha256": "5565381a7a082b7f9f67abccbc9499da658ba3bc4b8049224b51e9a5eb024df9"
+            }
+          ]
+        },
+        {
+          "at_utc": "2026-12-06T00:22:44.871111+00:00",
+          "status": "in_progress",
+          "scope": "81speaker holes*192 samples clear inner wall and5mm exterior; six faceting-inscribed Mic segments pass. Strict128-gon ideal-circle envelope differs from64-face bore and remains false; near side-ray body hits2.083/1.044mm retained. Sealing, sound response and actual airflow remain unmeasured.",
+          "evidence": [
+            {
+              "path": "verification/h6/history/attempt-final-print-airpaths-independent-2e4e80d5611a40f00645d30ab0248efac8cd5aa8bedd7d7df84a96d02ed056d4.json",
+              "sha256": "2e4e80d5611a40f00645d30ab0248efac8cd5aa8bedd7d7df84a96d02ed056d4"
+            },
+            {
+              "path": "verification/h6/history/attempt-thermal-side-channel-independent-review-2309b128474a7fd4d1ac3e84b9f4301813055208e7d7c3bb5d5783947d1966cc.json",
+              "sha256": "2309b128474a7fd4d1ac3e84b9f4301813055208e7d7c3bb5d5783947d1966cc"
+            }
+          ]
+        }
+      ],
+      "current_scope": "81speaker holes*192 samples clear inner wall and5mm exterior; six faceting-inscribed Mic segments pass. Strict128-gon ideal-circle envelope differs from64-face bore and remains false; near side-ray body hits2.083/1.044mm retained. Sealing, sound response and actual airflow remain unmeasured."
+    },
+    {
+      "id": "H6-RF-01",
+      "title": "天线禁区",
+      "status": "pending",
+      "pass_criteria": "最终所有新金属/板铜/线束与15mm天线禁区实际核验；局部几何结论不升级射频性能。",
+      "evidence_type": "file",
+      "required_for_file_review": true,
+      "required_for_complete_product": true,
+      "owner": "integration",
+      "evidence": [],
+      "attempts": []
+    },
+    {
+      "id": "H6-THERMAL-01",
+      "title": "整机热边界",
+      "status": "passed",
+      "pass_criteria": "整机输入功率而非仅转换损耗为热源边界；约4.1–4.4W假设及PA/音圈/声杯与电子散热明确；实际温升不由孔面积推定。",
+      "evidence_type": "file",
+      "required_for_file_review": true,
+      "required_for_complete_product": true,
+      "owner": "integration",
+      "evidence": [
+        {
+          "path": "verification/h6/thermal-acoustic-review.md",
+          "sha256": "273a0d05dd729f14a28d701f97d4f98fa0d1cea980ae25e1faf5a305fff85005"
+        }
+      ],
+      "attempts": [
+        {
+          "at_utc": "2026-12-06T00:03:07.546780+00:00",
+          "status": "in_progress",
+          "scope": "Whole-input4.1..4.4W scenario retained; nominal openings and side passage do not prove convection/temperature. No new real thermal test.",
+          "evidence": [
+            {
+              "path": "verification/h6/history/attempt-thermal-acoustic-review-188b95c572dfadccd42a2c973d77ba883469ebbeab536621256c355493d682cd.md",
+              "sha256": "188b95c572dfadccd42a2c973d77ba883469ebbeab536621256c355493d682cd"
+            }
+          ]
+        },
+        {
+          "at_utc": "2026-12-06T00:22:44.871111+00:00",
+          "status": "passed",
+          "scope": "Written thermal-design boundary only: whole-input4.1..4.4W scenario,including2.31W3V3 load/voice-coil dissipation and separate chamber/vent paths. No temperature, convection or power measurement passed.",
+          "evidence": [
+            {
+              "path": "verification/h6/history/attempt-thermal-acoustic-review-273a0d05dd729f14a28d701f97d4f98fa0d1cea980ae25e1faf5a305fff85005.md",
+              "sha256": "273a0d05dd729f14a28d701f97d4f98fa0d1cea980ae25e1faf5a305fff85005"
+            }
+          ]
+        }
+      ],
+      "current_scope": "Written thermal-design boundary only: whole-input4.1..4.4W scenario,including2.31W3V3 load/voice-coil dissipation and separate chamber/vent paths. No temperature, convection or power measurement passed."
+    },
+    {
+      "id": "H6-SUPPORT-01",
+      "title": "三点支撑与底部连接",
+      "status": "passed",
+      "pass_criteria": "三个指定接触脚、钢板直接承压、所有螺母装配路径及底部工具可达；其他硬件不先触地；缺一脚的两点接触不属于承诺工况。",
+      "evidence_type": "file",
+      "required_for_file_review": true,
+      "required_for_complete_product": true,
+      "owner": "integration",
+      "evidence": [
+        {
+          "path": "verification/h6/s6-interfaces-independent.json",
+          "sha256": "60497b21077e59db92ea644b9e5bc184c7973c19079b104989fa75508b100601"
+        },
+        {
+          "path": "verification/h6/whole-support-service-independent.json",
+          "sha256": "f0c227392b5cfc8b18c91b56c8bab85293a3fb2f33d5a5341bcb68058ffd7db3"
+        }
+      ],
+      "attempts": [
+        {
+          "at_utc": "2026-12-05T20:52:25.931110+00:00",
+          "status": "in_progress",
+          "scope": "H6 initial executed subset; current manufacturing/part inputs still changing, no final-product pass."
+        },
+        {
+          "at_utc": "2026-12-06T00:22:44.871111+00:00",
+          "status": "passed",
+          "scope": "Specified3fixed feet/OD8steel sleeve and steel-pocket direct bearing,assembly order and proposed tool allocation checked; full support-withdrawal nominal sequence sampled. Footpad material, friction, tool SKU/hand handling and preload remain physical qualifications.",
+          "evidence": [
+            {
+              "path": "verification/h6/history/attempt-s6-interfaces-independent-60497b21077e59db92ea644b9e5bc184c7973c19079b104989fa75508b100601.json",
+              "sha256": "60497b21077e59db92ea644b9e5bc184c7973c19079b104989fa75508b100601"
+            },
+            {
+              "path": "verification/h6/history/attempt-whole-support-service-independent-f0c227392b5cfc8b18c91b56c8bab85293a3fb2f33d5a5341bcb68058ffd7db3.json",
+              "sha256": "f0c227392b5cfc8b18c91b56c8bab85293a3fb2f33d5a5341bcb68058ffd7db3"
+            }
+          ]
+        }
+      ],
+      "current_scope": "Specified3fixed feet/OD8steel sleeve and steel-pocket direct bearing,assembly order and proposed tool allocation checked; full support-withdrawal nominal sequence sampled. Footpad material, friction, tool SKU/hand handling and preload remain physical qualifications."
+    },
+    {
+      "id": "H6-STABILITY-01",
+      "title": "三点条件稳定性",
+      "status": "passed",
+      "pass_criteria": "最终分件质量不重复计，每实际CAD件质量独立±20%；所有未称量物下限信用0，保留可信上限和COM不确定性；顶worldZ300全方向倾覆阈值≥1.5N，10°任意方位斜面重力投影仍在支撑三角内并报告最小余量。",
+      "evidence_type": "model",
+      "required_for_file_review": true,
+      "required_for_complete_product": true,
+      "owner": "integration",
+      "evidence": [
+        {
+          "path": "verification/h6/final-H6-stability-independent.json",
+          "sha256": "82d8f5120291551325262fc5de02a70957f2b05ca8834f6f80d0fea5a88e208c"
+        }
+      ],
+      "attempts": [
+        {
+          "at_utc": "2026-12-05T20:52:25.931110+00:00",
+          "status": "in_progress",
+          "scope": "H6 initial executed subset; current manufacturing/part inputs still changing, no final-product pass."
+        },
+        {
+          "at_utc": "2026-12-06T00:03:07.546780+00:00",
+          "status": "in_progress",
+          "scope": "Actual13print candidate mass replaces all old open-art rows. CAD-only and unknown-mass scenarios separated;all20/zero-unweighed-lower topZ300=1.95557N and10degree projection margin23.7059mm conditional. Final repair geometry not yet rebound.",
+          "evidence": [
+            {
+              "path": "verification/h6/history/attempt-candidate2-H6-stability-independent-a241e16402cc4340a109b70054fc1eb6359ba92e4c36be6e83158a4b66ac08f2.json",
+              "sha256": "a241e16402cc4340a109b70054fc1eb6359ba92e4c36be6e83158a4b66ac08f2"
+            }
+          ]
+        },
+        {
+          "at_utc": "2026-12-06T00:22:44.871111+00:00",
+          "status": "passed",
+          "scope": "Model only: final actual print volumes replace old open-art mass; every CAD mass independent+/-20%,unweighed lower credit0 with explicit upper/COM boxes. Z300 worst tip1.955493N>=1.5N;10degree worst gravity projection margin23.70823mm. All3specified feet contact rigid plane; friction/impact/actual mass unmeasured.",
+          "evidence": [
+            {
+              "path": "verification/h6/history/attempt-final-H6-stability-independent-82d8f5120291551325262fc5de02a70957f2b05ca8834f6f80d0fea5a88e208c.json",
+              "sha256": "82d8f5120291551325262fc5de02a70957f2b05ca8834f6f80d0fea5a88e208c"
+            }
+          ]
+        }
+      ],
+      "current_scope": "Model only: final actual print volumes replace old open-art mass; every CAD mass independent+/-20%,unweighed lower credit0 with explicit upper/COM boxes. Z300 worst tip1.955493N>=1.5N;10degree worst gravity projection margin23.70823mm. All3specified feet contact rigid plane; friction/impact/actual mass unmeasured."
+    },
+    {
+      "id": "H6-FRICTION-01",
+      "title": "摩擦和脚垫",
+      "status": "pending",
+      "pass_criteria": "实际材料/桌面测得滑移阈值覆盖1.5N水平和10°静坡两独立条件；三脚压缩/接触/黏结/松动经试装，不把理想刚体代替实样。",
+      "evidence_type": "physical",
+      "required_for_file_review": false,
+      "required_for_complete_product": true,
+      "owner": "integration",
+      "evidence": [],
+      "attempts": []
+    },
+    {
+      "id": "H6-STRENGTH-01",
+      "title": "强度与寿命",
+      "status": "pending",
+      "pass_criteria": "配重/角座/上叉/壳接头/螺纹扭矩与拉拔、倾倒冲击和长期蠕变按真实材料及装配验证；模型零相交不替代强度。",
+      "evidence_type": "physical",
+      "required_for_file_review": false,
+      "required_for_complete_product": true,
+      "owner": "integration",
+      "evidence": [],
+      "attempts": []
+    },
+    {
+      "id": "H6-VIS-01",
+      "title": "外观复核",
+      "status": "pending",
+      "pass_criteria": "用户针对本批实际最终模型明确认可；此前否决、旧认可和当前候选分开，头脸/身体/支架外形不得递推通过。",
+      "evidence_type": "user",
+      "required_for_file_review": false,
+      "required_for_complete_product": true,
+      "owner": "integration",
+      "evidence": [],
+      "attempts": []
+    },
+    {
+      "id": "H6-FUNCTION-01",
+      "title": "声音热响应实样",
+      "status": "pending",
+      "pass_criteria": "真实供电、功耗温升、双麦/AEC/双讲/响应延迟/硬静音/音质/RF实测；固件未实现的限幅HP不计已生效。",
+      "evidence_type": "physical",
+      "required_for_file_review": false,
+      "required_for_complete_product": true,
+      "owner": "integration",
+      "evidence": [],
+      "attempts": []
+    },
+    {
+      "id": "H6-DELIVERY-01",
+      "title": "可复核交付",
+      "status": "pending",
+      "pass_criteria": "源工程/制造草案/派生说明/可打印分件/证据索引完整，最终打包CRC与逐项SHA由独立交付记录绑定；不得标factory release。",
+      "evidence_type": "file",
+      "required_for_file_review": true,
+      "required_for_complete_product": true,
+      "owner": "integration",
+      "evidence": [],
+      "attempts": [
+        {
+          "at_utc": "2026-12-06T00:22:44.871111+00:00",
+          "status": "pending",
+          "scope": "Root must independently build archive,check every member CRC/SHA and final source stability; separate H6-delivery record will bind package without circular archive self-reference. Not yet a factory release.",
+          "evidence": []
+        }
+      ],
+      "current_scope": "Root must independently build archive,check every member CRC/SHA and final source stability; separate H6-delivery record will bind package without circular archive self-reference. Not yet a factory release."
+    }
+  ],
+  "created_utc": "2026-12-05T20:40:32.357454+00:00"
+}

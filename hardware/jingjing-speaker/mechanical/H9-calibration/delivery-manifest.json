@@ -1,0 +1,144 @@
+{
+  "status": "FROZEN_WORKFLOW_AND_HOST_CHECKS_ONLY",
+  "coupon_count": 20,
+  "feature_groups": 88,
+  "planned_specimens": 60,
+  "source_bindings": [
+    {
+      "path": "mechanical/H7-print-prep/coupon-manifest.json",
+      "sha256": "e873445db1d4471792cf62dde320cbaf11f41ac2c17101d0c15480094d2c64bd"
+    },
+    {
+      "path": "mechanical/H7-print-prep/coupon-addendum-manifest.json",
+      "sha256": "27efc5cbc746f428f95d9eda4d5cd3be48209f389d55af6599206ba92ce0fba1"
+    },
+    {
+      "path": "mechanical/H8-print-prep/coupon-manifest.json",
+      "sha256": "697658750e9f7ceba17aecb3a582a3b36dbc5b3fc55179bee86e1c15ca74c064"
+    }
+  ],
+  "files": [
+    {
+      "path": "mechanical/H9-calibration/build_calibration.py",
+      "sha256": "993534011f561f139bbf9d94977f214867af62f1b6c717f05f2c7aa3ea215470",
+      "bytes": 14112
+    },
+    {
+      "path": "mechanical/H9-calibration/calibration-plan.json",
+      "sha256": "ae523e3f897ea8fc142d40dc911ba8da5e870994349bbc27147a476a968d9d2d",
+      "bytes": 83462
+    },
+    {
+      "path": "mechanical/H9-calibration/decision-input-template.json",
+      "sha256": "2247617022ea702c69df18545687f1c76df2529da2a744fa70d991de2732320a",
+      "bytes": 3066
+    },
+    {
+      "path": "mechanical/H9-calibration/evaluate_radial_fit.py",
+      "sha256": "223efe37241e75343d7169ae4008262f48e79ba83b84470f08c24152740a08ca",
+      "bytes": 6913
+    },
+    {
+      "path": "mechanical/H9-calibration/measurement-template.json",
+      "sha256": "aa60ca9ff526ef7ad83d790803416c256b99dae886c6c24a22a5b6566e0f501d",
+      "bytes": 84883
+    },
+    {
+      "path": "mechanical/H9-calibration/metal-and-instrument-checklist.json",
+      "sha256": "60ad62c3c7dd452224dc3325a2555f54b39b49454203f98e0219658d435e7f1c",
+      "bytes": 3064
+    },
+    {
+      "path": "mechanical/H9-calibration/README.md",
+      "sha256": "367276e8ebdd213f8d861c0410697a1866c8eaf43cf745480a3b87f08e5bcc0c",
+      "bytes": 7951
+    },
+    {
+      "path": "verification/h9/blank-calibration-cli-result.json",
+      "sha256": "bd22f4d4efafc4518970a93d88cfa28c03dd4afcd3f4ebc1b3d196149fc28025",
+      "bytes": 3008
+    },
+    {
+      "path": "verification/h9/calibration-history/check_calibration_inventory_initial.py",
+      "sha256": "31753ccabdb8c4eadab41cb0d1b617ad458d1cf54907d3aa58d69be95302d3e1",
+      "bytes": 4679
+    },
+    {
+      "path": "verification/h9/calibration-history/evaluate_radial_fit.py",
+      "sha256": "314edc00d8abf64dd20d200340810dbcefbe47e9a39f3873f4d022a52f8884cb",
+      "bytes": 6767
+    },
+    {
+      "path": "verification/h9/calibration-history/evaluate_radial_fit_before_single_pin_review.py",
+      "sha256": "714294f932094779c3fcbd9ee09d0c8dc20fee83ee78151cdd814b4927ee5ed5",
+      "bytes": 6783
+    },
+    {
+      "path": "verification/h9/calibration-history/test_calibration_logic.py",
+      "sha256": "d0eca8b1a15c49e9293bf9b2b25b545fb4f5f3191b658371587b50def782c619",
+      "bytes": 5163
+    },
+    {
+      "path": "verification/h9/calibration-history/test_calibration_logic_v2.py",
+      "sha256": "6a551c09ebdc84e7c473db3c53e82638988cea1704d14a9aa9bca9812efb3e8a",
+      "bytes": 5166
+    },
+    {
+      "path": "verification/h9/calibration-inventory-check-v2.json",
+      "sha256": "401acdd1c00d1cc424007494eb897e59540ae1ed652c94dd36b17f036f49b734",
+      "bytes": 13084
+    },
+    {
+      "path": "verification/h9/calibration-inventory-check.json",
+      "sha256": "28d36329ee66ccdcd0839ddf1b0bfb1c806798e15eef42bece2aa1229e88f95a",
+      "bytes": 13051
+    },
+    {
+      "path": "verification/h9/calibration-logic-tests-v2.json",
+      "sha256": "0355ac99f4db00b66ebccae2c5efb148b06bf529261884536fb1cc43742128fb",
+      "bytes": 4555
+    },
+    {
+      "path": "verification/h9/calibration-logic-tests-v3.json",
+      "sha256": "2dd6c6bea178d69a6ac904f3414387421bae9b9be79dbfa23ac7a614a2cdca00",
+      "bytes": 5614
+    },
+    {
+      "path": "verification/h9/calibration-logic-tests.json",
+      "sha256": "024735ac972a4c9939c4f79c70fe5ce5630864b53a5ae95e1870c6090696ca03",
+      "bytes": 4520
+    },
+    {
+      "path": "verification/h9/calibration-review-corrections.json",
+      "sha256": "e679259beb01532318ba215bc2938cb1d9e5d67fac729e6793b1843caa0f95a8",
+      "bytes": 1034
+    },
+    {
+      "path": "verification/h9/check_calibration_inventory.py",
+      "sha256": "1fefa619fad6c3332f9287da0c15f00cbd81f3e8daf7640db27d2e198bc2126c",
+      "bytes": 4694
+    },
+    {
+      "path": "verification/h9/finalize_calibration.py",
+      "sha256": "00df8194d5ff50b259c0ae0c0310308e6447de19241f80e93d9edf4cd27e1d9f",
+      "bytes": 2988
+    },
+    {
+      "path": "verification/h9/test_calibration_logic.py",
+      "sha256": "3752915a0c9698115479c61e6538f2de541a5bb45a5cb814b516f0b8b1954598",
+      "bytes": 5963
+    }
+  ],
+  "file_count": 22,
+  "host_logic_tests": 27,
+  "inventory_binding_checks": 136,
+  "physical_measurements": 0,
+  "production_release": false,
+  "entry": "mechanical/H9-calibration/README.md",
+  "original_models_modified": false,
+  "open": [
+    "Actual process/metal/instrument records and operating limits.",
+    "Actual three-repeat measurements, full-depth alignment and functional tests.",
+    "Only after measurement, separate hidden-interface CAD compensation candidates; no whole-character scaling."
+  ]
+}

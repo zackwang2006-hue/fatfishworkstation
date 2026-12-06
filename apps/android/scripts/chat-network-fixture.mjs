@@ -1,0 +1,16 @@
+import {Store} from '../../../foundation/store.mjs';
+import {createServer} from '../../../foundation/server.mjs';
+import {Attachments} from '../../../foundation/attachments.mjs';
+import {mkdirSync,writeFileSync} from 'node:fs';
+import {fileURLToPath} from 'node:url';
+import {resolve,dirname} from 'node:path';
+import {setTimeout as delay} from 'node:timers/promises';
+const root=resolve(dirname(fileURLToPath(import.meta.url)),'..'),id=crypto.randomUUID();
+mkdirSync(resolve(root,'evidence/private'),{recursive:true});
+const store=new Store(resolve(root,`evidence/private/chat-network-${id}.sqlite`)),device=store.issueDevice('Android isolated 0.6A fixture');
+const attachments=new Attachments(store,{directory:resolve(root,`evidence/private/chat-files-${id}`)});
+const providers={catalog:()=>['test','slow','eof'].map(id=>({id,name:`Explicit synthetic ${id}`,configured:true,capabilities:{text:true,attachments:false,tools:false}})),probe:async()=>({ok:true,status:'connected',scope:'synthetic_only'}),async *stream(input){const text=input.messages.at(-1).text;yield {type:'delta',text:'echo: '};if(input.provider_id==='slow')await delay(12000,undefined,{signal:input.signal});yield {type:'delta',text};if(input.provider_id==='eof')return;yield {type:'done',usage:{input_tokens:3,output_tokens:4}};}};
+const server=createServer(store,{logger:()=>{},attachments,chatProviders:providers,chatOptions:{flushMs:20}});
+let dropFirst=true;server.prependListener('request',(req,res)=>{if(dropFirst&&req.method==='POST'&&/^\/v1\/chat\/conversations\/[^/]+\/messages$/.test(req.url)){dropFirst=false;res.end=function(){console.log('Injected one lost chat send receipt after transaction commit');this.destroy();return this;};}});
+server.listen(0,'127.0.0.1',()=>{const url='http://127.0.0.1:'+server.address().port;writeFileSync(resolve(root,'evidence/private/chat-network.credentials.local.json'),JSON.stringify({token:device.token,url}),{mode:0o600});console.log('Isolated Android 0.6A fixture '+url+' (credential saved privately)');});
+function stop(){server.chatRuntime.close();server.closeAllConnections();server.close(()=>{store.close();process.exit(0);});}process.once('SIGINT',stop);process.once('SIGTERM',stop);

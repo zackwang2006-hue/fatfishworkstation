@@ -1,0 +1,414 @@
+{
+  "id": "E01",
+  "name_zh": "内承载框/声杯/腿销",
+  "source": {
+    "path_from_project_root": "mechanical/H6-body/internals/H6_01_carrier_with_leg_keys.stl",
+    "sha256": "97750ad19d61ff6e7acfbf18854f3f32b64ccf0b67efcc1d94319df484b63fc5"
+  },
+  "datum_scheme": {
+    "type": "three non-collinear actual source-surface registration witness patches; not a fabricated plane or full ISO datum fixture",
+    "witnesses": [
+      {
+        "planned_target_world_mm": [
+          -8,
+          -6,
+          165.5
+        ],
+        "actual_surface_point_world_mm": [
+          -9.169549332932007,
+          -5.733057396356471,
+          165.5
+        ],
+        "source_triangle_index": 3694,
+        "source_triangle_vertices_world_mm": [
+          [
+            -9.176206588745117,
+            -5.7622246742248535,
+            166.0
+          ],
+          [
+            -9.16289234161377,
+            -5.703891277313232,
+            164.0
+          ],
+          [
+            -9.16289234161377,
+            -5.703891277313232,
+            166.0
+          ]
+        ],
+        "normal": [
+          0.9749278036002531,
+          -0.22252140968272327,
+          0.0
+        ],
+        "distance_to_planned_target_mm": 1.1996266068246775,
+        "method": "point on closest among64 centroid-neighbour triangles; actual point, not a global proximity certificate"
+      },
+      {
+        "planned_target_world_mm": [
+          8,
+          -6,
+          165.5
+        ],
+        "actual_surface_point_world_mm": [
+          9.169549332932007,
+          -6.266942603643529,
+          165.5
+        ],
+        "source_triangle_index": 17137,
+        "source_triangle_vertices_world_mm": [
+          [
+            9.16289234161377,
+            -6.296108722686768,
+            164.0
+          ],
+          [
+            9.16289234161377,
+            -6.296108722686768,
+            166.0
+          ],
+          [
+            9.176206588745117,
+            -6.2377753257751465,
+            166.0
+          ]
+        ],
+        "normal": [
+          -0.9749278036002531,
+          0.22252140968272327,
+          0.0
+        ],
+        "distance_to_planned_target_mm": 1.1996266068246775,
+        "method": "point on closest among64 centroid-neighbour triangles; actual point, not a global proximity certificate"
+      },
+      {
+        "planned_target_world_mm": [
+          0,
+          -14,
+          131
+        ],
+        "actual_surface_point_world_mm": [
+          -1.4710455076283324e-15,
+          -14.0,
+          131.0
+        ],
+        "source_triangle_index": 2960,
+        "source_triangle_vertices_world_mm": [
+          [
+            -20.673236846923828,
+            -14.0,
+            123.47555541992188
+          ],
+          [
+            21.022602081298828,
+            -14.0,
+            137.484619140625
+          ],
+          [
+            -21.56379508972168,
+            -14.0,
+            126.64078521728516
+          ]
+        ],
+        "normal": [
+          -0.0,
+          -1.0,
+          0.0
+        ],
+        "distance_to_planned_target_mm": 1.4710455076283324e-15,
+        "method": "point on closest among64 centroid-neighbour triangles; actual point, not a global proximity certificate"
+      }
+    ],
+    "rank": 2,
+    "fixture_or_scan_registration_validation": null
+  },
+  "features": [
+    {
+      "id": "E01-M01",
+      "name": "leg key reference",
+      "design_reference_coordinates_mm": [
+        [
+          -13.613689,
+          7.739105,
+          76
+        ],
+        [
+          13.640068,
+          7.975157,
+          76
+        ]
+      ],
+      "actual_local_surface_witnesses": [
+        {
+          "planned_target_world_mm": [
+            -13.613689,
+            7.739105,
+            76
+          ],
+          "actual_surface_point_world_mm": [
+            -14.552067079868836,
+            6.569252574118981,
+            76.0
+          ],
+          "source_triangle_index": 29122,
+          "source_triangle_vertices_world_mm": [
+            [
+              -14.575328826904297,
+              6.587911605834961,
+              72.19999694824219
+            ],
+            [
+              -14.528800964355469,
+              6.5505900382995605,
+              72.19999694824219
+            ],
+            [
+              -14.575328826904297,
+              6.587911605834961,
+              80.19999694824219
+            ]
+          ],
+          "normal": [
+            -0.6257094118182064,
+            -0.7800562364099874,
+            0.0
+          ],
+          "distance_to_planned_target_mm": 1.4997026769056683,
+          "method": "point on closest among64 centroid-neighbour triangles; actual point, not a global proximity certificate"
+        },
+        {
+          "planned_target_world_mm": [
+            13.640068,
+            7.975157,
+            76
+          ],
+          "actual_surface_point_world_mm": [
+            12.351340991056787,
+            8.742158783143855,
+            76.0
+          ],
+          "source_triangle_index": 27529,
+          "source_triangle_vertices_world_mm": [
+            [
+              12.336088180541992,
+              8.716530799865723,
+              72.19999694824219
+            ],
+            [
+              12.366593360900879,
+              8.767786026000977,
+              80.19999694824219
+            ],
+            [
+              12.366593360900879,
+              8.767786026000977,
+              72.19999694824219
+            ]
+          ],
+          "normal": [
+            -0.8593214943644025,
+            0.5114357919850059,
+            0.0
+          ],
+          "distance_to_planned_target_mm": 1.499702983568937,
+          "method": "point on closest among64 centroid-neighbour triangles; actual point, not a global proximity certificate"
+        }
+      ],
+      "inspection_method": "Register on declared datum surface patches; fit actual bore/pin/seat/section. Coordinates identify the specific interface, not overall bbox. Do not interpret a point at a hole axis as a material point.",
+      "nominal_and_function": "Ø3 keys; tip lengths match C13/C14 pair geometry.",
+      "measured_values": null,
+      "production_acceptance": null
+    },
+    {
+      "id": "E01-M02",
+      "name": "speaker pocket radial section",
+      "design_reference_coordinates_mm": [
+        [
+          0,
+          7,
+          131
+        ]
+      ],
+      "actual_local_surface_witnesses": [
+        {
+          "planned_target_world_mm": [
+            0,
+            7,
+            131
+          ],
+          "actual_surface_point_world_mm": [
+            17.859956047079955,
+            4.5,
+            122.9412682585895
+          ],
+          "source_triangle_index": 19498,
+          "source_triangle_vertices_world_mm": [
+            [
+              18.0,
+              2.724881649017334,
+              123.24371337890625
+            ],
+            [
+              18.06093406677246,
+              4.5,
+              123.38668060302734
+            ],
+            [
+              17.65898895263672,
+              4.5,
+              122.49588012695312
+            ]
+          ],
+          "normal": [
+            -0.911504073568794,
+            -0.0018358793696045769,
+            0.41128694778029923
+          ],
+          "distance_to_planned_target_mm": 19.752751385152525,
+          "method": "point on closest among64 centroid-neighbour triangles; actual point, not a global proximity certificate"
+        }
+      ],
+      "inspection_method": "Register on declared datum surface patches; fit actual bore/pin/seat/section. Coordinates identify the specific interface, not overall bbox. Do not interpret a point at a hole axis as a material point.",
+      "nominal_and_function": "Cup OD44 / driver pocketØ41; minimum intended cup rim wall1.5; actual unit maxØ40.2 and silicone collar separate.",
+      "measured_values": null,
+      "production_acceptance": null
+    }
+  ],
+  "sections": [
+    {
+      "axis": "Z",
+      "coordinate_mm": 80.5,
+      "purpose": "paired leg key bridge",
+      "segment_count": 2538,
+      "file": "inspection/E01_section_01.npz",
+      "sha256": "5c0e1278b44fedd1df067537bad90ede0df5198937f652286b05816d016d16a4",
+      "meaning": "Exact plane/triangle intersection of source STL; not a slicer layer or proof of global wall thickness."
+    },
+    {
+      "axis": "Z",
+      "coordinate_mm": 131,
+      "purpose": "speaker cup wall",
+      "segment_count": 45,
+      "file": "inspection/E01_section_02.npz",
+      "sha256": "8840de9e2bca51e91830a43b8296716e9cf4e2e868f3054306a6a9104c35f769",
+      "meaning": "Exact plane/triangle intersection of source STL; not a slicer layer or proof of global wall thickness."
+    },
+    {
+      "axis": "Z",
+      "coordinate_mm": 165.5,
+      "purpose": "upper torso load posts",
+      "segment_count": 1014,
+      "file": "inspection/E01_section_03.npz",
+      "sha256": "31c3e6e595100a4c77d28ee0e60f0376a000a8842fea02e7380acdc8cfc10c78",
+      "meaning": "Exact plane/triangle intersection of source STL; not a slicer layer or proof of global wall thickness."
+    }
+  ],
+  "section_image": {
+    "path": "inspection/E01_actual_sections.png",
+    "sha256": "bb9e2893f0e1510fb21734e3944ededb297c6702189734659967dec63abc83b1"
+  },
+  "cleaning_entries": [
+    {
+      "name": "open speaker cup",
+      "planned_coordinate_mm": [
+        0,
+        8.5,
+        131
+      ],
+      "direction": [
+        0,
+        -1,
+        0
+      ],
+      "current_status": "identified design access; connected drain/vent under final build orientation NOT yet slicer-proven"
+    },
+    {
+      "name": "side wire gland hole",
+      "planned_coordinate_mm": [
+        22,
+        2,
+        125
+      ],
+      "direction": [
+        -1,
+        0,
+        0
+      ],
+      "current_status": "identified design access; connected drain/vent under final build orientation NOT yet slicer-proven"
+    }
+  ],
+  "source_boundary_mesh": {
+    "watertight": true,
+    "winding_consistent": true,
+    "surface_connected_components": 1
+  },
+  "candidate_limits": {
+    "supplier_size_reference": "JLC generic +/-0.2mm below100mm, +/-0.3% above100mm; holes separately +/-0.3mm. These are supplier references, NOT functional fit approval.",
+    "CAD_variant_clearance_mm": [
+      0.15,
+      0.2,
+      0.25,
+      0.3,
+      0.4
+    ],
+    "CAD_variant_definition": "Nominal radial or per-side CAD allowance; actual baseline variants are separately identified in each coupon manifest. This is NOT measured or required operating clearance.",
+    "selected_CAD_variant_clearance_mm": null,
+    "measured_trial_clearance_mm": null,
+    "required_min_operating_gap_mm": null,
+    "allowed_max_operating_gap_mm": null,
+    "functional_limit_rule": "Measure same-process male/female specimens and actual purchased metal parts. For a circular pair report measured radial gap=(female_min_diameter-male_max_diameter)/2, separately from selected CAD variant. Approve operating min/max only after insertion/retention/bearing/seal/adhesive tests, aging and coating. A passing nominal variant does not numerically define production minimum clearance.",
+    "multi_pin_budget": "For paired pins/holes also measure both centre patterns and axis direction/straightness over full engagement. After best permissible rigid alignment, the residual centre/axis offset at EACH pin and depth consumes its measured radial gap. Pitch mismatch, angular error, profile and coating allowances must be budgeted without double counting; simultaneous paired insertion is required. Diameter subtraction alone is insufficient.",
+    "additional_required_test_limits": [
+      "insertion and removal force",
+      "retention or anti-rotation under intended load",
+      "remaining wall and bearing area",
+      "seal or adhesive gap where applicable",
+      "paint/cure/time dimensional change"
+    ],
+    "current_nominal_interface_is_not_a_production_pass": true,
+    "profile_trial_review_trigger_mm": 0.2,
+    "profile_limit_basis": "Generic JLC small-feature dimensional reference used only to trigger supplier discussion at local surface targets; it is not a specified form tolerance or production acceptance band.",
+    "final_profile_limit_supplier_confirmation": null,
+    "test_material_SKU_and_process": null,
+    "final_production_numeric_limits": null
+  },
+  "coupon_refs": [
+    "C01",
+    "C02",
+    "C05",
+    "C07",
+    "C12"
+  ],
+  "paint_mask": "音腔密封面、扬声器径向座、所有PCB柱、腿销和螺母袋保持裸件。",
+  "orientation_candidate": {
+    "assembled_world_to_build_rotation_deg_extrinsic_XYZ": [
+      35,
+      15,
+      0
+    ],
+    "rotation_matrix": [
+      [
+        0.9659258262890683,
+        0.1484525055496845,
+        0.21201214989665462
+      ],
+      [
+        0.0,
+        0.8191520442889918,
+        -0.573576436351046
+      ],
+      [
+        -0.25881904510252074,
+        0.5540322932223234,
+        0.7912401152362238
+      ]
+    ],
+    "translation": null,
+    "meaning": "Rz*Ry*Rx applies to frozen world coordinates, then slicer lifts above platform. Proposal only; no supports generated, no slicer collision/peel simulation."
+  },
+  "support_candidate": "开杯口斜向上并减小大截面；支点只在非密封内框侧，双腿销与主板柱禁止支点。",
+  "new_drains_authorized": false,
+  "speaker_chamber_drain_prohibition": true,
+  "actual_inspection_results": null
+}

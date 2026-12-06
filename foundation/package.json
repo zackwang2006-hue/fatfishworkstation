@@ -1,0 +1,1 @@
+{"name":"jingjing-foundation","version":"0.7.0-alpha.1","private":true,"type":"module","engines":{"node":">=24.0.0"},"scripts":{"start":"node server.mjs","test":"node --test tests/*.test.mjs client/*.test.mjs","verify":"node scripts/verify.mjs"}}

@@ -1,0 +1,2 @@
+from pathlib import Path
+R=Path(__file__).resolve().parent;s=(R/'preview_actual_mount.py').read_text();s=s.replace("for a in interface['placements']:","for a in [{'side':'world','board_local_to_world':np.eye(4).tolist()}]:").replace("R.parent/'mic-local'","R.parent/'harness'").replace("localreport=R.parent/'mic-local-report.json'","localreport=R.parent/'harness-report.json'").replace('actual-mount-source-intersection-review.json','harness-source-intersection-review.json').replace('H5_mic_actual_mount_','H5_harness_source_');(R/'preview_actual_harness.py').write_text(s)

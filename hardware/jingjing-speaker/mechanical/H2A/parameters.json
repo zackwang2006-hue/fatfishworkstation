@@ -1,0 +1,48 @@
+{
+  "revision": "MECH-H2A-20261205",
+  "status": "ENGINEERING_INTERNALS_PROTOTYPE_UNPRINTED_DECORATIVE_SKIN_NOT_SOLIDIFIED",
+  "units": "mm",
+  "coordinates": "X right, Y rear, Z up; character front -Y",
+  "approved_h1_sha256": "db5d6d8a8aab07e0cf27c5662f43fef9441f88d4ac0ac1276d21c29c2b25bf7b",
+  "main": {
+    "size_uv": [65,55], "thickness":1.6,
+    "front_origin_world": [-32.5,25,27], "tilt_forward_deg":20,
+    "holes_uv": [[5,5],[60,5],[5,50],[60,50]], "hole_diameter":2.7,
+    "pcb_w_range": [-1.6,0], "components_side": "+w, toward front/down",
+    "local_to_world": [[1,0,0,-32.5],[0,-0.3420201433256687,-0.9396926207859084,25],[0,0.9396926207859084,-0.3420201433256687,27],[0,0,0,1]],
+    "antenna_external_metal_cable_keepout_uv_w": [[8.5,34,-15],[56.5,70,15]],
+    "j1_uv": [15,15], "j1_back_extent_w": [-14.6,-1.6], "j1_port_axis_world": [0,0.9396926207859084,0.3420201433256687],
+    "j1_release_status": "C49261571 manufacturing blocked: native locator-hole to shell copper clearance about0.035-0.036mm; keep H2A geometry as candidate only; H2B may replace USB and adjust support",
+    "j2_native_origin_uv": [39,25], "j2_rotation_deg":0,
+    "j2_body_uv": [[22.49,12.677],[55.51,21.477]], "j2_height_w": [0,10],
+    "j2_mating_envelope_uv": [[23.5,0.677],[54.5,12.677]], "j2_mate_status": "31x10x12 conservative Omron XG4M-2030 candidate; no insertion-overlap credit; cross-brand fit not verified",
+    "sw4_uv": [58,29], "sw4_back_extent_w": [-9.6,-1.6]
+  },
+  "audio": {
+    "size_uv": [60,25], "thickness":1.6,
+    "front_origin_world": [-30,-9.5,122],
+    "local_to_world": [[1,0,0,-30],[0,1,0,-9.5],[0,0,1,122],[0,0,0,1]],
+    "pcb_w_range": [-1.6,0], "components_side": "+Z",
+    "holes_uv": [[4,4],[56,4],[4,21],[56,21]], "hole_diameter":2.7,
+    "mic_centres_uv": [[8,16],[52,16]], "mic_rotation_deg_required":180, "mic_orientation_status":"Saved native PCB independently read back: MIC101/MIC102 both A-side180deg, port coordinates match; no mirroring or pin renumbering. Copper toe/stencil DFM and final acoustic sealing NOT released", "mic_port_offset_uv": [0,-0.625], "mic_height":1,
+    "mic_boot_xy": [6,6], "mic_duct_vertical_length":1, "mic_duct_slant_length":8.5, "mic_duct_angle_from_vertical_deg":45, "mic_duct_inner_diameter":2.4, "mic_duct_outer_diameter":4.8,
+    "j101_native_origin_uv": [30,9.477], "j101_rotation_deg":180,
+    "j101_body_uv": [[13.49,13],[46.51,21.8]], "j101_projection_front_v":7.307, "j101_height_w":[0,10], "j101_xy_envelope_extra_per_side":0.15,
+    "j101_mate_uv": [[14.5,21.8],[45.5,33.8]], "j101_mate_status":"31x10x12 conservative Omron XG4M-2030 candidate; no insertion-overlap credit; cross-brand fit not verified"
+  },
+  "chamber": {
+    "lower": {"z":32,"width":86,"front_y":-32,"rear_y":10,"corner_cut":12},
+    "upper": {"z":84,"width":52,"front_y":-32,"rear_y":-8,"corner_cut":8},
+    "wall_xy":2.4, "floor_roof":2.4,
+    "speaker_centre_world": [0,-30.0,57], "speaker_axis":"+Y",
+    "speaker_outer_diameter":40.0, "speaker_outer_diameter_tolerance":0.2, "speaker_depth":6.3, "speaker_depth_tolerance":0.2,
+    "speaker_magnet_diameter":16.3, "speaker_seat_diameter":40.8,
+    "speaker_clamp_aperture":38.0, "speaker_clamp_outer_diameter":52,
+    "speaker_clamp_bolt_circle_radius":23, "speaker_seat_contact_status":"Front/rear rim thickness and safe clamp land NOT specified by drawing; sample measurement required",
+    "feedthrough_world": [35.0,-15,56], "feedthrough_diameter":3,
+    "seal": "Closed-cell gasket at speaker and sealed side wire grommet; assembly leakage not tested"
+  },
+  "structure": {"base_ellipse_xy":[90,66],"base_centre_y":5,"base_z":[28,31],"post_outer_diameter":6.5,"post_clearance_diameter":2.8,"main_spacer_length":6,"main_rail_w":[6,8.4],"audio_spacer_length":2,"audio_bracket_z":[116,118.4],"material":"PETG prototype candidate; not thermally qualified"},
+  "service": {"rear_cover_local_w":[-10,-8],"rear_cover_usb_recess_local_w":[-20,-8],"rear_cover_removal_axis":"main -w = rear/up 20 degrees","decorative_h1_skin":"unchanged, not yet hollowed, split or port-cut; current access requires future decorative service lid"},
+  "cautions":["PCB local outline and hole coordinates unchanged; assembled position/orientation changed","All geometry is an unprinted prototype; no acoustic, RF or thermal acceptance claimed","Original hidden skin/clothing meshes still exist in H1; cutaway references are not printable shells","Exact connector mates, screw heads, speaker clamp land and gasket compression remain to be selected/measured"]
+}

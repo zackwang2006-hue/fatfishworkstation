@@ -1,0 +1,18 @@
+{
+  "revision": "H7-coupon-01",
+  "status": "CALIBRATION_CANDIDATE_NOT_PRODUCTION_COMPENSATION",
+  "units": "mm",
+  "clearance_per_side_or_radial_mm": [0.15, 0.20, 0.25, 0.30, 0.40],
+  "definition": "Round female diameter = nominal male diameter + 2*c. Hex pocket across flats = nominal metal AF + 2*c. Rectangular female width and height each = nominal tongue size + 2*c. No global model scaling.",
+  "part_baseline": "H6 frozen 13 character parts with P04 replaced by H6T R4; six H6 engineering polymer parts; all read-only",
+  "locator_pin": {"diameter": 3.0, "length": 8.0, "blind_hole_depth": 8.2},
+  "arm_pin": {"diameter": 2.4, "length": 3.7, "blind_hole_depth": 4.0, "note": "3.7 reproduces nominal engagement to bearing face, not full 4.7 mm source root-to-tip length"},
+  "nut": {"nominal_AF": 4.0, "nominal_thickness": 1.6, "pocket_height": 1.9, "thread": "M2 purchased metal only"},
+  "magnets": [{"diameter": 3.0, "thickness": 1.0, "pocket_depth": 1.2, "source": "S-03-01-N"}, {"diameter": 2.0, "thickness": 1.0, "pocket_depth": 1.2, "source": "S-02-01-N"}],
+  "screw": {"thread": "M2 purchased metal only", "nominal_body_diameter": 2.0, "nominal_head_diameter": 3.8, "nominal_head_height": 2.0, "counterbore_depth": 2.2},
+  "tongue": {"width": 10.0, "thickness": 3.0, "engagement_length": 6.0, "female_depth": 6.2, "note": "Generic fit/seam calibration; not a replacement for full curved body joint"},
+  "thin_walls": {"thicknesses": [0.3, 0.4, 0.5, 0.6, 0.8, 1.0, 1.2, 1.5], "height": 8.0, "length": 8.0, "warning": "Intentionally includes fragile/possibly unprintable challenge features. These are observations, not minimum-wall approval."},
+  "thin_pins": {"diameters": [0.8, 1.0, 1.2, 1.5, 2.0], "height": 6.0},
+  "labels": {"scheme": "engraved two-digit seven-segment C-number; feature order from small to large X; asymmetric clipped lower-left corner defines XY", "stroke_width": 1.0, "depth": 0.8},
+  "manufacturing": {"candidate_process": "tough SLA, actual resin/machine/layer and compensation NOT selected", "material_SKU": null, "machine": null, "layer_height_mm": null, "scale_compensation": null, "wash": null, "post_cure": null, "paint_thickness_mm": null}
+}

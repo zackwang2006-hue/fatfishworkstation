@@ -1,0 +1,884 @@
+{
+  "status": "REAL_REAR_WINDOW_AND_ASSEMBLY_CANDIDATE_NOT_PRINT_OR_FULL_FIT_RELEASE",
+  "source_R3e_sha256": "eb7f20659c340bf0b059ed95bae07159480ed54063d601883b2d9a61d977d413",
+  "CAD_parameter_sha256": "1a0c945e11780f2391fb49cee064ad203cac13225e848553fb60f5b8385c36c2",
+  "uniform_character_scale": 1.2,
+  "physical_CAD_scale": 1,
+  "background": true,
+  "autoexec": false,
+  "window_XZ": [
+    [
+      -34.0,
+      86.0
+    ],
+    [
+      34.0,
+      86.0
+    ],
+    [
+      34.0,
+      128.0
+    ],
+    [
+      22.0,
+      140.0
+    ],
+    [
+      18.0,
+      178.0
+    ],
+    [
+      -18.0,
+      178.0
+    ],
+    [
+      -22.0,
+      140.0
+    ],
+    [
+      -34.0,
+      128.0
+    ]
+  ],
+  "cut_Y_range_mm": [
+    0,
+    45
+  ],
+  "hidden_body_core_trim": {
+    "X": [
+      -24,
+      24
+    ],
+    "Y": [
+      -15,
+      26
+    ],
+    "Z": [
+      80,
+      164
+    ]
+  },
+  "mesh_edits": [
+    {
+      "source": "Body",
+      "vertices_before": 16299,
+      "faces_before": 30555,
+      "vertices_after": 24659,
+      "faces_after": 37717,
+      "rear_window_removed_split_faces": 1934,
+      "hidden_core_removed_split_faces": 764,
+      "guarded_hidden_skirt_removed_split_faces": 0,
+      "USB_channel_removed_split_faces": 0
+    },
+    {
+      "source": "Spring_62_ribbon_right_loop",
+      "vertices_before": 264,
+      "faces_before": 504,
+      "vertices_after": 122,
+      "faces_after": 170,
+      "rear_window_removed_split_faces": 445,
+      "hidden_core_removed_split_faces": 0,
+      "guarded_hidden_skirt_removed_split_faces": 0,
+      "USB_channel_removed_split_faces": 0
+    },
+    {
+      "source": "Spring_60_whale_tail",
+      "vertices_before": 1537,
+      "faces_before": 3031,
+      "vertices_after": 1419,
+      "faces_after": 2317,
+      "rear_window_removed_split_faces": 1277,
+      "hidden_core_removed_split_faces": 0,
+      "guarded_hidden_skirt_removed_split_faces": 0,
+      "USB_channel_removed_split_faces": 0
+    },
+    {
+      "source": "Spring_59_skirt",
+      "vertices_before": 8155,
+      "faces_before": 13366,
+      "vertices_after": 20402,
+      "faces_after": 24168,
+      "rear_window_removed_split_faces": 2210,
+      "hidden_core_removed_split_faces": 0,
+      "guarded_hidden_skirt_removed_split_faces": 96,
+      "USB_channel_removed_split_faces": 284
+    },
+    {
+      "source": "Spring_61_ribbon_left_loop",
+      "vertices_before": 264,
+      "faces_before": 504,
+      "vertices_after": 132,
+      "faces_after": 192,
+      "rear_window_removed_split_faces": 430,
+      "hidden_core_removed_split_faces": 0,
+      "guarded_hidden_skirt_removed_split_faces": 0,
+      "USB_channel_removed_split_faces": 0
+    },
+    {
+      "source": "Spring_63_ribbon_left_tail",
+      "vertices_before": 507,
+      "faces_before": 978,
+      "vertices_after": 296,
+      "faces_after": 377,
+      "rear_window_removed_split_faces": 923,
+      "hidden_core_removed_split_faces": 0,
+      "guarded_hidden_skirt_removed_split_faces": 0,
+      "USB_channel_removed_split_faces": 0
+    },
+    {
+      "source": "Spring_64_ribbon_right_tail",
+      "vertices_before": 506,
+      "faces_before": 970,
+      "vertices_after": 294,
+      "faces_after": 368,
+      "rear_window_removed_split_faces": 922,
+      "hidden_core_removed_split_faces": 0,
+      "guarded_hidden_skirt_removed_split_faces": 0,
+      "USB_channel_removed_split_faces": 0
+    },
+    {
+      "source": "Spring_58_hair_00083",
+      "vertices_before": 822,
+      "faces_before": 1134,
+      "vertices_after": 1149,
+      "faces_after": 1428,
+      "rear_window_removed_split_faces": 6,
+      "hidden_core_removed_split_faces": 0,
+      "guarded_hidden_skirt_removed_split_faces": 0,
+      "USB_channel_removed_split_faces": 0
+    },
+    {
+      "source": "Spring_02_hair_00003",
+      "vertices_before": 799,
+      "faces_before": 1093,
+      "vertices_after": 1115,
+      "faces_after": 1375,
+      "rear_window_removed_split_faces": 6,
+      "hidden_core_removed_split_faces": 0,
+      "guarded_hidden_skirt_removed_split_faces": 0,
+      "USB_channel_removed_split_faces": 0
+    },
+    {
+      "source": "Spring_14_hair_00026",
+      "vertices_before": 125,
+      "faces_before": 164,
+      "vertices_after": 108,
+      "faces_after": 135,
+      "rear_window_removed_split_faces": 38,
+      "hidden_core_removed_split_faces": 0,
+      "guarded_hidden_skirt_removed_split_faces": 0,
+      "USB_channel_removed_split_faces": 0
+    },
+    {
+      "source": "Spring_13_hair_00025",
+      "vertices_before": 125,
+      "faces_before": 164,
+      "vertices_after": 108,
+      "faces_after": 135,
+      "rear_window_removed_split_faces": 38,
+      "hidden_core_removed_split_faces": 0,
+      "guarded_hidden_skirt_removed_split_faces": 0,
+      "USB_channel_removed_split_faces": 0
+    },
+    {
+      "source": "Spring_01_hair_00002",
+      "vertices_before": 2591,
+      "faces_before": 3729,
+      "vertices_after": 3237,
+      "faces_after": 4293,
+      "rear_window_removed_split_faces": 104,
+      "hidden_core_removed_split_faces": 0,
+      "guarded_hidden_skirt_removed_split_faces": 0,
+      "USB_channel_removed_split_faces": 0
+    },
+    {
+      "source": "Spring_40_hair_00057",
+      "vertices_before": 1102,
+      "faces_before": 1534,
+      "vertices_after": 1408,
+      "faces_after": 1758,
+      "rear_window_removed_split_faces": 162,
+      "hidden_core_removed_split_faces": 0,
+      "guarded_hidden_skirt_removed_split_faces": 0,
+      "USB_channel_removed_split_faces": 0
+    },
+    {
+      "source": "Spring_56_hair_00079",
+      "vertices_before": 890,
+      "faces_before": 1239,
+      "vertices_after": 1059,
+      "faces_after": 1394,
+      "rear_window_removed_split_faces": 0,
+      "hidden_core_removed_split_faces": 0,
+      "guarded_hidden_skirt_removed_split_faces": 0,
+      "USB_channel_removed_split_faces": 0
+    }
+  ],
+  "adapter": {
+    "wall_Y_mm": 1.2,
+    "target_bezel_front_Y": 28,
+    "anchors": 376,
+    "anchor_fallbacks": [
+      {
+        "original_XZ": [
+          19.75,
+          161.375
+        ],
+        "used_XZ": [
+          19.0,
+          161.375
+        ],
+        "no_surface": false
+      },
+      {
+        "original_XZ": [
+          19.583333333333336,
+          162.95833333333331
+        ],
+        "used_XZ": [
+          18.583333333333336,
+          162.95833333333331
+        ],
+        "no_surface": false
+      },
+      {
+        "original_XZ": [
+          19.5,
+          163.75
+        ],
+        "used_XZ": [
+          15.75,
+          163.75
+        ],
+        "no_surface": false
+      },
+      {
+        "original_XZ": [
+          19.416666666666664,
+          164.54166666666669
+        ],
+        "used_XZ": [
+          15.666666666666664,
+          164.54166666666669
+        ],
+        "no_surface": false
+      },
+      {
+        "original_XZ": [
+          19.333333333333336,
+          165.33333333333331
+        ],
+        "used_XZ": [
+          15.333333333333336,
+          165.33333333333331
+        ],
+        "no_surface": false
+      },
+      {
+        "original_XZ": [
+          19.25,
+          166.125
+        ],
+        "used_XZ": [
+          15.0,
+          166.125
+        ],
+        "no_surface": false
+      },
+      {
+        "original_XZ": [
+          19.166666666666664,
+          166.91666666666669
+        ],
+        "used_XZ": [
+          15.166666666666664,
+          166.91666666666669
+        ],
+        "no_surface": false
+      },
+      {
+        "original_XZ": [
+          19.083333333333336,
+          167.70833333333331
+        ],
+        "used_XZ": [
+          15.083333333333336,
+          167.70833333333331
+        ],
+        "no_surface": false
+      },
+      {
+        "original_XZ": [
+          19.0,
+          168.5
+        ],
+        "used_XZ": [
+          15.25,
+          168.5
+        ],
+        "no_surface": false
+      },
+      {
+        "original_XZ": [
+          18.916666666666664,
+          169.29166666666669
+        ],
+        "used_XZ": [
+          15.166666666666664,
+          169.29166666666669
+        ],
+        "no_surface": false
+      },
+      {
+        "original_XZ": [
+          18.833333333333336,
+          170.08333333333331
+        ],
+        "used_XZ": [
+          15.083333333333336,
+          170.08333333333331
+        ],
+        "no_surface": false
+      },
+      {
+        "original_XZ": [
+          18.75,
+          170.875
+        ],
+        "used_XZ": [
+          15.25,
+          170.875
+        ],
+        "no_surface": false
+      },
+      {
+        "original_XZ": [
+          18.666666666666664,
+          171.66666666666669
+        ],
+        "used_XZ": [
+          15.416666666666664,
+          171.66666666666669
+        ],
+        "no_surface": false
+      },
+      {
+        "original_XZ": [
+          18.583333333333336,
+          172.45833333333331
+        ],
+        "used_XZ": [
+          15.833333333333336,
+          172.45833333333331
+        ],
+        "no_surface": false
+      },
+      {
+        "original_XZ": [
+          18.5,
+          173.25
+        ],
+        "used_XZ": [
+          16.0,
+          173.25
+        ],
+        "no_surface": false
+      },
+      {
+        "original_XZ": [
+          -18.833333333333336,
+          170.08333333333331
+        ],
+        "used_XZ": [
+          -15.083333333333336,
+          170.08333333333331
+        ],
+        "no_surface": false
+      },
+      {
+        "original_XZ": [
+          -18.916666666666664,
+          169.29166666666669
+        ],
+        "used_XZ": [
+          -15.166666666666664,
+          169.29166666666669
+        ],
+        "no_surface": false
+      },
+      {
+        "original_XZ": [
+          -19.0,
+          168.5
+        ],
+        "used_XZ": [
+          -15.25,
+          168.5
+        ],
+        "no_surface": false
+      },
+      {
+        "original_XZ": [
+          -19.083333333333336,
+          167.70833333333334
+        ],
+        "used_XZ": [
+          -15.083333333333336,
+          167.70833333333334
+        ],
+        "no_surface": false
+      },
+      {
+        "original_XZ": [
+          -19.166666666666664,
+          166.91666666666666
+        ],
+        "used_XZ": [
+          -15.166666666666664,
+          166.91666666666666
+        ],
+        "no_surface": false
+      },
+      {
+        "original_XZ": [
+          -19.25,
+          166.125
+        ],
+        "used_XZ": [
+          -15.25,
+          166.125
+        ],
+        "no_surface": false
+      },
+      {
+        "original_XZ": [
+          -19.333333333333336,
+          165.33333333333334
+        ],
+        "used_XZ": [
+          -15.333333333333336,
+          165.33333333333334
+        ],
+        "no_surface": false
+      },
+      {
+        "original_XZ": [
+          -19.416666666666664,
+          164.54166666666666
+        ],
+        "used_XZ": [
+          -15.666666666666664,
+          164.54166666666666
+        ],
+        "no_surface": false
+      },
+      {
+        "original_XZ": [
+          -19.5,
+          163.75
+        ],
+        "used_XZ": [
+          -15.75,
+          163.75
+        ],
+        "no_surface": false
+      },
+      {
+        "original_XZ": [
+          -19.583333333333336,
+          162.95833333333334
+        ],
+        "used_XZ": [
+          -18.583333333333336,
+          162.95833333333334
+        ],
+        "no_surface": false
+      },
+      {
+        "original_XZ": [
+          -19.75,
+          161.375
+        ],
+        "used_XZ": [
+          -19.0,
+          161.375
+        ],
+        "no_surface": false
+      }
+    ],
+    "qualification": "Separate closed strip; weld/overlap to open decorative skin still requires engineering repair and DFM."
+  },
+  "grille_exterior_center_rays_total": 109,
+  "grille_exterior_center_rays_occluded": [
+    {
+      "X": -14.4,
+      "Z": 147.22871870788978,
+      "hits": [
+        {
+          "mesh": "Spring_40_hair_00057",
+          "nearest_Y_mm": 50.260445728759734
+        }
+      ],
+      "nearest_surface_gap_from_Y44_mm": 6.260445728759734,
+      "interpretation": "distant line-of-sight interception, not sealed blockage"
+    },
+    {
+      "X": 14.4,
+      "Z": 147.22871870788978,
+      "hits": [
+        {
+          "mesh": "Spring_40_hair_00057",
+          "nearest_Y_mm": 50.31406447562735
+        }
+      ],
+      "nearest_surface_gap_from_Y44_mm": 6.314064475627347,
+      "interpretation": "distant line-of-sight interception, not sealed blockage"
+    },
+    {
+      "X": -12.8,
+      "Z": 150.0,
+      "hits": [
+        {
+          "mesh": "Spring_40_hair_00057",
+          "nearest_Y_mm": 50.90066581714456
+        }
+      ],
+      "nearest_surface_gap_from_Y44_mm": 6.9006658171445565,
+      "interpretation": "distant line-of-sight interception, not sealed blockage"
+    },
+    {
+      "X": 12.8,
+      "Z": 150.0,
+      "hits": [
+        {
+          "mesh": "Spring_40_hair_00057",
+          "nearest_Y_mm": 50.93377216180521
+        }
+      ],
+      "nearest_surface_gap_from_Y44_mm": 6.933772161805209,
+      "interpretation": "distant line-of-sight interception, not sealed blockage"
+    },
+    {
+      "X": -11.200000000000001,
+      "Z": 152.77128129211022,
+      "hits": [
+        {
+          "mesh": "Spring_40_hair_00057",
+          "nearest_Y_mm": 51.21992623180466
+        }
+      ],
+      "nearest_surface_gap_from_Y44_mm": 7.2199262318046635,
+      "interpretation": "distant line-of-sight interception, not sealed blockage"
+    },
+    {
+      "X": 11.200000000000001,
+      "Z": 152.77128129211022,
+      "hits": [
+        {
+          "mesh": "Spring_40_hair_00057",
+          "nearest_Y_mm": 51.24205775048391
+        }
+      ],
+      "nearest_surface_gap_from_Y44_mm": 7.242057750483909,
+      "interpretation": "distant line-of-sight interception, not sealed blockage"
+    },
+    {
+      "X": -9.600000000000001,
+      "Z": 155.5425625842204,
+      "hits": [
+        {
+          "mesh": "Spring_13_hair_00025",
+          "nearest_Y_mm": 57.301080878191016
+        },
+        {
+          "mesh": "Spring_40_hair_00057",
+          "nearest_Y_mm": 51.298218951143156
+        }
+      ],
+      "nearest_surface_gap_from_Y44_mm": 7.298218951143156,
+      "interpretation": "distant line-of-sight interception, not sealed blockage"
+    },
+    {
+      "X": 9.600000000000001,
+      "Z": 155.5425625842204,
+      "hits": [
+        {
+          "mesh": "Spring_14_hair_00026",
+          "nearest_Y_mm": 57.301195890352
+        },
+        {
+          "mesh": "Spring_40_hair_00057",
+          "nearest_Y_mm": 51.33127846433305
+        }
+      ],
+      "nearest_surface_gap_from_Y44_mm": 7.331278464333053,
+      "interpretation": "distant line-of-sight interception, not sealed blockage"
+    },
+    {
+      "X": -8.0,
+      "Z": 158.31384387633062,
+      "hits": [
+        {
+          "mesh": "Spring_13_hair_00025",
+          "nearest_Y_mm": 58.88867604018901
+        },
+        {
+          "mesh": "Spring_40_hair_00057",
+          "nearest_Y_mm": 51.03575855039059
+        }
+      ],
+      "nearest_surface_gap_from_Y44_mm": 7.0357585503905895,
+      "interpretation": "distant line-of-sight interception, not sealed blockage"
+    },
+    {
+      "X": 8.0,
+      "Z": 158.31384387633062,
+      "hits": [
+        {
+          "mesh": "Spring_14_hair_00026",
+          "nearest_Y_mm": 58.88869052671846
+        },
+        {
+          "mesh": "Spring_40_hair_00057",
+          "nearest_Y_mm": 51.0610106301396
+        }
+      ],
+      "nearest_surface_gap_from_Y44_mm": 7.061010630139599,
+      "interpretation": "distant line-of-sight interception, not sealed blockage"
+    },
+    {
+      "X": -6.4,
+      "Z": 161.0851251684408,
+      "hits": [
+        {
+          "mesh": "Spring_40_hair_00057",
+          "nearest_Y_mm": 50.27911599849304
+        }
+      ],
+      "nearest_surface_gap_from_Y44_mm": 6.27911599849304,
+      "interpretation": "distant line-of-sight interception, not sealed blockage"
+    },
+    {
+      "X": -3.2,
+      "Z": 166.62768775266122,
+      "hits": [
+        {
+          "mesh": "Spring_13_hair_00025",
+          "nearest_Y_mm": 61.197168081487405
+        }
+      ],
+      "nearest_surface_gap_from_Y44_mm": 17.197168081487405,
+      "interpretation": "distant line-of-sight interception, not sealed blockage"
+    },
+    {
+      "X": 3.2,
+      "Z": 166.62768775266122,
+      "hits": [
+        {
+          "mesh": "Spring_14_hair_00026",
+          "nearest_Y_mm": 61.19724578638096
+        }
+      ],
+      "nearest_surface_gap_from_Y44_mm": 17.19724578638096,
+      "interpretation": "distant line-of-sight interception, not sealed blockage"
+    }
+  ],
+  "vent_exterior_center_rays_occluded": [
+    {
+      "X": 18,
+      "Z": 115,
+      "zone": "inlet",
+      "hits": [
+        {
+          "mesh": "Spring_60_whale_tail",
+          "nearest_Y_mm": 48.03663931113496
+        }
+      ],
+      "nearest_surface_gap_from_Y44_mm": 4.036639311134962,
+      "interpretation": "close optical interception"
+    },
+    {
+      "X": 26,
+      "Z": 115,
+      "zone": "inlet",
+      "hits": [
+        {
+          "mesh": "Spring_60_whale_tail",
+          "nearest_Y_mm": 50.838385669352284
+        }
+      ],
+      "nearest_surface_gap_from_Y44_mm": 6.838385669352284,
+      "interpretation": "distant line-of-sight interception, not sealed blockage"
+    },
+    {
+      "X": -18,
+      "Z": 178,
+      "zone": "outlet",
+      "hits": [
+        {
+          "mesh": "Spring_58_hair_00083",
+          "nearest_Y_mm": 51.62342530639227
+        },
+        {
+          "mesh": "Spring_40_hair_00057",
+          "nearest_Y_mm": 75.86940611841311
+        }
+      ],
+      "nearest_surface_gap_from_Y44_mm": 7.623425306392271,
+      "interpretation": "distant line-of-sight interception, not sealed blockage"
+    },
+    {
+      "X": -9,
+      "Z": 174,
+      "zone": "outlet",
+      "hits": [
+        {
+          "mesh": "Spring_40_hair_00057",
+          "nearest_Y_mm": 49.90416940711003
+        }
+      ],
+      "nearest_surface_gap_from_Y44_mm": 5.904169407110032,
+      "interpretation": "distant line-of-sight interception, not sealed blockage"
+    },
+    {
+      "X": -9,
+      "Z": 178,
+      "zone": "outlet",
+      "hits": [
+        {
+          "mesh": "Spring_40_hair_00057",
+          "nearest_Y_mm": 51.43909901421515
+        }
+      ],
+      "nearest_surface_gap_from_Y44_mm": 7.439099014215152,
+      "interpretation": "distant line-of-sight interception, not sealed blockage"
+    },
+    {
+      "X": 9,
+      "Z": 174,
+      "zone": "outlet",
+      "hits": [
+        {
+          "mesh": "Spring_40_hair_00057",
+          "nearest_Y_mm": 49.88586659721225
+        }
+      ],
+      "nearest_surface_gap_from_Y44_mm": 5.8858665972122495,
+      "interpretation": "distant line-of-sight interception, not sealed blockage"
+    },
+    {
+      "X": 9,
+      "Z": 178,
+      "zone": "outlet",
+      "hits": [
+        {
+          "mesh": "Spring_40_hair_00057",
+          "nearest_Y_mm": 51.41789053453632
+        }
+      ],
+      "nearest_surface_gap_from_Y44_mm": 7.417890534536319,
+      "interpretation": "distant line-of-sight interception, not sealed blockage"
+    },
+    {
+      "X": 18,
+      "Z": 178,
+      "zone": "outlet",
+      "hits": [
+        {
+          "mesh": "Spring_02_hair_00003",
+          "nearest_Y_mm": 51.62334335001535
+        },
+        {
+          "mesh": "Spring_40_hair_00057",
+          "nearest_Y_mm": 75.86937584099375
+        }
+      ],
+      "nearest_surface_gap_from_Y44_mm": 7.623343350015347,
+      "interpretation": "distant line-of-sight interception, not sealed blockage"
+    }
+  ],
+  "M3_tool_center_rays": [
+    {
+      "X": 0,
+      "Z": 94,
+      "hits": []
+    },
+    {
+      "X": 0,
+      "Z": 106,
+      "hits": []
+    }
+  ],
+  "notes": [
+    "Head mesh shape and UV are only uniformly scaled. No new face iteration.",
+    "All PCB/speaker/standard holes and CAD hardware remain unscaled.",
+    "Remaining decorative hair or tail outside cover may occlude hole-center rays; explicitly listed.",
+    "Rays test centers only, not full open area or acoustic/thermal performance.",
+    "Current native PCB component layout remains incomplete; envelope fit is not full assembly clearance.",
+    "Decorative meshes remain nonwatertight and cannot be advertised as a final printable housing."
+  ],
+  "revision": "I2_SKIN_WITH_FROZEN62_PART_CAD",
+  "CAD_report_sha256": "1276f1df867b2cb2372fb2f803aade4fa1bdb9067774b67e23248a13651e5900",
+  "local_rear_decor_relief": [
+    {
+      "source": "Spring_60_whale_tail",
+      "vertices_moved": 96,
+      "maximum_rear_shift_mm": 2.87109375,
+      "scope": "Only local near-vent rear decoration, no head/face or body proportion changes"
+    },
+    {
+      "source": "Spring_58_hair_00083",
+      "vertices_moved": 141,
+      "maximum_rear_shift_mm": 4.999595183532703,
+      "scope": "Only local near-vent rear decoration, no head/face or body proportion changes"
+    },
+    {
+      "source": "Spring_02_hair_00003",
+      "vertices_moved": 141,
+      "maximum_rear_shift_mm": 4.999593760402689,
+      "scope": "Only local near-vent rear decoration, no head/face or body proportion changes"
+    },
+    {
+      "source": "Spring_14_hair_00026",
+      "vertices_moved": 29,
+      "maximum_rear_shift_mm": 4.859999999999999,
+      "scope": "Only local near-vent rear decoration, no head/face or body proportion changes"
+    },
+    {
+      "source": "Spring_13_hair_00025",
+      "vertices_moved": 29,
+      "maximum_rear_shift_mm": 4.859999999999999,
+      "scope": "Only local near-vent rear decoration, no head/face or body proportion changes"
+    },
+    {
+      "source": "Spring_01_hair_00002",
+      "vertices_moved": 100,
+      "maximum_rear_shift_mm": 4.9955758245219615,
+      "scope": "Only local near-vent rear decoration, no head/face or body proportion changes"
+    },
+    {
+      "source": "Spring_40_hair_00057",
+      "vertices_moved": 234,
+      "maximum_rear_shift_mm": 4.859999999999999,
+      "scope": "Only local near-vent rear decoration, no head/face or body proportion changes"
+    }
+  ],
+  "USB_channel_mm": {
+    "X": [
+      8.5,
+      26.5
+    ],
+    "Y": [
+      20,
+      30
+    ],
+    "Z": [
+      45,
+      90
+    ],
+    "qualification": "Real source-skin cut and adapter Boolean; plug outer envelope not frozen, insertion force and cable bend untested"
+  },
+  "hidden_layer_guard": "Only skirt fragments whose center is more than0.8mm inside both extreme original Y surface crossings were removed from main/mute clearance boxes. This is a local hidden-layer screen, not a complete solid-wall proof.",
+  "grille_near_contact_under2mm_count": 0,
+  "vent_near_contact_under2mm_count": 0
+}

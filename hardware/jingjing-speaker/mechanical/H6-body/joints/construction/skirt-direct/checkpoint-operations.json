@@ -1,0 +1,291 @@
+[
+  {
+    "label": "static",
+    "name": "H6_01_carrier_with_leg_keys",
+    "source": "mechanical/H6-body/internals/H6_01_carrier_with_leg_keys.stl",
+    "source_sha256": "97750ad19d61ff6e7acfbf18854f3f32b64ccf0b67efcc1d94319df484b63fc5",
+    "translation_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "initial_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "selected_margin_mm": 0,
+    "nominal_contact_requires_print_fit_qualification": true,
+    "attempts": [
+      {
+        "margin_mm": 0,
+        "protected_base_intersection_mm3": 1.2061025675378467e-16,
+        "removed_mm3": 2.042365783666602,
+        "roundtrip_closed": true,
+        "roundtrip_components": 1
+      }
+    ],
+    "removed_mm3": 2.042365783666602,
+    "roundtrip_sha256": "8132562867b2ac0e4c8fecf90d33ecd6623e4a92e35eb2f21bd8831025c7b119",
+    "roundtrip_components": 1
+  },
+  {
+    "label": "static",
+    "name": "H4_10_main_nylon_nut_-1_21",
+    "source": "mechanical/H6-body/internals/H4_10_main_nylon_nut_-1_21.stl",
+    "source_sha256": "0ffad2223e75047060092027e364af58d0eee9ad067913eeab4236bdc7832e8c",
+    "translation_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "initial_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "selected_margin_mm": 0,
+    "nominal_contact_requires_print_fit_qualification": true,
+    "attempts": [
+      {
+        "margin_mm": 0,
+        "protected_base_intersection_mm3": 0.0,
+        "removed_mm3": 0.22781312936990994,
+        "roundtrip_closed": true,
+        "roundtrip_components": 1
+      }
+    ],
+    "removed_mm3": 0.22781312936990994,
+    "roundtrip_sha256": "2dca7291a981ac3b89f66b8e5b758861296dbdd490726e9e265054c2753f5d0f",
+    "roundtrip_components": 1
+  },
+  {
+    "label": "static",
+    "name": "H4_11_main_nylon_screw_-1_21",
+    "source": "mechanical/H6-body/internals/H4_11_main_nylon_screw_-1_21.stl",
+    "source_sha256": "30a182ee14cf8aa3ca7c8ef8ddd899fee75f707266205c303a25876b10050a0a",
+    "translation_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "initial_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "selected_margin_mm": 0,
+    "nominal_contact_requires_print_fit_qualification": true,
+    "attempts": [
+      {
+        "margin_mm": 0,
+        "protected_base_intersection_mm3": 7.250602028496811e-19,
+        "removed_mm3": 0.9376925570133356,
+        "roundtrip_closed": true,
+        "roundtrip_components": 1,
+        "zero_volume_residuals_removed": [
+          {
+            "path": "mechanical/H6-body/joints/construction/skirt-direct/zero-volume-002-H4_11_main_nylon_screw_-1_21-0.stl",
+            "signed_volume_mm3": 3.700743415417188e-17,
+            "faces": 4,
+            "bounds_mm": [
+              [
+                -21.94960434655569,
+                21.812494130768844,
+                81.0999984741211
+              ],
+              [
+                -21.91631507873535,
+                21.850215911865234,
+                81.51588814888142
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "removed_mm3": 0.9376925570133356,
+    "roundtrip_sha256": "7a3d2c42ac5256c7f057038a5b2561746129e3669eac84f328f6e071d0a975e0",
+    "roundtrip_components": 1
+  },
+  {
+    "label": "static",
+    "name": "H4_10_main_nylon_nut_1_21",
+    "source": "mechanical/H6-body/internals/H4_10_main_nylon_nut_1_21.stl",
+    "source_sha256": "471e27b8df7f34ab26f6399fa208cbfcd68bfcc23de3d342067c215221ef47c8",
+    "translation_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "initial_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "selected_margin_mm": 0,
+    "nominal_contact_requires_print_fit_qualification": true,
+    "attempts": [
+      {
+        "margin_mm": 0,
+        "protected_base_intersection_mm3": 0.0,
+        "removed_mm3": 0.11520750569275649,
+        "roundtrip_closed": true,
+        "roundtrip_components": 1
+      }
+    ],
+    "removed_mm3": 0.11520750569275649,
+    "roundtrip_sha256": "ec341f6e27649cd4f564efb601b7b9d92633397cb3dc4e8fa74ab424591a2abf",
+    "roundtrip_components": 1
+  },
+  {
+    "label": "static",
+    "name": "H5_MicLeft_four_wire_bundle",
+    "source": "mechanical/H6-body/harness/H5_MicLeft_four_wire_bundle.stl",
+    "source_sha256": "04a7385690a55c1c69c309e360c84cfe8c7329c2a3a8ea42ef87caa316fafd2b",
+    "translation_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "initial_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "selected_margin_mm": 0.05,
+    "nominal_contact_requires_print_fit_qualification": false,
+    "attempts": [
+      {
+        "margin_mm": 0.05,
+        "protected_base_intersection_mm3": 0.0,
+        "removed_mm3": 1.7389877053240441,
+        "roundtrip_closed": true,
+        "roundtrip_components": 1
+      }
+    ],
+    "removed_mm3": 1.7389877053240441,
+    "roundtrip_sha256": "690d83054928e2730c613a8035362c3fca611232167ac223d1f4742afcb3f775",
+    "roundtrip_components": 1
+  },
+  {
+    "label": "static",
+    "name": "H5_MicRight_four_wire_bundle",
+    "source": "mechanical/H6-body/harness/H5_MicRight_four_wire_bundle.stl",
+    "source_sha256": "cbe926b0adfbaab8f705d15c32bc190f076f135674ae4154290ddda6f1ee517e",
+    "translation_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "initial_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "selected_margin_mm": 0.05,
+    "nominal_contact_requires_print_fit_qualification": false,
+    "attempts": [
+      {
+        "margin_mm": 0.05,
+        "protected_base_intersection_mm3": 0.0,
+        "removed_mm3": 1.9289287999705913,
+        "roundtrip_closed": true,
+        "roundtrip_components": 2
+      }
+    ],
+    "removed_mm3": 1.9289287999705913,
+    "roundtrip_sha256": "9f90eeacc0af9a42897e7502f969681add9d1b4aad6d309bfb05e52b0aa99134",
+    "roundtrip_components": 2
+  },
+  {
+    "label": "static",
+    "name": "S4_05_hidden_upper_fork",
+    "source": "mechanical/H6-body/support/output/S4_05_hidden_upper_fork.stl",
+    "source_sha256": "e25d81f1495d333bd5e271fc6ee89940c624789f570f5583a72db4fde3ef1743",
+    "translation_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "initial_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "selected_margin_mm": 0,
+    "nominal_contact_requires_print_fit_qualification": true,
+    "attempts": [
+      {
+        "margin_mm": 0,
+        "protected_base_intersection_mm3": 0.0,
+        "removed_mm3": 48.46858728370518,
+        "roundtrip_closed": true,
+        "roundtrip_components": 4
+      }
+    ],
+    "removed_mm3": 48.46858728370518,
+    "roundtrip_sha256": "e570ab865c1775e23c1d900a1543eaffc453592db29e22591196532a16a46081",
+    "roundtrip_components": 4
+  },
+  {
+    "label": "static",
+    "name": "H5_removable_curved_bezel",
+    "source": "mechanical/H5-body/skin/output/H5_removable_curved_bezel.stl",
+    "source_sha256": "704a14aaa1559ac82d9e9ce735d6e5a89693c5bed14355e39704b71414795fa3",
+    "translation_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "initial_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "selected_margin_mm": 0.05,
+    "nominal_contact_requires_print_fit_qualification": false,
+    "attempts": [
+      {
+        "margin_mm": 0.05,
+        "protected_base_intersection_mm3": 8.9993929959435e-06,
+        "removed_mm3": 1.031775299717079,
+        "roundtrip_closed": true,
+        "roundtrip_components": 4
+      }
+    ],
+    "removed_mm3": 1.031775299717079,
+    "roundtrip_sha256": "4e5f8ff1b1261352e470c2cb69bd8c5aca5c2323ba16bea42062a789ca38c7cd",
+    "roundtrip_components": 4
+  },
+  {
+    "label": "static",
+    "name": "H6_front_torso_arm_mount",
+    "source": "mechanical/H6-body/arm-joints/output/H6_front_torso_arm_mount.stl",
+    "source_sha256": "a087bfbfcbd185ba46719920fa4bee0d6fdf974b29095f14b6ac4507faab0609",
+    "translation_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "initial_mm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "selected_margin_mm": 0,
+    "nominal_contact_requires_print_fit_qualification": true,
+    "attempts": [
+      {
+        "margin_mm": 0,
+        "protected_base_intersection_mm3": 2.4485621863412632e-15,
+        "removed_mm3": 2.310261279270718,
+        "roundtrip_closed": true,
+        "roundtrip_components": 4
+      }
+    ],
+    "removed_mm3": 2.310261279270718,
+    "roundtrip_sha256": "c342eb2a202379badce6567103b2be000ae48a4ca823702f80cf516af2c03634",
+    "roundtrip_components": 4
+  }
+]

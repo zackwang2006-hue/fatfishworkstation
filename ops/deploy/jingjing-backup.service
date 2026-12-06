@@ -1,0 +1,7 @@
+[Unit]
+Description=Jingjing quiesced unified backup
+
+[Service]
+Type=oneshot
+UMask=0077
+ExecStart=/bin/sh /opt/jingjing/current/ops/deploy/backup-linux.sh

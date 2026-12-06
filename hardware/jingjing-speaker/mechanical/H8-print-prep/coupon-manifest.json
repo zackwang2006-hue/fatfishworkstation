@@ -1,0 +1,805 @@
+{
+  "revision": "H8-base-coupons-01",
+  "status": "CAD_READBACK_ONLY_NOT_PRINTED",
+  "units": "mm",
+  "created_utc": "2026-12-06T14:24:48.884899+00:00",
+  "generator_sha256": "626e86bbc2e0544cd634f668a1714a403463a5711aec772bf6e12f8dad22dfe1",
+  "interface_source_sha256": "1bbf1f3e60e0e970fcf92772cb3b4d783712aafa9334752873c2deda3390eda9",
+  "reuses_H7_without_regeneration": {
+    "delivery_manifest_sha256": "f6e58b40b1292a1fe47e0981133287ac6a8fa31e17caa71eff4d48bdadb67da5",
+    "existing_ids": "C01-C15"
+  },
+  "parts": [
+    {
+      "id": "C16",
+      "name": "M2p5_captive_nut",
+      "role": "polymer_fit_coupon",
+      "step": {
+        "path": "output/C16_M2p5_captive_nut.step",
+        "sha256": "d8ead5f3ecd8bc0d5b546cef495de1305ef0e381096c141f44a112849b2371ea"
+      },
+      "stl": {
+        "path": "output/C16_M2p5_captive_nut.stl",
+        "sha256": "8a1d073641168137a730d24a6f7c3f23d47bdf7288e3a72fc3c7703957e6b104"
+      },
+      "volume_cad_mm3": 24781.426454115328,
+      "volume_stl_mm3": 24781.47589824072,
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          34.0,
+          112.0,
+          7.0
+        ]
+      ],
+      "STEP_valid": true,
+      "STEP_solids": 1,
+      "STL_watertight": true,
+      "STL_components": 1,
+      "features": [
+        {
+          "id": "C16-F01",
+          "kind": "M2p5_printed_captured_nut_pocket",
+          "mode": "current_baseline",
+          "centre_mm": [
+            16,
+            18,
+            2.55
+          ],
+          "nut_axis": [
+            0,
+            0,
+            1
+          ],
+          "entry_from": [
+            1,
+            0,
+            0
+          ],
+          "AF_mm": 5.2,
+          "depth_Z_mm": 2.3,
+          "pocket_Z_interval_mm": [
+            1.4,
+            3.7
+          ],
+          "nominal_nut_AF_mm": 5,
+          "nominal_nut_thickness_mm": 2,
+          "clearance_per_flat_mm": 0.1,
+          "hole_diameter_mm": 2.8,
+          "closed_roof_thickness_over_hole_mm": 1.5,
+          "original_world_axis_mm": [
+            -62,
+            -53
+          ],
+          "profile_translation_from_source_Z_mm": 17,
+          "note": "Pocket Z maps actual -15.6..-13.3 plus17. Coupon roof shortened from original17-high post, pocket and entry section retained."
+        },
+        {
+          "id": "C16-F02",
+          "kind": "M2p5_printed_captured_nut_pocket",
+          "mode": "calibration_candidate",
+          "centre_mm": [
+            16,
+            34,
+            2.55
+          ],
+          "nut_axis": [
+            0,
+            0,
+            1
+          ],
+          "entry_from": [
+            1,
+            0,
+            0
+          ],
+          "AF_mm": 5.3,
+          "depth_Z_mm": 2.3,
+          "pocket_Z_interval_mm": [
+            1.4,
+            3.7
+          ],
+          "nominal_nut_AF_mm": 5,
+          "nominal_nut_thickness_mm": 2,
+          "clearance_per_flat_mm": 0.15,
+          "hole_diameter_mm": 2.8,
+          "closed_roof_thickness_over_hole_mm": 1.5,
+          "original_world_axis_mm": [
+            -62,
+            -53
+          ],
+          "profile_translation_from_source_Z_mm": 17,
+          "note": "Pocket Z maps actual -15.6..-13.3 plus17. Coupon roof shortened from original17-high post, pocket and entry section retained."
+        },
+        {
+          "id": "C16-F03",
+          "kind": "M2p5_printed_captured_nut_pocket",
+          "mode": "calibration_candidate",
+          "centre_mm": [
+            16,
+            50,
+            2.55
+          ],
+          "nut_axis": [
+            0,
+            0,
+            1
+          ],
+          "entry_from": [
+            1,
+            0,
+            0
+          ],
+          "AF_mm": 5.4,
+          "depth_Z_mm": 2.3,
+          "pocket_Z_interval_mm": [
+            1.4,
+            3.7
+          ],
+          "nominal_nut_AF_mm": 5,
+          "nominal_nut_thickness_mm": 2,
+          "clearance_per_flat_mm": 0.2,
+          "hole_diameter_mm": 2.8,
+          "closed_roof_thickness_over_hole_mm": 1.5,
+          "original_world_axis_mm": [
+            -62,
+            -53
+          ],
+          "profile_translation_from_source_Z_mm": 17,
+          "note": "Pocket Z maps actual -15.6..-13.3 plus17. Coupon roof shortened from original17-high post, pocket and entry section retained."
+        },
+        {
+          "id": "C16-F04",
+          "kind": "M2p5_printed_captured_nut_pocket",
+          "mode": "calibration_candidate",
+          "centre_mm": [
+            16,
+            66,
+            2.55
+          ],
+          "nut_axis": [
+            0,
+            0,
+            1
+          ],
+          "entry_from": [
+            1,
+            0,
+            0
+          ],
+          "AF_mm": 5.5,
+          "depth_Z_mm": 2.3,
+          "pocket_Z_interval_mm": [
+            1.4,
+            3.7
+          ],
+          "nominal_nut_AF_mm": 5,
+          "nominal_nut_thickness_mm": 2,
+          "clearance_per_flat_mm": 0.25,
+          "hole_diameter_mm": 2.8,
+          "closed_roof_thickness_over_hole_mm": 1.5,
+          "original_world_axis_mm": [
+            -62,
+            -53
+          ],
+          "profile_translation_from_source_Z_mm": 17,
+          "note": "Pocket Z maps actual -15.6..-13.3 plus17. Coupon roof shortened from original17-high post, pocket and entry section retained."
+        },
+        {
+          "id": "C16-F05",
+          "kind": "M2p5_printed_captured_nut_pocket",
+          "mode": "calibration_candidate",
+          "centre_mm": [
+            16,
+            82,
+            2.55
+          ],
+          "nut_axis": [
+            0,
+            0,
+            1
+          ],
+          "entry_from": [
+            1,
+            0,
+            0
+          ],
+          "AF_mm": 5.6,
+          "depth_Z_mm": 2.3,
+          "pocket_Z_interval_mm": [
+            1.4,
+            3.7
+          ],
+          "nominal_nut_AF_mm": 5,
+          "nominal_nut_thickness_mm": 2,
+          "clearance_per_flat_mm": 0.3,
+          "hole_diameter_mm": 2.8,
+          "closed_roof_thickness_over_hole_mm": 1.5,
+          "original_world_axis_mm": [
+            -62,
+            -53
+          ],
+          "profile_translation_from_source_Z_mm": 17,
+          "note": "Pocket Z maps actual -15.6..-13.3 plus17. Coupon roof shortened from original17-high post, pocket and entry section retained."
+        },
+        {
+          "id": "C16-F06",
+          "kind": "M2p5_printed_captured_nut_pocket",
+          "mode": "calibration_candidate",
+          "centre_mm": [
+            16,
+            98,
+            2.55
+          ],
+          "nut_axis": [
+            0,
+            0,
+            1
+          ],
+          "entry_from": [
+            1,
+            0,
+            0
+          ],
+          "AF_mm": 5.8,
+          "depth_Z_mm": 2.3,
+          "pocket_Z_interval_mm": [
+            1.4,
+            3.7
+          ],
+          "nominal_nut_AF_mm": 5,
+          "nominal_nut_thickness_mm": 2,
+          "clearance_per_flat_mm": 0.4,
+          "hole_diameter_mm": 2.8,
+          "closed_roof_thickness_over_hole_mm": 1.5,
+          "original_world_axis_mm": [
+            -62,
+            -53
+          ],
+          "profile_translation_from_source_Z_mm": 17,
+          "note": "Pocket Z maps actual -15.6..-13.3 plus17. Coupon roof shortened from original17-high post, pocket and entry section retained."
+        }
+      ],
+      "note": "Baseline AF5.2 is only .1 per flat and may bind. Largest AF5.8 exceeds AF5 nut corner diameter5.7735: may lose antirotation. No printed threads."
+    },
+    {
+      "id": "C17",
+      "name": "M2p5_cover_countersink",
+      "role": "polymer_screw_clearance_coupon",
+      "step": {
+        "path": "output/C17_M2p5_cover_countersink.step",
+        "sha256": "5786fffb455dc774de39e38056738216c9907ca857037db7a78819118f4acd77"
+      },
+      "stl": {
+        "path": "output/C17_M2p5_cover_countersink.stl",
+        "sha256": "73862e6b66d194d74835734cbbd436f79b408a2a420c67cc48015af6e51c66b6"
+      },
+      "volume_cad_mm3": 6316.460277597759,
+      "volume_stl_mm3": 6316.61606624222,
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          112.0,
+          29.0,
+          2.0
+        ]
+      ],
+      "STEP_valid": true,
+      "STEP_solids": 1,
+      "STL_watertight": true,
+      "STL_components": 1,
+      "features": [
+        {
+          "id": "C17-F01",
+          "kind": "M2p5_90deg_countersink",
+          "mode": "current_baseline",
+          "centre_lower_face_mm": [
+            16,
+            19,
+            0
+          ],
+          "axis_into_plate": [
+            0,
+            0,
+            1
+          ],
+          "plate_thickness_mm": 2,
+          "through_diameter_mm": 2.8,
+          "mouth_diameter_mm": 5.2,
+          "mouth_cyl_depth_mm": 0.25,
+          "cone_height_mm": 1.2000000000000002,
+          "cone_included_angle_deg": 90,
+          "body_radial_clearance_mm": 0.1499999999999999,
+          "head_radial_clearance_mm": 0.10000000000000009,
+          "nominal_metal_head_OD_mm": 5,
+          "nominal_metal_shank_OD_mm": 2.5,
+          "source_lower_face_Z_mm": -19
+        },
+        {
+          "id": "C17-F02",
+          "kind": "M2p5_90deg_countersink",
+          "mode": "calibration_candidate",
+          "centre_lower_face_mm": [
+            32,
+            19,
+            0
+          ],
+          "axis_into_plate": [
+            0,
+            0,
+            1
+          ],
+          "plate_thickness_mm": 2,
+          "through_diameter_mm": 2.8,
+          "mouth_diameter_mm": 5.3,
+          "mouth_cyl_depth_mm": 0.25,
+          "cone_height_mm": 1.25,
+          "cone_included_angle_deg": 90,
+          "body_radial_clearance_mm": 0.1499999999999999,
+          "head_radial_clearance_mm": 0.1499999999999999,
+          "nominal_metal_head_OD_mm": 5,
+          "nominal_metal_shank_OD_mm": 2.5,
+          "source_lower_face_Z_mm": -19
+        },
+        {
+          "id": "C17-F03",
+          "kind": "M2p5_90deg_countersink",
+          "mode": "calibration_candidate",
+          "centre_lower_face_mm": [
+            48,
+            19,
+            0
+          ],
+          "axis_into_plate": [
+            0,
+            0,
+            1
+          ],
+          "plate_thickness_mm": 2,
+          "through_diameter_mm": 2.9,
+          "mouth_diameter_mm": 5.4,
+          "mouth_cyl_depth_mm": 0.25,
+          "cone_height_mm": 1.2500000000000002,
+          "cone_included_angle_deg": 90,
+          "body_radial_clearance_mm": 0.19999999999999996,
+          "head_radial_clearance_mm": 0.20000000000000018,
+          "nominal_metal_head_OD_mm": 5,
+          "nominal_metal_shank_OD_mm": 2.5,
+          "source_lower_face_Z_mm": -19
+        },
+        {
+          "id": "C17-F04",
+          "kind": "M2p5_90deg_countersink",
+          "mode": "calibration_candidate",
+          "centre_lower_face_mm": [
+            64,
+            19,
+            0
+          ],
+          "axis_into_plate": [
+            0,
+            0,
+            1
+          ],
+          "plate_thickness_mm": 2,
+          "through_diameter_mm": 3.0,
+          "mouth_diameter_mm": 5.5,
+          "mouth_cyl_depth_mm": 0.25,
+          "cone_height_mm": 1.25,
+          "cone_included_angle_deg": 90,
+          "body_radial_clearance_mm": 0.25,
+          "head_radial_clearance_mm": 0.25,
+          "nominal_metal_head_OD_mm": 5,
+          "nominal_metal_shank_OD_mm": 2.5,
+          "source_lower_face_Z_mm": -19
+        },
+        {
+          "id": "C17-F05",
+          "kind": "M2p5_90deg_countersink",
+          "mode": "calibration_candidate",
+          "centre_lower_face_mm": [
+            80,
+            19,
+            0
+          ],
+          "axis_into_plate": [
+            0,
+            0,
+            1
+          ],
+          "plate_thickness_mm": 2,
+          "through_diameter_mm": 3.1,
+          "mouth_diameter_mm": 5.6,
+          "mouth_cyl_depth_mm": 0.25,
+          "cone_height_mm": 1.2499999999999998,
+          "cone_included_angle_deg": 90,
+          "body_radial_clearance_mm": 0.30000000000000004,
+          "head_radial_clearance_mm": 0.2999999999999998,
+          "nominal_metal_head_OD_mm": 5,
+          "nominal_metal_shank_OD_mm": 2.5,
+          "source_lower_face_Z_mm": -19
+        },
+        {
+          "id": "C17-F06",
+          "kind": "M2p5_90deg_countersink",
+          "mode": "calibration_candidate",
+          "centre_lower_face_mm": [
+            96,
+            19,
+            0
+          ],
+          "axis_into_plate": [
+            0,
+            0,
+            1
+          ],
+          "plate_thickness_mm": 2,
+          "through_diameter_mm": 3.3,
+          "mouth_diameter_mm": 5.8,
+          "mouth_cyl_depth_mm": 0.25,
+          "cone_height_mm": 1.25,
+          "cone_included_angle_deg": 90,
+          "body_radial_clearance_mm": 0.3999999999999999,
+          "head_radial_clearance_mm": 0.3999999999999999,
+          "nominal_metal_head_OD_mm": 5,
+          "nominal_metal_shank_OD_mm": 2.5,
+          "source_lower_face_Z_mm": -19
+        }
+      ],
+      "note": "Actual baseline keeps unequal body .15/head .10 radial clearances. Inspect flushness and remaining annular material; do not substitute a cylindrical head pocket."
+    },
+    {
+      "id": "C18",
+      "name": "M3_root_access_gauge",
+      "role": "mixed_interface_clearance_gauge_NO_LOAD",
+      "step": {
+        "path": "output/C18_M3_root_access_gauge.step",
+        "sha256": "d2666110f8c21dde55d6b8d6c806d943f6c09086a0df58f6cc2d535bc14fd1dd"
+      },
+      "stl": {
+        "path": "output/C18_M3_root_access_gauge.stl",
+        "sha256": "a36f02705c6f64715ea01b2ea3e957abd61a323521ff115bbf96f21d6d1c3758"
+      },
+      "volume_cad_mm3": 8027.999128121029,
+      "volume_stl_mm3": 8028.062934254536,
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          72.0,
+          38.0,
+          3.0
+        ]
+      ],
+      "STEP_valid": true,
+      "STEP_solids": 1,
+      "STL_watertight": true,
+      "STL_components": 1,
+      "features": [
+        {
+          "id": "C18-F01",
+          "kind": "steel_M3_shank_hole_gauge",
+          "centre_mm": [
+            20,
+            24,
+            0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "diameter_mm": 3.4,
+          "depth_mm": 3,
+          "real_functional_thickness_mm": 12,
+          "thickness_not_reproduced": true,
+          "mating_head_diameter_mm": null,
+          "mating_washer_OD_mm": null
+        },
+        {
+          "id": "C18-F02",
+          "kind": "printed_cover_cap_tool_opening",
+          "centre_mm": [
+            40,
+            24,
+            0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "diameter_mm": 6.6,
+          "depth_mm": 3,
+          "real_functional_thickness_mm": 2,
+          "thickness_not_reproduced": true,
+          "mating_head_diameter_mm": 5.5,
+          "mating_washer_OD_mm": 6
+        },
+        {
+          "id": "C18-F03",
+          "kind": "metal_washer_ID_gauge",
+          "centre_mm": [
+            60,
+            24,
+            0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "diameter_mm": 3.2,
+          "depth_mm": 3,
+          "real_functional_thickness_mm": 0.5,
+          "thickness_not_reproduced": true,
+          "mating_head_diameter_mm": null,
+          "mating_washer_OD_mm": null
+        }
+      ],
+      "note": "Only cross-section clearance tested. Resin 3mm gauge does NOT replace 12mm steel, washer bearing, screw preload, full tool path or thread engagement."
+    },
+    {
+      "id": "C19",
+      "name": "M3_steel_nut_profile_gauge",
+      "role": "metal_profile_gauge_NO_LOAD",
+      "step": {
+        "path": "output/C19_M3_steel_nut_profile_gauge.step",
+        "sha256": "9e6ed238679954a1fc444650cb874fe862ae04375d178f325e3b528527e986a5"
+      },
+      "stl": {
+        "path": "output/C19_M3_steel_nut_profile_gauge.stl",
+        "sha256": "4898a4a169ffb0b51823eebb8e9e0e08b67ce63e430a05868e3b69501ae14a15"
+      },
+      "volume_cad_mm3": 5602.509870110128,
+      "volume_stl_mm3": 5602.521246239751,
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          30.0,
+          30.0,
+          6.400000095367432
+        ]
+      ],
+      "STEP_valid": true,
+      "STEP_solids": 1,
+      "STL_watertight": true,
+      "STL_components": 1,
+      "features": [
+        {
+          "id": "C19-F01",
+          "kind": "steel_M3_captured_nut_profile_gauge",
+          "opening_centre_mm": [
+            20,
+            20,
+            0
+          ],
+          "axis_into_part": [
+            0,
+            0,
+            1
+          ],
+          "pocket_AF_mm": 5.8,
+          "depth_mm": 3.4,
+          "through_diameter_mm": 3.4,
+          "nominal_metal_nut_AF_mm": 5.5,
+          "nominal_metal_nut_thickness_mm": 2.4,
+          "clearance_per_flat_mm": 0.15,
+          "nominal_axial_free_space_mm": 1,
+          "source_world_axis_mm": [
+            -67,
+            -30
+          ],
+          "source_steel_bottom_Z_mm": -16,
+          "source_bearing_roof_Z_mm": -12.6
+        }
+      ],
+      "note": "Replicates steel pocket shape for actual M3 nut fit only. The real nut bears steel at -12.6; do not use this resin gauge in the base load path."
+    },
+    {
+      "id": "C20",
+      "name": "M3_foot_spacer_opening",
+      "role": "polymer_cover_clearance_coupon",
+      "step": {
+        "path": "output/C20_M3_foot_spacer_opening.step",
+        "sha256": "9ffd856d75a3035e0b52889099cd7e5ce04e945f37854a29853829af1acfb4d1"
+      },
+      "stl": {
+        "path": "output/C20_M3_foot_spacer_opening.stl",
+        "sha256": "8503aee9bdd333507d2955a85a4f4a1599381c6c162fe560fb15efed207a183b"
+      },
+      "volume_cad_mm3": 6223.550279765666,
+      "volume_stl_mm3": 6223.835863213852,
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          112.0,
+          31.0,
+          2.0
+        ]
+      ],
+      "STEP_valid": true,
+      "STEP_solids": 1,
+      "STL_watertight": true,
+      "STL_components": 1,
+      "features": [
+        {
+          "id": "C20-F01",
+          "kind": "printed_cover_spacer_clearance",
+          "mode": "current_baseline",
+          "centre_mm": [
+            16,
+            20,
+            0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "diameter_mm": 8.7,
+          "plate_thickness_mm": 2,
+          "nominal_spacer_OD_mm": 8,
+          "radial_clearance_mm": 0.35,
+          "nominal_hex_head_AF_mm": 5.5,
+          "nominal_hex_corner_diameter_mm": 6.350852961085883,
+          "source_world_axis_mm": [
+            -67,
+            -30
+          ]
+        },
+        {
+          "id": "C20-F02",
+          "kind": "printed_cover_spacer_clearance",
+          "mode": "calibration_candidate",
+          "centre_mm": [
+            32,
+            20,
+            0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "diameter_mm": 8.3,
+          "plate_thickness_mm": 2,
+          "nominal_spacer_OD_mm": 8,
+          "radial_clearance_mm": 0.15,
+          "nominal_hex_head_AF_mm": 5.5,
+          "nominal_hex_corner_diameter_mm": 6.350852961085883,
+          "source_world_axis_mm": [
+            -67,
+            -30
+          ]
+        },
+        {
+          "id": "C20-F03",
+          "kind": "printed_cover_spacer_clearance",
+          "mode": "calibration_candidate",
+          "centre_mm": [
+            48,
+            20,
+            0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "diameter_mm": 8.4,
+          "plate_thickness_mm": 2,
+          "nominal_spacer_OD_mm": 8,
+          "radial_clearance_mm": 0.2,
+          "nominal_hex_head_AF_mm": 5.5,
+          "nominal_hex_corner_diameter_mm": 6.350852961085883,
+          "source_world_axis_mm": [
+            -67,
+            -30
+          ]
+        },
+        {
+          "id": "C20-F04",
+          "kind": "printed_cover_spacer_clearance",
+          "mode": "calibration_candidate",
+          "centre_mm": [
+            64,
+            20,
+            0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "diameter_mm": 8.5,
+          "plate_thickness_mm": 2,
+          "nominal_spacer_OD_mm": 8,
+          "radial_clearance_mm": 0.25,
+          "nominal_hex_head_AF_mm": 5.5,
+          "nominal_hex_corner_diameter_mm": 6.350852961085883,
+          "source_world_axis_mm": [
+            -67,
+            -30
+          ]
+        },
+        {
+          "id": "C20-F05",
+          "kind": "printed_cover_spacer_clearance",
+          "mode": "calibration_candidate",
+          "centre_mm": [
+            80,
+            20,
+            0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "diameter_mm": 8.6,
+          "plate_thickness_mm": 2,
+          "nominal_spacer_OD_mm": 8,
+          "radial_clearance_mm": 0.3,
+          "nominal_hex_head_AF_mm": 5.5,
+          "nominal_hex_corner_diameter_mm": 6.350852961085883,
+          "source_world_axis_mm": [
+            -67,
+            -30
+          ]
+        },
+        {
+          "id": "C20-F06",
+          "kind": "printed_cover_spacer_clearance",
+          "mode": "calibration_candidate",
+          "centre_mm": [
+            96,
+            20,
+            0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "diameter_mm": 8.8,
+          "plate_thickness_mm": 2,
+          "nominal_spacer_OD_mm": 8,
+          "radial_clearance_mm": 0.4,
+          "nominal_hex_head_AF_mm": 5.5,
+          "nominal_hex_corner_diameter_mm": 6.350852961085883,
+          "source_world_axis_mm": [
+            -67,
+            -30
+          ]
+        }
+      ],
+      "note": "Contact must remain metal head→steel spacer→steel plate, not resin cover. Verify real spacer OD, hole size and centre error together; no load claim."
+    }
+  ],
+  "count": 5,
+  "limits": [
+    "Actual fasteners are CAD nominal envelopes, not certified purchased dimensions.",
+    "C18/C19 metal interface gauges cannot demonstrate resin load capacity or authorize replacing steel.",
+    "No frozen production part was changed; calibration choices remain unselected."
+  ]
+}

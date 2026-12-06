@@ -1,0 +1,223 @@
+{
+  "revision": "H7-batch-acceptance-01",
+  "client_date": "2026-12-06",
+  "created_utc": "2026-12-06T12:37:04.635988+00:00",
+  "batch_work_status": "COMPLETE_WITH_OPEN_PRODUCT_ISSUES",
+  "engineering_review_batch_complete": true,
+  "product_manufacturing_release": false,
+  "physical_tests_performed": false,
+  "criteria": [
+    {
+      "id": "H7-LOOK-01",
+      "status": "PASS_UNCHANGED",
+      "result": "19 polymer part sources unchanged; accepted H6T tail R4 retained. No body/face/hair/skirt geometry rescaled.",
+      "evidence": [
+        "process",
+        "user_acceptance"
+      ]
+    },
+    {
+      "id": "H7-TOL-01",
+      "status": "PASS_ANALYSIS_WITH_FIT_RISK",
+      "result": "45 conservative pin/hole/coating scenarios. Existing 0.15 mm radial gap can become -0.10 mm before coating under general error bounds. No measured compensation selected.",
+      "evidence": [
+        "tolerance"
+      ]
+    },
+    {
+      "id": "H7-TRIAL-01",
+      "status": "PASS_FILE_GEOMETRY_ONLY",
+      "result": "15 STEP and 15 single closed STL; 66 feature groups; 683 independent checks passed. Actual H6 paired-pin pitch/length/depth bound to source geometry.",
+      "evidence": [
+        "print_manifest",
+        "coupon_base",
+        "coupon_addendum"
+      ]
+    },
+    {
+      "id": "H7-PROC-01",
+      "status": "PROPOSAL_COMPLETE_NOT_PRINT_QUALIFIED",
+      "result": "19 part-specific process proposals; 128 identity/field checks passed. Actual supports/slicing, per-cavity drains and finished-part dimensional acceptance remain open.",
+      "evidence": [
+        "process"
+      ]
+    },
+    {
+      "id": "H7-PWR-01",
+      "status": "PASS_NUMERICAL_REVIEW_ONLY",
+      "result": "12 positive-copper/output networks, 1692 solved segments, 883 nodes; 623 actual power traces bound to CAM. No deterministic immediate DC widening requirement found under declared loads. Ground/thermal/transient/physical results not inferred.",
+      "evidence": [
+        "power",
+        "power_source"
+      ]
+    },
+    {
+      "id": "H7-SIG-01",
+      "status": "REVIEW_COMPLETE_FINDINGS_OPEN",
+      "result": "USB non-paired segment and 5.33–5.48 mm source-branch mismatch remain; Audio MCLK/MIC2 same-layer proximity about 6.061 mm remains. Fixed-neighbour bounded USB search rejected all 27 candidates.",
+      "evidence": [
+        "signal_source",
+        "h1f_manifest"
+      ]
+    },
+    {
+      "id": "H7-ECAD-01",
+      "status": "PASS_SIX_RETURN_VIAS_ONLY",
+      "result": "H1F Main saved/reopened DRC0; exactly six GND vias added. 102 independent scoped checks passed; nearest-GND maximum across eight USB vias 3.313→1.800 mm. No SI/EMC/impedance release.",
+      "evidence": [
+        "h1f_native",
+        "h1f_independent",
+        "h1f_manifest"
+      ]
+    }
+  ],
+  "open_issues": [
+    {
+      "id": "H7-OPEN-01",
+      "item": "USB pairing / reference-plane gaps / controlled impedance",
+      "next": "Replan the bounded local corridor including necessary neighbouring copper; verify real native and CAM. Factory 90 Ω remains pending."
+    },
+    {
+      "id": "H7-OPEN-02",
+      "item": "Audio MCLK / MIC2 coupling risk",
+      "next": "Separate the existing same-layer near-parallel section by a real local reroute; do not infer shielding between L3/L4."
+    },
+    {
+      "id": "H7-OPEN-03",
+      "item": "Real process compensation",
+      "next": "Use actual same-batch resin/machine/cure/paint trial measurements at days1/3/7; adjust hidden mating faces only after evidence."
+    },
+    {
+      "id": "H7-OPEN-04",
+      "item": "Finished-part production readiness",
+      "next": "Add 19-part datums/measurement limits, M2.5/M3 base trials, actual support/slicing and per-cavity cleaning/drain evidence."
+    },
+    {
+      "id": "H7-OPEN-05",
+      "item": "Factory process and physical performance",
+      "next": "Confirm stackup/impedance/via fill/stencil/material; physical power, temperature, acoustics, voice latency and stability remain under original criteria."
+    }
+  ],
+  "source_bindings": {
+    "print_manifest": {
+      "path": "mechanical/H7-print-prep/delivery-manifest.json",
+      "sha256": "f6e58b40b1292a1fe47e0981133287ac6a8fa31e17caa71eff4d48bdadb67da5"
+    },
+    "coupon_base": {
+      "path": "verification/h7/coupons-independent.json",
+      "sha256": "bf16270a822a085f00620b1fafceb78d111caf8a3858fb7799c8147866bdc0c3"
+    },
+    "coupon_addendum": {
+      "path": "verification/h7/coupon-addendum-independent.json",
+      "sha256": "8436bbae84c739be4b4fb330258b32bc14462f77950909cdce1468a957801f85"
+    },
+    "process": {
+      "path": "verification/h7/process-plan-independent-v2.json",
+      "sha256": "75b04ac24587a506fcbaaa54c8d53dd9a146b3b39531d6ea00feca067f658f86"
+    },
+    "tolerance": {
+      "path": "verification/h7/tolerance-budget-independent.json",
+      "sha256": "3644187c8d05f651e2e05bb54b0696e79ee6b543fa2c01656f5ec61328147e83"
+    },
+    "power": {
+      "path": "verification/h7/power-consistency-independent.json",
+      "sha256": "aff5994591d16150e5723d3116049c18002e93c8db6ca1cd1ec960daeeb6918c"
+    },
+    "power_source": {
+      "path": "verification/h7/power/power-review-manifest.json",
+      "sha256": "c53fb5050635fce5f3708ca732306a5417ac36c1ad122ad7b184c632dd68b249"
+    },
+    "signal_source": {
+      "path": "verification/h7/signal/source-review-manifest.json",
+      "sha256": "250f5910b6ad67066201c47fb0f111428a834977291e2d870610f4ec65e9222d"
+    },
+    "h1f_native": {
+      "path": "verification/h1f/final-native-delta-and-inheritance-v2.json",
+      "sha256": "d125e2076f754aa7f8935630826c1055a3acbf52aa295cc0d5fdba9f5451e997"
+    },
+    "h1f_independent": {
+      "path": "verification/h7/signal/H1F-return-vias-independent.json",
+      "sha256": "5dc3dd57becc63f88d9911bc0efe92a24b125649af459e1176d1a9d58e7dc9b5"
+    },
+    "h1f_mask_paste": {
+      "path": "verification/h7/signal/H1F-mask-paste-inheritance-independent.json",
+      "sha256": "d851ec107018f2eb43f3beb2ef1f2fe636f2b5b7c7ca25114babb3202f88708c"
+    },
+    "h1f_review_manifest": {
+      "path": "verification/h7/signal/H1F-return-review-manifest.json",
+      "sha256": "91e52416dea6b085a34165e583fba26e099a12dbd734f8c72102b5258738609f"
+    },
+    "h1f_manifest": {
+      "path": "verification/h1f/H1F-delivery-manifest.json",
+      "sha256": "e8152409ccf40741051faeea7d624c2b087719af7fc091f51e072812e3c309ca"
+    },
+    "input_baseline": {
+      "path": "verification/h7/input-baseline.json",
+      "sha256": "e8c3ed4c55fc31fe67926465b5746dee56c67febc9f3789702bd39b0a645ff4d"
+    },
+    "user_acceptance": {
+      "path": "requirements/h7-user-authorization.json",
+      "sha256": "599b4125c490755e539b52179b6acac20b7b55b39add0e66f3279c22906bf619"
+    }
+  },
+  "original_34_ids_preserved": [
+    "H0-TOOL-01",
+    "H0-SRC-01",
+    "H0-PART-01",
+    "H0-MECH-01",
+    "H0-IF-01",
+    "H1-SCH-01",
+    "H1-PIN-01",
+    "H1-PWR-01",
+    "H1-AUD-01",
+    "H1-ERC-01",
+    "H2-LAY-01",
+    "H2-DRC-01",
+    "H2-MECH-01",
+    "H3-ENG-01",
+    "H3-LIC-01",
+    "H3-MESH-01",
+    "H3-VIS-01",
+    "HW-DES-01",
+    "HW-DES-02",
+    "HW-DES-03",
+    "HW-DES-04",
+    "HW-DES-05",
+    "HW-DES-06",
+    "H4-PKG-01",
+    "H4-JLC-01",
+    "F1-FW-01",
+    "F1-NET-01",
+    "HW-PWR-01",
+    "HW-THM-01",
+    "HW-AUD-01",
+    "HW-WAKE-01",
+    "HW-LAT-01",
+    "HW-MECH-01",
+    "HW-SYS-01"
+  ],
+  "original_manual_ids_preserved": [
+    "MAN-AI-03",
+    "MAN-AI-06",
+    "MAN-AI-07",
+    "MAN-AI-09",
+    "MAN-OPS-01",
+    "MAN-OPS-02",
+    "MAN-OPS-05",
+    "MAN-VIS-04"
+  ],
+  "historical_evidence_corrections": [
+    {
+      "retained": "verification/h7/process-plan-independent.json",
+      "current": "verification/h7/process-plan-independent-v2.json",
+      "reason": "First checker used pre-addendum process-plan hash. Final frozen manifest binding passes; source geometry did not change."
+    },
+    {
+      "retained": "verification/h1f/final-native-delta-and-inheritance.json",
+      "current": "verification/h1f/final-native-delta-and-inheritance-v2.json",
+      "reason": "Raw netlist projectId differs for new project. Only this explicit metadata field excluded; all functional JSON fields strictly identical."
+    }
+  ],
+  "post_package_evidence": "verification/h7/package-validation.json",
+  "next_plan": "requirements/h7-next-batch-plan.md"
+}

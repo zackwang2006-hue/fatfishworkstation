@@ -1,0 +1,57 @@
+{
+  "purpose": "Preserve failed intermediate checks; later geometry supersedes these, never erase the findings.",
+  "iterations": [
+    {
+      "id": "I1a",
+      "status": "failed",
+      "finding": "STEP readback volume tolerance too strict for cup; shape remained valid one solid. Threshold revised to max0.01mm3 or5e-5 relative, no geometry repair claimed."
+    },
+    {
+      "id": "I1b",
+      "status": "failed",
+      "physical_overlap_pairs": 22,
+      "findings": [
+        "Frame/PCB86.4mm3",
+        "Frame/cover1051.6237mm3",
+        "Frame/bezel1125.8121mm3",
+        "J2 mate/J3 broad reservation58.5mm3",
+        "Cup/bezel181.837mm3",
+        "Nominal thread reference volumes intersected by construction"
+      ]
+    },
+    {
+      "id": "I1c",
+      "status": "failed",
+      "physical_overlap_pairs": 4,
+      "findings": [
+        {
+          "a": "MainPCB",
+          "b": "carrier",
+          "volume_mm3": 115.2
+        },
+        {
+          "a": "J2female",
+          "b": "carrier",
+          "volume_mm3": 523.9607625
+        },
+        {
+          "a": "J3broadreservation",
+          "b": "carrier",
+          "volume_mm3": 18
+        },
+        {
+          "a": "J2female",
+          "b": "J3broadreservation",
+          "volume_mm3": 58.5
+        }
+      ],
+      "resolution": "Rear block moved toY42..48, real cover opening; J3 box revised using official JST nominal mating size plus engineering allowance, wire bend remains pending; no native PCB placement falsely moved."
+    },
+    {
+      "id": "I1d",
+      "status": "failed_then_corrected",
+      "finding": "After adding actual speaker clamp screws, two screw heads intersected the service bezel by7.9310822458mm3 each.",
+      "resolution": "Added real head and tool pockets through the rear bezel. Final62-part CAD has zero listed physical overlaps; source SHA1276f1df867b2cb2372fb2f803aade4fa1bdb9067774b67e23248a13651e5900."
+    }
+  ]
+}

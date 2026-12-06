@@ -1,0 +1,97 @@
+{
+  "status": "H4_SLIM_VISUAL_AND_ENGINEERING_SUBSET_REVIEW_CANDIDATE_NOT_MANUFACTURE_RELEASE",
+  "created_utc": "2026-12-05T17:06:01.881512+00:00",
+  "current_files": [
+    {
+      "path": "README.md",
+      "bytes": 5192,
+      "sha256": "65f063a073b9b394abe5dc127988a7e5f25ae98f8755276c4dd193cfd82e6f17"
+    },
+    {
+      "path": "output/Jingjing_H4_slim_review_candidate.blend",
+      "bytes": 41231110,
+      "sha256": "390cd7949458fe62fb5e5dff0e913cca08af51dd17c3aec54ba142f436e6ba38"
+    },
+    {
+      "path": "output/Jingjing_H4_slim_review_candidate.glb",
+      "bytes": 113824864,
+      "sha256": "30fdf87d643bcc8eeb98c4e0e683e95770cd8ca1aa9db58f2d843df13abece53"
+    },
+    {
+      "path": "preview/H4_front.png",
+      "bytes": 1025772,
+      "sha256": "50d1880fdad29cf26a830b2ed2de1313645bde2cbe6ff2454209ca4615ee6b94"
+    },
+    {
+      "path": "preview/H4_rear.png",
+      "bytes": 991304,
+      "sha256": "5bc68cb7b665abfb8f40a0afa5f095be94df6d8cd659f464725269800fb03534"
+    },
+    {
+      "path": "preview/H4_side.png",
+      "bytes": 987239,
+      "sha256": "3f38675daef1685031145ba07986f2bf69f520b1be72dc73431f862696dd73e8"
+    },
+    {
+      "path": "preview/H4_internal.png",
+      "bytes": 777105,
+      "sha256": "fb776aaa197763da55f628b14ca67aa5e1029855749c331f27e820c39b6a64e8"
+    },
+    {
+      "path": "evidence/final-H4-readback.json",
+      "bytes": 16202,
+      "sha256": "5c95e21230ebf8df23c1989ab888d52ecd9189fc98259c1823ad84822302c9cd"
+    },
+    {
+      "path": "evidence/H4-source-assembly.json",
+      "bytes": 30396,
+      "sha256": "5498886c44c2e4e48d77aeb1bddf71fbced5256d0a87ed66830dea34df3a8971"
+    },
+    {
+      "path": "evidence/removable-frame-clearance-repair.json",
+      "bytes": 1608,
+      "sha256": "735ca3ee9576a33892b92f4093a649aa160b5d0a167979d49754b536b6a6e857"
+    },
+    {
+      "path": "evidence/final_H4_source_meshes_mm.npz",
+      "bytes": 3352495,
+      "sha256": "dae77d2d80c5c3deee53b24c6ea3677f936074b02b5083cd0477df77a43a4887"
+    }
+  ],
+  "current_closed_STL_parts": [
+    {
+      "file": "output\\SKIN_H4_curved_perforated_cover_with_duct.stl",
+      "sha256": "70419caa4cbe116d135c461044d87bab202023dc414cf3e55785d75a0272f47a",
+      "faces": 55072,
+      "volume_mm3": 8966.278406324962,
+      "closed_boundary_components": 1,
+      "discarded_zero_volume_boundaries": 0
+    },
+    {
+      "file": "output\\SKIN_H4_fixed_curved_lip_with_seats.stl",
+      "sha256": "ae237ae45b6bc82bfc9441e4a8f95670f5fe61bb527c9c51fb1099d5cb4d680f",
+      "faces": 13464,
+      "volume_mm3": 1822.9464461737343,
+      "closed_boundary_components": 1,
+      "discarded_zero_volume_boundaries": 0
+    }
+  ],
+  "saved_scene_meshes": 324,
+  "source_meshes": 66,
+  "engineering_instances": 258,
+  "source_64_meshes_geometry_topology_UV_identical_after_scale": true,
+  "historical_failed_candidate": "evidence/history-exposed-microphone",
+  "visual_review": "Root/model-agent preview inspection only; user appearance acceptance pending.",
+  "independent_review_reference": "../../../verification/h4-slim/",
+  "limits": [
+    "Author skins remain open/multilayer and are not a complete printable housing.",
+    "Closed service cover/lip/duct are real solids; other source joins, leg attachment and cavity finishing remain production tasks.",
+    "Mic clip retention, material/tolerance, full acoustic/thermal/RF/strength tests remain pending.",
+    "Native components use explicit actual/allocated envelopes; PCB routing not complete.",
+    "Microphone actual spacing33.810mm belowrecommended40-65mm; nearbyBodyinterceptsouteraxisat5.076/5.079mm, acoustic validation pending.",
+    "Pressureframe removal and complete service path use independent bound-source reports; not inferred from static fit.",
+    "Open author skin edges and frame attachment mean not a printable finished housing."
+  ],
+  "source_attribution_reference": "../../source/PROVENANCE.md",
+  "license_reference": "../../source/tegnike-LICENSE-CC-BY-NC-SA-4.0.txt"
+}

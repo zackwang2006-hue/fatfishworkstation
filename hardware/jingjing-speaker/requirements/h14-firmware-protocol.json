@@ -1,0 +1,90 @@
+{
+  "schema": "H14-device-wire-v1",
+  "byte_order": "little-endian",
+  "transport": "HTTPS mutual TLS; POST application/octet-stream; no redirects or retries",
+  "common": {
+    "magic": {
+      "offset": 0,
+      "bytes": 4
+    },
+    "version": {
+      "offset": 4,
+      "bytes": 1,
+      "value": 1
+    },
+    "intent": {
+      "offset": 5,
+      "bytes": 1,
+      "value": 0
+    },
+    "reserved": {
+      "offset": 6,
+      "bytes": 2,
+      "value": 0
+    },
+    "session": {
+      "offset": 8,
+      "bytes": 4,
+      "nonzero": true
+    },
+    "generation": {
+      "offset": 12,
+      "bytes": 4,
+      "nonzero": true
+    }
+  },
+  "messages": {
+    "/device/session": {
+      "magic": "H14S",
+      "bytes": 24,
+      "offset16": "target_samples uint32 1600..16000",
+      "offset20": "rate uint32 =16000",
+      "ack_kind": 1,
+      "ack_sequence": 0,
+      "ack_samples": "target_samples"
+    },
+    "/device/frame": {
+      "magic": "H13F",
+      "definition": "unchanged H13 frame (20-byte header+2*count)",
+      "ack_kind": 2,
+      "ack_sequence": "frame sequence",
+      "ack_samples": "frame sample_count"
+    },
+    "/device/end": {
+      "magic": "H14E",
+      "bytes": 24,
+      "offset16": "total_frames uint32",
+      "offset20": "total_samples uint32",
+      "ack_kind": 3,
+      "ack_sequence": "total_frames",
+      "ack_samples": "total_samples",
+      "intent": "0 only on firmware; no automatic transcribe"
+    },
+    "/device/cancel": {
+      "magic": "H14C",
+      "bytes": 16,
+      "ack_kind": 4,
+      "ack_sequence": 0,
+      "ack_samples": 0,
+      "semantics": "best effort local revoke does not wait for remote confirmation"
+    }
+  },
+  "receipt": {
+    "magic": "H14A",
+    "bytes": 24,
+    "version_offset4": 1,
+    "kind_offset5": "1/2/3/4",
+    "status_offset6": "uint16 must0",
+    "session_offset8": "uint32 echo",
+    "generation_offset12": "uint32 echo",
+    "sequence_offset16": "uint32 exact per operation",
+    "sample_count_offset20": "uint32 exact per operation"
+  },
+  "fixtures_container": "2-byte LE record length followed by record payload, repeated; envelope is fixture-only, NOT HTTP body",
+  "bounds": {
+    "queue_slots": 8,
+    "max_record_bytes": 660,
+    "one_inflight_request": true,
+    "receipt_bytes_exact": 24
+  }
+}

@@ -1,0 +1,9 @@
+"""Only enlarge the hidden underside mute-slot inner edge for the verified Main -Y0.5mm service nudge."""
+from pathlib import Path
+import trimesh,numpy as np,json,hashlib,shutil,manifold3d as md
+R=Path(__file__).resolve().parent;p=R/'output/H5_skirt_shell_clearance.stl';H=R/'evidence/history-mute-nudge';H.mkdir(exist_ok=True);backup=H/'skirt_before_mute_nudge.stl'
+if not backup.exists():shutil.copy2(p,backup)
+m=trimesh.load_mesh(backup);lo=np.array([-19.,19.25,75.8]);hi=np.array([-6.,24.95,89.]);cut=trimesh.creation.box(hi-lo,transform=trimesh.transformations.translation_matrix((hi+lo)/2))
+def man(a):return md.Manifold(md.Mesh64(np.ascontiguousarray(a.vertices,dtype=np.float64),np.ascontiguousarray(a.faces,dtype=np.uint64)))
+removed=md.Manifold.batch_boolean([man(m),man(cut)],md.OpType.Intersect);q=md.Manifold.batch_boolean([man(m),man(cut)],md.OpType.Subtract).simplify(.003).to_mesh64();out=trimesh.Trimesh(q.vert_properties[:,:3],q.tri_verts,process=False);out.merge_vertices(digits_vertex=10);out.export(p,file_type='stl_ascii');out=trimesh.load_mesh(p,process=True);assert out.is_volume and len(out.split(only_watertight=False))==1
+(R/'evidence/mute-nudge-access-repair.json').write_text(json.dumps({'status':'HIDDEN_MUTE_SLOT_INNER_EDGE_CLEARED_FOR_MAIN_SERVICE_NUDGE','before_sha256':hashlib.sha256(backup.read_bytes()).hexdigest(),'skirt_sha256':hashlib.sha256(p.read_bytes()).hexdigest(),'removed_volume_mm3':float(removed.volume()),'cut_bounds_mm':[lo.tolist(),hi.tolist()],'final_volume_mm3':float(out.volume),'closed_components':1,'limits':['Full Main path verified independently; no claim of finger/tool/cable parking accessibility.','No source leg geometry altered.']},indent=2));print('MUTE_NUDGE_READY',out.volume,removed.volume(),hashlib.sha256(p.read_bytes()).hexdigest())

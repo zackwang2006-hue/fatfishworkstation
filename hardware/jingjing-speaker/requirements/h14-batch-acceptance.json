@@ -1,0 +1,119 @@
+{
+  "revision": "H14-batch-acceptance-01",
+  "client_date": "2026-12-07",
+  "status": "COMPLETE_WITH_OPEN_PRODUCT_ISSUES",
+  "engineering_file_batch_complete": true,
+  "physical_tests_performed": false,
+  "manufacturing_release": false,
+  "criteria": [
+    {
+      "id": "H14-MFG-01",
+      "status": "PASS_REVIEW_PACKAGE_WITH_OPEN_FIT_GUARANTEES",
+      "details": "Six cases,8 rendered review drawings,168 blank measurements and132 purchased standard parts specified.1070 source/arithmetic+40 document checks; independent159+33. Axial float, paired locating pins and shim ranges require measured selection; material/tool/thread qualification pending."
+    },
+    {
+      "id": "H14-FW-01",
+      "status": "PASS_REAL_BUILD_AND_HOST_CORE_ONLY",
+      "details": "Real AFE→C framer→8-slot zero-wait queue→dedicated HTTPS worker.2791 stable build inputs,34 artifact/source checks,4 host C programs242804 assertions. Same-context keepalive, fixed24B ACK, cancel/overload/revocation handling; adapter is compiled but not executed on hardware."
+    },
+    {
+      "id": "H14-AUTH-01",
+      "status": "PASS39_REAL_LOOPBACK_MTLS_TESTS_ONLY",
+      "details": "12 sequential rotations with real requests,64 certificate-history boundary, pool retirement/refcount reclamation, old adoption races, revoke/renew, single-flight+cancel, keepalive and byte-exact C fixtures.108 listeners closed;4 synthetic provider calls in inherited explicit JSON tests;binaryend0 no provider."
+    },
+    {
+      "id": "H14-REVIEW-01",
+      "status": "PASS_TWO_REPORTED_PROTOCOL_REPAIRS",
+      "details": "Independent reviewer reproduced high-bit magic and mixed-protocol adoption issues. Byte equality and immutable protocol mode fixed them;2/2 independent replay. Later reconstructed exact intermediate source matches recorded failure SHA; original evidence caveat preserved."
+    },
+    {
+      "id": "H14-LOOK-01",
+      "status": "PASS13_FROZEN_CHARACTER_REFERENCES",
+      "details": "Character,tail,H9 engineering assembly,H1G native PCB,H10 manufacturing and H13 jig CAD unchanged."
+    },
+    {
+      "id": "H14-HISTORY-01",
+      "status": "FINAL_ARCHIVE_GATE_RECORDED_SEPARATELY",
+      "details": "4129 previous inputs,34 original criteria and8 MAN IDs retained. Archive status/CRC/every-member SHA recorded in package-validation, published last."
+    }
+  ],
+  "source_bindings": [
+    {
+      "path": "verification/h14/manufacturing/delivery-manifest.json",
+      "sha256": "db80555ea2f9b3c4fc142f369f27c25dce1dd91c44ef187cb9b056653c50f1c8",
+      "bytes": 240046
+    },
+    {
+      "path": "verification/h14/independent/independent-review-manifest.json",
+      "sha256": "ab73f6025c1745fe0f7029ff91e73123fc7c5e9d0a6ee339a18bedce26d6487e",
+      "bytes": 97153
+    },
+    {
+      "path": "verification/h14/firmware/delivery-manifest.json",
+      "sha256": "2ce699b3d47bc98147c819ee1c29fabe2d3e47a9a0237e323159b298cdc9555a",
+      "bytes": 229000
+    },
+    {
+      "path": "verification/h14/auth/delivery-manifest.json",
+      "sha256": "6f33197e2e11859524173cff0f545101aa4f4700de8fa8f0800f0081abbeb272",
+      "bytes": 182922
+    },
+    {
+      "path": "requirements/h14-current-delivery-index.json",
+      "sha256": "1f8d4876397c84b16ac9e30f7bcc9f56d2c48b6ad88d2102d5c631f6872d41a7",
+      "bytes": 10815
+    }
+  ],
+  "original_34_ids_preserved": [
+    "H0-TOOL-01",
+    "H0-SRC-01",
+    "H0-PART-01",
+    "H0-MECH-01",
+    "H0-IF-01",
+    "H1-SCH-01",
+    "H1-PIN-01",
+    "H1-PWR-01",
+    "H1-AUD-01",
+    "H1-ERC-01",
+    "H2-LAY-01",
+    "H2-DRC-01",
+    "H2-MECH-01",
+    "H3-ENG-01",
+    "H3-LIC-01",
+    "H3-MESH-01",
+    "H3-VIS-01",
+    "HW-DES-01",
+    "HW-DES-02",
+    "HW-DES-03",
+    "HW-DES-04",
+    "HW-DES-05",
+    "HW-DES-06",
+    "H4-PKG-01",
+    "H4-JLC-01",
+    "F1-FW-01",
+    "F1-NET-01",
+    "HW-PWR-01",
+    "HW-THM-01",
+    "HW-AUD-01",
+    "HW-WAKE-01",
+    "HW-LAT-01",
+    "HW-MECH-01",
+    "HW-SYS-01"
+  ],
+  "original_manual_ids_preserved": [
+    "MAN-AI-03",
+    "MAN-AI-06",
+    "MAN-AI-07",
+    "MAN-AI-09",
+    "MAN-OPS-01",
+    "MAN-OPS-02",
+    "MAN-OPS-05",
+    "MAN-VIS-04"
+  ],
+  "open_items": [
+    "Supplier NPTH/position and thick monolithic stock contract; measured selected axial/pair/shim fit; actual tool/socket and effective thread engagement.",
+    "ESP32 first-handshake ARMING, actual HTTP adapter execution, Wi-Fi throughput, TLS/AFE heap and cancellation timing.",
+    "Persisted trust/revocation and controlled history-capacity lifecycle, dedicated LAN test listener, production voice-scoped authorization.",
+    "C22 thin tip/process and real power/thermal/acoustic/stability/print/strain acceptance unchanged and pending."
+  ]
+}

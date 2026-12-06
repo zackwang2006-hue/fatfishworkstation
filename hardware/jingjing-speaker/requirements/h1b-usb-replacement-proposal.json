@@ -1,0 +1,102 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-05",
+  "status": "recommended_candidate_not_applied_not_manufacturing_released",
+  "ref": "J1",
+  "old_code": "C49261571",
+  "recommended": {
+    "code": "C5291559",
+    "manufacturer": "GCT",
+    "mpn": "USB4145-03-0230-C",
+    "footprint_basis": "GCT USB4145 A2 2023-01-31 p2",
+    "height_mm": 7.46,
+    "body_width_mm": 8.94,
+    "body_thickness_mm": 3.16,
+    "bottom_full_projection_mm": 4.65,
+    "shell_stake_length_mm": {"nominal": 2.3, "min": 2.1, "max": 2.4},
+    "effective_contact_count": 16,
+    "pins_semantic": {
+      "A1": "GND", "A4": "USB_VBUS_RAW", "A5": "USB_CC1",
+      "A6": "USB_DP_CONN", "A7": "USB_DM_CONN", "A9": "USB_VBUS_RAW", "A12": "GND",
+      "B1": "GND", "B4": "USB_VBUS_RAW", "B5": "USB_CC2",
+      "B6": "USB_DP_CONN", "B7": "USB_DM_CONN", "B9": "USB_VBUS_RAW", "B12": "GND",
+      "SHELL": "GND"
+    },
+    "nc_pins": ["A8", "B8"],
+    "native_pin_aliases": "MUST READ; do not reuse old J1 numeric shell aliases",
+    "collective_VBUS_rating_A": 5,
+    "system_requirement": "unchanged 5V CC3A-only, no PD"
+  },
+  "manufacturer_A2_land_pattern_mm": {
+    "units": "mm",
+    "view": "component side top view; centered; +Y upward",
+    "locator_NPTH": {"diameter": 0.71, "centres": [[-4, 0], [4, 0]]},
+    "shell_PTH": {
+      "slot_L_W": [1.1, 0.6], "copper_L_W": [1.6, 1.1],
+      "centres": [[-4, -1.43], [-4, 1.43], [4, -1.43], [4, 1.43]],
+      "nominal_annular_ring": 0.25,
+      "nominal_copper_to_locator_gap": 0.525,
+      "nominal_slot_to_locator_gap": 0.775
+    },
+    "signal_pad_width": 0.30,
+    "signal_central_pitch": 0.50,
+    "signal_coordinates": "Must compare true native coordinates with A2 p2; not generated here",
+    "layout_drawing_tolerance": 0.05
+  },
+  "manufacturing_gate": {
+    "source": "https://jlcpcb.com/capabilities/pcb-capabilities",
+    "access_date": "2026-12-05",
+    "minimum_NPTH_diameter_mm": 0.5,
+    "plated_slot_min_width_mm": {"two_layer": 0.5, "multilayer": 0.35},
+    "slot_min_length_over_width": 2,
+    "A2_slot_ratio": 1.8333333333333333,
+    "status": "explicit_manufacturing_adaptation_or_fab_review_required",
+    "proposed_project_adaptation_not_applied": {
+      "slot_L_W_mm": [1.2, 0.6],
+      "copper_L_W_mm": [1.7, 1.1],
+      "slot_centres": "unchanged",
+      "NPTH": "unchanged A2 diameter0.71",
+      "nominal_annular_ring_mm": 0.25,
+      "nominal_copper_to_locator_gap_mm": 0.525,
+      "nominal_nearest_outer_SMT_to_shell_copper_x_gap_mm": 0.25,
+      "is_manufacturer_approved": false,
+      "independent_geometry_review": "integration confirmed nominal arithmetic; no manufacturing release",
+      "review_required": ["final hole fit", "solder volume", "native DRC", "CAM slot interpretation", "assembly review"]
+    }
+  },
+  "mechanical_change": {
+    "board_mm": [65, 55, 1.6],
+    "candidate_origin_uv_mm": [15, 15],
+    "side": "B",
+    "entry": "along rear board normal",
+    "old_port_w_mm": -14.6,
+    "candidate_port_w_mm": -9.06,
+    "inward_shift_mm": 5.54,
+    "required": ["rear recess redesign", "plug overmold insertion sweep", "shell support", "A-side PTH solder protrusion keepout"],
+    "native_B_side_transform": "root handles actual native y-mirror compensation; old proposal math unchanged"
+  },
+  "purchase_snapshot": {
+    "url": "https://www.lcsc.com/product-image/C5291559.html",
+    "access_date": "2026-12-05",
+    "direct_visible_stock": 153,
+    "MOQ": 1,
+    "multiple": 1,
+    "not_ordered": true,
+    "inventory_not_reserved": true,
+    "delivery_not_verified": true,
+    "older_conflicting_cached_quantities": [507, 400, 316],
+    "catalog_discrepancy": "12P attribute contradicts 16Pin description and manufacturer. Use A2/native pin audit."
+  },
+  "other_candidates": [
+    {"code": "C5181332", "mpn": "USB4145-03-0170-C", "decision": "deprioritized", "reason": "shell stake min1.50mm may not protrude through 1.6mm board plus thickness tolerance"},
+    {"code": "C3151748", "mpn": "TYPE-C 16PLT-H6.5", "manufacturer": "SHOU HAN", "decision": "not direct replacement for fixed 1.6mm board", "reason": "p2 recommends PCB0.8±0.10mm; stake0.95±0.15mm"}
+  ],
+  "source_files": [
+    {"file": "sources/h1b-usb/USB4145-C5291559.pdf", "sha256": "c38c5977f6123b0178fa25853140c16bb2d8c70808f2203f3ab604ce31d18516"},
+    {"file": "sources/h1b-usb/USB4145-A2-PCN.pdf", "sha256": "3bd65345c7cb355758adae0e06035a8771baadbf274a4e1d5f1eba63a5b19d38"},
+    {"file": "sources/h1b-usb/USB4145-C5181332.pdf", "sha256": "112f394aa08588a4a9866474e3b5c47c128989d022ca74e1b9eb489341e683b1"},
+    {"file": "sources/h1b-usb/C3151748.pdf", "sha256": "6a9bfb41e162ac780e572af15628393e7aa2b122339d3643cded18c2a09294b0"}
+  ],
+  "modified_frozen_or_native": false,
+  "release_gates": ["native footprint and semantic pin map match A2", "resolve slot ratio without waiver", "native DRC has no unapproved errors", "CAM/fabrication review", "rear enclosure and actual plug clearance"]
+}

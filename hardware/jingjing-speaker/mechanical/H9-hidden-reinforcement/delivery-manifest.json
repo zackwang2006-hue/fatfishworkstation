@@ -1,0 +1,2241 @@
+{
+  "status": "FROZEN_H9_INTERNAL_CANDIDATE_WITH_OPEN_PRODUCT_ISSUES",
+  "source_path_base": "project-relative",
+  "file_path_base": "project-relative",
+  "files": [
+    {
+      "path": "mechanical/H9-hidden-reinforcement/build_post_candidate.py",
+      "sha256": "efe6a34c1b944ca0034e2225a58a52a36b86c267eac4325dc319c179486a4131",
+      "bytes": 6306,
+      "role": "author_or_process_evidence"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/build_post_R2_candidate.py",
+      "sha256": "5b28a4a2ef2c7c4fb03fdea0208724d313e4f2cdc67f2e4be1564eeaf4848321",
+      "bytes": 6755,
+      "role": "author_or_process_evidence"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/build_post_R3_terminal_relief.py",
+      "sha256": "389816d69e11292e04413596dd060dc874bec5c1089e2f9779385d4c6015f041",
+      "bytes": 6314,
+      "role": "author_or_process_evidence"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/check_post_candidate.py",
+      "sha256": "2ca1eb1b19d66499033cb10f730906b671367ae31610836fcdda8af9e7e92be2",
+      "bytes": 7488,
+      "role": "author_or_process_evidence"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/check_post_R2_candidate.py",
+      "sha256": "75933e09c9f3bc9bfd8ca0c2912e323bad1e4e540419cb278614761fa5813edc",
+      "bytes": 7694,
+      "role": "author_or_process_evidence"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/check_R3_local.py",
+      "sha256": "b91aafd67c93aba1b0b97b524d3e08705e52c72012b60ed8e99be84ae740aac8",
+      "bytes": 4233,
+      "role": "author_or_process_evidence"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/construction/H9_E01_added_material.step",
+      "sha256": "08203c78e471a1cca60d416fb0549ab058409fe41790295124c94068c2f24f47",
+      "bytes": 167426,
+      "role": "construction_or_failure_evidence_not_print_list"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/construction/H9_E01_added_material.stl",
+      "sha256": "76ca90a2cb79f34e2cdf6c55301b92057fdd7f9c0450bf3f7fa8163471284d82",
+      "bytes": 86484,
+      "role": "construction_or_failure_evidence_not_print_list"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/construction/H9_E01_R2_added_material.step",
+      "sha256": "830cd53347f1507b41d758dec518d0a7bec708f5afced36af88077546552997c",
+      "bytes": 57740,
+      "role": "construction_or_failure_evidence_not_print_list"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/construction/H9_E01_R2_added_material.stl",
+      "sha256": "cbc6d07d19ae5c1b424e9abb4fb75d6c0fb4095400b0b4a6d126179ffbd6395f",
+      "bytes": 39684,
+      "role": "construction_or_failure_evidence_not_print_list"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/construction/H9_post_cheeks_construction.step",
+      "sha256": "3cfa7f7882adec535ed95e8bf3f38435b037143268d6b48abb04a51a8032097d",
+      "bytes": 134182,
+      "role": "construction_or_failure_evidence_not_print_list"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/construction/H9_post_cheeks_construction.stl",
+      "sha256": "6f65c216e9a5b3842de682868638b6afefcee96a61a123e2af7e45c8551c492b",
+      "bytes": 130484,
+      "role": "construction_or_failure_evidence_not_print_list"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/construction/H9_post_inboard_cheeks_R2_construction.step",
+      "sha256": "ca74d4464914d91f965817a392e86f87e8e4efa90e5a8d5638a7563bf794a6b5",
+      "bytes": 66764,
+      "role": "construction_or_failure_evidence_not_print_list"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/construction/H9_post_inboard_cheeks_R2_construction.stl",
+      "sha256": "28c45fc74860b7fe3f370680f03182d4ce8fa9c09142dbc821d9f84e2dec28f8",
+      "bytes": 65284,
+      "role": "construction_or_failure_evidence_not_print_list"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/construction/H9_R2_P02_actual_contact.stl",
+      "sha256": "cfe8b26b0ae06cd6ea960137f511b4f63f6e8abba103001974b28923ac336b7c",
+      "bytes": 36484,
+      "role": "construction_or_failure_evidence_not_print_list"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/construction/H9_R2_P02_contact_00.stl",
+      "sha256": "a9d0513432ad94b65b2d53c129eb24faae8185b3bef19a477f30e550d56fa467",
+      "bytes": 18284,
+      "role": "construction_or_failure_evidence_not_print_list"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/construction/H9_R2_P02_contact_01.stl",
+      "sha256": "4b958bfc6f4e4f1c61ef85b6192ff825fd220fb66c59c84467a77a0590c676cb",
+      "bytes": 18284,
+      "role": "construction_or_failure_evidence_not_print_list"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/construction/H9_R3_removed_terminal_wedges.step",
+      "sha256": "ffc283498ec3a8b0073b1330ffb8c1784707d6e3d7c98c98bdc556d2c78f61d7",
+      "bytes": 56555,
+      "role": "construction_or_failure_evidence_not_print_list"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/construction/H9_R3_removed_terminal_wedges.stl",
+      "sha256": "4e67cd29f7793119adee6f5fdaf8ece66e4927a3856ceadcaaf4736c6eba046f",
+      "bytes": 15284,
+      "role": "construction_or_failure_evidence_not_print_list"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/construction/H9_R3_terminal_negative.step",
+      "sha256": "0e3a6a7e519b5c8b9a890f6678cf4b9ffe9815ae2a54e3ed2e27d24fc78f9939",
+      "bytes": 21023,
+      "role": "construction_or_failure_evidence_not_print_list"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/construction/H9_R3_terminal_negative.stl",
+      "sha256": "795956590c35a9cb0787240063688aa86ce68d9a5697e2baf70de10a0f151001",
+      "bytes": 38884,
+      "role": "construction_or_failure_evidence_not_print_list"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/construction/R3_actual_nut_-8_continuous_entry.step",
+      "sha256": "525f4802c6b2b6be30f5100873f0036760f1e02c9e05ab44fd77d7f0c05cea58",
+      "bytes": 30252,
+      "role": "construction_or_failure_evidence_not_print_list"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/construction/R3_actual_nut_8_continuous_entry.step",
+      "sha256": "c40e82e1dc819d4853f87ff67ab2cdf0575ef26e6306b45778805aa39d2014a1",
+      "bytes": 30026,
+      "role": "construction_or_failure_evidence_not_print_list"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/construction/thermal_trial_added_local.stl",
+      "sha256": "588f2fae32f5e3cd235912557bd2d26d74ffec5926b32d81f28f6e04462ab1f6",
+      "bytes": 4702,
+      "role": "construction_or_failure_evidence_not_print_list"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/construction/thermal_trial_added_material.stl",
+      "sha256": "22d4cc12bc5b696ae021da838442291a43779890d11bea0ae36d878a28866aaf",
+      "bytes": 2193805,
+      "role": "construction_or_failure_evidence_not_print_list"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/construction/thermal_trial_pad.step",
+      "sha256": "4cc20148ed9d5eb5f1788020033d2d4e8a6a3f11d91cf45dae30aeab229c6bac",
+      "bytes": 16129,
+      "role": "construction_or_failure_evidence_not_print_list"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/construction/thermal_trial_pad.stl",
+      "sha256": "e3b90d180f61adb71f01e8031ea64c6469fd45ced239de43ebe6cdfe93c8a279",
+      "bytes": 2576,
+      "role": "construction_or_failure_evidence_not_print_list"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/current-assembly-manifest.json",
+      "sha256": "0ba4e4d273daa978c086dbcdb877f5b388138a411a04a81fc76baf42521d906f",
+      "bytes": 521554,
+      "role": "author_or_process_evidence"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/current-index.json",
+      "sha256": "b37d6d3b1b11a5653db2df591985e98eef9986054da95ae80f65cce51505811f",
+      "bytes": 5817,
+      "role": "author_or_process_evidence"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/diagnose_thermal_edge.py",
+      "sha256": "17a53bfd3fab95488c8f28a7465ece374f82f747f30e526db21fa84b0a3f64e9",
+      "bytes": 6333,
+      "role": "author_or_process_evidence"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/evidence/history/thermal-global-delta-numerical-failure/diagnose_thermal_edge.py",
+      "sha256": "e4f5cdd622eff7901641f37233df442e1ce37498881ca86c5f8bde628a0718a0",
+      "bytes": 6097,
+      "role": "rejected_history_not_current"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/evidence/history/thermal-global-delta-numerical-failure/thermal-edge-constraint.json",
+      "sha256": "5f54a82b4b8f990149f1bce5763cf74ce44f913d427e11201fe5be285fe05a5d",
+      "bytes": 3309,
+      "role": "rejected_history_not_current"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/evidence/post-candidate-author.json",
+      "sha256": "f34d734f27b2c9c37b0da8908238cb2eb90be1192b120b56793c5719f57be0cf",
+      "bytes": 5414,
+      "role": "author_or_process_evidence"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/evidence/post-R1-static-failure.json",
+      "sha256": "6b8e69981ab9e0eba7047cf9aa954b06a4a06bfa12b0244e24182de1e8aa23ff",
+      "bytes": 668,
+      "role": "author_or_process_evidence"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/evidence/post-R2-candidate-author.json",
+      "sha256": "245dd24da9c3224a66a861ab369571fa4e6ee79381f28b3bb22a18edbd6cb706",
+      "bytes": 4905,
+      "role": "author_or_process_evidence"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/evidence/post-R2-contact-location.json",
+      "sha256": "3dc96a6115b15f8846e21087e16a5f17bb6da67c08da8d39afbd5a4d53e5c3f3",
+      "bytes": 411330,
+      "role": "author_or_process_evidence"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/evidence/post-R3-candidate-author.json",
+      "sha256": "e2d0423b5b85c00912a191553adbb5359317c5cd471db579a4ee16044285e077",
+      "bytes": 4068,
+      "role": "author_or_process_evidence"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/evidence/post_before_after_sections.png",
+      "sha256": "8ece8d9eea09fa1ae669201aac9a27b006361a0df9f41de37e731e3ce8e7470b",
+      "bytes": 111839,
+      "role": "author_or_process_evidence"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/evidence/post_R2_before_after_sections.png",
+      "sha256": "367f2f099997b266c7c21d22036ccf13b2c1ca0e3e8c649b3edd48d79dc6d44e",
+      "bytes": 111504,
+      "role": "author_or_process_evidence"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/evidence/post_R2_section_162.5_candidate.npz",
+      "sha256": "e45e5b78416664753f72a16e0196b2181e127dcfbfa63c0db8e98e8d5acb8a0b",
+      "bytes": 4400,
+      "role": "author_or_process_evidence"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/evidence/post_R2_section_162.5_frozen.npz",
+      "sha256": "06805cd734d3229f747a56b40f80ebade351f9d1f8f9cb772e313e64adf23cf4",
+      "bytes": 2800,
+      "role": "author_or_process_evidence"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/evidence/post_R2_section_163.99_candidate.npz",
+      "sha256": "fa10da07f686167745edc170e21de00554c297d216e444f43dd52d4f42d04b80",
+      "bytes": 5060,
+      "role": "author_or_process_evidence"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/evidence/post_R2_section_163.99_frozen.npz",
+      "sha256": "bcafb879cd0f4b3b20c51b61289994c5397916ecc0f29d19d44c4003e501be97",
+      "bytes": 3184,
+      "role": "author_or_process_evidence"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/evidence/post_R2_section_164.25_candidate.npz",
+      "sha256": "bf03c2afb0cf7bc30460df69ca84744171c5451e8d7c95c082ac0941986f4d5f",
+      "bytes": 8007,
+      "role": "author_or_process_evidence"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/evidence/post_R2_section_164.25_frozen.npz",
+      "sha256": "494a035949b23db43b3c2f4481aecc7d6103ef5ce430401ee5be7935dac66248",
+      "bytes": 5830,
+      "role": "author_or_process_evidence"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/evidence/post_R3_terminal_sections.png",
+      "sha256": "05c257e1675e1aa3c78dcb8aea4fed1216742d42c015bf2001d2cd2438477047",
+      "bytes": 127859,
+      "role": "author_or_process_evidence"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/evidence/post_section_162.5_candidate.npz",
+      "sha256": "d925e9529b4d86b661ad84e4ba272c11b4b0815c671b8c5e9b5c56db43d92c44",
+      "bytes": 5463,
+      "role": "author_or_process_evidence"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/evidence/post_section_162.5_frozen.npz",
+      "sha256": "06805cd734d3229f747a56b40f80ebade351f9d1f8f9cb772e313e64adf23cf4",
+      "bytes": 2800,
+      "role": "author_or_process_evidence"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/evidence/post_section_163.99_candidate.npz",
+      "sha256": "0b54508a8ac3c14fe577ffe694205a5b53b20919878efe55070e3beb8fdbc6d3",
+      "bytes": 6165,
+      "role": "author_or_process_evidence"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/evidence/post_section_163.99_frozen.npz",
+      "sha256": "bcafb879cd0f4b3b20c51b61289994c5397916ecc0f29d19d44c4003e501be97",
+      "bytes": 3184,
+      "role": "author_or_process_evidence"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/evidence/post_section_164.25_candidate.npz",
+      "sha256": "a85d57a56a1a1c76e5a94c623f7d67c71c8f9ec87a937817c698b90e492b7b7e",
+      "bytes": 9148,
+      "role": "author_or_process_evidence"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/evidence/post_section_164.25_frozen.npz",
+      "sha256": "494a035949b23db43b3c2f4481aecc7d6103ef5ce430401ee5be7935dac66248",
+      "bytes": 5830,
+      "role": "author_or_process_evidence"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/evidence/R3_section_162.5_R3.npz",
+      "sha256": "a473b841ec86f051ddb45db1fedd6b294a9389632eff8caf9982a0a69e8b66b9",
+      "bytes": 2617,
+      "role": "author_or_process_evidence"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/evidence/R3_section_162.5_source.npz",
+      "sha256": "06805cd734d3229f747a56b40f80ebade351f9d1f8f9cb772e313e64adf23cf4",
+      "bytes": 2800,
+      "role": "author_or_process_evidence"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/evidence/R3_section_163.99_R3.npz",
+      "sha256": "b53159a7cd65ced134c82a256179763a0d3a83b6e6df9889251239ccf5e94089",
+      "bytes": 3080,
+      "role": "author_or_process_evidence"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/evidence/R3_section_163.99_source.npz",
+      "sha256": "bcafb879cd0f4b3b20c51b61289994c5397916ecc0f29d19d44c4003e501be97",
+      "bytes": 3184,
+      "role": "author_or_process_evidence"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/evidence/R3_section_164.25_R3.npz",
+      "sha256": "50fb3f2940844ce551fac4ac8895f0165adea48c96e1e0b199c2b95545c54c26",
+      "bytes": 6558,
+      "role": "author_or_process_evidence"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/evidence/R3_section_164.25_source.npz",
+      "sha256": "494a035949b23db43b3c2f4481aecc7d6103ef5ce430401ee5be7935dac66248",
+      "bytes": 5830,
+      "role": "author_or_process_evidence"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/evidence/thermal-edge-constraint.json",
+      "sha256": "e9158a90ec6870b1c76a6ba830ce06c76883ddba91b43e0ec3e62b20cedf27bd",
+      "bytes": 3511,
+      "role": "author_or_process_evidence"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/evidence/thermal_edge_constraint_sections.png",
+      "sha256": "0f707c5cc2097fa6111f88b1d1c81e9b56db08cf34512766434b59e8c12b541f",
+      "bytes": 106460,
+      "role": "author_or_process_evidence"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/evidence/thermal_section_0_approved_P04.npz",
+      "sha256": "9b1408a99a4d8fc670c3516433e6a641509e4aaf42652fce9a199af8e71fdbe6",
+      "bytes": 1417,
+      "role": "author_or_process_evidence"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/evidence/thermal_section_0_rejected_pad_trial.npz",
+      "sha256": "253937721206d1c843943be6a300b1880b7f341976ea48fd5eec25203e9b24fb",
+      "bytes": 1425,
+      "role": "author_or_process_evidence"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/evidence/thermal_section_1_approved_P04.npz",
+      "sha256": "60671b211546f4e2039e543a708e47ef34b4b38563855b23a0dda974c8dd4876",
+      "bytes": 4067,
+      "role": "author_or_process_evidence"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/evidence/thermal_section_1_rejected_pad_trial.npz",
+      "sha256": "18ac01fbab6abb890a9abb5bece2b18a5e2636526f83930b368f303642b0f5e6",
+      "bytes": 4074,
+      "role": "author_or_process_evidence"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/export_H9_current_engineering.py",
+      "sha256": "ad880826ba6308208555ffbbb0b91e560fe551857cf899a904a755789747036f",
+      "bytes": 5037,
+      "role": "author_or_process_evidence"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/failed-candidates/H9_P04_thermal_underside_pad_REJECTED.stl",
+      "sha256": "40c025865971689e8f17d3a12d5e43807991a98df6f60fe9ee3ee768f5cfe6b0",
+      "bytes": 45830810,
+      "role": "rejected_history_not_current"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/finalize_manifest.py",
+      "sha256": "1e1614e5672a9153803953ec269c3296592e0ccbc5e744a279c1931d27099cda",
+      "bytes": 5315,
+      "role": "author_or_process_evidence"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/locate_R2_contact.py",
+      "sha256": "7bcfe7554484ab6e3e1abe34931f3724f7c02b52aabb10fe7313d41d8a494049",
+      "bytes": 2207,
+      "role": "author_or_process_evidence"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/output/H9_current_engineering_assembly.step",
+      "sha256": "1e1014392d7403c504eec686260f1afa4891fd4dc0753c3688bd9f822cfdf7b3",
+      "bytes": 11102340,
+      "role": "current_engineering_candidate"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/output/H9_E01_carrier_inboard_cheeks_R2_candidate.step",
+      "sha256": "82d445257c752349314bbf1280bdc0ad9679723665ce4f0a4064022b372cc4a5",
+      "bytes": 1337938,
+      "role": "rejected_candidate_not_current"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/output/H9_E01_carrier_inboard_cheeks_R2_candidate.stl",
+      "sha256": "dff337bda5578e22cc051bad7e518c25b6b7997936cf0141edf8781b1b690fb3",
+      "bytes": 1835284,
+      "role": "rejected_candidate_not_current"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/output/H9_E01_carrier_post_cheeks_candidate.step",
+      "sha256": "b914fcd08509e1d1fd730d4b458f1f2c36c8ffbfb24d4f3545959c44791da68e",
+      "bytes": 1436382,
+      "role": "rejected_candidate_not_current"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/output/H9_E01_carrier_post_cheeks_candidate.stl",
+      "sha256": "7c02d83a808112ec26a1c007b1f881671a39a5146d37cdc546edc51bebcefa3c",
+      "bytes": 1882884,
+      "role": "rejected_candidate_not_current"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/output/H9_E01_slot_terminal_relief_R3_candidate.step",
+      "sha256": "e0e06a556dc80885f460701b3a52a2b44db2ea2ad5927231b148fbc6192bf842",
+      "bytes": 1301661,
+      "role": "current_engineering_candidate"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/output/H9_E01_slot_terminal_relief_R3_candidate.stl",
+      "sha256": "7c8318e747b3137b8660a7b4ae75e8cdf5ccfb3a1f249c66f682d053897e6050",
+      "bytes": 1805284,
+      "role": "current_engineering_candidate"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/PROCESS-NOTES.md",
+      "sha256": "1b78bf0a0c68c343ce794062b60ba887a00e18d92f9822c2559387561340b33f",
+      "bytes": 4956,
+      "role": "author_or_process_evidence"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/README.md",
+      "sha256": "9d91fa91e3f0d759ffc108c92dca12daa24b6f80adfd19aec33d3dfd27b1fa86",
+      "bytes": 2478,
+      "role": "author_or_process_evidence"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/sources/formlabs-tough1500-v2.html",
+      "sha256": "bee8ae1fac1f1aee833057f5b8416c128ef8a1f48befb8257ef9d0da03720529",
+      "bytes": 245061,
+      "role": "author_or_process_evidence"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/sources/jlc-design-guideline.html",
+      "sha256": "2f0d1525c7bda9fa3f26743db6f603fe8965d18efa384403965795ec20406dfd",
+      "bytes": 192813,
+      "role": "author_or_process_evidence"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/sources/jlc-sla-service.html",
+      "sha256": "829cf07e358d71113ffc3640b02cb1dd8da66ab82f09578966d6617d143bf5e5",
+      "bytes": 79754,
+      "role": "author_or_process_evidence"
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/sources/official-process-sources.json",
+      "sha256": "ba489b51027de9abea5c6e7d19bdcc27ab44d7315cc73194a77049d54830583f",
+      "bytes": 1006,
+      "role": "author_or_process_evidence"
+    },
+    {
+      "path": "verification/h9/mechanical/post-R2-static-first.json",
+      "sha256": "b25835218432b9ff72308196a24e8f4fe0a349798ec3a39ffee7039df524f69d",
+      "bytes": 448,
+      "role": "author_local_verification"
+    },
+    {
+      "path": "verification/h9/mechanical/R3-local-geometry-review.json",
+      "sha256": "30f0d73dd6d6b4b784ffb9a37514f6f715607ef5b45836b09d6631aa970170bd",
+      "bytes": 8578,
+      "role": "author_local_verification"
+    }
+  ],
+  "source_bindings": [
+    {
+      "path": "mechanical/H6-body/arm-hardware/H6_Left_arm_M2_nut.step",
+      "sha256": "06187b9288df5d12e9a0a9d0484d4ae8b631f07ffbe9c74c4477a7c26397450e",
+      "bytes": 28450
+    },
+    {
+      "path": "mechanical/H6-body/arm-hardware/H6_Left_arm_M2x6_screw.step",
+      "sha256": "76dff62e79156da57447295ef788283bfba0523039522246d1d7db8468116cbf",
+      "bytes": 32673
+    },
+    {
+      "path": "mechanical/H6-body/arm-hardware/H6_Right_arm_M2_nut.step",
+      "sha256": "ec4a8991a732d3581beedc96283998f77f4e4561533d975383396596a93b5c42",
+      "bytes": 28385
+    },
+    {
+      "path": "mechanical/H6-body/arm-hardware/H6_Right_arm_M2x6_screw.step",
+      "sha256": "0f8e927fad72509dd4e88cf74b4637ead6bc52dfccd5e333277e97cbdc43e6c7",
+      "bytes": 32591
+    },
+    {
+      "path": "mechanical/H6-body/arm-hardware-report.json",
+      "sha256": "3a4e784b3c8410ea68c77a8501dced58a2fdab745f0489dbd28f0bf52a48856f",
+      "bytes": 4259
+    },
+    {
+      "path": "mechanical/H6-body/cover-hardware/H4_cover_M2nut_1.step",
+      "sha256": "e1f6b0719a0097eb3f3efbbbcbb1d1a12b70fbdb2669b9637e3750362e0aa283",
+      "bytes": 28127
+    },
+    {
+      "path": "mechanical/H6-body/cover-hardware/H4_cover_M2nut_2.step",
+      "sha256": "eb7bbe0532fda67d0f71c02c97be192554b94f32a49929e079279fef7850f95d",
+      "bytes": 28119
+    },
+    {
+      "path": "mechanical/H6-body/cover-hardware/H4_cover_M2nut_3.step",
+      "sha256": "cdc1decabb4fb5f687f58f4bf03dd727525c6cfe9780388d37c96a96f7c8ca22",
+      "bytes": 28246
+    },
+    {
+      "path": "mechanical/H6-body/cover-hardware/H4_cover_M2nut_4.step",
+      "sha256": "00fa9315cef4cc1b3e6d323975cbe060e5e3271a6b34ebc4fbe1bcac5ba477ca",
+      "bytes": 28208
+    },
+    {
+      "path": "mechanical/H6-body/cover-hardware/H4_cover_M2x10_3.step",
+      "sha256": "ea8ba7f62f95b59e98d10c05f73a79719142f17d077165216aabd76876bda85c",
+      "bytes": 33123
+    },
+    {
+      "path": "mechanical/H6-body/cover-hardware/H4_cover_M2x10_4.step",
+      "sha256": "15de76a74cf7059f63591c8f34c28dfb0b77ef57c6538382e46981c12181549c",
+      "bytes": 33116
+    },
+    {
+      "path": "mechanical/H6-body/cover-hardware/H4_cover_M2x8_1.step",
+      "sha256": "3677f7442596f600e640278b7476d7a2ed76614acf12f74a603db92ac9031191",
+      "bytes": 33015
+    },
+    {
+      "path": "mechanical/H6-body/cover-hardware/H4_cover_M2x8_2.step",
+      "sha256": "6ac67b983fcf72afa433e510b60b20220424f96a4f4264b86f1d0db52a7390a7",
+      "bytes": 33008
+    },
+    {
+      "path": "mechanical/H6-body/cover-hardware-report.json",
+      "sha256": "14a0226622cb0edfe10fbf666fda3e45400f0899b5846b23b48e4f947a454b83",
+      "bytes": 7814
+    },
+    {
+      "path": "mechanical/H6-body/hair-hardware/H6_hair_M2_nut.step",
+      "sha256": "9070d95d3857f3004aeab1ea1a75c3b3cd58b5bd3001eeb176d7a7ec217b413c",
+      "bytes": 28303
+    },
+    {
+      "path": "mechanical/H6-body/hair-hardware/H6_hair_M2x10_screw.step",
+      "sha256": "eef02f4cbde2403e8e990137d70eeca600da5033e2d118f86c81145b0db1aa45",
+      "bytes": 32564
+    },
+    {
+      "path": "mechanical/H6-body/hair-hardware-report.json",
+      "sha256": "bb1cb8d5522db7f1b1a624880761550f45ff610e85ac5f18e62eff5f2222b075",
+      "bytes": 2210
+    },
+    {
+      "path": "mechanical/H6-body/harness/ENV_MicLeft_C111.step",
+      "sha256": "2d2747f9faf9de62f7a45e72d3504e73f8af2ef46b32094ceca70f6e5bea387d",
+      "bytes": 17287
+    },
+    {
+      "path": "mechanical/H6-body/harness/ENV_MicLeft_MIC101.step",
+      "sha256": "d0258c5a53e57d848f66d22e8daef7f9481ef977c429040ed690786097bb4214",
+      "bytes": 17263
+    },
+    {
+      "path": "mechanical/H6-body/harness/ENV_MicRight_C114.step",
+      "sha256": "13224d1f90cb1c7ee5db009898ddb753cd0339e5913d297699115a35bf76470b",
+      "bytes": 17269
+    },
+    {
+      "path": "mechanical/H6-body/harness/ENV_MicRight_MIC102.step",
+      "sha256": "7af29df0787b734feeaa4356109ac477cda13cd6832f43a0197f7026bbe7665e",
+      "bytes": 17273
+    },
+    {
+      "path": "mechanical/H6-body/harness/H5_FFC_20way_fold_envelope.step",
+      "sha256": "59ea30fdf0ebc861a08aeb690527ac38945ad47096fabb28d4b9f26a40034b42",
+      "bytes": 784317
+    },
+    {
+      "path": "mechanical/H6-body/harness/H5_MicLeft_bonded_wire_relief_1.step",
+      "sha256": "6852fdbf63c1ef01f841977b5db408f46010936bb29dbfce53e9576392057cc9",
+      "bytes": 80724
+    },
+    {
+      "path": "mechanical/H6-body/harness/H5_MicLeft_bonded_wire_relief_2.step",
+      "sha256": "a0357c7da9e0a3aba12b64c059c8b75abf5c6e66541bd130a63ffee51da753b2",
+      "bytes": 112730
+    },
+    {
+      "path": "mechanical/H6-body/harness/H5_MicLeft_CHECK_solder_A_1.step",
+      "sha256": "4bf40b920f52fb47a304b9b43d3bbdff2425bffc9ff26419ada48ef99fecda5a",
+      "bytes": 6346
+    },
+    {
+      "path": "mechanical/H6-body/harness/H5_MicLeft_CHECK_solder_A_2.step",
+      "sha256": "b0d73c290e71fbc7c3806b7e5f1bdb31b206be0c5f45b81a073f0c59bb1d42b3",
+      "bytes": 6341
+    },
+    {
+      "path": "mechanical/H6-body/harness/H5_MicLeft_CHECK_solder_A_3.step",
+      "sha256": "37e33a24a27f298cd814537ce8468bcaea449fc01d8e67f736b87aca4450185f",
+      "bytes": 6349
+    },
+    {
+      "path": "mechanical/H6-body/harness/H5_MicLeft_CHECK_solder_A_4.step",
+      "sha256": "b8d02ac3bd9af809f5a8f5eb27c2a5d286253ca6eaedcccb455d24c74534603b",
+      "bytes": 6343
+    },
+    {
+      "path": "mechanical/H6-body/harness/H5_MicLeft_CHECK_solder_B_1.step",
+      "sha256": "35eec44f962a3db121786bacfc9608a3899b175aa9a324a47b7a0c93d0d009e0",
+      "bytes": 6343
+    },
+    {
+      "path": "mechanical/H6-body/harness/H5_MicLeft_CHECK_solder_B_2.step",
+      "sha256": "4a6968aa51ce0b21c89338f721a522f84b7ae6d9b39b163f96dbe4d95f945b97",
+      "bytes": 6340
+    },
+    {
+      "path": "mechanical/H6-body/harness/H5_MicLeft_CHECK_solder_B_3.step",
+      "sha256": "08af004de4f40084495eec73ef4ccc245619074a07bf7c036e5d949a2ae34bbe",
+      "bytes": 6343
+    },
+    {
+      "path": "mechanical/H6-body/harness/H5_MicLeft_CHECK_solder_B_4.step",
+      "sha256": "297da4f855d6acd88bdad032a8208438c64bdd65d0baa18fd1ca0158cb30f465",
+      "bytes": 6346
+    },
+    {
+      "path": "mechanical/H6-body/harness/H5_MicLeft_four_wire_bundle.step",
+      "sha256": "783c745108672cfe355787100104a2278a47c35454dfd91a5e331dab0c60ba7a",
+      "bytes": 52647
+    },
+    {
+      "path": "mechanical/H6-body/harness/H5_MicLeft_MIC_edge_pad_L.step",
+      "sha256": "7b3f72e63072585be8c977cf416cb6185d7fd21813e5f89b1caf4e4e891c6889",
+      "bytes": 17283
+    },
+    {
+      "path": "mechanical/H6-body/harness/H5_MicLeft_MIC_edge_pad_R.step",
+      "sha256": "c41811a595f8922b2e3e410f02bcbdf7d8f0f2d95a1e4189f4e6615ca6c02112",
+      "bytes": 17285
+    },
+    {
+      "path": "mechanical/H6-body/harness/H5_MicLeft_MIC_M2_nut.step",
+      "sha256": "e24cd1aa9586fcd3269d2dc5721347760b4e498aadadf4cdbb3310ab128745c4",
+      "bytes": 30557
+    },
+    {
+      "path": "mechanical/H6-body/harness/H5_MicLeft_MIC_M2x5_rear_screw.step",
+      "sha256": "f764d627698c584285591e4cbfbbaee6affdb652e5f7ac525c974ce7eb4670fb",
+      "bytes": 34315
+    },
+    {
+      "path": "mechanical/H6-body/harness/H5_MicLeft_MIC_rear_pressure_plate.step",
+      "sha256": "4bb15f177e49086ba58ce81b5e1c3a7e6e1c8858a2cbddf120e43806333d5461",
+      "bytes": 61926
+    },
+    {
+      "path": "mechanical/H6-body/harness/H5_MicLeft_sealed_port_boot.step",
+      "sha256": "b4236fd6655748f3318312be453c9f6d35708a04020a721658727c6d831408df",
+      "bytes": 40193
+    },
+    {
+      "path": "mechanical/H6-body/harness/H5_MicLeft_SH_wire_fan.step",
+      "sha256": "2fd9287bd66dc6cdc0316bd7423920cdd7883f1df206d6a704a76bfab0d08b86",
+      "bytes": 25292
+    },
+    {
+      "path": "mechanical/H6-body/harness/H5_MicLeft_solder_tail_1.step",
+      "sha256": "b6cfd66c1b2404f6b73b926e02127d4903271de9da5fe5f76a03ce3a92f03573",
+      "bytes": 30507
+    },
+    {
+      "path": "mechanical/H6-body/harness/H5_MicLeft_solder_tail_2.step",
+      "sha256": "23ecd8b2c59c1748a52f5d3ea6d9806a01272de039d59dcf0ad4000606f5a4d6",
+      "bytes": 30451
+    },
+    {
+      "path": "mechanical/H6-body/harness/H5_MicLeft_solder_tail_3.step",
+      "sha256": "acb85c721b0145085ea4c252e07db8b08abf1ed3d803a4a6565bc4855b957805",
+      "bytes": 30512
+    },
+    {
+      "path": "mechanical/H6-body/harness/H5_MicLeft_solder_tail_4.step",
+      "sha256": "4f748b3a067c8f51dfd098bb4598aa9ea1e163871da33143b8ce5ad9b790fce9",
+      "bytes": 30500
+    },
+    {
+      "path": "mechanical/H6-body/harness/H5_MicRight_bonded_wire_relief_1.step",
+      "sha256": "df4056a55e7a135e3ba067f11a815fa4372c10989df13f58ba8f4da27e664be9",
+      "bytes": 80709
+    },
+    {
+      "path": "mechanical/H6-body/harness/H5_MicRight_bonded_wire_relief_2.step",
+      "sha256": "db7a1f920f8f301ec199198eacc5f8d5afb0ae85e4521693bd5183b865ba9f6e",
+      "bytes": 112755
+    },
+    {
+      "path": "mechanical/H6-body/harness/H5_MicRight_CHECK_solder_A_1.step",
+      "sha256": "86447bd40a8dabb23597ed6100c56870677ad184799e740eb4fcfddcc15e73ce",
+      "bytes": 6337
+    },
+    {
+      "path": "mechanical/H6-body/harness/H5_MicRight_CHECK_solder_A_2.step",
+      "sha256": "3652d6eb86a2eab94d876d1eb922ad42e9e534615521ab7441df9f43a82c0452",
+      "bytes": 6334
+    },
+    {
+      "path": "mechanical/H6-body/harness/H5_MicRight_CHECK_solder_A_3.step",
+      "sha256": "f0254a307985d49b56a8bcd2760b93280016a7d4d99a2cc70053e983c87b4c7c",
+      "bytes": 6340
+    },
+    {
+      "path": "mechanical/H6-body/harness/H5_MicRight_CHECK_solder_A_4.step",
+      "sha256": "8e52aab2c4cdfc693a57607006483f514dea8bca71d287652af49c265480a63f",
+      "bytes": 6331
+    },
+    {
+      "path": "mechanical/H6-body/harness/H5_MicRight_CHECK_solder_B_1.step",
+      "sha256": "f4c6e9da3c4c3bb9dd39ca190e6d860dee7178d3542d10fbf023905fba2073aa",
+      "bytes": 6334
+    },
+    {
+      "path": "mechanical/H6-body/harness/H5_MicRight_CHECK_solder_B_2.step",
+      "sha256": "ab2504bc0174610f3dc05046acecd11f6b937e00c5b3633490e74f9be14bd821",
+      "bytes": 6337
+    },
+    {
+      "path": "mechanical/H6-body/harness/H5_MicRight_CHECK_solder_B_3.step",
+      "sha256": "3b47fb987eab999915fb832ff39421ae7719343b863fc5f41b379b513b2b66e4",
+      "bytes": 6340
+    },
+    {
+      "path": "mechanical/H6-body/harness/H5_MicRight_CHECK_solder_B_4.step",
+      "sha256": "508dfa0afec312f89a889b58f1924f112fa75747ecc4f6fe456e3b8646633f9c",
+      "bytes": 6340
+    },
+    {
+      "path": "mechanical/H6-body/harness/H5_MicRight_four_wire_bundle.step",
+      "sha256": "2c55ebb26d6e9042b7e041eef7a41c8115985872042911cadc5b1ae694f129ae",
+      "bytes": 52572
+    },
+    {
+      "path": "mechanical/H6-body/harness/H5_MicRight_MIC_edge_pad_L.step",
+      "sha256": "52d11719b8930d500b8efe5448f53c45b493acddd68089cf24c15f3ac01e0906",
+      "bytes": 17273
+    },
+    {
+      "path": "mechanical/H6-body/harness/H5_MicRight_MIC_edge_pad_R.step",
+      "sha256": "67bc868a919d0b8100609c6129e75fc0213fa786286474ec03ec371082f4fe36",
+      "bytes": 17273
+    },
+    {
+      "path": "mechanical/H6-body/harness/H5_MicRight_MIC_M2_nut.step",
+      "sha256": "79a1fcc498df681159351ec7e9a458e4a5712c5b5f0e1dd99cf13a32fbf33b85",
+      "bytes": 30553
+    },
+    {
+      "path": "mechanical/H6-body/harness/H5_MicRight_MIC_M2x5_rear_screw.step",
+      "sha256": "3accd4d5937a859d99ec7d7a543a4612cc920dc6ee9f92ff4db308e7e79915f4",
+      "bytes": 34294
+    },
+    {
+      "path": "mechanical/H6-body/harness/H5_MicRight_MIC_rear_pressure_plate.step",
+      "sha256": "bac1621b46095e2d36306b07c114bfcd1897a134b9bf4cd68e69e363b5a11d8f",
+      "bytes": 61842
+    },
+    {
+      "path": "mechanical/H6-body/harness/H5_MicRight_sealed_port_boot.step",
+      "sha256": "3c8cd9e30ce1debfe735c586b9440a8d346055aca256c10abffca5cd06e2b723",
+      "bytes": 40171
+    },
+    {
+      "path": "mechanical/H6-body/harness/H5_MicRight_SH_wire_fan.step",
+      "sha256": "55eff736e890f734790acb2bf12ba675c11676cd2d1fe5a4ccfc81e5cb12f187",
+      "bytes": 25232
+    },
+    {
+      "path": "mechanical/H6-body/harness/H5_MicRight_solder_tail_1.step",
+      "sha256": "d63b19ac0aa062d7f363a29c4849b5dad41933cd2e76e22df0dbda89475defa8",
+      "bytes": 30473
+    },
+    {
+      "path": "mechanical/H6-body/harness/H5_MicRight_solder_tail_2.step",
+      "sha256": "eb0e15cdfbc4cb0729febbbf8f20ba722530aff83c7acd06d193946c81d5a931",
+      "bytes": 30501
+    },
+    {
+      "path": "mechanical/H6-body/harness/H5_MicRight_solder_tail_3.step",
+      "sha256": "966df96c33f64957640d4d63e5b0a4dc661582988418d48cf5dec57bead92ea6",
+      "bytes": 30477
+    },
+    {
+      "path": "mechanical/H6-body/harness/H5_MicRight_solder_tail_4.step",
+      "sha256": "950054c58fd5c48c3492bce622086a98e03471ff65e2b37941489485bb9997ef",
+      "bytes": 30534
+    },
+    {
+      "path": "mechanical/H6-body/harness/H5_speaker_BTL_pair_to_gland.step",
+      "sha256": "98fef5136b484a98e72d8e4a04cac56f3d5dc756309bc40b6aeef70187a93e48",
+      "bytes": 39086
+    },
+    {
+      "path": "mechanical/H6-body/harness/H5_speaker_gland_lead_1.step",
+      "sha256": "ad408874e6b8d3191ed9220373a432e51b00e80b1186fae60e7c1a0d1ae0892b",
+      "bytes": 5770
+    },
+    {
+      "path": "mechanical/H6-body/harness/H5_speaker_gland_lead_2.step",
+      "sha256": "fe03e8eb30799ae56a5d7291a698fe528c87361511a82a445f653afefbaf57c9",
+      "bytes": 5770
+    },
+    {
+      "path": "mechanical/H6-body/harness/H5_speaker_PH_wire_fan.step",
+      "sha256": "c92173ccf65fd4cfc7122f37dee03818031e5aa97e3ee5175d150038b8f37759",
+      "bytes": 25622
+    },
+    {
+      "path": "mechanical/H6-body/harness/MATED_AudioFrontEnd_J102.step",
+      "sha256": "4d07cafd3da25842dcc2b11e2f134b6e1143519fc9a94065175b66256d8f4716",
+      "bytes": 15927
+    },
+    {
+      "path": "mechanical/H6-body/harness/MATED_AudioFrontEnd_J103.step",
+      "sha256": "efde6ce095fd6f6888bf30e974d36ee27532e9b9df780be9906224fee2c8cbdb",
+      "bytes": 15893
+    },
+    {
+      "path": "mechanical/H6-body/harness/MATED_MainPower_J3.step",
+      "sha256": "72eba0e023fc258772412819db0cfb6a359c69a0290ac6a54f76ecfce59a8aba",
+      "bytes": 15534
+    },
+    {
+      "path": "mechanical/H6-body/harness/PCB_MicLeft.step",
+      "sha256": "9de924a68004babda2b7a86d38ed6240790e66d3fcc038ab3076a8e86893a598",
+      "bytes": 38095
+    },
+    {
+      "path": "mechanical/H6-body/harness/PCB_MicRight.step",
+      "sha256": "e0790520d303944a5a06f569dbd52a01f2d4490956ba31d1e8c261ceae278800",
+      "bytes": 38087
+    },
+    {
+      "path": "mechanical/H6-body/harness-report.json",
+      "sha256": "777b3f86f5809d52eb19afa4cf2ca949d61a50aa13cf7138b9cf0ee9bca41733",
+      "bytes": 101063
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_C101.step",
+      "sha256": "695cfe562494844b67b618f2cd6082ef3fa9be22e1af119040b02fe20ea8923f",
+      "bytes": 15894
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_C102.step",
+      "sha256": "0d760bbccdefca605693653be16e6a6d9ae10bf98dd03dbeec98ab5cf88f070d",
+      "bytes": 15946
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_C103.step",
+      "sha256": "5d7d032b0bc1962a07b8761c8dfab85f0f659fb0e351b8c9c03a4c2d1dacfdde",
+      "bytes": 15911
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_C104.step",
+      "sha256": "e925226ab6035b684758f17ab93bb965ad9c2ed60d1978df3831ee3b2b3e00a3",
+      "bytes": 15920
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_C105.step",
+      "sha256": "35dc12cd5ea8dd6e4ba6ee46ce0877d00c6ee41e8b06a46da90f4a70cf611809",
+      "bytes": 15869
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_C106.step",
+      "sha256": "e3e9aff5be5b8ee4868ab86f6305b9b3dab2d9a739322b6445d50267315cc026",
+      "bytes": 15895
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_C107.step",
+      "sha256": "5d9a4085be63b05cb1963a380132597363f0f0c0cca7f26b918394986bc1d394",
+      "bytes": 15877
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_C108.step",
+      "sha256": "c94f25bc7d7c8f3a6bf96d94d98b67e8438359fec5779c5564d0a426956665c4",
+      "bytes": 15920
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_C109.step",
+      "sha256": "d9b029f0ff9e579023b50d50788d80fb263d72617baeba11495488206f517bdc",
+      "bytes": 15920
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_C110.step",
+      "sha256": "b91d975950ded02b9deb7502c3717b5af25b02a1b1dfa1e2bca7720a4efaba4c",
+      "bytes": 15920
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_C112.step",
+      "sha256": "ee756fd7fb9d2b988abefcc2143a3cb8d55f96d9789a39806ae1dfcd6685abf0",
+      "bytes": 15946
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_C113.step",
+      "sha256": "c777eed9cac6d3579799489d05e2f996df4cbc583d5ecc8be411435508943479",
+      "bytes": 15963
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_C115.step",
+      "sha256": "26d5b24609a23662da30f1f21389315a41356694cce3c7f3f918e78fd7510050",
+      "bytes": 15946
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_C116.step",
+      "sha256": "09c7f0e23b3196e78a9ebfcf7606e2329a0ee944a9a656f0bb48dbf5076f47d8",
+      "bytes": 15963
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_C117.step",
+      "sha256": "25abbcc1adcfd3b614b5c7842a0f38daad918d389356e50097b248be7884a491",
+      "bytes": 15920
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_C118.step",
+      "sha256": "b61679960c5066192eee9d2391033d1e014e8da0cb3c95efa4e560dcd48adaa2",
+      "bytes": 15895
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_C119.step",
+      "sha256": "3f73e2024dd2f979761cb8cf326d4f6ce83f0e713643727576cd3bc0353da977",
+      "bytes": 15946
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_C120.step",
+      "sha256": "0e62c79835a711c8e92516caa45be0cbb26d6ba0f34dce14e664f84917bd9128",
+      "bytes": 15869
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_C121.step",
+      "sha256": "ba4f7b909a8347c008c5c14baa32885149ddba7e769c77ec50f9ffef937c5f04",
+      "bytes": 15946
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_C122.step",
+      "sha256": "8462d1d945c99ba622b1330c07c3c02a0b439caf90b30597a34fa2315b0264f0",
+      "bytes": 15928
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_C123.step",
+      "sha256": "8d62db969053c71a92b83977594865a323594124e18dcfa7bfa91e34a3b59cd7",
+      "bytes": 15946
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_C124.step",
+      "sha256": "b1ae5d43e3500f68fe3be9eab5071f9e55687424d84ba3951789ead1bb180f54",
+      "bytes": 15625
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_C125.step",
+      "sha256": "48a5a212da7575f5d67f062dbf8c8d5df1f4e2f60aa9d5a2043f7f4250315135",
+      "bytes": 15894
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_C126.step",
+      "sha256": "b963c4fd48df96b38b5936b9a25cf7b81a6a8f196c4dd2c60d2fc2041b190f21",
+      "bytes": 15903
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_C127.step",
+      "sha256": "5d7b9647fd6b7f0a11cfe5b92e8c0cf8362130d6d2b36a86ff3106cc07b868ad",
+      "bytes": 15903
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_C128.step",
+      "sha256": "aad470983b9a4dac26a0a81ceddcb7bc6739f74375cd50e277018bcf10b3efdd",
+      "bytes": 15868
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_C129.step",
+      "sha256": "63fa7de38676d13811fde57d912515edd71f1b8f70666762904cbfeb8aff341d",
+      "bytes": 15920
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_C130.step",
+      "sha256": "59116253197c696e4628af706f82d06fd5683d91ec1de07b01d06fe150a6c7dc",
+      "bytes": 15894
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_C131.step",
+      "sha256": "56ca97488e27c55c4a1b4ed406c25cea2dec0d506a1e62e6f12137ba9aeb705a",
+      "bytes": 15868
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_C132.step",
+      "sha256": "4f8665829dfdb4922f71332533b401f76a63eeb0ff7f499fb231140df373f65b",
+      "bytes": 15946
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_C133.step",
+      "sha256": "7c992b3e8db6b8e1c650233694e99561fe036d2836e9a1fb347db98852133506",
+      "bytes": 15894
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_C134.step",
+      "sha256": "9ab2d8efb967f728d661a1fdf5efc9e78c34f711ef565c633a1ec0561a5ab9af",
+      "bytes": 15920
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_C135.step",
+      "sha256": "6243c989c02a28de119c560f7d66aec7bcaea42e055719c9edba365a9565beaa",
+      "bytes": 15911
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_C136.step",
+      "sha256": "a1cd01ce48c5f8fbb2db873485fc9f4d086b51a017d080376bb814dc626e97b4",
+      "bytes": 15894
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_C137.step",
+      "sha256": "32f67340bfec21660939a57c9e7cce959d93d8153f8ab5f56ce2655bef9469af",
+      "bytes": 15920
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_C138.step",
+      "sha256": "132e0b60e9a841c61c8091afd52f190eb5c59174e2d1ca67c41c006d54224754",
+      "bytes": 15868
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_C139.step",
+      "sha256": "d1a7d0435077bf506574ba287f1ba0b07dfeb236fccb8ab178d9bb144bf8bd5b",
+      "bytes": 15608
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_J101.step",
+      "sha256": "9edaf0ee49435ee935b5241e8a104ab4e6e20cbf9363699d70e546a8a0f19f88",
+      "bytes": 15871
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_J102.step",
+      "sha256": "1281aa80cc615ecc776d0c18fcdcc5cfeca4005aa6d02bbc32b5028cf3e88943",
+      "bytes": 15980
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_J103.step",
+      "sha256": "1b77652288baf0a419445b82f89115cc5339a8ca6b13eefb20b68157b6f8142b",
+      "bytes": 15954
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_R101.step",
+      "sha256": "62d9d6b5562ed07c568785bb3efd120723575c977ed975b0064ae238e81c42ed",
+      "bytes": 15914
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_R102.step",
+      "sha256": "c9dae4f6319fad42f03f6f0cf10f16073c7c9fc54fda775e378393e853c0f5ca",
+      "bytes": 15914
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_R103.step",
+      "sha256": "b6087736d81133871e6899981cef660cf336261d67a6590139ddf109c06ab8d9",
+      "bytes": 15897
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_R104.step",
+      "sha256": "61aea236cf9d0b76de1e84cf46d94e96863bd8c7beed5e7d6abd23d05c39524e",
+      "bytes": 15897
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_R105.step",
+      "sha256": "229403fb5719d3ccf151e9daac20abc52e6ac0b14e15b01a8a8f359d7d2c49ea",
+      "bytes": 15873
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_R106.step",
+      "sha256": "9e75b3697dfcebb698010afd50c6791cd90022f7da71c7d0f74bc5d7bb26d939",
+      "bytes": 15925
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_R107.step",
+      "sha256": "497b8c38a49cb6508345db75abe14ee7165b35215b90d6495535498ece577ca8",
+      "bytes": 15899
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_R108.step",
+      "sha256": "3c9738efc3d2d3bc655e85e9f170a3f087b23fb2daa6e5450c8e56b7fab7697c",
+      "bytes": 15925
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_R109.step",
+      "sha256": "2b0336f272eb654aa11b743b83a1f63a0fd8d4946f4185ec84e5e4210d6c1328",
+      "bytes": 15925
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_R110.step",
+      "sha256": "fb71c2f3ede530135866db48d4593650bc78bbc3e1e90c17dd8be1d3a6570911",
+      "bytes": 15899
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_R111.step",
+      "sha256": "bb33acb580915ca74ac80275285b348b78fb408865a5f970175e122b24b8a6da",
+      "bytes": 15873
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_R112.step",
+      "sha256": "3ca6f286821db36ef7d78dc959a25b2a0dd0e5b6cc9f0971cf003f4ab0b09bce",
+      "bytes": 15881
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_R113.step",
+      "sha256": "8992eab6ec4aa54238a3eec30057f35eeaed5edc0d0b24e786db318b96819138",
+      "bytes": 15873
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_R114.step",
+      "sha256": "d27c23ef2b8f4e4ebaf0ae536633c8914ead7707ba2af21935b299160dbba58d",
+      "bytes": 15899
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_R115.step",
+      "sha256": "468881286321ca3bd5b1d0f9eae1e2dcf61e7123e2a6c75e24ba8213905ee09c",
+      "bytes": 15847
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_R116.step",
+      "sha256": "796d107e0a934f37e7789d13f1946f8c0985de47d941de386f83882b26043181",
+      "bytes": 15847
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_R117.step",
+      "sha256": "9996306eea028dd9656f5c077f413e2d776015079d394af02ff54d74b4a55a81",
+      "bytes": 15899
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_R118.step",
+      "sha256": "3ead50f058a94dfa2f2ac27841e1fd4d93bba1947f27d437b11a74e7891e621d",
+      "bytes": 15873
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_R119.step",
+      "sha256": "3744b8c013cf924dfa9c7eb8354479e5f695e1b8ab9c7abc7ad04e802e752943",
+      "bytes": 15587
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_R120.step",
+      "sha256": "4e78dfa675c3a0e3274d569aebef7f7bafb4efa5f41ee468917d7a29040d4e10",
+      "bytes": 15873
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_R121.step",
+      "sha256": "d0c031e01d7e8183006bd6d0098bb153debe9ee515d33386a6ebb70e8dbf431f",
+      "bytes": 15587
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_R122.step",
+      "sha256": "076e39d416fa9573c387aa34f80d8720cc51f9c3ddddaa6b121865b999894463",
+      "bytes": 15899
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_U101.step",
+      "sha256": "b8a21b22914f47fa97b57026d74aa2f063bb119db7547759bcf54c2de9446db5",
+      "bytes": 15950
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_U102.step",
+      "sha256": "bb9e3c6f818057bf2b671edef5702eb87f72d07213af55d1136d0d42720ab38d",
+      "bytes": 15924
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_U103.step",
+      "sha256": "579081f367887752929cf68a23aebbe71e4200247127006be0ca0f402cf9989f",
+      "bytes": 15897
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_AudioFrontEnd_U104.step",
+      "sha256": "0dab6ade9c8d1a8037298e9feeebf6546ec7d02541592c6d7e49d60b2fb216d7",
+      "bytes": 15888
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_C10.step",
+      "sha256": "f36900cead8aef75eb506a94dd273ef139904a0953597e6999353a44d0739891",
+      "bytes": 15867
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_C11.step",
+      "sha256": "b33588a678e7e9f2bd38c563361970d74b0606602cca6ea778d1e165cfae793b",
+      "bytes": 15923
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_C12.step",
+      "sha256": "66e3abd03f6925258c6887bafccd801cd052e92d04b1546ef84c3233fbbd37ec",
+      "bytes": 15923
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_C14.step",
+      "sha256": "ae4e2a42418d412ac1bdb121f74c9ec1df2d4b9e7ac4fe645a4d4031fbfd51b4",
+      "bytes": 15897
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_C15.step",
+      "sha256": "e6da92392fc3a6bf71ce4431c15b09e30f4a127ecc5393641dee6d117b7f42ab",
+      "bytes": 15919
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_C17.step",
+      "sha256": "79ed9946e803c17f3b9363a5bce42c4aa039b41b0e690b820c7617b91367e9a9",
+      "bytes": 15871
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_C18.step",
+      "sha256": "74486f30bd8b8e8601cc7d5c6fe59663164afda9fcaeca034eef31dce1b1f936",
+      "bytes": 15867
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_C19.step",
+      "sha256": "86783de0538afde87eb281d5db26da4d423ef12d72f4346e90c7fb2802085406",
+      "bytes": 15883
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_C2.step",
+      "sha256": "627385027bf5c3abb73592a26f537180b141fb69675bbde52ef25a7830b85c8d",
+      "bytes": 15892
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_C20.step",
+      "sha256": "bfe893bff27f31263d36970d61063b3e0825a7aa95c1d7edf446f3852ccd7a63",
+      "bytes": 15866
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_C21.step",
+      "sha256": "40f80a0f4f6bef24fc43bfc592fe079caa1769294694d3c80f351f88c0f22a57",
+      "bytes": 15841
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_C22.step",
+      "sha256": "2a92906315d730ac7835602111ff371f167bb1f870e7c4f8252f87138a722518",
+      "bytes": 15867
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_C23.step",
+      "sha256": "202ef646044fa883068c0d3599e668e786f00fb8a293bc825f1996048ed8a1c1",
+      "bytes": 15581
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_C24.step",
+      "sha256": "2040ee7d09751cb26612f2cee3211603c6d566330cc9715aa9a11aec30e36ac8",
+      "bytes": 15611
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_C3.step",
+      "sha256": "733a32ad21e968b464a0893c0e7878eecbb9a1e6924b0615e965e2e1f59794da",
+      "bytes": 15866
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_C4.step",
+      "sha256": "47ebaf7592934bc3870ed77fda47b4cc7784190a967b0a2aa2e00600224cd89f",
+      "bytes": 15866
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_C5.step",
+      "sha256": "764ae8a0f72d3dd052d79f9acf0ff4ea3225b0aacb227586754e10b37d292d0b",
+      "bytes": 15866
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_C6.step",
+      "sha256": "edf75fa7fa6e7947926fe109a21c2e6de43417f354ea9f9147e530968ba0573f",
+      "bytes": 15892
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_C7.step",
+      "sha256": "2125e3fede462be63bd32670da5a80899de9fbc48328ac86f8e94bc2a7605991",
+      "bytes": 15866
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_C8.step",
+      "sha256": "12b55fa9a9d7a60d30e2060682f409bdb6ccd39faa654325dd7ff4105edfe52d",
+      "bytes": 15918
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_C9.step",
+      "sha256": "fe14287b952370c534e38a2c8888105977395e3a9a1d94b65a7673e2930e5d5d",
+      "bytes": 15915
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_D1.step",
+      "sha256": "dfb35fc670de2673678db3b04250bc2f7038823d07148ffe1aac93f99ada9e67",
+      "bytes": 15897
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_D2.step",
+      "sha256": "3fa1ee881c072ec4695f47289cd833141bf307ce563ed407b9b26808a3644064",
+      "bytes": 15905
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_D3.step",
+      "sha256": "77595a18027375a8f06fbba5b27de7feadb1ec7c9ef5929afacf3f8dc152f675",
+      "bytes": 15905
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_D4.step",
+      "sha256": "17f6be68cb0fd01b692739954e0cbf51e146ee41f33593dc2a66690c7269d6d5",
+      "bytes": 15901
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_FB1.step",
+      "sha256": "afe4f1581a83559ad5bb6e9b976c18a6678b65dc938a767cf805f704c3a9cb59",
+      "bytes": 15910
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_J1.step",
+      "sha256": "a8fe986c29de60812936341b76acf770e3a249281d1f43cc6c8443a871648576",
+      "bytes": 15907
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_J2.step",
+      "sha256": "9d1aebf6a214f3435492671d9c136f2e48ea994586dfd54e8064b639579657d6",
+      "bytes": 15574
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_J3.step",
+      "sha256": "340e4701ac2ddb9228adeb70ea6f21c5257c29f5209acaf8ce39223300a102a0",
+      "bytes": 15883
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_L1.step",
+      "sha256": "2dadaee7cc243426cfcdb7f37730470915996fbf7e7294343c7e9ad4236c5893",
+      "bytes": 15908
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_LED1.step",
+      "sha256": "12edb539e4134d66122fc774e079add31095c88a44bef22eb72f48d941642bdf",
+      "bytes": 15875
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_Q1.step",
+      "sha256": "d1f245b115fe9b60fcdeb2ff7e63257547ecb964aeccf5e85eb3bd50a4c581a7",
+      "bytes": 15871
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_Q2.step",
+      "sha256": "777a89c9abcb832572d286db85eee8a33c7786d85b7ceeaaa558baa3195dfd1c",
+      "bytes": 15862
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R1.step",
+      "sha256": "4946e2e5fbbf8aed16b89ef83ae13cf4831c9323d694cc0a3bc7ad818a5eea66",
+      "bytes": 15854
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R10.step",
+      "sha256": "2c4389060e5aaf935eee614d02a2a79150af5038d7451baad7dcbb0ff1484d42",
+      "bytes": 15871
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R11.step",
+      "sha256": "6de82f44aabdea2c378bc41693e583906f7ba77757c1b5db452e05eb89ef8f66",
+      "bytes": 15871
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R12.step",
+      "sha256": "542a8a7ad067bd0d7c0e6a11863c25ef4e1a50fe988fb2d05003f5401f627a94",
+      "bytes": 15862
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R13.step",
+      "sha256": "f658b44c7e4f5f18b5ed056a41271db17ae81cd91dc280d304f6d5d3fba7bbf6",
+      "bytes": 15871
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R14.step",
+      "sha256": "fc490bb5272759c1ad8a67d9cf511ab20ec216ad32fd97f759dd4dad1f060fc7",
+      "bytes": 15889
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R15.step",
+      "sha256": "5a6ab2ab537e27be282bf757b1f2051ec99d478e2baae91a4588ea65bbdfd78c",
+      "bytes": 15871
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R16.step",
+      "sha256": "5133281952a45546ddf14791a55d9cccb6e4a023d39caf3ce10ef56a7c92f75a",
+      "bytes": 15880
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R17.step",
+      "sha256": "398d8bceef0dc8e5a2c08da4657a2c6a7f611171bacd9f4ffe238510bdbe2437",
+      "bytes": 15854
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R18.step",
+      "sha256": "48040f96592f6327333597f87ea181bfec9d383fca9a1ebaab6cbe2d46e4023f",
+      "bytes": 15854
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R2.step",
+      "sha256": "e821a054411054ad8b527103cd7e9da02f4173a339680a93d4dd3a7422c4c82f",
+      "bytes": 15854
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R21.step",
+      "sha256": "520efa54dacf6ab175ec85bc099559c297d3d35693904c8fdf6fa899e5a7c86c",
+      "bytes": 15836
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R22.step",
+      "sha256": "00a86415aedbd97f86ce66d4254355e1af9362c592895cf3252b9b0ce413685f",
+      "bytes": 15836
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R23.step",
+      "sha256": "e4ef552e3239b0fceae524fd0bbbd385c497051c7c6c1b148a15d1704c98c479",
+      "bytes": 15854
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R24.step",
+      "sha256": "1039e92222f986708c6785fc571e275734cfb6e94ede6aa3255d29c58506a85a",
+      "bytes": 15845
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R25.step",
+      "sha256": "4095cc676735fc6f49b2103b97ea879f98060b4419ed8995340c7687ae0d4f7e",
+      "bytes": 15871
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R26.step",
+      "sha256": "7c5d2829b9b8032d56da03edb1c233d59ece6a8acb28fc5e4f4017d38a810e98",
+      "bytes": 15845
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R27.step",
+      "sha256": "e9e68f1b61207b9ff36742fd267512ed5b1cd8337d0a519e271232d26ccf0d08",
+      "bytes": 15854
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R28.step",
+      "sha256": "38d61cf8bb76829c2fbb18f695a0ebc4756de6d916bcc9c1fcaeff0e63516440",
+      "bytes": 15854
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R29.step",
+      "sha256": "ed32101c4bf7ba419222559f19238dcf0c2901e145613bc083fdf20df08f354e",
+      "bytes": 15854
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R3.step",
+      "sha256": "2afbb3bc80b8f7a37c9be912c371821a0482a4533f7f1cd4265d7ccfa2c3fa0d",
+      "bytes": 15845
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R30.step",
+      "sha256": "08153d010ad7aebdb54792b975f09198190c73f634fb8a9b6e6f9f28548e5d1b",
+      "bytes": 15880
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R31.step",
+      "sha256": "0967672aaf569329bd4c77f3dada688b782ba6e710e151ca95345df28989b5e4",
+      "bytes": 15819
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R32.step",
+      "sha256": "bdb1669af647ed5b47a41bc2d5635b2c94ed53a30282d2eafabb9d95eec2d298",
+      "bytes": 15871
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R33.step",
+      "sha256": "49ea63a4bf040dca7e93faf167e83cc354e84c657a5ca4bbbe3ab217bf6e8636",
+      "bytes": 15897
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R34.step",
+      "sha256": "616e75ab9b23ff5617662b0fda6ddd28e71bad1cca16b39a8815e5f2aba9ee08",
+      "bytes": 15880
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R35.step",
+      "sha256": "25c152ecfa999f5cf7f9d0e099118518c86746d551227ed9765acfdafba912c0",
+      "bytes": 15880
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R36.step",
+      "sha256": "e6eb0bc84eed69df6badcce55553834bf4c8039411dd1734e3659f607e5e12b6",
+      "bytes": 15854
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R37.step",
+      "sha256": "d8fa38ab52766fcbbb0483f118bc74fc1d14d54c11bae0948483185314e9efde",
+      "bytes": 15854
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R38.step",
+      "sha256": "3e268ebe275728d27348f29c8b38bc4082d049f75577070dbe3212eb50003ebf",
+      "bytes": 15880
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R39.step",
+      "sha256": "96a42f48a244afb9b115732a487d94bc3c826425f33858651a472502511845d5",
+      "bytes": 15880
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R4.step",
+      "sha256": "92be55ea26bdc716c0ab1991df2b4c901f16f828e687aca155371da89fffdef6",
+      "bytes": 15871
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R40.step",
+      "sha256": "beda04dc688da63c23467c4420f1ca82385cb0651a0533fea93912174a39e564",
+      "bytes": 15836
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R41.step",
+      "sha256": "4d26301d585d106753a46dcd9b905f25d9d8af7c368556e69432e06d555553bc",
+      "bytes": 15845
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R42.step",
+      "sha256": "bc195c58478717992a7ca4d2522d4ab94f425f6dc71527e34990efdb7b5896a9",
+      "bytes": 15845
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R43.step",
+      "sha256": "fa1affa99bfb97d8ec7f7532ea503fc76fb02c78435a8bfc25292c4fb2c68ea0",
+      "bytes": 15897
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R44.step",
+      "sha256": "8c4fc4395c56923fe29bf3a08f05e42be97a904f3ba5cb84d125093e7e695af6",
+      "bytes": 15871
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R5.step",
+      "sha256": "75b6614a1870152a97ddd41a48b8247b2b60b81627c13d75a7b2ab30aa15989c",
+      "bytes": 15871
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R6.step",
+      "sha256": "e7fbf37aebefbf011eb566ab31f85782de41a3c66d465eb56a9169bd925abb83",
+      "bytes": 15871
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R7.step",
+      "sha256": "3317affa36cdfcf3ee06343eaa609a5e8dec0a3021e7caf0e24cbda7d1dfb446",
+      "bytes": 15897
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R8.step",
+      "sha256": "0c93bf951bdeedc16a0e30e36707ef2d65d4030fb4f670f025e19c8408609736",
+      "bytes": 15871
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_R9.step",
+      "sha256": "98da3ba724d71c7d494f9240e246b937b35a9a3450c95f67aefe42b36de2cc2c",
+      "bytes": 15871
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_SW1.step",
+      "sha256": "d370e3af2ba6204cf57209ffb7d0b6319fee3d011b237b08ddd78ea7110d2572",
+      "bytes": 15905
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_SW2.step",
+      "sha256": "32c40282cc6aa638aa98e902f1b0e8b5d0ef5cebe1f590878c0f07033f273744",
+      "bytes": 15931
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_SW3.step",
+      "sha256": "06f62c40eeae9ea6caf8d36dc16a97003d130813ca2d8333a2b969e13baba6f9",
+      "bytes": 15931
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_SW4.step",
+      "sha256": "ad68a42a987be9c1ecc380cd7ceba7a1a128342c092ae823afe81f2b6b452623",
+      "bytes": 15935
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_U1.step",
+      "sha256": "24094815137fc97a7a9a1c7663e66a85b7b824eedc573dd941e1102ab2bafdf4",
+      "bytes": 15868
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_U2.step",
+      "sha256": "c0785dbde7902eddd402ed8da3abe1b5ea2feba3df929b4fb669060a3bfa42f4",
+      "bytes": 15878
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_U4.step",
+      "sha256": "b09815174dfe11f892c24897b2e4052dbaaacee66dd11d250e48c0d7d92d4fad",
+      "bytes": 15900
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_U5.step",
+      "sha256": "a7626b76127e96eb76e07be812ab24427e83b5065690e975500db69d973611f1",
+      "bytes": 15852
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_U6.step",
+      "sha256": "f5bba9ccc62bdb25be010018a8dfe88ce7adb29b601ea693c619d6a7534ee65c",
+      "bytes": 15899
+    },
+    {
+      "path": "mechanical/H6-body/internals/ENV_MainPower_U7.step",
+      "sha256": "7dc035e31c27080d8d61a0c3835fbbf0bbdbb5e6c90997b4c2737250b59eed42",
+      "bytes": 15810
+    },
+    {
+      "path": "mechanical/H6-body/internals/H4_02_removable_audio_stand_cradle.step",
+      "sha256": "13effa0156c4a3bd40fa444dcb3b169c3bb8075c8fcabf545297e262e007ae3d",
+      "bytes": 696440
+    },
+    {
+      "path": "mechanical/H6-body/internals/H4_10_main_nylon_nut_-1_-11.step",
+      "sha256": "436f77a234b8db6fd8db2dc090e1e6d4318ca49a5fb6aa826fdeb42fa9b036b6",
+      "bytes": 28226
+    },
+    {
+      "path": "mechanical/H6-body/internals/H4_10_main_nylon_nut_-1_21.step",
+      "sha256": "5a808ddd6f4b401666da5bb4fca6f6b7a03a34254eef278289f079d4611791de",
+      "bytes": 28194
+    },
+    {
+      "path": "mechanical/H6-body/internals/H4_10_main_nylon_nut_1_-11.step",
+      "sha256": "287ed56b093c17e0cd9e335f11d2ff76722d08e76e3f50dcbe1152735b4248b6",
+      "bytes": 28218
+    },
+    {
+      "path": "mechanical/H6-body/internals/H4_10_main_nylon_nut_1_21.step",
+      "sha256": "75afbaf4ab639252a5e34b2f04b403a7e9107b2b76d503192037c54aeb58a85c",
+      "bytes": 28186
+    },
+    {
+      "path": "mechanical/H6-body/internals/H4_11_main_nylon_screw_-1_-11.step",
+      "sha256": "0dfb61357fc14db19367abe863a15eb09221c04a2b6ced4bfe23b26fc903a5cb",
+      "bytes": 26395
+    },
+    {
+      "path": "mechanical/H6-body/internals/H4_11_main_nylon_screw_-1_21.step",
+      "sha256": "b06ada5c1d4f6bfa8ec11f39604b94a8bb5c367eca92d06a52a105ed8bb8b303",
+      "bytes": 26424
+    },
+    {
+      "path": "mechanical/H6-body/internals/H4_11_main_nylon_screw_1_-11.step",
+      "sha256": "35edbb58a89d17d659d9fc1653cc5324725fe81293b1af969c238d71529054e7",
+      "bytes": 26364
+    },
+    {
+      "path": "mechanical/H6-body/internals/H4_11_main_nylon_screw_1_21.step",
+      "sha256": "378085df0130dfcab17f73d0dc8ccb0ad61e9df0192e2e010882cd7031d205c9",
+      "bytes": 26393
+    },
+    {
+      "path": "mechanical/H6-body/internals/H4_12_cradle_nut_-1_107.step",
+      "sha256": "40bedf6aca30c63a496293ee7cf18a31d9ecb9a3b3b0f473abfcdccc13bc1e00",
+      "bytes": 28249
+    },
+    {
+      "path": "mechanical/H6-body/internals/H4_12_cradle_nut_-1_91.step",
+      "sha256": "dbdc67e6eab80312a869c47b5916a2b336c0724f2a2ce1d53af87c3bd4d207a9",
+      "bytes": 28085
+    },
+    {
+      "path": "mechanical/H6-body/internals/H4_12_cradle_nut_1_107.step",
+      "sha256": "eef853b6016e1e147ea4322bc7edadddd5574e54901a760383155cb35e133b84",
+      "bytes": 28241
+    },
+    {
+      "path": "mechanical/H6-body/internals/H4_12_cradle_nut_1_91.step",
+      "sha256": "d727973b79e78f2d07cde6ac2d3a7cbe16f3381cfffb23a3ce63fad82cd48004",
+      "bytes": 28077
+    },
+    {
+      "path": "mechanical/H6-body/internals/H4_13_cradle_M2x10_-1_107.step",
+      "sha256": "c58f54b0b2f6a2a1beec514b02e773b01ca7be83b44cfff6796c1938932e6560",
+      "bytes": 9575
+    },
+    {
+      "path": "mechanical/H6-body/internals/H4_13_cradle_M2x10_-1_91.step",
+      "sha256": "11e89500be8118009706e31336f03cf716a2caf17becd875afcfc00a3a95efc9",
+      "bytes": 9560
+    },
+    {
+      "path": "mechanical/H6-body/internals/H4_13_cradle_M2x10_1_107.step",
+      "sha256": "43149f6dde4878c727ee6f7db90b6bad91d46c9a0a125509b083c9c353da6028",
+      "bytes": 9560
+    },
+    {
+      "path": "mechanical/H6-body/internals/H4_13_cradle_M2x10_1_91.step",
+      "sha256": "c5b4693d1c9b3de017bae17a62f8979152c09da13e9657148ec5787994cdfcd8",
+      "bytes": 9545
+    },
+    {
+      "path": "mechanical/H6-body/internals/H4_14_audio_nut_-13_-9.step",
+      "sha256": "2b83cfc403ee0d402346193683cd3c8134b4582e692fb62473f9468806b34a90",
+      "bytes": 28186
+    },
+    {
+      "path": "mechanical/H6-body/internals/H4_14_audio_nut_-13_10.step",
+      "sha256": "62206d9ecff9770de89c56d966f4af9b4b682592b6de885ce40e43f0d44a1e6b",
+      "bytes": 28162
+    },
+    {
+      "path": "mechanical/H6-body/internals/H4_14_audio_nut_13_-9.step",
+      "sha256": "3d0c5a2059db3b2b9a871dd58873fd7a5fd6d119e919171af5162d07766e0c41",
+      "bytes": 28178
+    },
+    {
+      "path": "mechanical/H6-body/internals/H4_14_audio_nut_13_10.step",
+      "sha256": "e5791cb47364de5e80c3c650380762956770d057ecfb97e12b445cb026042e3e",
+      "bytes": 28154
+    },
+    {
+      "path": "mechanical/H6-body/internals/H4_15_audio_M2x6_-13_-9.step",
+      "sha256": "7ca310a66bf0243cd23e610237216620ba00e02224897a22239c69274b354863",
+      "bytes": 9572
+    },
+    {
+      "path": "mechanical/H6-body/internals/H4_15_audio_M2x6_-13_10.step",
+      "sha256": "2527e10e7869f4b5a114d23d9fd2a4c696d1e8455c7b1633454f9b80080ec860",
+      "bytes": 9614
+    },
+    {
+      "path": "mechanical/H6-body/internals/H4_15_audio_M2x6_13_-9.step",
+      "sha256": "3aeb21b3037c75b28f26bf7e3a8639ab51ff19e09e1cb23c6303b1e2f0546b49",
+      "bytes": 9561
+    },
+    {
+      "path": "mechanical/H6-body/internals/H4_15_audio_M2x6_13_10.step",
+      "sha256": "3105907ac8da8217211b11bc9b0585c7f5c9cda1c490e138a7d2318fb53afbc0",
+      "bytes": 9603
+    },
+    {
+      "path": "mechanical/H6-body/internals/H4_30_driver_front_gasket.step",
+      "sha256": "2ac289412ba519d68b35ca7d43d9bee486d68b6bcb460c9fced9cf2db51d2958",
+      "bytes": 10525
+    },
+    {
+      "path": "mechanical/H6-body/internals/H4_32_driver_radial_sleeve.step",
+      "sha256": "c31cae7f4438ebd222b36891dd01cbd4d26f7920ab2ab57dbee7c1f60b0286b8",
+      "bytes": 10521
+    },
+    {
+      "path": "mechanical/H6-body/internals/H5_16_torso_M2nut_-8.step",
+      "sha256": "8ca607da95abe4cbe8df4e5ee9f3b71e00901dd3fab3115da1a846b61fdbef95",
+      "bytes": 28166
+    },
+    {
+      "path": "mechanical/H6-body/internals/H5_16_torso_M2nut_8.step",
+      "sha256": "5b64a2c921447b0336e76262f33790bf1b46e117601c5c04855c82d1ae0ac6fb",
+      "bytes": 28238
+    },
+    {
+      "path": "mechanical/H6-body/internals/H5_17_torso_M2x6_-8.step",
+      "sha256": "71016fadcb5a04a90ba1c552ad97d6ef0eca3e1b5ff903dee9c6a8de7299cf1f",
+      "bytes": 32498
+    },
+    {
+      "path": "mechanical/H6-body/internals/H5_17_torso_M2x6_8.step",
+      "sha256": "57edc2d950995618e33a8c509da2600c622c7075f6de768516501d01393f0b66",
+      "bytes": 32428
+    },
+    {
+      "path": "mechanical/H6-body/internals/H5_31_speaker_two_wire_gland.step",
+      "sha256": "428ea1ab63e65d6f4368d354d9474df7dea178b123deaf677abccdc4c352e70d",
+      "bytes": 15219
+    },
+    {
+      "path": "mechanical/H6-body/internals/H6_01_carrier_with_leg_keys.step",
+      "sha256": "582a2e91b2cb73a23c2d20e4f55c2130315615b1ece3d78c77de7b1a57d6b964",
+      "bytes": 1289320
+    },
+    {
+      "path": "mechanical/H6-body/internals/PCB_AudioFrontEnd.step",
+      "sha256": "1209dc454c64469b33b98bb1dc3e568c05569cbf36b3344d4a6ef2bee3b0d71f",
+      "bytes": 34770
+    },
+    {
+      "path": "mechanical/H6-body/internals/PCB_MainPower.step",
+      "sha256": "d78ca0800a5a53756fe64ffe952e948977d6674a78e899ec0b10860a4f0a30b7",
+      "bytes": 42288
+    },
+    {
+      "path": "mechanical/H6-body/internals/REF_H4_speaker_max_envelope.step",
+      "sha256": "33df8fc848e8bc1fddb9f0e12436cb127af50533aba0cd0be17a643aa36a0a31",
+      "bytes": 5754
+    },
+    {
+      "path": "mechanical/H6-body/internals-report.json",
+      "sha256": "1a5d7052b24f7896d8d4146896a0d339bcae83fdceaef4a871e753be26e59dc0",
+      "bytes": 150836
+    },
+    {
+      "path": "mechanical/H6-body/joints/construction/cover-thermal-side-relief/two_vent_underside_negative.stl",
+      "sha256": "eda773a8b20114c8aed6665e4e102a4c9caf9ae9606b669d4333d9a8c06b9e23",
+      "bytes": 63016
+    },
+    {
+      "path": "mechanical/H6-body/neck-hardware/H6_neck_M2_captive_nut.step",
+      "sha256": "af3e2c71397284c34cf7b66b0d8aa1913461c48630702e3660b8f8fe31c62594",
+      "bytes": 28296
+    },
+    {
+      "path": "mechanical/H6-body/neck-hardware/H6_neck_M2x12_socket_screw.step",
+      "sha256": "8c81d412043a4c29da740035c152f73b41bba19101689fc841aff95a88aa816e",
+      "bytes": 32572
+    },
+    {
+      "path": "mechanical/H6-body/neck-hardware-report.json",
+      "sha256": "5e577aa834c827883e2d66f07346fdf0a7a583615361777c445e2372a993dedf",
+      "bytes": 2316
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_front_bang_leftlock_final.stl",
+      "sha256": "f6c3f87c6f051ca496e0f2fcaee43d2b68be3b0347d07ac8934638c3763050a1",
+      "bytes": 14216000
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_head_core_final.stl",
+      "sha256": "f91ec86062be9b2294d7f27806aee70ada5869bb0e645364647470f8c8e2affc",
+      "bytes": 32179571
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_left_arm_final.stl",
+      "sha256": "4aa105f6ee1832ffc8655a81f883d84f8a7f8744fe053be8d996868c37e8250b",
+      "bytes": 29439504
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_left_leg_shoe_final.stl",
+      "sha256": "ef8eb5b04daa5364f50600764812a05f6ecaf79fab12e4dbe4d424f2a6141db9",
+      "bytes": 239984
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_rear_hair_final.stl",
+      "sha256": "bc05db57b5e1f2de7f4e05b4e7f7fa798feb476819fab5ac9a39a2b078f2087c",
+      "bytes": 20334784
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_removable_bezel_final.stl",
+      "sha256": "704a14aaa1559ac82d9e9ce735d6e5a89693c5bed14355e39704b71414795fa3",
+      "bytes": 3767086
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_right_arm_final.stl",
+      "sha256": "04d13cf678bc214145d9f9a8d601bdca6d66dbf04a63b2ecfbee263f3346f70e",
+      "bytes": 32957631
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_right_frontlock_final.stl",
+      "sha256": "2a25c342b3c619e87375f193a4131a7e9022abe20f9a9dbed56de41c289909b6",
+      "bytes": 5257273
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_right_leg_shoe_final.stl",
+      "sha256": "120bcfdd07d20df7c54d7449442d09ca6accce6e4159923f18db0eb4247183dc",
+      "bytes": 265284
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_skirt_final.stl",
+      "sha256": "2112cc6a7916b7f99a4747bff1abb1f2835d5eaccfe4f842eac64d55f6863dee",
+      "bytes": 72019820
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_torso_front_final.stl",
+      "sha256": "ab155616f37f9b30325c47b0569970b0ee7c40667ec7fdc403a5b31565638047",
+      "bytes": 148387910
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_torso_rear_final.stl",
+      "sha256": "a2f1e95f3d497b31a0084f7044b097ae8f041e0077e8f886ed7d60d8a896c6c2",
+      "bytes": 7844024
+    },
+    {
+      "path": "mechanical/H6-body/support/cad-report.json",
+      "sha256": "7eb8bb5116e6f0f0e73e17c4761f74efef6d52ac3886bfee198ab112ca481d52",
+      "bytes": 44675
+    },
+    {
+      "path": "mechanical/H6-body/support/output/S4_04_rear_angle.step",
+      "sha256": "d5cd908c3b977d9cabb6e6c759d6600a6bee15280ddfbf7353d15177dbcdc480",
+      "bytes": 64090
+    },
+    {
+      "path": "mechanical/H6-body/support/output/S4_05_hidden_upper_fork.step",
+      "sha256": "6c303656fd00526ab42461a19cdcef5f63cbddfde51634269638d91c277ce4c5",
+      "bytes": 228187
+    },
+    {
+      "path": "mechanical/H6-body/support/output/S4_12_M3x10_root_countersunk_1.step",
+      "sha256": "6be954dbda6351481e7ddefcc260cc331456ebb5d6840a31fc9f7b753e1f8c2f",
+      "bytes": 34906
+    },
+    {
+      "path": "mechanical/H6-body/support/output/S4_12_M3x10_root_countersunk_2.step",
+      "sha256": "11e1c53c52cac39e8ccfb1b87907d512b7d4da2c51437f6810384b2815fb462a",
+      "bytes": 34961
+    },
+    {
+      "path": "mechanical/H6-body/support/output/S4_20_upper_spacer_1.step",
+      "sha256": "4bd99579c504ae84ad65ed5e346dc7435a96eb422ed71e72cfac45ceb0cd3c33",
+      "bytes": 10484
+    },
+    {
+      "path": "mechanical/H6-body/support/output/S4_20_upper_spacer_2.step",
+      "sha256": "58588613eb7fe5a558bd0385b5676929bca5b9fa7116aaa90301ac7c9239f0e9",
+      "bytes": 10472
+    },
+    {
+      "path": "mechanical/H6-body/support/output/S4_20_upper_spacer_3.step",
+      "sha256": "b4e926cd0ceef1e0aafbc71415c1f928f1233df1dca1e54d7bc342b043517a1e",
+      "bytes": 10500
+    },
+    {
+      "path": "mechanical/H6-body/support/output/S4_20_upper_spacer_4.step",
+      "sha256": "a581273fb44d3952159e88072a89f5bd121ffb4b7eede256ee07c1d6781d0b3c",
+      "bytes": 10486
+    },
+    {
+      "path": "mechanical/H6-body/support/output/S4_21_upper_M3_nut_1.step",
+      "sha256": "02ebf87bdea69b929abb1fefd44344e0d2d79954554a73ad3f28a1bb005d9b83",
+      "bytes": 28209
+    },
+    {
+      "path": "mechanical/H6-body/support/output/S4_21_upper_M3_nut_2.step",
+      "sha256": "e8b4a28e338b49abd43503faaab0c11685c248df9dee271e941f14bac0fa6e2c",
+      "bytes": 28217
+    },
+    {
+      "path": "mechanical/H6-body/support/output/S4_21_upper_M3_nut_3.step",
+      "sha256": "cbf29a46c4682f21aec4ec211307944d5c5c3c0cc9e688275113de797bb3cdc3",
+      "bytes": 28255
+    },
+    {
+      "path": "mechanical/H6-body/support/output/S4_21_upper_M3_nut_4.step",
+      "sha256": "3d670512ebe7bad8b67589ba36a27c734b009fade8debfdd1133073a6ce3fa02",
+      "bytes": 28261
+    },
+    {
+      "path": "mechanical/H6-body/support/output/S4_22_M3x12_upper_screw_1.step",
+      "sha256": "a83c6954b1e5548e6a9337fe962e7cea362a1d685d2bf2c8a9054d5ce2cdf20c",
+      "bytes": 34815
+    },
+    {
+      "path": "mechanical/H6-body/support/output/S4_22_M3x12_upper_screw_2.step",
+      "sha256": "725e1855347d4205f7e7c2ef4d5ec6ab0e6808311c48bf0d470047bce64a350b",
+      "bytes": 34787
+    },
+    {
+      "path": "mechanical/H6-body/support/output/S4_22_M3x12_upper_screw_3.step",
+      "sha256": "2b14b3ca0cc8be54c8a5b5a7c855e8456b8440df2344b0a51297881e3da06f70",
+      "bytes": 34872
+    },
+    {
+      "path": "mechanical/H6-body/support/output/S4_22_M3x12_upper_screw_4.step",
+      "sha256": "84b1180c8f1fe44c31f7b90629b722edf4a365740c5053e1b8dae2d4910dae42",
+      "bytes": 34844
+    },
+    {
+      "path": "mechanical/H6-body/support/output/S6_01_upper_case.step",
+      "sha256": "db382dc6047645e124a3bdf99841518a9b36a64a24051e4763c24f8502750cd6",
+      "bytes": 308206
+    },
+    {
+      "path": "mechanical/H6-body/support/output/S6_02_bottom_cover.step",
+      "sha256": "fa0518961ab21797d5cfc7dfbb5a66b777696e5d8e487e94646bd33e1e255c60",
+      "bytes": 164304
+    },
+    {
+      "path": "mechanical/H6-body/support/output/S6_03_steel_ballast_12mm.step",
+      "sha256": "f535190c98ae373c2ff1c6b7fe17a1a651e49f194ff4a5312753fc448795638a",
+      "bytes": 157592
+    },
+    {
+      "path": "mechanical/H6-body/support/output/S6_06_foot_pad_1.step",
+      "sha256": "d5f5371dcee08f6a852ec8009f23d5f5b7ec71b9cfb6d73eab2bb7e116b0cfc3",
+      "bytes": 5690
+    },
+    {
+      "path": "mechanical/H6-body/support/output/S6_06_foot_pad_2.step",
+      "sha256": "f91ad65bb1138d47226fde258fe488f234f5f5d0e0244b59a031c57f136df9fd",
+      "bytes": 5684
+    },
+    {
+      "path": "mechanical/H6-body/support/output/S6_06_foot_pad_3.step",
+      "sha256": "f4e70b2f86a97b89c97d83557a70507839e0811944ed02c0a687b3b258329565",
+      "bytes": 5710
+    },
+    {
+      "path": "mechanical/H6-body/support/output/S6_07_M3x12_hex_foot_bolt_1.step",
+      "sha256": "9580956335fbfd046bac2a62e290fd1a98e5ccc3d47f522e45056b4196c339de",
+      "bytes": 27348
+    },
+    {
+      "path": "mechanical/H6-body/support/output/S6_07_M3x12_hex_foot_bolt_2.step",
+      "sha256": "5b5581a7fd43bf47e323286c75ae60a6c9dcfeb5441277a4dd23114741b2f713",
+      "bytes": 27340
+    },
+    {
+      "path": "mechanical/H6-body/support/output/S6_07_M3x12_hex_foot_bolt_3.step",
+      "sha256": "7971fe4d5db6509029af7b7ccce249c4403cfc8779793ef8154dcfa513c0dd60",
+      "bytes": 27412
+    },
+    {
+      "path": "mechanical/H6-body/support/output/S6_08_level_nut_1.step",
+      "sha256": "c8e2ce0a99571a26e7706dd8adb094f654cefb68913fe022a36adb999bfcb5e7",
+      "bytes": 28268
+    },
+    {
+      "path": "mechanical/H6-body/support/output/S6_08_level_nut_2.step",
+      "sha256": "871dcbf5bddcab1f81f7de4b4c70b9b620dc7d489bc57f5162faa228e87692ca",
+      "bytes": 28260
+    },
+    {
+      "path": "mechanical/H6-body/support/output/S6_08_level_nut_3.step",
+      "sha256": "b6489cd0b7da12c983a188e488ff5b1a85bb8db687fd6f51cab774486cbf120b",
+      "bytes": 28357
+    },
+    {
+      "path": "mechanical/H6-body/support/output/S6_09_foot_spacer_1.step",
+      "sha256": "5ee3e5964626fe9ded4376c12c4c5ff47fc01cf00b3afc26348a96d2607477b4",
+      "bytes": 10458
+    },
+    {
+      "path": "mechanical/H6-body/support/output/S6_09_foot_spacer_2.step",
+      "sha256": "a6e323198efdb6b3fd657229afea984df2a7621eca876912001c5b89a6d613d7",
+      "bytes": 10476
+    },
+    {
+      "path": "mechanical/H6-body/support/output/S6_09_foot_spacer_3.step",
+      "sha256": "84639414bc152faf15ca8fe973632570a00f67d163af25c72c357f9924ec6067",
+      "bytes": 10496
+    },
+    {
+      "path": "mechanical/H6-body/support/output/S6_10_root_washer_1.step",
+      "sha256": "223c0739349b987b65c29eb8fab2a4c003aa71da2aa6234e438a946c09c6c83e",
+      "bytes": 10427
+    },
+    {
+      "path": "mechanical/H6-body/support/output/S6_10_root_washer_2.step",
+      "sha256": "88d46df8eae1609f9dc7a3d7eb358cd5d82c6f0762f627f3ef15c00f85141715",
+      "bytes": 10413
+    },
+    {
+      "path": "mechanical/H6-body/support/output/S6_10_root_washer_3.step",
+      "sha256": "941005878e4d49b1e62897cff2689e6a3b9c58b19eedee1c63eb41de8385c1f5",
+      "bytes": 10427
+    },
+    {
+      "path": "mechanical/H6-body/support/output/S6_10_root_washer_4.step",
+      "sha256": "aaf79a3a3dcea2266cdc234239aac9ea33f3e73ccbef716b64f3980c63924f78",
+      "bytes": 10413
+    },
+    {
+      "path": "mechanical/H6-body/support/output/S6_11_M3x18_root_screw_1.step",
+      "sha256": "25af086b136b979f0a8a940522468588df7bc83cce59a924866b1854a0b7e33a",
+      "bytes": 32581
+    },
+    {
+      "path": "mechanical/H6-body/support/output/S6_11_M3x18_root_screw_2.step",
+      "sha256": "b14249343c3222e041de319cc6a90be37ac57047880f64235649269fef50d0cb",
+      "bytes": 32544
+    },
+    {
+      "path": "mechanical/H6-body/support/output/S6_11_M3x18_root_screw_3.step",
+      "sha256": "323d53ad3b699fe4e88da3ae3c4fcc5ede6a7cf987c7cd1a1af42f1cf17103f0",
+      "bytes": 32613
+    },
+    {
+      "path": "mechanical/H6-body/support/output/S6_11_M3x18_root_screw_4.step",
+      "sha256": "d65e0e79c22ac0fd8e89947309c11ec46d9a980fba542c526fae640372d1f7b0",
+      "bytes": 32542
+    },
+    {
+      "path": "mechanical/H6-body/support/output/S6_13_cover_nut_1.step",
+      "sha256": "edc8b174fa1e936d0f39bd1fb222382bf60052ceca06dc41620a85d21c5a643f",
+      "bytes": 28278
+    },
+    {
+      "path": "mechanical/H6-body/support/output/S6_13_cover_nut_2.step",
+      "sha256": "f5843737e3372f861b8c3d34eb2b5f71c0e1e9d954d87d75663b759a2508652c",
+      "bytes": 28270
+    },
+    {
+      "path": "mechanical/H6-body/support/output/S6_13_cover_nut_3.step",
+      "sha256": "3558d74ae4a6139d8a026d95bc07ab867b255bb7ea8d5f429d5dcab54d1d4333",
+      "bytes": 28362
+    },
+    {
+      "path": "mechanical/H6-body/support/output/S6_13_cover_nut_4.step",
+      "sha256": "0cceeff5d5408cc33333f5f45756e58ac5aa5c997d12bb8c11329af9801e8ea8",
+      "bytes": 28354
+    },
+    {
+      "path": "mechanical/H6-body/support/output/S6_14_M2p5x6_cover_screw_1.step",
+      "sha256": "e7b39fb79645dbe8d833f9ace6dea43ddfcdacb5053787f8bc97495acf2f93eb",
+      "bytes": 33732
+    },
+    {
+      "path": "mechanical/H6-body/support/output/S6_14_M2p5x6_cover_screw_2.step",
+      "sha256": "6f92b99ca401121f530b79841adf10d5f45c2bb295cb1c9bc8be777042aa1b3f",
+      "bytes": 33694
+    },
+    {
+      "path": "mechanical/H6-body/support/output/S6_14_M2p5x6_cover_screw_3.step",
+      "sha256": "7eadc1016b88e9dab3452acb7408d515f3bcd864ae330ce22030c69909a051f1",
+      "bytes": 33679
+    },
+    {
+      "path": "mechanical/H6-body/support/output/S6_14_M2p5x6_cover_screw_4.step",
+      "sha256": "458e63b9558280c73e7b148c5921b6fd5714edee4d8d6f5d7ee8235096dd59e5",
+      "bytes": 33656
+    },
+    {
+      "path": "mechanical/H6-body/torso-hardware/H5_torso_rear_M2nut_1.step",
+      "sha256": "fde21c3f0e76a5b17e0220819503612a76682dea4b76486a0eb3cab437f9e303",
+      "bytes": 28228
+    },
+    {
+      "path": "mechanical/H6-body/torso-hardware/H5_torso_rear_M2nut_2.step",
+      "sha256": "7cffb1cd8880af37253b181cb3b0ff08c03fba9ae3d9edfb48703157f1834ac8",
+      "bytes": 28228
+    },
+    {
+      "path": "mechanical/H6-body/torso-hardware/H5_torso_rear_M2x20_2.step",
+      "sha256": "4056a4f25075ead7fc790f28da71a768ff207eeed4b4301509bb4649a1c702f0",
+      "bytes": 33206
+    },
+    {
+      "path": "mechanical/H6-body/torso-hardware/H5_torso_rear_M2x8_1.step",
+      "sha256": "c2cc12f4f29a5a2b4d10c54db12b6dd677211e398aaea5543042741bee8f298b",
+      "bytes": 33189
+    },
+    {
+      "path": "mechanical/H6-body/torso-hardware-report.json",
+      "sha256": "ae7bef58ef7f78d454a6eb239aa915c8d82fb25558a6a040c97a72fce3b28a8f",
+      "bytes": 5034
+    },
+    {
+      "path": "mechanical/H6T-tail/output/H6T_P04_tail_enlarged_R4.stl",
+      "sha256": "f4593dfa64da7642cf94018b377c9024fcd2ecc273470383999d1e817eea25f7",
+      "bytes": 45827537
+    },
+    {
+      "path": "mechanical/H8-engineering-assembly/current-assembly-manifest.json",
+      "sha256": "eef7fca51263880fd9ede1153d6b5c9e387bdb98297ee7d88e75eaf9a1e1ff3b",
+      "bytes": 449915
+    },
+    {
+      "path": "mechanical/H8-engineering-assembly/H8_current_engineering_assembly.step",
+      "sha256": "d658deb2b034e1b583c4cbd1b992143759dba893fbac1768ed0b6dc801576d4e",
+      "bytes": 11088021
+    },
+    {
+      "path": "mechanical/H8-pcb-placement/ENV_MainPower_C1_H1G_final.step",
+      "sha256": "745da48eed5d934b5c6c280becba5f1352b398e6aabe9ce1dc2ca727f832e282",
+      "bytes": 15890
+    },
+    {
+      "path": "mechanical/H8-print-prep/delivery-manifest.json",
+      "sha256": "40a04c56d6521b9de6393558259183f5d16c8bde531ba225fbef3ba1736c24ec",
+      "bytes": 39961
+    },
+    {
+      "path": "mechanical/H8-print-prep/part-inspection-plan.json",
+      "sha256": "5d49074ceb342f53aab7f5ec80d16f462f7ac5d3c4c0b79395cb1f1a25452fa3",
+      "bytes": 291013
+    },
+    {
+      "path": "mechanical/H8-print-prep/thin-feature-action-plan.json",
+      "sha256": "9ff9a50f5a475fb569d25646d85387b431d5a859c5bde8bac58eafb0e5245bc0",
+      "bytes": 12352
+    },
+    {
+      "path": "mechanical/H8-print-prep/thin-feature-review/upper_thermal_relief_edges.json",
+      "sha256": "5ac7e4dc7db3423ab004b76f2e52c94fe92cbb1da9d0f1638775b581b999dbd0",
+      "bytes": 163616
+    },
+    {
+      "path": "mechanical/H8-print-prep/thin-feature-review/upper_torso_load_post.json",
+      "sha256": "1bec574f86e3b6788c0a60f0177a0b56e126a22eac4b96d7cb522662758c51e6",
+      "bytes": 163794
+    }
+  ],
+  "current_index": {
+    "path": "mechanical/H9-hidden-reinforcement/current-index.json",
+    "sha256": "b37d6d3b1b11a5653db2df591985e98eef9986054da95ae80f65cce51505811f",
+    "bytes": 5817
+  },
+  "current_E01": [
+    {
+      "path": "mechanical/H9-hidden-reinforcement/output/H9_E01_slot_terminal_relief_R3_candidate.step",
+      "sha256": "e0e06a556dc80885f460701b3a52a2b44db2ea2ad5927231b148fbc6192bf842",
+      "bytes": 1301661
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/output/H9_E01_slot_terminal_relief_R3_candidate.stl",
+      "sha256": "7c8318e747b3137b8660a7b4ae75e8cdf5ccfb3a1f249c66f682d053897e6050",
+      "bytes": 1805284
+    }
+  ],
+  "all_sources_readonly_and_sha_verified": true,
+  "notes": [
+    "files includes rejected evidence; current-index is the sole assembly selection. Never glob output/construction into an assembly.",
+    "Old H8/H6/H6T sources remain unchanged. Source geometry and old big assemblies are indexed rather than copied into this component.",
+    "Root independently packages and records its separate mechanical-independent review; this author manifest does not impersonate independent approval.",
+    "R30.819mm local section is not global thickness, printing tolerance, structural or acoustic release."
+  ]
+}

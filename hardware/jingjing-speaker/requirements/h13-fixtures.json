@@ -1,0 +1,246 @@
+{
+  "status": "COMPLETE_GEOMETRY_REPAIR_WITH_OPEN_PHYSICAL_PROCESS_ISSUES",
+  "scope": {
+    "six_cases": 6,
+    "old_interface_failures": 36,
+    "no_PCB_CAM_appearance_change": true
+  },
+  "current_index": {
+    "path": "mechanical/H13-fixtures/release-index.json",
+    "sha256": "34a33250d715e79cbaf0b41ec0528e752385e58d38958d6ffedbcd17056b9ae5",
+    "bytes": 244082
+  },
+  "author_service_checks": {
+    "path": "verification/h13/fixtures/saved-service-verification.json",
+    "sha256": "11c63405db8404e62e4a69f5add1a0b7fe0a14ab413891fbd14ec39fef2de896",
+    "bytes": 800967
+  },
+  "purchased_hardware": [
+    {
+      "name": "comb screw",
+      "mpn": "SSCF-M3-30-A2",
+      "quantity_per_fixture": 2,
+      "source": {
+        "path": "verification/h13/fixtures/sources/Accu-SSCF-M3-30-A2.pdf",
+        "url": "https://www.accu.co.uk/api/product-datasheet?id=642041",
+        "sha256": "0f460dfb936c61603b40f090f1910021696db06757c9e745ffa75a7e50f36753",
+        "bytes": 460579,
+        "fetched_utc": "2026-12-06T19:23:52.248779+00:00",
+        "primary_vendor": true
+      },
+      "thread": "M3x0.5 RH, fully threaded, DIN912/ISO4762",
+      "length_nominal": 30,
+      "length_incoming_acceptance_mm": [
+        29.7,
+        30.3
+      ],
+      "length_acceptance_is_engineering_allocation": true,
+      "head_diameter_max": 5.5,
+      "head_height_max": 3,
+      "drive_AF": 2.5,
+      "drive_depth": 1.3
+    },
+    {
+      "name": "retainer screw",
+      "mpn": "SSCF-M3-10-A2",
+      "quantity_per_fixture": 4,
+      "source": {
+        "path": "verification/h13/fixtures/sources/Accu-SSCF-M3-10-A2.pdf",
+        "url": "https://www.accu.co.uk/api/product-datasheet?id=3819",
+        "sha256": "f741f80fb747f926f1a21c986cc7a73f32973d4d2ee8ce50c82226c86529435c",
+        "bytes": 487089,
+        "fetched_utc": "2026-12-06T19:23:54.063258+00:00",
+        "primary_vendor": true
+      },
+      "thread": "M3x0.5 RH, fully threaded, DIN912/ISO4762",
+      "length_nominal": 10,
+      "length_incoming_acceptance_mm": [
+        9.8,
+        10.2
+      ],
+      "length_acceptance_is_engineering_allocation": true,
+      "head_diameter_max": 5.5,
+      "head_height_max": 3,
+      "drive_AF": 2.5,
+      "drive_depth": 1.3
+    },
+    {
+      "name": "hex nut",
+      "mpn": "HPN-M3-A2",
+      "quantity_per_fixture": 6,
+      "source": {
+        "path": "verification/h13/fixtures/sources/Accu-HPN-M3-A2.pdf",
+        "url": "https://www.accu.co.uk/api/product-datasheet?id=7888",
+        "sha256": "a70a88c2c026bdbe793f6f65b41f0bae45516e34790374d5ad012d18b2025e69",
+        "bytes": 404930,
+        "fetched_utc": "2026-12-06T19:23:55.872426+00:00",
+        "primary_vendor": true
+      },
+      "thread": "M3x0.5 RH, DIN934",
+      "AF_mm": [
+        5.32,
+        5.5
+      ],
+      "height_mm": [
+        2.15,
+        2.4
+      ],
+      "locations": "2 captive under long comb screws +4 external under retaining plate",
+      "effective_flank_engagement_mm": null
+    },
+    {
+      "name": "flat washer",
+      "mpn": "HPW-M3-A2",
+      "quantity_per_fixture": 10,
+      "source": {
+        "path": "verification/h13/fixtures/sources/Accu-HPW-M3-A2.pdf",
+        "url": "https://www.accu.co.uk/api/product-datasheet?id=72482",
+        "sha256": "704a918d666fdfe05de576987a846f86ec7ebe57534df2c6a3c0e31bacc0f0ff",
+        "bytes": 390193,
+        "fetched_utc": "2026-12-06T19:23:57.899877+00:00",
+        "primary_vendor": true
+      },
+      "standard": "DIN125",
+      "ID_mm": [
+        3.2,
+        3.38
+      ],
+      "OD_max_mm": 7,
+      "thickness_mm": [
+        0.45,
+        0.55
+      ],
+      "CAD_nominal_thickness_mm": 0.5
+    }
+  ],
+  "custom_locators": {
+    "path": "mechanical/H13-fixtures/custom-locator-drawing.json",
+    "sha256": "6767513d75b550db59d187e23a56ba8a75c520e0b9385f7de066a3d337a0d23c",
+    "bytes": 2156
+  },
+  "assembly_sequence": [
+    "Off machine and unpowered, inspect custom lower nest final throughbores, nut pockets, locator guide/keys and bottom retaining plate. Remove all chips; do not have PCB/microphones present.",
+    "Place lower nest upside down. Insert two keyed/round shoulder locators and two M3 captive nuts from the open bottom; seat their actual flanges/nut faces against the specified roof. Support manually until retainer is fitted.",
+    "Fit bottom plate from below. Install four M3x10 with top/bottom washers and external nuts. Use top AF2.5 key and underside5.5 nutdriver while OFF MACHINE; verify plate seating and measured pin axial float. Tools must be removed before machine mounting.",
+    "Mount complete fixture through the four retained Ø5.5 axes and integrated feet at Z-32. Machine screw length/pattern, table support, tool clearance and grounding remain machine-specific; do not invent selected bolts.",
+    "With comb removed, lower the correct orientation panel along -Z over the round/diamond tips onto original contact pads. External plugs, FFC cable and microphone wires absent. Select measured shim=.5+(actual panel thickness-nominal)+approved coplanarity correction; do not flatten warpage with torque.",
+    "Place upper comb, two washers and two M3x30. Thread by hand into captive nuts; confirm no end-stop and full nut engagement. Apply only a separately calibrated preload, presently unspecified. Clamp state is not proved by bolt seating.",
+    "Verify spindle/collet/extractor and four full tool paths against actual machine. Main conservative RF envelope is entered transiently by tool hardware only: USB disconnected and no powered RF function during process.",
+    "Route tab indices0,2,1,3; never snap by hand. All single boards and waste frame remain at their paired original upper/lower contacts until cutter and dust flow are safe. Mic Left/Right each retain5.1mm2 nominal pad contact, not an MLCC strain certificate.",
+    "Withdraw tool; remove two comb screws/washers, lift comb +Z25, lift released units and frame +Z25. Retaining plate and locator pins remain assembled. Do not flip a clamped fixture; use separate A-up/B-up nests.",
+    "For locator/nut service remove PCB and entire fixture from machine first; support captured parts, release four cover nuts/screws, and lower retaining plate. Captive nuts/pins can then be withdrawn downward. No machine underside access claimed."
+  ],
+  "interface_decisions": {
+    "IF01": "Raised bearing bosses then final Ø3.4 through cutting removes all root re-fill and gives genuine head/washer space.",
+    "IF02": "Final complete guide bores after all fuses, long positive-fit guide; no half-seat refilling.",
+    "IF03": "Flanges captured between lower pocket roof and removable bottom plate; keyed flange prevents diamond rotation; bounded axial float with measurement acceptance."
+  },
+  "unapproved_items": [
+    "Fixture material/ESD stock, contact surface, cutter transition/runout/feed, extraction and machine mounting authorization.",
+    "Supplier actual lot, thread gauges/class, chamfer-reduced usable flank engagement, anti-loosening and calibrated preload/torque.",
+    "Long and short bolt incoming length ranges are engineering acceptance envelopes, not vendor published tolerances.",
+    "Nutdriver socket depth/bolt protrusion and HexPlus tip detail, gloved hand reach and torque remain real-tool checks.",
+    "Flatness, stiffness, contact force, PCB/MLCC strain, retention force and dynamic vibration; no physical measurements.",
+    "Mic no-contact hood is nonsealed; dust/cleaning/ESD/noise qualification pending.",
+    "CPL pickup center/zero-angle, reflow/assembly-carrier and all factory production approvals remain pending."
+  ],
+  "original_34_ids_unchanged": [
+    "H0-TOOL-01",
+    "H0-SRC-01",
+    "H0-PART-01",
+    "H0-MECH-01",
+    "H0-IF-01",
+    "H1-SCH-01",
+    "H1-PIN-01",
+    "H1-PWR-01",
+    "H1-AUD-01",
+    "H1-ERC-01",
+    "H2-LAY-01",
+    "H2-DRC-01",
+    "H2-MECH-01",
+    "H3-ENG-01",
+    "H3-LIC-01",
+    "H3-MESH-01",
+    "H3-VIS-01",
+    "HW-DES-01",
+    "HW-DES-02",
+    "HW-DES-03",
+    "HW-DES-04",
+    "HW-DES-05",
+    "HW-DES-06",
+    "H4-PKG-01",
+    "H4-JLC-01",
+    "F1-FW-01",
+    "F1-NET-01",
+    "HW-PWR-01",
+    "HW-THM-01",
+    "HW-AUD-01",
+    "HW-WAKE-01",
+    "HW-LAT-01",
+    "HW-MECH-01",
+    "HW-SYS-01"
+  ],
+  "original_8_manual_ids_unchanged": [
+    "MAN-AI-03",
+    "MAN-AI-06",
+    "MAN-AI-07",
+    "MAN-AI-09",
+    "MAN-OPS-01",
+    "MAN-OPS-02",
+    "MAN-OPS-05",
+    "MAN-VIS-04"
+  ],
+  "warnings_retained": {
+    "MainPower": [
+      {
+        "type": "warn",
+        "rule": "ATTRMATCHCODE",
+        "primitives": [
+          {
+            "primitiveId": "08ab8a225fccfcfc",
+            "sheet": "73a86dbe8b4f1e6a",
+            "name": "J1($1I49)"
+          }
+        ]
+      }
+    ],
+    "AudioFrontEnd": [],
+    "MicLeft_inherited": [
+      {
+        "type": "warn",
+        "rule": "ATTRMATCHCODE",
+        "primitives": [
+          {
+            "primitiveId": "3952f0c77e71dda8",
+            "sheet": "d3f9292078e8b449",
+            "name": "MIC101($1I1)"
+          }
+        ]
+      }
+    ],
+    "MicRight_inherited": [
+      {
+        "type": "warn",
+        "rule": "ATTRMATCHCODE",
+        "primitives": [
+          {
+            "primitiveId": "c4290d300ffb523b",
+            "sheet": "290698c2beb1cc57",
+            "name": "MIC102($1I1)"
+          }
+        ]
+      }
+    ]
+  },
+  "next_batch": "Measure actual hardware and fixture first article against drawings; approve machine mounting and complete tool fit, then instrument preload/strain/dust and establish process limits. Do not substitute hand snapping or run powered Main during the temporary RF-space exception.",
+  "independent_review_manifest": {
+    "path": "verification/h13/fixture-independent/independent-review-manifest.json",
+    "sha256": "70cbe148aacd89594c6daf25afc524452a2c3b0cec73ec7d73904cabcdab6484",
+    "bytes": 68917
+  },
+  "assembly_contract_override": {
+    "flip": "The two locator pins remain captured for routine unloading. Lift panel and comb off the selected orientation nest; rotate the free panel outside the fixture and use the other A-up/B-up nest. Remove captured pins only for off-machine service by taking off the bottom plate. The inherited H11 report phrase requiring pin removal for every flip is superseded here.",
+    "status": "Candidate build reports retain their pre-review statuses as historical execution evidence; this release index and independent review define final bounded review status.",
+    "thread": "Nominal CAD thread envelopes intentionally overlap. Sourced M3x0.5 paired screws/nuts plus axial overlap are specified; flank, class, gauges, torque, wear and lot approval remain physical checks."
+  }
+}

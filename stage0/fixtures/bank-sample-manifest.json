@@ -1,0 +1,12 @@
+{
+  "purpose": "真实模板适配前必须取得脱敏样例，不能用演示账本代替",
+  "sources": [
+    {"id":"wechat","name":"微信","status":"missing"},
+    {"id":"alipay","name":"支付宝","status":"missing"},
+    {"id":"boc","name":"中国银行","status":"missing"},
+    {"id":"cmb","name":"招商银行","status":"missing"},
+    {"id":"jxrcb","name":"江西农商银行","status":"missing"}
+  ],
+  "required_cases": ["银行卡代付与微信双记录","自有银行互转","部分退款","跨月退款","重叠导入","同额不同笔"],
+  "redaction": "姓名、完整账号、手机号可脱敏；保留列名、日期格式、金额、交易方向及必要的账户对应关系。原始样例仅放 fixtures/private，不提交版本库。"
+}

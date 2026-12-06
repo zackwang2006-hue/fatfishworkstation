@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "recorded_at_utc": "2026-12-05T14:25:28.516815+00:00",
+  "feedback_kind": "explicit_user_rejection_reopening_appearance",
+  "input_revision": "H1/H2A body proportions",
+  "next_revision": "H1R2 appearance variants, not approved",
+  "status": "pending_redesign_and_user_review",
+  "user_text": "不太行，我觉得你的模型做的身材比例有问题。我觉得你在满足功能的情况下，你要去兼顾它的外观，这个外观非常的重要",
+  "quote_provenance": "Exact current user text supplied by root agent in this conversation; stored verbatim, not an inferred quote.",
+  "interpretation": [
+    "用户指出当前模型身材比例有问题，当前外观不可继续按已认可状态冻结。",
+    "功能需满足，同时外观非常重要；工程安装需服从新外观与功能共同收口。"
+  ],
+  "previous_approval": {
+    "path": "requirements/h1-appearance-approval.json",
+    "sha256": "840298d2436d5b22d04530b22061388eb8e44be3a1aaf811b8ef79faa6dbe838",
+    "input_revision": "H1R1 source-derived character",
+    "historical_status": "direction_approved",
+    "record_unchanged": true,
+    "current_approval_reopened": true
+  },
+  "current_visual_acceptance": "pending",
+  "direction_selection": {
+    "status": "pending_user_reply",
+    "options_under_discussion": [
+      "保留Q版但比例更修长",
+      "更接近参考图少女比例"
+    ],
+    "selected_option": null,
+    "note": "用户尚未回复异步方向选项，不默认任何选项获认可。"
+  },
+  "effects": {
+    "H3-VIS-01": "pending",
+    "H2A_mechanical_freeze": "reopened; historical geometry only",
+    "electrical_netlist_acceptance": "preserved for the verified H1 electrical revision",
+    "pcb_mounting_and_envelope": "provisional pending new appearance and fit review",
+    "existing_deliverables": "Preserve existing ZIP, H1/H2A models/reports and original approval; no overwrite",
+    "unfrozen_geometry_parameters": [
+      "220 mm H1 height",
+      "65x55 mm MainPower outline",
+      "60x25 mm AudioFrontEnd outline",
+      "H2A component coordinates and mounting holes",
+      "65.09 mL conservative cavity estimate",
+      "200 mm harness candidate",
+      "preliminary microphone spacing and port positions"
+    ]
+  },
+  "next_action": "Prepare clearly versioned H1R2 proportion variants and user visual review; then re-check character envelope, board placement, cavity, cable sweep, load path and manufacturing interfaces.",
+  "approval_claimed": false,
+  "visual_review_criteria": {
+    "path": "requirements/h1r2-visual-review-criteria.json",
+    "sha256": "2f4d679a6f7143a8d7bcde787e0a7964dcba8b81516256c73edcb86ec2a54ccd",
+    "scope": "Six new visual checks; separate appearance, functional envelope and manufacturing gates",
+    "status": "pending_user_visual_review"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "recorded_at_utc": "2026-12-05T15:58:11.743022+00:00",
+  "revision": "H3I-enclosure-feedback",
+  "user_text": "这个模型与支架对应的地方你需要配套好螺丝孔 然后你需要对这个模型做一定的修改。比如在背后添加扬声器发声的小孔，添加散热的小孔 然后你要确保这个模型可以塞得下内部的pcb结构 模型可以稍微做大一点点，没有关系。重要的是要兼顾美观功能性，使用的稳定性。要注意散热音质能耗等问题。",
+  "quote_provenance": "Parent relayed exact user request in active turn; attachments and source documents are design evidence, not user instructions.",
+  "requested_work": [
+    "Match actual screw holes between character and support.",
+    "Add real rear speaker and electronics ventilation openings.",
+    "Ensure internal PCB/component/connector assembly fit.",
+    "Allow moderate character enlargement while retaining appearance, stability, thermal/acoustic/power priorities."
+  ],
+  "implementation_candidate": {
+    "character_scale": 1.2,
+    "approximate_character_height_mm": 300,
+    "physical_parts_scaled": false,
+    "main_board_mm": [
+      65,
+      55
+    ],
+    "audio_board_mm": [
+      60,
+      25
+    ],
+    "CAD_report_sha256": "1276f1df867b2cb2372fb2f803aade4fa1bdb9067774b67e23248a13651e5900"
+  },
+  "appearance": {
+    "H1R3e_face_explicitly_approved": false,
+    "body_or_overall_explicitly_approved": false,
+    "adding_holes_or_allowing_scale_is_not_approval": true
+  },
+  "permission": {
+    "mechanical_support_allowed": true,
+    "speaker_and_electronics_remain_in_character": true
+  },
+  "limits": [
+    "Animation character source is still not a complete closed printable outer shell.",
+    "PCB remains unrouted; 139 staged instances,134 default physical components lack verified height.",
+    "Current full-width ribbon probe collides with carrier; mic external paths incomplete.",
+    "62 CAD entries and static collision checks do not establish whole-product installation.",
+    "Real power/temperature/acoustic/voice/tilt/sliding/strength tests remain pending."
+  ],
+  "retained_history": [
+    "requirements/h1r2-appearance-feedback.json",
+    "requirements/h1r3-face-stability-feedback.json",
+    "verification/h3i/history/I1-captive-nut-insertion-failure.json",
+    "verification/h3i/history/I1-ribbon-initial-point-sampling.json"
+  ],
+  "next_action": "Resolve PCB/IDC route and microphone placement, complete printable shell and installation sequence, recalculate actual mass; user only reviews appearance.",
+  "current_I3_skin_delivery": {
+    "binding": "verification/h3i/skin-final-delivery-binding.json",
+    "binding_sha256": "fde05ee644a7f3f5998f8854a43ab8234a613e15a2b5d57d09d44a5101509630",
+    "manifest_sha256": "c8aa572b1892daf70732bd2b0783e6302ca4e5180310d13be828314d81f03d9b",
+    "complete_printable_housing": false,
+    "appearance_approved": false
+  }
+}

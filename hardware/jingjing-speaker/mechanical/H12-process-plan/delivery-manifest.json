@@ -1,0 +1,514 @@
+{
+  "status": "FROZEN_PROCESS_DOCUMENTS_ONLY_NO_GEOMETRY_OR_PRINT_RELEASE",
+  "file_path_base": "project-relative",
+  "source_path_base": "project-relative",
+  "files": [
+    {
+      "path": "mechanical/H12-process-plan/batch-record-empty.json",
+      "sha256": "70bb20d3c66596be5bdc32f065c576fab3c1cb779071a72150cd02838c0c2030",
+      "bytes": 4817
+    },
+    {
+      "path": "mechanical/H12-process-plan/build_plan.py",
+      "sha256": "c8bf3cb03c3fdcee251c56338a0f94f0103e06f74543254d4b6ae94fb56c6c77",
+      "bytes": 14055
+    },
+    {
+      "path": "mechanical/H12-process-plan/C21-C22-supplemental-empty.json",
+      "sha256": "01982371a2b9fa2e36ea9225528868be88dd90913b63fe0d937d38817bbbd13c",
+      "bytes": 6332
+    },
+    {
+      "path": "mechanical/H12-process-plan/check_process_record.py",
+      "sha256": "64e4ec228689719c510145a8c818e692c0efb3b85a5b0068eb72ae48a6fb2c9a",
+      "bytes": 11534
+    },
+    {
+      "path": "mechanical/H12-process-plan/coupon-catalog.json",
+      "sha256": "01d12cf5150881f7fa0501bc464b443db00e437d06c39acf9c44a75aab8b2ed5",
+      "bytes": 109179
+    },
+    {
+      "path": "mechanical/H12-process-plan/freeze_delivery.py",
+      "sha256": "bdde3da008bf3b2acafbd62cd7e7e8d587476d7c2ae8100a85d321dcbea058b0",
+      "bytes": 8000
+    },
+    {
+      "path": "mechanical/H12-process-plan/legacy-60-specimen-plan.json",
+      "sha256": "63f23cd17332d19191e001aba3f9a4ab6d32d3a68d4e35fc31180764ef8396ad",
+      "bytes": 25217
+    },
+    {
+      "path": "mechanical/H12-process-plan/README.md",
+      "sha256": "48fd88ba804efa69cd4c600bb0b7b56db31e0d69554b5ae64b9e37497e54ca9b",
+      "bytes": 6940
+    },
+    {
+      "path": "mechanical/H12-process-plan/sources/formlabs-cleaning-channels.html",
+      "sha256": "b55e93a18d4676bdf25d70a62aa43ca4b14cb8b80b82ea70a38aa5079413c331",
+      "bytes": 205225
+    },
+    {
+      "path": "mechanical/H12-process-plan/sources/formlabs-form-cure.html",
+      "sha256": "cdfbda65520489d7e371d3b0936898e89cd080340a3ddfa74731bf56e78306f1",
+      "bytes": 224409
+    },
+    {
+      "path": "mechanical/H12-process-plan/sources/official-process-sources.json",
+      "sha256": "19bcbce603def450c9c89abf45310297fe0836adc9cee1bb1d8fddcb5c785bfb",
+      "bytes": 1579
+    },
+    {
+      "path": "mechanical/H12-process-plan/sources/prusa-drying-filament.html",
+      "sha256": "1d7fffd2d3d1bf13e7514e00866672765e03e2c74a49d7bca688b5dff0681e68",
+      "bytes": 1273563
+    },
+    {
+      "path": "verification/h12/process/blank-record-check.json",
+      "sha256": "1a1be23bda27812e13cd1569b042ac8bd3f08394b21e6de45621b1913a2b4005",
+      "bytes": 1101
+    },
+    {
+      "path": "verification/h12/process/inventory-and-preservation.json",
+      "sha256": "24735073bcad85c98813d87d75ca10c9573dc3fbcefeeb5b800ed7e8ddddc760",
+      "bytes": 22583
+    },
+    {
+      "path": "verification/h12/process/record-checker-corrections.json",
+      "sha256": "a3f64ebaf5262b9d17accb2a21d4cfa5780a6c0295db8bfb889ef7cf414fe0aa",
+      "bytes": 724
+    },
+    {
+      "path": "verification/h12/process/record-checker-tests.json",
+      "sha256": "de5cf904ac16fc23631e11778eed46eda6c31bdc1a4a6a0d4b8de94e47f18114",
+      "bytes": 6405
+    },
+    {
+      "path": "verification/h12/process/test_record_checker.py",
+      "sha256": "6cbc8371e677b792affba6deabd390c9c33c8a2365fd563484be33a10e48babf",
+      "bytes": 7469
+    },
+    {
+      "path": "requirements/h12-process-plan.json",
+      "sha256": "a501d0881c822e9dd85254825ad4c059296a105e11d0e130ff14650d114e03bb",
+      "bytes": 6860
+    },
+    {
+      "path": "requirements/h12-process-plan.md",
+      "sha256": "b687d87caea54ff8e79abaa28dca67ef106bd0b0fd247a7a4dd20acb985b9537",
+      "bytes": 1270
+    }
+  ],
+  "source_bindings": [
+    {
+      "path": "mechanical/H9-calibration/calibration-plan.json",
+      "sha256": "ae523e3f897ea8fc142d40dc911ba8da5e870994349bbc27147a476a968d9d2d",
+      "bytes": 83462
+    },
+    {
+      "path": "mechanical/H9-calibration/measurement-template.json",
+      "sha256": "aa60ca9ff526ef7ad83d790803416c256b99dae886c6c24a22a5b6566e0f501d",
+      "bytes": 84883
+    },
+    {
+      "path": "mechanical/H9-calibration/decision-input-template.json",
+      "sha256": "2247617022ea702c69df18545687f1c76df2529da2a744fa70d991de2732320a",
+      "bytes": 3066
+    },
+    {
+      "path": "mechanical/H9-calibration/evaluate_radial_fit.py",
+      "sha256": "223efe37241e75343d7169ae4008262f48e79ba83b84470f08c24152740a08ca",
+      "bytes": 6913
+    },
+    {
+      "path": "mechanical/H9-calibration/metal-and-instrument-checklist.json",
+      "sha256": "60ad62c3c7dd452224dc3325a2555f54b39b49454203f98e0219658d435e7f1c",
+      "bytes": 3064
+    },
+    {
+      "path": "mechanical/H9-calibration/README.md",
+      "sha256": "367276e8ebdd213f8d861c0410697a1866c8eaf43cf745480a3b87f08e5bcc0c",
+      "bytes": 7951
+    },
+    {
+      "path": "requirements/h6-acceptance-matrix.json",
+      "sha256": "d71d551bf9ddd7632afe04c21d9f3965d911aaf503962df2ee434c55d350ad3c",
+      "bytes": 55168
+    },
+    {
+      "path": "requirements/h11-next-batch-plan.md",
+      "sha256": "75b2d85fb2452aaa71aa20a4fa4aab3d268622d523a66ba3448808f7cfb40fcc",
+      "bytes": 2920
+    },
+    {
+      "path": "mechanical/H10-r3-coupon/C21-measurements-empty.json",
+      "sha256": "1f7167667c194c64ddc1d1dfe3d2a99ce66878ac6c9fd6d2293149fd65f3048a",
+      "bytes": 1291
+    },
+    {
+      "path": "mechanical/H10-r3-coupon/README.md",
+      "sha256": "bfe42de786b25b8ce5126964db6d8e2e03e1d76cf42b89a0b208f62c9374864d",
+      "bytes": 3115
+    },
+    {
+      "path": "mechanical/H11-thermal-coupon/process-interface.json",
+      "sha256": "2ac0f5a06873809ea48f3bee67e060f362ab938060b6b97d2d53bbf31d946368",
+      "bytes": 7954
+    },
+    {
+      "path": "mechanical/H11-thermal-coupon/C22-measurements-empty.json",
+      "sha256": "1dd005b40a22c1788916f5cce07c2e665585d4e38c00c4039bed63850d67cf2b",
+      "bytes": 2830
+    },
+    {
+      "path": "mechanical/H11-thermal-coupon/README.md",
+      "sha256": "cbe9c7d8775663f4503ca7a1386284780b430b7ca0256f3e3fb19d9144698baa",
+      "bytes": 4055
+    },
+    {
+      "path": "mechanical/H7-print-prep/coupon-manifest.json",
+      "sha256": "e873445db1d4471792cf62dde320cbaf11f41ac2c17101d0c15480094d2c64bd",
+      "bytes": 42924
+    },
+    {
+      "path": "mechanical/H7-print-prep/coupon-addendum-manifest.json",
+      "sha256": "27efc5cbc746f428f95d9eda4d5cd3be48209f389d55af6599206ba92ce0fba1",
+      "bytes": 11929
+    },
+    {
+      "path": "mechanical/H8-print-prep/coupon-manifest.json",
+      "sha256": "697658750e9f7ceba17aecb3a582a3b36dbc5b3fc55179bee86e1c15ca74c064",
+      "bytes": 23402
+    },
+    {
+      "path": "mechanical/H7-print-prep/output/C01_locator_holes.step",
+      "sha256": "ced4d4d65a265e6791010e2a98b05d5f816225561e2599bd94ff70c6d395f19c",
+      "bytes": 82079
+    },
+    {
+      "path": "mechanical/H7-print-prep/output/C01_locator_holes.stl",
+      "sha256": "9500f304e2a60b47a8814102771531120f2a38a1f7a6b82d6adf7132f4ace2ef",
+      "bytes": 129284
+    },
+    {
+      "path": "mechanical/H7-print-prep/output/C02_locator_pin.step",
+      "sha256": "2c8c5b54b590e001ed38d43769257e5d71318a521ecb7eb0ca98e25a1bf7babd",
+      "bytes": 95110
+    },
+    {
+      "path": "mechanical/H7-print-prep/output/C02_locator_pin.stl",
+      "sha256": "334c253f1a243bb2b7a47bfef944a157b0d654dc50cbb6906b8a8aa23f3d3b35",
+      "bytes": 30084
+    },
+    {
+      "path": "mechanical/H7-print-prep/output/C03_arm_holes.step",
+      "sha256": "00f7625c20f677ad35feab7bf8ddd90ccad84d86d4a87515932840882080e195",
+      "bytes": 111366
+    },
+    {
+      "path": "mechanical/H7-print-prep/output/C03_arm_holes.stl",
+      "sha256": "e41143d2184a69dc1b736099805fa1c1baf06e5a5957f8b9b9e299442dbc2286",
+      "bytes": 130884
+    },
+    {
+      "path": "mechanical/H7-print-prep/output/C04_arm_pin.step",
+      "sha256": "937780e25032e0cd2992510232e27be19c205f38c167ac379dfd2ab969596917",
+      "bytes": 88029
+    },
+    {
+      "path": "mechanical/H7-print-prep/output/C04_arm_pin.stl",
+      "sha256": "b66c3c460905b2825a561366c0a7a202489ccaabbbe68f76f6e19b7f138cd3c9",
+      "bytes": 29684
+    },
+    {
+      "path": "mechanical/H7-print-prep/output/C05_M2_captured_nut.step",
+      "sha256": "5c29c6023bd986fa38162019c447e6cf07501145b9da337f05dcdf653945360b",
+      "bytes": 224272
+    },
+    {
+      "path": "mechanical/H7-print-prep/output/C05_M2_captured_nut.stl",
+      "sha256": "b6756bc050c937fc628f37eb23fb284fd53afc12d3f9670f6233b38bb4f41f53",
+      "bytes": 263884
+    },
+    {
+      "path": "mechanical/H7-print-prep/output/C06_magnet_pockets.step",
+      "sha256": "1fc8f34678a87f7e065935d74bfb57340f81a932c711ec990a7e64d8ad889ec0",
+      "bytes": 131969
+    },
+    {
+      "path": "mechanical/H7-print-prep/output/C06_magnet_pockets.stl",
+      "sha256": "a298bfb85560611ba72b16781138ea59bf547cddf06e1178eb3ee24a9cf93e3b",
+      "bytes": 256884
+    },
+    {
+      "path": "mechanical/H7-print-prep/output/C07_M2_screw_clearances.step",
+      "sha256": "015d6fcd0c326e1ff416a793814976d15c127ffccdd0449bb4ba586f9f5a5257",
+      "bytes": 108292
+    },
+    {
+      "path": "mechanical/H7-print-prep/output/C07_M2_screw_clearances.stl",
+      "sha256": "aad91f99e0deff996ceb9340e2cecf66db5ecda3d9355c46597e79fa98d0fcbd",
+      "bytes": 256684
+    },
+    {
+      "path": "mechanical/H7-print-prep/output/C08_tongue_socket_ladder.step",
+      "sha256": "38b585c9e2429d14b28c62e11fc1e0773d6922f00c346d9ff42a5df5905bbe5b",
+      "bytes": 167415
+    },
+    {
+      "path": "mechanical/H7-print-prep/output/C08_tongue_socket_ladder.stl",
+      "sha256": "ea6b26f26510d3f3093252c22fbb798352cd28d828e2e767b053966eca07b00e",
+      "bytes": 8884
+    },
+    {
+      "path": "mechanical/H7-print-prep/output/C09_tongue_key.step",
+      "sha256": "e11350f90f348b9880ac7ee26f590905c49e47363d0c4bc74e79641bc03d43a7",
+      "bytes": 105953
+    },
+    {
+      "path": "mechanical/H7-print-prep/output/C09_tongue_key.stl",
+      "sha256": "519bb16c186665edc2d67614697d01b19f67d9c51f461064a4cfcf2b1700685d",
+      "bytes": 5684
+    },
+    {
+      "path": "mechanical/H7-print-prep/output/C10_seam_paint_slits.step",
+      "sha256": "818255ed51597d5ea191291d7509d09a1812ce4b9466a2e93cb6cadbd7eb98b6",
+      "bytes": 136779
+    },
+    {
+      "path": "mechanical/H7-print-prep/output/C10_seam_paint_slits.stl",
+      "sha256": "cd94f09696bc2582a3e916e8c05a05b7c56f57b02451fc570c1d0f5f5f379347",
+      "bytes": 7284
+    },
+    {
+      "path": "mechanical/H7-print-prep/output/C11_paint_mask_swatch.step",
+      "sha256": "504f4151d8886ad71c9916a7bfad96aeb29ceebeca29cf991df8caae447be354",
+      "bytes": 77140
+    },
+    {
+      "path": "mechanical/H7-print-prep/output/C11_paint_mask_swatch.stl",
+      "sha256": "e530ff26c70ab8efff54f2385977b9ca728640bf14287a2cd5c90dbe8f03970e",
+      "bytes": 4084
+    },
+    {
+      "path": "mechanical/H7-print-prep/output/C12_thin_feature_challenges.step",
+      "sha256": "223a3e0186fec35c505db30721f9e73be336cb111c3683a3ca9616b9675ddb30",
+      "bytes": 211697
+    },
+    {
+      "path": "mechanical/H7-print-prep/output/C12_thin_feature_challenges.stl",
+      "sha256": "0684e51addce1ae63103441053e16957532abd8b80b328797262db8eb6ae1d68",
+      "bytes": 136484
+    },
+    {
+      "path": "mechanical/H7-print-prep/output/C13_dual_leg_hole_ladder.step",
+      "sha256": "083a13c6add2f676ef73195c45d833546731bdb0744ecc05e9685e0ac5fce3d1",
+      "bytes": 117071
+    },
+    {
+      "path": "mechanical/H7-print-prep/output/C13_dual_leg_hole_ladder.stl",
+      "sha256": "a01b78edc54e6ab5adf1b33833a8827dd398299eb134df0e749d67d02c47f2e6",
+      "bytes": 256084
+    },
+    {
+      "path": "mechanical/H7-print-prep/output/C14_dual_leg_pin_key.step",
+      "sha256": "b9e52c6e74cbceb94edd2d1c64c567f79f6b7352dd73e36b1364c62488d47204",
+      "bytes": 77501
+    },
+    {
+      "path": "mechanical/H7-print-prep/output/C14_dual_leg_pin_key.stl",
+      "sha256": "a431a2f90dab46f4053ef122c80dfae926f24edb1df42499b656d9443e9250be",
+      "bytes": 54084
+    },
+    {
+      "path": "mechanical/H7-print-prep/output/C15_current_neck_M2_baseline.step",
+      "sha256": "e72fdbd6435d222afa253b1544aec62f6b8029ba9c54f8e98334bbf06f2cb820",
+      "bytes": 84343
+    },
+    {
+      "path": "mechanical/H7-print-prep/output/C15_current_neck_M2_baseline.stl",
+      "sha256": "f7918adc205ce1acec0600cf755c71a5a11260621a237f8a013272e4fdbade9a",
+      "bytes": 54684
+    },
+    {
+      "path": "mechanical/H8-print-prep/output/C16_M2p5_captive_nut.step",
+      "sha256": "d8ead5f3ecd8bc0d5b546cef495de1305ef0e381096c141f44a112849b2371ea",
+      "bytes": 325125
+    },
+    {
+      "path": "mechanical/H8-print-prep/output/C16_M2p5_captive_nut.stl",
+      "sha256": "8a1d073641168137a730d24a6f7c3f23d47bdf7288e3a72fc3c7703957e6b104",
+      "bytes": 318484
+    },
+    {
+      "path": "mechanical/H8-print-prep/output/C17_M2p5_cover_countersink.step",
+      "sha256": "5786fffb455dc774de39e38056738216c9907ca857037db7a78819118f4acd77",
+      "bytes": 108237
+    },
+    {
+      "path": "mechanical/H8-print-prep/output/C17_M2p5_cover_countersink.stl",
+      "sha256": "73862e6b66d194d74835734cbbd436f79b408a2a420c67cc48015af6e51c66b6",
+      "bytes": 419884
+    },
+    {
+      "path": "mechanical/H8-print-prep/output/C18_M3_root_access_gauge.step",
+      "sha256": "d2666110f8c21dde55d6b8d6c806d943f6c09086a0df58f6cc2d535bc14fd1dd",
+      "bytes": 88961
+    },
+    {
+      "path": "mechanical/H8-print-prep/output/C18_M3_root_access_gauge.stl",
+      "sha256": "a36f02705c6f64715ea01b2ea3e957abd61a323521ff115bbf96f21d6d1c3758",
+      "bytes": 80284
+    },
+    {
+      "path": "mechanical/H8-print-prep/output/C19_M3_steel_nut_profile_gauge.step",
+      "sha256": "9e6ed238679954a1fc444650cb874fe862ae04375d178f325e3b528527e986a5",
+      "bytes": 104674
+    },
+    {
+      "path": "mechanical/H8-print-prep/output/C19_M3_steel_nut_profile_gauge.stl",
+      "sha256": "4898a4a169ffb0b51823eebb8e9e0e08b67ce63e430a05868e3b69501ae14a15",
+      "bytes": 30684
+    },
+    {
+      "path": "mechanical/H8-print-prep/output/C20_M3_foot_spacer_opening.step",
+      "sha256": "9ffd856d75a3035e0b52889099cd7e5ce04e945f37854a29853829af1acfb4d1",
+      "bytes": 113979
+    },
+    {
+      "path": "mechanical/H8-print-prep/output/C20_M3_foot_spacer_opening.stl",
+      "sha256": "8503aee9bdd333507d2955a85a4f4a1599381c6c162fe560fb15efed207a183b",
+      "bytes": 157284
+    },
+    {
+      "path": "mechanical/H10-r3-coupon/coupon-manifest.json",
+      "sha256": "874ecfe4bab669a3bc6adb1eae2ec4728a50deffcf5763fa9553d61b20e025bd",
+      "bytes": 5303
+    },
+    {
+      "path": "mechanical/H10-r3-coupon/output/C21_R3_AF4p2_post_and_root.step",
+      "sha256": "73bbd7024d1e0149f2ba51c747dc99fced7a2956d3702cd5cfa4d7ea2121227a",
+      "bytes": 178478
+    },
+    {
+      "path": "mechanical/H10-r3-coupon/output/C21_R3_AF4p2_post_and_root.stl",
+      "sha256": "a3e1de1d7e27480fdcf2291d4b2b02284b47bd1bd79ae74756123f30e1a9d2bf",
+      "bytes": 281184
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/output/H9_E01_slot_terminal_relief_R3_candidate.step",
+      "sha256": "e0e06a556dc80885f460701b3a52a2b44db2ea2ad5927231b148fbc6192bf842",
+      "bytes": 1301661
+    },
+    {
+      "path": "mechanical/H11-thermal-coupon/coupon-manifest.json",
+      "sha256": "4ded6420b709ac150281d869a5ec6df69501b0596f908415caa2262d23faa62e",
+      "bytes": 5533
+    },
+    {
+      "path": "mechanical/H11-thermal-coupon/output/C22_formal_P04_thermal_channel.stl",
+      "sha256": "01ffa782af4d3caf1f8a88e64f24a8bc1acd75a4e88db4d960dcd3a215ba7c13",
+      "bytes": 1004452
+    },
+    {
+      "path": "mechanical/H11-thermal-coupon/output/C22_formal_P04_thermal_channel.step",
+      "sha256": "eb8f0284287127f0650cc444ef13a5e528c13b5615e4bbd5d90cbb322e7ace28",
+      "bytes": 10215536
+    },
+    {
+      "path": "mechanical/H6T-tail/output/H6T_P04_tail_enlarged_R4.stl",
+      "sha256": "f4593dfa64da7642cf94018b377c9024fcd2ecc273470383999d1e817eea25f7",
+      "bytes": 45827537
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_skirt_final.stl",
+      "sha256": "2112cc6a7916b7f99a4747bff1abb1f2835d5eaccfe4f842eac64d55f6863dee",
+      "bytes": 72019820
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_torso_front_final.stl",
+      "sha256": "ab155616f37f9b30325c47b0569970b0ee7c40667ec7fdc403a5b31565638047",
+      "bytes": 148387910
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_torso_rear_final.stl",
+      "sha256": "a2f1e95f3d497b31a0084f7044b097ae8f041e0077e8f886ed7d60d8a896c6c2",
+      "bytes": 7844024
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_removable_bezel_final.stl",
+      "sha256": "704a14aaa1559ac82d9e9ce735d6e5a89693c5bed14355e39704b71414795fa3",
+      "bytes": 3767086
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_left_arm_final.stl",
+      "sha256": "4aa105f6ee1832ffc8655a81f883d84f8a7f8744fe053be8d996868c37e8250b",
+      "bytes": 29439504
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_right_arm_final.stl",
+      "sha256": "04d13cf678bc214145d9f9a8d601bdca6d66dbf04a63b2ecfbee263f3346f70e",
+      "bytes": 32957631
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_left_leg_shoe_final.stl",
+      "sha256": "ef8eb5b04daa5364f50600764812a05f6ecaf79fab12e4dbe4d424f2a6141db9",
+      "bytes": 239984
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_right_leg_shoe_final.stl",
+      "sha256": "120bcfdd07d20df7c54d7449442d09ca6accce6e4159923f18db0eb4247183dc",
+      "bytes": 265284
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_head_core_final.stl",
+      "sha256": "f91ec86062be9b2294d7f27806aee70ada5869bb0e645364647470f8c8e2affc",
+      "bytes": 32179571
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_front_bang_leftlock_final.stl",
+      "sha256": "f6c3f87c6f051ca496e0f2fcaee43d2b68be3b0347d07ac8934638c3763050a1",
+      "bytes": 14216000
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_right_frontlock_final.stl",
+      "sha256": "2a25c342b3c619e87375f193a4131a7e9022abe20f9a9dbed56de41c289909b6",
+      "bytes": 5257273
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_rear_hair_final.stl",
+      "sha256": "bc05db57b5e1f2de7f4e05b4e7f7fa798feb476819fab5ac9a39a2b078f2087c",
+      "bytes": 20334784
+    },
+    {
+      "path": "mechanical/H9-hidden-reinforcement/output/H9_current_engineering_assembly.step",
+      "sha256": "1e1014392d7403c504eec686260f1afa4891fd4dc0753c3688bd9f822cfdf7b3",
+      "bytes": 11102340
+    }
+  ],
+  "scope": {
+    "coupon_classes": 22,
+    "original_geometry_files": 44,
+    "original_sets": 20,
+    "original_planned_specimens": 60,
+    "additional_C21_C22_quantities": null,
+    "physical_measurements": 0,
+    "new_geometry_files": 0,
+    "original_acceptance_ids": 34,
+    "original_MAN_ids": 8
+  },
+  "checks": {
+    "source_and_document_checks": 167,
+    "synthetic_logic_tests": 33,
+    "blank_record_status": "INCOMPLETE_EVIDENCE",
+    "all_source_hashes_rechecked": true
+  },
+  "limitations": [
+    "No material or machine selected; all production limits pending.",
+    "No slicing, support generation, printing, cleaning, curing, fit, torque, creep or thermal test performed.",
+    "Record checker only gates documentation prerequisites, never production release or measured truth.",
+    "C22 retains original formal thin terminal and cannot represent fullP04 thermal/convection performance.",
+    "Prusa support-page cache failed and is retained as explicit failed download; other3 official caches are bound."
+  ],
+  "next_step": "Select process and approve actual slicing/support/measurement plan, allocate separate C21/C22 repeats, then fill new physical records without altering legacy IDs or geometry."
+}

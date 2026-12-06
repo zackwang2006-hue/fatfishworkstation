@@ -1,0 +1,79 @@
+{
+  "revision": "H6-double-dowel-leg-interface-01",
+  "units": "mm",
+  "bridge_part": "H6_01_carrier_with_leg_keys",
+  "carrier_source_STEP_sha256": "582a2e91b2cb73a23c2d20e4f55c2130315615b1ece3d78c77de7b1a57d6b964",
+  "pin_definitions": [
+    {
+      "name": "Right_front_short",
+      "side": "Right",
+      "x_mm": 13.6400682,
+      "y_mm": 2.9751570999999997,
+      "pin_diameter_mm": 3,
+      "pin_tip_z_mm": 76.2,
+      "pin_root_z_mm": 80.2,
+      "receiving_hole_diameter_mm": 3.3,
+      "receiving_hole_z_range_mm": [
+        76.0,
+        80.0
+      ],
+      "nominal_radial_glue_gap_mm": 0.15,
+      "nominal_pin_tip_gap_mm": 0.2,
+      "nominal_end_face_glue_gap_mm": 0.2
+    },
+    {
+      "name": "Right_rear_long",
+      "side": "Right",
+      "x_mm": 13.6400682,
+      "y_mm": 7.9751571,
+      "pin_diameter_mm": 3,
+      "pin_tip_z_mm": 72.2,
+      "pin_root_z_mm": 80.2,
+      "receiving_hole_diameter_mm": 3.3,
+      "receiving_hole_z_range_mm": [
+        72.0,
+        80.0
+      ],
+      "nominal_radial_glue_gap_mm": 0.15,
+      "nominal_pin_tip_gap_mm": 0.2,
+      "nominal_end_face_glue_gap_mm": 0.2
+    },
+    {
+      "name": "Left_front_short",
+      "side": "Left",
+      "x_mm": -13.6136887,
+      "y_mm": 2.7391053999999997,
+      "pin_diameter_mm": 3,
+      "pin_tip_z_mm": 76.2,
+      "pin_root_z_mm": 80.2,
+      "receiving_hole_diameter_mm": 3.3,
+      "receiving_hole_z_range_mm": [
+        76.0,
+        80.0
+      ],
+      "nominal_radial_glue_gap_mm": 0.15,
+      "nominal_pin_tip_gap_mm": 0.2,
+      "nominal_end_face_glue_gap_mm": 0.2
+    },
+    {
+      "name": "Left_rear_long",
+      "side": "Left",
+      "x_mm": -13.6136887,
+      "y_mm": 7.7391054,
+      "pin_diameter_mm": 3,
+      "pin_tip_z_mm": 72.2,
+      "pin_root_z_mm": 80.2,
+      "receiving_hole_diameter_mm": 3.3,
+      "receiving_hole_z_range_mm": [
+        72.0,
+        80.0
+      ],
+      "nominal_radial_glue_gap_mm": 0.15,
+      "nominal_pin_tip_gap_mm": 0.2,
+      "nominal_end_face_glue_gap_mm": 0.2
+    }
+  ],
+  "receiving_part_owner": "H6 skin printable legs",
+  "assembly": "Dry-fit both asymmetric-length pins; apply compatible adhesive to blind-hole walls and end plane; seat with0.2mm nominal end-plane glue gap atZ80..80.2. Adhesive type, cure and strength pending.",
+  "wall_evidence": "mechanical/H6-body/skin/evidence/leg-double-dowel-rear-long-wall-screen.json"
+}

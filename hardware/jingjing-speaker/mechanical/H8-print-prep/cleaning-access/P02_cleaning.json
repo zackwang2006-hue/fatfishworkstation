@@ -1,0 +1,329 @@
+{
+  "id": "P02",
+  "source": {
+    "path_from_project_root": "mechanical/H6-body/skin/output/parts/H6_torso_front_final.stl",
+    "sha256": "ab155616f37f9b30325c47b0569970b0ee7c40667ec7fdc403a5b31565638047"
+  },
+  "boundary_topology": {
+    "watertight": true,
+    "winding_consistent": true,
+    "surface_connected_components": 1
+  },
+  "topology_interpretation": "One connected watertight boundary was read; no separate sealed inner boundary was enumerated. This alone does not certify washability, drain orientation, self-intersection or print-layer cup behaviour.",
+  "probes": [
+    {
+      "name": "open torso rear",
+      "start_world_mm": [
+        0.0,
+        30.0,
+        195.0
+      ],
+      "end_world_mm": [
+        0.0,
+        8.0,
+        195.0
+      ],
+      "length_mm": 22.0,
+      "sample_ring_radius_mm": 1,
+      "sample_ray_count": 9,
+      "blocked_sample_rays": [],
+      "actual_intersections": [],
+      "starts_inside_material": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "ends_inside_material": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "result": "SAMPLED_STRAIGHT_PATH_CLEAR",
+      "cavity_access_note": "open rear; separately flush two narrow Mic ducts",
+      "qualification": "Nine sampled rays only; not swept-cylinder clearance, fluid flow, blind-floor cleanliness or whole-cavity certification."
+    },
+    {
+      "name": "left Mic skin channel",
+      "start_world_mm": [
+        -22.01102406733186,
+        3.6244723017839817,
+        215.07083962808196
+      ],
+      "end_world_mm": [
+        -24.055403229322234,
+        0.7047962765623152,
+        216.02588190451027
+      ],
+      "length_mm": 3.6900000000000044,
+      "sample_ring_radius_mm": 0.1,
+      "sample_ray_count": 9,
+      "blocked_sample_rays": [],
+      "actual_intersections": [],
+      "starts_inside_material": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "ends_inside_material": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "result": "SAMPLED_STRAIGHT_PATH_CLEAR",
+      "cavity_access_note": "Ø2 skin throat; preserve stepped air path; do not paint or ream blindly",
+      "qualification": "Nine sampled rays only; not swept-cylinder clearance, fluid flow, blind-floor cleanliness or whole-cavity certification."
+    },
+    {
+      "name": "right Mic skin channel",
+      "start_world_mm": [
+        22.01102406733186,
+        2.49074725467247,
+        215.07083962808196
+      ],
+      "end_world_mm": [
+        24.05540322932223,
+        -0.428928770549196,
+        216.02588190451027
+      ],
+      "length_mm": 3.690000000000002,
+      "sample_ring_radius_mm": 0.1,
+      "sample_ray_count": 9,
+      "blocked_sample_rays": [],
+      "actual_intersections": [],
+      "starts_inside_material": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "ends_inside_material": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "result": "SAMPLED_STRAIGHT_PATH_CLEAR",
+      "cavity_access_note": "same narrow duct restriction",
+      "qualification": "Nine sampled rays only; not swept-cylinder clearance, fluid flow, blind-floor cleanliness or whole-cavity certification."
+    },
+    {
+      "name": "arm female locating bore side-1 z189",
+      "start_world_mm": [
+        -19.8,
+        -10.5,
+        189.0
+      ],
+      "end_world_mm": [
+        -15.6,
+        -10.5,
+        189.0
+      ],
+      "length_mm": 4.200000000000001,
+      "sample_ring_radius_mm": 0.1,
+      "sample_ray_count": 9,
+      "blocked_sample_rays": [],
+      "actual_intersections": [],
+      "starts_inside_material": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "ends_inside_material": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "result": "SAMPLED_STRAIGHT_PATH_CLEAR",
+      "cavity_access_note": "actual Ø2.7 bore; same mouth wash/vent, paired pin fit separate",
+      "qualification": "Nine sampled rays only; not swept-cylinder clearance, fluid flow, blind-floor cleanliness or whole-cavity certification."
+    },
+    {
+      "name": "arm female locating bore side-1 z198",
+      "start_world_mm": [
+        -19.8,
+        -10.5,
+        198.0
+      ],
+      "end_world_mm": [
+        -15.6,
+        -10.5,
+        198.0
+      ],
+      "length_mm": 4.200000000000001,
+      "sample_ring_radius_mm": 0.1,
+      "sample_ray_count": 9,
+      "blocked_sample_rays": [],
+      "actual_intersections": [],
+      "starts_inside_material": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "ends_inside_material": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "result": "SAMPLED_STRAIGHT_PATH_CLEAR",
+      "cavity_access_note": "actual Ø2.7 bore; same mouth wash/vent, paired pin fit separate",
+      "qualification": "Nine sampled rays only; not swept-cylinder clearance, fluid flow, blind-floor cleanliness or whole-cavity certification."
+    },
+    {
+      "name": "arm female locating bore side1 z189",
+      "start_world_mm": [
+        19.8,
+        -10.5,
+        189.0
+      ],
+      "end_world_mm": [
+        15.6,
+        -10.5,
+        189.0
+      ],
+      "length_mm": 4.200000000000001,
+      "sample_ring_radius_mm": 0.1,
+      "sample_ray_count": 9,
+      "blocked_sample_rays": [],
+      "actual_intersections": [],
+      "starts_inside_material": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "ends_inside_material": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "result": "SAMPLED_STRAIGHT_PATH_CLEAR",
+      "cavity_access_note": "actual Ø2.7 bore; same mouth wash/vent, paired pin fit separate",
+      "qualification": "Nine sampled rays only; not swept-cylinder clearance, fluid flow, blind-floor cleanliness or whole-cavity certification."
+    },
+    {
+      "name": "arm female locating bore side1 z198",
+      "start_world_mm": [
+        19.8,
+        -10.5,
+        198.0
+      ],
+      "end_world_mm": [
+        15.6,
+        -10.5,
+        198.0
+      ],
+      "length_mm": 4.200000000000001,
+      "sample_ring_radius_mm": 0.1,
+      "sample_ray_count": 9,
+      "blocked_sample_rays": [],
+      "actual_intersections": [],
+      "starts_inside_material": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "ends_inside_material": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "result": "SAMPLED_STRAIGHT_PATH_CLEAR",
+      "cavity_access_note": "actual Ø2.7 bore; same mouth wash/vent, paired pin fit separate",
+      "qualification": "Nine sampled rays only; not swept-cylinder clearance, fluid flow, blind-floor cleanliness or whole-cavity certification."
+    }
+  ],
+  "candidate_cleaning_protocol": [
+    "Print separately, before hardware/adhesive/paint assembly. Use only wash chemistry/time and cure schedule approved for selected resin SKU.",
+    "Orient named open mouths down in repeated drain rotations; flush small blind pockets through the same opening and inspect their floors. Air cannot be assumed to vent independently through a blind bore.",
+    "Dry fully by supplier process before post-cure/adhesive; no specified pressure/time is invented.",
+    "Mask Mic/voice/thermal passages, locating seats, nut pockets and bearing surfaces during paint."
+  ],
+  "drain_holes_added": false,
+  "speaker_chamber_new_holes_forbidden": false,
+  "pending": [
+    "Final slicer orientation, support contacts, layer islands/cups and trapped-resin analysis.",
+    "Supplier approval of narrow through/blind features; generic hollow-part escape-hole guidance is not satisfied merely by counting fastener holes.",
+    "Physical flushing/drying inspection and acceptance under selected resin/process."
+  ]
+}

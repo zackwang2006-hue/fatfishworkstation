@@ -1,0 +1,170 @@
+{
+  "sources": [
+    {
+      "path": "mechanical/H6-body/joints/output/H6_torso_front_with_neck_lock.stl",
+      "sha256": "4db4da99fe9a4fca5078f49495fe46f5d85128ccbc36ddda1a267c49aa4ab1bd"
+    },
+    {
+      "path": "mechanical/H6-body/joints/output/H6_torso_rear_lock_service_slot.stl",
+      "sha256": "686964b1f9fad3210d56fdab922b8a6d261aa9e26d714e90741ff12fb0771d2a"
+    },
+    {
+      "path": "mechanical/H5-body/skin/output/H5_torso_outer_solid_construction.stl",
+      "sha256": "ff37ce4cb3e3cc3b0b48275f456b6e60b99d71c18c728d64977b03c8e507eba6"
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_Left_sleeve_arm_connected_candidate.stl",
+      "sha256": "e833131cb4925df89893bfe67203cf4b03687c97a63748a882fb9856c73b70e3"
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_Right_sleeve_arm_connected_candidate.stl",
+      "sha256": "fc4ab84e72a093eaa7913f7b84f1b30d49ba35609081ae5985f834c1aa68deee"
+    }
+  ],
+  "parts": [
+    {
+      "name": "H6_Left_arm_two_key_M2_candidate",
+      "path": "mechanical/H6-body/arm-joints/trial-03/output/H6_Left_arm_two_key_M2_candidate.stl",
+      "sha256": "c1b0f99ac128642f256644614a355a00923d373f1cdebf43bbeeaa90cc8989a1",
+      "volume_mm3": 6714.595611581884,
+      "components": 3,
+      "closed": true,
+      "bounds_mm": [
+        [
+          -51.838871002197266,
+          -16.409748077392578,
+          107.67518615722656
+        ],
+        [
+          -15.800000190734863,
+          23.72577476501465,
+          219.2696990966797
+        ]
+      ],
+      "com_mm": [
+        -32.88350615481845,
+        5.251450327248685,
+        161.97659413932396
+      ]
+    },
+    {
+      "name": "H6_Left_body_paired_negative",
+      "path": "mechanical/H6-body/arm-joints/trial-03/construction/H6_Left_body_paired_negative.stl",
+      "sha256": "de36a525593f508fe3bc9760b12c72069b572621d3ede1107affde6603967614",
+      "volume_mm3": 503.27387872629356,
+      "components": 1,
+      "closed": true,
+      "bounds_mm": [
+        [
+          -25.0,
+          -13.0,
+          187.1999969482422
+        ],
+        [
+          -10.0,
+          -8.0,
+          199.8000030517578
+        ]
+      ],
+      "com_mm": [
+        -20.05744297283902,
+        -10.5,
+        193.50000000000003
+      ]
+    },
+    {
+      "name": "H6_Right_arm_two_key_M2_candidate",
+      "path": "mechanical/H6-body/arm-joints/trial-03/output/H6_Right_arm_two_key_M2_candidate.stl",
+      "sha256": "25b8a8649f7df41a92fc342f5084df41bc0d0d8f66f046050bee73375fbfe25a",
+      "volume_mm3": 7067.768338494675,
+      "components": 4,
+      "closed": true,
+      "bounds_mm": [
+        [
+          15.800000190734863,
+          -16.396207809448242,
+          108.56410217285156
+        ],
+        [
+          52.440956115722656,
+          24.778099060058594,
+          220.2689208984375
+        ]
+      ],
+      "com_mm": [
+        33.175943673141155,
+        5.2799182519812,
+        163.9104662586266
+      ]
+    },
+    {
+      "name": "H6_Right_body_paired_negative",
+      "path": "mechanical/H6-body/arm-joints/trial-03/construction/H6_Right_body_paired_negative.stl",
+      "sha256": "5beb3563792340b0bc48d91077656c26fe28ff02b078c8d0e88c74f84a304fb6",
+      "volume_mm3": 503.2738787262936,
+      "components": 1,
+      "closed": true,
+      "bounds_mm": [
+        [
+          10.0,
+          -13.0,
+          187.1999969482422
+        ],
+        [
+          25.0,
+          -8.0,
+          199.8000030517578
+        ]
+      ],
+      "com_mm": [
+        20.057442972839006,
+        -10.5,
+        193.49999999999991
+      ]
+    },
+    {
+      "name": "H6_front_torso_with_arm_seats_trial03",
+      "path": "mechanical/H6-body/arm-joints/trial-03/output/H6_front_torso_with_arm_seats_trial03.stl",
+      "sha256": "adcdeb45f055eb05100e2f36fc222ff051288624c77d2ca070d2d22075609a10",
+      "volume_mm3": 18255.607539891058,
+      "components": 1,
+      "closed": true,
+      "bounds_mm": [
+        [
+          -27.26161003112793,
+          -27.68178367614746,
+          164.0
+        ],
+        [
+          28.356164932250977,
+          13.5,
+          227.8000030517578
+        ]
+      ],
+      "com_mm": [
+        -0.02925442312618069,
+        -8.094274221182859,
+        194.12358001654547
+      ]
+    }
+  ],
+  "features": {
+    "Left": {
+      "arm_source_intersection_with_web_mm3": 2.9515233973233133,
+      "seat_source_front_intersection_mm3": 377.3970837952757,
+      "web_outside_torso_sample_volume_mm3": 9.98730483417129e-07,
+      "removed_arm_volume_mm3": 82.21173364840259
+    },
+    "Right": {
+      "arm_source_intersection_with_web_mm3": 2.289404079761622,
+      "seat_source_front_intersection_mm3": 380.708326711558,
+      "web_outside_torso_sample_volume_mm3": 1.3599782768818503e-06,
+      "removed_arm_volume_mm3": 110.60052130254418
+    }
+  },
+  "collisions": [],
+  "limits": [
+    "Trial only. Sampled torso envelope is not exact artwork visibility proof.",
+    "Not yet obstacle or insertion checked."
+  ]
+}

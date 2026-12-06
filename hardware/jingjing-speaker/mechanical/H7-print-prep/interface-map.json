@@ -1,0 +1,143 @@
+{
+  "status": "NOMINAL_INTERFACE_TO_COUPON_MAPPING",
+  "interfaces": [
+    {
+      "id": "I01",
+      "name": "腿/颈双定位销",
+      "source": {
+        "path_from_project_root": "requirements/h6-leg-mount-interface.json",
+        "sha256": "f87fb59095b636eeda58b0f18f8973753a36600390d76f8310a308e50235345d"
+      },
+      "nominal_male_diameter_mm": 3,
+      "nominal_female_diameter_mm": 3.3,
+      "clearance_type": "radial",
+      "nominal_clearance_mm": 0.15,
+      "coupon_ids": [
+        "C01",
+        "C02",
+        "C13",
+        "C14"
+      ],
+      "limitations": "C13/C14补真实5mm孔距、短4/长8及.2端面/底隙；大档.40的孔间web仅1.2mm。胶层及整件变形另验；腿胶接、颈可拆干配不同。"
+    },
+    {
+      "id": "I02",
+      "name": "肩根双定位销",
+      "source": {
+        "path_from_project_root": "requirements/h6-arm-mount-interface.json",
+        "sha256": "2fed356a47e8a7123fccff83eb95f680ea3db415393392b563681fcc86ec2784"
+      },
+      "nominal_male_diameter_mm": 2.4,
+      "nominal_female_diameter_mm": 2.7,
+      "clearance_type": "radial",
+      "nominal_clearance_mm": 0.15,
+      "coupon_ids": [
+        "C03",
+        "C04"
+      ],
+      "limitations": "试片3.7mm复制有效啮合长度；整臂9mm孔距与隐藏舌面需原位实测。"
+    },
+    {
+      "id": "I03",
+      "name": "M2金属螺母袋",
+      "nominal_metal_AF_mm": 4,
+      "nominal_metal_thickness_mm": 1.6,
+      "current_arm_pocket_AF_mm": 4.3,
+      "current_arm_pocket_depth_mm": 1.9,
+      "coupon_ids": [
+        "C05"
+      ],
+      "limitations": "AF每侧增量定义，不是直径。AF4螺母外接径4.619mm；c=.40时袋AF4.8可整圈空转，c=.30仅极小咬角。大档仅观察装入/防转取舍，不能选最大档统一应用。采购螺母误差单列；没有打印螺纹。"
+    },
+    {
+      "id": "I04",
+      "name": "M2螺头/通孔",
+      "nominal_head_OD_mm": 3.8,
+      "nominal_head_height_mm": 2,
+      "current_neck_through_mm": 2.2,
+      "current_neck_counterbore_mm": 4.3,
+      "current_cover_through_mm": 2.4,
+      "current_cover_counterbore_mm": 4.4,
+      "coupon_ids": [
+        "C07",
+        "C15"
+      ],
+      "limitations": "C15复制当前Ø2.2/Ø4.3组合，C07为五档候选。真实颈长工具路径和曲面承压另验，不擅改冻结原件。"
+    },
+    {
+      "id": "I05",
+      "name": "前发磁体袋/胶层",
+      "nominal_sizes_mm": [
+        [
+          3,
+          1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "procurement_dim_tolerance_mm": 0.1,
+      "coupon_candidate_depth_mm": 1.2,
+      "coupon_ids": [
+        "C06"
+      ],
+      "limitations": "袋深是统一试片候选，不等同各曲面原袋；实际胶种/背座/0.4mm磁面距保持力另测。"
+    },
+    {
+      "id": "I06",
+      "name": "隐藏舌槽/曲面分缝",
+      "coupon_ids": [
+        "C08",
+        "C09",
+        "C10"
+      ],
+      "clearance_definitions": {
+        "C08": "per side in X/Y, total width grows 2c",
+        "C10": "total gap between two faces = g, not 2g"
+      },
+      "limitations": "C08为通用长方配合；C10为可喷涂静态狭缝挑战；均不代表完整曲面盖抗翘曲。"
+    },
+    {
+      "id": "I07",
+      "name": "涂装",
+      "coupon_ids": [
+        "C11",
+        "C10"
+      ],
+      "limitations": "实际涂层厚度留空；功能接面禁漆。眼/面部为原贴图涂装目标，不新增实体眼球。"
+    },
+    {
+      "id": "I08",
+      "name": "发梢/蕾丝/薄回边",
+      "coupon_ids": [
+        "C12"
+      ],
+      "limitations": "0.3..1.5mm为材料/后处理挑战档，不将打印成功的短直壁等同任意长发尖。"
+    },
+    {
+      "id": "I09",
+      "name": "底座/支架其他金属紧固件",
+      "source": {
+        "path_from_project_root": "mechanical/H6-body/support/cad-report.json",
+        "sha256": "7eb8bb5116e6f0f0e73e17c4761f74efef6d52ac3886bfee198ab112ca481d52"
+      },
+      "sizes": [
+        "M2.5x6 cover screw",
+        "M3x18 root screw",
+        "M3x12 upper screw and M3 level hardware"
+      ],
+      "coupon_ids": [],
+      "limitations": "本批限定15试片，不另扩M2.5/M3族；必须在实际底座首件按采购实物检孔/头座/承压，不用M2袋结果冒称全紧固件已验。"
+    }
+  ],
+  "compensation_applied_to_role_parts": false,
+  "clearance_levels_radial_or_per_side_mm": [
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.4
+  ],
+  "observed_dimensions": null
+}

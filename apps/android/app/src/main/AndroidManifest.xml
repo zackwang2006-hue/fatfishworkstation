@@ -1,0 +1,33 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-feature android:name="android.hardware.microphone" android:required="false" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <application android:theme="@android:style/Theme.Material.NoActionBar" android:label="鲸鲸工作台·开发版" android:icon="@drawable/ic_whale" android:allowBackup="false" android:fullBackupContent="false" android:dataExtractionRules="@xml/data_extraction_rules" android:supportsRtl="true" android:usesCleartextTraffic="false">
+        <provider android:name=".AttachmentProvider" android:authorities="${applicationId}.attachments" android:exported="false" android:grantUriPermissions="true" />
+        <receiver android:name=".ReminderReceiver" android:exported="false">
+            <intent-filter><action android:name="android.intent.action.BOOT_COMPLETED"/><action android:name="android.intent.action.MY_PACKAGE_REPLACED"/><action android:name="android.intent.action.TIME_SET"/><action android:name="android.intent.action.TIMEZONE_CHANGED"/><action android:name="android.app.action.SCHEDULE_EXACT_ALARM_PERMISSION_STATE_CHANGED"/></intent-filter>
+        </receiver>
+        <activity android:name=".NotesActivity" android:exported="false" android:windowSoftInputMode="adjustResize"/>
+        <activity android:name=".ScheduleActivity" android:exported="false" android:windowSoftInputMode="adjustResize"/>
+        <activity android:name=".ConnectionActivity" android:exported="false" android:windowSoftInputMode="adjustResize"/>
+        <activity android:name=".CompanionActivity" android:exported="false" />
+        <activity android:name=".MemoryActivity" android:exported="false" android:windowSoftInputMode="adjustResize"/>
+        <activity android:name=".MemoryDetailActivity" android:exported="false" android:windowSoftInputMode="adjustResize"/>
+        <activity android:name=".ChatListActivity" android:exported="false" android:windowSoftInputMode="adjustResize"/>
+        <activity android:name=".AgentReviewActivity" android:exported="false" android:windowSoftInputMode="adjustResize" />
+        <activity android:name=".VoiceActivity" android:exported="false" android:windowSoftInputMode="adjustResize"/>
+        <activity android:name=".ChatActivity" android:exported="false" android:windowSoftInputMode="adjustResize"/>
+        <activity android:name=".BillingActivity" android:exported="false" android:windowSoftInputMode="adjustResize"/>
+        <activity android:name=".BillingEditorActivity" android:exported="false" android:windowSoftInputMode="adjustResize"/>
+        <activity android:name=".LifeActivity" android:exported="false" android:windowSoftInputMode="adjustResize"/>
+        <activity android:name=".LifeEditorActivity" android:exported="false" android:windowSoftInputMode="adjustResize"/>
+        <activity android:name=".NoteActivity" android:exported="false" android:windowSoftInputMode="adjustResize"/>
+        <activity android:name=".MainActivity" android:exported="true" android:windowSoftInputMode="adjustResize">
+            <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+        </activity>
+    </application>
+</manifest>

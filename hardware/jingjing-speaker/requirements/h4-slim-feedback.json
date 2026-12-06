@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "recorded_at_utc": "2026-12-05T16:18:05.854794+00:00",
+  "revision": "H4-slim-feedback",
+  "user_request_paraphrase": "用户否决外置大背盒，要求实际compact PCB/FFC、贴身薄背壳、装拆和站稳。",
+  "quote_provenance": "Root active-task relay; below is a paraphrase, not a fabricated verbatim user quote.",
+  "appearance_approved": false,
+  "previous_large_rear_box_accepted": false,
+  "direction": "Reduce actual PCB/interconnect assembly and create fitted thin rear shell; keep dual microphone,ADC,DAC,AEC,hardware privacy and speaker in character.",
+  "stability_gate": {
+    "force_application_world_z_mm": 300,
+    "required_horizontal_force_N": 1,
+    "required_design_margin_ratio": 0.2,
+    "minimum_tipping_threshold_N": 1.2,
+    "support_model": "four valid contact centres, conservative R0 polygon, worst declared mass/COM interval; force lever is worldZ300 minus actual groundZ",
+    "separate_checks": [
+      "missing-foot/rocking",
+      "ground-level adjustment",
+      "minimum friction and sliding",
+      "actual material/fastener/leg strength",
+      "measured whole-product stability"
+    ]
+  },
+  "retained_history": [
+    "requirements/h1-appearance-approval.json",
+    "requirements/h1r2-appearance-feedback.json",
+    "requirements/h1r3-face-stability-feedback.json",
+    "requirements/h3i-enclosure-feedback.json",
+    "verification/h3i/history",
+    "deliverables"
+  ],
+  "current_evidence": "requirements/h1c-component-height-register.json",
+  "limits": [
+    "Height register is not complete native placement or installation proof.",
+    "Thin cover blank is not a whole printable character.",
+    "Electrical H1 checks stay valid only for original frozen revision, H1C must be rechecked.",
+    "Physical thermal/acoustic/voice/stability remain untested."
+  ],
+  "engineering_updates": [
+    {
+      "revision": "H4-FINAL2-independent-candidate",
+      "status": "actual_cad_and_native_design_candidate_not_appearance_or_manufacturing_approval",
+      "source": "verification/h4-slim/README.md",
+      "sha256": "4ffaf4e9b22633a9d559e88ae8942c5296d33207bf1fe8afe5fdc3fb1c52939f",
+      "mic_outside_ray_obstruction_mm": [
+        5.0757452565,
+        5.0786539131
+      ],
+      "nominal_mic_spacing_mm": 33.8102802502,
+      "no_new_user_appearance_approval": true
+    }
+  ]
+}

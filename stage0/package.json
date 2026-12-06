@@ -1,0 +1,14 @@
+{
+  "name": "jingjing-stage-zero",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "start": "node serve.mjs",
+    "test": "node --test spikes/*.test.mjs",
+    "probe:codex": "node spikes/codex-probe.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.1"
+  }
+}

@@ -1,0 +1,8 @@
+import {chromium} from '../ops/evidence/private/web-tools/node_modules/playwright-core/index.mjs';
+import {createDemo} from '../apps/web-demo/server.mjs';
+import {mkdir,mkdtemp,writeFile} from 'node:fs/promises';import {resolve,join} from 'node:path';
+const out=resolve('ops/evidence/desktop-web-20261207');await mkdir(out,{recursive:true});
+const providers={catalog:()=>[{id:'deepseek-main',name:'synthetic',configured:true,capabilities:{text:true,tools:true,attachments:false}}],async *stream(){yield {type:'delta',text:'已收到'};yield {type:'done'};}};
+const demo=await createDemo({directory:await mkdtemp(join(out,'private-')),providers});await new Promise(r=>demo.server.listen(0,'127.0.0.1',r));
+const browser=await chromium.launch({headless:true,executablePath:'C:/Users/27726/AppData/Local/ms-playwright/chromium_headless_shell-1243/chrome-headless-shell-win64/chrome-headless-shell.exe'});const page=await browser.newPage({viewport:{width:1440,height:1000}});const errors=[];page.on('pageerror',e=>errors.push(e.message));
+try{await page.goto(`http://127.0.0.1:${demo.server.address().port}`);await page.locator('#invite').fill('local');await page.getByRole('button',{name:'进入工作台'}).click();await page.waitForTimeout(3000);console.log((await page.locator('body').innerText()).slice(0,4500));console.log('errors',errors);await page.screenshot({path:join(out,'first.png'),fullPage:true});for(const name of ['新对话','随手记','日程计划','人生地图','账单','我的成就','设置']){await page.locator('#navigation button').filter({hasText:name}).click();await page.waitForTimeout(500);console.log(name,(await page.locator('#content').innerText()).slice(0,250));}console.log('errors',errors);}finally{await browser.close();await demo.close();}

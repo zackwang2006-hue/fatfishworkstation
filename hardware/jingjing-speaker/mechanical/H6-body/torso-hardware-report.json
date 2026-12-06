@@ -1,0 +1,175 @@
+{
+  "status": "MATCHED_REAR_TORSO_FASTENERS_NOMINAL_NOT_STRENGTH_RELEASE",
+  "parts": [
+    {
+      "name": "H5_torso_rear_M2x8_1",
+      "kind": "steel",
+      "role": "physical",
+      "density": 7.9,
+      "color": [
+        0.22,
+        0.24,
+        0.27
+      ],
+      "volume_mm3": 45.476771597418725,
+      "mass_g": 0.35926649561960794,
+      "com_mm": [
+        -2.511865659776882e-17,
+        6.935503924237029,
+        179.99999999999991
+      ],
+      "bounds_mm": [
+        [
+          -1.9003756734369053,
+          0.7191232354039587,
+          178.09999989999997
+        ],
+        [
+          1.9003756734369053,
+          10.719696679070822,
+          181.90000010000003
+        ]
+      ],
+      "note": "NominalM2 threaded cylinder,AF4x1.6nut and3.8x2 sockethead;exact purchasedSKU,preload,thread/tolerance and printedboss strength unqualified. Separate rear cosmetic overlay/tool access must follow actual shell service sequence."
+    },
+    {
+      "name": "H5_torso_rear_M2nut_1",
+      "kind": "steel",
+      "role": "physical",
+      "density": 7.9,
+      "color": [
+        0.22,
+        0.24,
+        0.27
+      ],
+      "volume_mm3": 17.143702091137946,
+      "mass_g": 0.13543524651998978,
+      "com_mm": [
+        -3.768211900903854e-16,
+        1.7999999999999998,
+        180.00000000000003
+      ],
+      "bounds_mm": [
+        [
+          -2.309401176758531,
+          0.9998022297700412,
+          177.99999989999998
+        ],
+        [
+          2.309401176758531,
+          2.600197770229959,
+          182.00000010000002
+        ]
+      ],
+      "note": "NominalM2 threaded cylinder,AF4x1.6nut and3.8x2 sockethead;exact purchasedSKU,preload,thread/tolerance and printedboss strength unqualified. Separate rear cosmetic overlay/tool access must follow actual shell service sequence."
+    },
+    {
+      "name": "H5_torso_rear_M2x20_2",
+      "kind": "steel",
+      "role": "physical",
+      "density": 7.9,
+      "color": [
+        0.22,
+        0.24,
+        0.27
+      ],
+      "volume_mm3": 83.17588344049632,
+      "mass_g": 0.657089479179921,
+      "com_mm": [
+        5.772964930320131e-17,
+        13.165823009011605,
+        210.99999999999997
+      ],
+      "bounds_mm": [
+        [
+          -1.9003756734369053,
+          0.48637474691231075,
+          209.09999989999997
+        ],
+        [
+          1.9003756734369053,
+          22.486948190579174,
+          212.90000010000003
+        ]
+      ],
+      "note": "NominalM2 threaded cylinder,AF4x1.6nut and3.8x2 sockethead;exact purchasedSKU,preload,thread/tolerance and printedboss strength unqualified. Separate rear cosmetic overlay/tool access must follow actual shell service sequence."
+    },
+    {
+      "name": "H5_torso_rear_M2nut_2",
+      "kind": "steel",
+      "role": "physical",
+      "density": 7.9,
+      "color": [
+        0.22,
+        0.24,
+        0.27
+      ],
+      "volume_mm3": 17.143702091137946,
+      "mass_g": 0.13543524651998978,
+      "com_mm": [
+        -3.768211900903854e-16,
+        1.7999999999999998,
+        211.00000000000003
+      ],
+      "bounds_mm": [
+        [
+          -2.309401176758531,
+          0.9998022297700412,
+          208.99999989999998
+        ],
+        [
+          2.309401176758531,
+          2.600197770229959,
+          213.00000010000002
+        ]
+      ],
+      "note": "NominalM2 threaded cylinder,AF4x1.6nut and3.8x2 sockethead;exact purchasedSKU,preload,thread/tolerance and printedboss strength unqualified. Separate rear cosmetic overlay/tool access must follow actual shell service sequence."
+    }
+  ],
+  "mounts": [
+    {
+      "x": 0.0,
+      "z": 180.0,
+      "axis_tightening": [
+        0,
+        -1,
+        0
+      ],
+      "head_contact_Y": 8.719321005633915,
+      "head_diameter": 3.8,
+      "head_height": 2.0,
+      "shaft_nominal_M2_length": 8,
+      "shaft_tip_Y": 0.7193210056339154,
+      "nut_center_Y": 1.8,
+      "nut_AF": 4.0,
+      "nut_thickness": 1.6,
+      "front_rear_bearing_plane_Y": 5.25,
+      "head_clearance_diameter": 4.4
+    },
+    {
+      "x": 0.0,
+      "z": 211.0,
+      "axis_tightening": [
+        0,
+        -1,
+        0
+      ],
+      "head_contact_Y": 20.486572517142267,
+      "head_diameter": 3.8,
+      "head_height": 2.0,
+      "shaft_nominal_M2_length": 20,
+      "shaft_tip_Y": 0.48657251714226746,
+      "nut_center_Y": 1.8,
+      "nut_AF": 4.0,
+      "nut_thickness": 1.6,
+      "front_rear_bearing_plane_Y": 5.25,
+      "head_clearance_diameter": 4.4
+    }
+  ],
+  "source_sha256": "4613bf84c58664fdc9d5a33347d9613d2485313cab9d0c5d3fc3d447442caa78",
+  "minimum_nominal_nut_engagement_mm": 1.6,
+  "limits": [
+    "Rearcover fasteners close thepanel;Main load path is fronttorso\u2192verticalcarrierposts\u2192stand.",
+    "1.5mm hexdrive access/head retrieval through rear overlay and surrounding hair remains assembly-dependent."
+  ]
+}

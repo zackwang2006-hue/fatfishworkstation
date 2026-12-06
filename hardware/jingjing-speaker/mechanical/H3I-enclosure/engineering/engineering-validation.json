@@ -1,0 +1,71 @@
+{
+  "status": "SOURCE_BINDING_AND_DATA_CONSISTENCY_ONLY_NOT_PHYSICAL_VALIDATION",
+  "checks": [
+    {
+      "check": "160unique_board_ref",
+      "passed": true
+    },
+    {
+      "check": "156procurement_design",
+      "passed": true
+    },
+    {
+      "check": "154defaultphysical",
+      "passed": true
+    },
+    {
+      "check": "2DNP4TP",
+      "passed": true
+    },
+    {
+      "check": "unknownheightnotzero",
+      "passed": true
+    },
+    {
+      "check": "J101reserve10",
+      "passed": true
+    },
+    {
+      "check": "finalCADbindings",
+      "passed": true
+    },
+    {
+      "check": "correctgroundandforceheights",
+      "passed": true
+    },
+    {
+      "check": "currentactualspinehole3p4",
+      "passed": true
+    },
+    {
+      "check": "nominalcoilnotPAheat",
+      "passed": true
+    },
+    {
+      "check": "firmwarelimitunimplemented",
+      "passed": true
+    },
+    {
+      "check": "heatconservation",
+      "passed": true
+    },
+    {
+      "check": "PythonAST:analyze_s3_stability.py",
+      "passed": true
+    },
+    {
+      "check": "PythonAST:derive_ribbon_probe.py",
+      "passed": true
+    },
+    {
+      "check": "PythonAST:derive_thermal_acoustic.py",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "independent_numerical_review": "Owned by integration; not asserted passed here",
+  "native_PCB_modified": false,
+  "old_S2_files_modified": false,
+  "CAD_source_hash": "1276f1df867b2cb2372fb2f803aade4fa1bdb9067774b67e23248a13651e5900",
+  "prior_check_issue": "Initial exactfloat equality28.35failed due binary representation28.349999999999998; correctedtolerance1e-10. No engineering data changed."
+}

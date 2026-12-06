@@ -1,0 +1,443 @@
+{
+  "status": "THREE_ACTUAL_PRINT_MODULES_AND_FOUR_MAGNETS_PENDING_SWEEP_AND_RETENTION_TEST",
+  "parts": [
+    {
+      "name": "H6_head_rearhair_print_candidate",
+      "path": "output\\parts\\H6_head_rearhair_print_candidate.stl",
+      "sha256": "69a6cba24d66cc62857dac1ae0bb7e575275a2309fef7228a40ad0554b03d33e",
+      "closed": true,
+      "connected_components": 3,
+      "volume_mm3": 55734.87353432586,
+      "center_mass_mm": [
+        0.0942570704567464,
+        18.627356975081387,
+        232.4166328677647
+      ],
+      "bounds_mm": [
+        [
+          -62.782833099365234,
+          -19.75,
+          142.95004272460938
+        ],
+        [
+          62.78289031982422,
+          89.12427520751953,
+          283.5039367675781
+        ]
+      ],
+      "role": "M2-retained head",
+      "material_candidate": "tough SLA resin, painterly face/eyes from original author UV, not printed transparent eye cards"
+    },
+    {
+      "name": "H6_bang_leftlock_print_candidate",
+      "path": "output\\parts\\H6_bang_leftlock_print_candidate.stl",
+      "sha256": "a02c54dd349f7a60f4a6550eb935e79fea38f02101086b89bd4874f0d787659e",
+      "closed": true,
+      "connected_components": 2,
+      "volume_mm3": 6511.536524902706,
+      "center_mass_mm": [
+        -6.776239784017984,
+        -9.474014405019586,
+        250.87708326586292
+      ],
+      "bounds_mm": [
+        [
+          -46.88547134399414,
+          -36.34686279296875,
+          169.48846435546875
+        ],
+        [
+          29.337419509887695,
+          8.954042434692383,
+          299.9547119140625
+        ]
+      ],
+      "role": "magnet+two dowel front cap",
+      "material_candidate": "tough SLA resin, painterly face/eyes from original author UV, not printed transparent eye cards"
+    },
+    {
+      "name": "H6_right_frontlock_print_candidate",
+      "path": "output\\parts\\H6_right_frontlock_print_candidate.stl",
+      "sha256": "6423038755065af7b53670709601e85162478052af34b05bb7b8644694ec7b93",
+      "closed": true,
+      "connected_components": 2,
+      "volume_mm3": 1969.5550894728203,
+      "center_mass_mm": [
+        20.908889755845635,
+        -16.079250562611172,
+        216.79287783622132
+      ],
+      "bounds_mm": [
+        [
+          5.611763954162598,
+          -36.34685134887695,
+          169.4891357421875
+        ],
+        [
+          47.75053024291992,
+          5.476032733917236,
+          259.9615783691406
+        ]
+      ],
+      "role": "magnet+two dowel right lock",
+      "material_candidate": "tough SLA resin, painterly face/eyes from original author UV, not printed transparent eye cards"
+    }
+  ],
+  "hardware_magnets": [
+    {
+      "name": "H6_bang_magnet",
+      "path": "output\\parts\\H6_bang_magnet.stl",
+      "sha256": "47b54c58e00525852d1a453bdbcbb2a48f07151911d932e9567c62238ba495fc",
+      "diameter_mm": 3,
+      "thickness_mm": 1,
+      "manufacturer_dimensional_tolerance_mm": 0.1,
+      "material": "NdFeB N48 nickel coated, supplier candidate",
+      "part_number": "S-03-01-N",
+      "mass_g": 0.0537,
+      "source_url": "https://www.supermagnete.de/eng/eng/data_sheet_S-03-01-N.pdf",
+      "center_mm": [
+        0,
+        -20.45,
+        264
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "polarity": "opposed attracting faces, verify before adhesive cure",
+      "glue_layer_candidate_mm": 0.1,
+      "retention_limit": "Bonded pocket; no certified pull force. Actual magnet-to-magnet gap0.4mm nominal / minimum0.2mm from thickness tolerance, must be measured."
+    },
+    {
+      "name": "H6_head_bang_magnet",
+      "path": "output\\parts\\H6_head_bang_magnet.stl",
+      "sha256": "d24e25a0071226621513b5c58bd57f5476243aefb9b482d63b3c6c424bf26fb4",
+      "diameter_mm": 3,
+      "thickness_mm": 1,
+      "manufacturer_dimensional_tolerance_mm": 0.1,
+      "material": "NdFeB N48 nickel coated, supplier candidate",
+      "part_number": "S-03-01-N",
+      "mass_g": 0.0537,
+      "source_url": "https://www.supermagnete.de/eng/eng/data_sheet_S-03-01-N.pdf",
+      "center_mm": [
+        0,
+        -19.05,
+        264
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "polarity": "opposed attracting faces, verify before adhesive cure",
+      "glue_layer_candidate_mm": 0.1,
+      "retention_limit": "Bonded pocket; no certified pull force. Actual magnet-to-magnet gap0.4mm nominal / minimum0.2mm from thickness tolerance, must be measured."
+    },
+    {
+      "name": "H6_rightlock_magnet",
+      "path": "output\\parts\\H6_rightlock_magnet.stl",
+      "sha256": "68758337322296df679b941339fc9a61a30291486f520bdf6ff3b96385517d82",
+      "diameter_mm": 2,
+      "thickness_mm": 1,
+      "manufacturer_dimensional_tolerance_mm": 0.1,
+      "material": "NdFeB N48 nickel coated, supplier candidate",
+      "part_number": "S-02-01-N",
+      "mass_g": 0.0239,
+      "source_url": "https://www.supermagnete.de/data_sheet_S-02-01-N.pdf",
+      "center_mm": [
+        18,
+        -0.4,
+        250.5
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "polarity": "opposed attracting faces, verify before adhesive cure",
+      "glue_layer_candidate_mm": 0.1,
+      "retention_limit": "Bonded pocket; no certified pull force. Actual magnet-to-magnet gap0.4mm nominal / minimum0.2mm from thickness tolerance, must be measured."
+    },
+    {
+      "name": "H6_head_rightlock_magnet",
+      "path": "output\\parts\\H6_head_rightlock_magnet.stl",
+      "sha256": "d12008371127a1e067ac6fe3ca6fe10a49191a6c60e3a023b5ad2cddb2c6ab41",
+      "diameter_mm": 2,
+      "thickness_mm": 1,
+      "manufacturer_dimensional_tolerance_mm": 0.1,
+      "material": "NdFeB N48 nickel coated, supplier candidate",
+      "part_number": "S-02-01-N",
+      "mass_g": 0.0239,
+      "source_url": "https://www.supermagnete.de/data_sheet_S-02-01-N.pdf",
+      "center_mm": [
+        18,
+        1.0,
+        250.5
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "polarity": "opposed attracting faces, verify before adhesive cure",
+      "glue_layer_candidate_mm": 0.1,
+      "retention_limit": "Bonded pocket; no certified pull force. Actual magnet-to-magnet gap0.4mm nominal / minimum0.2mm from thickness tolerance, must be measured."
+    }
+  ],
+  "repairs": [
+    {
+      "source": "H6_head_rearhair_module",
+      "operations": [
+        {
+          "index": 1,
+          "volume_mm3": 108.24922829766079,
+          "action": "connected hidden frill return",
+          "bridge_endpoints_mm": [
+            [
+              33.16413879394531,
+              8.112862586975098,
+              257.80096435546875
+            ],
+            [
+              31.864315032958984,
+              9.259847640991211,
+              258.491455078125
+            ]
+          ],
+          "gap_mm": 1.865983376623527,
+          "radius_mm": 0.55
+        },
+        {
+          "index": 2,
+          "volume_mm3": 8.078699768826661,
+          "action": "connected hidden frill return",
+          "bridge_endpoints_mm": [
+            [
+              21.022144317626953,
+              5.5068817138671875,
+              220.0928192138672
+            ],
+            [
+              20.51803207397461,
+              5.25,
+              220.23867797851562
+            ]
+          ],
+          "gap_mm": 0.584287727360683,
+          "radius_mm": 0.55
+        },
+        {
+          "index": 3,
+          "volume_mm3": 0.3508934583550887,
+          "action": "connected hidden frill return",
+          "bridge_endpoints_mm": [
+            [
+              -0.40369898080825806,
+              -3.380842924118042,
+              226.11143493652344
+            ],
+            [
+              -0.7786480188369751,
+              -2.5365705490112305,
+              226.00376892089844
+            ]
+          ],
+          "gap_mm": 0.9300401041932115,
+          "radius_mm": 0.55
+        },
+        {
+          "index": 4,
+          "volume_mm3": 0.051488718199175006,
+          "action": "connected hidden frill return",
+          "bridge_endpoints_mm": [
+            [
+              -21.518796920776367,
+              8.372513771057129,
+              220.0
+            ],
+            [
+              -20.43164825439453,
+              8.694783210754395,
+              220.0
+            ]
+          ],
+          "gap_mm": 1.1339090856760052,
+          "radius_mm": 0.55
+        },
+        {
+          "index": 5,
+          "signed_volume_mm3": 6.786748698676497e-08,
+          "action": "retain construction; fill internal microvoid / paint boundary sliver, not a separate free part"
+        },
+        {
+          "index": 6,
+          "signed_volume_mm3": -1.7503155175235818e-09,
+          "action": "retain construction; fill internal microvoid / paint boundary sliver, not a separate free part"
+        },
+        {
+          "index": 7,
+          "signed_volume_mm3": -1.0134353584332715e-08,
+          "action": "retain construction; fill internal microvoid / paint boundary sliver, not a separate free part"
+        },
+        {
+          "index": 8,
+          "signed_volume_mm3": -2.0932978740673125e-07,
+          "action": "retain construction; fill internal microvoid / paint boundary sliver, not a separate free part"
+        },
+        {
+          "index": 9,
+          "signed_volume_mm3": -6.963957308924897e-07,
+          "action": "retain construction; fill internal microvoid / paint boundary sliver, not a separate free part"
+        },
+        {
+          "index": 10,
+          "signed_volume_mm3": -1.3212097325863519e-06,
+          "action": "retain construction; fill internal microvoid / paint boundary sliver, not a separate free part"
+        },
+        {
+          "index": 11,
+          "signed_volume_mm3": -7.100556302036311e-06,
+          "action": "retain construction; fill internal microvoid / paint boundary sliver, not a separate free part"
+        },
+        {
+          "index": 12,
+          "signed_volume_mm3": -3.670513197197994e-05,
+          "action": "retain construction; fill internal microvoid / paint boundary sliver, not a separate free part"
+        },
+        {
+          "index": 13,
+          "signed_volume_mm3": -0.00016831150202081813,
+          "action": "retain construction; fill internal microvoid / paint boundary sliver, not a separate free part"
+        },
+        {
+          "index": 14,
+          "signed_volume_mm3": -0.00026987585936816386,
+          "action": "retain construction; fill internal microvoid / paint boundary sliver, not a separate free part"
+        },
+        {
+          "index": 15,
+          "signed_volume_mm3": -0.00355336920742697,
+          "action": "retain construction; fill internal microvoid / paint boundary sliver, not a separate free part"
+        },
+        {
+          "index": 16,
+          "signed_volume_mm3": -0.008105741576988365,
+          "action": "retain construction; fill internal microvoid / paint boundary sliver, not a separate free part"
+        },
+        {
+          "index": 17,
+          "signed_volume_mm3": -0.012184733466605771,
+          "action": "retain construction; fill internal microvoid / paint boundary sliver, not a separate free part"
+        },
+        {
+          "index": 18,
+          "signed_volume_mm3": -0.012185419808699152,
+          "action": "retain construction; fill internal microvoid / paint boundary sliver, not a separate free part"
+        },
+        {
+          "index": 19,
+          "signed_volume_mm3": -0.017207813661745768,
+          "action": "retain construction; fill internal microvoid / paint boundary sliver, not a separate free part"
+        },
+        {
+          "index": 20,
+          "signed_volume_mm3": -0.021153072407995355,
+          "action": "retain construction; fill internal microvoid / paint boundary sliver, not a separate free part"
+        },
+        {
+          "index": 21,
+          "signed_volume_mm3": -0.035352241842111866,
+          "action": "retain construction; fill internal microvoid / paint boundary sliver, not a separate free part"
+        },
+        {
+          "index": 22,
+          "signed_volume_mm3": -0.03851948403081321,
+          "action": "retain construction; fill internal microvoid / paint boundary sliver, not a separate free part"
+        },
+        {
+          "index": 23,
+          "signed_volume_mm3": -0.17218513231448895,
+          "action": "retain construction; fill internal microvoid / paint boundary sliver, not a separate free part"
+        },
+        {
+          "index": 24,
+          "signed_volume_mm3": -0.28448848519440045,
+          "action": "retain construction; fill internal microvoid / paint boundary sliver, not a separate free part"
+        },
+        {
+          "index": 25,
+          "signed_volume_mm3": -0.31203053931913144,
+          "action": "retain construction; fill internal microvoid / paint boundary sliver, not a separate free part"
+        }
+      ]
+    },
+    {
+      "source": "H6_bang_leftlock_module",
+      "operations": [
+        {
+          "index": 1,
+          "volume_mm3": 0.7687202536943172,
+          "action": "connected hidden frill return",
+          "bridge_endpoints_mm": [
+            [
+              18.342432022094727,
+              4.186595916748047,
+              253.89022827148438
+            ],
+            [
+              18.712621688842773,
+              4.180448055267334,
+              254.87039184570312
+            ]
+          ],
+          "gap_mm": 1.0477589502328726,
+          "radius_mm": 0.55
+        },
+        {
+          "index": 2,
+          "signed_volume_mm3": 0.020685448068025636,
+          "action": "retain construction; fill internal microvoid / paint boundary sliver, not a separate free part"
+        },
+        {
+          "index": 3,
+          "signed_volume_mm3": 0.0050181011058503255,
+          "action": "retain construction; fill internal microvoid / paint boundary sliver, not a separate free part"
+        },
+        {
+          "index": 4,
+          "signed_volume_mm3": 0.004955354808919223,
+          "action": "retain construction; fill internal microvoid / paint boundary sliver, not a separate free part"
+        },
+        {
+          "index": 5,
+          "signed_volume_mm3": 0.0043532277329412965,
+          "action": "retain construction; fill internal microvoid / paint boundary sliver, not a separate free part"
+        },
+        {
+          "index": 6,
+          "signed_volume_mm3": 1.1162326595444878e-07,
+          "action": "retain construction; fill internal microvoid / paint boundary sliver, not a separate free part"
+        }
+      ]
+    },
+    {
+      "source": "H6_right_frontlock_module",
+      "operations": [
+        {
+          "index": 1,
+          "signed_volume_mm3": 0.04327749508338757,
+          "action": "retain construction; fill internal microvoid / paint boundary sliver, not a separate free part"
+        }
+      ]
+    }
+  ],
+  "magnet_face_gap_nominal_mm": 0.4,
+  "minimum_gap_from_thickness_only_mm": 0.2,
+  "location_and_shear": "dowels and planar boss seats take position/shear; magnets retain cosmetic modules only, main head remains mechanically M2 retained",
+  "limits": [
+    "Supplier force against steel does not predict this magnet-to-magnet recessed/glued arrangement.",
+    "Epoxy selection, nickel surface prep, assembly polarity, part tolerance and bonded insert extraction test pending.",
+    "Final whole module paths, minimum features and physical texture preview required."
+  ]
+}

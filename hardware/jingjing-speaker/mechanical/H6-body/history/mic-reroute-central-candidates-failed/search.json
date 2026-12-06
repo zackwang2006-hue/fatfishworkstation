@@ -1,0 +1,1540 @@
+{
+  "status": "NO_ALL_CLEAR_ROUTE_YET",
+  "sources": [
+    {
+      "path": "mechanical/H6-body/internals-report.json",
+      "sha256": "1a5d7052b24f7896d8d4146896a0d339bcae83fdceaef4a871e753be26e59dc0"
+    },
+    {
+      "path": "mechanical/H6-body/harness-report.json",
+      "sha256": "777b3f86f5809d52eb19afa4cf2ca949d61a50aa13cf7138b9cf0ee9bca41733"
+    },
+    {
+      "path": "mechanical/H6-body/support/cad-report.json",
+      "sha256": "7eb8bb5116e6f0f0e73e17c4761f74efef6d52ac3886bfee198ab112ca481d52"
+    },
+    {
+      "path": "mechanical/H6-body/cover-hardware-report.json",
+      "sha256": "14a0226622cb0edfe10fbf666fda3e45400f0899b5846b23b48e4f947a454b83"
+    },
+    {
+      "path": "mechanical/H6-body/torso-hardware-report.json",
+      "sha256": "ae7bef58ef7f78d454a6eb239aa915c8d82fb25558a6a040c97a72fce3b28a8f"
+    },
+    {
+      "path": "mechanical/H6-body/neck-hardware-report.json",
+      "sha256": "5e577aa834c827883e2d66f07346fdf0a7a583615361777c445e2372a993dedf"
+    },
+    {
+      "path": "mechanical/H6-body/joints/output/H6_torso_front_with_neck_lock.stl",
+      "sha256": "4db4da99fe9a4fca5078f49495fe46f5d85128ccbc36ddda1a267c49aa4ab1bd"
+    },
+    {
+      "path": "mechanical/H6-body/joints/output/H6_torso_rear_lock_service_slot.stl",
+      "sha256": "686964b1f9fad3210d56fdab922b8a6d261aa9e26d714e90741ff12fb0771d2a"
+    },
+    {
+      "path": "mechanical/H5-body/skin/output/H5_curved_perforated_cover_with_duct.stl",
+      "sha256": "a66d395e048edecb38a334dca43ed6092546a6a70c1691591d59114d5ec6cea3"
+    },
+    {
+      "path": "mechanical/H5-body/skin/output/H5_removable_curved_bezel.stl",
+      "sha256": "704a14aaa1559ac82d9e9ce735d6e5a89693c5bed14355e39704b71414795fa3"
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_skirt_leg_installation_clearance.stl",
+      "sha256": "f95228448f1e310c18f3d6f2919571861342bb471ed011c6b84648f427ef5acc"
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_head_rearhair_print_candidate.stl",
+      "sha256": "cbaad1fbda40679c8b873d1204544c640586004c0cd257b081df84e62f29b2bd"
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_bang_leftlock_print_candidate.stl",
+      "sha256": "5fc7194257a720b3fded1d8f0ae2e7aad13a87aa30f2e87ee6e6606fa9d2c5ea"
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_right_frontlock_print_candidate.stl",
+      "sha256": "bc3083dd249bb195b156ea0a1a209118d08559aa54e676f22ace9b27172876d2"
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_Left_sleeve_arm_connected_candidate.stl",
+      "sha256": "e833131cb4925df89893bfe67203cf4b03687c97a63748a882fb9856c73b70e3"
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_Right_sleeve_arm_connected_candidate.stl",
+      "sha256": "fc4ab84e72a093eaa7913f7b84f1b30d49ba35609081ae5985f834c1aa68deee"
+    }
+  ],
+  "attempts": [
+    {
+      "name": "H5_MicLeft_four_wire_bundle",
+      "candidate": 0,
+      "control_points_mm": [
+        [
+          -20.62,
+          0.0,
+          107.7
+        ],
+        [
+          -24.0,
+          0.0,
+          107.7
+        ],
+        [
+          -24.0,
+          -1.5,
+          114.0
+        ],
+        [
+          -24.0,
+          -1.5,
+          133.0
+        ],
+        [
+          -21.0,
+          -1.5,
+          142.0
+        ],
+        [
+          -17.0,
+          -1.5,
+          149.0
+        ],
+        [
+          -10.0,
+          5.0,
+          168.0
+        ],
+        [
+          -4,
+          5,
+          178
+        ],
+        [
+          -7,
+          5,
+          184
+        ],
+        [
+          -20.531353316646403,
+          2.2507675437678336,
+          191.20418433859135
+        ],
+        [
+          -19.640638283348295,
+          3.522840443147762,
+          196.99973929632577
+        ]
+      ],
+      "length_mm": 105.30365422407694,
+      "hits": [
+        {
+          "other": "H6_torso_front_with_neck_lock",
+          "intersection_mm3": 10.874573162924564
+        },
+        {
+          "other": "H6_torso_rear_lock_service_slot",
+          "intersection_mm3": 5.77045309229742
+        },
+        {
+          "other": "H6_head_rearhair_print_candidate",
+          "intersection_mm3": 3.712396268001961
+        }
+      ],
+      "tiny": [
+        {
+          "other": "H5_MicLeft_solder_tail_1",
+          "intersection_mm3": 1.5608331993095864e-07
+        },
+        {
+          "other": "H5_MicLeft_solder_tail_2",
+          "intersection_mm3": 1.6204148071148964e-06
+        },
+        {
+          "other": "H5_MicLeft_solder_tail_3",
+          "intersection_mm3": 4.319847191591324e-07
+        },
+        {
+          "other": "H5_MicLeft_solder_tail_4",
+          "intersection_mm3": 1.2164170430079579e-06
+        }
+      ],
+      "intentional": []
+    },
+    {
+      "name": "H5_MicLeft_four_wire_bundle",
+      "candidate": 1,
+      "control_points_mm": [
+        [
+          -20.62,
+          0.0,
+          107.7
+        ],
+        [
+          -24.0,
+          0.0,
+          107.7
+        ],
+        [
+          -24.0,
+          -1.5,
+          114.0
+        ],
+        [
+          -24.0,
+          -1.5,
+          133.0
+        ],
+        [
+          -21.0,
+          -1.5,
+          142.0
+        ],
+        [
+          -17.0,
+          -1.5,
+          149.0
+        ],
+        [
+          -10.0,
+          5.0,
+          168.0
+        ],
+        [
+          -6,
+          5,
+          180
+        ],
+        [
+          -10,
+          5,
+          185
+        ],
+        [
+          -20.531353316646403,
+          2.2507675437678336,
+          191.20418433859135
+        ],
+        [
+          -19.640638283348295,
+          3.522840443147762,
+          196.99973929632577
+        ]
+      ],
+      "length_mm": 103.04553067310147,
+      "hits": [
+        {
+          "other": "H6_torso_front_with_neck_lock",
+          "intersection_mm3": 10.38774258216578
+        },
+        {
+          "other": "H6_torso_rear_lock_service_slot",
+          "intersection_mm3": 6.5966899380309085
+        },
+        {
+          "other": "H6_head_rearhair_print_candidate",
+          "intersection_mm3": 3.371905586596068
+        }
+      ],
+      "tiny": [
+        {
+          "other": "H5_MicLeft_solder_tail_1",
+          "intersection_mm3": 1.2336246436485447e-07
+        },
+        {
+          "other": "H5_MicLeft_solder_tail_2",
+          "intersection_mm3": 5.991336546970442e-07
+        },
+        {
+          "other": "H5_MicLeft_solder_tail_3",
+          "intersection_mm3": 2.473505917800154e-07
+        },
+        {
+          "other": "H5_MicLeft_solder_tail_4",
+          "intersection_mm3": 5.75349791978582e-07
+        }
+      ],
+      "intentional": []
+    },
+    {
+      "name": "H5_MicLeft_four_wire_bundle",
+      "candidate": 2,
+      "control_points_mm": [
+        [
+          -20.62,
+          0.0,
+          107.7
+        ],
+        [
+          -24.0,
+          0.0,
+          107.7
+        ],
+        [
+          -24.0,
+          -1.5,
+          114.0
+        ],
+        [
+          -24.0,
+          -1.5,
+          133.0
+        ],
+        [
+          -21.0,
+          -1.5,
+          142.0
+        ],
+        [
+          -17.0,
+          -1.5,
+          149.0
+        ],
+        [
+          -10.0,
+          5.0,
+          168.0
+        ],
+        [
+          -6,
+          8,
+          180
+        ],
+        [
+          -10,
+          8,
+          185
+        ],
+        [
+          -20.531353316646403,
+          2.2507675437678336,
+          191.20418433859135
+        ],
+        [
+          -19.640638283348295,
+          3.522840443147762,
+          196.99973929632577
+        ]
+      ],
+      "length_mm": 104.21694724291817,
+      "hits": [
+        {
+          "other": "H6_torso_front_with_neck_lock",
+          "intersection_mm3": 0.3417221626663055
+        },
+        {
+          "other": "H6_torso_rear_lock_service_slot",
+          "intersection_mm3": 31.704789714621203
+        },
+        {
+          "other": "H6_head_rearhair_print_candidate",
+          "intersection_mm3": 2.6202745216776013
+        }
+      ],
+      "tiny": [
+        {
+          "other": "H5_MicLeft_solder_tail_1",
+          "intersection_mm3": 8.276509905236935e-07
+        },
+        {
+          "other": "H5_MicLeft_solder_tail_2",
+          "intersection_mm3": 9.293023546094198e-07
+        },
+        {
+          "other": "H5_MicLeft_solder_tail_3",
+          "intersection_mm3": 5.682190097411715e-07
+        },
+        {
+          "other": "H5_MicLeft_solder_tail_4",
+          "intersection_mm3": 6.054082761221166e-07
+        }
+      ],
+      "intentional": []
+    },
+    {
+      "name": "H5_MicLeft_four_wire_bundle",
+      "candidate": 3,
+      "control_points_mm": [
+        [
+          -20.62,
+          0.0,
+          107.7
+        ],
+        [
+          -24.0,
+          0.0,
+          107.7
+        ],
+        [
+          -24.0,
+          -1.5,
+          114.0
+        ],
+        [
+          -24.0,
+          -1.5,
+          133.0
+        ],
+        [
+          -21.0,
+          -1.5,
+          142.0
+        ],
+        [
+          -17.0,
+          -1.5,
+          149.0
+        ],
+        [
+          -10.0,
+          5.0,
+          168.0
+        ],
+        [
+          -4,
+          5,
+          182
+        ],
+        [
+          -10,
+          5,
+          187
+        ],
+        [
+          -20.531353316646403,
+          2.2507675437678336,
+          191.20418433859135
+        ],
+        [
+          -19.640638283348295,
+          3.522840443147762,
+          196.99973929632577
+        ]
+      ],
+      "length_mm": 105.55055309411138,
+      "hits": [
+        {
+          "other": "H6_torso_front_with_neck_lock",
+          "intersection_mm3": 8.706556942076494
+        },
+        {
+          "other": "H6_torso_rear_lock_service_slot",
+          "intersection_mm3": 6.0510621584418605
+        },
+        {
+          "other": "H6_head_rearhair_print_candidate",
+          "intersection_mm3": 3.3980319206232665
+        }
+      ],
+      "tiny": [
+        {
+          "other": "H5_MicLeft_solder_tail_1",
+          "intersection_mm3": 1.3581461921926755e-07
+        },
+        {
+          "other": "H5_MicLeft_solder_tail_2",
+          "intersection_mm3": 5.359353330736007e-07
+        },
+        {
+          "other": "H5_MicLeft_solder_tail_3",
+          "intersection_mm3": 3.3545015221086496e-07
+        },
+        {
+          "other": "H5_MicLeft_solder_tail_4",
+          "intersection_mm3": 6.123315345135362e-07
+        }
+      ],
+      "intentional": []
+    },
+    {
+      "name": "H5_MicLeft_four_wire_bundle",
+      "candidate": 4,
+      "control_points_mm": [
+        [
+          -20.62,
+          0.0,
+          107.7
+        ],
+        [
+          -24.0,
+          0.0,
+          107.7
+        ],
+        [
+          -24.0,
+          -1.5,
+          114.0
+        ],
+        [
+          -24.0,
+          -1.5,
+          133.0
+        ],
+        [
+          -21.0,
+          -1.5,
+          142.0
+        ],
+        [
+          -17.0,
+          -1.5,
+          149.0
+        ],
+        [
+          -10.0,
+          5.0,
+          168.0
+        ],
+        [
+          -8,
+          7,
+          178
+        ],
+        [
+          -20.531353316646403,
+          2.2507675437678336,
+          191.20418433859135
+        ],
+        [
+          -19.640638283348295,
+          3.522840443147762,
+          196.99973929632577
+        ]
+      ],
+      "length_mm": 100.94522238283919,
+      "hits": [
+        {
+          "other": "H6_torso_front_with_neck_lock",
+          "intersection_mm3": 0.19624220799976028
+        },
+        {
+          "other": "H6_torso_rear_lock_service_slot",
+          "intersection_mm3": 23.33763273354128
+        },
+        {
+          "other": "H6_head_rearhair_print_candidate",
+          "intersection_mm3": 3.2665763377302874
+        }
+      ],
+      "tiny": [
+        {
+          "other": "H5_MicLeft_solder_tail_1",
+          "intersection_mm3": 5.861904295755514e-07
+        },
+        {
+          "other": "H5_MicLeft_solder_tail_2",
+          "intersection_mm3": 3.0127596675678565e-07
+        },
+        {
+          "other": "H5_MicLeft_solder_tail_3",
+          "intersection_mm3": 4.5341699982690995e-07
+        },
+        {
+          "other": "H5_MicLeft_solder_tail_4",
+          "intersection_mm3": 2.3354771169506042e-07
+        }
+      ],
+      "intentional": []
+    },
+    {
+      "name": "H5_MicLeft_four_wire_bundle",
+      "candidate": 5,
+      "control_points_mm": [
+        [
+          -20.62,
+          0.0,
+          107.7
+        ],
+        [
+          -24.0,
+          0.0,
+          107.7
+        ],
+        [
+          -24.0,
+          -1.5,
+          114.0
+        ],
+        [
+          -24.0,
+          -1.5,
+          133.0
+        ],
+        [
+          -21.0,
+          -1.5,
+          142.0
+        ],
+        [
+          -17.0,
+          -1.5,
+          149.0
+        ],
+        [
+          -10.0,
+          5.0,
+          168.0
+        ],
+        [
+          -6,
+          5,
+          178
+        ],
+        [
+          -20.531353316646403,
+          2.2507675437678336,
+          191.20418433859135
+        ],
+        [
+          -19.640638283348295,
+          3.522840443147762,
+          196.99973929632577
+        ]
+      ],
+      "length_mm": 102.10166107811645,
+      "hits": [
+        {
+          "other": "H6_torso_front_with_neck_lock",
+          "intersection_mm3": 12.008324256933788
+        },
+        {
+          "other": "H6_torso_rear_lock_service_slot",
+          "intersection_mm3": 4.356256100456108
+        },
+        {
+          "other": "H6_head_rearhair_print_candidate",
+          "intersection_mm3": 6.600262026682577
+        }
+      ],
+      "tiny": [
+        {
+          "other": "H5_MicLeft_solder_tail_1",
+          "intersection_mm3": 2.2279346378515657e-07
+        },
+        {
+          "other": "H5_MicLeft_solder_tail_3",
+          "intersection_mm3": 2.0115949082788334e-07
+        },
+        {
+          "other": "H5_MicLeft_solder_tail_4",
+          "intersection_mm3": 5.055895526814524e-07
+        }
+      ],
+      "intentional": []
+    },
+    {
+      "name": "H5_MicLeft_four_wire_bundle",
+      "candidate": 6,
+      "control_points_mm": [
+        [
+          -20.62,
+          0.0,
+          107.7
+        ],
+        [
+          -24.0,
+          0.0,
+          107.7
+        ],
+        [
+          -24.0,
+          -1.5,
+          114.0
+        ],
+        [
+          -24.0,
+          -1.5,
+          133.0
+        ],
+        [
+          -21.0,
+          -1.5,
+          142.0
+        ],
+        [
+          -17.0,
+          -1.5,
+          149.0
+        ],
+        [
+          -10.0,
+          5.0,
+          168.0
+        ],
+        [
+          -4,
+          5,
+          178
+        ],
+        [
+          -20.531353316646403,
+          2.2507675437678336,
+          191.20418433859135
+        ],
+        [
+          -19.640638283348295,
+          3.522840443147762,
+          196.99973929632577
+        ]
+      ],
+      "length_mm": 104.02958478824605,
+      "hits": [
+        {
+          "other": "H6_torso_front_with_neck_lock",
+          "intersection_mm3": 13.797191625674222
+        },
+        {
+          "other": "H6_torso_rear_lock_service_slot",
+          "intersection_mm3": 4.567175569447383
+        },
+        {
+          "other": "H6_head_rearhair_print_candidate",
+          "intersection_mm3": 5.256562900549827
+        }
+      ],
+      "tiny": [
+        {
+          "other": "H5_MicLeft_solder_tail_1",
+          "intersection_mm3": 3.9577752764431477e-07
+        },
+        {
+          "other": "H5_MicLeft_solder_tail_2",
+          "intersection_mm3": 1.8452146730445267e-07
+        },
+        {
+          "other": "H5_MicLeft_solder_tail_3",
+          "intersection_mm3": 3.4114538557958795e-07
+        },
+        {
+          "other": "H5_MicLeft_solder_tail_4",
+          "intersection_mm3": 5.031318327303722e-07
+        }
+      ],
+      "intentional": []
+    },
+    {
+      "name": "H5_MicLeft_four_wire_bundle",
+      "candidate": 7,
+      "control_points_mm": [
+        [
+          -20.62,
+          0.0,
+          107.7
+        ],
+        [
+          -24.0,
+          0.0,
+          107.7
+        ],
+        [
+          -24.0,
+          -1.5,
+          114.0
+        ],
+        [
+          -24.0,
+          -1.5,
+          133.0
+        ],
+        [
+          -21.0,
+          -1.5,
+          142.0
+        ],
+        [
+          -17.0,
+          -1.5,
+          149.0
+        ],
+        [
+          -10.0,
+          5.0,
+          168.0
+        ],
+        [
+          -3,
+          5,
+          181
+        ],
+        [
+          -12,
+          3,
+          187
+        ],
+        [
+          -20.531353316646403,
+          2.2507675437678336,
+          191.20418433859135
+        ],
+        [
+          -19.640638283348295,
+          3.522840443147762,
+          196.99973929632577
+        ]
+      ],
+      "length_mm": 105.97353781485182,
+      "hits": [
+        {
+          "other": "H6_torso_front_with_neck_lock",
+          "intersection_mm3": 14.48692973739538
+        },
+        {
+          "other": "H6_torso_rear_lock_service_slot",
+          "intersection_mm3": 4.30117385346571
+        },
+        {
+          "other": "H6_head_rearhair_print_candidate",
+          "intersection_mm3": 2.0117415033283743
+        }
+      ],
+      "tiny": [
+        {
+          "other": "H5_MicLeft_solder_tail_1",
+          "intersection_mm3": 3.116745764641102e-07
+        },
+        {
+          "other": "H5_MicLeft_solder_tail_2",
+          "intersection_mm3": 4.656667554188642e-07
+        },
+        {
+          "other": "H5_MicLeft_solder_tail_3",
+          "intersection_mm3": 3.646240230267298e-07
+        },
+        {
+          "other": "H5_MicLeft_solder_tail_4",
+          "intersection_mm3": 8.59462416704846e-07
+        }
+      ],
+      "intentional": []
+    },
+    {
+      "name": "H5_MicRight_four_wire_bundle",
+      "candidate": 0,
+      "control_points_mm": [
+        [
+          20.62,
+          0.0,
+          107.7
+        ],
+        [
+          24.0,
+          0.0,
+          107.7
+        ],
+        [
+          24.0,
+          -1.5,
+          114.0
+        ],
+        [
+          24.0,
+          -1.5,
+          133.0
+        ],
+        [
+          21.0,
+          -1.5,
+          142.0
+        ],
+        [
+          17.0,
+          -1.5,
+          149.0
+        ],
+        [
+          10.0,
+          5.0,
+          168.0
+        ],
+        [
+          4,
+          5,
+          178
+        ],
+        [
+          7,
+          5,
+          184
+        ],
+        [
+          20.5313533166464,
+          1.1170424966563226,
+          191.20418433859135
+        ],
+        [
+          19.64063828334829,
+          2.3891153960362503,
+          196.99973929632577
+        ]
+      ],
+      "length_mm": 105.50158370593277,
+      "hits": [
+        {
+          "other": "H6_torso_front_with_neck_lock",
+          "intersection_mm3": 12.489936295815832
+        },
+        {
+          "other": "H6_torso_rear_lock_service_slot",
+          "intersection_mm3": 4.9139286441433985
+        },
+        {
+          "other": "H6_head_rearhair_print_candidate",
+          "intersection_mm3": 2.1812814094258175
+        }
+      ],
+      "tiny": [
+        {
+          "other": "H5_MicRight_solder_tail_1",
+          "intersection_mm3": 2.7448153604796437e-07
+        }
+      ],
+      "intentional": []
+    },
+    {
+      "name": "H5_MicRight_four_wire_bundle",
+      "candidate": 1,
+      "control_points_mm": [
+        [
+          20.62,
+          0.0,
+          107.7
+        ],
+        [
+          24.0,
+          0.0,
+          107.7
+        ],
+        [
+          24.0,
+          -1.5,
+          114.0
+        ],
+        [
+          24.0,
+          -1.5,
+          133.0
+        ],
+        [
+          21.0,
+          -1.5,
+          142.0
+        ],
+        [
+          17.0,
+          -1.5,
+          149.0
+        ],
+        [
+          10.0,
+          5.0,
+          168.0
+        ],
+        [
+          6,
+          5,
+          180
+        ],
+        [
+          10,
+          5,
+          185
+        ],
+        [
+          20.5313533166464,
+          1.1170424966563226,
+          191.20418433859135
+        ],
+        [
+          19.64063828334829,
+          2.3891153960362503,
+          196.99973929632577
+        ]
+      ],
+      "length_mm": 103.29027505913078,
+      "hits": [
+        {
+          "other": "H6_torso_front_with_neck_lock",
+          "intersection_mm3": 8.901961893858754
+        },
+        {
+          "other": "H6_torso_rear_lock_service_slot",
+          "intersection_mm3": 4.488982900771436
+        },
+        {
+          "other": "H6_head_rearhair_print_candidate",
+          "intersection_mm3": 3.1629942555701347
+        }
+      ],
+      "tiny": [
+        {
+          "other": "H5_MicRight_solder_tail_1",
+          "intersection_mm3": 6.793551073867934e-07
+        },
+        {
+          "other": "H5_MicRight_solder_tail_2",
+          "intersection_mm3": 1.0561034702970018e-06
+        },
+        {
+          "other": "H5_MicRight_solder_tail_3",
+          "intersection_mm3": 6.932178736901496e-07
+        },
+        {
+          "other": "H5_MicRight_solder_tail_4",
+          "intersection_mm3": 1.3005285424277877e-06
+        }
+      ],
+      "intentional": []
+    },
+    {
+      "name": "H5_MicRight_four_wire_bundle",
+      "candidate": 2,
+      "control_points_mm": [
+        [
+          20.62,
+          0.0,
+          107.7
+        ],
+        [
+          24.0,
+          0.0,
+          107.7
+        ],
+        [
+          24.0,
+          -1.5,
+          114.0
+        ],
+        [
+          24.0,
+          -1.5,
+          133.0
+        ],
+        [
+          21.0,
+          -1.5,
+          142.0
+        ],
+        [
+          17.0,
+          -1.5,
+          149.0
+        ],
+        [
+          10.0,
+          5.0,
+          168.0
+        ],
+        [
+          6,
+          8,
+          180
+        ],
+        [
+          10,
+          8,
+          185
+        ],
+        [
+          20.5313533166464,
+          1.1170424966563226,
+          191.20418433859135
+        ],
+        [
+          19.64063828334829,
+          2.3891153960362503,
+          196.99973929632577
+        ]
+      ],
+      "length_mm": 104.6708189669992,
+      "hits": [
+        {
+          "other": "H6_torso_front_with_neck_lock",
+          "intersection_mm3": 0.34207285803071835
+        },
+        {
+          "other": "H6_torso_rear_lock_service_slot",
+          "intersection_mm3": 29.85513161831833
+        },
+        {
+          "other": "H6_head_rearhair_print_candidate",
+          "intersection_mm3": 2.574784625180473
+        }
+      ],
+      "tiny": [
+        {
+          "other": "H5_MicRight_solder_tail_1",
+          "intersection_mm3": 1.316308284186188e-07
+        },
+        {
+          "other": "H5_MicRight_solder_tail_3",
+          "intersection_mm3": 5.226833777383367e-07
+        },
+        {
+          "other": "H5_MicRight_solder_tail_4",
+          "intersection_mm3": 1.380272122997673e-06
+        }
+      ],
+      "intentional": []
+    },
+    {
+      "name": "H5_MicRight_four_wire_bundle",
+      "candidate": 3,
+      "control_points_mm": [
+        [
+          20.62,
+          0.0,
+          107.7
+        ],
+        [
+          24.0,
+          0.0,
+          107.7
+        ],
+        [
+          24.0,
+          -1.5,
+          114.0
+        ],
+        [
+          24.0,
+          -1.5,
+          133.0
+        ],
+        [
+          21.0,
+          -1.5,
+          142.0
+        ],
+        [
+          17.0,
+          -1.5,
+          149.0
+        ],
+        [
+          10.0,
+          5.0,
+          168.0
+        ],
+        [
+          4,
+          5,
+          182
+        ],
+        [
+          10,
+          5,
+          187
+        ],
+        [
+          20.5313533166464,
+          1.1170424966563226,
+          191.20418433859135
+        ],
+        [
+          19.64063828334829,
+          2.3891153960362503,
+          196.99973929632577
+        ]
+      ],
+      "length_mm": 105.80562991006937,
+      "hits": [
+        {
+          "other": "H6_torso_front_with_neck_lock",
+          "intersection_mm3": 8.891977777335255
+        },
+        {
+          "other": "H6_torso_rear_lock_service_slot",
+          "intersection_mm3": 5.312012596729352
+        },
+        {
+          "other": "H6_head_rearhair_print_candidate",
+          "intersection_mm3": 2.6397857640115734
+        }
+      ],
+      "tiny": [
+        {
+          "other": "H5_MicRight_solder_tail_1",
+          "intersection_mm3": 3.904034722724832e-07
+        },
+        {
+          "other": "H5_MicRight_solder_tail_2",
+          "intersection_mm3": 1.0922711787192698e-06
+        },
+        {
+          "other": "H5_MicRight_solder_tail_3",
+          "intersection_mm3": 2.663661388263839e-07
+        },
+        {
+          "other": "H5_MicRight_solder_tail_4",
+          "intersection_mm3": 1.0247198157830209e-06
+        }
+      ],
+      "intentional": []
+    },
+    {
+      "name": "H5_MicRight_four_wire_bundle",
+      "candidate": 4,
+      "control_points_mm": [
+        [
+          20.62,
+          0.0,
+          107.7
+        ],
+        [
+          24.0,
+          0.0,
+          107.7
+        ],
+        [
+          24.0,
+          -1.5,
+          114.0
+        ],
+        [
+          24.0,
+          -1.5,
+          133.0
+        ],
+        [
+          21.0,
+          -1.5,
+          142.0
+        ],
+        [
+          17.0,
+          -1.5,
+          149.0
+        ],
+        [
+          10.0,
+          5.0,
+          168.0
+        ],
+        [
+          8,
+          7,
+          178
+        ],
+        [
+          20.5313533166464,
+          1.1170424966563226,
+          191.20418433859135
+        ],
+        [
+          19.64063828334829,
+          2.3891153960362503,
+          196.99973929632577
+        ]
+      ],
+      "length_mm": 101.21579179798871,
+      "hits": [
+        {
+          "other": "H6_torso_front_with_neck_lock",
+          "intersection_mm3": 0.3422115288430555
+        },
+        {
+          "other": "H6_torso_rear_lock_service_slot",
+          "intersection_mm3": 22.00558985604361
+        },
+        {
+          "other": "H6_head_rearhair_print_candidate",
+          "intersection_mm3": 3.628780411682799
+        }
+      ],
+      "tiny": [
+        {
+          "other": "H5_MicRight_solder_tail_1",
+          "intersection_mm3": 5.000336464267412e-07
+        },
+        {
+          "other": "H5_MicRight_solder_tail_2",
+          "intersection_mm3": 1.3807066549262888e-07
+        },
+        {
+          "other": "H5_MicRight_solder_tail_3",
+          "intersection_mm3": 1.0056073999750596e-07
+        }
+      ],
+      "intentional": []
+    },
+    {
+      "name": "H5_MicRight_four_wire_bundle",
+      "candidate": 5,
+      "control_points_mm": [
+        [
+          20.62,
+          0.0,
+          107.7
+        ],
+        [
+          24.0,
+          0.0,
+          107.7
+        ],
+        [
+          24.0,
+          -1.5,
+          114.0
+        ],
+        [
+          24.0,
+          -1.5,
+          133.0
+        ],
+        [
+          21.0,
+          -1.5,
+          142.0
+        ],
+        [
+          17.0,
+          -1.5,
+          149.0
+        ],
+        [
+          10.0,
+          5.0,
+          168.0
+        ],
+        [
+          6,
+          5,
+          178
+        ],
+        [
+          20.5313533166464,
+          1.1170424966563226,
+          191.20418433859135
+        ],
+        [
+          19.64063828334829,
+          2.3891153960362503,
+          196.99973929632577
+        ]
+      ],
+      "length_mm": 102.26580970320839,
+      "hits": [
+        {
+          "other": "H6_torso_front_with_neck_lock",
+          "intersection_mm3": 14.231107049257297
+        },
+        {
+          "other": "H6_torso_rear_lock_service_slot",
+          "intersection_mm3": 3.703086558923431
+        },
+        {
+          "other": "H6_head_rearhair_print_candidate",
+          "intersection_mm3": 4.220161140175795
+        }
+      ],
+      "tiny": [
+        {
+          "other": "H5_MicRight_solder_tail_1",
+          "intersection_mm3": 2.1522181769843557e-07
+        },
+        {
+          "other": "H5_MicRight_solder_tail_2",
+          "intersection_mm3": 1.2271477585007586e-06
+        },
+        {
+          "other": "H5_MicRight_solder_tail_3",
+          "intersection_mm3": 5.232411284500053e-07
+        },
+        {
+          "other": "H5_MicRight_solder_tail_4",
+          "intersection_mm3": 4.1528438720534056e-07
+        }
+      ],
+      "intentional": []
+    },
+    {
+      "name": "H5_MicRight_four_wire_bundle",
+      "candidate": 6,
+      "control_points_mm": [
+        [
+          20.62,
+          0.0,
+          107.7
+        ],
+        [
+          24.0,
+          0.0,
+          107.7
+        ],
+        [
+          24.0,
+          -1.5,
+          114.0
+        ],
+        [
+          24.0,
+          -1.5,
+          133.0
+        ],
+        [
+          21.0,
+          -1.5,
+          142.0
+        ],
+        [
+          17.0,
+          -1.5,
+          149.0
+        ],
+        [
+          10.0,
+          5.0,
+          168.0
+        ],
+        [
+          4,
+          5,
+          178
+        ],
+        [
+          20.5313533166464,
+          1.1170424966563226,
+          191.20418433859135
+        ],
+        [
+          19.64063828334829,
+          2.3891153960362503,
+          196.99973929632577
+        ]
+      ],
+      "length_mm": 104.18352593703189,
+      "hits": [
+        {
+          "other": "H6_torso_front_with_neck_lock",
+          "intersection_mm3": 14.750576507443578
+        },
+        {
+          "other": "H6_torso_rear_lock_service_slot",
+          "intersection_mm3": 4.497903399911953
+        },
+        {
+          "other": "H6_head_rearhair_print_candidate",
+          "intersection_mm3": 2.6822901294210126
+        }
+      ],
+      "tiny": [
+        {
+          "other": "H5_MicRight_solder_tail_1",
+          "intersection_mm3": 4.4319435702664804e-07
+        },
+        {
+          "other": "H5_MicRight_solder_tail_2",
+          "intersection_mm3": 1.0671154864257179e-06
+        },
+        {
+          "other": "H5_MicRight_solder_tail_3",
+          "intersection_mm3": 2.7188759760078025e-07
+        },
+        {
+          "other": "H5_MicRight_solder_tail_4",
+          "intersection_mm3": 1.8894910851943253e-07
+        }
+      ],
+      "intentional": []
+    },
+    {
+      "name": "H5_MicRight_four_wire_bundle",
+      "candidate": 7,
+      "control_points_mm": [
+        [
+          20.62,
+          0.0,
+          107.7
+        ],
+        [
+          24.0,
+          0.0,
+          107.7
+        ],
+        [
+          24.0,
+          -1.5,
+          114.0
+        ],
+        [
+          24.0,
+          -1.5,
+          133.0
+        ],
+        [
+          21.0,
+          -1.5,
+          142.0
+        ],
+        [
+          17.0,
+          -1.5,
+          149.0
+        ],
+        [
+          10.0,
+          5.0,
+          168.0
+        ],
+        [
+          3,
+          5,
+          181
+        ],
+        [
+          12,
+          3,
+          187
+        ],
+        [
+          20.5313533166464,
+          1.1170424966563226,
+          191.20418433859135
+        ],
+        [
+          19.64063828334829,
+          2.3891153960362503,
+          196.99973929632577
+        ]
+      ],
+      "length_mm": 106.07614137389969,
+      "hits": [
+        {
+          "other": "H6_torso_front_with_neck_lock",
+          "intersection_mm3": 14.16445065329121
+        },
+        {
+          "other": "H6_torso_rear_lock_service_slot",
+          "intersection_mm3": 4.294440439104846
+        },
+        {
+          "other": "H6_head_rearhair_print_candidate",
+          "intersection_mm3": 0.8023956798263653
+        }
+      ],
+      "tiny": [
+        {
+          "other": "H5_MicRight_solder_tail_1",
+          "intersection_mm3": 2.0548482591614005e-07
+        },
+        {
+          "other": "H5_MicRight_solder_tail_3",
+          "intersection_mm3": 1.5680742521373986e-07
+        },
+        {
+          "other": "H5_MicRight_solder_tail_4",
+          "intersection_mm3": 1.674309845278025e-07
+        }
+      ],
+      "intentional": []
+    }
+  ],
+  "selected": [],
+  "source_files_stable": true,
+  "limits": [
+    "Actual cable diameter/bend radius/crimp/twist/retention is still allocated and unpurchased.",
+    "Candidate artwork can change; final frozen full assembly requires independent recheck.",
+    "Electrical endpoints, Mic placement, voice circuit and mouth airways remain unchanged."
+  ]
+}

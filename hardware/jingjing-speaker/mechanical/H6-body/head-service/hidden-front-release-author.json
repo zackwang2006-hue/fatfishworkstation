@@ -1,0 +1,171 @@
+{
+  "status": "BOUNDED_HIDDEN_INTERFACE_AUTHOR_CANDIDATE_NOT_RELEASE",
+  "sources": [
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_bang_leftlock_pair_ready.stl",
+      "sha256": "9543cfffb1e5fc660a04ca0fa214a48a79840f6f740563c4c10690e9cef9f867"
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_right_frontlock_pair_ready.stl",
+      "sha256": "a9d5fa510a3dc5338cb495b6d0f3437341ce9c7efe0ab40ffcbcf1aa9a218868"
+    },
+    {
+      "path": "mechanical/H6-body/hair-joints/output/H6_face_core_with_rear_hair_lock.stl",
+      "sha256": "28b69365e49a93be0279ed18bea054d0e34a57289453ef96f0c2b22e22c19970"
+    },
+    {
+      "path": "mechanical/H6-body/hair-joints/output/H6_rear_hair_keyed_M2.stl",
+      "sha256": "e8a6b0eab4bf5102ef0865e531332e148ed67b76672ed0292267d40196f3eb01"
+    },
+    {
+      "path": "mechanical/H6-body/joints/output/H6_front_dressed_service_final.stl",
+      "sha256": "ab155616f37f9b30325c47b0569970b0ee7c40667ec7fdc403a5b31565638047"
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_bang_magnet.stl",
+      "sha256": "47b54c58e00525852d1a453bdbcbb2a48f07151911d932e9567c62238ba495fc"
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_rightlock_magnet.stl",
+      "sha256": "68758337322296df679b941339fc9a61a30291486f520bdf6ff3b96385517d82"
+    }
+  ],
+  "operations": [
+    {
+      "operation": "left_root",
+      "removed_mm3": 40.399460849098126,
+      "cutter_bounds_mm": [
+        -25.5,
+        -2.5,
+        247.0,
+        25.5,
+        8.831111221313478,
+        261.0
+      ]
+    },
+    {
+      "operation": "right_root",
+      "removed_mm3": 2.4961969188351896,
+      "cutter_bounds_mm": [
+        16.41926759123145,
+        -2.5,
+        247.0,
+        21.586500613840457,
+        4.830000190734864,
+        259.9915783691406
+      ]
+    },
+    {
+      "operation": "left_inner_lock",
+      "removed_mm3": 0.17022821698337628,
+      "cutter_bounds_mm": [
+        -9.65,
+        -29.76918290782391,
+        190.15,
+        -7.65,
+        -24.0,
+        192.1
+      ]
+    },
+    {
+      "operation": "right_inner_lock",
+      "removed_mm3": 0.15868606273701125,
+      "cutter_bounds_mm": [
+        7.65,
+        -29.76918210641307,
+        190.15,
+        9.65,
+        -24.0,
+        192.1
+      ]
+    },
+    {
+      "operation": "left_root_rear_edge",
+      "removed_mm3": 14.777876298842173,
+      "cutter_bounds_mm": [
+        -27.0,
+        -3.0,
+        252.0,
+        28.0,
+        10.0,
+        261.0
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "path": "mechanical/H6-body/head-service/output/H6_head_core_front_release_candidate.stl",
+      "sha256": "cfa6cbbf57fdb3c9feef01911828ecaea13e3056e3169903ded851e03083cf0e",
+      "faces": 111054,
+      "volume_mm3": 29747.396117756656,
+      "closed": false,
+      "components": 21,
+      "edges_not_two": 33,
+      "bounds_mm": [
+        [
+          -45.94186782836914,
+          -19.75,
+          219.4499969482422
+        ],
+        [
+          45.86362838745117,
+          34.29999923706055,
+          267.36541748046875
+        ]
+      ]
+    },
+    {
+      "path": "mechanical/H6-body/head-service/output/H6_bang_front_release_candidate.stl",
+      "sha256": "53ed3568c5333e173a63a47b455acc19cd927e27b6ddca9f3c0eb465bf5479c8",
+      "faces": 49694,
+      "volume_mm3": 6493.52733420626,
+      "closed": true,
+      "components": 1,
+      "edges_not_two": 0,
+      "bounds_mm": [
+        [
+          -46.88547134399414,
+          -36.34686279296875,
+          169.48846435546875
+        ],
+        [
+          29.337419509887695,
+          8.954042434692383,
+          299.9547119140625
+        ]
+      ]
+    },
+    {
+      "path": "mechanical/H6-body/head-service/output/H6_rightlock_front_release_candidate.stl",
+      "sha256": "cc5841ffe9989a2edd55e7ad329aaa8c5895a2da6750dd6dd9fe0c441f6b0137",
+      "faces": 18440,
+      "volume_mm3": 1960.9555789119113,
+      "closed": true,
+      "components": 1,
+      "edges_not_two": 0,
+      "bounds_mm": [
+        [
+          5.611763954162598,
+          -36.34685134887695,
+          169.4891357421875
+        ],
+        [
+          47.75053024291992,
+          5.476032733917236,
+          259.9615783691406
+        ]
+      ]
+    }
+  ],
+  "proposed_order": [
+    "Withdraw right front lock along-Y with its magnet.",
+    "Withdraw left bang/lock along-Y with its magnet.",
+    "Release rear-hair M2; test Y3.2 then small-Z stage before remainder Y."
+  ],
+  "limits": [
+    "Outer-source vertices are not displaced, but subtraction can expose hidden cut surfaces; actual face/exterior preservation, printed wall thickness and bridge robustness require explicit checks.",
+    "Core cut is restricted to X+-25.5/Y-2.5..9/Z247..261, excluding neck and rear M2 interface.",
+    "Nominal0.03mm sweep allowance is an engineering candidate, not printing tolerance validation.",
+    "No whole-product pass is claimed until actual solids are read back and service paths independently verified."
+  ]
+}

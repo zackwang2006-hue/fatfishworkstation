@@ -1,0 +1,1256 @@
+{
+  "revision": "H3I-geometric-input-2-root-pose",
+  "status": "ASSEMBLY_RESERVATIONS_FOR_CAD_NOT_COMPLETE_ELECTRONICS_LAYOUT_OR_FIT_RELEASE",
+  "units": "mm",
+  "coordinates": "boardu/v from existing front-view origins; A normal+w, board[-1.6,0], B components below-1.6. World pose is independently selected by root. No CAD scale applied to real electronics.",
+  "native_layout_status": {
+    "main_components": 92,
+    "audio_components": 68,
+    "key_placed": 21,
+    "staged_unplaced": 139,
+    "tracks_routed": false,
+    "warning": "Do not represent160PCB instances as two empty boards. Ordinary-part keepvolumes below are space allocations, not proof that139staged instances can be placed/routed.",
+    "procurement_design_instances": 156,
+    "default_physical_components": 154,
+    "DNP_without_default_body": 2,
+    "copper_test_features_without_component_body": 4,
+    "staged_default_physical_components": 133
+  },
+  "main": {
+    "board_size_uvt": [
+      65,
+      55,
+      1.6
+    ],
+    "holes_uv": [
+      [
+        5,
+        5
+      ],
+      [
+        60,
+        5
+      ],
+      [
+        5,
+        50
+      ],
+      [
+        60,
+        50
+      ]
+    ],
+    "hole_diameter": 2.7,
+    "screw_head_boss_reserve_radius": 3.5,
+    "components": [
+      {
+        "ref": "J1",
+        "code": "C49261571",
+        "mpn": "HX-TYPE-C 16P 180 LT H13.0",
+        "native_origin_uv_mm": [
+          15,
+          15
+        ],
+        "rotation_deg": 0,
+        "side": "B",
+        "body_bbox_uv_mm": [
+          9.0,
+          12.5,
+          20.9999,
+          17.5
+        ],
+        "pad_bbox_uv_mm": [
+          10.0755,
+          12.8399,
+          19.9245,
+          17.1599
+        ],
+        "physical_height_max_mm": 13.15,
+        "engineering_height_reserve_mm": 13.3,
+        "w_range_mm": [
+          -14.9,
+          -1.6
+        ],
+        "height_evidence": {
+          "source": "sources/pdf/usb-vertical-c49261571.pdf",
+          "page": 1,
+          "note": "CURRENT H1 COMPONENT; manufacturing blocked, keep historical envelope"
+        },
+        "position_status": "H1 key placement input; B-side native angle compensation must be read from savedPCB if re-imported, localbody envelope remains reference"
+      },
+      {
+        "ref": "U1",
+        "code": "C2913202",
+        "mpn": "ESP32-S3-WROOM-1-N16R8",
+        "native_origin_uv_mm": [
+          32.5,
+          38.605
+        ],
+        "rotation_deg": 0,
+        "side": "A",
+        "body_bbox_uv_mm": [
+          23.5,
+          29.5,
+          41.5,
+          54.9999
+        ],
+        "pad_bbox_uv_mm": [
+          23.0,
+          28.96,
+          42.0,
+          47.95
+        ],
+        "physical_height_max_mm": 3.25,
+        "engineering_height_reserve_mm": 3.5,
+        "w_range_mm": [
+          0,
+          3.5
+        ],
+        "height_evidence": {
+          "source": "sources/pdf/esp32-s3-wroom-1-datasheet.pdf",
+          "page": 42,
+          "note": "18±.2 x25.5±.2 x3.1±.15; 0.25mm envelope margin"
+        },
+        "position_status": "H1 key placement input; B-side native angle compensation must be read from savedPCB if re-imported, localbody envelope remains reference"
+      },
+      {
+        "ref": "J2",
+        "code": "C9144",
+        "mpn": "2.54-2*10P弯简牛",
+        "native_origin_uv_mm": [
+          39,
+          25
+        ],
+        "rotation_deg": 0,
+        "side": "A",
+        "body_bbox_uv_mm": [
+          22.49,
+          12.677,
+          55.51,
+          21.477
+        ],
+        "pad_bbox_uv_mm": [
+          26.67,
+          22.83,
+          51.33,
+          27.17
+        ],
+        "physical_height_max_mm": 9.1,
+        "engineering_height_reserve_mm": 10,
+        "w_range_mm": [
+          0,
+          10
+        ],
+        "height_evidence": {
+          "source": "sources/pdf/idc-c9144.pdf",
+          "page": 1,
+          "note": "Body length33.02±.3 and width9±.1; 13.9 dimension is inboard bent-pin projection, NOT component height"
+        },
+        "position_status": "H1 key placement input; B-side native angle compensation must be read from savedPCB if re-imported, localbody envelope remains reference",
+        "maximum_body_bbox_uv_mm": [
+          22.34,
+          12.527,
+          55.66,
+          21.627
+        ]
+      },
+      {
+        "ref": "SW4",
+        "code": "C2939725",
+        "mpn": "SS-12D07VG3",
+        "native_origin_uv_mm": [
+          58,
+          29
+        ],
+        "rotation_deg": 0,
+        "side": "B",
+        "body_bbox_uv_mm": [
+          53.65,
+          26.8,
+          62.35,
+          31.2
+        ],
+        "pad_bbox_uv_mm": [
+          52.85,
+          27.5,
+          63.15,
+          30.5
+        ],
+        "physical_height_max_mm": 7.9,
+        "engineering_height_reserve_mm": 8.1,
+        "w_range_mm": [
+          -9.7,
+          -1.6
+        ],
+        "height_evidence": {
+          "source": "sources/pdf/ss12d07vg3-c2939725.pdf",
+          "page": 1,
+          "note": "4.7±.1 body +3±.1 actuator; seating/reference and lead projection still require actual unit"
+        },
+        "position_status": "H1 key placement input; B-side native angle compensation must be read from savedPCB if re-imported, localbody envelope remains reference"
+      },
+      {
+        "ref": "U2",
+        "code": "C141836",
+        "mpn": "TLV62569DBVR",
+        "native_origin_uv_mm": [
+          11,
+          27
+        ],
+        "rotation_deg": 0,
+        "side": "A",
+        "body_bbox_uv_mm": [
+          10.2001,
+          25.5499,
+          11.8001,
+          28.4499
+        ],
+        "pad_bbox_uv_mm": [
+          9.1499,
+          25.75,
+          12.8501,
+          28.25
+        ],
+        "physical_height_max_mm": 1.45,
+        "engineering_height_reserve_mm": 1.6,
+        "w_range_mm": [
+          0,
+          1.6
+        ],
+        "height_evidence": {
+          "source": "sources/pdf/tlv62569-datasheet.pdf",
+          "page": 21,
+          "note": "DBV0005A maxheight1.45"
+        },
+        "position_status": "H1 key placement input; B-side native angle compensation must be read from savedPCB if re-imported, localbody envelope remains reference"
+      },
+      {
+        "ref": "L1",
+        "code": "C3039735",
+        "mpn": "XAL4020-222ME",
+        "native_origin_uv_mm": [
+          16.6,
+          27.95
+        ],
+        "rotation_deg": 0,
+        "side": "A",
+        "body_bbox_uv_mm": [
+          14.6,
+          25.95,
+          18.6,
+          29.95
+        ],
+        "pad_bbox_uv_mm": [
+          14.3,
+          26.15,
+          18.9,
+          29.75
+        ],
+        "physical_height_max_mm": 2.1,
+        "engineering_height_reserve_mm": 2.3,
+        "w_range_mm": [
+          0,
+          2.3
+        ],
+        "height_evidence": {
+          "source": "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xal/",
+          "page": null,
+          "note": "Manufacturer max4.3x4.3x2.1; native4x4 body is smaller than max"
+        },
+        "position_status": "H1 key placement input; B-side native angle compensation must be read from savedPCB if re-imported, localbody envelope remains reference",
+        "maximum_body_bbox_uv_mm": [
+          14.45,
+          25.8,
+          18.75,
+          30.1
+        ]
+      },
+      {
+        "ref": "U6",
+        "code": "C3662807",
+        "mpn": "TPS259474ARPWR",
+        "native_origin_uv_mm": [
+          15,
+          25
+        ],
+        "rotation_deg": 0,
+        "side": "B",
+        "body_bbox_uv_mm": [
+          14.0,
+          24.0,
+          16.0,
+          26.0
+        ],
+        "pad_bbox_uv_mm": [
+          13.795,
+          23.8,
+          16.2053,
+          26.2
+        ],
+        "physical_height_max_mm": 1.0,
+        "engineering_height_reserve_mm": 1.2,
+        "w_range_mm": [
+          -2.8,
+          -1.6
+        ],
+        "height_evidence": {
+          "source": "sources/pdf/tps25947-datasheet.pdf",
+          "page": 72,
+          "note": "RPW0010A maxheight1.0"
+        },
+        "position_status": "H1 key placement input; B-side native angle compensation must be read from savedPCB if re-imported, localbody envelope remains reference"
+      },
+      {
+        "ref": "U7",
+        "code": "C80670",
+        "mpn": "LP5907MFX-3.3/NOPB",
+        "native_origin_uv_mm": [
+          21,
+          23
+        ],
+        "rotation_deg": 0,
+        "side": "B",
+        "body_bbox_uv_mm": [
+          20.1999,
+          21.5499,
+          21.7999,
+          24.4499
+        ],
+        "pad_bbox_uv_mm": [
+          19.1499,
+          21.75,
+          22.8501,
+          24.25
+        ],
+        "physical_height_max_mm": 1.45,
+        "engineering_height_reserve_mm": 1.6,
+        "w_range_mm": [
+          -3.2,
+          -1.6
+        ],
+        "height_evidence": {
+          "source": "sources/pdf/lp5907-datasheet.pdf",
+          "page": 37,
+          "note": "DBV0005A SOT23"
+        },
+        "position_status": "H1 key placement input; B-side native angle compensation must be read from savedPCB if re-imported, localbody envelope remains reference"
+      },
+      {
+        "ref": "U4",
+        "code": "C132554",
+        "mpn": "TUSB320LAIRWBR",
+        "native_origin_uv_mm": [
+          24,
+          15
+        ],
+        "rotation_deg": 0,
+        "side": "B",
+        "body_bbox_uv_mm": [
+          23.2001,
+          14.2,
+          24.8,
+          15.8
+        ],
+        "pad_bbox_uv_mm": [
+          22.9975,
+          13.9975,
+          25.0026,
+          16.0025
+        ],
+        "physical_height_max_mm": 0.4,
+        "engineering_height_reserve_mm": 0.55,
+        "w_range_mm": [
+          -2.1500000000000004,
+          -1.6
+        ],
+        "height_evidence": {
+          "source": "sources/pdf/tusb320lai-datasheet.pdf",
+          "page": 35,
+          "note": "RWB0012A maxheight0.4"
+        },
+        "position_status": "H1 key placement input; B-side native angle compensation must be read from savedPCB if re-imported, localbody envelope remains reference"
+      },
+      {
+        "ref": "D1",
+        "code": "C7519",
+        "mpn": "USBLC6-2SC6",
+        "native_origin_uv_mm": [
+          15,
+          20
+        ],
+        "rotation_deg": 0,
+        "side": "B",
+        "body_bbox_uv_mm": [
+          13.537,
+          19.187,
+          16.463,
+          20.813
+        ],
+        "pad_bbox_uv_mm": [
+          13.784,
+          18.3149,
+          16.216,
+          21.6851
+        ],
+        "physical_height_max_mm": null,
+        "engineering_height_reserve_mm": 3,
+        "w_range_mm": [
+          -4.6,
+          -1.6
+        ],
+        "height_evidence": {
+          "source": "sources/pdf/usblc6-2.pdf",
+          "page": null,
+          "note": "Generic3mm engineering reserve; actual packageheight not yet extracted"
+        },
+        "position_status": "H1 key placement input; B-side native angle compensation must be read from savedPCB if re-imported, localbody envelope remains reference"
+      },
+      {
+        "ref": "D4",
+        "code": "C84316",
+        "mpn": "SM6T6V8A",
+        "native_origin_uv_mm": [
+          6,
+          15
+        ],
+        "rotation_deg": 90,
+        "side": "B",
+        "body_bbox_uv_mm": [
+          4.2,
+          12.7,
+          7.8,
+          17.3
+        ],
+        "pad_bbox_uv_mm": [
+          4.9038,
+          11.6156,
+          7.0962,
+          18.3844
+        ],
+        "physical_height_max_mm": null,
+        "engineering_height_reserve_mm": 3,
+        "w_range_mm": [
+          -4.6,
+          -1.6
+        ],
+        "height_evidence": {
+          "source": "sources/pdf/sm6t.pdf",
+          "page": null,
+          "note": "SMB, reserve3mm; final maxheight still to bind"
+        },
+        "position_status": "H1 key placement input; B-side native angle compensation must be read from savedPCB if re-imported, localbody envelope remains reference"
+      },
+      {
+        "ref": "U5",
+        "code": "C112137",
+        "mpn": "PAM8302AADCR",
+        "native_origin_uv_mm": [
+          12,
+          6.5
+        ],
+        "rotation_deg": 180,
+        "side": "A",
+        "body_bbox_uv_mm": [
+          9.55,
+          4.5499,
+          14.45,
+          8.4499
+        ],
+        "pad_bbox_uv_mm": [
+          9.78,
+          2.885,
+          14.22,
+          10.115
+        ],
+        "physical_height_max_mm": 1.5,
+        "engineering_height_reserve_mm": 1.7,
+        "w_range_mm": [
+          0,
+          1.7
+        ],
+        "height_evidence": {
+          "source": "sources/pdf/pam8302a-datasheet.pdf",
+          "page": 10,
+          "note": "SO8 A max1.50; correct package ADCR"
+        },
+        "position_status": "H1 key placement input; B-side native angle compensation must be read from savedPCB if re-imported, localbody envelope remains reference"
+      },
+      {
+        "ref": "J3",
+        "code": "C131337",
+        "mpn": "B2B-PH-K-S(LF)(SN)",
+        "native_origin_uv_mm": [
+          18,
+          5.5
+        ],
+        "rotation_deg": 0,
+        "side": "A",
+        "body_bbox_uv_mm": [
+          15.05,
+          3.8,
+          20.95,
+          8.3
+        ],
+        "pad_bbox_uv_mm": [
+          16.2,
+          4.7,
+          19.8,
+          6.3
+        ],
+        "physical_height_max_mm": null,
+        "engineering_height_reserve_mm": 12,
+        "w_range_mm": [
+          0,
+          12
+        ],
+        "height_evidence": {
+          "source": "sources/pdf/jst-ph.pdf",
+          "page": 2,
+          "note": "Header6mm, series mated height8mm nominal; 12mm includes provisional lead exit, not a guaranteed wire bend envelope"
+        },
+        "position_status": "H1 key placement input; B-side native angle compensation must be read from savedPCB if re-imported, localbody envelope remains reference"
+      },
+      {
+        "ref": "FB1",
+        "code": "C79382",
+        "mpn": "BLM21PG121SN1D",
+        "native_origin_uv_mm": [
+          45,
+          31
+        ],
+        "rotation_deg": 0,
+        "side": "A",
+        "body_bbox_uv_mm": [
+          44.0,
+          30.3626,
+          46.0,
+          31.6375
+        ],
+        "pad_bbox_uv_mm": [
+          43.4675,
+          30.3115,
+          46.5325,
+          31.6885
+        ],
+        "physical_height_max_mm": null,
+        "engineering_height_reserve_mm": 3,
+        "w_range_mm": [
+          0,
+          3
+        ],
+        "height_evidence": {
+          "source": "sources/pdf/bead-blm21pg121sn1d.pdf",
+          "page": null,
+          "note": "Generic3mm reserve; exact height pending"
+        },
+        "position_status": "H1 key placement input; B-side native angle compensation must be read from savedPCB if re-imported, localbody envelope remains reference"
+      },
+      {
+        "ref": "LED1",
+        "code": "C2296",
+        "mpn": "KT-0805Y",
+        "native_origin_uv_mm": [
+          28,
+          15
+        ],
+        "rotation_deg": 0,
+        "side": "B",
+        "body_bbox_uv_mm": [
+          27.0,
+          14.375,
+          29.0,
+          15.625
+        ],
+        "pad_bbox_uv_mm": [
+          26.4497,
+          14.3002,
+          29.5503,
+          15.6998
+        ],
+        "physical_height_max_mm": null,
+        "engineering_height_reserve_mm": 3,
+        "w_range_mm": [
+          -4.6,
+          -1.6
+        ],
+        "height_evidence": {
+          "source": "sources/pdf/led-kt0805y.pdf",
+          "page": null,
+          "note": "Generic3mm reserve; lightpipe/actuator needs independent space"
+        },
+        "position_status": "H1 key placement input; B-side native angle compensation must be read from savedPCB if re-imported, localbody envelope remains reference"
+      },
+      {
+        "ref": "SW1",
+        "code": "C318884",
+        "mpn": "TS-1187A-B-A-B",
+        "native_origin_uv_mm": [
+          47,
+          30.5
+        ],
+        "rotation_deg": 0,
+        "side": "B",
+        "body_bbox_uv_mm": [
+          44.45,
+          27.95,
+          49.55,
+          33.05
+        ],
+        "pad_bbox_uv_mm": [
+          43.5,
+          28.2751,
+          50.5,
+          32.7249
+        ],
+        "physical_height_max_mm": 1.55,
+        "engineering_height_reserve_mm": 1.7,
+        "w_range_mm": [
+          -3.3,
+          -1.6
+        ],
+        "height_evidence": {
+          "source": "sources/pdf/tactile-c318884.pdf",
+          "page": 1,
+          "note": "TS1187A-B-A-B: forceB, heightA1.5±.05, brassB"
+        },
+        "position_status": "H1 key placement input; B-side native angle compensation must be read from savedPCB if re-imported, localbody envelope remains reference"
+      },
+      {
+        "ref": "SW2",
+        "code": "C318884",
+        "mpn": "TS-1187A-B-A-B",
+        "native_origin_uv_mm": [
+          47,
+          18.5
+        ],
+        "rotation_deg": 0,
+        "side": "B",
+        "body_bbox_uv_mm": [
+          44.45,
+          15.95,
+          49.55,
+          21.05
+        ],
+        "pad_bbox_uv_mm": [
+          43.5,
+          16.2751,
+          50.5,
+          20.7249
+        ],
+        "physical_height_max_mm": 1.55,
+        "engineering_height_reserve_mm": 1.7,
+        "w_range_mm": [
+          -3.3,
+          -1.6
+        ],
+        "height_evidence": {
+          "source": "sources/pdf/tactile-c318884.pdf",
+          "page": 1,
+          "note": "same"
+        },
+        "position_status": "H1 key placement input; B-side native angle compensation must be read from savedPCB if re-imported, localbody envelope remains reference"
+      },
+      {
+        "ref": "SW3",
+        "code": "C318884",
+        "mpn": "TS-1187A-B-A-B",
+        "native_origin_uv_mm": [
+          58,
+          18.5
+        ],
+        "rotation_deg": 0,
+        "side": "B",
+        "body_bbox_uv_mm": [
+          55.45,
+          15.95,
+          60.55,
+          21.05
+        ],
+        "pad_bbox_uv_mm": [
+          54.5,
+          16.2751,
+          61.5,
+          20.7249
+        ],
+        "physical_height_max_mm": 1.55,
+        "engineering_height_reserve_mm": 1.7,
+        "w_range_mm": [
+          -3.3,
+          -1.6
+        ],
+        "height_evidence": {
+          "source": "sources/pdf/tactile-c318884.pdf",
+          "page": 1,
+          "note": "same"
+        },
+        "position_status": "H1 key placement input; B-side native angle compensation must be read from savedPCB if re-imported, localbody envelope remains reference"
+      }
+    ],
+    "whole_assembly_reservation_uvw": [
+      [
+        0,
+        0,
+        -14.9
+      ],
+      [
+        65,
+        55,
+        12
+      ]
+    ],
+    "ordinary_SMT_reservation_A_w": [
+      0,
+      3.5
+    ],
+    "ordinary_SMT_reservation_B_w": [
+      -4.6,
+      -1.6
+    ],
+    "ordinary_reservation_rule": "Only remaining legal PCB area, excluding all keybody/pad/throughhole/mic/RF/screw/keepouts; final side assignment and pin-driven decoupling layout required. Does not prove available XYarea/routing.",
+    "RF_keepout": {
+      "id": "KO-ANT-ASSEMBLY",
+      "type": "assembly_clearance_reserve",
+      "bbox_uvw_mm": [
+        8.5,
+        34,
+        -15,
+        56.5,
+        70,
+        15
+      ],
+      "applies": "added metal, speaker magnet, fasteners, cables, other PCBs, conductive paint. U1 itself and necessary baseboard circuitry below its shield are documented exceptions, not an RF test result.",
+      "reason": "conservative box for Espressif >=15mm enclosure clearance recommendation; plastic proximity and final RF performance remain to test"
+    },
+    "local_to_world": [
+      [
+        -1,
+        0,
+        0,
+        32.5
+      ],
+      [
+        0,
+        -1,
+        0,
+        40
+      ],
+      [
+        0,
+        0,
+        1,
+        90
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "whole_assembly_reservation_world": [
+      [
+        -32.5,
+        -15.0,
+        75.1
+      ],
+      [
+        32.5,
+        40.0,
+        102
+      ]
+    ],
+    "RF_keepout_world": [
+      [
+        -24,
+        -30,
+        75
+      ],
+      [
+        24,
+        6,
+        105
+      ]
+    ]
+  },
+  "audio": {
+    "board_size_uvt": [
+      60,
+      25,
+      1.6
+    ],
+    "holes_uv": [
+      [
+        4,
+        4
+      ],
+      [
+        56,
+        4
+      ],
+      [
+        4,
+        21
+      ],
+      [
+        56,
+        21
+      ]
+    ],
+    "hole_diameter": 2.7,
+    "screw_head_boss_reserve_radius": 3.5,
+    "components": [
+      {
+        "ref": "MIC101",
+        "uv": [
+          8,
+          16
+        ],
+        "side": "A",
+        "rotation_deg": 180,
+        "mpn": "ZTS6216",
+        "code": "C481302",
+        "body_size_max_mm": [
+          2.85,
+          1.95,
+          1.1
+        ],
+        "reserve_height_mm": 1.25,
+        "port_offset_uv_mm": [
+          0,
+          -0.625
+        ],
+        "source": "sources/pdf/zts6216-datasheet.pdf",
+        "page": 7
+      },
+      {
+        "ref": "MIC102",
+        "uv": [
+          52,
+          16
+        ],
+        "side": "A",
+        "rotation_deg": 180,
+        "mpn": "ZTS6216",
+        "code": "C481302",
+        "body_size_max_mm": [
+          2.85,
+          1.95,
+          1.1
+        ],
+        "reserve_height_mm": 1.25,
+        "port_offset_uv_mm": [
+          0,
+          -0.625
+        ],
+        "source": "sources/pdf/zts6216-datasheet.pdf",
+        "page": 7
+      },
+      {
+        "ref": "J101",
+        "uv": [
+          30,
+          9.477
+        ],
+        "side": "A",
+        "rotation_deg": 180,
+        "mpn": "2.54-2x10P rightangle",
+        "code": "C9144",
+        "maximum_body_bbox_uv_mm": [
+          13.34,
+          12.85,
+          46.66,
+          21.95
+        ],
+        "w_range_mm": [
+          0,
+          10
+        ],
+        "source": "sources/pdf/idc-c9144.pdf",
+        "page": 1,
+        "physical_height_max_mm": 9.1,
+        "engineering_height_reserve_mm": 10,
+        "height_evidence": {
+          "source": "sources/pdf/idc-c9144.pdf",
+          "page": 1,
+          "note": "Same maleconnector asJ2; 9.0+/-0.1mm normal height, 10mm engineering reserve. 13.9mm is bentpin inboardprojection."
+        }
+      },
+      {
+        "ref": "U101",
+        "uv": null,
+        "side": null,
+        "mpn": "ES7210",
+        "code": "C365743",
+        "body_size_nominal_mm": [
+          4,
+          4
+        ],
+        "maxheight_mm": 0.8,
+        "reserve_height_mm": 1,
+        "source": "sources/pdf/es7210-rev22-datasheet.pdf",
+        "page": 10
+      },
+      {
+        "ref": "U102",
+        "uv": null,
+        "side": null,
+        "mpn": "ES8311",
+        "code": "C962342",
+        "body_size_nominal_mm": [
+          3,
+          3
+        ],
+        "maxheight_mm": 0.65,
+        "reserve_height_mm": 0.85,
+        "source": "sources/pdf/es8311-rev10-datasheet.pdf",
+        "page": 30
+      },
+      {
+        "ref": "U103",
+        "uv": null,
+        "side": null,
+        "mpn": "TPS22919DCKR",
+        "code": "C2149796",
+        "maxheight_mm": 1.1,
+        "reserve_height_mm": 1.3,
+        "source": "sources/h1-audio/tps22919.pdf"
+      },
+      {
+        "ref": "U104",
+        "uv": null,
+        "side": null,
+        "mpn": "TS5A23157DGSR",
+        "code": "C11133",
+        "maxheight_mm": 1.1,
+        "reserve_height_mm": 1.3,
+        "source": "sources/h1-audio/ts5a23157.pdf"
+      }
+    ],
+    "whole_assembly_reservation_uvw": [
+      [
+        0,
+        0,
+        -4.6
+      ],
+      [
+        60,
+        33.95,
+        10
+      ]
+    ],
+    "ordinary_SMT_reservation_A_w": [
+      0,
+      3
+    ],
+    "ordinary_SMT_reservation_B_w": [
+      -4.6,
+      -1.6
+    ],
+    "backside_solder_lead_reserve_mm": 3,
+    "reserve_not_component_nominal": true,
+    "microphone_seal_footprint_candidate_mm": [
+      6,
+      6
+    ],
+    "mic_boot_standoff_and_duct": "Must be designed against new skin and neighboring1206C0G caps; old9.5mm ducts not retained as hard geometry",
+    "local_to_world": [
+      [
+        1,
+        0,
+        0,
+        -30
+      ],
+      [
+        0,
+        1,
+        0,
+        -8
+      ],
+      [
+        0,
+        0,
+        1,
+        116
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "microphone_ports_world": [
+      [
+        -22,
+        7.375,
+        117
+      ],
+      [
+        22,
+        7.375,
+        117
+      ]
+    ],
+    "mic_skin_connection_status": "BLOCKED:ports inside newwaist; cannot assert oldshortducts reach skin. Need side micdaughterboards or dedicatednewcutout; preservematchedsealedpaths and microphone40-65mmspacing recommendation.",
+    "whole_assembly_reservation_world": [
+      [
+        -30.0,
+        -8.0,
+        111.4
+      ],
+      [
+        30.0,
+        25.950000000000003,
+        126
+      ]
+    ]
+  },
+  "connectors": {
+    "main_mother_bbox_uvw": [
+      [
+        23.5,
+        0.527,
+        0
+      ],
+      [
+        54.5,
+        12.527,
+        10
+      ]
+    ],
+    "audio_mother_bbox_uvw": [
+      [
+        14.5,
+        21.95,
+        0
+      ],
+      [
+        45.5,
+        33.95,
+        10
+      ]
+    ],
+    "mate_reserve_size": [
+      31,
+      12,
+      10
+    ],
+    "main_insertion_direction_local": [
+      0,
+      -1,
+      0
+    ],
+    "audio_insertion_direction_local": [
+      0,
+      1,
+      0
+    ],
+    "cable_exit_from_cap": "plus or minus localw; width alongu, not matingaxisv",
+    "female": {
+      "brand": "OMRON",
+      "mpn_purchased": "XG4M-2030-T",
+      "code": "C2803444",
+      "qty": 2,
+      "installed_socket": "XG4M-2030",
+      "mandatory_open_end_cover": true,
+      "optional_strain_relief": "XG4T-2004",
+      "install_optional_strain_relief": false,
+      "product_url": "https://www.lcsc.com/product-detail/C2803444.html",
+      "manufacturer_pdf": "sources/h1-idc-mate/C2803444.pdf",
+      "evidence_pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "dimensions_mm": {
+        "length": 30.0,
+        "contact_span": 22.86,
+        "contact_pitch": 2.54,
+        "row_pitch": 2.54,
+        "body_width": 6.1,
+        "guide_key_width": 3.8,
+        "assembled_depth_without_optional_relief": 10.6,
+        "assembled_depth_with_relief": 16.1
+      },
+      "missing_manufacturer_dimensions": [
+        "cross-brand mating insertion depth",
+        "complete unannotated tolerances",
+        "guide projection thickness"
+      ],
+      "nominal_compatibility": {
+        "male": "BOOMELE C9144",
+        "male_pin_square_mm": 0.64,
+        "male_aperture_min_mm": [
+          30.62,
+          6.4
+        ],
+        "male_keyslot_min_mm": 4.3,
+        "nominal_total_clearances_mm": [
+          0.62,
+          0.3,
+          0.5
+        ],
+        "status": "geometric-inference-not-certified-cross-brand-mating"
+      },
+      "rated_A": 1,
+      "insertion_durability_cycles": 50
+    },
+    "crossbrand_mating_verified": false,
+    "insertion_service_sweep": "Reserve along actualinsertaxis;12mmoutside mouth is static placeholder, doesnotinclude hand/assemblytool travel",
+    "main_mother_bbox_world": [
+      [
+        -22.0,
+        27.473,
+        90.0
+      ],
+      [
+        9.0,
+        39.473,
+        100.0
+      ]
+    ],
+    "audio_mother_bbox_world": [
+      [
+        -15.5,
+        13.95,
+        116.0
+      ],
+      [
+        15.5,
+        25.950000000000003,
+        126.0
+      ]
+    ]
+  },
+  "ribbon": {
+    "conductor_count": 20,
+    "wire_awg": 28,
+    "conductor_pitch_mm": 1.27,
+    "style": "UL2651 stranded flat ribbon or validated equivalent",
+    "conductor_construction_candidate": "7/0.127 mm tinned copper",
+    "selected_raw_cable_code": null,
+    "selected_raw_cable_mpn": null,
+    "candidate_length_mm": 200,
+    "length_definition": "centre of one IDC termination to centre of the other, along cable; establish in fabrication drawing",
+    "length_frozen": false,
+    "old_length_mm": 50,
+    "old_length_status": "disproven by current board pose; preserve frozen source note as superseded evidence",
+    "manufacturer_min_bend_radius_mm": null,
+    "bend_radius_status": "unknown; no R5/R6 guarantee",
+    "engineering_swept_cross_section_mm": [
+      27,
+      1.2
+    ],
+    "width_reference": {
+      "mpn": "3M 3365/20",
+      "width_nominal_mm": 25.4,
+      "width_tolerance_mm": 0.381,
+      "thickness_nominal_mm": 0.89,
+      "thickness_tolerance_mm": 0.0762,
+      "not_substitute_guarantee": true
+    },
+    "old_H2A_200mm_status": "SUPERSEDED_AS_FIXED_ASSUMPTION_BY_H3I_POSE;200mm remains historical candidate, newroute+assemblylength must be established",
+    "H3I_candidate_length_mm": null,
+    "H3I_route_status": "Main motheroutside mouthworldY39.473 and AudioY25.95; vertical gapabout14-16mm betweencapexitreserves. R10 smoothS-bend maynotfit. Must route27x1.2mm full ribbon, chooseactualbendradius/terminationorientation/length; no fit claim."
+  },
+  "speaker": {
+    "mpn": "XHXDZ40MM4Ω3W",
+    "code": "C50387224",
+    "driver_max_diameter_depth_mm": [
+      40.2,
+      6.5
+    ],
+    "magnet_max_diameter_mm": 16.5,
+    "recommended_trial_seat_diameter_mm": 40.8,
+    "rear_facing_acoustic_front_world_axis": [
+      0,
+      1,
+      0
+    ],
+    "warning": "Mechanicalfront face/dynamicdiaphragm land and safe clamp width unknown; driverdepth6.5 doesnotinclude frontgrille standoff, gasket, retainedring or sealedrear chamber. Speaker chamber extends world-Y frontwards, independent fromelectronics vents.",
+    "candidate_front_face_world_y": 34,
+    "candidate_center_world_z": 150,
+    "sealed_rear_chamber_estimate_ml": 30,
+    "chamber_volume_status": "Root roughestimate; net cavity needs actual solidgeometry minus driver/magnet/gasket/feedthrough"
+  },
+  "USB_current_vs_candidate": {
+    "native_current_code": "C49261571",
+    "native_blocked": true,
+    "candidate_code": "C5291559",
+    "candidate_mpn": "USB4145-03-0230-C",
+    "candidate_nominal_height": 7.46,
+    "candidate_B_port_w": -9.06,
+    "candidate_not_applied": true,
+    "manufacturing_and_panel_support_pending": true
+  },
+  "source_hashes": {
+    "requirements/h1-main-placement-proposal.json": "e6e9e39d170f6fdadb060d28a21e6b6afd423c7e1de643fd231dc178e22ca11c",
+    "requirements/h2a-idc-harness-proposal.json": "dea1ed83f9e2239c0005edac82099185fa20aeb19f613f750391af7d5fc5f054",
+    "requirements/h1b-usb-replacement-proposal.json": "5b3517630cfcae0484007a827a734f8fe71d7a07aefaaf891b2eef72f50e0b8f",
+    "requirements/h1-current-baseline.md": "c630fe10b51057ecd07077e4346624a75ace712b4e83b7764abe978e4089f453",
+    "mechanical/H2A/parameters.json": "b5745454ab7d0e46425043832634ead29b746355c772e28c7283f7584964613c"
+  },
+  "open_gates": [
+    "139remaining footprints pin-driven placement/routing",
+    "Actualmate and rawcable bendradius/service route",
+    "USB replacementfootprint/plugovermould",
+    "Throughhole solder and screws actualtolerances",
+    "New shell surface fit with componentregions",
+    "PCBmass based on finalshape andparts",
+    "No thermal/acoustic/RF verification"
+  ],
+  "root_locked_candidate": {
+    "character_scale": 1.2,
+    "nominal_height_mm": 300,
+    "main_A_z": 90,
+    "audio_A_z": 116,
+    "speaker_center_world": [
+      0,
+      null,
+      150
+    ],
+    "speaker_depth_world_y": [
+      27.5,
+      34
+    ],
+    "cup_outer_diameter": 44,
+    "cup_y": [
+      0,
+      34
+    ],
+    "rear_cover_world_y": 44,
+    "rear_cover_z": [
+      82,
+      182
+    ],
+    "rear_cover_width_bottom_top": [
+      76,
+      56
+    ],
+    "spine_y": [
+      50,
+      53
+    ],
+    "spine_upper_hole_z": [
+      94,
+      106
+    ],
+    "spine_width": 16,
+    "S3_ballast_dims": [
+      106,
+      86,
+      5
+    ],
+    "S3_ground_z": -15,
+    "scope": "Root dimensional decision, actualCAD netcavity/clearance/masses stillpending"
+  },
+  "root_pose_warnings": [
+    "MainY[-15,40] includesrearconnectorzone; root innerwall atrear44 must leave realwallthickness andtolerance",
+    "Audio componenttop126 vs cupbottom128 nominal2mm, screws/boots/ribbon not included in thisdifference",
+    "CurrentBsideUSB extendsdown to75.1, insertionplug/overmould reach notselected",
+    "Centralspine atY50..53 can shadowreargrille; useleft/right acousticexitareas orreconsider spineposition withstructuralreview",
+    "Backcover vents must belong toelectronicsair path, never sealedacousticrearvolume"
+  ],
+  "J2_J3_collision_review": "J2-J3-envelope-review.json"
+}

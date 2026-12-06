@@ -1,0 +1,206 @@
+{
+  "status": "UNBUILT_ENGINEERING_INTERVAL_ASSUMPTIONS_NOT_MEASURED_BOUNDS",
+  "components": [
+    {
+      "id": "body_skirt_legs_shell",
+      "category": "structure",
+      "mass_g": [
+        45,
+        100
+      ],
+      "com_mm": [
+        [
+          -3,
+          3
+        ],
+        [
+          -5,
+          8
+        ],
+        [
+          75,
+          125
+        ]
+      ],
+      "basis": "Unbuilt hollow body/skirt/legs shell allocation; wall/infill/hidden mesh removal unresolved"
+    },
+    {
+      "id": "head_shell",
+      "category": "structure",
+      "mass_g": [
+        25,
+        60
+      ],
+      "com_mm": [
+        [
+          -2,
+          2
+        ],
+        [
+          -3,
+          8
+        ],
+        [
+          205,
+          224
+        ]
+      ],
+      "basis": "Unbuilt hollow head plus face supports; no open-mesh volume used"
+    },
+    {
+      "id": "hair",
+      "category": "structure",
+      "mass_g": [
+        45,
+        120
+      ],
+      "com_mm": [
+        [
+          -5,
+          5
+        ],
+        [
+          8,
+          32
+        ],
+        [
+          170,
+          210
+        ]
+      ],
+      "basis": "Large rearward hair geometry; solid-vs-hollow/infill unknown; intentionally broad scenario"
+    },
+    {
+      "id": "tail_bows_trim",
+      "category": "structure",
+      "mass_g": [
+        5,
+        18
+      ],
+      "com_mm": [
+        [
+          -8,
+          12
+        ],
+        [
+          8,
+          28
+        ],
+        [
+          115,
+          165
+        ]
+      ],
+      "basis": "Decorative appendage allowance, asymmetric tail permitted"
+    },
+    {
+      "id": "internal_frame_chamber",
+      "category": "structure",
+      "mass_g": [
+        20,
+        60
+      ],
+      "com_mm": [
+        [
+          -3,
+          3
+        ],
+        [
+          -5,
+          8
+        ],
+        [
+          80,
+          135
+        ]
+      ],
+      "basis": "Future load-bearing frame, speaker clamp and acoustic chamber, not oldH2A volume"
+    },
+    {
+      "id": "assembled_pcbs",
+      "category": "installed_hardware",
+      "mass_g": [
+        30,
+        60
+      ],
+      "com_mm": [
+        [
+          -8,
+          8
+        ],
+        [
+          -8,
+          10
+        ],
+        [
+          85,
+          150
+        ]
+      ],
+      "basis": "Combined loaded PCBs/connectors allowance; new outline and measured BOM mass pending"
+    },
+    {
+      "id": "speaker",
+      "category": "installed_hardware",
+      "mass_g": [
+        15,
+        30
+      ],
+      "com_mm": [
+        [
+          -1,
+          1
+        ],
+        [
+          -14,
+          3
+        ],
+        [
+          85,
+          105
+        ]
+      ],
+      "basis": "40mm driver + terminals allowance; actual unit mass unavailable, to weigh"
+    },
+    {
+      "id": "wires_fasteners",
+      "category": "installed_hardware",
+      "mass_g": [
+        8,
+        20
+      ],
+      "com_mm": [
+        [
+          -8,
+          8
+        ],
+        [
+          -5,
+          15
+        ],
+        [
+          55,
+          135
+        ]
+      ],
+      "basis": "Internal harness, seals, screws; future construction pending"
+    }
+  ],
+  "structure_mass_g_range": [
+    140,
+    358
+  ],
+  "installed_hardware_mass_g_range": [
+    53,
+    110
+  ],
+  "total_character_mass_g_range": [
+    193,
+    468
+  ],
+  "reference_density_g_cm3": {
+    "Prusament_PETG_typical": 1.27,
+    "Core304_reference": 7.9
+  },
+  "warning": "Do not integrate open/overlapping character meshes as solid volume. Budgets may change after walling/slicing, actual BOM weights and construction."
+}

@@ -1,0 +1,415 @@
+{
+  "version": 1,
+  "name": "鲸鲸普通话语音输入50段",
+  "purpose": "Human-recorded recognition quality only. Synthetic transport tests never fill these scores.",
+  "normalization": "NFKC, lowercase ASCII, remove whitespace and ordinary Chinese sentence punctuation; preserve decimal points, signs, currency, date/time separators and digits. Also report raw code-point CER. No numeric or semantic substitutions.",
+  "target": {
+    "samples": 50,
+    "windows": 25,
+    "android": 25,
+    "normalized_micro_cer_max": 0.1,
+    "critical_fields_human_review": true
+  },
+  "cases": [
+    {
+      "id": "VOICE-01",
+      "category": "schedule",
+      "platform": "windows",
+      "reference": "明天下午三点提醒我去图书馆。",
+      "environment": "quiet ordinary Mandarin",
+      "critical_review": "dates/times/repetition"
+    },
+    {
+      "id": "VOICE-02",
+      "category": "schedule",
+      "platform": "android",
+      "reference": "十二月十八日上午十点开始活动，报名截止是十二月十五日晚上六点。",
+      "environment": "quiet ordinary Mandarin",
+      "critical_review": "dates/times/repetition"
+    },
+    {
+      "id": "VOICE-03",
+      "category": "schedule",
+      "platform": "windows",
+      "reference": "每周三晚上七点打球，提前一个小时提醒我。",
+      "environment": "quiet ordinary Mandarin",
+      "critical_review": "dates/times/repetition"
+    },
+    {
+      "id": "VOICE-04",
+      "category": "schedule",
+      "platform": "android",
+      "reference": "把周五上午九点的会议改到下午两点半。",
+      "environment": "quiet ordinary Mandarin",
+      "critical_review": "dates/times/repetition"
+    },
+    {
+      "id": "VOICE-05",
+      "category": "schedule",
+      "platform": "windows",
+      "reference": "我只知道活动在下周，具体日期还没有确定。",
+      "environment": "quiet ordinary Mandarin",
+      "critical_review": "dates/times/repetition"
+    },
+    {
+      "id": "VOICE-06",
+      "category": "schedule",
+      "platform": "android",
+      "reference": "这周日晚上八点复习计算机图形学。",
+      "environment": "quiet ordinary Mandarin",
+      "critical_review": "dates/times/repetition"
+    },
+    {
+      "id": "VOICE-07",
+      "category": "schedule",
+      "platform": "windows",
+      "reference": "元旦那天安排一个全天活动，叫作年度回顾。",
+      "environment": "quiet ordinary Mandarin",
+      "critical_review": "dates/times/repetition"
+    },
+    {
+      "id": "VOICE-08",
+      "category": "schedule",
+      "platform": "android",
+      "reference": "下周二上午十点到十一点半参加宣讲会。",
+      "environment": "quiet ordinary Mandarin",
+      "critical_review": "dates/times/repetition"
+    },
+    {
+      "id": "VOICE-09",
+      "category": "schedule",
+      "platform": "windows",
+      "reference": "课程作业截止到十二月二十日二十三点五十九分。",
+      "environment": "quiet ordinary Mandarin",
+      "critical_review": "dates/times/repetition"
+    },
+    {
+      "id": "VOICE-10",
+      "category": "schedule",
+      "platform": "android",
+      "reference": "别拆解任务，只把报名截止日期记下来。",
+      "environment": "quiet ordinary Mandarin",
+      "critical_review": "dates/times/repetition"
+    },
+    {
+      "id": "VOICE-11",
+      "category": "money",
+      "platform": "windows",
+      "reference": "今天午饭花了二十九块五，用的是招商银行卡。",
+      "environment": "quiet ordinary Mandarin",
+      "critical_review": "amount/sign/account/transfer/refund"
+    },
+    {
+      "id": "VOICE-12",
+      "category": "money",
+      "platform": "android",
+      "reference": "微信支付了零点二九元，但扣的是中国银行卡。",
+      "environment": "quiet ordinary Mandarin",
+      "critical_review": "amount/sign/account/transfer/refund"
+    },
+    {
+      "id": "VOICE-13",
+      "category": "money",
+      "platform": "windows",
+      "reference": "我从中国银行转了一千五百元到招商银行。",
+      "environment": "quiet ordinary Mandarin",
+      "critical_review": "amount/sign/account/transfer/refund"
+    },
+    {
+      "id": "VOICE-14",
+      "category": "money",
+      "platform": "android",
+      "reference": "退款十二元五角，请关联昨天那笔消费。",
+      "environment": "quiet ordinary Mandarin",
+      "critical_review": "amount/sign/account/transfer/refund"
+    },
+    {
+      "id": "VOICE-15",
+      "category": "money",
+      "platform": "windows",
+      "reference": "这笔两百元是收入，不是支出。",
+      "environment": "quiet ordinary Mandarin",
+      "critical_review": "amount/sign/account/transfer/refund"
+    },
+    {
+      "id": "VOICE-16",
+      "category": "money",
+      "platform": "android",
+      "reference": "江西农商银行的流水里有一笔八十八元的转账。",
+      "environment": "quiet ordinary Mandarin",
+      "critical_review": "amount/sign/account/transfer/refund"
+    },
+    {
+      "id": "VOICE-17",
+      "category": "money",
+      "platform": "windows",
+      "reference": "帮我记一笔现金支出，七块八毛买早餐。",
+      "environment": "quiet ordinary Mandarin",
+      "critical_review": "amount/sign/account/transfer/refund"
+    },
+    {
+      "id": "VOICE-18",
+      "category": "money",
+      "platform": "android",
+      "reference": "这个月支付宝账单有退款，也有银行卡扣款。",
+      "environment": "quiet ordinary Mandarin",
+      "critical_review": "amount/sign/account/transfer/refund"
+    },
+    {
+      "id": "VOICE-19",
+      "category": "money",
+      "platform": "windows",
+      "reference": "我说的是一百零五元，不是一千零五元。",
+      "environment": "quiet ordinary Mandarin",
+      "critical_review": "amount/sign/account/transfer/refund"
+    },
+    {
+      "id": "VOICE-20",
+      "category": "money",
+      "platform": "android",
+      "reference": "先显示完整流水，确认以后再记账。",
+      "environment": "quiet ordinary Mandarin",
+      "critical_review": "amount/sign/account/transfer/refund"
+    },
+    {
+      "id": "VOICE-21",
+      "category": "names",
+      "platform": "windows",
+      "reference": "狗修金今天要复习计算机图形学。",
+      "environment": "quiet ordinary Mandarin",
+      "critical_review": "names/terms"
+    },
+    {
+      "id": "VOICE-22",
+      "category": "names",
+      "platform": "android",
+      "reference": "鲸鲸，提醒我给王晓明发课程资料。",
+      "environment": "quiet ordinary Mandarin",
+      "critical_review": "names/terms"
+    },
+    {
+      "id": "VOICE-23",
+      "category": "names",
+      "platform": "windows",
+      "reference": "这门课程叫概率论与数理统计。",
+      "environment": "quiet ordinary Mandarin",
+      "critical_review": "names/terms"
+    },
+    {
+      "id": "VOICE-24",
+      "category": "names",
+      "platform": "android",
+      "reference": "我要复习离散数学里的图论。",
+      "environment": "quiet ordinary Mandarin",
+      "critical_review": "names/terms"
+    },
+    {
+      "id": "VOICE-25",
+      "category": "names",
+      "platform": "windows",
+      "reference": "记一下灵感，项目名字叫鲸鲸工作台。",
+      "environment": "quiet ordinary Mandarin",
+      "critical_review": "names/terms"
+    },
+    {
+      "id": "VOICE-26",
+      "category": "names",
+      "platform": "android",
+      "reference": "把英语口语练习放到人生地图的英语节点。",
+      "environment": "quiet ordinary Mandarin",
+      "critical_review": "names/terms"
+    },
+    {
+      "id": "VOICE-27",
+      "category": "names",
+      "platform": "windows",
+      "reference": "我想了解 Codex CLI 的登录方式。",
+      "environment": "quiet ordinary Mandarin",
+      "critical_review": "names/terms"
+    },
+    {
+      "id": "VOICE-28",
+      "category": "names",
+      "platform": "android",
+      "reference": "这篇资料讨论的是 Python 和 JavaScript。",
+      "environment": "quiet ordinary Mandarin",
+      "critical_review": "names/terms"
+    },
+    {
+      "id": "VOICE-29",
+      "category": "names",
+      "platform": "windows",
+      "reference": "学习计划里有 OpenGL 和线性代数。",
+      "environment": "quiet ordinary Mandarin",
+      "critical_review": "names/terms"
+    },
+    {
+      "id": "VOICE-30",
+      "category": "names",
+      "platform": "android",
+      "reference": "别把招商银行听成交通银行。",
+      "environment": "quiet ordinary Mandarin",
+      "critical_review": "names/terms"
+    },
+    {
+      "id": "VOICE-31",
+      "category": "colloquial",
+      "platform": "windows",
+      "reference": "那个，嗯，明天下午，大概三点吧，提醒我去跑步。",
+      "environment": "quiet ordinary Mandarin",
+      "critical_review": "negation/correction/intent"
+    },
+    {
+      "id": "VOICE-32",
+      "category": "colloquial",
+      "platform": "android",
+      "reference": "不对，我刚才说错了，是后天，不是明天。",
+      "environment": "quiet ordinary Mandarin",
+      "critical_review": "negation/correction/intent"
+    },
+    {
+      "id": "VOICE-33",
+      "category": "colloquial",
+      "platform": "windows",
+      "reference": "先别保存，我还要改一下时间。",
+      "environment": "quiet ordinary Mandarin",
+      "critical_review": "negation/correction/intent"
+    },
+    {
+      "id": "VOICE-34",
+      "category": "colloquial",
+      "platform": "android",
+      "reference": "把这段话放进随手记，标题等会儿再想。",
+      "environment": "quiet ordinary Mandarin",
+      "critical_review": "negation/correction/intent"
+    },
+    {
+      "id": "VOICE-35",
+      "category": "colloquial",
+      "platform": "windows",
+      "reference": "我已经做完了，这件事可以打勾。",
+      "environment": "quiet ordinary Mandarin",
+      "critical_review": "negation/correction/intent"
+    },
+    {
+      "id": "VOICE-36",
+      "category": "colloquial",
+      "platform": "android",
+      "reference": "这不是新建任务，是恢复刚才删除的笔记。",
+      "environment": "quiet ordinary Mandarin",
+      "critical_review": "negation/correction/intent"
+    },
+    {
+      "id": "VOICE-37",
+      "category": "colloquial",
+      "platform": "windows",
+      "reference": "今天值得骄傲的事情是完成了课程展示。",
+      "environment": "quiet ordinary Mandarin",
+      "critical_review": "negation/correction/intent"
+    },
+    {
+      "id": "VOICE-38",
+      "category": "colloquial",
+      "platform": "android",
+      "reference": "先列出草案，等我确认再执行。",
+      "environment": "quiet ordinary Mandarin",
+      "critical_review": "negation/correction/intent"
+    },
+    {
+      "id": "VOICE-39",
+      "category": "colloquial",
+      "platform": "windows",
+      "reference": "我想早点睡，固定一下生活规律。",
+      "environment": "quiet ordinary Mandarin",
+      "critical_review": "negation/correction/intent"
+    },
+    {
+      "id": "VOICE-40",
+      "category": "colloquial",
+      "platform": "android",
+      "reference": "这条灵感和计算机图形学课程有关。",
+      "environment": "quiet ordinary Mandarin",
+      "critical_review": "negation/correction/intent"
+    },
+    {
+      "id": "VOICE-41",
+      "category": "noisy",
+      "platform": "windows",
+      "reference": "今天下午四点半提醒我报名，别漏掉截止时间。",
+      "environment": "record and describe moderate background noise; do not synthesize a score",
+      "critical_review": "negation/correction/intent"
+    },
+    {
+      "id": "VOICE-42",
+      "category": "noisy",
+      "platform": "android",
+      "reference": "先停止录音，不要直接发送识别结果。",
+      "environment": "record and describe moderate background noise; do not synthesize a score",
+      "critical_review": "negation/correction/intent"
+    },
+    {
+      "id": "VOICE-43",
+      "category": "noisy",
+      "platform": "windows",
+      "reference": "现在有一点背景噪声，我要记下跑步计划。",
+      "environment": "record and describe moderate background noise; do not synthesize a score",
+      "critical_review": "negation/correction/intent"
+    },
+    {
+      "id": "VOICE-44",
+      "category": "noisy",
+      "platform": "android",
+      "reference": "我在窗边说话，明天早上七点起床。",
+      "environment": "record and describe moderate background noise; do not synthesize a score",
+      "critical_review": "negation/correction/intent"
+    },
+    {
+      "id": "VOICE-45",
+      "category": "noisy",
+      "platform": "windows",
+      "reference": "把三十五元六角的支出改成三十五元八角。",
+      "environment": "record and describe moderate background noise; do not synthesize a score",
+      "critical_review": "negation/correction/intent"
+    },
+    {
+      "id": "VOICE-46",
+      "category": "noisy",
+      "platform": "android",
+      "reference": "这是我自己的两个账户之间的转账。",
+      "environment": "record and describe moderate background noise; do not synthesize a score",
+      "critical_review": "negation/correction/intent"
+    },
+    {
+      "id": "VOICE-47",
+      "category": "noisy",
+      "platform": "windows",
+      "reference": "取消上一个想法，我想重新录一段。",
+      "environment": "record and describe moderate background noise; do not synthesize a score",
+      "critical_review": "negation/correction/intent"
+    },
+    {
+      "id": "VOICE-48",
+      "category": "noisy",
+      "platform": "android",
+      "reference": "这个链接的活动时间需要先读取原文。",
+      "environment": "record and describe moderate background noise; do not synthesize a score",
+      "critical_review": "negation/correction/intent"
+    },
+    {
+      "id": "VOICE-49",
+      "category": "noisy",
+      "platform": "windows",
+      "reference": "如果没听清楚金额，就让我自己修改。",
+      "environment": "record and describe moderate background noise; do not synthesize a score",
+      "critical_review": "negation/correction/intent"
+    },
+    {
+      "id": "VOICE-50",
+      "category": "noisy",
+      "platform": "android",
+      "reference": "语音输入结束以后，还要核对文字再发送。",
+      "environment": "record and describe moderate background noise; do not synthesize a score",
+      "critical_review": "negation/correction/intent"
+    }
+  ]
+}

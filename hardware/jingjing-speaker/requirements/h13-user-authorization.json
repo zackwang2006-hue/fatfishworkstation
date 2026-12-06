@@ -1,0 +1,17 @@
+{
+  "client_date": "2026-12-07",
+  "user_request_verbatim": "好，按照下一批方案继续推进，优先修复夹具孔道、定位销保持和螺纹配合问题，解决这36项接口失败，再推进 ESP32 侧分帧适配和认证边界测试，保持现在的外观和尾巴。完成后汇报验收结果和下一步计划。",
+  "baseline_sha256": "85cdbe511bb89df47b3e3d75b13b8948e913151a31fb5648e639b722c43b7693",
+  "plan": "requirements/h12-next-batch-plan.md",
+  "authorized": [
+    "New six-case fixture CAD revision closing36 interface failures with defined pin retention and purchased fastener mating.",
+    "ESP32 C frame adapter integrated with real AFE path and headless compile.",
+    "Real mTLS loopback authentication tests with isolated test certificates and synthetic voice only."
+  ],
+  "constraints": [
+    "Headless only; no foreground apps, installers, hardware connection or flashing.",
+    "No real ASR/TTS, production credentials/config, business writes or factory contact/orders.",
+    "No character/tail/PCB or historical evidence changes; only new H13 fixture geometry is authorized.",
+    "Preserve34 original and8 MAN IDs; physical tests remain pending."
+  ]
+}

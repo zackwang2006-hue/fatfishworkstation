@@ -1,0 +1,81 @@
+{
+  "original_four_face_edges": 1,
+  "edge_pairing": [
+    {
+      "edge_vertices": [
+        [
+          16.128002166748047,
+          18.30269432067871,
+          139.76412963867188
+        ],
+        [
+          15.899999618530273,
+          18.3817138671875,
+          140.0
+        ]
+      ],
+      "paired_faces": [
+        [
+          73014,
+          73015
+        ],
+        [
+          76833,
+          76832
+        ]
+      ],
+      "normal_pair_cost": 0.0002717507591237789
+    }
+  ],
+  "fan_vertex_moves": [
+    {
+      "original_vertex": 15892,
+      "new_vertex": 15892,
+      "original_point_mm": [
+        16.128002166748047,
+        18.30269432067871,
+        139.76412963867188
+      ],
+      "new_point_mm": [
+        16.125954499778814,
+        18.307188678234404,
+        139.76490926046782
+      ],
+      "incident_faces": [
+        76832,
+        19757,
+        19758,
+        76833
+      ],
+      "offset_mm": 0.005
+    },
+    {
+      "original_vertex": 15892,
+      "new_vertex": 38463,
+      "original_point_mm": [
+        16.128002166748047,
+        18.30269432067871,
+        139.76412963867188
+      ],
+      "new_point_mm": [
+        16.125478093108086,
+        18.298504418538236,
+        139.76309340881645
+      ],
+      "incident_faces": [
+        66921,
+        73014,
+        73015,
+        73016
+      ],
+      "offset_mm": 0.005
+    }
+  ],
+  "watertight_before_STL": true,
+  "winding": true,
+  "source": "hardware\\jingjing-speaker\\mechanical\\H6-body\\skin\\construction\\dressed-roundtrip-boundaries\\H6_curved_cover_print_candidate_boundary0000.stl",
+  "output": "hardware\\jingjing-speaker\\mechanical\\H6-body\\skin\\construction\\dressed-roundtrip-boundaries\\cover-main-fan-repaired.stl",
+  "readback_watertight": true,
+  "readback_is_volume": true,
+  "volume_delta_mm3": -0.002376174677920062
+}

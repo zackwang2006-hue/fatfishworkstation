@@ -1,0 +1,1643 @@
+{
+  "revision": "H7-coupon-01",
+  "status": "CAD_AND_FILE_READBACK_PASS_NOT_PRINTED",
+  "created_utc": "2026-12-06T12:10:21.631262+00:00",
+  "parameters_sha256": "5e2887e23b676a23a5e848581dadba84c00f8368bb0a3d61adfd599eb46043f9",
+  "generator_sha256": "286ae686633761f0ecc36a72fbd35174a74272860624c6b123de9e4b2214187f",
+  "units": "mm",
+  "parts": [
+    {
+      "id": "C01",
+      "name": "locator_holes",
+      "step": {
+        "path": "output/C01_locator_holes.step",
+        "sha256": "ced4d4d65a265e6791010e2a98b05d5f816225561e2599bd94ff70c6d395f19c"
+      },
+      "stl": {
+        "path": "output/C01_locator_holes.stl",
+        "sha256": "9500f304e2a60b47a8814102771531120f2a38a1f7a6b82d6adf7132f4ace2ef"
+      },
+      "volume_cad_mm3": 24347.259547234757,
+      "volume_stl_mm3": 24347.424882817126,
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          90.0,
+          27.0,
+          10.199999809265137
+        ]
+      ],
+      "STEP_valid": true,
+      "STEP_solids": 1,
+      "STL_watertight": true,
+      "STL_connected_components": 1,
+      "features": [
+        {
+          "id": "C01-F01",
+          "kind": "blind_round_hole",
+          "centre_top_mm": [
+            16,
+            18,
+            10.2
+          ],
+          "axis_into_part": [
+            0,
+            0,
+            -1
+          ],
+          "diameter_mm": 3.3,
+          "depth_mm": 8.2,
+          "nominal_mate_diameter_mm": 3.0,
+          "radial_clearance_mm": 0.15,
+          "bottom_floor_mm": 2
+        },
+        {
+          "id": "C01-F02",
+          "kind": "blind_round_hole",
+          "centre_top_mm": [
+            32,
+            18,
+            10.2
+          ],
+          "axis_into_part": [
+            0,
+            0,
+            -1
+          ],
+          "diameter_mm": 3.4,
+          "depth_mm": 8.2,
+          "nominal_mate_diameter_mm": 3.0,
+          "radial_clearance_mm": 0.2,
+          "bottom_floor_mm": 2
+        },
+        {
+          "id": "C01-F03",
+          "kind": "blind_round_hole",
+          "centre_top_mm": [
+            48,
+            18,
+            10.2
+          ],
+          "axis_into_part": [
+            0,
+            0,
+            -1
+          ],
+          "diameter_mm": 3.5,
+          "depth_mm": 8.2,
+          "nominal_mate_diameter_mm": 3.0,
+          "radial_clearance_mm": 0.25,
+          "bottom_floor_mm": 2
+        },
+        {
+          "id": "C01-F04",
+          "kind": "blind_round_hole",
+          "centre_top_mm": [
+            64,
+            18,
+            10.2
+          ],
+          "axis_into_part": [
+            0,
+            0,
+            -1
+          ],
+          "diameter_mm": 3.6,
+          "depth_mm": 8.2,
+          "nominal_mate_diameter_mm": 3.0,
+          "radial_clearance_mm": 0.3,
+          "bottom_floor_mm": 2
+        },
+        {
+          "id": "C01-F05",
+          "kind": "blind_round_hole",
+          "centre_top_mm": [
+            80,
+            18,
+            10.2
+          ],
+          "axis_into_part": [
+            0,
+            0,
+            -1
+          ],
+          "diameter_mm": 3.8,
+          "depth_mm": 8.2,
+          "nominal_mate_diameter_mm": 3.0,
+          "radial_clearance_mm": 0.4,
+          "bottom_floor_mm": 2
+        }
+      ],
+      "build_note": "Print same batch as matching pin; no support in bores; tilt/open bores to wash. Blind coupon holes are accessible, not sealed cavities.",
+      "label": "Engraved 01, notch at min-X/min-Y corner; all features are local coupon mm"
+    },
+    {
+      "id": "C02",
+      "name": "locator_pin",
+      "step": {
+        "path": "output/C02_locator_pin.step",
+        "sha256": "2c8c5b54b590e001ed38d43769257e5d71318a521ecb7eb0ca98e25a1bf7babd"
+      },
+      "stl": {
+        "path": "output/C02_locator_pin.stl",
+        "sha256": "334c253f1a243bb2b7a47bfef944a157b0d654dc50cbb6906b8a8aa23f3d3b35"
+      },
+      "volume_cad_mm3": 1343.3486677646165,
+      "volume_stl_mm3": 1343.325235740158,
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          22.0,
+          20.0,
+          11.0
+        ]
+      ],
+      "STEP_valid": true,
+      "STEP_solids": 1,
+      "STL_watertight": true,
+      "STL_connected_components": 1,
+      "features": [
+        {
+          "id": "C02-F01",
+          "kind": "printed_pin",
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "base_centre_mm": [
+            16,
+            14,
+            3
+          ],
+          "diameter_mm": 3.0,
+          "free_length_mm": 8.0
+        }
+      ],
+      "build_note": "Measure printed pin independently; repeat female fit with measured commercial gauge pin to separate hole and pin errors.",
+      "label": "Engraved 02, notch at min-X/min-Y corner; all features are local coupon mm"
+    },
+    {
+      "id": "C03",
+      "name": "arm_holes",
+      "step": {
+        "path": "output/C03_arm_holes.step",
+        "sha256": "00f7625c20f677ad35feab7bf8ddd90ccad84d86d4a87515932840882080e195"
+      },
+      "stl": {
+        "path": "output/C03_arm_holes.stl",
+        "sha256": "e41143d2184a69dc1b736099805fa1c1baf06e5a5957f8b9b9e299442dbc2286"
+      },
+      "volume_cad_mm3": 14406.40266627942,
+      "volume_stl_mm3": 14406.458333909926,
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          90.0,
+          27.0,
+          6.0
+        ]
+      ],
+      "STEP_valid": true,
+      "STEP_solids": 1,
+      "STL_watertight": true,
+      "STL_connected_components": 1,
+      "features": [
+        {
+          "id": "C03-F01",
+          "kind": "blind_round_hole",
+          "centre_top_mm": [
+            16,
+            18,
+            6.0
+          ],
+          "axis_into_part": [
+            0,
+            0,
+            -1
+          ],
+          "diameter_mm": 2.6999999999999997,
+          "depth_mm": 4.0,
+          "nominal_mate_diameter_mm": 2.4,
+          "radial_clearance_mm": 0.15,
+          "bottom_floor_mm": 2
+        },
+        {
+          "id": "C03-F02",
+          "kind": "blind_round_hole",
+          "centre_top_mm": [
+            32,
+            18,
+            6.0
+          ],
+          "axis_into_part": [
+            0,
+            0,
+            -1
+          ],
+          "diameter_mm": 2.8,
+          "depth_mm": 4.0,
+          "nominal_mate_diameter_mm": 2.4,
+          "radial_clearance_mm": 0.2,
+          "bottom_floor_mm": 2
+        },
+        {
+          "id": "C03-F03",
+          "kind": "blind_round_hole",
+          "centre_top_mm": [
+            48,
+            18,
+            6.0
+          ],
+          "axis_into_part": [
+            0,
+            0,
+            -1
+          ],
+          "diameter_mm": 2.9,
+          "depth_mm": 4.0,
+          "nominal_mate_diameter_mm": 2.4,
+          "radial_clearance_mm": 0.25,
+          "bottom_floor_mm": 2
+        },
+        {
+          "id": "C03-F04",
+          "kind": "blind_round_hole",
+          "centre_top_mm": [
+            64,
+            18,
+            6.0
+          ],
+          "axis_into_part": [
+            0,
+            0,
+            -1
+          ],
+          "diameter_mm": 3.0,
+          "depth_mm": 4.0,
+          "nominal_mate_diameter_mm": 2.4,
+          "radial_clearance_mm": 0.3,
+          "bottom_floor_mm": 2
+        },
+        {
+          "id": "C03-F05",
+          "kind": "blind_round_hole",
+          "centre_top_mm": [
+            80,
+            18,
+            6.0
+          ],
+          "axis_into_part": [
+            0,
+            0,
+            -1
+          ],
+          "diameter_mm": 3.2,
+          "depth_mm": 4.0,
+          "nominal_mate_diameter_mm": 2.4,
+          "radial_clearance_mm": 0.4,
+          "bottom_floor_mm": 2
+        }
+      ],
+      "build_note": "Print same batch as matching pin; no support in bores; tilt/open bores to wash. Blind coupon holes are accessible, not sealed cavities.",
+      "label": "Engraved 03, notch at min-X/min-Y corner; all features are local coupon mm"
+    },
+    {
+      "id": "C04",
+      "name": "arm_pin",
+      "step": {
+        "path": "output/C04_arm_pin.step",
+        "sha256": "937780e25032e0cd2992510232e27be19c205f38c167ac379dfd2ab969596917"
+      },
+      "stl": {
+        "path": "output/C04_arm_pin.stl",
+        "sha256": "b66c3c460905b2825a561366c0a7a202489ccaabbbe68f76f6e19b7f138cd3c9"
+      },
+      "volume_cad_mm3": 1308.338405658326,
+      "volume_stl_mm3": 1308.331469163146,
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          22.0,
+          20.0,
+          6.699999809265137
+        ]
+      ],
+      "STEP_valid": true,
+      "STEP_solids": 1,
+      "STL_watertight": true,
+      "STL_connected_components": 1,
+      "features": [
+        {
+          "id": "C04-F01",
+          "kind": "printed_pin",
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "base_centre_mm": [
+            16,
+            14,
+            3
+          ],
+          "diameter_mm": 2.4,
+          "free_length_mm": 3.7
+        }
+      ],
+      "build_note": "Measure printed pin independently; repeat female fit with measured commercial gauge pin to separate hole and pin errors.",
+      "label": "Engraved 04, notch at min-X/min-Y corner; all features are local coupon mm"
+    },
+    {
+      "id": "C05",
+      "name": "M2_captured_nut",
+      "step": {
+        "path": "output/C05_M2_captured_nut.step",
+        "sha256": "5c29c6023bd986fa38162019c447e6cf07501145b9da337f05dcdf653945360b"
+      },
+      "stl": {
+        "path": "output/C05_M2_captured_nut.stl",
+        "sha256": "b6756bc050c937fc628f37eb23fb284fd53afc12d3f9670f6233b38bb4f41f53"
+      },
+      "volume_cad_mm3": 12492.654973105085,
+      "volume_stl_mm3": 12492.683797192503,
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          90.0,
+          30.0,
+          5.0
+        ]
+      ],
+      "STEP_valid": true,
+      "STEP_solids": 1,
+      "STL_watertight": true,
+      "STL_connected_components": 1,
+      "features": [
+        {
+          "id": "C05-F01",
+          "kind": "side_entry_M2_nut_pocket",
+          "centre_mm": [
+            16,
+            19,
+            2.35
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "entry_direction": [
+            0,
+            1,
+            0
+          ],
+          "AF_mm": 4.3,
+          "height_mm": 1.9,
+          "nominal_metal_AF_mm": 4,
+          "nominal_metal_thickness_mm": 1.6,
+          "clearance_per_flat_mm": 0.15,
+          "axial_extra_total_mm": 0.3,
+          "through_hole_diameter_mm": 2.4,
+          "pocket_Z_interval_mm": [
+            1.4,
+            3.3
+          ]
+        },
+        {
+          "id": "C05-F02",
+          "kind": "side_entry_M2_nut_pocket",
+          "centre_mm": [
+            32,
+            19,
+            2.35
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "entry_direction": [
+            0,
+            1,
+            0
+          ],
+          "AF_mm": 4.4,
+          "height_mm": 1.9,
+          "nominal_metal_AF_mm": 4,
+          "nominal_metal_thickness_mm": 1.6,
+          "clearance_per_flat_mm": 0.2,
+          "axial_extra_total_mm": 0.3,
+          "through_hole_diameter_mm": 2.4,
+          "pocket_Z_interval_mm": [
+            1.4,
+            3.3
+          ]
+        },
+        {
+          "id": "C05-F03",
+          "kind": "side_entry_M2_nut_pocket",
+          "centre_mm": [
+            48,
+            19,
+            2.35
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "entry_direction": [
+            0,
+            1,
+            0
+          ],
+          "AF_mm": 4.5,
+          "height_mm": 1.9,
+          "nominal_metal_AF_mm": 4,
+          "nominal_metal_thickness_mm": 1.6,
+          "clearance_per_flat_mm": 0.25,
+          "axial_extra_total_mm": 0.3,
+          "through_hole_diameter_mm": 2.4,
+          "pocket_Z_interval_mm": [
+            1.4,
+            3.3
+          ]
+        },
+        {
+          "id": "C05-F04",
+          "kind": "side_entry_M2_nut_pocket",
+          "centre_mm": [
+            64,
+            19,
+            2.35
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "entry_direction": [
+            0,
+            1,
+            0
+          ],
+          "AF_mm": 4.6,
+          "height_mm": 1.9,
+          "nominal_metal_AF_mm": 4,
+          "nominal_metal_thickness_mm": 1.6,
+          "clearance_per_flat_mm": 0.3,
+          "axial_extra_total_mm": 0.3,
+          "through_hole_diameter_mm": 2.4,
+          "pocket_Z_interval_mm": [
+            1.4,
+            3.3
+          ]
+        },
+        {
+          "id": "C05-F05",
+          "kind": "side_entry_M2_nut_pocket",
+          "centre_mm": [
+            80,
+            19,
+            2.35
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "entry_direction": [
+            0,
+            1,
+            0
+          ],
+          "AF_mm": 4.8,
+          "height_mm": 1.9,
+          "nominal_metal_AF_mm": 4,
+          "nominal_metal_thickness_mm": 1.6,
+          "clearance_per_flat_mm": 0.4,
+          "axial_extra_total_mm": 0.3,
+          "through_hole_diameter_mm": 2.4,
+          "pocket_Z_interval_mm": [
+            1.4,
+            3.3
+          ]
+        }
+      ],
+      "build_note": "Use purchased M2 nut, no printed thread. Side entry remains open; pocket wash/fit and wrench/rotation retention are tested separately.",
+      "label": "Engraved 05, notch at min-X/min-Y corner; all features are local coupon mm"
+    },
+    {
+      "id": "C06",
+      "name": "magnet_pockets",
+      "step": {
+        "path": "output/C06_magnet_pockets.step",
+        "sha256": "1fc8f34678a87f7e065935d74bfb57340f81a932c711ec990a7e64d8ad889ec0"
+      },
+      "stl": {
+        "path": "output/C06_magnet_pockets.stl",
+        "sha256": "a298bfb85560611ba72b16781138ea59bf547cddf06e1178eb3ee24a9cf93e3b"
+      },
+      "volume_cad_mm3": 14634.607087168773,
+      "volume_stl_mm3": 14634.643813343804,
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          90.0,
+          41.0,
+          4.0
+        ]
+      ],
+      "STEP_valid": true,
+      "STEP_solids": 1,
+      "STL_watertight": true,
+      "STL_connected_components": 1,
+      "features": [
+        {
+          "id": "C06-F01",
+          "kind": "magnet_pocket",
+          "centre_top_mm": [
+            16,
+            18,
+            4
+          ],
+          "axis_into_part": [
+            0,
+            0,
+            -1
+          ],
+          "diameter_mm": 3.3,
+          "depth_mm": 1.2,
+          "nominal_magnet_diameter_mm": 3.0,
+          "nominal_magnet_thickness_mm": 1,
+          "radial_clearance_mm": 0.15,
+          "nominal_axial_extra_mm": 0.2,
+          "manufacturer_dim_tolerance_mm": 0.1,
+          "SKU": "S-03-01-N"
+        },
+        {
+          "id": "C06-F02",
+          "kind": "magnet_pocket",
+          "centre_top_mm": [
+            32,
+            18,
+            4
+          ],
+          "axis_into_part": [
+            0,
+            0,
+            -1
+          ],
+          "diameter_mm": 3.4,
+          "depth_mm": 1.2,
+          "nominal_magnet_diameter_mm": 3.0,
+          "nominal_magnet_thickness_mm": 1,
+          "radial_clearance_mm": 0.2,
+          "nominal_axial_extra_mm": 0.2,
+          "manufacturer_dim_tolerance_mm": 0.1,
+          "SKU": "S-03-01-N"
+        },
+        {
+          "id": "C06-F03",
+          "kind": "magnet_pocket",
+          "centre_top_mm": [
+            48,
+            18,
+            4
+          ],
+          "axis_into_part": [
+            0,
+            0,
+            -1
+          ],
+          "diameter_mm": 3.5,
+          "depth_mm": 1.2,
+          "nominal_magnet_diameter_mm": 3.0,
+          "nominal_magnet_thickness_mm": 1,
+          "radial_clearance_mm": 0.25,
+          "nominal_axial_extra_mm": 0.2,
+          "manufacturer_dim_tolerance_mm": 0.1,
+          "SKU": "S-03-01-N"
+        },
+        {
+          "id": "C06-F04",
+          "kind": "magnet_pocket",
+          "centre_top_mm": [
+            64,
+            18,
+            4
+          ],
+          "axis_into_part": [
+            0,
+            0,
+            -1
+          ],
+          "diameter_mm": 3.6,
+          "depth_mm": 1.2,
+          "nominal_magnet_diameter_mm": 3.0,
+          "nominal_magnet_thickness_mm": 1,
+          "radial_clearance_mm": 0.3,
+          "nominal_axial_extra_mm": 0.2,
+          "manufacturer_dim_tolerance_mm": 0.1,
+          "SKU": "S-03-01-N"
+        },
+        {
+          "id": "C06-F05",
+          "kind": "magnet_pocket",
+          "centre_top_mm": [
+            80,
+            18,
+            4
+          ],
+          "axis_into_part": [
+            0,
+            0,
+            -1
+          ],
+          "diameter_mm": 3.8,
+          "depth_mm": 1.2,
+          "nominal_magnet_diameter_mm": 3.0,
+          "nominal_magnet_thickness_mm": 1,
+          "radial_clearance_mm": 0.4,
+          "nominal_axial_extra_mm": 0.2,
+          "manufacturer_dim_tolerance_mm": 0.1,
+          "SKU": "S-03-01-N"
+        },
+        {
+          "id": "C06-F06",
+          "kind": "magnet_pocket",
+          "centre_top_mm": [
+            16,
+            34,
+            4
+          ],
+          "axis_into_part": [
+            0,
+            0,
+            -1
+          ],
+          "diameter_mm": 2.3,
+          "depth_mm": 1.2,
+          "nominal_magnet_diameter_mm": 2.0,
+          "nominal_magnet_thickness_mm": 1,
+          "radial_clearance_mm": 0.15,
+          "nominal_axial_extra_mm": 0.2,
+          "manufacturer_dim_tolerance_mm": 0.1,
+          "SKU": "S-02-01-N"
+        },
+        {
+          "id": "C06-F07",
+          "kind": "magnet_pocket",
+          "centre_top_mm": [
+            32,
+            34,
+            4
+          ],
+          "axis_into_part": [
+            0,
+            0,
+            -1
+          ],
+          "diameter_mm": 2.4,
+          "depth_mm": 1.2,
+          "nominal_magnet_diameter_mm": 2.0,
+          "nominal_magnet_thickness_mm": 1,
+          "radial_clearance_mm": 0.2,
+          "nominal_axial_extra_mm": 0.2,
+          "manufacturer_dim_tolerance_mm": 0.1,
+          "SKU": "S-02-01-N"
+        },
+        {
+          "id": "C06-F08",
+          "kind": "magnet_pocket",
+          "centre_top_mm": [
+            48,
+            34,
+            4
+          ],
+          "axis_into_part": [
+            0,
+            0,
+            -1
+          ],
+          "diameter_mm": 2.5,
+          "depth_mm": 1.2,
+          "nominal_magnet_diameter_mm": 2.0,
+          "nominal_magnet_thickness_mm": 1,
+          "radial_clearance_mm": 0.25,
+          "nominal_axial_extra_mm": 0.2,
+          "manufacturer_dim_tolerance_mm": 0.1,
+          "SKU": "S-02-01-N"
+        },
+        {
+          "id": "C06-F09",
+          "kind": "magnet_pocket",
+          "centre_top_mm": [
+            64,
+            34,
+            4
+          ],
+          "axis_into_part": [
+            0,
+            0,
+            -1
+          ],
+          "diameter_mm": 2.6,
+          "depth_mm": 1.2,
+          "nominal_magnet_diameter_mm": 2.0,
+          "nominal_magnet_thickness_mm": 1,
+          "radial_clearance_mm": 0.3,
+          "nominal_axial_extra_mm": 0.2,
+          "manufacturer_dim_tolerance_mm": 0.1,
+          "SKU": "S-02-01-N"
+        },
+        {
+          "id": "C06-F10",
+          "kind": "magnet_pocket",
+          "centre_top_mm": [
+            80,
+            34,
+            4
+          ],
+          "axis_into_part": [
+            0,
+            0,
+            -1
+          ],
+          "diameter_mm": 2.8,
+          "depth_mm": 1.2,
+          "nominal_magnet_diameter_mm": 2.0,
+          "nominal_magnet_thickness_mm": 1,
+          "radial_clearance_mm": 0.4,
+          "nominal_axial_extra_mm": 0.2,
+          "manufacturer_dim_tolerance_mm": 0.1,
+          "SKU": "S-02-01-N"
+        }
+      ],
+      "build_note": "Trial adhesive and polarity on coupon; 1.2 depth is calibration candidate, not exact copy of all curved magnet seats or approved retention.",
+      "label": "Engraved 06, notch at min-X/min-Y corner; all features are local coupon mm"
+    },
+    {
+      "id": "C07",
+      "name": "M2_screw_clearances",
+      "step": {
+        "path": "output/C07_M2_screw_clearances.step",
+        "sha256": "015d6fcd0c326e1ff416a793814976d15c127ffccdd0449bb4ba586f9f5a5257"
+      },
+      "stl": {
+        "path": "output/C07_M2_screw_clearances.stl",
+        "sha256": "aad91f99e0deff996ceb9340e2cecf66db5ecda3d9355c46597e79fa98d0fcbd"
+      },
+      "volume_cad_mm3": 15369.706747460485,
+      "volume_stl_mm3": 15369.813116983607,
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          90.0,
+          29.0,
+          6.0
+        ]
+      ],
+      "STEP_valid": true,
+      "STEP_solids": 1,
+      "STL_watertight": true,
+      "STL_connected_components": 1,
+      "features": [
+        {
+          "id": "C07-F01",
+          "kind": "M2_screw_through_and_head",
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "centre_top_mm": [
+            16,
+            19,
+            6
+          ],
+          "through_diameter_mm": 2.3,
+          "head_counterbore_diameter_mm": 4.1,
+          "counterbore_depth_mm": 2.2,
+          "nominal_screw_body_diameter_mm": 2,
+          "nominal_head_diameter_mm": 3.8,
+          "nominal_head_height_mm": 2,
+          "radial_clearance_mm": 0.15
+        },
+        {
+          "id": "C07-F02",
+          "kind": "M2_screw_through_and_head",
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "centre_top_mm": [
+            32,
+            19,
+            6
+          ],
+          "through_diameter_mm": 2.4,
+          "head_counterbore_diameter_mm": 4.2,
+          "counterbore_depth_mm": 2.2,
+          "nominal_screw_body_diameter_mm": 2,
+          "nominal_head_diameter_mm": 3.8,
+          "nominal_head_height_mm": 2,
+          "radial_clearance_mm": 0.2
+        },
+        {
+          "id": "C07-F03",
+          "kind": "M2_screw_through_and_head",
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "centre_top_mm": [
+            48,
+            19,
+            6
+          ],
+          "through_diameter_mm": 2.5,
+          "head_counterbore_diameter_mm": 4.3,
+          "counterbore_depth_mm": 2.2,
+          "nominal_screw_body_diameter_mm": 2,
+          "nominal_head_diameter_mm": 3.8,
+          "nominal_head_height_mm": 2,
+          "radial_clearance_mm": 0.25
+        },
+        {
+          "id": "C07-F04",
+          "kind": "M2_screw_through_and_head",
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "centre_top_mm": [
+            64,
+            19,
+            6
+          ],
+          "through_diameter_mm": 2.6,
+          "head_counterbore_diameter_mm": 4.3999999999999995,
+          "counterbore_depth_mm": 2.2,
+          "nominal_screw_body_diameter_mm": 2,
+          "nominal_head_diameter_mm": 3.8,
+          "nominal_head_height_mm": 2,
+          "radial_clearance_mm": 0.3
+        },
+        {
+          "id": "C07-F05",
+          "kind": "M2_screw_through_and_head",
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "centre_top_mm": [
+            80,
+            19,
+            6
+          ],
+          "through_diameter_mm": 2.8,
+          "head_counterbore_diameter_mm": 4.6,
+          "counterbore_depth_mm": 2.2,
+          "nominal_screw_body_diameter_mm": 2,
+          "nominal_head_diameter_mm": 3.8,
+          "nominal_head_height_mm": 2,
+          "radial_clearance_mm": 0.4
+        }
+      ],
+      "build_note": "Actual metal head size must be measured; head bearing contact, tool entry, and fit are separate results. Do not cut or print M2 threads.",
+      "label": "Engraved 07, notch at min-X/min-Y corner; all features are local coupon mm"
+    },
+    {
+      "id": "C08",
+      "name": "tongue_socket_ladder",
+      "step": {
+        "path": "output/C08_tongue_socket_ladder.step",
+        "sha256": "38b585c9e2429d14b28c62e11fc1e0773d6922f00c346d9ff42a5df5905bbe5b"
+      },
+      "stl": {
+        "path": "output/C08_tongue_socket_ladder.stl",
+        "sha256": "ea6b26f26510d3f3093252c22fbb798352cd28d828e2e767b053966eca07b00e"
+      },
+      "volume_cad_mm3": 18730.34,
+      "volume_stl_mm3": 18730.33954526903,
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          90.0,
+          27.0,
+          8.199999809265137
+        ]
+      ],
+      "STEP_valid": true,
+      "STEP_solids": 1,
+      "STL_watertight": true,
+      "STL_connected_components": 1,
+      "features": [
+        {
+          "id": "C08-F01",
+          "kind": "rectangular_blind_socket",
+          "centre_top_mm": [
+            16,
+            18,
+            8.2
+          ],
+          "axis_into_part": [
+            0,
+            0,
+            -1
+          ],
+          "width_X_mm": 10.3,
+          "thickness_Y_mm": 3.3,
+          "depth_mm": 6.2,
+          "nominal_tongue_width_mm": 10,
+          "nominal_tongue_thickness_mm": 3,
+          "clearance_per_side_mm": 0.15
+        },
+        {
+          "id": "C08-F02",
+          "kind": "rectangular_blind_socket",
+          "centre_top_mm": [
+            32,
+            18,
+            8.2
+          ],
+          "axis_into_part": [
+            0,
+            0,
+            -1
+          ],
+          "width_X_mm": 10.4,
+          "thickness_Y_mm": 3.4,
+          "depth_mm": 6.2,
+          "nominal_tongue_width_mm": 10,
+          "nominal_tongue_thickness_mm": 3,
+          "clearance_per_side_mm": 0.2
+        },
+        {
+          "id": "C08-F03",
+          "kind": "rectangular_blind_socket",
+          "centre_top_mm": [
+            48,
+            18,
+            8.2
+          ],
+          "axis_into_part": [
+            0,
+            0,
+            -1
+          ],
+          "width_X_mm": 10.5,
+          "thickness_Y_mm": 3.5,
+          "depth_mm": 6.2,
+          "nominal_tongue_width_mm": 10,
+          "nominal_tongue_thickness_mm": 3,
+          "clearance_per_side_mm": 0.25
+        },
+        {
+          "id": "C08-F04",
+          "kind": "rectangular_blind_socket",
+          "centre_top_mm": [
+            64,
+            18,
+            8.2
+          ],
+          "axis_into_part": [
+            0,
+            0,
+            -1
+          ],
+          "width_X_mm": 10.6,
+          "thickness_Y_mm": 3.6,
+          "depth_mm": 6.2,
+          "nominal_tongue_width_mm": 10,
+          "nominal_tongue_thickness_mm": 3,
+          "clearance_per_side_mm": 0.3
+        },
+        {
+          "id": "C08-F05",
+          "kind": "rectangular_blind_socket",
+          "centre_top_mm": [
+            80,
+            18,
+            8.2
+          ],
+          "axis_into_part": [
+            0,
+            0,
+            -1
+          ],
+          "width_X_mm": 10.8,
+          "thickness_Y_mm": 3.8,
+          "depth_mm": 6.2,
+          "nominal_tongue_width_mm": 10,
+          "nominal_tongue_thickness_mm": 3,
+          "clearance_per_side_mm": 0.4
+        }
+      ],
+      "build_note": "Generic concealed joint calibration; does not replace full curved seam warp/pitch test. No paint on fit surfaces unless testing paint accumulation intentionally.",
+      "label": "Engraved 08, notch at min-X/min-Y corner; all features are local coupon mm"
+    },
+    {
+      "id": "C09",
+      "name": "tongue_key",
+      "step": {
+        "path": "output/C09_tongue_key.step",
+        "sha256": "e11350f90f348b9880ac7ee26f590905c49e47363d0c4bc74e79641bc03d43a7"
+      },
+      "stl": {
+        "path": "output/C09_tongue_key.stl",
+        "sha256": "519bb16c186665edc2d67614697d01b19f67d9c51f461064a4cfcf2b1700685d"
+      },
+      "volume_cad_mm3": 1939.1999999999998,
+      "volume_stl_mm3": 1939.2000017166138,
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          26.0,
+          23.0,
+          9.0
+        ]
+      ],
+      "STEP_valid": true,
+      "STEP_solids": 1,
+      "STL_watertight": true,
+      "STL_connected_components": 1,
+      "features": [
+        {
+          "id": "C09-F01",
+          "kind": "rectangular_tongue",
+          "bounds_mm": [
+            [
+              13,
+              15,
+              3
+            ],
+            [
+              23,
+              18,
+              9
+            ]
+          ],
+          "width_X_mm": 10,
+          "thickness_Y_mm": 3,
+          "free_length_mm": 6,
+          "axis": [
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "build_note": "Fit separately into each C08 socket, never force all five as one assembly.",
+      "label": "Engraved 09, notch at min-X/min-Y corner; all features are local coupon mm"
+    },
+    {
+      "id": "C10",
+      "name": "seam_paint_slits",
+      "step": {
+        "path": "output/C10_seam_paint_slits.step",
+        "sha256": "818255ed51597d5ea191291d7509d09a1812ce4b9466a2e93cb6cadbd7eb98b6"
+      },
+      "stl": {
+        "path": "output/C10_seam_paint_slits.stl",
+        "sha256": "cd94f09696bc2582a3e916e8c05a05b7c56f57b02451fc570c1d0f5f5f379347"
+      },
+      "volume_cad_mm3": 13420.900000000001,
+      "volume_stl_mm3": 13420.90017414093,
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          90.0,
+          30.0,
+          5.0
+        ]
+      ],
+      "STEP_valid": true,
+      "STEP_solids": 1,
+      "STL_watertight": true,
+      "STL_connected_components": 1,
+      "features": [
+        {
+          "id": "C10-F01",
+          "kind": "visible_seam_slit",
+          "centre_mm": [
+            18,
+            19.5,
+            5
+          ],
+          "gap_total_mm": 0.15,
+          "depth_mm": 3,
+          "length_mm": 13,
+          "bottom_floor_mm": 2,
+          "definition": "TOTAL face-to-face gap, not radial/per-side clearance"
+        },
+        {
+          "id": "C10-F02",
+          "kind": "visible_seam_slit",
+          "centre_mm": [
+            34,
+            19.5,
+            5
+          ],
+          "gap_total_mm": 0.2,
+          "depth_mm": 3,
+          "length_mm": 13,
+          "bottom_floor_mm": 2,
+          "definition": "TOTAL face-to-face gap, not radial/per-side clearance"
+        },
+        {
+          "id": "C10-F03",
+          "kind": "visible_seam_slit",
+          "centre_mm": [
+            50,
+            19.5,
+            5
+          ],
+          "gap_total_mm": 0.25,
+          "depth_mm": 3,
+          "length_mm": 13,
+          "bottom_floor_mm": 2,
+          "definition": "TOTAL face-to-face gap, not radial/per-side clearance"
+        },
+        {
+          "id": "C10-F04",
+          "kind": "visible_seam_slit",
+          "centre_mm": [
+            66,
+            19.5,
+            5
+          ],
+          "gap_total_mm": 0.3,
+          "depth_mm": 3,
+          "length_mm": 13,
+          "bottom_floor_mm": 2,
+          "definition": "TOTAL face-to-face gap, not radial/per-side clearance"
+        },
+        {
+          "id": "C10-F05",
+          "kind": "visible_seam_slit",
+          "centre_mm": [
+            82,
+            19.5,
+            5
+          ],
+          "gap_total_mm": 0.4,
+          "depth_mm": 3,
+          "length_mm": 13,
+          "bottom_floor_mm": 2,
+          "definition": "TOTAL face-to-face gap, not radial/per-side clearance"
+        }
+      ],
+      "build_note": "This is a paint-closing/cleanability challenge slit, NOT a moving joint. Smallest .15 may not resolve. Spray test only after unpainted measurements.",
+      "label": "Engraved 10, notch at min-X/min-Y corner; all features are local coupon mm"
+    },
+    {
+      "id": "C11",
+      "name": "paint_mask_swatch",
+      "step": {
+        "path": "output/C11_paint_mask_swatch.step",
+        "sha256": "504f4151d8886ad71c9916a7bfad96aeb29ceebeca29cf991df8caae447be354"
+      },
+      "stl": {
+        "path": "output/C11_paint_mask_swatch.stl",
+        "sha256": "e530ff26c70ab8efff54f2385977b9ca728640bf14287a2cd5c90dbe8f03970e"
+      },
+      "volume_cad_mm3": 8157.199999999998,
+      "volume_stl_mm3": 8157.200002670288,
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          72.0,
+          38.0,
+          3.0
+        ]
+      ],
+      "STEP_valid": true,
+      "STEP_solids": 1,
+      "STL_watertight": true,
+      "STL_connected_components": 1,
+      "features": [
+        {
+          "id": "C11-F01",
+          "kind": "paint_measurement_zone",
+          "rectangle_XY_mm": [
+            [
+              16,
+              13
+            ],
+            [
+              30,
+              34
+            ]
+          ],
+          "nominal_thickness_mm": 3,
+          "intended_finish": "masked bare control",
+          "measure_points_XY_mm": [
+            [
+              19,
+              18
+            ],
+            [
+              23,
+              24
+            ],
+            [
+              27,
+              30
+            ]
+          ]
+        },
+        {
+          "id": "C11-F02",
+          "kind": "paint_measurement_zone",
+          "rectangle_XY_mm": [
+            [
+              34,
+              13
+            ],
+            [
+              48,
+              34
+            ]
+          ],
+          "nominal_thickness_mm": 3,
+          "intended_finish": "primer only",
+          "measure_points_XY_mm": [
+            [
+              37,
+              18
+            ],
+            [
+              41,
+              24
+            ],
+            [
+              45,
+              30
+            ]
+          ]
+        },
+        {
+          "id": "C11-F03",
+          "kind": "paint_measurement_zone",
+          "rectangle_XY_mm": [
+            [
+              52,
+              13
+            ],
+            [
+              66,
+              34
+            ]
+          ],
+          "nominal_thickness_mm": 3,
+          "intended_finish": "primer + color + clear",
+          "measure_points_XY_mm": [
+            [
+              55,
+              18
+            ],
+            [
+              59,
+              24
+            ],
+            [
+              63,
+              30
+            ]
+          ]
+        }
+      ],
+      "build_note": "Keep control zone masked; use same substrate/cure as character. Record before/after thickness at same points and paint adhesion observation. No assumed coating thickness.",
+      "label": "Engraved 11, notch at min-X/min-Y corner; all features are local coupon mm"
+    },
+    {
+      "id": "C12",
+      "name": "thin_feature_challenges",
+      "step": {
+        "path": "output/C12_thin_feature_challenges.step",
+        "sha256": "223a3e0186fec35c505db30721f9e73be336cb111c3683a3ca9616b9675ddb30"
+      },
+      "stl": {
+        "path": "output/C12_thin_feature_challenges.stl",
+        "sha256": "0684e51addce1ae63103441053e16957532abd8b80b328797262db8eb6ae1d68"
+      },
+      "volume_cad_mm3": 13324.36658918699,
+      "volume_stl_mm3": 13324.348339630029,
+      "bounds_mm": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          100.0,
+          43.0,
+          11.0
+        ]
+      ],
+      "STEP_valid": true,
+      "STEP_solids": 1,
+      "STL_watertight": true,
+      "STL_connected_components": 1,
+      "features": [
+        {
+          "id": "C12-F01",
+          "kind": "thin_wall_challenge",
+          "bounds_mm": [
+            [
+              15.85,
+              14,
+              3
+            ],
+            [
+              16.15,
+              22,
+              11
+            ]
+          ],
+          "thickness_X_mm": 0.3,
+          "free_height_mm": 8,
+          "length_Y_mm": 8
+        },
+        {
+          "id": "C12-F02",
+          "kind": "thin_wall_challenge",
+          "bounds_mm": [
+            [
+              25.8,
+              14,
+              3
+            ],
+            [
+              26.2,
+              22,
+              11
+            ]
+          ],
+          "thickness_X_mm": 0.4,
+          "free_height_mm": 8,
+          "length_Y_mm": 8
+        },
+        {
+          "id": "C12-F03",
+          "kind": "thin_wall_challenge",
+          "bounds_mm": [
+            [
+              35.75,
+              14,
+              3
+            ],
+            [
+              36.25,
+              22,
+              11
+            ]
+          ],
+          "thickness_X_mm": 0.5,
+          "free_height_mm": 8,
+          "length_Y_mm": 8
+        },
+        {
+          "id": "C12-F04",
+          "kind": "thin_wall_challenge",
+          "bounds_mm": [
+            [
+              45.7,
+              14,
+              3
+            ],
+            [
+              46.3,
+              22,
+              11
+            ]
+          ],
+          "thickness_X_mm": 0.6,
+          "free_height_mm": 8,
+          "length_Y_mm": 8
+        },
+        {
+          "id": "C12-F05",
+          "kind": "thin_wall_challenge",
+          "bounds_mm": [
+            [
+              55.6,
+              14,
+              3
+            ],
+            [
+              56.4,
+              22,
+              11
+            ]
+          ],
+          "thickness_X_mm": 0.8,
+          "free_height_mm": 8,
+          "length_Y_mm": 8
+        },
+        {
+          "id": "C12-F06",
+          "kind": "thin_wall_challenge",
+          "bounds_mm": [
+            [
+              65.5,
+              14,
+              3
+            ],
+            [
+              66.5,
+              22,
+              11
+            ]
+          ],
+          "thickness_X_mm": 1.0,
+          "free_height_mm": 8,
+          "length_Y_mm": 8
+        },
+        {
+          "id": "C12-F07",
+          "kind": "thin_wall_challenge",
+          "bounds_mm": [
+            [
+              75.4,
+              14,
+              3
+            ],
+            [
+              76.6,
+              22,
+              11
+            ]
+          ],
+          "thickness_X_mm": 1.2,
+          "free_height_mm": 8,
+          "length_Y_mm": 8
+        },
+        {
+          "id": "C12-F08",
+          "kind": "thin_wall_challenge",
+          "bounds_mm": [
+            [
+              85.25,
+              14,
+              3
+            ],
+            [
+              86.75,
+              22,
+              11
+            ]
+          ],
+          "thickness_X_mm": 1.5,
+          "free_height_mm": 8,
+          "length_Y_mm": 8
+        },
+        {
+          "id": "C12-F09",
+          "kind": "thin_column_challenge",
+          "base_centre_mm": [
+            20,
+            33,
+            3
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "diameter_mm": 0.8,
+          "free_height_mm": 6
+        },
+        {
+          "id": "C12-F10",
+          "kind": "thin_column_challenge",
+          "base_centre_mm": [
+            36,
+            33,
+            3
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "diameter_mm": 1.0,
+          "free_height_mm": 6
+        },
+        {
+          "id": "C12-F11",
+          "kind": "thin_column_challenge",
+          "base_centre_mm": [
+            52,
+            33,
+            3
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "diameter_mm": 1.2,
+          "free_height_mm": 6
+        },
+        {
+          "id": "C12-F12",
+          "kind": "thin_column_challenge",
+          "base_centre_mm": [
+            68,
+            33,
+            3
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "diameter_mm": 1.5,
+          "free_height_mm": 6
+        },
+        {
+          "id": "C12-F13",
+          "kind": "thin_column_challenge",
+          "base_centre_mm": [
+            84,
+            33,
+            3
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "diameter_mm": 2.0,
+          "free_height_mm": 6
+        }
+      ],
+      "build_note": "Fragile challenge features, not approved body minima. Handle with eye protection. Separate support-removal and cured-bend observations; no unsupported strength claims.",
+      "label": "Engraved 12, notch at min-X/min-Y corner; all features are local coupon mm"
+    }
+  ],
+  "count": 12,
+  "physical_label_scheme": {
+    "scheme": "engraved two-digit seven-segment C-number; feature order from small to large X; asymmetric clipped lower-left corner defines XY",
+    "stroke_width": 1.0,
+    "depth": 0.8
+  },
+  "limits": [
+    "No actual material SKU, printer, layer, wash or cure selected.",
+    "No global compensation or role-model geometry change.",
+    "Nominal coupons do not validate full curved parts, creep, thermal performance or support removal.",
+    "Each STL is one connected closed body; printed gauge pins and purchased metal dimensions require separate measurements."
+  ]
+}

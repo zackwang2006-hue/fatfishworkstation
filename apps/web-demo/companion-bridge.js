@@ -1,0 +1,1 @@
+window.companion={invoke:async action=>{if(action==='hide')parent.postMessage('close-companion',location.origin);if(action==='open')parent.postMessage('open-chat',location.origin);return {ok:true,data:{kind:'idle',size:'medium',top:false}};},onState:()=>{}};

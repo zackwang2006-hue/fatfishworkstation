@@ -1,0 +1,13 @@
+{
+  "scope": "B2 queue allocation repair; existing A7 packages do not contain this repair",
+  "files": {
+    "foundation/client/offline-queue.mjs": {
+      "before": "ce15b0c3ef515d20883f70c5d4bb9627a9c25a4c7441a59b9711ee569b9cb276",
+      "after": "a54bf81a665047551f9c215b2a5f84160396ab0f049c861cd09f51f77f4aed2c"
+    },
+    "foundation/client/offline-queue.test.mjs": {
+      "before": "7a973de87459d47cb48a71fa394ceec2a9fb0dd6f87412fc762bf738fe3942b2",
+      "after": "4149299a2395572584e5bb8c27eaeb2278717032444a7e5f5b8dd9c805e0f481"
+    }
+  }
+}

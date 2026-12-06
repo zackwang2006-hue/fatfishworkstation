@@ -1,0 +1,12 @@
+from pathlib import Path
+import json,hashlib,datetime
+R=Path(__file__).resolve().parent
+def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+rb=json.loads((R/'evidence/final-H4-readback.json').read_text());rep=json.loads((R/'evidence/removable-frame-clearance-repair.json').read_text())
+entries=[R/'README.md',R/'output/Jingjing_H4_slim_review_candidate.blend',R/'output/Jingjing_H4_slim_review_candidate.glb',*[R/'preview'/('H4_'+v+'.png')for v in ['front','rear','side','internal']],R/'evidence/final-H4-readback.json',R/'evidence/H4-source-assembly.json',R/'evidence/removable-frame-clearance-repair.json',R/'evidence/final_H4_source_meshes_mm.npz']
+delivery={'status':'H4_SLIM_VISUAL_AND_ENGINEERING_SUBSET_REVIEW_CANDIDATE_NOT_MANUFACTURE_RELEASE','created_utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'current_files':[{'path':p.relative_to(R).as_posix(),'bytes':p.stat().st_size,'sha256':sha(p)}for p in entries],'current_closed_STL_parts':rep['parts'],'saved_scene_meshes':324,'source_meshes':66,'engineering_instances':258,'source_64_meshes_geometry_topology_UV_identical_after_scale':True,'historical_failed_candidate':'evidence/history-exposed-microphone','visual_review':'Root/model-agent preview inspection only; user appearance acceptance pending.','independent_review_reference':'../../../verification/h4-slim/','limits':rb['limits']+['Microphone actual spacing33.810mm belowrecommended40-65mm; nearbyBodyinterceptsouteraxisat5.076/5.079mm, acoustic validation pending.','Pressureframe removal and complete service path use independent bound-source reports; not inferred from static fit.','Open author skin edges and frame attachment mean not a printable finished housing.'],'source_attribution_reference':'../../source/PROVENANCE.md','license_reference':'../../source/tegnike-LICENSE-CC-BY-NC-SA-4.0.txt'}
+(R/'delivery-manifest.json').write_text(json.dumps(delivery,ensure_ascii=False,indent=2))
+rows=[]
+for p in sorted(R.rglob('*')):
+ if p.is_file() and p.name!='artifact-manifest.json' and '__pycache__'not in p.parts:rows.append({'path':p.relative_to(R).as_posix(),'bytes':p.stat().st_size,'sha256':sha(p),'historical_or_construction':('history' in str(p.relative_to(R)) or p.stem.endswith('construction'))})
+(R/'artifact-manifest.json').write_text(json.dumps({'status':'FILE_HASH_MANIFEST_NOT_GEOMETRY_APPROVAL','created_utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'files':rows},ensure_ascii=False,indent=2));print(json.dumps({'files':len(rows),'current_files':delivery['current_files'][:3]},indent=2))

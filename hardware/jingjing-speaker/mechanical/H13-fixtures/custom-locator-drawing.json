@@ -1,0 +1,67 @@
+{
+  "status": "CUSTOM_MACHINED_DRAWING_CANDIDATE_NOT_CATALOG_PART",
+  "units": "mm",
+  "datum": "Fixture base bottom A=Z-22; panel axes per case report; ground feet Z-32",
+  "material_candidate": "SUS304 machined and deburred; grade certificate, hardness/wear and ESD process qualification pending",
+  "tip_and_stem_diameter_mm": {
+    "nominal": 1.85,
+    "plus_minus": 0.01
+  },
+  "guide_bore_mm": {
+    "nominal": 1.9,
+    "upper": 0.01,
+    "lower": 0
+  },
+  "flange_diameter_mm": {
+    "nominal": 4,
+    "plus_minus": 0.02
+  },
+  "flange_height_mm": {
+    "nominal": 2,
+    "plus_minus": 0.02
+  },
+  "counterbore_diameter_mm": {
+    "nominal": 4.2,
+    "plus_minus": 0.02
+  },
+  "counterbore_depth_from_A_mm": {
+    "nominal": 2.1,
+    "plus_minus": 0.02
+  },
+  "assembled_axial_float_target_mm": [
+    0.06,
+    0.14
+  ],
+  "axial_float_requires_actual_measurement": true,
+  "nominal_float_mm": 0.1,
+  "flange_nominal_bottom_z": -21.95,
+  "flange_nominal_top_z": -19.95,
+  "tip_top_z": 0.4,
+  "tip_top_length_acceptance_plus_minus_mm": 0.02,
+  "diamond_tip_flat_width_mm": {
+    "nominal": 1.4,
+    "plus_minus": 0.02
+  },
+  "diamond_flange_flat_width_mm": {
+    "nominal": 3.4,
+    "plus_minus": 0.02
+  },
+  "diamond_pocket_flat_width_mm": {
+    "nominal": 3.6,
+    "plus_minus": 0.02
+  },
+  "flat_direction": "parallel panel Y; flats are X limits; must be keyed per orientation-specific case",
+  "guide_length_nominal_mm": {
+    "Main_Audio": 18.3,
+    "Mic": 18.9
+  },
+  "guide_diameter_clearance_range_mm": [
+    0.03,
+    0.06
+  ],
+  "flange_to_cover_stop": "positive face, no adhesive/friction retention assumed",
+  "minimum_tip_projection_above_thick_panel_mm": 0.15,
+  "projection_bound_note": ".4-.02-.07-.16=.15 for Main/Audio using measured axial float <=.14; excludes out-of-contract machining error",
+  "surface_roughness_and_tip_chamfer": "Do not invent final Ra or edge-break before machining/process review; remove burrs without exceeding accepted diameter/length; datum/tip concentricity and fixture hole pitch must be measured",
+  "approved_for_manufacture": false
+}

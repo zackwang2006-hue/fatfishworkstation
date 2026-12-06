@@ -1,0 +1,46 @@
+{
+  "status": "DELIVERY_CANDIDATE_GEOMETRY_AND_EXPORT_PENDING_INDEPENDENT_READBACK",
+  "background": true,
+  "autoexec": false,
+  "CAD_report_sha256": "1276f1df867b2cb2372fb2f803aade4fa1bdb9067774b67e23248a13651e5900",
+  "CAD_instances": 62,
+  "physical_CAD_instances_exported": 56,
+  "character_meshes": 66,
+  "character_uniform_scale": 1.2,
+  "physical_CAD_scale": 1,
+  "adapter_faces": 4616,
+  "cut_surface_areas": [
+    {
+      "source": "Body",
+      "uniform_scaled_original_surface_area_mm2": 60885.23987954036,
+      "remaining_surface_area_mm2": 48929.601665762166,
+      "removed_surface_area_mm2": 11955.638213778191,
+      "meaning": "Surface area removed, not material volume; not a printed shell wall calculation."
+    },
+    {
+      "source": "Spring_59_skirt",
+      "uniform_scaled_original_surface_area_mm2": 41108.2395474086,
+      "remaining_surface_area_mm2": 30614.445379252757,
+      "removed_surface_area_mm2": 10493.794168155844,
+      "meaning": "Surface area removed, not material volume; not a printed shell wall calculation."
+    }
+  ],
+  "outputs": [
+    {
+      "file": "output-delivery\\Jingjing_H3I_I3_review_candidate.blend",
+      "bytes": 34109610,
+      "sha256": "ed6bbf84c4d6c9465801235bb7ca6b07bd719f973d9a0ab03ba9359733e420db"
+    },
+    {
+      "file": "output-delivery\\Jingjing_H3I_I3_review_candidate.glb",
+      "bytes": 104241872,
+      "sha256": "fc9f7439a28fa1beae4600cc4d292bf76e664fc458b506686c0bf3f8187d9e2e"
+    }
+  ],
+  "limits": [
+    "Rear cover remains thick and visually backpack-like; compact PCB/FFC next revision needed.",
+    "Only the largest cleared adapter component remains.14 unsecured fragments totalling67.25mm3 are archived. Bottom/source-skin interface remains open; not a complete printable housing.",
+    "All native PCB component layout, connector choice, acoustic/thermal/RF and structural tests remain separately gated.",
+    "Face and body aesthetics remain user-review pending."
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-05",
+  "fetched_utc_range": "2026-12-05T14:03Z/2026-12-05T14:06Z",
+  "page_observations": [
+    {"url": "https://www.lcsc.com/product-image/C5291559.html", "method": "direct page open + find", "stock": 153, "MOQ": 1, "multiple": 1, "note": "Web page snapshot, not order API; search caches507/400/316 not treated as current; delivery not checked"},
+    {"url": "https://www.lcsc.com/product-detail/C5291559.html", "code": "C5291559", "mpn": "USB4145-03-0230-C", "description_contact_count": 16, "attribute_contact_count": "12P", "discrepancy": "manufacturer A2 confirms16 effective contacts"},
+    {"url": "https://gct.co/connector/usb4145", "height_mm": 7.46, "contacts": 16, "orientation": "Vertical Top", "VBUS_collective_A": 5, "shell_stake_options_mm": [0.7, 1.7, 2.3]},
+    {"url": "https://jlcpcb.com/capabilities/pcb-capabilities", "NPTH_min_mm": 0.5, "plated_slot_min_mm_2layer": 0.5, "plated_slot_min_mm_multilayer": 0.35, "slot_min_length_over_width": 2, "PTH_ring_multilayer_recommended_mm": 0.2, "PTH_ring_multilayer_absolute_min_mm": 0.15}
+  ],
+  "failed_download_artifacts": ["USB4145-A2.pdf from Mouser yielded one-page response, not accepted as datasheet. Preserved as failed evidence. Actual4pageA2 is USB4145-C5291559.pdf."],
+  "no_order_or_communication_sent": true
+}

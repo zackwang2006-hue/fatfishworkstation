@@ -1,0 +1,581 @@
+{
+  "status": "VALID_CAD_CONCEPT_NOT_ASSEMBLY_OR_MANUFACTURING_APPROVAL",
+  "source_parameters_sha256": "aa5091a6834beaf0749f6255659a57b071e2edb3d69a7435b4424cee13703433",
+  "parts": [
+    {
+      "name": "01_base_upper_shell",
+      "kind": "polymer_shell",
+      "density_g_cm3": 1.15,
+      "volume_mm3": 45000.013480520356,
+      "mass_g_estimate": 51.75001550259841,
+      "centroid_mm": [
+        6.752996137688394e-15,
+        9.368355744775414,
+        -2.37654981571435
+      ],
+      "bounds_mm": [
+        [
+          -65.0,
+          -50.0,
+          -8.0
+        ],
+        [
+          65.0,
+          70.0,
+          0.0
+        ]
+      ],
+      "color": [
+        0.07,
+        0.2,
+        0.42
+      ],
+      "note": "Four captive-nut pockets for levelling feet plus four separate M2.5 bottom-cover pilot posts; cover retention does not depend on levelling preload. Actual fasteners and tolerances need DFM."
+    },
+    {
+      "name": "02_base_bottom_cover",
+      "kind": "polymer_cover",
+      "density_g_cm3": 1.15,
+      "volume_mm3": 30769.529159662437,
+      "mass_g_estimate": 35.3849585336118,
+      "centroid_mm": [
+        -2.1023334587908653e-15,
+        9.866174477303629,
+        -8.990681690366069
+      ],
+      "bounds_mm": [
+        [
+          -65.0,
+          -50.0,
+          -10.0
+        ],
+        [
+          65.0,
+          70.0,
+          -7.199999999999999
+        ]
+      ],
+      "color": [
+        0.08,
+        0.14,
+        0.24
+      ],
+      "note": "Four ballast ledges and four separate M2.5 retention holes; screw heads must remain above ground and actual thread strength is unverified."
+    },
+    {
+      "name": "03_steel_ballast_plate",
+      "kind": "steel_plate",
+      "density_g_cm3": 7.9,
+      "volume_mm3": 29011.035748422204,
+      "mass_g_estimate": 229.1871824125354,
+      "centroid_mm": [
+        1.599337612331127e-15,
+        9.935906434255225,
+        -5.6
+      ],
+      "bounds_mm": [
+        [
+          -53.0,
+          -33.0,
+          -7.199999999999999
+        ],
+        [
+          53.0,
+          53.0,
+          -3.999999999999999
+        ]
+      ],
+      "color": [
+        0.55,
+        0.58,
+        0.62
+      ],
+      "note": "Approx229g steel plate. Four M3 clearance holes; nominal304 property assumption only."
+    },
+    {
+      "name": "04_rear_angle_mount",
+      "kind": "aluminium_reference",
+      "density_g_cm3": 2.7,
+      "volume_mm3": 4042.190275490384,
+      "mass_g_estimate": 10.913913743824038,
+      "centroid_mm": [
+        -4.746103611660214e-16,
+        33.7409075657196,
+        3.519430014667038
+      ],
+      "bounds_mm": [
+        [
+          -10.0,
+          14.0,
+          -4.0
+        ],
+        [
+          10.0,
+          44.0,
+          22.0
+        ]
+      ],
+      "color": [
+        0.4,
+        0.44,
+        0.5
+      ],
+      "note": "M3 pilot/tap concept: two spine fasteners and four ballast fasteners. Threads and torque unmodelled."
+    },
+    {
+      "name": "05_rear_steel_spine",
+      "kind": "steel_spine",
+      "density_g_cm3": 7.9,
+      "volume_mm3": 5267.049566773507,
+      "mass_g_estimate": 41.6096915775107,
+      "centroid_mm": [
+        2.6559100940540887e-16,
+        43.499999999999986,
+        55.99482867818854
+      ],
+      "bounds_mm": [
+        [
+          -8.0,
+          42.0,
+          0.0
+        ],
+        [
+          8.0,
+          45.0,
+          112.0
+        ]
+      ],
+      "color": [
+        0.07,
+        0.14,
+        0.25
+      ],
+      "note": "16x3mm rear spine; two upper M3 positions are proposed internal-frame interfaces, not skin attachments."
+    },
+    {
+      "name": "06_foot_pad_1",
+      "kind": "rubber_pad",
+      "density_g_cm3": 1.15,
+      "volume_mm3": 157.07963267948963,
+      "mass_g_estimate": 0.18064157758141305,
+      "centroid_mm": [
+        -55.0,
+        -40.0,
+        -12.0
+      ],
+      "bounds_mm": [
+        [
+          -60.0,
+          -45.0,
+          -13.0
+        ],
+        [
+          -50.0,
+          -35.0,
+          -11.0
+        ]
+      ],
+      "color": [
+        0.12,
+        0.13,
+        0.14
+      ],
+      "note": "Nominal ground contact after levelling. Material/friction/compression and four-pad loading must be tested."
+    },
+    {
+      "name": "08_levelling_stud_1",
+      "kind": "steel_levelling_reference",
+      "density_g_cm3": 7.9,
+      "volume_mm3": 106.81415022205296,
+      "mass_g_estimate": 0.8438317867542184,
+      "centroid_mm": [
+        -55.0,
+        -40.0,
+        -8.11764705882353
+      ],
+      "bounds_mm": [
+        [
+          -59.0,
+          -44.0,
+          -11.0
+        ],
+        [
+          -51.0,
+          -36.0,
+          -2.0
+        ]
+      ],
+      "color": [
+        0.55,
+        0.58,
+        0.62
+      ],
+      "note": "M3 stud reference, thread represented by cylinder; nominal +/-0.5mm adjustment. Actual SKU not frozen."
+    },
+    {
+      "name": "09_captive_nut_1",
+      "kind": "steel_nut_reference",
+      "density_g_cm3": 7.9,
+      "volume_mm3": 43.57149905109452,
+      "mass_g_estimate": 0.3442148425036467,
+      "centroid_mm": [
+        -54.999999999999986,
+        -40.0,
+        -5.299999999999997
+      ],
+      "bounds_mm": [
+        [
+          -58.17542648054294,
+          -42.75,
+          -6.500000000000001
+        ],
+        [
+          -51.824573519457054,
+          -37.25,
+          -4.1
+        ]
+      ],
+      "color": [
+        0.55,
+        0.58,
+        0.62
+      ],
+      "note": "Nominal M3 nut reference; actual standard/SKU, thread and tolerances require verification."
+    },
+    {
+      "name": "06_foot_pad_2",
+      "kind": "rubber_pad",
+      "density_g_cm3": 1.15,
+      "volume_mm3": 157.07963267948963,
+      "mass_g_estimate": 0.18064157758141305,
+      "centroid_mm": [
+        55.0,
+        -40.0,
+        -12.0
+      ],
+      "bounds_mm": [
+        [
+          50.0,
+          -45.0,
+          -13.0
+        ],
+        [
+          60.0,
+          -35.0,
+          -11.0
+        ]
+      ],
+      "color": [
+        0.12,
+        0.13,
+        0.14
+      ],
+      "note": "Nominal ground contact after levelling. Material/friction/compression and four-pad loading must be tested."
+    },
+    {
+      "name": "08_levelling_stud_2",
+      "kind": "steel_levelling_reference",
+      "density_g_cm3": 7.9,
+      "volume_mm3": 106.81415022205296,
+      "mass_g_estimate": 0.8438317867542184,
+      "centroid_mm": [
+        55.00000000000001,
+        -40.0,
+        -8.11764705882353
+      ],
+      "bounds_mm": [
+        [
+          51.0,
+          -44.0,
+          -11.0
+        ],
+        [
+          59.0,
+          -36.0,
+          -2.0
+        ]
+      ],
+      "color": [
+        0.55,
+        0.58,
+        0.62
+      ],
+      "note": "M3 stud reference, thread represented by cylinder; nominal +/-0.5mm adjustment. Actual SKU not frozen."
+    },
+    {
+      "name": "09_captive_nut_2",
+      "kind": "steel_nut_reference",
+      "density_g_cm3": 7.9,
+      "volume_mm3": 43.57149905109452,
+      "mass_g_estimate": 0.3442148425036467,
+      "centroid_mm": [
+        54.999999999999986,
+        -40.0,
+        -5.299999999999997
+      ],
+      "bounds_mm": [
+        [
+          51.82457351945706,
+          -42.75,
+          -6.500000000000001
+        ],
+        [
+          58.175426480542946,
+          -37.25,
+          -4.1
+        ]
+      ],
+      "color": [
+        0.55,
+        0.58,
+        0.62
+      ],
+      "note": "Nominal M3 nut reference; actual standard/SKU, thread and tolerances require verification."
+    },
+    {
+      "name": "06_foot_pad_3",
+      "kind": "rubber_pad",
+      "density_g_cm3": 1.15,
+      "volume_mm3": 157.07963267948963,
+      "mass_g_estimate": 0.18064157758141305,
+      "centroid_mm": [
+        -55.000000000000014,
+        60.00000000000001,
+        -12.000000000000004
+      ],
+      "bounds_mm": [
+        [
+          -60.0,
+          55.0,
+          -13.0
+        ],
+        [
+          -50.0,
+          65.0,
+          -11.0
+        ]
+      ],
+      "color": [
+        0.12,
+        0.13,
+        0.14
+      ],
+      "note": "Nominal ground contact after levelling. Material/friction/compression and four-pad loading must be tested."
+    },
+    {
+      "name": "08_levelling_stud_3",
+      "kind": "steel_levelling_reference",
+      "density_g_cm3": 7.9,
+      "volume_mm3": 106.81415022205296,
+      "mass_g_estimate": 0.8438317867542184,
+      "centroid_mm": [
+        -55.0,
+        59.999999999999986,
+        -8.11764705882353
+      ],
+      "bounds_mm": [
+        [
+          -59.0,
+          56.0,
+          -11.0
+        ],
+        [
+          -51.0,
+          64.0,
+          -2.0
+        ]
+      ],
+      "color": [
+        0.55,
+        0.58,
+        0.62
+      ],
+      "note": "M3 stud reference, thread represented by cylinder; nominal +/-0.5mm adjustment. Actual SKU not frozen."
+    },
+    {
+      "name": "09_captive_nut_3",
+      "kind": "steel_nut_reference",
+      "density_g_cm3": 7.9,
+      "volume_mm3": 43.57149905109452,
+      "mass_g_estimate": 0.3442148425036467,
+      "centroid_mm": [
+        -54.999999999999986,
+        59.99999999999999,
+        -5.299999999999997
+      ],
+      "bounds_mm": [
+        [
+          -58.17542648054294,
+          57.25,
+          -6.500000000000001
+        ],
+        [
+          -51.824573519457054,
+          62.75,
+          -4.1
+        ]
+      ],
+      "color": [
+        0.55,
+        0.58,
+        0.62
+      ],
+      "note": "Nominal M3 nut reference; actual standard/SKU, thread and tolerances require verification."
+    },
+    {
+      "name": "06_foot_pad_4",
+      "kind": "rubber_pad",
+      "density_g_cm3": 1.15,
+      "volume_mm3": 157.07963267948963,
+      "mass_g_estimate": 0.18064157758141305,
+      "centroid_mm": [
+        55.000000000000014,
+        60.00000000000001,
+        -12.000000000000004
+      ],
+      "bounds_mm": [
+        [
+          50.0,
+          55.0,
+          -13.0
+        ],
+        [
+          60.0,
+          65.0,
+          -11.0
+        ]
+      ],
+      "color": [
+        0.12,
+        0.13,
+        0.14
+      ],
+      "note": "Nominal ground contact after levelling. Material/friction/compression and four-pad loading must be tested."
+    },
+    {
+      "name": "08_levelling_stud_4",
+      "kind": "steel_levelling_reference",
+      "density_g_cm3": 7.9,
+      "volume_mm3": 106.81415022205296,
+      "mass_g_estimate": 0.8438317867542184,
+      "centroid_mm": [
+        55.00000000000001,
+        59.999999999999986,
+        -8.11764705882353
+      ],
+      "bounds_mm": [
+        [
+          51.0,
+          56.0,
+          -11.0
+        ],
+        [
+          59.0,
+          64.0,
+          -2.0
+        ]
+      ],
+      "color": [
+        0.55,
+        0.58,
+        0.62
+      ],
+      "note": "M3 stud reference, thread represented by cylinder; nominal +/-0.5mm adjustment. Actual SKU not frozen."
+    },
+    {
+      "name": "09_captive_nut_4",
+      "kind": "steel_nut_reference",
+      "density_g_cm3": 7.9,
+      "volume_mm3": 43.57149905109452,
+      "mass_g_estimate": 0.3442148425036467,
+      "centroid_mm": [
+        54.999999999999986,
+        59.99999999999999,
+        -5.299999999999997
+      ],
+      "bounds_mm": [
+        [
+          51.82457351945706,
+          57.25,
+          -6.500000000000001
+        ],
+        [
+          58.175426480542946,
+          62.75,
+          -4.1
+        ]
+      ],
+      "color": [
+        0.55,
+        0.58,
+        0.62
+      ],
+      "note": "Nominal M3 nut reference; actual standard/SKU, thread and tolerances require verification."
+    },
+    {
+      "name": "07_low_cable_tie_bridge",
+      "kind": "polymer_cable_guide",
+      "density_g_cm3": 1.15,
+      "volume_mm3": 254.0,
+      "mass_g_estimate": 0.29209999999999997,
+      "centroid_mm": [
+        23.0,
+        52.0,
+        2.537795275590551
+      ],
+      "bounds_mm": [
+        [
+          16.0,
+          49.5,
+          0.0
+        ],
+        [
+          30.0,
+          54.5,
+          5.0
+        ]
+      ],
+      "color": [
+        0.07,
+        0.2,
+        0.42
+      ],
+      "note": "Cable tie loop concept. Mechanical attachment to top shell and tie SKU remain to be detailed."
+    }
+  ],
+  "assembly_mass_estimate_g": 374.61261459743747,
+  "assembly_com_mm": [
+    0.017933992978907597,
+    14.306279575335044,
+    1.6047033613572195
+  ],
+  "ground_z_mm": -13,
+  "footpad_centres_mm": [
+    [
+      -55,
+      -40
+    ],
+    [
+      55,
+      -40
+    ],
+    [
+      -55,
+      60
+    ],
+    [
+      55,
+      60
+    ]
+  ],
+  "independent_step_reread": true,
+  "rigid_overlap_pairs": [],
+  "missing_mass_items": [
+    "Attachment screws, cable tie, adhesive and future character internal attachment not included"
+  ],
+  "limits": [
+    "User has authorized evaluation of a support stand; the speaker remains inside the character body.",
+    "S2 is an actual CAD concept, not a completed tested assembly.",
+    "Screw threads, compliant pads, tolerance stack, vibration, cosmetics and final internal chassis remain to be verified."
+  ]
+}

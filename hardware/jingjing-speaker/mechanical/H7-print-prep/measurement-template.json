@@ -1,0 +1,1736 @@
+{
+  "status": "UNMEASURED",
+  "batch": {
+    "resin_manufacturer": null,
+    "resin_SKU": null,
+    "resin_lot": null,
+    "machine": null,
+    "layer_mm": null,
+    "orientation": null,
+    "support_strategy": null,
+    "slicer_version": null,
+    "scale_XYZ": null,
+    "wash_solution": null,
+    "wash_minutes": null,
+    "dry_minutes": null,
+    "post_cure_device": null,
+    "post_cure_minutes": null,
+    "post_cure_temperature_C": null,
+    "print_date": null,
+    "measurement_tool": null,
+    "tool_resolution_mm": null,
+    "paint_system": null
+  },
+  "protocol": {
+    "replicas_minimum_candidate": 3,
+    "measurement_days": [
+      1,
+      3,
+      7
+    ],
+    "record_each_replica_separately": true,
+    "do_not_force_fit": true,
+    "criterion": "Select only after measured dimensions, assembly force, repeated fit and supplier review; blanks are not pass."
+  },
+  "observation_record_schema": {
+    "replica_id": null,
+    "days_after_post_cure": null,
+    "before_or_after_paint": null,
+    "dimension_name": null,
+    "measured_mm": null,
+    "mating_item_actual_dimension_mm": null,
+    "assembly_force_N": null,
+    "retention_force_N": null,
+    "damage": null,
+    "photo_path": null,
+    "operator": null,
+    "notes": null
+  },
+  "features": [
+    {
+      "feature_id": "C01-F01",
+      "coupon_id": "C01",
+      "nominal": {
+        "id": "C01-F01",
+        "kind": "blind_round_hole",
+        "centre_top_mm": [
+          16,
+          18,
+          10.2
+        ],
+        "axis_into_part": [
+          0,
+          0,
+          -1
+        ],
+        "diameter_mm": 3.3,
+        "depth_mm": 8.2,
+        "nominal_mate_diameter_mm": 3.0,
+        "radial_clearance_mm": 0.15,
+        "bottom_floor_mm": 2
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "crack_or_damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C01-F02",
+      "coupon_id": "C01",
+      "nominal": {
+        "id": "C01-F02",
+        "kind": "blind_round_hole",
+        "centre_top_mm": [
+          32,
+          18,
+          10.2
+        ],
+        "axis_into_part": [
+          0,
+          0,
+          -1
+        ],
+        "diameter_mm": 3.4,
+        "depth_mm": 8.2,
+        "nominal_mate_diameter_mm": 3.0,
+        "radial_clearance_mm": 0.2,
+        "bottom_floor_mm": 2
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "crack_or_damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C01-F03",
+      "coupon_id": "C01",
+      "nominal": {
+        "id": "C01-F03",
+        "kind": "blind_round_hole",
+        "centre_top_mm": [
+          48,
+          18,
+          10.2
+        ],
+        "axis_into_part": [
+          0,
+          0,
+          -1
+        ],
+        "diameter_mm": 3.5,
+        "depth_mm": 8.2,
+        "nominal_mate_diameter_mm": 3.0,
+        "radial_clearance_mm": 0.25,
+        "bottom_floor_mm": 2
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "crack_or_damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C01-F04",
+      "coupon_id": "C01",
+      "nominal": {
+        "id": "C01-F04",
+        "kind": "blind_round_hole",
+        "centre_top_mm": [
+          64,
+          18,
+          10.2
+        ],
+        "axis_into_part": [
+          0,
+          0,
+          -1
+        ],
+        "diameter_mm": 3.6,
+        "depth_mm": 8.2,
+        "nominal_mate_diameter_mm": 3.0,
+        "radial_clearance_mm": 0.3,
+        "bottom_floor_mm": 2
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "crack_or_damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C01-F05",
+      "coupon_id": "C01",
+      "nominal": {
+        "id": "C01-F05",
+        "kind": "blind_round_hole",
+        "centre_top_mm": [
+          80,
+          18,
+          10.2
+        ],
+        "axis_into_part": [
+          0,
+          0,
+          -1
+        ],
+        "diameter_mm": 3.8,
+        "depth_mm": 8.2,
+        "nominal_mate_diameter_mm": 3.0,
+        "radial_clearance_mm": 0.4,
+        "bottom_floor_mm": 2
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "crack_or_damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C03-F01",
+      "coupon_id": "C03",
+      "nominal": {
+        "id": "C03-F01",
+        "kind": "blind_round_hole",
+        "centre_top_mm": [
+          16,
+          18,
+          6.0
+        ],
+        "axis_into_part": [
+          0,
+          0,
+          -1
+        ],
+        "diameter_mm": 2.6999999999999997,
+        "depth_mm": 4.0,
+        "nominal_mate_diameter_mm": 2.4,
+        "radial_clearance_mm": 0.15,
+        "bottom_floor_mm": 2
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "crack_or_damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C03-F02",
+      "coupon_id": "C03",
+      "nominal": {
+        "id": "C03-F02",
+        "kind": "blind_round_hole",
+        "centre_top_mm": [
+          32,
+          18,
+          6.0
+        ],
+        "axis_into_part": [
+          0,
+          0,
+          -1
+        ],
+        "diameter_mm": 2.8,
+        "depth_mm": 4.0,
+        "nominal_mate_diameter_mm": 2.4,
+        "radial_clearance_mm": 0.2,
+        "bottom_floor_mm": 2
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "crack_or_damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C03-F03",
+      "coupon_id": "C03",
+      "nominal": {
+        "id": "C03-F03",
+        "kind": "blind_round_hole",
+        "centre_top_mm": [
+          48,
+          18,
+          6.0
+        ],
+        "axis_into_part": [
+          0,
+          0,
+          -1
+        ],
+        "diameter_mm": 2.9,
+        "depth_mm": 4.0,
+        "nominal_mate_diameter_mm": 2.4,
+        "radial_clearance_mm": 0.25,
+        "bottom_floor_mm": 2
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "crack_or_damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C03-F04",
+      "coupon_id": "C03",
+      "nominal": {
+        "id": "C03-F04",
+        "kind": "blind_round_hole",
+        "centre_top_mm": [
+          64,
+          18,
+          6.0
+        ],
+        "axis_into_part": [
+          0,
+          0,
+          -1
+        ],
+        "diameter_mm": 3.0,
+        "depth_mm": 4.0,
+        "nominal_mate_diameter_mm": 2.4,
+        "radial_clearance_mm": 0.3,
+        "bottom_floor_mm": 2
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "crack_or_damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C03-F05",
+      "coupon_id": "C03",
+      "nominal": {
+        "id": "C03-F05",
+        "kind": "blind_round_hole",
+        "centre_top_mm": [
+          80,
+          18,
+          6.0
+        ],
+        "axis_into_part": [
+          0,
+          0,
+          -1
+        ],
+        "diameter_mm": 3.2,
+        "depth_mm": 4.0,
+        "nominal_mate_diameter_mm": 2.4,
+        "radial_clearance_mm": 0.4,
+        "bottom_floor_mm": 2
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "crack_or_damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C02-F01",
+      "coupon_id": "C02",
+      "nominal": {
+        "id": "C02-F01",
+        "kind": "printed_pin",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "base_centre_mm": [
+          16,
+          14,
+          3
+        ],
+        "diameter_mm": 3.0,
+        "free_length_mm": 8.0
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "crack_or_damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C04-F01",
+      "coupon_id": "C04",
+      "nominal": {
+        "id": "C04-F01",
+        "kind": "printed_pin",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "base_centre_mm": [
+          16,
+          14,
+          3
+        ],
+        "diameter_mm": 2.4,
+        "free_length_mm": 3.7
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "crack_or_damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C05-F01",
+      "coupon_id": "C05",
+      "nominal": {
+        "id": "C05-F01",
+        "kind": "side_entry_M2_nut_pocket",
+        "centre_mm": [
+          16,
+          19,
+          2.35
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "entry_direction": [
+          0,
+          1,
+          0
+        ],
+        "AF_mm": 4.3,
+        "height_mm": 1.9,
+        "nominal_metal_AF_mm": 4,
+        "nominal_metal_thickness_mm": 1.6,
+        "clearance_per_flat_mm": 0.15,
+        "axial_extra_total_mm": 0.3,
+        "through_hole_diameter_mm": 2.4,
+        "pocket_Z_interval_mm": [
+          1.4,
+          3.3
+        ]
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "crack_or_damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C05-F02",
+      "coupon_id": "C05",
+      "nominal": {
+        "id": "C05-F02",
+        "kind": "side_entry_M2_nut_pocket",
+        "centre_mm": [
+          32,
+          19,
+          2.35
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "entry_direction": [
+          0,
+          1,
+          0
+        ],
+        "AF_mm": 4.4,
+        "height_mm": 1.9,
+        "nominal_metal_AF_mm": 4,
+        "nominal_metal_thickness_mm": 1.6,
+        "clearance_per_flat_mm": 0.2,
+        "axial_extra_total_mm": 0.3,
+        "through_hole_diameter_mm": 2.4,
+        "pocket_Z_interval_mm": [
+          1.4,
+          3.3
+        ]
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "crack_or_damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C05-F03",
+      "coupon_id": "C05",
+      "nominal": {
+        "id": "C05-F03",
+        "kind": "side_entry_M2_nut_pocket",
+        "centre_mm": [
+          48,
+          19,
+          2.35
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "entry_direction": [
+          0,
+          1,
+          0
+        ],
+        "AF_mm": 4.5,
+        "height_mm": 1.9,
+        "nominal_metal_AF_mm": 4,
+        "nominal_metal_thickness_mm": 1.6,
+        "clearance_per_flat_mm": 0.25,
+        "axial_extra_total_mm": 0.3,
+        "through_hole_diameter_mm": 2.4,
+        "pocket_Z_interval_mm": [
+          1.4,
+          3.3
+        ]
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "crack_or_damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C05-F04",
+      "coupon_id": "C05",
+      "nominal": {
+        "id": "C05-F04",
+        "kind": "side_entry_M2_nut_pocket",
+        "centre_mm": [
+          64,
+          19,
+          2.35
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "entry_direction": [
+          0,
+          1,
+          0
+        ],
+        "AF_mm": 4.6,
+        "height_mm": 1.9,
+        "nominal_metal_AF_mm": 4,
+        "nominal_metal_thickness_mm": 1.6,
+        "clearance_per_flat_mm": 0.3,
+        "axial_extra_total_mm": 0.3,
+        "through_hole_diameter_mm": 2.4,
+        "pocket_Z_interval_mm": [
+          1.4,
+          3.3
+        ]
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "crack_or_damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C05-F05",
+      "coupon_id": "C05",
+      "nominal": {
+        "id": "C05-F05",
+        "kind": "side_entry_M2_nut_pocket",
+        "centre_mm": [
+          80,
+          19,
+          2.35
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "entry_direction": [
+          0,
+          1,
+          0
+        ],
+        "AF_mm": 4.8,
+        "height_mm": 1.9,
+        "nominal_metal_AF_mm": 4,
+        "nominal_metal_thickness_mm": 1.6,
+        "clearance_per_flat_mm": 0.4,
+        "axial_extra_total_mm": 0.3,
+        "through_hole_diameter_mm": 2.4,
+        "pocket_Z_interval_mm": [
+          1.4,
+          3.3
+        ]
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "crack_or_damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C06-F01",
+      "coupon_id": "C06",
+      "nominal": {
+        "id": "C06-F01",
+        "kind": "magnet_pocket",
+        "centre_top_mm": [
+          16,
+          18,
+          4
+        ],
+        "axis_into_part": [
+          0,
+          0,
+          -1
+        ],
+        "diameter_mm": 3.3,
+        "depth_mm": 1.2,
+        "nominal_magnet_diameter_mm": 3.0,
+        "nominal_magnet_thickness_mm": 1,
+        "radial_clearance_mm": 0.15,
+        "nominal_axial_extra_mm": 0.2,
+        "manufacturer_dim_tolerance_mm": 0.1,
+        "SKU": "S-03-01-N"
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "crack_or_damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C06-F02",
+      "coupon_id": "C06",
+      "nominal": {
+        "id": "C06-F02",
+        "kind": "magnet_pocket",
+        "centre_top_mm": [
+          32,
+          18,
+          4
+        ],
+        "axis_into_part": [
+          0,
+          0,
+          -1
+        ],
+        "diameter_mm": 3.4,
+        "depth_mm": 1.2,
+        "nominal_magnet_diameter_mm": 3.0,
+        "nominal_magnet_thickness_mm": 1,
+        "radial_clearance_mm": 0.2,
+        "nominal_axial_extra_mm": 0.2,
+        "manufacturer_dim_tolerance_mm": 0.1,
+        "SKU": "S-03-01-N"
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "crack_or_damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C06-F03",
+      "coupon_id": "C06",
+      "nominal": {
+        "id": "C06-F03",
+        "kind": "magnet_pocket",
+        "centre_top_mm": [
+          48,
+          18,
+          4
+        ],
+        "axis_into_part": [
+          0,
+          0,
+          -1
+        ],
+        "diameter_mm": 3.5,
+        "depth_mm": 1.2,
+        "nominal_magnet_diameter_mm": 3.0,
+        "nominal_magnet_thickness_mm": 1,
+        "radial_clearance_mm": 0.25,
+        "nominal_axial_extra_mm": 0.2,
+        "manufacturer_dim_tolerance_mm": 0.1,
+        "SKU": "S-03-01-N"
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "crack_or_damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C06-F04",
+      "coupon_id": "C06",
+      "nominal": {
+        "id": "C06-F04",
+        "kind": "magnet_pocket",
+        "centre_top_mm": [
+          64,
+          18,
+          4
+        ],
+        "axis_into_part": [
+          0,
+          0,
+          -1
+        ],
+        "diameter_mm": 3.6,
+        "depth_mm": 1.2,
+        "nominal_magnet_diameter_mm": 3.0,
+        "nominal_magnet_thickness_mm": 1,
+        "radial_clearance_mm": 0.3,
+        "nominal_axial_extra_mm": 0.2,
+        "manufacturer_dim_tolerance_mm": 0.1,
+        "SKU": "S-03-01-N"
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "crack_or_damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C06-F05",
+      "coupon_id": "C06",
+      "nominal": {
+        "id": "C06-F05",
+        "kind": "magnet_pocket",
+        "centre_top_mm": [
+          80,
+          18,
+          4
+        ],
+        "axis_into_part": [
+          0,
+          0,
+          -1
+        ],
+        "diameter_mm": 3.8,
+        "depth_mm": 1.2,
+        "nominal_magnet_diameter_mm": 3.0,
+        "nominal_magnet_thickness_mm": 1,
+        "radial_clearance_mm": 0.4,
+        "nominal_axial_extra_mm": 0.2,
+        "manufacturer_dim_tolerance_mm": 0.1,
+        "SKU": "S-03-01-N"
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "crack_or_damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C06-F06",
+      "coupon_id": "C06",
+      "nominal": {
+        "id": "C06-F06",
+        "kind": "magnet_pocket",
+        "centre_top_mm": [
+          16,
+          34,
+          4
+        ],
+        "axis_into_part": [
+          0,
+          0,
+          -1
+        ],
+        "diameter_mm": 2.3,
+        "depth_mm": 1.2,
+        "nominal_magnet_diameter_mm": 2.0,
+        "nominal_magnet_thickness_mm": 1,
+        "radial_clearance_mm": 0.15,
+        "nominal_axial_extra_mm": 0.2,
+        "manufacturer_dim_tolerance_mm": 0.1,
+        "SKU": "S-02-01-N"
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "crack_or_damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C06-F07",
+      "coupon_id": "C06",
+      "nominal": {
+        "id": "C06-F07",
+        "kind": "magnet_pocket",
+        "centre_top_mm": [
+          32,
+          34,
+          4
+        ],
+        "axis_into_part": [
+          0,
+          0,
+          -1
+        ],
+        "diameter_mm": 2.4,
+        "depth_mm": 1.2,
+        "nominal_magnet_diameter_mm": 2.0,
+        "nominal_magnet_thickness_mm": 1,
+        "radial_clearance_mm": 0.2,
+        "nominal_axial_extra_mm": 0.2,
+        "manufacturer_dim_tolerance_mm": 0.1,
+        "SKU": "S-02-01-N"
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "crack_or_damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C06-F08",
+      "coupon_id": "C06",
+      "nominal": {
+        "id": "C06-F08",
+        "kind": "magnet_pocket",
+        "centre_top_mm": [
+          48,
+          34,
+          4
+        ],
+        "axis_into_part": [
+          0,
+          0,
+          -1
+        ],
+        "diameter_mm": 2.5,
+        "depth_mm": 1.2,
+        "nominal_magnet_diameter_mm": 2.0,
+        "nominal_magnet_thickness_mm": 1,
+        "radial_clearance_mm": 0.25,
+        "nominal_axial_extra_mm": 0.2,
+        "manufacturer_dim_tolerance_mm": 0.1,
+        "SKU": "S-02-01-N"
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "crack_or_damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C06-F09",
+      "coupon_id": "C06",
+      "nominal": {
+        "id": "C06-F09",
+        "kind": "magnet_pocket",
+        "centre_top_mm": [
+          64,
+          34,
+          4
+        ],
+        "axis_into_part": [
+          0,
+          0,
+          -1
+        ],
+        "diameter_mm": 2.6,
+        "depth_mm": 1.2,
+        "nominal_magnet_diameter_mm": 2.0,
+        "nominal_magnet_thickness_mm": 1,
+        "radial_clearance_mm": 0.3,
+        "nominal_axial_extra_mm": 0.2,
+        "manufacturer_dim_tolerance_mm": 0.1,
+        "SKU": "S-02-01-N"
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "crack_or_damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C06-F10",
+      "coupon_id": "C06",
+      "nominal": {
+        "id": "C06-F10",
+        "kind": "magnet_pocket",
+        "centre_top_mm": [
+          80,
+          34,
+          4
+        ],
+        "axis_into_part": [
+          0,
+          0,
+          -1
+        ],
+        "diameter_mm": 2.8,
+        "depth_mm": 1.2,
+        "nominal_magnet_diameter_mm": 2.0,
+        "nominal_magnet_thickness_mm": 1,
+        "radial_clearance_mm": 0.4,
+        "nominal_axial_extra_mm": 0.2,
+        "manufacturer_dim_tolerance_mm": 0.1,
+        "SKU": "S-02-01-N"
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "crack_or_damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C07-F01",
+      "coupon_id": "C07",
+      "nominal": {
+        "id": "C07-F01",
+        "kind": "M2_screw_through_and_head",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "centre_top_mm": [
+          16,
+          19,
+          6
+        ],
+        "through_diameter_mm": 2.3,
+        "head_counterbore_diameter_mm": 4.1,
+        "counterbore_depth_mm": 2.2,
+        "nominal_screw_body_diameter_mm": 2,
+        "nominal_head_diameter_mm": 3.8,
+        "nominal_head_height_mm": 2,
+        "radial_clearance_mm": 0.15
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "crack_or_damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C07-F02",
+      "coupon_id": "C07",
+      "nominal": {
+        "id": "C07-F02",
+        "kind": "M2_screw_through_and_head",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "centre_top_mm": [
+          32,
+          19,
+          6
+        ],
+        "through_diameter_mm": 2.4,
+        "head_counterbore_diameter_mm": 4.2,
+        "counterbore_depth_mm": 2.2,
+        "nominal_screw_body_diameter_mm": 2,
+        "nominal_head_diameter_mm": 3.8,
+        "nominal_head_height_mm": 2,
+        "radial_clearance_mm": 0.2
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "crack_or_damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C07-F03",
+      "coupon_id": "C07",
+      "nominal": {
+        "id": "C07-F03",
+        "kind": "M2_screw_through_and_head",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "centre_top_mm": [
+          48,
+          19,
+          6
+        ],
+        "through_diameter_mm": 2.5,
+        "head_counterbore_diameter_mm": 4.3,
+        "counterbore_depth_mm": 2.2,
+        "nominal_screw_body_diameter_mm": 2,
+        "nominal_head_diameter_mm": 3.8,
+        "nominal_head_height_mm": 2,
+        "radial_clearance_mm": 0.25
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "crack_or_damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C07-F04",
+      "coupon_id": "C07",
+      "nominal": {
+        "id": "C07-F04",
+        "kind": "M2_screw_through_and_head",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "centre_top_mm": [
+          64,
+          19,
+          6
+        ],
+        "through_diameter_mm": 2.6,
+        "head_counterbore_diameter_mm": 4.3999999999999995,
+        "counterbore_depth_mm": 2.2,
+        "nominal_screw_body_diameter_mm": 2,
+        "nominal_head_diameter_mm": 3.8,
+        "nominal_head_height_mm": 2,
+        "radial_clearance_mm": 0.3
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "crack_or_damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C07-F05",
+      "coupon_id": "C07",
+      "nominal": {
+        "id": "C07-F05",
+        "kind": "M2_screw_through_and_head",
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "centre_top_mm": [
+          80,
+          19,
+          6
+        ],
+        "through_diameter_mm": 2.8,
+        "head_counterbore_diameter_mm": 4.6,
+        "counterbore_depth_mm": 2.2,
+        "nominal_screw_body_diameter_mm": 2,
+        "nominal_head_diameter_mm": 3.8,
+        "nominal_head_height_mm": 2,
+        "radial_clearance_mm": 0.4
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "crack_or_damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C08-F01",
+      "coupon_id": "C08",
+      "nominal": {
+        "id": "C08-F01",
+        "kind": "rectangular_blind_socket",
+        "centre_top_mm": [
+          16,
+          18,
+          8.2
+        ],
+        "axis_into_part": [
+          0,
+          0,
+          -1
+        ],
+        "width_X_mm": 10.3,
+        "thickness_Y_mm": 3.3,
+        "depth_mm": 6.2,
+        "nominal_tongue_width_mm": 10,
+        "nominal_tongue_thickness_mm": 3,
+        "clearance_per_side_mm": 0.15
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "crack_or_damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C08-F02",
+      "coupon_id": "C08",
+      "nominal": {
+        "id": "C08-F02",
+        "kind": "rectangular_blind_socket",
+        "centre_top_mm": [
+          32,
+          18,
+          8.2
+        ],
+        "axis_into_part": [
+          0,
+          0,
+          -1
+        ],
+        "width_X_mm": 10.4,
+        "thickness_Y_mm": 3.4,
+        "depth_mm": 6.2,
+        "nominal_tongue_width_mm": 10,
+        "nominal_tongue_thickness_mm": 3,
+        "clearance_per_side_mm": 0.2
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "crack_or_damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C08-F03",
+      "coupon_id": "C08",
+      "nominal": {
+        "id": "C08-F03",
+        "kind": "rectangular_blind_socket",
+        "centre_top_mm": [
+          48,
+          18,
+          8.2
+        ],
+        "axis_into_part": [
+          0,
+          0,
+          -1
+        ],
+        "width_X_mm": 10.5,
+        "thickness_Y_mm": 3.5,
+        "depth_mm": 6.2,
+        "nominal_tongue_width_mm": 10,
+        "nominal_tongue_thickness_mm": 3,
+        "clearance_per_side_mm": 0.25
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "crack_or_damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C08-F04",
+      "coupon_id": "C08",
+      "nominal": {
+        "id": "C08-F04",
+        "kind": "rectangular_blind_socket",
+        "centre_top_mm": [
+          64,
+          18,
+          8.2
+        ],
+        "axis_into_part": [
+          0,
+          0,
+          -1
+        ],
+        "width_X_mm": 10.6,
+        "thickness_Y_mm": 3.6,
+        "depth_mm": 6.2,
+        "nominal_tongue_width_mm": 10,
+        "nominal_tongue_thickness_mm": 3,
+        "clearance_per_side_mm": 0.3
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "crack_or_damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C08-F05",
+      "coupon_id": "C08",
+      "nominal": {
+        "id": "C08-F05",
+        "kind": "rectangular_blind_socket",
+        "centre_top_mm": [
+          80,
+          18,
+          8.2
+        ],
+        "axis_into_part": [
+          0,
+          0,
+          -1
+        ],
+        "width_X_mm": 10.8,
+        "thickness_Y_mm": 3.8,
+        "depth_mm": 6.2,
+        "nominal_tongue_width_mm": 10,
+        "nominal_tongue_thickness_mm": 3,
+        "clearance_per_side_mm": 0.4
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "crack_or_damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C09-F01",
+      "coupon_id": "C09",
+      "nominal": {
+        "id": "C09-F01",
+        "kind": "rectangular_tongue",
+        "bounds_mm": [
+          [
+            13,
+            15,
+            3
+          ],
+          [
+            23,
+            18,
+            9
+          ]
+        ],
+        "width_X_mm": 10,
+        "thickness_Y_mm": 3,
+        "free_length_mm": 6,
+        "axis": [
+          0,
+          0,
+          1
+        ]
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "crack_or_damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C10-F01",
+      "coupon_id": "C10",
+      "nominal": {
+        "id": "C10-F01",
+        "kind": "visible_seam_slit",
+        "centre_mm": [
+          18,
+          19.5,
+          5
+        ],
+        "gap_total_mm": 0.15,
+        "depth_mm": 3,
+        "length_mm": 13,
+        "bottom_floor_mm": 2,
+        "definition": "TOTAL face-to-face gap, not radial/per-side clearance"
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "crack_or_damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C10-F02",
+      "coupon_id": "C10",
+      "nominal": {
+        "id": "C10-F02",
+        "kind": "visible_seam_slit",
+        "centre_mm": [
+          34,
+          19.5,
+          5
+        ],
+        "gap_total_mm": 0.2,
+        "depth_mm": 3,
+        "length_mm": 13,
+        "bottom_floor_mm": 2,
+        "definition": "TOTAL face-to-face gap, not radial/per-side clearance"
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "crack_or_damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C10-F03",
+      "coupon_id": "C10",
+      "nominal": {
+        "id": "C10-F03",
+        "kind": "visible_seam_slit",
+        "centre_mm": [
+          50,
+          19.5,
+          5
+        ],
+        "gap_total_mm": 0.25,
+        "depth_mm": 3,
+        "length_mm": 13,
+        "bottom_floor_mm": 2,
+        "definition": "TOTAL face-to-face gap, not radial/per-side clearance"
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "crack_or_damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C10-F04",
+      "coupon_id": "C10",
+      "nominal": {
+        "id": "C10-F04",
+        "kind": "visible_seam_slit",
+        "centre_mm": [
+          66,
+          19.5,
+          5
+        ],
+        "gap_total_mm": 0.3,
+        "depth_mm": 3,
+        "length_mm": 13,
+        "bottom_floor_mm": 2,
+        "definition": "TOTAL face-to-face gap, not radial/per-side clearance"
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "crack_or_damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C10-F05",
+      "coupon_id": "C10",
+      "nominal": {
+        "id": "C10-F05",
+        "kind": "visible_seam_slit",
+        "centre_mm": [
+          82,
+          19.5,
+          5
+        ],
+        "gap_total_mm": 0.4,
+        "depth_mm": 3,
+        "length_mm": 13,
+        "bottom_floor_mm": 2,
+        "definition": "TOTAL face-to-face gap, not radial/per-side clearance"
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "crack_or_damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C11-F01",
+      "coupon_id": "C11",
+      "nominal": {
+        "id": "C11-F01",
+        "kind": "paint_measurement_zone",
+        "rectangle_XY_mm": [
+          [
+            16,
+            13
+          ],
+          [
+            30,
+            34
+          ]
+        ],
+        "nominal_thickness_mm": 3,
+        "intended_finish": "masked bare control",
+        "measure_points_XY_mm": [
+          [
+            19,
+            18
+          ],
+          [
+            23,
+            24
+          ],
+          [
+            27,
+            30
+          ]
+        ]
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "crack_or_damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C11-F02",
+      "coupon_id": "C11",
+      "nominal": {
+        "id": "C11-F02",
+        "kind": "paint_measurement_zone",
+        "rectangle_XY_mm": [
+          [
+            34,
+            13
+          ],
+          [
+            48,
+            34
+          ]
+        ],
+        "nominal_thickness_mm": 3,
+        "intended_finish": "primer only",
+        "measure_points_XY_mm": [
+          [
+            37,
+            18
+          ],
+          [
+            41,
+            24
+          ],
+          [
+            45,
+            30
+          ]
+        ]
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "crack_or_damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C11-F03",
+      "coupon_id": "C11",
+      "nominal": {
+        "id": "C11-F03",
+        "kind": "paint_measurement_zone",
+        "rectangle_XY_mm": [
+          [
+            52,
+            13
+          ],
+          [
+            66,
+            34
+          ]
+        ],
+        "nominal_thickness_mm": 3,
+        "intended_finish": "primer + color + clear",
+        "measure_points_XY_mm": [
+          [
+            55,
+            18
+          ],
+          [
+            59,
+            24
+          ],
+          [
+            63,
+            30
+          ]
+        ]
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "crack_or_damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C12-F01",
+      "coupon_id": "C12",
+      "nominal": {
+        "id": "C12-F01",
+        "kind": "thin_wall_challenge",
+        "bounds_mm": [
+          [
+            15.85,
+            14,
+            3
+          ],
+          [
+            16.15,
+            22,
+            11
+          ]
+        ],
+        "thickness_X_mm": 0.3,
+        "free_height_mm": 8,
+        "length_Y_mm": 8
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "crack_or_damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C12-F02",
+      "coupon_id": "C12",
+      "nominal": {
+        "id": "C12-F02",
+        "kind": "thin_wall_challenge",
+        "bounds_mm": [
+          [
+            25.8,
+            14,
+            3
+          ],
+          [
+            26.2,
+            22,
+            11
+          ]
+        ],
+        "thickness_X_mm": 0.4,
+        "free_height_mm": 8,
+        "length_Y_mm": 8
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "crack_or_damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C12-F03",
+      "coupon_id": "C12",
+      "nominal": {
+        "id": "C12-F03",
+        "kind": "thin_wall_challenge",
+        "bounds_mm": [
+          [
+            35.75,
+            14,
+            3
+          ],
+          [
+            36.25,
+            22,
+            11
+          ]
+        ],
+        "thickness_X_mm": 0.5,
+        "free_height_mm": 8,
+        "length_Y_mm": 8
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "crack_or_damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C12-F04",
+      "coupon_id": "C12",
+      "nominal": {
+        "id": "C12-F04",
+        "kind": "thin_wall_challenge",
+        "bounds_mm": [
+          [
+            45.7,
+            14,
+            3
+          ],
+          [
+            46.3,
+            22,
+            11
+          ]
+        ],
+        "thickness_X_mm": 0.6,
+        "free_height_mm": 8,
+        "length_Y_mm": 8
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "crack_or_damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C12-F05",
+      "coupon_id": "C12",
+      "nominal": {
+        "id": "C12-F05",
+        "kind": "thin_wall_challenge",
+        "bounds_mm": [
+          [
+            55.6,
+            14,
+            3
+          ],
+          [
+            56.4,
+            22,
+            11
+          ]
+        ],
+        "thickness_X_mm": 0.8,
+        "free_height_mm": 8,
+        "length_Y_mm": 8
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "crack_or_damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C12-F06",
+      "coupon_id": "C12",
+      "nominal": {
+        "id": "C12-F06",
+        "kind": "thin_wall_challenge",
+        "bounds_mm": [
+          [
+            65.5,
+            14,
+            3
+          ],
+          [
+            66.5,
+            22,
+            11
+          ]
+        ],
+        "thickness_X_mm": 1.0,
+        "free_height_mm": 8,
+        "length_Y_mm": 8
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "crack_or_damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C12-F07",
+      "coupon_id": "C12",
+      "nominal": {
+        "id": "C12-F07",
+        "kind": "thin_wall_challenge",
+        "bounds_mm": [
+          [
+            75.4,
+            14,
+            3
+          ],
+          [
+            76.6,
+            22,
+            11
+          ]
+        ],
+        "thickness_X_mm": 1.2,
+        "free_height_mm": 8,
+        "length_Y_mm": 8
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "crack_or_damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C12-F08",
+      "coupon_id": "C12",
+      "nominal": {
+        "id": "C12-F08",
+        "kind": "thin_wall_challenge",
+        "bounds_mm": [
+          [
+            85.25,
+            14,
+            3
+          ],
+          [
+            86.75,
+            22,
+            11
+          ]
+        ],
+        "thickness_X_mm": 1.5,
+        "free_height_mm": 8,
+        "length_Y_mm": 8
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "crack_or_damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C12-F09",
+      "coupon_id": "C12",
+      "nominal": {
+        "id": "C12-F09",
+        "kind": "thin_column_challenge",
+        "base_centre_mm": [
+          20,
+          33,
+          3
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "diameter_mm": 0.8,
+        "free_height_mm": 6
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "crack_or_damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C12-F10",
+      "coupon_id": "C12",
+      "nominal": {
+        "id": "C12-F10",
+        "kind": "thin_column_challenge",
+        "base_centre_mm": [
+          36,
+          33,
+          3
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "diameter_mm": 1.0,
+        "free_height_mm": 6
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "crack_or_damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C12-F11",
+      "coupon_id": "C12",
+      "nominal": {
+        "id": "C12-F11",
+        "kind": "thin_column_challenge",
+        "base_centre_mm": [
+          52,
+          33,
+          3
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "diameter_mm": 1.2,
+        "free_height_mm": 6
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "crack_or_damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C12-F12",
+      "coupon_id": "C12",
+      "nominal": {
+        "id": "C12-F12",
+        "kind": "thin_column_challenge",
+        "base_centre_mm": [
+          68,
+          33,
+          3
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "diameter_mm": 1.5,
+        "free_height_mm": 6
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "crack_or_damage": null,
+      "notes": null
+    },
+    {
+      "feature_id": "C12-F13",
+      "coupon_id": "C12",
+      "nominal": {
+        "id": "C12-F13",
+        "kind": "thin_column_challenge",
+        "base_centre_mm": [
+          84,
+          33,
+          3
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "diameter_mm": 2.0,
+        "free_height_mm": 6
+      },
+      "actual_measurements": [],
+      "fit_result": null,
+      "crack_or_damage": null,
+      "notes": null
+    }
+  ]
+}

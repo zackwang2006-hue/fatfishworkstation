@@ -1,0 +1,73 @@
+{
+  "revision": "S2 adjustable-foot support concept, not released for manufacture",
+  "coordinates": "millimetres; original character soles near z=0; x right, y rear",
+  "base": {
+    "width": 130,
+    "depth": 120,
+    "center_y": 10,
+    "corner_radius": 12,
+    "top_z": 0,
+    "upper_bottom_z": -8,
+    "cover_bottom_z": -10,
+    "ground_z": -13
+  },
+  "pads": {
+    "radius": 5,
+    "height": 2,
+    "centers_xy": [
+      [
+        -55,
+        -40
+      ],
+      [
+        55,
+        -40
+      ],
+      [
+        -55,
+        60
+      ],
+      [
+        55,
+        60
+      ]
+    ],
+    "adjustment_range_mm": [
+      -0.5,
+      0.5
+    ],
+    "levelling": "Four M3 threaded feet in captive hex-nut references, nominally level; require actual adjustment and contact check"
+  },
+  "ballast": {
+    "width": 106,
+    "depth": 86,
+    "thickness": 3.2,
+    "center_y": 10,
+    "bottom_z": -7.2,
+    "density_g_cm3": 7.9
+  },
+  "spine": {
+    "width": 16,
+    "thickness": 3,
+    "front_y": 42,
+    "bottom_z": 0,
+    "top_z": 112,
+    "density_g_cm3": 7.9,
+    "character_mount_z": [
+      94,
+      106
+    ]
+  },
+  "densities_assumed_g_cm3": {
+    "polymer": 1.15,
+    "aluminium": 2.7,
+    "rubber": 1.15
+  },
+  "material_reference": "Outokumpu Core 304 data: density7.9g/cm3, E200GPa; not a confirmed purchased grade",
+  "character_interface": "Two M3 rear connections to a future internal load frame; not to unsupported decorative skirt skin. Interface not yet engineered into the character.",
+  "limits": [
+    "User has authorized evaluation of a support stand; the speaker remains inside the character body.",
+    "S1 is an actual CAD concept, not a completed tested assembly.",
+    "Screw threads, compliant pads, tolerance stack, vibration, cosmetics and final internal chassis remain to be verified."
+  ]
+}

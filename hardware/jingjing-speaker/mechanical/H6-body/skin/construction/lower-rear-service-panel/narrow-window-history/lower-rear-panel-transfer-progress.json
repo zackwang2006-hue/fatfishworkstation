@@ -1,0 +1,118 @@
+{
+  "status": "LOWER_REAR_PANEL_SPLIT_INTERMEDIATE_NOT_YET_CONNECTED",
+  "sources": [
+    {
+      "path": "C:\\FatFishWorkstation\\hardware\\jingjing-speaker\\mechanical\\H6-body\\joints\\output\\H6_skirt_direct_print_candidate.stl",
+      "sha256": "f96e7e15c870dd39406ccfcadd2800acb5f0f8879447e24f28a4998a5313abeb"
+    },
+    {
+      "path": "C:\\FatFishWorkstation\\hardware\\jingjing-speaker\\mechanical\\H6-body\\joints\\output\\H6_curved_cover_thermal_side_relief.stl",
+      "sha256": "98ceab8d7460ce3ed6f74b899af9e70a3ac252472660eecfd4bea032dfe95364"
+    },
+    {
+      "path": "C:\\FatFishWorkstation\\hardware\\jingjing-speaker\\mechanical\\H6-body\\support\\output\\S4_05_hidden_upper_fork.stl",
+      "sha256": "e25d81f1495d333bd5e271fc6ee89940c624789f570f5583a72db4fde3ef1743"
+    },
+    {
+      "path": "C:\\FatFishWorkstation\\hardware\\jingjing-speaker\\mechanical\\H6-body\\joints\\construction\\skirt-stand-service\\actual_fork_rearward_60mm_negative.stl",
+      "sha256": "c7241fb5f21530b29a8d02183ceeb710afe16b6a66f1970564f99e5c0e279ecd"
+    }
+  ],
+  "outer_roi_mm": [
+    [
+      -25.4,
+      23.4,
+      71.9
+    ],
+    [
+      25.4,
+      70,
+      90.4
+    ]
+  ],
+  "panel_roi_mm": [
+    [
+      -25.1,
+      23.7,
+      72.2
+    ],
+    [
+      25.1,
+      70,
+      90.1
+    ]
+  ],
+  "nominal_split_gap_mm": 0.3,
+  "original_panel_volume_mm3": 4400.707320439879,
+  "panel_after_motion_clearance_mm3": 4099.637590344457,
+  "fixed_skirt_volume_mm3": 69518.91866144833,
+  "cuts": [
+    {
+      "obstacle": "C:\\FatFishWorkstation\\hardware\\jingjing-speaker\\mechanical\\H6-body\\internals\\PCB_MainPower.stl",
+      "sha256": "c40e305666196dfdd8a041410896580310660b92674af7b80500253aa7f05350",
+      "removed_panel_volume_mm3": 0.14636826507383668,
+      "relative_Y_sweep_mm": -50,
+      "clearance_mm": 0.1
+    },
+    {
+      "obstacle": "C:\\FatFishWorkstation\\hardware\\jingjing-speaker\\mechanical\\H6-body\\internals\\ENV_MainPower_SW4.stl",
+      "sha256": "107dc6bfe7b4185605a32ddfa3774b7b702bfacebe1bcf4144e5bb453a9a51df",
+      "removed_panel_volume_mm3": 0.018736046238117837,
+      "relative_Y_sweep_mm": -50,
+      "clearance_mm": 0.1
+    },
+    {
+      "obstacle": "C:\\FatFishWorkstation\\hardware\\jingjing-speaker\\mechanical\\H6-body\\internals\\H6_01_carrier_with_leg_keys.stl",
+      "sha256": "97750ad19d61ff6e7acfbf18854f3f32b64ccf0b67efcc1d94319df484b63fc5",
+      "removed_panel_volume_mm3": 1.174491677257679,
+      "relative_Y_sweep_mm": -50,
+      "clearance_mm": 0.1
+    },
+    {
+      "obstacle": "C:\\FatFishWorkstation\\hardware\\jingjing-speaker\\mechanical\\H6-body\\support\\output\\S4_05_hidden_upper_fork.stl",
+      "sha256": "e25d81f1495d333bd5e271fc6ee89940c624789f570f5583a72db4fde3ef1743",
+      "removed_panel_volume_mm3": 298.3776413475896,
+      "relative_Y_sweep_mm": -50,
+      "clearance_mm": 0.1
+    },
+    {
+      "obstacle": "C:\\FatFishWorkstation\\hardware\\jingjing-speaker\\mechanical\\H5-body\\skin\\output\\H5_removable_curved_bezel.stl",
+      "sha256": "704a14aaa1559ac82d9e9ce735d6e5a89693c5bed14355e39704b71414795fa3",
+      "removed_panel_volume_mm3": 1.352493070206305,
+      "relative_Y_sweep_mm": -50,
+      "clearance_mm": 0.1
+    }
+  ],
+  "panel_components": [
+    {
+      "id": 0,
+      "path": "construction\\lower-rear-service-panel\\panel_component_000.stl",
+      "volume_mm3": 4099.637590344457,
+      "closed": true,
+      "bounds_mm": [
+        [
+          -25.1,
+          23.7,
+          72.2
+        ],
+        [
+          25.1,
+          45.17198944091797,
+          88.58348846435547
+        ]
+      ],
+      "nearest_cover_distance_mm": 0.0,
+      "panel_point_mm": [
+        -10.530899047851562,
+        34.64315414428711,
+        87.5
+      ],
+      "cover_point_mm": [
+        -10.530899047851562,
+        34.64315414428711,
+        87.5
+      ]
+    }
+  ],
+  "preservation": "Actual original rear skirt solid clipped, not rebuilt or widened. All original source material outside selected rear service seam retained."
+}

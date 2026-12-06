@@ -1,0 +1,1612 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-05",
+  "stage": "H0 facts and H1 design inputs",
+  "not_a_complete_schematic": true,
+  "not_a_native_eda_netlist": true,
+  "erc_drc_performed": false,
+  "physical_performance_measured": false,
+  "source_manifest": "../sources/source-manifest.json",
+  "pin_number_convention": "package pad number; MCU GPIO recorded separately; PDF pages 1-based",
+  "components": [
+    {
+      "ref": "U_MCU",
+      "mpn": "ESP32-S3-WROOM-1-N16R8",
+      "lcsc_code": "C2913202",
+      "product_url": "https://www.lcsc.com/product-detail/C2913202.html",
+      "package": "18 x 25.5 x 3.1 mm PCB antenna module; 40 perimeter pads + GND EP",
+      "pins": [
+        {
+          "number": "1",
+          "name": "GND"
+        },
+        {
+          "number": "2",
+          "name": "3V3"
+        },
+        {
+          "number": "3",
+          "name": "EN"
+        },
+        {
+          "number": "4",
+          "name": "GPIO4"
+        },
+        {
+          "number": "5",
+          "name": "GPIO5"
+        },
+        {
+          "number": "6",
+          "name": "GPIO6"
+        },
+        {
+          "number": "7",
+          "name": "GPIO7"
+        },
+        {
+          "number": "8",
+          "name": "GPIO15"
+        },
+        {
+          "number": "9",
+          "name": "GPIO16"
+        },
+        {
+          "number": "10",
+          "name": "GPIO17"
+        },
+        {
+          "number": "11",
+          "name": "GPIO18"
+        },
+        {
+          "number": "12",
+          "name": "GPIO8"
+        },
+        {
+          "number": "13",
+          "name": "GPIO19_USB_D-"
+        },
+        {
+          "number": "14",
+          "name": "GPIO20_USB_D+"
+        },
+        {
+          "number": "15",
+          "name": "GPIO3"
+        },
+        {
+          "number": "16",
+          "name": "GPIO46"
+        },
+        {
+          "number": "17",
+          "name": "GPIO9"
+        },
+        {
+          "number": "18",
+          "name": "GPIO10"
+        },
+        {
+          "number": "19",
+          "name": "GPIO11"
+        },
+        {
+          "number": "20",
+          "name": "GPIO12"
+        },
+        {
+          "number": "21",
+          "name": "GPIO13"
+        },
+        {
+          "number": "22",
+          "name": "GPIO14"
+        },
+        {
+          "number": "23",
+          "name": "GPIO21"
+        },
+        {
+          "number": "24",
+          "name": "GPIO47"
+        },
+        {
+          "number": "25",
+          "name": "GPIO48"
+        },
+        {
+          "number": "26",
+          "name": "GPIO45"
+        },
+        {
+          "number": "27",
+          "name": "GPIO0"
+        },
+        {
+          "number": "28",
+          "name": "GPIO35"
+        },
+        {
+          "number": "29",
+          "name": "GPIO36"
+        },
+        {
+          "number": "30",
+          "name": "GPIO37"
+        },
+        {
+          "number": "31",
+          "name": "GPIO38"
+        },
+        {
+          "number": "32",
+          "name": "GPIO39"
+        },
+        {
+          "number": "33",
+          "name": "GPIO40"
+        },
+        {
+          "number": "34",
+          "name": "GPIO41"
+        },
+        {
+          "number": "35",
+          "name": "GPIO42"
+        },
+        {
+          "number": "36",
+          "name": "RXD0_GPIO44"
+        },
+        {
+          "number": "37",
+          "name": "TXD0_GPIO43"
+        },
+        {
+          "number": "38",
+          "name": "GPIO2"
+        },
+        {
+          "number": "39",
+          "name": "GPIO1"
+        },
+        {
+          "number": "40",
+          "name": "GND"
+        },
+        {
+          "number": "41",
+          "name": "GND_EPAD"
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "esp32-s3-wroom-1-datasheet",
+          "pdf_pages_1_based": [
+            3,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            27
+          ]
+        }
+      ],
+      "power_domains": [
+        {
+          "pins": [
+            "2"
+          ],
+          "name": "3V3",
+          "operating_V": [
+            3.0,
+            3.6
+          ],
+          "design_net": "3V3_DIG"
+        }
+      ],
+      "unavailable_gpios": [
+        35,
+        36,
+        37
+      ],
+      "strapping_gpios": [
+        0,
+        3,
+        45,
+        46
+      ],
+      "design_note": "N16R8 has 16 MB flash and 8 MB Octal PSRAM. GPIO numbers are not module pad numbers. Preserve EN, BOOT, USB and UART recovery."
+    },
+    {
+      "ref": "U_ADC",
+      "mpn": "ES7210",
+      "lcsc_code": "C365743",
+      "product_url": "https://www.lcsc.com/product-detail/C365743.html",
+      "package": "QFN-32 4 x 4 mm, pitch 0.4 mm, EP nominal 2.8 x 2.8 mm",
+      "pins": [
+        {
+          "number": "1",
+          "name": "AD0"
+        },
+        {
+          "number": "2",
+          "name": "AD1"
+        },
+        {
+          "number": "3",
+          "name": "CDATA"
+        },
+        {
+          "number": "4",
+          "name": "CCLK"
+        },
+        {
+          "number": "5",
+          "name": "MCLK"
+        },
+        {
+          "number": "6",
+          "name": "VDDP"
+        },
+        {
+          "number": "7",
+          "name": "VDDD"
+        },
+        {
+          "number": "8",
+          "name": "GNDD"
+        },
+        {
+          "number": "9",
+          "name": "SCLK"
+        },
+        {
+          "number": "10",
+          "name": "LRCK"
+        },
+        {
+          "number": "11",
+          "name": "SDOUT1_TDMOUT"
+        },
+        {
+          "number": "12",
+          "name": "SDOUT2_TDMIN"
+        },
+        {
+          "number": "13",
+          "name": "INT"
+        },
+        {
+          "number": "14",
+          "name": "DMIC_CLK"
+        },
+        {
+          "number": "15",
+          "name": "MIC1N"
+        },
+        {
+          "number": "16",
+          "name": "MIC1P_DMIC_SDA"
+        },
+        {
+          "number": "17",
+          "name": "REFP12"
+        },
+        {
+          "number": "18",
+          "name": "REFQ12"
+        },
+        {
+          "number": "19",
+          "name": "MIC2P"
+        },
+        {
+          "number": "20",
+          "name": "MIC2N"
+        },
+        {
+          "number": "21",
+          "name": "GNDA"
+        },
+        {
+          "number": "22",
+          "name": "VDDA"
+        },
+        {
+          "number": "23",
+          "name": "VDDM"
+        },
+        {
+          "number": "24",
+          "name": "MICBIAS12"
+        },
+        {
+          "number": "25",
+          "name": "REFQM"
+        },
+        {
+          "number": "26",
+          "name": "MICBIAS34"
+        },
+        {
+          "number": "27",
+          "name": "MIC4N"
+        },
+        {
+          "number": "28",
+          "name": "MIC4P"
+        },
+        {
+          "number": "29",
+          "name": "REFP34"
+        },
+        {
+          "number": "30",
+          "name": "REFQ34"
+        },
+        {
+          "number": "31",
+          "name": "MIC3P_DMIC_SDA"
+        },
+        {
+          "number": "32",
+          "name": "MIC3N"
+        },
+        {
+          "number": "33",
+          "name": "E_GND"
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "es7210-rev22-datasheet",
+          "pdf_pages_1_based": [
+            2,
+            4,
+            5,
+            6,
+            7,
+            8,
+            10
+          ]
+        },
+        {
+          "source_id": "korvo-2-v3.1.2-schematic",
+          "pdf_pages_1_based": [
+            4
+          ]
+        }
+      ],
+      "power_domains": [
+        {
+          "pins": [
+            "6"
+          ],
+          "name": "VDDP_IO",
+          "operating_V": [
+            1.6,
+            3.6
+          ],
+          "design_net": "3V3_AUDIO"
+        },
+        {
+          "pins": [
+            "7"
+          ],
+          "name": "VDDD_core",
+          "operating_V": [
+            1.6,
+            3.6
+          ],
+          "design_net": "3V3_AUDIO"
+        },
+        {
+          "pins": [
+            "22",
+            "23"
+          ],
+          "name": "VDDA_VDDM_analog",
+          "operating_V": [
+            1.6,
+            3.6
+          ],
+          "design_net": "3V3_AUDIO"
+        }
+      ],
+      "i2c_address_7bit": "0x40",
+      "address_straps": {
+        "AD0": "10k to GND",
+        "AD1": "10k to GND"
+      },
+      "power_sequence": [
+        "VDDP and VDDD on/off within 10 ms",
+        "VDDD on whenever VDDA on",
+        "Prefer supplies on, low power via registers, then stop clock",
+        "VDDD 3.3 V +/-10% above 24 kHz single-speed or 48 kHz double-speed"
+      ],
+      "design_note": "EP number 33 comes from Korvo reference symbol; manufacturer pin table enumerates 1-32. Check land pattern separately. AEC analog input is MIC3P31/MIC3N32, not a microphone supply."
+    },
+    {
+      "ref": "U_DAC",
+      "mpn": "ES8311",
+      "lcsc_code": "C962342",
+      "product_url": "https://www.lcsc.com/product-detail/C962342.html",
+      "package": "QFN-20 3 x 3 mm, pitch 0.4 mm, EP nominal 1.7 x 1.7 mm",
+      "pins": [
+        {
+          "number": "1",
+          "name": "CCLK"
+        },
+        {
+          "number": "2",
+          "name": "MCLK"
+        },
+        {
+          "number": "3",
+          "name": "PVDD"
+        },
+        {
+          "number": "4",
+          "name": "DVDD"
+        },
+        {
+          "number": "5",
+          "name": "DGND"
+        },
+        {
+          "number": "6",
+          "name": "SCLK_DMIC_SCL"
+        },
+        {
+          "number": "7",
+          "name": "ASDOUT"
+        },
+        {
+          "number": "8",
+          "name": "LRCK"
+        },
+        {
+          "number": "9",
+          "name": "DSDIN"
+        },
+        {
+          "number": "10",
+          "name": "AGND"
+        },
+        {
+          "number": "11",
+          "name": "AVDD"
+        },
+        {
+          "number": "12",
+          "name": "OUTP"
+        },
+        {
+          "number": "13",
+          "name": "OUTN"
+        },
+        {
+          "number": "14",
+          "name": "DACVREF"
+        },
+        {
+          "number": "15",
+          "name": "ADCVREF"
+        },
+        {
+          "number": "16",
+          "name": "VMID"
+        },
+        {
+          "number": "17",
+          "name": "MIC1N"
+        },
+        {
+          "number": "18",
+          "name": "MIC1P_DMIC_SDA"
+        },
+        {
+          "number": "19",
+          "name": "CDATA"
+        },
+        {
+          "number": "20",
+          "name": "CE"
+        },
+        {
+          "number": "21",
+          "name": "GND_EPAD"
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "es8311-rev10-datasheet",
+          "pdf_pages_1_based": [
+            6,
+            8,
+            11,
+            30
+          ]
+        },
+        {
+          "source_id": "korvo-2-v3.1.2-schematic",
+          "pdf_pages_1_based": [
+            4
+          ]
+        }
+      ],
+      "power_domains": [
+        {
+          "pins": [
+            "3",
+            "4"
+          ],
+          "name": "PVDD_IO_DVDD_core",
+          "operating_V": [
+            1.6,
+            3.6
+          ],
+          "design_net": "3V3_AUDIO"
+        },
+        {
+          "pins": [
+            "11"
+          ],
+          "name": "AVDD",
+          "operating_V": [
+            1.7,
+            3.6
+          ],
+          "design_net": "3V3_AUDIO"
+        }
+      ],
+      "i2c_address_7bit": "0x18",
+      "address_straps": {
+        "CE": "10k to GND"
+      },
+      "design_note": "EP number 21 from Korvo symbol. OUTP12/OUTN13 are differential analog output. Disable unused ADC in registers; Korvo ties MIC1P18 and MIC1N17 to ground."
+    },
+    {
+      "ref": "U_PA",
+      "mpn": "PAM8302AADCR",
+      "lcsc_code": "C112137",
+      "product_url": "https://www.lcsc.com/product-detail/C112137.html",
+      "package": "SO-8 (LCSC calls SOP-8)",
+      "pins": [
+        {
+          "number": "1",
+          "name": "SD_N"
+        },
+        {
+          "number": "2",
+          "name": "NC"
+        },
+        {
+          "number": "3",
+          "name": "IN+"
+        },
+        {
+          "number": "4",
+          "name": "IN-"
+        },
+        {
+          "number": "5",
+          "name": "VO+"
+        },
+        {
+          "number": "6",
+          "name": "VDD"
+        },
+        {
+          "number": "7",
+          "name": "GND"
+        },
+        {
+          "number": "8",
+          "name": "VO-"
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "pam8302a-datasheet",
+          "pdf_pages_1_based": [
+            1,
+            2,
+            3,
+            7,
+            8,
+            9
+          ]
+        }
+      ],
+      "power_domains": [
+        {
+          "pins": [
+            "6"
+          ],
+          "name": "VDD",
+          "operating_V": [
+            2.0,
+            5.5
+          ],
+          "design_net": "5V_SYS_PROTECTED"
+        }
+      ],
+      "status": "preferred_PA_replacement",
+      "logic": {
+        "SD_N_low_max_V": 0.4,
+        "SD_N_high_min_V": 1.2
+      },
+      "reference_design": {
+        "input_cap_each_F": 1e-07,
+        "supply_near_pin_F": [
+          1e-06,
+          1e-05
+        ],
+        "gain_dB_typ": 23.5,
+        "gain_equation_dB": "20*log10(150000/(10000+R_external))",
+        "enable_delay_ms_typ": 10
+      },
+      "output": {
+        "load_ohm": 4,
+        "supply_V": 5,
+        "power_W_at_1pct_THD_min": 1.8,
+        "power_W_at_1pct_THD_typ": 2.0,
+        "power_W_at_10pct_THD_typ": 2.5
+      },
+      "design_note": "Absolute 6.0 V rating is at NO input signal, not operating allowance. No pin-2 bypass capacitor. BTL speaker between pins5/8, neither to ground. Input resistors from NS4150 cannot be reused unchanged."
+    },
+    {
+      "ref": "MIC_L_MIC_R",
+      "mpn": "ZTS6216",
+      "lcsc_code": "C481302",
+      "product_url": "https://www.lcsc.com/product-detail/C481302.html",
+      "package": "2.75 x 1.85 x 1.00 mm top-port MEMS; land pattern unresolved",
+      "pins": [
+        {
+          "number": "1",
+          "name": "OUT"
+        },
+        {
+          "number": "2",
+          "name": "GND"
+        },
+        {
+          "number": "3",
+          "name": "GND"
+        },
+        {
+          "number": "4",
+          "name": "VDD"
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "zts6216-datasheet",
+          "pdf_pages_1_based": [
+            1,
+            2,
+            3,
+            6,
+            7
+          ]
+        }
+      ],
+      "power_domains": [
+        {
+          "pins": [
+            "4"
+          ],
+          "name": "VDD",
+          "operating_V": [
+            1.5,
+            3.6
+          ],
+          "design_net": "MIC_VDD_SWITCHED"
+        }
+      ],
+      "status": "conditional_pending_footprint_review",
+      "sensitivity_dBV_per_Pa_typ": -38,
+      "SNR_dBA_typ": 65,
+      "supply_current_uA_typ": 120,
+      "supply_current_uA_max": 150,
+      "design_note": "Korvo mic has opposite pins1/4. ZTS top port must face acoustic hole. Datasheet p7 mentions different model ZTS6117 and PCB sound hole: do not freeze footprint from this text. Manufacturer warns against Class 2 dielectrics near mic."
+    },
+    {
+      "ref": "U_BUCK",
+      "mpn": "TLV62569DBVR",
+      "lcsc_code": "C141836",
+      "product_url": "https://www.lcsc.com/product-detail/C141836.html",
+      "package": "DBV SOT-23-5",
+      "pins": [
+        {
+          "number": "1",
+          "name": "EN"
+        },
+        {
+          "number": "2",
+          "name": "GND"
+        },
+        {
+          "number": "3",
+          "name": "SW"
+        },
+        {
+          "number": "4",
+          "name": "VIN"
+        },
+        {
+          "number": "5",
+          "name": "FB"
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "tlv62569-datasheet",
+          "pdf_pages_1_based": [
+            3,
+            4
+          ]
+        }
+      ],
+      "power_domains": [
+        {
+          "pins": [
+            "4"
+          ],
+          "name": "VIN",
+          "operating_V": [
+            2.5,
+            5.5
+          ],
+          "design_net": "5V_SYS_PROTECTED"
+        }
+      ],
+      "design_note": "2 A buck candidate for 3V3_DIG. DBV5 has no PG pin; do not copy P6 variant symbol. Inductor/feedback/capacitance selection remains H1, not complete power stage."
+    },
+    {
+      "ref": "U_AUDIO_LDO",
+      "mpn": "LP5907MFX-3.3/NOPB",
+      "lcsc_code": "C80670",
+      "product_url": "https://www.lcsc.com/product-detail/C80670.html",
+      "package": "DBV SOT-23-5",
+      "pins": [
+        {
+          "number": "1",
+          "name": "IN"
+        },
+        {
+          "number": "2",
+          "name": "GND"
+        },
+        {
+          "number": "3",
+          "name": "EN"
+        },
+        {
+          "number": "4",
+          "name": "NC"
+        },
+        {
+          "number": "5",
+          "name": "OUT"
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "lp5907-datasheet",
+          "pdf_pages_1_based": [
+            1,
+            3,
+            4,
+            5,
+            11,
+            12
+          ]
+        }
+      ],
+      "power_domains": [
+        {
+          "pins": [
+            "1"
+          ],
+          "name": "IN",
+          "operating_V": [
+            2.2,
+            5.5
+          ],
+          "design_net": "5V_SYS_PROTECTED"
+        },
+        {
+          "pins": [
+            "5"
+          ],
+          "name": "OUT",
+          "nominal_V": 3.3,
+          "maximum_current_A": 0.25,
+          "design_net": "3V3_AUDIO"
+        }
+      ],
+      "design_note": "Use 5 V input, not 3.3 V input for fixed 3.3 V regulation. Check ceramic effective capacitance and output-discharge/backfeed conditions before shutdown design."
+    },
+    {
+      "ref": "U_CC",
+      "mpn": "TUSB320LAIRWBR",
+      "lcsc_code": "C132554",
+      "product_url": "https://www.lcsc.com/product-detail/C132554.html",
+      "package": "RWB X2QFN-12",
+      "pins": [
+        {
+          "number": "1",
+          "name": "CC1"
+        },
+        {
+          "number": "2",
+          "name": "CC2"
+        },
+        {
+          "number": "3",
+          "name": "PORT"
+        },
+        {
+          "number": "4",
+          "name": "VBUS_DET"
+        },
+        {
+          "number": "5",
+          "name": "ADDR"
+        },
+        {
+          "number": "6",
+          "name": "INT_N_OUT3"
+        },
+        {
+          "number": "7",
+          "name": "SDA_OUT1"
+        },
+        {
+          "number": "8",
+          "name": "SCL_OUT2"
+        },
+        {
+          "number": "9",
+          "name": "ID"
+        },
+        {
+          "number": "10",
+          "name": "GND"
+        },
+        {
+          "number": "11",
+          "name": "EN_N"
+        },
+        {
+          "number": "12",
+          "name": "VDD"
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "tusb320lai-datasheet",
+          "pdf_pages_1_based": [
+            3,
+            4
+          ]
+        }
+      ],
+      "status": "candidate_not_yet_final_USB_power_path",
+      "i2c_address_7bit": "0x47",
+      "design_note": "PORT=GND UFP; ADDR=GND I2C0x47; VBUS_DET via external900k to VBUS; no parallel discrete Rd without reference review. Not USB PD, eFuse, OVP or current limiter. Non-failsafe pins may backfeed with VDD off. 3.3 V I2C requires VDD >=3 V."
+    },
+    {
+      "ref": "REJECTED_PA",
+      "mpn": "NS4150B",
+      "lcsc_code": "C189961",
+      "product_url": "https://www.lcsc.com/product-detail/C189961.html",
+      "package": "MSOP-8",
+      "pins": [
+        {
+          "number": "1",
+          "name": "CTRL"
+        },
+        {
+          "number": "2",
+          "name": "Bypass"
+        },
+        {
+          "number": "3",
+          "name": "INP"
+        },
+        {
+          "number": "4",
+          "name": "INN"
+        },
+        {
+          "number": "5",
+          "name": "VON"
+        },
+        {
+          "number": "6",
+          "name": "VCC"
+        },
+        {
+          "number": "7",
+          "name": "GND"
+        },
+        {
+          "number": "8",
+          "name": "VOP"
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "ns4150b-datasheet",
+          "pdf_pages_1_based": [
+            2,
+            3
+          ]
+        }
+      ],
+      "status": "rejected_for_direct_USB_VBUS",
+      "power_domains": [
+        {
+          "pins": [
+            "6"
+          ],
+          "name": "VCC",
+          "operating_V": [
+            3.0,
+            5.0
+          ],
+          "absolute_max_V": 5.25
+        }
+      ],
+      "design_note": "Merchant 5.25 V is not the recommended operating maximum. Retain as rejected evidence, do not populate alongside PAM8302A."
+    }
+  ],
+  "gpio_draft": {
+    "status": "proposed_not_frozen",
+    "evidence": [
+      {
+        "source_id": "korvo-2-v3.1.2-schematic",
+        "pdf_pages_1_based": [
+          2,
+          4
+        ]
+      },
+      {
+        "source_id": "esp32-s3-wroom-1-datasheet",
+        "pdf_pages_1_based": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      }
+    ],
+    "pins": [
+      {
+        "gpio": 16,
+        "module_pad": "9",
+        "net": "AUDIO_MCLK",
+        "connection": "U_ADC.5 and U_DAC.2"
+      },
+      {
+        "gpio": 17,
+        "module_pad": "10",
+        "net": "I2C_SDA",
+        "connection": "U_ADC.3, U_DAC.19, optional U_CC.7"
+      },
+      {
+        "gpio": 18,
+        "module_pad": "11",
+        "net": "I2C_SCL",
+        "connection": "U_ADC.4, U_DAC.1, optional U_CC.8"
+      },
+      {
+        "gpio": 8,
+        "module_pad": "12",
+        "net": "I2S_DAC_DATA",
+        "connection": "U_DAC.9"
+      },
+      {
+        "gpio": 9,
+        "module_pad": "17",
+        "net": "I2S_BCLK",
+        "connection": "U_ADC.9 and U_DAC.6 via option links"
+      },
+      {
+        "gpio": 14,
+        "module_pad": "22",
+        "net": "I2S_LRCK",
+        "connection": "U_ADC.10 and U_DAC.8 via option links"
+      },
+      {
+        "gpio": 10,
+        "module_pad": "18",
+        "net": "I2S_ADC_DATA",
+        "connection": "U_ADC.11 via series51ohm reference"
+      },
+      {
+        "gpio": 11,
+        "module_pad": "19",
+        "net": "RESERVED_ADC_BCLK",
+        "connection": "unpopulated alternative ADC clock route if split buses required"
+      },
+      {
+        "gpio": 12,
+        "module_pad": "20",
+        "net": "RESERVED_ADC_LRCK",
+        "connection": "unpopulated alternative ADC frame route if split buses required"
+      },
+      {
+        "gpio": 48,
+        "module_pad": "25",
+        "net": "PA_ENABLE",
+        "connection": "U_PA.1 with pull-down"
+      },
+      {
+        "gpio": 6,
+        "module_pad": "6",
+        "net": "MIC_MUTE_STATE",
+        "connection": "physical switch sense; electrical implementation H1"
+      },
+      {
+        "gpio": 4,
+        "module_pad": "4",
+        "net": "USER_KEY",
+        "connection": "user key"
+      },
+      {
+        "gpio": 5,
+        "module_pad": "5",
+        "net": "STATUS_LED",
+        "connection": "LED driver/current limit H1"
+      },
+      {
+        "gpio": 19,
+        "module_pad": "13",
+        "net": "USB_D-",
+        "connection": "USB connector via ESD/route design H1"
+      },
+      {
+        "gpio": 20,
+        "module_pad": "14",
+        "net": "USB_D+",
+        "connection": "USB connector via ESD/route design H1"
+      },
+      {
+        "gpio": 0,
+        "module_pad": "27",
+        "net": "BOOT",
+        "connection": "download button, retain weak pull-up behavior"
+      },
+      {
+        "gpio": 43,
+        "module_pad": "37",
+        "net": "UART0_TX",
+        "connection": "test pad"
+      },
+      {
+        "gpio": 44,
+        "module_pad": "36",
+        "net": "UART0_RX",
+        "connection": "test pad"
+      }
+    ],
+    "differences_from_korvo": [
+      "Move LRCK from GPIO45 strap to GPIO14",
+      "Reserve independent ADC BCLK11/LRCK12 option until shared TDM/I2S mode proven"
+    ],
+    "reserved_straps": [
+      3,
+      45,
+      46
+    ],
+    "internal_flash_psram_unavailable": [
+      35,
+      36,
+      37
+    ]
+  },
+  "audio_format": {
+    "status": "H1_GATE_UNRESOLVED",
+    "target_sample_rate_Hz": 16000,
+    "target_afe_inputs": [
+      "MIC1",
+      "MIC2",
+      "AEC_REF_MIC3"
+    ],
+    "adc_physical_channels": {
+      "MIC1": [
+        "16",
+        "15"
+      ],
+      "MIC2": [
+        "19",
+        "20"
+      ],
+      "AEC_REF_MIC3": [
+        "31",
+        "32"
+      ],
+      "unused_MIC4": [
+        "28",
+        "27"
+      ]
+    },
+    "clock_master": "ESP32-S3 draft; codec and ADC slaves",
+    "candidate_mclk_Hz": 4096000,
+    "candidate_mclk_note": "256*Fs is a candidate only; validate chosen ES7210 register clock divisors and ES8311 mode together",
+    "mandatory_checks": [
+      "Pin physical channels are not DMA slots",
+      "ES7210 TDM I2S example channel order is 1,3,2,4; DSP mode differs",
+      "Do not assert 4-slot ADC and ordinary stereo DAC share a compatible BCLK/LRCK until driver framing is audited",
+      "No independent unsynchronized clock masters",
+      "AFE resampling, channel map and AEC delay require recorded proof"
+    ],
+    "evidence": [
+      {
+        "source_id": "es7210-rev22-datasheet",
+        "pdf_pages_1_based": [
+          3,
+          5,
+          6
+        ]
+      },
+      {
+        "source_id": "es8311-rev10-datasheet",
+        "pdf_pages_1_based": [
+          8
+        ]
+      }
+    ]
+  },
+  "korvo_reference_aec_edges": [
+    {
+      "reference_designator": "C76",
+      "value": "1uF",
+      "endpoints": [
+        "ES8311.OUTP12",
+        "DAC_P_PRE0"
+      ],
+      "populate_default": true,
+      "evidence": {
+        "source_id": "korvo-2-v3.1.2-schematic",
+        "pdf_pages_1_based": [
+          4
+        ]
+      }
+    },
+    {
+      "reference_designator": "R123",
+      "value": "0ohm",
+      "endpoints": [
+        "DAC_P_PRE0",
+        "DAC_AOUTLP"
+      ],
+      "populate_default": true,
+      "evidence": {
+        "source_id": "korvo-2-v3.1.2-schematic",
+        "pdf_pages_1_based": [
+          4
+        ]
+      }
+    },
+    {
+      "reference_designator": "C75",
+      "value": "1uF",
+      "endpoints": [
+        "ES8311.OUTN13",
+        "DAC_N_PRE0"
+      ],
+      "populate_default": true,
+      "evidence": {
+        "source_id": "korvo-2-v3.1.2-schematic",
+        "pdf_pages_1_based": [
+          4
+        ]
+      }
+    },
+    {
+      "reference_designator": "R121",
+      "value": "0ohm",
+      "endpoints": [
+        "DAC_N_PRE0",
+        "DAC_AOUTLN"
+      ],
+      "populate_default": true,
+      "evidence": {
+        "source_id": "korvo-2-v3.1.2-schematic",
+        "pdf_pages_1_based": [
+          4
+        ]
+      }
+    },
+    {
+      "reference_designator": "R131",
+      "value": "0ohm",
+      "endpoints": [
+        "DAC_AOUTLP",
+        "AEC_P_IN"
+      ],
+      "populate_default": true,
+      "evidence": {
+        "source_id": "korvo-2-v3.1.2-schematic",
+        "pdf_pages_1_based": [
+          4
+        ]
+      }
+    },
+    {
+      "reference_designator": "R144",
+      "value": "0ohm",
+      "endpoints": [
+        "DAC_AOUTLN",
+        "AEC_N_IN"
+      ],
+      "populate_default": true,
+      "evidence": {
+        "source_id": "korvo-2-v3.1.2-schematic",
+        "pdf_pages_1_based": [
+          4
+        ]
+      }
+    },
+    {
+      "reference_designator": "R133",
+      "value": "2.2k",
+      "endpoints": [
+        "AEC_P_IN",
+        "AEC_P0"
+      ],
+      "populate_default": true,
+      "evidence": {
+        "source_id": "korvo-2-v3.1.2-schematic",
+        "pdf_pages_1_based": [
+          4
+        ]
+      }
+    },
+    {
+      "reference_designator": "R141",
+      "value": "2.2k",
+      "endpoints": [
+        "AEC_N_IN",
+        "AEC_N0"
+      ],
+      "populate_default": true,
+      "evidence": {
+        "source_id": "korvo-2-v3.1.2-schematic",
+        "pdf_pages_1_based": [
+          4
+        ]
+      }
+    },
+    {
+      "reference_designator": "C95",
+      "value": "10nF",
+      "endpoints": [
+        "AEC_P0",
+        "AEC_N0"
+      ],
+      "populate_default": true,
+      "evidence": {
+        "source_id": "korvo-2-v3.1.2-schematic",
+        "pdf_pages_1_based": [
+          4
+        ]
+      }
+    },
+    {
+      "reference_designator": "C93",
+      "value": "0.47uF",
+      "endpoints": [
+        "AEC_P0",
+        "AEC_P0A"
+      ],
+      "populate_default": true,
+      "evidence": {
+        "source_id": "korvo-2-v3.1.2-schematic",
+        "pdf_pages_1_based": [
+          4
+        ]
+      }
+    },
+    {
+      "reference_designator": "C102",
+      "value": "0.47uF",
+      "endpoints": [
+        "AEC_N0",
+        "AEC_N0A"
+      ],
+      "populate_default": true,
+      "evidence": {
+        "source_id": "korvo-2-v3.1.2-schematic",
+        "pdf_pages_1_based": [
+          4
+        ]
+      }
+    },
+    {
+      "reference_designator": "R134",
+      "value": "10k",
+      "endpoints": [
+        "AEC_P0A",
+        "AEC_P1"
+      ],
+      "populate_default": true,
+      "evidence": {
+        "source_id": "korvo-2-v3.1.2-schematic",
+        "pdf_pages_1_based": [
+          4
+        ]
+      }
+    },
+    {
+      "reference_designator": "R142",
+      "value": "10k",
+      "endpoints": [
+        "AEC_N0A",
+        "AEC_N1"
+      ],
+      "populate_default": true,
+      "evidence": {
+        "source_id": "korvo-2-v3.1.2-schematic",
+        "pdf_pages_1_based": [
+          4
+        ]
+      }
+    },
+    {
+      "reference_designator": "C96",
+      "value": "2.2nF",
+      "endpoints": [
+        "AEC_P1",
+        "AEC_N1"
+      ],
+      "populate_default": true,
+      "evidence": {
+        "source_id": "korvo-2-v3.1.2-schematic",
+        "pdf_pages_1_based": [
+          4
+        ]
+      }
+    },
+    {
+      "reference_designator": "R135",
+      "value": "20k",
+      "endpoints": [
+        "AEC_P1",
+        "AEC_P2"
+      ],
+      "populate_default": true,
+      "evidence": {
+        "source_id": "korvo-2-v3.1.2-schematic",
+        "pdf_pages_1_based": [
+          4
+        ]
+      }
+    },
+    {
+      "reference_designator": "R145",
+      "value": "20k",
+      "endpoints": [
+        "AEC_N1",
+        "AEC_N2"
+      ],
+      "populate_default": true,
+      "evidence": {
+        "source_id": "korvo-2-v3.1.2-schematic",
+        "pdf_pages_1_based": [
+          4
+        ]
+      }
+    },
+    {
+      "reference_designator": "R137",
+      "value": "4.3k",
+      "endpoints": [
+        "AEC_P2",
+        "AEC_N2"
+      ],
+      "populate_default": true,
+      "evidence": {
+        "source_id": "korvo-2-v3.1.2-schematic",
+        "pdf_pages_1_based": [
+          4
+        ]
+      }
+    },
+    {
+      "reference_designator": "R136",
+      "value": "0ohm",
+      "endpoints": [
+        "AEC_P2",
+        "AEC_P3"
+      ],
+      "populate_default": true,
+      "evidence": {
+        "source_id": "korvo-2-v3.1.2-schematic",
+        "pdf_pages_1_based": [
+          4
+        ]
+      }
+    },
+    {
+      "reference_designator": "R143",
+      "value": "0ohm",
+      "endpoints": [
+        "AEC_N2",
+        "AEC_N3"
+      ],
+      "populate_default": true,
+      "evidence": {
+        "source_id": "korvo-2-v3.1.2-schematic",
+        "pdf_pages_1_based": [
+          4
+        ]
+      }
+    },
+    {
+      "reference_designator": "C98",
+      "value": "100pF",
+      "endpoints": [
+        "AEC_P3",
+        "AEC_N3"
+      ],
+      "populate_default": true,
+      "evidence": {
+        "source_id": "korvo-2-v3.1.2-schematic",
+        "pdf_pages_1_based": [
+          4
+        ]
+      }
+    },
+    {
+      "reference_designator": "C94",
+      "value": "0.22uF",
+      "endpoints": [
+        "AEC_P3",
+        "ADC_MIC3P"
+      ],
+      "populate_default": true,
+      "evidence": {
+        "source_id": "korvo-2-v3.1.2-schematic",
+        "pdf_pages_1_based": [
+          4
+        ]
+      }
+    },
+    {
+      "reference_designator": "C103",
+      "value": "0.22uF",
+      "endpoints": [
+        "AEC_N3",
+        "ADC_MIC3N"
+      ],
+      "populate_default": true,
+      "evidence": {
+        "source_id": "korvo-2-v3.1.2-schematic",
+        "pdf_pages_1_based": [
+          4
+        ]
+      }
+    },
+    {
+      "reference_designator": "C35",
+      "value": "1uF",
+      "endpoints": [
+        "ADC_MIC3P",
+        "ES7210.MIC3P31"
+      ],
+      "populate_default": true,
+      "evidence": {
+        "source_id": "korvo-2-v3.1.2-schematic",
+        "pdf_pages_1_based": [
+          4
+        ]
+      }
+    },
+    {
+      "reference_designator": "C34",
+      "value": "1uF",
+      "endpoints": [
+        "ADC_MIC3N",
+        "ES7210.MIC3N32"
+      ],
+      "populate_default": true,
+      "evidence": {
+        "source_id": "korvo-2-v3.1.2-schematic",
+        "pdf_pages_1_based": [
+          4
+        ]
+      }
+    },
+    {
+      "reference_designator": "R132",
+      "value": "0ohm",
+      "endpoints": [
+        "PA_OUT+",
+        "AEC_P_IN"
+      ],
+      "populate_default": false,
+      "evidence": {
+        "source_id": "korvo-2-v3.1.2-schematic",
+        "pdf_pages_1_based": [
+          4
+        ]
+      }
+    },
+    {
+      "reference_designator": "R140",
+      "value": "0ohm",
+      "endpoints": [
+        "PA_OUT-",
+        "AEC_N_IN"
+      ],
+      "populate_default": false,
+      "evidence": {
+        "source_id": "korvo-2-v3.1.2-schematic",
+        "pdf_pages_1_based": [
+          4
+        ]
+      }
+    },
+    {
+      "reference_designator": "R138",
+      "value": "3.3k",
+      "endpoints": [
+        "AEC_P3",
+        "AEC_N3"
+      ],
+      "populate_default": false,
+      "evidence": {
+        "source_id": "korvo-2-v3.1.2-schematic",
+        "pdf_pages_1_based": [
+          4
+        ]
+      }
+    }
+  ],
+  "aec_warning": "Default reference taps pre-PA differential DAC. Does not capture PA clipping/nonlinearity. PA-feedback option DNP; never populate both feeds. C95/C96/C98 and R137/R138 bridge P/N, NOT ground.",
+  "open_gates": [
+    {
+      "id": "ELEC-H1-01",
+      "topic": "Audio clock and DMA slots",
+      "done_when": "Pinned driver version + init registers + mode/sample/channel map prove concurrent ADC and DAC compatibility"
+    },
+    {
+      "id": "ELEC-H1-02",
+      "topic": "Mic land pattern and acoustics",
+      "done_when": "Resolve ZTS6216 p7 model mismatch; cross-check pad numbering/top port/coordinates with vendor package drawing before footprint freeze"
+    },
+    {
+      "id": "ELEC-H1-03",
+      "topic": "USB power input",
+      "done_when": "Select USB-C connector, ESD, OVP/current limit/inrush path; current-advertisement policy works before high-power loads enable"
+    },
+    {
+      "id": "ELEC-H1-04",
+      "topic": "Buck power stage",
+      "done_when": "Select inductor, feedback divider and effective capacitors; verify 3V3 tolerance/load transient/layout against TI"
+    },
+    {
+      "id": "ELEC-H1-05",
+      "topic": "Hardware microphone mute",
+      "done_when": "Physical cutoff/clamp plus LED/sense cannot be bypassed by firmware; no MIC OUT/ADC/I2C backfeed under every power state"
+    },
+    {
+      "id": "ELEC-H1-06",
+      "topic": "Native EDA and packaging",
+      "done_when": "Editable symbol+footprints reviewed pad by pad; native schematic and PCB; ERC/DRC reports plus any waivers retained; no unmeasured performance claim"
+    }
+  ]
+}

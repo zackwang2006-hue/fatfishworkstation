@@ -1,0 +1,36 @@
+/** File-only delivery check: no server, GUI, emulator or account operations. */
+import assert from 'node:assert/strict';
+import {readFileSync,existsSync,readdirSync,writeFileSync} from 'node:fs';
+import {join,dirname,resolve,relative} from 'node:path';
+import {PROJECT_ROOT,assertIsolatedRun,verifyA7Preflight} from './c2b1-guard.mjs';
+import {sourceManifest} from './c2b1-run-utils.mjs';
+const root=PROJECT_ROOT,out=join(root,'ops/evidence/0.8C2B1');
+const json=p=>JSON.parse(readFileSync(p,'utf8').replace(/^\uFEFF/,''));
+const index=json(join(out,'final-run.json'));assertIsolatedRun(index.root);
+const result=json(join(index.root,'result.json')),events=readFileSync(join(index.root,'events.jsonl'),'utf8').trim().split('\n').map(JSON.parse),metrics=readFileSync(join(index.root,'metrics.jsonl'),'utf8').trim().split('\n').map(JSON.parse);
+assert(result.passed&&result.mode==='prepare'&&result.status==='completed');assert.equal(result.errors.length,0);
+assert(result.targetDurationMs===180000&&result.activeDurationMs>=180000);assert.equal(result.backendEightHoursPassed,false);assert.equal(result.dualClientEightHoursPassed,false);
+assert.equal(result.nativeClientsLaunched,false);assert.equal(result.externalServicesUsed,false);
+assert.equal(result.segments.length,2);assert(result.segments[0].interruptionPrepared);assert(result.segments[0].pendingEvidence.command_sha256);assert.equal(result.segments[0].pendingEvidence.server_version,1);
+const recovered=result.segments[1].recovery;
+for(const name of ['crash_original_command_and_payload','post_commit_reply_loss_exactly_once','chat_partial_preserved_and_interrupted','memory_task_interrupted_without_model_retry'])assert.equal(recovered.checks[name],true,name);
+assert.equal(result.segments[1].initialCheckpoint.provider_calls,0);assert.equal(result.segments[1].lastCheckpoint.queue_pending,0);assert.equal(result.segments[1].lastCheckpoint.pending,false);
+assert(result.cycles>=50);assert.equal(result.segments[1].lastCheckpoint.backups.length,2);
+assert(result.windowAudits>=8&&result.noObservedTargetWindows);assert(metrics.length>=70);
+assert(metrics.every(s=>s.rss<=result.config.workerRssLimitBytes&&s.supervisorRss<=result.config.supervisorRssLimitBytes));
+assert(result.maxDiskBytes<result.config.diskLimitBytes);assert(!existsSync(join(index.root,'active.lock')));
+for(const segment of result.segments)assert.throws(()=>process.kill(segment.pid,0),{code:'ESRCH'});
+const source=sourceManifest(root);assert.equal(source.aggregateSha256,result.sourceAggregateSha256);
+assert.equal(json(join(index.root,'source-manifest.json')).aggregateSha256,source.aggregateSha256);
+const a7=verifyA7Preflight();
+const runnerLog=readFileSync(join(out,'runner-tests-final.log'),'utf8');assert(runnerLog.includes('pass 11')&&runnerLog.includes('fail 0'));
+const workloadLog=readFileSync(join(root,'foundation/evidence/0.8C2B1/workload-tests.log'),'utf8');assert(workloadLog.includes('pass 4')&&workloadLog.includes('fail 0'));
+const supervision=json(join(out,'supervisor-tests.json'));assert(supervision.passed&&supervision.checks.length===2);
+assert(readFileSync(join(out,'supervisor-tests-first.log'),'utf8').includes('fail 1'));
+const old=json(join(out,'runs/b1-c2ad7480-45fb-40a7-ad68-a79ff7a76d62/result.json'));assert(old.errors.includes('SUPERVISOR_RSS_LIMIT'));
+const docNames=['README.md','docs/0.8C2B1实施与验收记录.md','docs/0.8C2B1无干扰验收与持续运行准备.md','docs/0.8C2B2后台与存储持续运行执行方案.md','docs/未完成事项.md','docs/开发缺口台账.md','docs/人工验收清单.md','docs/下一批执行方案.md','docs/0.8C2性能规模与持续运行执行方案.md'];
+let links=0;for(const name of docNames){const path=join(root,name),text=readFileSync(path,'utf8');for(const match of text.matchAll(/\]\(([^)]+)\)/g)){const value=match[1];if(value.includes('://')||value.startsWith('#'))continue;assert(existsSync(resolve(dirname(path),value.split('#')[0])),`missing link: ${name}: ${value}`);links++;}}
+const count=(name,pattern)=>new Set([...readFileSync(join(root,name),'utf8').matchAll(pattern)].map(m=>m[1])).size;
+assert.equal(count('docs/开发缺口台账.md',/^\| (D\d+) \|/gm),21);assert.equal(count('docs/开发缺口台账.md',/^\| (E\d+) \|/gm),7);assert.equal(count('docs/人工验收清单.md',/^\| (MAN-[^ |]+) \|/gm),71);
+const report={phase:'0.8C2B1',candidate:a7.candidate,passed:true,checkedAtUtc:new Date().toISOString(),resultPath:relative(root,join(index.root,'result.json')).replaceAll('\\','/'),sourceAggregateSha256:source.aggregateSha256,sourceFiles:Object.keys(source.files).length,checks:15,rehearsalCycles:result.cycles,activeDurationMs:result.activeDurationMs,workerSegments:result.segments.length,windowAudits:result.windowAudits,samples:metrics.length,maxWorkerRssBytes:Math.max(...metrics.map(x=>x.rss)),maxSupervisorRssBytes:Math.max(...metrics.map(x=>x.supervisorRss)),maxDiskBytes:result.maxDiskBytes,cycleP95Ms:result.cycleP95Ms,cycleMaxMs:result.cycleMaxMs,backupsExecuted:events.filter(e=>e.type==='cycle'&&e.result.backup).length,lastRecords:result.segments.at(-1).lastCheckpoint.records,queuePending:0,noObservedTargetWindows:true,plannedInterruptionRecovered:true,stopResumeAndUnexpectedExitTested:true,initialMemoryFailureRetained:true,productCodeChanged:false,packageHashes:a7.packages,androidA7EvidenceRevalidated:true,currentWindowsNativeTested:false,backendEightHoursPassed:false,dualClientEightHoursPassed:false,realServicesTested:false,physicalS23Tested:false,docLinks:links,retainedIds:{D:21,E:7,MAN:71}};
+writeFileSync(join(out,'delivery.json'),JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify(report,null,2));

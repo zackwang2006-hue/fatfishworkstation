@@ -1,0 +1,732 @@
+{
+  "status": "LOCAL_REAR_SHOULDER_SERVICE_CANDIDATE",
+  "sources": [
+    {
+      "path": "verification/h6/body-contact-localization-rear.json",
+      "sha256": "b9a0a3fea4604bafe8c938e0c41477f207ef35b1785f1a5b06cb4f7f64d829f9"
+    },
+    {
+      "path": "mechanical/H6-body/skin/output/parts/H6_torso_rear_final.stl",
+      "sha256": "92c28b3d8c35230cac974323d0ee07d78fa2273f6834dbe2e6d54673d3312b81"
+    },
+    {
+      "path": "mechanical/H6-body/joints/output/H6_front_dressed_service_final.stl",
+      "sha256": "ab155616f37f9b30325c47b0569970b0ee7c40667ec7fdc403a5b31565638047"
+    }
+  ],
+  "contact_pieces": 39,
+  "negative_bounds_mm": [
+    [
+      20.96095962524414,
+      14.4639446844017,
+      213.59298155329955
+    ],
+    [
+      21.849999237060548,
+      21.731115724352097,
+      215.41367797851564
+    ]
+  ],
+  "output": {
+    "path": "joints/output/H6_rear_torso_shoulder_service.stl",
+    "sha256": "a2f1e95f3d497b31a0084f7044b097ae8f041e0077e8f886ed7d60d8a896c6c2",
+    "closed": true,
+    "components": 1,
+    "volume_mm3": 10080.124388362281
+  },
+  "removed_volume_mm3": 6.716245868983207,
+  "removed_bounds_mm": [
+    20.96095962524414,
+    14.4639446844017,
+    213.59298155329955,
+    21.799999237060547,
+    21.731115724352097,
+    215.41367797851564
+  ],
+  "bounds_change_mm": [
+    [
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "limits": [
+    "One local bounding groove covers the full observed failure region with0.05mm extra allowance; other geometry is untouched.",
+    "Actual finite motion is a geometry check, not a tolerance/strength/physical handling qualification.",
+    "Independent final full assembly and source binding remain required."
+  ],
+  "motion": {
+    "pose_count": 165,
+    "max_intersection_mm3": 3.702805109602964e-15,
+    "threshold_mm3": 0.01,
+    "passed": true,
+    "samples": [
+      {
+        "dy_mm": 0.0,
+        "intersection_mm3": 3.702805109602964e-15
+      },
+      {
+        "dy_mm": 0.1,
+        "intersection_mm3": 1.7562999859468853e-16
+      },
+      {
+        "dy_mm": 0.2,
+        "intersection_mm3": 8.112525550266046e-17
+      },
+      {
+        "dy_mm": 0.25,
+        "intersection_mm3": 1.1746110282040802e-16
+      },
+      {
+        "dy_mm": 0.30000000000000004,
+        "intersection_mm3": 1.0178138476620805e-16
+      },
+      {
+        "dy_mm": 0.4,
+        "intersection_mm3": 3.283798505739153e-16
+      },
+      {
+        "dy_mm": 0.5,
+        "intersection_mm3": 1.104453648922499e-15
+      },
+      {
+        "dy_mm": 0.6000000000000001,
+        "intersection_mm3": 2.643973640184896e-17
+      },
+      {
+        "dy_mm": 0.7000000000000001,
+        "intersection_mm3": 4.135378580625943e-16
+      },
+      {
+        "dy_mm": 0.75,
+        "intersection_mm3": 3.0271190615041735e-16
+      },
+      {
+        "dy_mm": 0.8,
+        "intersection_mm3": 1.3743109513366332e-15
+      },
+      {
+        "dy_mm": 0.9,
+        "intersection_mm3": 5.465857584302718e-16
+      },
+      {
+        "dy_mm": 1.0,
+        "intersection_mm3": 2.2989028813082428e-17
+      },
+      {
+        "dy_mm": 1.1,
+        "intersection_mm3": 1.3889218629107036e-15
+      },
+      {
+        "dy_mm": 1.2000000000000002,
+        "intersection_mm3": 1.6755937999948789e-15
+      },
+      {
+        "dy_mm": 1.25,
+        "intersection_mm3": 5.618313323943345e-16
+      },
+      {
+        "dy_mm": 1.3,
+        "intersection_mm3": 4.162791071811372e-16
+      },
+      {
+        "dy_mm": 1.4000000000000001,
+        "intersection_mm3": 7.549923619721779e-17
+      },
+      {
+        "dy_mm": 1.5,
+        "intersection_mm3": 3.8614600162052077e-16
+      },
+      {
+        "dy_mm": 1.6,
+        "intersection_mm3": 4.28006384349489e-16
+      },
+      {
+        "dy_mm": 1.7000000000000002,
+        "intersection_mm3": 3.1973145062218555e-16
+      },
+      {
+        "dy_mm": 1.75,
+        "intersection_mm3": 1.2097714849586144e-15
+      },
+      {
+        "dy_mm": 1.8,
+        "intersection_mm3": 1.166464291787168e-15
+      },
+      {
+        "dy_mm": 1.9000000000000001,
+        "intersection_mm3": 3.8905180811667106e-16
+      },
+      {
+        "dy_mm": 2.0,
+        "intersection_mm3": 5.839310142495178e-16
+      },
+      {
+        "dy_mm": 2.1,
+        "intersection_mm3": 1.651760675139307e-15
+      },
+      {
+        "dy_mm": 2.2,
+        "intersection_mm3": 3.8855211823479513e-16
+      },
+      {
+        "dy_mm": 2.25,
+        "intersection_mm3": 4.475460604956483e-16
+      },
+      {
+        "dy_mm": 2.3000000000000003,
+        "intersection_mm3": 2.579547784821142e-16
+      },
+      {
+        "dy_mm": 2.4000000000000004,
+        "intersection_mm3": 4.4476853027376057e-17
+      },
+      {
+        "dy_mm": 2.5,
+        "intersection_mm3": 9.18378003005938e-16
+      },
+      {
+        "dy_mm": 2.6,
+        "intersection_mm3": 2.1797238236172356e-16
+      },
+      {
+        "dy_mm": 2.7,
+        "intersection_mm3": 7.945489660450763e-17
+      },
+      {
+        "dy_mm": 2.75,
+        "intersection_mm3": 7.071855941272962e-16
+      },
+      {
+        "dy_mm": 2.8000000000000003,
+        "intersection_mm3": 1.8273355768877546e-15
+      },
+      {
+        "dy_mm": 2.9000000000000004,
+        "intersection_mm3": 6.689910951341991e-16
+      },
+      {
+        "dy_mm": 3.0,
+        "intersection_mm3": 2.1398220651988598e-15
+      },
+      {
+        "dy_mm": 3.25,
+        "intersection_mm3": 1.7332033330778939e-15
+      },
+      {
+        "dy_mm": 3.5,
+        "intersection_mm3": 6.83268656023338e-17
+      },
+      {
+        "dy_mm": 3.75,
+        "intersection_mm3": 2.7263736629023813e-16
+      },
+      {
+        "dy_mm": 4.0,
+        "intersection_mm3": 9.646134817202712e-16
+      },
+      {
+        "dy_mm": 4.25,
+        "intersection_mm3": 1.7804461556509166e-15
+      },
+      {
+        "dy_mm": 4.5,
+        "intersection_mm3": 1.9804729861450196e-15
+      },
+      {
+        "dy_mm": 4.75,
+        "intersection_mm3": 3.216539854562425e-16
+      },
+      {
+        "dy_mm": 5.0,
+        "intersection_mm3": 1.531721336376355e-15
+      },
+      {
+        "dy_mm": 5.25,
+        "intersection_mm3": 2.7588969528859913e-15
+      },
+      {
+        "dy_mm": 5.5,
+        "intersection_mm3": 1.0272239601896022e-15
+      },
+      {
+        "dy_mm": 5.75,
+        "intersection_mm3": 4.0945233857093977e-16
+      },
+      {
+        "dy_mm": 6.0,
+        "intersection_mm3": 4.876131508117776e-16
+      },
+      {
+        "dy_mm": 6.25,
+        "intersection_mm3": 3.9888094573388885e-16
+      },
+      {
+        "dy_mm": 6.5,
+        "intersection_mm3": 1.463266820261892e-15
+      },
+      {
+        "dy_mm": 6.75,
+        "intersection_mm3": 8.218997856433707e-16
+      },
+      {
+        "dy_mm": 7.0,
+        "intersection_mm3": 1.7445896363370864e-15
+      },
+      {
+        "dy_mm": 7.25,
+        "intersection_mm3": 3.620572492525028e-15
+      },
+      {
+        "dy_mm": 7.5,
+        "intersection_mm3": 3.7233429603107226e-16
+      },
+      {
+        "dy_mm": 7.75,
+        "intersection_mm3": 7.578918880995274e-16
+      },
+      {
+        "dy_mm": 8.0,
+        "intersection_mm3": 3.432553373144769e-16
+      },
+      {
+        "dy_mm": 8.25,
+        "intersection_mm3": 1.805370325117001e-15
+      },
+      {
+        "dy_mm": 8.5,
+        "intersection_mm3": 7.979727989493313e-17
+      },
+      {
+        "dy_mm": 8.75,
+        "intersection_mm3": 9.570252576529548e-16
+      },
+      {
+        "dy_mm": 9.0,
+        "intersection_mm3": 2.5153490401663703e-16
+      },
+      {
+        "dy_mm": 9.25,
+        "intersection_mm3": 1.9567680809018384e-15
+      },
+      {
+        "dy_mm": 9.5,
+        "intersection_mm3": 1.521786169300654e-15
+      },
+      {
+        "dy_mm": 9.75,
+        "intersection_mm3": 9.061761757633846e-16
+      },
+      {
+        "dy_mm": 10.0,
+        "intersection_mm3": 7.400764029386053e-16
+      },
+      {
+        "dy_mm": 10.25,
+        "intersection_mm3": 1.9905951886833861e-16
+      },
+      {
+        "dy_mm": 10.5,
+        "intersection_mm3": 1.1411769966496177e-15
+      },
+      {
+        "dy_mm": 10.75,
+        "intersection_mm3": 3.0361997638284066e-15
+      },
+      {
+        "dy_mm": 11.0,
+        "intersection_mm3": 3.511947677115046e-15
+      },
+      {
+        "dy_mm": 11.25,
+        "intersection_mm3": 1.46150452851046e-15
+      },
+      {
+        "dy_mm": 11.5,
+        "intersection_mm3": 7.840950111415168e-16
+      },
+      {
+        "dy_mm": 11.75,
+        "intersection_mm3": 2.7903027111086942e-15
+      },
+      {
+        "dy_mm": 12.0,
+        "intersection_mm3": 1.3830082912225095e-15
+      },
+      {
+        "dy_mm": 12.25,
+        "intersection_mm3": 1.1371654486114213e-15
+      },
+      {
+        "dy_mm": 12.5,
+        "intersection_mm3": 1.7735379137517882e-15
+      },
+      {
+        "dy_mm": 12.75,
+        "intersection_mm3": 3.7947076036992655e-16
+      },
+      {
+        "dy_mm": 13.0,
+        "intersection_mm3": 1.1102230246251565e-16
+      },
+      {
+        "dy_mm": 13.25,
+        "intersection_mm3": 4.5232914636095245e-16
+      },
+      {
+        "dy_mm": 13.5,
+        "intersection_mm3": 1.249000902703301e-16
+      },
+      {
+        "dy_mm": 13.75,
+        "intersection_mm3": 5.193328406205566e-17
+      },
+      {
+        "dy_mm": 14.0,
+        "intersection_mm3": 4.163336342344337e-17
+      },
+      {
+        "dy_mm": 14.25,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 14.5,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 14.75,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 15.0,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 15.25,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 15.5,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 15.75,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 16.0,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 16.25,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 16.5,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 16.75,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 17.0,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 17.25,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 17.5,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 17.75,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 18.0,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 18.25,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 18.5,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 18.75,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 19.0,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 19.25,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 19.5,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 19.75,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 20.0,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 20.25,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 20.5,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 20.75,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 21.0,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 21.25,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 21.5,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 21.75,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 22.0,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 22.25,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 22.5,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 22.75,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 23.0,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 23.25,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 23.5,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 23.75,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 24.0,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 24.25,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 24.5,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 24.75,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 25.0,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 25.25,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 25.5,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 25.75,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 26.0,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 26.25,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 26.5,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 26.75,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 27.0,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 27.25,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 27.5,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 27.75,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 28.0,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 28.25,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 28.5,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 28.75,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 29.0,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 29.25,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 29.5,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 29.75,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 30.0,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 30.25,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 30.5,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 30.75,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 31.0,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 31.25,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 31.5,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 31.75,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 32.0,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 32.25,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 32.5,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 32.75,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 33.0,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 33.25,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 33.5,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 33.75,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 34.0,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 34.25,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 34.5,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 34.75,
+        "intersection_mm3": 0.0
+      },
+      {
+        "dy_mm": 35.0,
+        "intersection_mm3": 0.0
+      }
+    ]
+  },
+  "sources_stable": true
+}

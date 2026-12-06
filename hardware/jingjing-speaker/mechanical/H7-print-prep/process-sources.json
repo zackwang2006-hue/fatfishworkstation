@@ -1,0 +1,49 @@
+{
+  "access_date": "2026-12-06",
+  "sources": [
+    {
+      "id": "JLC-DG",
+      "url": "https://jlc3dp.com/help/article/3d-printing-design-guideline",
+      "cache_manifest": {
+        "path_from_project_root": "verification/h7/sources/jlc-process-source-manifest.json",
+        "sha256": "19034f4adcb8225d67e6afcba3f4ab39ebe7c730207929b12e8bcd5ca20daa0d"
+      },
+      "scope": "JLC generic SLA design guidance; not actual order approval. Hole tolerance is separate from overall dimension tolerance."
+    },
+    {
+      "id": "JLC-SLA",
+      "url": "https://jlc3dp.com/3d-printing/stereolithography",
+      "scope": "Service-level generic size/clearance/engraving/drain guidance; area-dependent thickness and actual material review still required."
+    },
+    {
+      "id": "JLC-CN",
+      "url": "https://www.jlc-3dp.cn/processParam?type=1",
+      "scope": "CN SLA process reference; minimum printable threads do not authorize printed M2/M3. Acoustic holes are no-paint features."
+    },
+    {
+      "id": "FORM-TOUGH",
+      "url": "https://formlabs.com/global/products/tough-1500-resin/",
+      "scope": "Tough 1500 Resin V2 is a PP-like resilient Form 4 generation candidate. It is NOT claimed available on JLC or compatible with JLC equipment."
+    },
+    {
+      "id": "FORM-WASH",
+      "url": "https://formlabs.com/support/Form-Wash-Time-Settings/",
+      "scope": "Wash settings depend on material/version and solution. Do not transplant Formlabs times to unknown JLC resin."
+    },
+    {
+      "id": "FORM-CURE",
+      "url": "https://formlabs.com/support/Form-Cure-2nd-Generation-time-and-temperature-settings/",
+      "scope": "Cure schedules depend on resin revision and cure equipment; actual job must use its current TDS/SDS and vendor process."
+    },
+    {
+      "id": "MAG3",
+      "url": "https://www.supermagnete.de/data_sheet_S-03-01-N.pdf",
+      "scope": "3x1 N48 axial magnet, dimensional tolerance +/-0.1 mm. Catalog pull force is not bonded cosmetic-module test."
+    },
+    {
+      "id": "MAG2",
+      "url": "https://www.supermagnete.de/data_sheet_S-02-01-N.pdf",
+      "scope": "2x1 N48 magnet candidate; measure procured batch before bonding."
+    }
+  ]
+}
