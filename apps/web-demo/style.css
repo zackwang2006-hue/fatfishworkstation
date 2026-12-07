@@ -1,2 +1,4 @@
 .entry{margin:10vh auto;padding:36px;max-width:660px;background:var(--panel);border:1px solid var(--border);border-radius:28px}.entry form{display:grid;gap:12px;margin:28px 0}.entry input{width:100%}@media(max-width:700px){.entry{margin:20px;padding:24px}}
 .entry a{color:var(--accent)}#demo-video{width:100%;max-height:65vh;border-radius:16px;background:#000}.entry [hidden]{display:none!important}
+
+.video-entry{max-width:1200px;margin:4vh auto}.video-entry #demo-video{max-height:75vh}.entry a.primary{color:#092127;display:inline-block;padding:12px 18px;border-radius:12px}@media(max-width:700px){.video-entry{margin:20px}}
