@@ -8,8 +8,8 @@ const browser=await chromium.launch({headless:true,executablePath:'C:/Users/2772
 const nav=async name=>{await page.locator('#navigation button').filter({hasText:name}).click();await page.waitForFunction(n=>document.querySelector('#page-title').textContent===n,name);await page.waitForTimeout(500);};
 const stored=async (title,amount)=>{for(let n=0;n<100;n++){const v=await page.evaluate(()=>fetch('/state').then(r=>r.json()));if(v.records?.some(r=>r.title===title&&(amount===undefined||r.content?.amount_minor===amount)))return;await page.waitForTimeout(200);}throw Error('Not persisted: '+title);};
 try{
- await page.goto(origin);await page.locator('#invite').fill(invite);await page.getByRole('button',{name:'进入工作台'}).click();await page.getByRole('button',{name:'打开日程计划',exact:true}).waitFor();
- for(const name of ['新对话','随手记','日程计划','人生地图','账单','我的成就','设置','首页'])await nav(name);checks.eight_shared_pages=true;
+ await page.goto(origin);await page.waitForFunction(()=>document.querySelector('#entry button')?.disabled===false);if(await page.locator('#invite').isVisible())await page.locator('#invite').fill(invite);await page.getByRole('button',{name:'进入工作台'}).click();await page.getByRole('button',{name:'打开日程计划',exact:true}).waitFor();
+ for(const name of ['新对话','随手记','日程计划','人生地图','账单','我的成就','设置','首页'])await nav(name);checks.eight_shared_pages=true;assert(!(await page.locator('body').innerText()).includes('Windows 正式界面适配'));assert.equal(await page.locator('.web-scope').count(),0);checks.no_development_banner=true;
  await page.screenshot({path:join(out,'desktop-home.png'),fullPage:true});
  await nav('日程计划');await page.getByRole('button',{name:'＋ 新建活动',exact:true}).click();await page.getByLabel('活动名称',{exact:true}).fill('网页手动验收活动');await page.getByRole('button',{name:'保存日程',exact:true}).click();await stored('网页手动验收活动');checks.manual_schedule=true;
  await nav('随手记');await page.getByRole('button',{name:'＋ 新建',exact:true}).click();await page.getByLabel('笔记标题',{exact:true}).fill('网页富文本验收');await page.getByLabel('笔记文字段',{exact:true}).first().fill('复用 Windows 富文本编辑器，保存后刷新仍然存在。');await stored('网页富文本验收');checks.note=true;

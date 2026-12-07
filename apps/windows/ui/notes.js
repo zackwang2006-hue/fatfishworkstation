@@ -40,9 +40,9 @@
     richEditor=null;
     host = make('div', undefined, 'notes-workspace');
     const sidebar = make('section', undefined, 'card notes-sidebar'), header = make('div', undefined, 'section-head');
-    header.append(make('h2', '随手记'), button('＋ 新建', create, 'primary')); sidebar.append(header, make('p', '不连接服务器也能写。停笔后自动保存在这台电脑。', 'small'));
+    header.append(make('h2', '随手记'), button('＋ 新建', create, 'primary')); sidebar.append(header, make('p', '随时记下灵感。', 'small'));
     deletedToggle=button('已删除笔记', async () => { await flush(); showDeleted = !showDeleted; selected = null; current = null; render(parent, view, api); });sidebar.append(deletedToggle);listCount=make('p','','small');sidebar.append(listCount);
-    searchInput=make('input');searchInput.placeholder='搜索本机标题、正文、图片说明';searchInput.setAttribute('aria-label','搜索随手记');searchInput.value=query;searchInput.oninput=()=>{query=searchInput.value;render(parent,view,api);};sidebar.append(searchInput,make('p','检索本机已保存内容，离线时不包含尚未同步的远端笔记。','small'));
+    searchInput=make('input');searchInput.placeholder='搜索本机标题、正文、图片说明';searchInput.setAttribute('aria-label','搜索随手记');searchInput.value=query;searchInput.oninput=()=>{query=searchInput.value;render(parent,view,api);};sidebar.append(searchInput,make('p','搜索标题、正文和图片说明。','small'));
     listRows.clear();list = make('div', undefined, 'notes-list'); sidebar.append(list);
     editor = make('section', undefined, 'card note-editor'); host.append(sidebar, editor); parent.replaceChildren(host);
   }
@@ -60,7 +60,7 @@
       n.className=row.id===selected?'note-selected':'';n.setAttribute('aria-current',String(row.id===selected));if(list.children[position]!==n)list.insertBefore(n,list.children[position]??null);position++;
     }
     for(const n of [...list.children].slice(position))n.remove();
-    if(!visible.length)list.append(make('p',showDeleted?'暂无已删除笔记。':'新建一条灵感，文字会留在本机。','small'));
+    if(!visible.length)list.append(make('p',showDeleted?'暂无已删除笔记。':'记下第一条灵感。','small'));
     const row = rows.find(item => item.id === selected);
     if (!row) { editor.replaceChildren(make('p', '选择或新建一条笔记。', 'small')); titleInput = bodyInput = null; return; }
     const changed = !current || current.id !== row.id || current.editable !== row.editable || current.deleted !== row.deleted;

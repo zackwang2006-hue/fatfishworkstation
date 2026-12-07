@@ -36,3 +36,5 @@
 /* Keep business toolbars independent of the compact record-row width. */
 .life-workspace .row-actions,.bills-workspace>.row-actions{max-width:none;flex-wrap:wrap}.life-form .row-actions{background:var(--bg)}.life-field input[type=checkbox]{min-height:20px}.life-overview{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(240px,1fr);gap:16px}.life-overview>.section-head,.life-overview>p,.life-overview>.life-breadcrumb,.life-overview>.life-metrics{grid-column:1/-1;margin:0}.life-scene,.life-radar{min-width:0}.life-radar{align-self:start}.life-scene canvas{width:100%;height:auto}
 @media(max-width:1050px){.life-overview{grid-template-columns:1fr}}
+
+p:empty{display:none}

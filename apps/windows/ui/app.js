@@ -50,8 +50,8 @@ $('confirm-cancel').onclick = () => $('confirm').close();
 $('editor-cancel').onclick = () => $('editor').close();
 function edit(mode, row) {
   editing = { mode, row };
-  $('editor-title').textContent = mode === 'proposal' ? '创建演示草案' : mode === 'resolve' ? '核对并重建修改' : row ? '修改示例记录' : '添加示例记录';
-  $('editor-description').textContent = mode === 'proposal' ? '这会向真实后端提交一份待确认草案。此入口用于验证确认流程，尚未连接 AI。' : mode === 'resolve' ? '将以服务器当前内容为基准生成新命令。此记录此前的未同步修改全部保留为历史、不再重发；原记录已删除时会建立新副本。' : '先保存到本机，连接正常时自动同步。离线时也可以继续记录。';
+  $('editor-title').textContent = mode === 'proposal' ? '创建草案' : mode === 'resolve' ? '核对并重建修改' : row ? '修改记录' : '添加记录';
+  $('editor-description').textContent = mode === 'proposal' ? '填写草案内容。' : mode === 'resolve' ? '将以服务器当前内容为基准生成新命令。此记录此前的未同步修改全部保留为历史、不再重发；原记录已删除时会建立新副本。' : '先保存到本机，连接正常时自动同步。离线时也可以继续记录。';
   $('editor-save').textContent = mode === 'proposal' ? '在线提交草案' : mode === 'resolve' ? '确认并重建' : '保存到本机';
   $('record-title').value = row?.title ?? row?.command?.payload?.title ?? '';
   $('editor').showModal(); $('record-title').focus();
@@ -84,9 +84,9 @@ function empty(parent, title, description) { const box = el('div', undefined, 'e
 function badge(state) { return el('span', stateNames[state] || state, 'badge ' + (state === 'conflict' || state === 'failed' ? 'error' : state === 'pending' ? 'warn' : '')); }
 function overview() {
   const content = $('content'), hero = el('div', undefined, 'hero');
-  add(hero, el('span', 'A LITTLE MORE IN CONTROL', 'eyebrow'), el('h2', '今天，从一件小事开始。'), el('p', '狗修金，先看看接下来的安排，再把灵感和进展交给我记住。离线时显示上次同步的内容。'));
+  add(hero, el('span', 'A LITTLE MORE IN CONTROL', 'eyebrow'), el('h2', '今天，从一件小事开始。'), el('p', '狗修金，先看看接下来的安排，再把灵感和进展交给我记住。'));
   content.append(hero);
-  const stats = el('div', undefined, 'stats'), counts = [ ['本机可见记录', snapshot.recordCount, '包含尚未同步的内容'], ['等待处理', snapshot.pendingCount, '待同步、冲突及失败'], ['最近同步', snapshot.status.lastSync ? new Date(snapshot.status.lastSync).toLocaleTimeString('zh-CN', { hour: '2-digit', minute: '2-digit', hour12: false }) : '—', snapshot.status.lastSync ? `已同步 ${snapshot.serverRecordCount} 条记录` : '首次同步后开启离线编辑'] ];
+  const stats = el('div', undefined, 'stats'), counts = [ ['本机可见记录', snapshot.recordCount, '包含尚未同步的内容'], ['等待处理', snapshot.pendingCount, '待同步、冲突及失败'], ['最近同步', snapshot.status.lastSync ? new Date(snapshot.status.lastSync).toLocaleTimeString('zh-CN', { hour: '2-digit', minute: '2-digit', hour12: false }) : '—', snapshot.status.lastSync ? `已同步 ${snapshot.serverRecordCount} 条记录` : '等待同步'] ];
   for (const [label, value, hint] of counts) add(stats, add(el('div', undefined, 'stat'), el('label', label), el('strong', String(value)), el('small', hint)));
   content.append(stats);
   const upcoming = snapshot.timeline.filter(row => !row.completed && row.at >= Date.now()).slice(0, 5);
@@ -98,7 +98,7 @@ function overview() {
   }
   if (!snapshot.records.some(row => row.event)) { const plan=card('接下来的安排','目前没有本机可见日程。',button('打开日程计划',()=>{page='日程计划';tab='时间线';render();}));empty(plan,'把想做的事交给鲸鲸','发来文字、语音或活动链接，核对草案后加入日程。');content.append(plan); }
   const records = card('基础记录', '之前保存的基础记录仍在这里。', button('＋ 添加记录', () => edit('record'), 'primary'));
-  if (!snapshot.records.filter(row => row.recordType === 'basic').length) empty(records, '还没有基础示例记录', snapshot.epoch ? '真实日程请在日程计划中创建。这里保留基础同步验证入口。' : '先导入设备凭据，完成首次同步。');
+  if (!snapshot.records.filter(row => row.recordType === 'basic').length) empty(records, '还没有记录', snapshot.epoch ? '记下需要关注的事情。' : '先导入设备凭据，完成首次同步。');
   for (const row of snapshot.records.filter(row => row.recordType === 'basic')) {
     const line = el('div', undefined, 'record'), body = el('div', undefined, 'record-body'), meta = el('div', undefined, 'record-meta');
     add(body, el('div', row.title, 'record-title'));
@@ -121,7 +121,7 @@ function overview() {
   }
 }
 function syncCenter() {
-  const content = $('content'), pending = card('本地修改队列', '每条命令保留创建时的服务器标识；原始修改不会静默清除。');
+  const content = $('content'), pending = card('本地修改队列', '查看待同步的修改。');
   const rows = snapshot.queue.filter(row => row.state !== 'acked').slice().reverse();
   if (!rows.length) empty(pending, '暂时没有待处理修改', '所有已提交修改都已收到服务器回执。');
   for (const row of rows) {
@@ -146,7 +146,7 @@ function syncCenter() {
   content.append(pending);
   const history = card('已完成与在线操作', '撤销仅在线执行，72 小时内有效；已有后续修改时服务器会拒绝覆盖。');
   const receipts = [...snapshot.queue.filter(row => row.state === 'acked').map(row => ({ id: row.command.command_id, title: row.command.payload.title || '删除记录', receipt: row.receipt, at: row.updated_at })),
-    ...snapshot.operations.map(row => ({ id: row.id, title: { proposal: '提交演示草案', decision: '处理草案', undo: '撤销操作',restore:'恢复原笔记' }[row.kind], receipt: row.receipt, at: row.created_at, operation: row }))].reverse();
+    ...snapshot.operations.map(row => ({ id: row.id, title: { proposal: '提交草案', decision: '处理草案', undo: '撤销操作',restore:'恢复原笔记' }[row.kind], receipt: row.receipt, at: row.created_at, operation: row }))].reverse();
   if (!receipts.length) empty(history, '还没有操作记录', '同步和在线操作的结果会保存在这里。');
   const undone = new Set(snapshot.operations.filter(row => row.kind === 'undo' && row.status === 'completed').map(row => row.key.slice(5)));
   for (const row of receipts.slice(0, 100)) {
@@ -162,8 +162,8 @@ function syncCenter() {
   content.append(history);
 }
 function proposals() {
-  const section = card('在线草案', '确认后才写入业务记录；取消不会执行。草案入口仅用于验证流程，尚未连接 AI。', button('＋ 演示草案', () => edit('proposal'), 'primary'));
-  if (!snapshot.proposals.length) empty(section, '没有草案', '先同步查看服务器草案，或手动提交演示草案。');
+  const section = card('在线草案', '查看与处理待办草案。', button('＋ 新建草案', () => edit('proposal'), 'primary'));
+  if (!snapshot.proposals.length) empty(section, '没有草案', '先同步查看服务器草案，或手动提交草案。');
   for (const row of snapshot.proposals.filter(r=>!snapshot.agent?.proposals.some(p=>p.kind==='records'&&p.plan.proposal_id===r.id)).slice().reverse()) {
     const block = el('div', undefined, 'history-row'), head = el('div', undefined, 'section-head');
     const status = row.status === 'pending' && Date.now() >= row.expires_at ? 'expired' : row.status;
@@ -208,7 +208,7 @@ function settings() {
   $('content').append(reset);
 }
 function attachmentsView() {
-  const section = card('图片与 PDF 附件', '最多 20 MiB。下载后校验 SHA-256，再原子保存；已缓存文件可离线通过系统应用打开。', button('＋ 选择文件上传', () => act('attachmentsUpload'), 'primary'));
+  const section = card('图片与 PDF 附件', '上传图片或 PDF，最大 20 MiB。', button('＋ 选择文件上传', () => act('attachmentsUpload'), 'primary'));
   section.append(button('刷新服务器附件列表', () => act('attachmentsRefresh')));
   if (!snapshot.attachments?.length) empty(section, '没有本机附件记录', '可以刷新服务器列表，或选择本机图片/PDF 上传。');
   for (const file of snapshot.attachments ?? []) {
@@ -223,7 +223,7 @@ function attachmentsView() {
     if(!bound)row.append(el('p',file.server_scope?'属于另一后台或较早的服务器历史；可打开已缓存文件。':'此旧条目的来源未知，可打开已缓存文件。需要传到当前后台时请重新选择原文件。','small'));
     row.append(actions); section.append(row);
   }
-  section.append(el('p', '附件在主进程处理。文件名不会成为路径，HTML、脚本和未知类型不会作为特权页面打开。上传失败保留本地文件副本及原 epoch。', 'small'));
+  section.append(el('p', '', 'small'));
   $('content').append(section);
 }
 async function flushAllEditors(){await window.NotesUI.flush();await window.LifeUI.flush();await window.BillsUI.flush();await window.ChatUI.flush();}
@@ -234,8 +234,8 @@ async function openMemory(){await flushAllEditors();page='设置';tab='鲸鲸与
 async function openChatMessage(input){await flushAllEditors();await act('syncChat');if(!snapshot.chat?.conversations.some(c=>c.id===input.conversation_id)){notify('原对话尚未同步，可先在来源详情查看已核对的原始消息。');return;}page='新对话';tab='概览';await render();await window.ChatUI.select(input.conversation_id);window.ChatUI.focusMessage(input.message_id);}
 function modelSettings(){
   const section=card('服务器模型服务','API配置和Codex登录留在服务器，Windows与手机只连接鲸鲸后台。',button('刷新状态',()=>act('syncChat')));
-  if(!snapshot.chat?.providers?.length)empty(section,'尚未配置服务器模型','按服务器运行说明配置提供方后刷新；没有配置时不会生成模拟回复。');
-  for(const provider of snapshot.chat?.providers??[]){const row=card(provider.name,provider.configured?'服务器已配置；连接情况需单独探测。':'服务器尚未配置');if(provider.status)row.append(el('p','服务器状态：'+provider.status,'small'));const agent=provider.capabilities.tools&&snapshot.agent?.supported;row.append(el('p','文字对话 · '+(provider.capabilities.attachments?'提供方支持原生附件内容':agent?'支持通过受控工具读取文本、文字 PDF 和账单；图片理解 / OCR 尚未接通':'仅保存附件引用，尚不读取文件内容')+(agent?' · 业务草案经你确认后执行':provider.capabilities.tools?' · 当前后台Agent协议或身份尚未就绪':' · 提供方不具备业务工具能力'),'small'));row.append(button('检测连接',async()=>{const r=await window.whale.invoke('probeChatProvider',{provider_id:provider.id});if(!r.ok){notify(messages[r.error]||'模型连接检测未完成，请在服务器核对配置。');return;}const result=r.data;notify(result?.ok===true||result?.available===true?'提供方连接探测成功；实际模型回复另行验证。':'提供方探测未确认可用，请查看服务器配置。');}));section.append(row);} $('content').append(section);
+  if(!snapshot.chat?.providers?.length)empty(section,'尚未配置服务器模型','配置模型后刷新。');
+  for(const provider of snapshot.chat?.providers??[]){const row=card(provider.name,provider.configured?'已配置':'服务器尚未配置');if(provider.status)row.append(el('p','服务器状态：'+provider.status,'small'));const agent=provider.capabilities.tools&&snapshot.agent?.supported;row.append(el('p','文字对话 · '+(provider.capabilities.attachments?'提供方支持原生附件内容':agent?'支持文本、文字 PDF 与账单工具':'文字聊天')+(agent?' · 日程与业务工具':provider.capabilities.tools?'':''),'small'));row.append(button('检测连接',async()=>{const r=await window.whale.invoke('probeChatProvider',{provider_id:provider.id});if(!r.ok){notify(messages[r.error]||'模型连接检测未完成，请在服务器核对配置。');return;}const result=r.data;notify(result?.ok===true||result?.available===true?'连接成功。':'提供方探测未确认可用，请查看服务器配置。');}));section.append(row);} $('content').append(section);
 }
 async function render() {
   if(snapshot?.page!==page){await refresh();return;}
@@ -257,7 +257,7 @@ async function render() {
   else if (page === '随手记') window.NotesUI.render($('content'), snapshot, { ask, notify, refresh, act });
   else {
     const placeholder = el('section', undefined, 'card placeholder');
-    add(placeholder, el('div', modules.find(item => item[0] === page)[1], 'large-icon'), el('h2', `${page}，下一步见。`), el('p', '本轮先验证真实的 Windows 客户端基础。此模块尚未接入业务功能，页面没有生成任何演示数据。'), button('返回首页验证同步', () => { page = '首页'; tab = '概览'; render(); }));
+    add(placeholder, el('div', modules.find(item => item[0] === page)[1], 'large-icon'), el('h2', `${page}，下一步见。`), el('p', '此功能暂不可用。'), button('返回首页', () => { page = '首页'; tab = '概览'; render(); }));
     $('content').append(placeholder);
   }
 }
